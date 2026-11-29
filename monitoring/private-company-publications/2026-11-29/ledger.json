@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-29",
+  "timezone": "Europe/Dublin",
+  "target_new_articles": 3,
+  "confirmed_live_new_articles": 0,
+  "status": "partial_pending_ci",
+  "recovery": "28 November ledger verified all three; earlier #269 drafts resolved.",
+  "articles": [
+    {
+      "slug": "lego",
+      "event_date": "2026-11-23",
+      "story_fingerprint": "LEGO-Estarreja-2030-capacity-vs-operating-cash",
+      "primary_source_urls": [
+        "https://www.lego.com/en-us/aboutus/news/2026/november/the-lego-group-to-build-new-factory-in-estarreja-portugal",
+        "https://www.lego.com/en-us/aboutus/news/2026/august/strong-demand-and-brand-relevance-drive-lego-group-revenue-up-21-operating-profit-up-22-in-h1-2026"
+      ],
+      "claim_checks": [
+        "4.6/8.6=53.5%; 4.2/5.9=71.2%; 8.6-4.6-1.9=2.1 DKK bn. Rounded figures, six months ended June.",
+        "Approximately EUR1bn expected over several years. Construction H1 2027, production 2030, all prospective."
+      ],
+      "image_source": "https://commons.wikimedia.org/wiki/File:Casting_machine_in_Lego_House_01.jpg",
+      "profile_url": "https://compound.ie/companies/lego/",
+      "canonical_url": "https://compound.ie/wealth/lego-portugal-capacity/",
+      "status": "pending_ci"
+    },
+    {
+      "slug": "openai",
+      "status": "screened",
+      "note": "Dublin forward-deployment vacancy predates the current reports. It gives no realised hiring, margin or growth figures. Prior metering/private inference covered."
+    },
+    {
+      "slug": "anthropic",
+      "status": "screened",
+      "note": "Listed ANT. November pricing and research-limit coverage already live. Undated applied AI vacancy overlaps OpenAI hiring thesis."
+    }
+  ]
+}
