@@ -10396,6 +10396,12 @@
         "kind": "Information / policy page"
       },
       {
+        "title": "Artificial intelligence",
+        "url": "/ai/",
+        "source": "content/pages/ai.md",
+        "kind": "Information / policy page"
+      },
+      {
         "title": "Caffeine Calculator: How Much Caffeine Is Left at Bedtime?",
         "url": "/caffeine-calculator/",
         "source": "content/pages/caffeine-calculator.md",
