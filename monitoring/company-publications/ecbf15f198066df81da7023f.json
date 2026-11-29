@@ -1,0 +1,42 @@
+{
+  "story_fingerprint": "ecbf15f198066df81da7023f",
+  "date": "2026-11-29",
+  "run_type": "daily_company_analysis",
+  "company": "HP Inc.",
+  "ticker": "HPQ",
+  "status": "prepared",
+  "publication_state": "awaiting_release_gates",
+  "article_path": "content/wealth/hp-printing-pc-profit-mix.md",
+  "canonical_url": "https://compound.ie/wealth/hp-printing-pc-profit-mix/",
+  "profile_url": "https://compound.ie/stocks/hpq/",
+  "story_thesis": "Printing contributed 71% of the combined Printing and Personal Systems quarterly operating earnings despite generating only about one quarter of the revenue. A fixed-revenue sensitivity puts the PC margin required to recover last year’s profit at 5.1%.",
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/47217/000004721726000054/hp103126exhibit991q426.htm",
+    "https://www.sec.gov/Archives/edgar/data/47217/000004721726000051/hpq-20260731.htm"
+  ],
+  "identity": {
+    "cik": 47217,
+    "currency": "USD millions",
+    "quarter_end": "2026-10-31",
+    "q4_accession": "0000047217-26-000054",
+    "q3_accession": "0000047217-26-000051"
+  },
+  "claim_checks": [
+    "24 November Exhibit 99.1 segment tables: Q4 print $4252m / $837m, prior $4285m / $793m; PC $11751m / $349m, prior $10353m / $597m. Prior year includes Print-as-a-Service reclassification.",
+    "837/1186=70.57%; 793/1390=57.05%; 44/248=17.74%. Excludes corporate costs and is not consolidated net income.",
+    "2717/4252=63.90% supplies; 11751*.01=$117.51m; 597/11751=5.08%. Q4 volume -29%, commercial -28%, consumer -31%.",
+    "FY print earnings $3078m/$3079m; PC $1927m/$2054m. July 10-Q management discussion: +40.8% ASP and -15.8% PC units, gross margin pressured by commodity costs. No Q3 explanation asserted as Q4 disclosure."
+  ],
+  "duplicate_check": "Only the HPQ and HPE profiles matched in the topic index/inventory; no existing or pending HPQ analysis on print vs PC economics. Different from prior ADI/BBY/LI batch and the reserved Apple Mag 8 assignment.",
+  "photo": {
+    "source": "https://commons.wikimedia.org/wiki/File:HP_LaserJet_M140w_Printer.jpg",
+    "author": "TaurusEmerald",
+    "captured": "2025-06-08",
+    "licence": "CC BY-SA 4.0",
+    "adaptation": "Archived product photo, resized/cropped to 1200x630 under same licence. Source and licence in front matter. Visually inspected.",
+    "sha256": "90748036ddd3283bc713bd5504eae2a1c2057e4b0fcb38852a604f665202df80"
+  },
+  "editorial_review_status": "pending",
+  "human_reviewed": false,
+  "live_http_verified": false
+}
