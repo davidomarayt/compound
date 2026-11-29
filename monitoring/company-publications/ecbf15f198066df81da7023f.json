@@ -4,8 +4,8 @@
   "run_type": "daily_company_analysis",
   "company": "HP Inc.",
   "ticker": "HPQ",
-  "status": "prepared",
-  "publication_state": "awaiting_release_gates",
+  "status": "published",
+  "publication_state": "live_verified",
   "article_path": "content/wealth/hp-printing-pc-profit-mix.md",
   "canonical_url": "https://compound.ie/wealth/hp-printing-pc-profit-mix/",
   "profile_url": "https://compound.ie/stocks/hpq/",
@@ -38,5 +38,19 @@
   },
   "editorial_review_status": "pending",
   "human_reviewed": false,
-  "live_http_verified": false
+  "live_http_verified": true,
+  "checked_utc": "2026-11-29 07:36:23 UTC",
+  "pr": "https://github.com/davidomarayt/compound/pull/336",
+  "pr_head": "06b5d0461f876275c9ae6015580ce77574bf1d52",
+  "merge_commit": "258d627d32241fea19e62e8a8feea8a45005743d",
+  "ci": "https://github.com/davidomarayt/compound/actions/runs/46237468289",
+  "deployment": "https://github.com/davidomarayt/compound/actions/runs/46238404654",
+  "deployment_commit": "6cd1e1d6cf915de9ccb5868c77c229f14d258e81",
+  "release_checks": [
+    "Independent automated editorial and financial review; no human approval claimed.",
+    "Current head test and performance both successful; static build passed.",
+    "Canonical HTTP 200, correct body, indexability, photography credit, AdSense loader present. Fixed article placement IDs are empty in site config.",
+    "Cover: 1200×630 JPEG; OG and Twitter share the 1200×675 WEBP. Both fetched and decoded.",
+    "Canonical listed in sitemap.xml and finance/index.json; ticker profile backlinks."
+  ]
 }
