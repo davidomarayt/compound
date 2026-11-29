@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 484 published articles and guides, 69 tools,
+**Included:** 485 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -93,6 +93,7 @@ For the complete register (including 510+ company profiles), open
 - [ChatGPT Enterprise Is on AWS Marketplace. Will Easier Buying Make OpenAI Stickier?](https://compound.ie/wealth/openai-aws-marketplace-enterprise-procurement-economics/) — **Wealth**
 - [ChatGPT Space Comes to Plus: Can Collaboration Turn OpenAI's Consumer Users Into Teams?](https://compound.ie/wealth/openai-chatgpt-space-plus-rollout-collaboration-economics/) — **Wealth**
 - [ChatGPT's Shared Usage Meter: Why OpenAI Is Turning Subscriptions Into Compute Budgets](https://compound.ie/wealth/openai-chatgpt-shared-usage-allowance-codex-metering-economics/) — **Wealth**
+- [ChatGPT, Claude or Gemini: Which AI subscription is worth paying for in Ireland?](https://compound.ie/ai/ai-subscriptions-ireland/) — **Wealth**
 - [Children’s paracetamol: which strength and measuring syringe do I have?](https://compound.ie/health/medicines/paracetamol-for-children/) — **Health**
 - [Cigna’s Pharmacy Revenue Rose 9% While Profit Fell 22%. Can $3 Billion Fix the Margin?](https://compound.ie/wealth/cigna-pharmacy-margin-modernization/) — **Wealth**
 - [Cisco’s AI Growth Comes With a $21.9 Billion Supply Commitment. Is the Risk Worth It?](https://compound.ie/wealth/cisco-ai-network-supply-commitments/) — **Wealth**

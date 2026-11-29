@@ -1523,6 +1523,23 @@
         "status": "published"
       },
       {
+        "title": "ChatGPT, Claude or Gemini: Which AI subscription is worth paying for in Ireland?",
+        "url": "/ai/ai-subscriptions-ireland/",
+        "source": "content/wealth/ai-subscriptions-ireland.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ai-subscriptions-ireland",
+        "date": "2026-11-29",
+        "reviewed": "",
+        "tags": [
+          "artificial-intelligence",
+          "ireland",
+          "subscriptions",
+          "household-budget"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Children’s paracetamol: which strength and measuring syringe do I have?",
         "url": "/health/medicines/paracetamol-for-children/",
         "source": "content/health/paracetamol-for-children.md",
@@ -10396,7 +10413,7 @@
         "kind": "Information / policy page"
       },
       {
-        "title": "Artificial intelligence",
+        "title": "AI in Ireland",
         "url": "/ai/",
         "source": "content/pages/ai.md",
         "kind": "Information / policy page"
