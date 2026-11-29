@@ -2708,6 +2708,11 @@ guides:
     links:
       Electrocardiogram (ECG): /health/conditions/electrocardiogram-ecg/
   type-1-diabetes:
+    reader_question:
+      heading: What should I cover with the diabetes team before shift work or travel?
+      answer: Bring your usual glucose records and the actual shift or travel timetable. Ask for an individual plan for insulin
+        timing, meals, illness, supplies and urgent help across time zones or overnight work. Carry a copy of the agreed
+        plan; dose changes need advice specific to your regimen.
     aliases: t1d insulin-dependent diabetes dka juvenile diabetes
     summary: In type 1 diabetes the body makes little or no insulin. It needs prompt diagnosis and lifelong insulin treatment.
     emergency: For suspected diabetic ketoacidosis with vomiting, severe drowsiness or unusual deep or rapid breathing,
@@ -2734,7 +2739,14 @@ guides:
       use your sick-day plan and contact the diabetes team when directed.
     sources:
       HSE advice on diabetic ketoacidosis: https://www2.hse.ie/conditions/type-1-diabetes/blood-glucose/ketones-and-diabetic-ketoacidosis-dka/
+    links:
+      Diabetes and pregnancy: /health/conditions/diabetes-and-pregnancy/
   type-2-diabetes:
+    reader_question:
+      heading: Which checks should I ask about at my type 2 diabetes review?
+      answer: Ask when your HbA1c, blood pressure, kidney blood and urine tests, foot assessment and eye screening were last
+        completed. Discuss medicines alongside what you want to manage at home or work. Before leaving, write down which
+        checks the practice will arrange and which invitations come from another service.
     aliases: t2d diabetes glucose hba1c
     summary: Type 2 diabetes develops when the body cannot use insulin effectively or cannot make enough to keep blood
       glucose in a healthy range.
@@ -2774,7 +2786,15 @@ guides:
       HSE guidance on treatment: https://www2.hse.ie/conditions/type-2-diabetes/treatment/treatments-for-type-2-diabetes/
       HSE guidance on regular check-ups: https://www2.hse.ie/conditions/type-2-diabetes/about/health-problems/
       Free HSE diabetes support courses: https://www2.hse.ie/conditions/type-2-diabetes/courses-and-support/diabetes-support-courses/
+    links:
+      Diabetic retina screening (Diabetic RetinaScreen): /health/conditions/diabetic-retina-screening/
+      Diabetic retinopathy: /health/conditions/diabetic-retinopathy/
   migraine:
+    reader_question:
+      heading: What should a migraine diary include beyond pain severity?
+      answer: Record the start and end of an attack, nausea, sensitivity to light, any visual symptoms and medicines taken.
+        Include what you had to stop doing and how many days in the month you used pain relief. A sudden severe or markedly
+        different headache needs its own medical assessment.
     aliases: migraine with aura migraine headache
     summary: Migraine is a neurological condition that causes recurring attacks. Head pain, nausea and sensitivity to
       light or sound are common, and some people experience aura.
@@ -2929,6 +2949,11 @@ guides:
       Angina: /health/conditions/angina/
       Heart attack: /health/conditions/heart-attack/
   pre-diabetes:
+    reader_question:
+      heading: What follow-up should I arrange after a pre-diabetes result?
+      answer: Ask which test was used, when to repeat it and who will contact you about the result. Choose one practical
+        change suited to daily life and ask about local diabetes prevention, dietetic or activity support. Mention pregnancy
+        plans or medicines that may affect which advice applies to you.
     aliases: prediabetes impaired glucose tolerance impaired fasting glucose
     summary: Pre-diabetes means your blood glucose is higher than expected but below the range used to diagnose diabetes.
       It identifies an increased risk of type 2 diabetes.
@@ -2950,6 +2975,8 @@ guides:
     help:
     - Arrange follow-up after a result in the pre-diabetes range. Bring previous results when you can, and contact your
       GP sooner if new symptoms develop.
+    links:
+      Type 2 diabetes: /health/conditions/type-2-diabetes/
   bowel-cancer:
     reader_question:
       heading: What happens if my GP refers me for bowel symptoms?
@@ -3108,6 +3135,11 @@ guides:
     links:
       Moles: /health/conditions/moles/
   clinical-depression:
+    reader_question:
+      heading: What if I find it hard to describe depression to my GP?
+      answer: 'Start with a change someone could notice: getting out of bed later, losing interest in a usual activity or
+        missing work. Say how long it has been happening and whether sleep or appetite has changed. Ask about treatment and
+        a follow-up date. Tell the GP directly if you are worried about your safety.'
     aliases: major depression depressive disorder low mood
     summary: Clinical depression can affect mood, energy, sleep and the ability to get through everyday activities. A
       GP can help assess symptoms and discuss support and treatment.
@@ -3133,6 +3165,9 @@ guides:
     help:
     - Contact your GP if low mood or loss of interest persists or makes everyday life difficult. Seek urgent help if
       you feel unable to stay safe.
+    links:
+      Postnatal depression: /health/conditions/postnatal-depression/
+      Seasonal affective disorder (SAD): /health/conditions/seasonal-affective-disorder/
   back-pain:
     reader_question:
       heading: How do I discuss getting back to work with back pain?
@@ -3234,6 +3269,11 @@ guides:
     sources:
       HSE autism assessment routes for children and adults: https://www2.hse.ie/conditions/autism/assessment-and-support/assessment-autism/
   obesity:
+    reader_question:
+      heading: How can I start a conversation about weight-related health in Ireland?
+      answer: Tell your GP what you want help with, such as sleep, mobility, joint pain or blood glucose. Ask permission
+        to discuss measurements in a way you find comfortable. Review medicines and previous support together, then ask what
+        local dietetic, activity or specialist services fit your needs and how referrals work.
     aliases: weight management body mass index bmi
     summary: Obesity is a chronic condition involving excess body fat that can affect health. A healthcare professional
       can put measurements and personal risk factors in context.
@@ -3256,6 +3296,8 @@ guides:
     help:
     - A GP can discuss whether symptoms, health checks or changes in weight warrant further assessment. Ask about supports
       available locally and what follow-up would involve.
+    links:
+      Type 2 diabetes: /health/conditions/type-2-diabetes/
   rsv:
     reader_question:
       heading: Where can I check my baby's RSV protection this winter?
@@ -3561,6 +3603,11 @@ guides:
     links:
       Sprains and strains: /health/conditions/sprains-and-strains/
   penile-cancer:
+    reader_question:
+      heading: How do I ask for a private assessment of a penile change?
+      answer: When booking, you can simply ask for a private GP appointment about a sore or skin change. Tell the clinician
+        how long it has been there and whether there is bleeding, discharge or a lump. Ask what follow-up is needed if it
+        does not settle and how you will hear about any referral.
     aliases: penile cancer penis cancer PeIN penile intraepithelial neoplasia
     summary: Penile cancer is uncommon. A growth or sore that keeps returning or fails to heal, bleeding or a new change in the foreskin is worth getting checked.
     symptoms:
@@ -3579,7 +3626,14 @@ guides:
     - Book a GP appointment for a sore that has not healed within four weeks or for an unexplained lump, bleeding or discharge. An infection or skin condition can cause similar changes, and an examination helps distinguish them.
     sources:
       National Cancer Control Programme patient booklet: https://www.hse.ie/eng/services/list/5/cancer/patient/leaflets/nccp-penile-cancer-booklet.pdf
+    links:
+      Penis problems: /health/conditions/penis-problems/
   non-melanoma-skin-cancer:
+    reader_question:
+      heading: What should I ask about a sore or patch that will not heal?
+      answer: Tell your GP when it appeared, whether it repeatedly crusts or bleeds, and if the size or surface has changed.
+        A photograph can show the earlier appearance. Ask whether dermatology review or a biopsy is appropriate and who will
+        explain the result. A visual check alone may not identify the type of skin change.
     aliases: keratinocyte cancer basal cell carcinoma BCC squamous cell carcinoma SCC
     summary: Basal cell and squamous cell carcinomas are common skin cancers. A sore, lump or scab that keeps coming back or does not heal should be checked.
     symptoms:
@@ -3598,6 +3652,9 @@ guides:
     - Arrange a GP assessment for a new skin change that persists, grows, bleeds or fails to heal. Tell the GP if you have a history of skin cancer or take medicines that suppress your immune system.
     sources:
       HSE treatment options: https://www2.hse.ie/conditions/non-melanoma-skin-cancer/treatment/
+    links:
+      Moles: /health/conditions/moles/
+      Skin cancer (melanoma): /health/conditions/skin-cancer-melanoma/
   stillbirth:
     reader_question:
       heading: What can I ask the maternity team after a stillbirth?
@@ -3704,6 +3761,11 @@ guides:
     links:
       Sexually transmitted infections: /health/conditions/sexually-transmitted-infections/
   gonorrhoea:
+    reader_question:
+      heading: How do I arrange a confidential gonorrhoea assessment?
+      answer: Contact a sexual health clinic or GP, particularly if a partner tested positive or you have symptoms. Ask which
+        samples are appropriate, how results reach you privately and whether you need to return after treatment. The clinic
+        can help you work out which partners to inform and how to tell them.
     aliases: gonorrhea gonorrhoea STI gonococcus
     summary: Gonorrhoea can affect the genitals, throat or rectum. Testing matters even when you feel well, and a clinic may ask you back to confirm that treatment worked.
     symptoms:
@@ -3722,7 +3784,14 @@ guides:
     sources:
       HSE clinical guidance on gonorrhoea: https://assets.hse.ie/media/documents/Gonorrhoea_guideline.pdf
       HSE home STI testing: https://www2.hse.ie/living-well/sexual-wellbeing/free-home-sti-tests/
+    links:
+      Sexually transmitted infections: /health/conditions/sexually-transmitted-infections/
   hepatitis-c:
+    reader_question:
+      heading: Can I test for hepatitis C confidentially in Ireland?
+      answer: You can ask a GP or clinic, or use the HSE's free home test service if you are 18 or older and live in Ireland.
+        Ask what the result means and whether another blood test is needed to confirm current infection. If confirmed, the
+        team can explain referral for treatment.
     aliases: hep C HCV chronic hepatitis C liver infection
     summary: Hepatitis C can persist for years without symptoms and damage the liver. A blood test can confirm active infection, which can usually be cured with antiviral treatment.
     symptoms:
@@ -3739,8 +3808,11 @@ guides:
     help:
     - Speak to your GP or use the HSE testing route if you may have been exposed. Ask for advice even if you have no symptoms. Seek urgent medical assessment for new jaundice.
     sources:
+      HSE free hepatitis C home testing: https://hepctest.hse.ie/
       HSE hepatitis C testing and diagnosis: https://www2.hse.ie/conditions/hepatitis-c/diagnosis/
       HSE hepatitis C treatment: https://www2.hse.ie/conditions/hepatitis-c/treatment/
+    links:
+      Hepatitis: /health/conditions/hepatitis/
   hiv:
     reader_question:
       heading: Where can I get help after a possible HIV exposure?
@@ -3770,6 +3842,11 @@ guides:
     links:
       Sexually transmitted infections: /health/conditions/sexually-transmitted-infections/
   syphilis:
+    reader_question:
+      heading: How do I arrange testing and follow-up after a possible syphilis exposure?
+      answer: Contact a sexual health clinic and explain when the contact occurred, whether a partner was diagnosed and whether
+        you are pregnant. Ask which tests you need now and when repeat blood tests are due. If treatment is needed, the clinic
+        can advise on informing partners confidentially.
     aliases: syphilis treponema pallidum chancre
     summary: A painless sore or a rash can be a sign of syphilis. The symptoms can disappear while the infection remains, so testing and follow-up matter.
     symptoms:
@@ -3787,6 +3864,8 @@ guides:
     - Contact a sexual health clinic if you have an unexplained sore, rash or a partner who has tested positive. If you are pregnant and may have been exposed or have a positive result, contact your maternity or sexual health team promptly.
     sources:
       HSE home STI testing: https://www2.hse.ie/living-well/sexual-wellbeing/free-home-sti-tests/
+    links:
+      Sexually transmitted infections: /health/conditions/sexually-transmitted-infections/
   c-diff:
     reader_question:
       heading: What should I say about diarrhoea after antibiotics or a hospital stay?
@@ -3993,6 +4072,11 @@ guides:
       HSE genital herpes guidance: https://www2.hse.ie/conditions/genital-herpes-hsv/
       HSE herpes in newborns: https://www2.hse.ie/conditions/neonatal-herpes/
   trichomonas-vaginalis-tv:
+    reader_question:
+      heading: What happens if a clinic finds trichomoniasis?
+      answer: Ask how to take the prescribed treatment, which partners need advice and when it is safe to resume sex. The
+        clinic can help with confidential partner notification. If symptoms continue or come back, contact the clinic and
+        explain when treatment finished rather than assuming a new cause.
     aliases: trichomoniasis trich TV trichomonas vaginalis
     summary: Trichomoniasis is a treatable sexually transmitted infection. It can cause genital irritation or discharge, but people with no symptoms can still pass it on.
     symptoms:
@@ -4011,6 +4095,8 @@ guides:
     - Contact a GP or sexual health clinic if you have unusual discharge, irritation, pain when passing urine or a partner who has tested positive.
     sources:
       HSE trichomoniasis guidance: https://www2.hse.ie/conditions/trichomonas-vaginalis-tv/
+    links:
+      Sexually transmitted infections: /health/conditions/sexually-transmitted-infections/
   lymphogranuloma-venereum-lgv:
     reader_question:
       heading: How do I explain possible LGV symptoms when booking?
@@ -4038,6 +4124,11 @@ guides:
     links:
       Chlamydia: /health/conditions/chlamydia/
   legionnaires-disease:
+    reader_question:
+      heading: Which travel details matter if I develop pneumonia after a trip?
+      answer: Tell your clinician where you stayed, the dates, when fever or cough began and whether anyone travelling with
+        you is ill. Give the accommodation name if known. That history can help the clinical and public-health teams investigate.
+        Serious breathing difficulty needs urgent medical care.
     aliases: legionnaires disease legionellosis legionella pneumonia
     summary: Legionnaires’ disease is a serious form of pneumonia. If you are unwell with cough, fever or breathing difficulty, mention recent travel, hospital stays or spa visits when you seek help.
     emergency: If someone has severe difficulty breathing, call
@@ -4057,6 +4148,8 @@ guides:
     sources:
       HSE Legionnaires’ disease guidance: https://www2.hse.ie/conditions/legionnaires-disease/
       HPSC public factsheet: https://www.hpsc.ie/a-z/respiratory/legionellosis/factsheet/legionnairesdiseasefactsheetforthepublic/
+    links:
+      Pneumonia: /health/conditions/pneumonia/
   listeriosis:
     reader_question:
       heading: How do I know if a food recall includes what I bought?
@@ -4347,6 +4440,11 @@ guides:
     links:
       Malaria: /health/conditions/malaria/
   diphtheria:
+    reader_question:
+      heading: What do I do if public health says I was a diphtheria contact?
+      answer: Follow the public-health team's instructions promptly, even if you feel well. Have your vaccination record,
+        travel dates and contact details ready. If you become unwell, phone ahead and explain the exposure so the service
+        can arrange assessment safely. Severe breathing difficulty needs emergency help.
     aliases: diphtheria throat infection diphtheria vaccine
     summary: Diphtheria is a rare bacterial illness that can cause a sore throat and neck swelling. Phone ahead for urgent medical advice if you suspect infection or have had contact with a case.
     emergency: If someone is struggling to breathe, call
@@ -4365,6 +4463,8 @@ guides:
     - Phone a GP, out-of-hours GP or emergency department for urgent advice after a known exposure or if you suspect diphtheria. Calling first helps the service manage possible exposure to other patients.
     sources:
       HSE diphtheria guidance: https://www2.hse.ie/conditions/diphtheria/
+    links:
+      Tdap booster vaccine: /health/conditions/tdap-vaccine/
   polio:
     reader_question:
       heading: How do I check my polio vaccination history before a trip?
@@ -5404,6 +5504,11 @@ guides:
       Angina: /health/conditions/angina/
       Pleurisy: /health/conditions/pleurisy/
   colds-coughs-children:
+    reader_question:
+      heading: What information helps when I call about my child's cough?
+      answer: Give the child's age, when the cough began and whether it changes during sleep, feeding or play. Say whether
+        they are drinking, passing urine and responding as usual. If a child struggles to breathe, turns blue or is difficult
+        to wake, call 112 or 999 immediately.
     aliases: cold and cough children baby viral infection congestion child cough
     summary: Most childhood colds improve with time. Breathing, feeding and alertness are more useful to watch than how noisy the
       cough sounds.
@@ -5429,6 +5534,10 @@ guides:
       Call for emergency help for severe breathing difficulty.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/colds-coughs-children/
+    links:
+      Croup in babies and children: /health/conditions/croup/
+      Bronchiolitis: /health/conditions/bronchiolitis/
+      Fever in children: /health/conditions/high-temperature/
   colic:
     reader_question:
       heading: What can I write down when my baby cries for long periods?
@@ -5584,6 +5693,11 @@ guides:
     links:
       Healthcare-associated infections: /health/conditions/healthcare-associated-infections/
   crohns-disease:
+    reader_question:
+      heading: What should I bring to my first inflammatory bowel disease clinic visit?
+      answer: List current medicines, recent weight changes, bowel frequency, night symptoms and any bleeding or pain. Pick
+        one daily activity that has become difficult. Ask who will explain test results, how you can contact the IBD team
+        between appointments and which symptoms need urgent assessment.
     aliases: Crohn's disease inflammatory bowel disease IBD terminal ileitis fistula
     summary: Crohn’s disease causes long-term inflammation of the digestive tract. If diarrhoea, abdominal pain or unexplained weight
       loss persist, ask your GP about assessment.
@@ -5742,6 +5856,11 @@ guides:
       Blood clots: /health/conditions/blood-clots/
       Blood clots in pregnancy: /health/conditions/blood-clots-pregnancy/
   diabetic-retina-screening:
+    reader_question:
+      heading: How do I get onto the Diabetic RetinaScreen register?
+      answer: Ask your GP or diabetes healthcare professional to register you, or check registration details with the programme.
+        Keep your address up to date. Your results letter sets out the next screening date or a referral for closer assessment.
+        A new change in vision needs eye care even if a screening invitation is due.
     kind: test
     aliases: Diabetic RetinaScreen diabetic eye screening retinal photography Ireland
     summary: Diabetic RetinaScreen takes pictures of the back of the eyes to look for damage from diabetes. Changes can appear before
@@ -5765,7 +5884,10 @@ guides:
     - Attend follow-up as advised and contact the service if you are unsure about your result or next date. Sudden visual changes
       need prompt assessment and should not wait for screening.
     sources:
+      HSE Diabetic RetinaScreen registration: https://www2.hse.ie/conditions/diabetic-retina-screening/register/
       Clinical guidance and further reading: https://www2.healthservice.hse.ie/organisation/nss/activity-and-performance-data/
+    links:
+      Diabetic retinopathy: /health/conditions/diabetic-retinopathy/
   diabetic-retinopathy:
     reader_question:
       heading: Does a retinal screening referral mean I need treatment?
@@ -5832,6 +5954,11 @@ guides:
     links:
       Dehydration: /health/conditions/dehydration/
   diarrhoea-vomiting:
+    reader_question:
+      heading: When can I go back to work after vomiting and diarrhoea?
+      answer: Stay away from work or school until at least 48 hours after the last episode of vomiting or diarrhoea. People
+        handling food or providing care should also follow workplace or public-health advice. For a baby or young child,
+        concentrate on feeding, wet nappies and alertness and use the child-specific guide.
     aliases: diarrhoea and vomiting stomach bug gastroenteritis oral rehydration
     summary: Many short episodes of diarrhoea and vomiting improve at home. Seek medical advice if symptoms are severe, bloody or
       keep you from drinking enough.
@@ -5857,7 +5984,15 @@ guides:
       services for collapse or marked confusion.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/diarrhoea-vomiting/
+    links:
+      Diarrhoea in babies and children: /health/conditions/diarrhoea-babies-children/
+      Dehydration: /health/conditions/dehydration/
   diverticular-disease-and-diverticulitis:
+    reader_question:
+      heading: My bowel scan mentions diverticula. What should I ask?
+      answer: Ask whether the scan simply found small pouches or whether it showed active inflammation. Tell the GP about
+        pain, fever and any change in bowel habit. Ask what follow-up is planned for the scan finding and which new symptoms
+        should lead you to seek urgent assessment.
     aliases: diverticular disease diverticulosis diverticulitis left lower abdominal pain
     summary: Small pouches can form in the bowel wall and often cause no trouble. When a pouch becomes inflamed, persistent pain
       and fever can signal diverticulitis.
@@ -5883,6 +6018,8 @@ guides:
       bleeding, severe pain or collapse requires emergency assessment.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/diverticular-disease-and-diverticulitis/
+    links:
+      Stomach ache: /health/conditions/stomach-ache/
   ear-infections:
     reader_question:
       heading: What can a parent ask at an ear examination?
@@ -5917,6 +6054,11 @@ guides:
     links:
       Earache: /health/conditions/earache/
   early-premature-menopause:
+    reader_question:
+      heading: Which questions belong at an early menopause appointment?
+      answer: Bring your menstrual history, symptoms and previous tests. Ask how the diagnosis was reached and what it means
+        for fertility, contraception and bone health in your circumstances. If treatment is recommended, ask what it is intended
+        to do and when its benefits and side effects will be reviewed.
     aliases: early menopause premature menopause primary ovarian insufficiency POI under 40 under 45
     summary: Menopause before age 45 is considered early. Loss of normal ovarian function before 40 needs assessment and can affect
       fertility, bones and long-term health.
@@ -5942,6 +6084,9 @@ guides:
       the possibility of pregnancy and other causes during assessment.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/early-premature-menopause/
+    links:
+      Menopause: /health/conditions/menopause/
+      Fertility problems: /health/conditions/fertility/
   echocardiogram:
     reader_question:
       heading: What should I check on an echocardiogram appointment letter?
@@ -6104,6 +6249,11 @@ guides:
     links:
       Fever in children: /health/conditions/high-temperature/
   food-allergy:
+    reader_question:
+      heading: What details matter after a possible food allergy?
+      answer: After the person is safe, record the food, ingredient label, time eaten and how quickly symptoms appeared.
+        Mention breathing problems, throat swelling or faintness immediately if the reaction is ongoing; follow the person's
+        emergency plan and call 112 or 999 for suspected anaphylaxis. Avoid testing a suspected food at home.
     aliases: food allergy IgE food reaction hives anaphylaxis child food allergy
     summary: A food allergy is an immune reaction to a food. Some reactions are mild, while breathing or circulation problems require
       emergency treatment.
@@ -6131,6 +6281,9 @@ guides:
       seek emergency help immediately.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/food-allergy/
+    links:
+      Anaphylaxis (severe allergic reaction): /health/conditions/anaphylaxis/
+      Food intolerance: /health/conditions/food-intolerance/
   food-intolerance:
     reader_question:
       heading: What would a dietitian want to see in a food diary?
@@ -6228,6 +6381,11 @@ guides:
     links:
       Acute cholecystitis: /health/conditions/acute-cholecystitis/
   generalised-anxiety-disorder:
+    reader_question:
+      heading: How can I describe worry when there is no single trigger?
+      answer: 'Give an example from a typical week: how long you worried, how it affected sleep or concentration and what
+        you changed to cope. Ask the GP what treatment or psychological support is available and how progress can be reviewed.
+        You can bring notes rather than trying to remember everything in the room.'
     aliases: generalised anxiety disorder generalized anxiety disorder GAD persistent worry
     summary: Generalised anxiety disorder involves persistent, difficult-to-control worry across several areas of life. Treatment
       can help even when the worries feel hard to name or separate.
@@ -6253,6 +6411,8 @@ guides:
       yourself safe.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/generalised-anxiety-disorder/
+    links:
+      Anxiety: /health/conditions/anxiety-tips-and-self-help/
   glutaric-aciduria-type-1-ga1:
     reader_question:
       heading: Which contacts do we need after a positive GA1 screen?
@@ -6411,6 +6571,11 @@ guides:
     links:
       Hiatus hernia: /health/conditions/hiatus-hernia/
   heat-exhaustion-and-heatstroke-in-children:
+    reader_question:
+      heading: What should a caregiver do if a child becomes unwell in heat?
+      answer: Move the child to a cooler place and start cooling them. If they are confused, have a seizure, collapse or
+        you suspect heatstroke, call 112 or 999 immediately. For future outings, plan shade and breaks, and arrange who is
+        checking on babies or children who cannot describe how hot they feel.
     aliases: heat exhaustion children heatstroke baby overheating heat illness
     summary: Babies and children can overheat quickly. Move a hot, unwell child to a cooler place and get emergency help for changes
       in alertness or failure to improve.
@@ -6437,6 +6602,9 @@ guides:
       if a baby has very few wet nappies or feeds poorly.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/heat-exhaustion-and-heatstroke-in-children/
+    links:
+      Dehydration: /health/conditions/dehydration/
+      Heat exhaustion and heatstroke: /health/conditions/heat-exhaustion-heatstroke/
   heat-exhaustion-heatstroke:
     reader_question:
       heading: When does a heat illness need an ambulance?
@@ -6470,6 +6638,11 @@ guides:
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/heat-exhaustion-heatstroke/
   heel-prick-screening:
+    reader_question:
+      heading: What does a repeat heel-prick request mean?
+      answer: The midwife or public health nurse will explain screening and ask for consent. The first sample is usually
+        taken three to five days after birth. If you are called back, ask whether another sample is needed for technical
+        reasons or a finding needs assessment. Follow the timing given even if your baby seems well.
     kind: test
     aliases: newborn bloodspot screening heel prick newborn test Guthrie test
     summary: Ireland offers newborn bloodspot screening to find certain rare conditions early. A small blood sample from the heel
@@ -6493,7 +6666,10 @@ guides:
     - Keep your contact details up to date and respond quickly to a request for another sample or specialist appointment. If your
       baby becomes unwell, seek clinical advice immediately instead of waiting for a screening result.
     sources:
+      HSE newborn screening information for families: https://assets.hse.ie/media/documents/HSE_newborn_bloodspot_screening_heel_prick_booklet_English.pdf
       Clinical guidance and further reading: https://www2.hse.ie/conditions/heel-prick-screening/conditions/
+    links:
+      Congenital hypothyroidism (CHT): /health/conditions/congenital-hypothyroidism-cht/
   hepatitis:
     reader_question:
       heading: My result says hepatitis. Which question comes first?
@@ -6525,6 +6701,11 @@ guides:
     links:
       Hepatitis C: /health/conditions/hepatitis-c/
   high-temperature:
+    reader_question:
+      heading: What should I tell a clinician about my child's fever?
+      answer: Give the child's exact age, temperature, how you measured it and how they are feeding, breathing and responding.
+        A baby under three months with a temperature of 38°C or higher needs urgent medical advice. For an adult with a fever,
+        the adult guide covers different assessment questions.
     kind: symptom
     aliases: fever children high temperature baby thermometer child temperature
     summary: Fever is a sign of illness. A baby younger than three months with a temperature of 38°C or higher needs urgent medical
@@ -6552,8 +6733,16 @@ guides:
     - Seek urgent advice for a young baby with fever or a child who is becoming more unwell. Call emergency services if the child
       is difficult to wake, struggling to breathe or has a non-fading rash.
     sources:
+      HSE urgent care for children: https://www.hse.ie/babies-children/parenting-advice/caring-for-a-child/baby-child-seriously-unwell/
       Clinical guidance and further reading: https://www2.hse.ie/conditions/high-temperature/
+    links:
+      Fever in adults: /health/conditions/fever-adults/
   homocystinuria:
+    reader_question:
+      heading: What should I ask after a newborn screen suggests homocystinuria?
+      answer: Write down when and where the specialist team wants to see your baby, which tests are needed and how you will
+        receive the results. Follow the team's instructions about feeding and care while you wait. Ask whether a family discussion
+        with the metabolic team or genetic counsellor will be arranged.
     aliases: HCU homocystinuria CBS deficiency heel prick
     summary: Homocystinuria is an inherited condition that can affect the eyes, bones and blood vessels. Early treatment can reduce
       the risk of long-term problems.
@@ -6577,7 +6766,14 @@ guides:
       or a suspected serious clot needs emergency care.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/heel-prick-screening/conditions/
+    links:
+      Heel prick screening: /health/conditions/heel-prick-screening/
   hot-flushes:
+    reader_question:
+      heading: How do I track hot flushes without counting every one?
+      answer: Pick a few typical days and note roughly when flushes happen, whether sweating wakes you and how they affect
+        work or sleep. Mention menstrual changes and medicines you take. At a review, ask which treatment options fit your
+        health history and what would count as a worthwhile improvement.
     kind: symptom
     aliases: hot flushes hot flashes night sweats menopause vasomotor symptoms
     summary: Hot flushes are sudden waves of warmth that can occur around menopause. If symptoms disturb sleep or have no clear explanation,
@@ -6600,6 +6796,8 @@ guides:
     help:
     - Speak to your GP if flushes regularly interrupt sleep or daily activities. Get advice for persistent drenching sweats without
       an obvious cause or sweats with fever or weight loss.
+    links:
+      Menopause: /health/conditions/menopause/
   hpv-vaccine:
     reader_question:
       heading: My child missed the school HPV vaccine. Who should I contact?
@@ -6631,6 +6829,11 @@ guides:
     sources:
       HSE school HPV catch-up eligibility: https://www2.hse.ie/screening-and-vaccinations/hpv-vaccine-schools-catch-up-programme/
   hyperemesis-gravidarum:
+    reader_question:
+      heading: Who should I call when pregnancy sickness stops me drinking?
+      answer: Contact your maternity unit or GP promptly if you cannot keep down fluids or are passing very little urine.
+        Say when you last kept down a drink, how often you vomit and which treatment you have already tried. Ask where to
+        be assessed and whom to contact if the sickness returns after treatment.
     aliases: hyperemesis gravidarum severe pregnancy sickness HG vomiting pregnancy
     summary: Hyperemesis gravidarum is severe sickness in pregnancy. When vomiting prevents you from drinking, eating or taking medicines,
       ask your maternity team for assessment.
@@ -6656,6 +6859,9 @@ guides:
       losing weight. Seek help earlier if you previously had severe pregnancy sickness.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/hyperemesis-gravidarum/
+    links:
+      Morning sickness: /health/conditions/morning-sickness/
+      Dehydration: /health/conditions/dehydration/
   idiopathic-pulmonary-fibrosis:
     reader_question:
       heading: What should I ask the lung clinic about a fibrosis work-up?
@@ -6687,6 +6893,11 @@ guides:
       Spirometry: /health/conditions/spirometry/
       Pulmonary rehabilitation (exercise and education programme): /health/conditions/pulmonary-rehabilitation-exercise-and-education-programme/
   impetigo:
+    reader_question:
+      heading: When can a child with impetigo return to childcare?
+      answer: Contact your pharmacist or GP about a suspected infection. Note when any treatment began and whether the sores
+        have crusted. Ask the treating professional to confirm the return date for your child and tell the childcare provider
+        about the diagnosis. Avoid sharing towels while the infection is active.
     aliases: impetigo school skin sores honey crust contagious infection
     summary: Impetigo is a contagious skin infection that often produces crusted sores around the nose or mouth. Prompt advice can
       reduce discomfort and the chance of spreading it.
@@ -6712,6 +6923,8 @@ guides:
       fever or worsening discomfort.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/impetigo/
+    links:
+      Common illnesses: /health/conditions/common-illnesses/
   insomnia:
     reader_question:
       heading: A one-line sleep diary you can print or copy
@@ -6813,6 +7026,12 @@ guides:
     links:
       Constipation: /health/conditions/constipation/
   ivf:
+    reader_question:
+      heading: How do I check whether IVF is publicly funded for me?
+      answer: Ask your GP or consultant about referral to an HSE regional fertility hub. Eligibility for hub assessment and
+        eligibility for publicly funded specialist treatment are separate decisions. Ask which criteria apply to you. For
+        private treatment, request a written estimate covering medicines, laboratory procedures, storage and possible later
+        transfers.
     kind: procedure
     aliases: IVF in vitro fertilisation ICSI assisted human reproduction embryo transfer fertility treatment
     summary: IVF involves collecting eggs and fertilising them in a laboratory. Before treatment, ask the fertility team about your
@@ -6836,8 +7055,16 @@ guides:
     - Ask whom to contact outside clinic hours, when to test and what happens after a positive or negative result. Contact the clinic
       for unusual or worsening symptoms.
     sources:
+      HSE fertility service referral and access criteria: https://www2.hse.ie/pregnancy-birth/trying-for-a-baby/your-fertility/using-fertility-services/
       Clinical guidance and further reading: https://about.hse.ie/publications/hse-fertility-services-report-2025/
+    links:
+      Fertility problems: /health/conditions/fertility/
   jaundice-newborn-babies:
+    reader_question:
+      heading: Why does my baby's age in hours matter when checking jaundice?
+      answer: When contacting your midwife or maternity unit, give the time of birth and when the yellowing first appeared.
+        The team interprets the bilirubin measurement alongside age and feeding. Jaundice in the first 24 hours needs urgent
+        assessment. Ask who will arrange any repeat measurement after discharge.
     aliases: newborn jaundice baby bilirubin yellow eyes phototherapy
     summary: Jaundice is common in newborns, but the timing and bilirubin level matter. A yellow colour in the first 24 hours of
       life needs urgent assessment.
@@ -6957,6 +7184,11 @@ guides:
     links:
       Heel prick screening: /health/conditions/heel-prick-screening/
   mastoiditis:
+    reader_question:
+      heading: Which changes after an ear infection need prompt medical advice?
+      answer: Contact a clinician urgently about new pain, redness or swelling behind the ear, especially if the ear starts
+        to stick out or the person is feverish or unwell. Mention recent ear treatment and whether symptoms improved then
+        returned. The clinician can advise whether hospital assessment is needed.
     aliases: mastoiditis ear infection swelling behind ear child protruding ear
     summary: Mastoiditis is an uncommon but serious complication of some ear infections. Pain, redness or swelling behind the ear
       needs urgent assessment.
@@ -6982,6 +7214,8 @@ guides:
       A very unwell child needs emergency assessment.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/mastoiditis/
+    links:
+      Ear infections: /health/conditions/ear-infections/
   mcadd-symptoms-causes-and-treatment:
     reader_question:
       heading: Where do we get an illness plan for a child with MCADD?
@@ -7178,6 +7412,11 @@ guides:
     links:
       Bleeding during early pregnancy (spotting), see Spotting during early pregnancy: /health/conditions/spotting/
   mmr-vaccine:
+    reader_question:
+      heading: How can I check whether an MMR dose was missed?
+      answer: Gather the child's GP, school or overseas records and ask the practice or local immunisation office to check
+        the dates. If you are an adult with uncertain records, ask your GP about catch-up options. Mention pregnancy or a
+        weakened immune system before vaccination so a clinician can advise individually.
     kind: vaccination
     aliases: MMR vaccine measles mumps rubella MMRV childhood vaccination catch up
     summary: MMR protects against measles, mumps and rubella. In Ireland the recommended product and schedule can depend on your
@@ -7200,6 +7439,9 @@ guides:
     help:
     - Ask your GP or local immunisation team to review missing or uncertain records. If measles exposure is suspected, contact a
       clinician promptly and phone before attending.
+    links:
+      Measles: /health/conditions/measles/
+      Mumps: /health/conditions/mumps/
   mrsa:
     reader_question:
       heading: What should I ask after an MRSA swab?
@@ -7230,6 +7472,11 @@ guides:
     links:
       Healthcare-associated infections: /health/conditions/healthcare-associated-infections/
   nappy-rash:
+    reader_question:
+      heading: What should I show the pharmacist if nappy rash is not settling?
+      answer: Describe which parts of the nappy area are sore, when it began and what wipes, creams or medicines you have
+        used. Mention broken skin, spreading redness, fever or a baby who seems unwell. Ask whether the skin needs GP assessment
+        and what changes to expect with the recommended care.
     aliases: nappy rash diaper rash infant sore bottom barrier cream
     summary: Nappy rash often improves with frequent changes and a simple skin barrier. Ask for advice if the rash spreads, becomes
       painful or fails to improve.
@@ -7254,6 +7501,11 @@ guides:
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/nappy-rash/
   necrotising-fasciitis:
+    reader_question:
+      heading: What should I do about rapidly worsening pain around a wound?
+      answer: Seek emergency assessment immediately for severe pain or swelling that worsens quickly, especially if the person
+        feels very ill. Call 112 or 999 for emergency help. Tell the team when the change began and about any recent injury
+        or operation. The skin can look less dramatic than the illness feels.
     aliases: necrotising fasciitis necrotizing fasciitis rapidly spreading skin infection
     summary: Necrotising fasciitis is a rare infection that spreads through tissue beneath the skin. Severe pain that is much worse
       than the visible skin change is a warning sign.
@@ -7279,6 +7531,8 @@ guides:
       injury or operation and how quickly symptoms changed.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/necrotising-fasciitis/
+    links:
+      Sepsis: /health/conditions/sepsis/
   newborn-hearing-screening:
     reader_question:
       heading: My baby needs another hearing test. What should I ask?
@@ -7369,6 +7623,11 @@ guides:
     sources:
       HSE organ donation opt-out register: https://www.hse.ie/services/organ-donation-opt-out-register/
   overactive-thyroid-hyperthyroidism:
+    reader_question:
+      heading: What should I ask about overactive thyroid blood results?
+      answer: Ask which thyroid results were abnormal, whether the cause is known and when repeat tests or a specialist visit
+        are due. Mention a racing heartbeat, tremor, weight changes or eye symptoms. If prescribed treatment, get the exact
+        monitoring instructions and a contact for new symptoms between reviews.
     aliases: hyperthyroidism overactive thyroid Graves disease thyroid high hormones
     summary: An overactive thyroid can cause a fast heartbeat, tremor and weight loss. Blood tests and further assessment can identify
       the cause and guide treatment.
@@ -7394,6 +7653,8 @@ guides:
       fever with confusion, collapse or chest pain.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/overactive-thyroid-hyperthyroidism/
+    links:
+      Underactive thyroid (hypothyroidism): /health/conditions/underactive-thyroid-hypothyroidism/
   panic-attacks:
     reader_question:
       heading: What if this is my first episode of racing heart and intense fear?
@@ -7461,6 +7722,11 @@ guides:
     links:
       Panic attacks: /health/conditions/panic-attacks/
   peak-flow-test:
+    reader_question:
+      heading: What should I take to a review of peak flow readings?
+      answer: Bring the meter you use and your record with the time of each reading, symptoms and inhaler use. Ask the clinician
+        to watch your technique and explain how your personal best fits your asthma action plan. If you are struggling to
+        breathe, follow emergency advice rather than spending time repeating measurements.
     kind: test
     aliases: peak flow peak expiratory flow PEF asthma monitoring peak flow meter
     summary: A peak flow test measures how fast you can blow air out. Repeated readings can help track asthma when used with a clear
@@ -7487,6 +7753,9 @@ guides:
       difficulty, whatever the meter shows.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/peak-flow-test/
+    links:
+      Asthma: /health/conditions/asthma/
+      Spirometry: /health/conditions/spirometry/
   phenylketonuria-pku-symptoms-causes-and-treatment:
     reader_question:
       heading: Who explains the next steps after a possible PKU result?
@@ -7613,6 +7882,11 @@ guides:
     links:
       Chest infection: /health/conditions/chest-infection/
   postmenopausal-bleeding:
+    reader_question:
+      heading: What should I do if bleeding happens once after menopause?
+      answer: Arrange a GP assessment, even for a small amount of spotting. Tell the GP when your periods stopped, whether
+        you use HRT and when the bleeding occurred. Ask what the referral is checking, how you will receive an appointment
+        and what to do if bleeding happens again while waiting.
     kind: symptom
     aliases: postmenopausal bleeding spotting after menopause vaginal bleeding after periods stop
     summary: Bleeding after menopause needs a GP assessment, even if it happens once or is only light spotting. There are several
@@ -7639,6 +7913,8 @@ guides:
       unwell.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/postmenopausal-bleeding/
+    links:
+      Womb (uterus) cancer: /health/conditions/womb-cancer/
   postpartum-haemorrhage1:
     reader_question:
       heading: Who can explain what happened after heavy bleeding at birth?
@@ -7670,6 +7946,11 @@ guides:
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/pregnancy-birth/birth/health-after-birth/medical-help-after-birth/
   pre-eclampsia:
+    reader_question:
+      heading: When should I contact the maternity team before my next blood pressure check?
+      answer: Contact your maternity unit immediately about a severe headache, visual disturbance, severe upper abdominal
+        pain or feeling suddenly very unwell in pregnancy or after birth. If you monitor at home, follow the team's individual
+        instructions for readings. At follow-up, ask who reviews the blood pressure, urine or blood tests and baby's growth.
     aliases: pre eclampsia pregnancy hypertension protein urine postpartum preeclampsia
     summary: Pre-eclampsia is a pregnancy-related condition that can affect several organs. It can also develop after birth. A severe
       headache, vision changes or pain under the ribs need urgent assessment.
@@ -7692,6 +7973,9 @@ guides:
     help:
     - Contact your maternity unit immediately if you develop severe headache, vision changes, upper abdominal pain or sudden swelling
       during pregnancy or after birth. Do not wait until your next routine appointment.
+    links:
+      High blood pressure in pregnancy: /health/conditions/pregnancy/
+      Warning signs in pregnancy: /health/conditions/warning-signs-during-pregnancy/
   pregnancy:
     aliases: high blood pressure in pregnancy gestational hypertension chronic hypertension antenatal blood pressure
     summary: Raised blood pressure in pregnancy needs monitoring even when you feel well. A maternity team can help distinguish long-standing
@@ -8017,6 +8301,11 @@ guides:
     links:
       Plagiocephaly (flat head syndrome) in babies: /health/conditions/plagiocephaly/
   underactive-thyroid-hypothyroidism:
+    reader_question:
+      heading: What should I bring when reviewing thyroid medicine?
+      answer: Bring the exact product, current dose, recent results and a list of supplements or other medicines. Explain
+        how you take it on a typical day and whether the routine changed before testing. Ask what the results mean for you
+        and when to repeat them before changing treatment.
     aliases: hypothyroidism underactive thyroid low thyroid TSH levothyroxine
     summary: An underactive thyroid can cause tiredness, constipation and sensitivity to cold. Blood tests can determine whether
       thyroid hormone replacement is needed.
@@ -8042,6 +8331,8 @@ guides:
       if you become pregnant while on replacement treatment.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/underactive-thyroid-hypothyroidism/
+    links:
+      Overactive thyroid (hyperthyroidism): /health/conditions/overactive-thyroid-hyperthyroidism/
   urinary-tract-infections-uti:
     reader_question:
       heading: What should I bring if urinary infections keep returning?
@@ -8174,6 +8465,12 @@ guides:
     links:
       Healthcare-associated infections: /health/conditions/healthcare-associated-infections/
   warning-signs-during-pregnancy:
+    reader_question:
+      heading: Which number should I keep for a pregnancy concern?
+      answer: Save your maternity unit or maternity emergency service number and keep it with your pregnancy notes. Call
+        promptly about bleeding, fluid loss, severe abdominal pain, severe headache or a change in your baby's usual movements.
+        Say how many weeks pregnant you are. For collapse, severe breathing difficulty or another life-threatening emergency,
+        call 112 or 999.
     kind: topic
     aliases: pregnancy warning signs maternity triage bleeding reduced movements severe headache
     summary: Contact your maternity service immediately if your baby's usual movements change, you have bleeding or severe pain,
@@ -8201,6 +8498,9 @@ guides:
       immediately, even at night. A home Doppler does not replace having the baby assessed.
     sources:
       Clinical guidance and further reading: https://www.hse.ie/conditions/warning-signs-during-pregnancy/
+    links:
+      Pre-eclampsia: /health/conditions/pre-eclampsia/
+      Shortness of breath during pregnancy: /health/conditions/shortness-of-breath-or-chest-pain-in-pregnancy/
   who-a-hip-replacement-is-for:
     reader_question:
       heading: How would a hip replacement affect my first days at home?
@@ -8231,8 +8531,6 @@ guides:
       worsens or you suspect a wound problem.
     sources:
       Clinical guidance and further reading: https://www.noca.ie/audits/irish-national-orthopaedic-register/
-    links:
-      Spinal surgery for children: /health/conditions/having-surgery/
   abscess:
     reader_question:
       heading: What happens when a clinician examines a suspected abscess?
@@ -8517,6 +8815,11 @@ guides:
     links:
       Cancer: /health/conditions/cancer/
   concussion-grassroots-sport:
+    reader_question:
+      heading: Can a player go back on if they feel better after a head impact?
+      answer: Remove the player immediately if concussion is suspected. They should not return that day. Arrange medical
+        assessment and tell the clinician about the impact and any earlier concussions. Before resuming contact, get a graduated
+        return plan for school or work, training and competition that follows the relevant sporting guidance.
     aliases: sport concussion grassroots GAA rugby football return to play head injury
     summary: Remove a player from activity immediately if concussion is suspected. They should not return on the same day, even if
       they say they feel better.
@@ -8538,7 +8841,16 @@ guides:
     help:
     - Seek medical assessment for suspected concussion. Get emergency help for a seizure, reduced responsiveness, repeated vomiting
       with deterioration or signs of a neck or serious head injury.
+    sources:
+      Irish Department of Health grassroots concussion guidance: https://www.gov.ie/en/department-of-health/publications/guidance-for-managing-concussion-in-grassroots-sports/
+    links:
+      Head injury and concussion: /health/conditions/head-injury-concussion/
   conjunctivitis:
+    reader_question:
+      heading: Is a red or sticky eye something a pharmacist can help with?
+      answer: Describe whether one or both eyes are affected and whether itching, discharge, pain or a change in vision is
+        the main problem. Mention contact lenses and any injury. Pain, light sensitivity or reduced vision needs prompt assessment.
+        For a newborn, contact a clinician about redness or discharge.
     aliases: conjunctivitis pink eye sticky discharge infected eye viral bacterial allergic
     summary: Conjunctivitis can make an eye gritty, red, watery or sticky. Severe pain, light sensitivity or reduced vision warrant
       assessment for another condition.
@@ -8564,6 +8876,9 @@ guides:
       newborn.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/conjunctivitis/
+    links:
+      Red eye: /health/conditions/red-eye/
+      Sticky eyes in babies and toddlers: /health/conditions/sticky-eyes-babies-toddlers/
   constipation:
     reader_question:
       heading: What should an adult bowel diary record?
@@ -8663,6 +8978,11 @@ guides:
     links:
       Constipation: /health/conditions/constipation/
   contact-dermatitis:
+    reader_question:
+      heading: How can I track what touches a patch of irritated skin?
+      answer: Start with the affected area. For sore hands, for instance, record the gloves, cleansers, tools and wet tasks
+        used during a shift, then compare with a day off. Bring product names or packaging to the appointment. Ask whether
+        changing an exposure or arranging patch testing would help.
     aliases: contact dermatitis irritant allergic occupational hand eczema patch test
     summary: Contact dermatitis is a skin reaction to something touching it. The pattern can help identify whether repeated irritation
       or a contact allergy is involved.
@@ -8687,6 +9007,9 @@ guides:
       fever.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/contact-dermatitis/
+    links:
+      Eczema: /health/conditions/eczema/
+      Emollients: /health/conditions/emollients/
   dental-abscess:
     reader_question:
       heading: How do I get urgent dental help outside opening hours?
@@ -8720,6 +9043,11 @@ guides:
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/dental-abscess/
   dry-eyes:
+    reader_question:
+      heading: What should I bring to a dry-eye assessment?
+      answer: Bring the names of drops you have tried and any contact lens or cleaning products you use. Note whether symptoms
+        worsen during screen work, in wind or at the end of the day. Tell the eye professional about pain or altered vision,
+        particularly in a red eye when wearing contact lenses.
     kind: symptom
     aliases: dry eyes dry eye disease tear film burning gritty eyes screen contact lenses
     summary: Dry eyes can feel gritty, sore or watery. Redness with pain, light sensitivity or a change in vision needs medical assessment.
@@ -8745,6 +9073,8 @@ guides:
       in vision or redness with contact lenses.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/dry-eyes/
+    links:
+      Red eye: /health/conditions/red-eye/
   fungal-nail-infection:
     reader_question:
       heading: What happens before treatment for a suspected fungal nail?
@@ -8868,6 +9198,11 @@ guides:
     links:
       Allergic rhinitis: /health/conditions/allergic-rhinitis/
   head-injury-concussion:
+    reader_question:
+      heading: What should a witness tell a clinician after a head injury?
+      answer: Describe the impact, any loss of consciousness, memory gap, vomiting or change in behaviour, and when it happened.
+        Mention blood-thinning medicine. If the person becomes difficult to wake, has a seizure or develops new weakness,
+        call 112 or 999. For a sports injury, also follow the return-to-play guidance.
     aliases: head injury concussion bump head brain injury vomiting red flags
     summary: A blow or jolt to the head can cause concussion or a more serious injury. Worsening symptoms after the injury need urgent
       assessment.
@@ -8890,6 +9225,8 @@ guides:
     help:
     - Seek urgent help for worsening headache, repeated vomiting, new confusion or unusually difficult waking. Tell clinicians if
       the injured person takes a medicine that increases bleeding risk.
+    links:
+      Concussion in grassroots sport: /health/conditions/concussion-grassroots-sport/
   hives:
     reader_question:
       heading: What should I record about hives that disappear before my appointment?
@@ -8959,6 +9296,11 @@ guides:
     links:
       COPD: /health/conditions/copd/
   hormone-therapy-for-cancer:
+    reader_question:
+      heading: What should I clarify before starting cancer hormone therapy?
+      answer: Ask what the medicine is intended to achieve for your cancer, how long it is planned for and who issues repeats.
+        Discuss side effects that could affect sleep, work, sex or bone health as relevant to you. Get a contact for new
+        symptoms between oncology reviews.
     kind: treatment
     aliases: hormone therapy cancer endocrine therapy breast prostate tamoxifen hormonal treatment
     summary: Hormone therapy can slow cancers that depend on hormones to grow. The medicine, expected benefit and length of treatment
@@ -8985,6 +9327,8 @@ guides:
       for symptoms that require urgent medical attention.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/hormone-therapy-for-cancer/
+    links:
+      Cancer: /health/conditions/cancer/
   immunotherapy:
     reader_question:
       heading: Which symptoms should I report between immunotherapy visits?
@@ -9019,6 +9363,11 @@ guides:
     links:
       Cancer: /health/conditions/cancer/
   indigestion:
+    reader_question:
+      heading: What meal-related details help at an indigestion review?
+      answer: Describe whether the main feeling is pain, burning, fullness or food coming back up. Note when it happens in
+        relation to a meal and any products used for relief. Mention difficulty swallowing, unexplained weight loss or bleeding
+        promptly. The reflux guide covers recurring heartburn in more detail.
     kind: symptom
     aliases: indigestion dyspepsia upper abdominal fullness belching after eating
     summary: Indigestion describes discomfort around the upper abdomen or chest after eating. Persistent symptoms or difficulty swallowing
@@ -9045,7 +9394,14 @@ guides:
       emergency help for signs of a heart attack or major bleeding.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/indigestion/
+    links:
+      Heartburn and acid reflux: /health/conditions/heartburn-and-acid-reflux/
   intensive-care:
+    reader_question:
+      heading: Which questions help families during an intensive care admission?
+      answer: Ask who will give the daily update, what has changed since yesterday and what the team is watching for next.
+        Agree one family contact if the patient wants this. When a ward transfer is discussed, ask what support continues,
+        who receives the handover and how relatives can raise new concerns.
     kind: service
     aliases: intensive care ICU critical care HDU ventilator intensive care unit
     summary: Intensive care provides close monitoring and treatment for people who are critically ill or need specialised support
@@ -9069,6 +9425,11 @@ guides:
     - Ask the nursing or medical team for advice on visiting, family meetings or the plan for transfer out of the unit. Report ongoing
       symptoms to the GP or follow-up team.
   mastectomy:
+    reader_question:
+      heading: What should be clear before I go home after a mastectomy?
+      answer: Ask for written instructions on dressings, drains if present, pain relief and the arm movements your team recommends.
+        Confirm who reviews the wound, when results will be discussed and whom to call outside clinic hours. Tell the team
+        if you need practical help with transport, washing or dressing.
     kind: procedure
     aliases: mastectomy breast removal breast cancer surgery reconstruction lymph nodes
     summary: Mastectomy removes breast tissue and can be part of breast cancer treatment or risk reduction. Your team can discuss
@@ -9095,6 +9456,8 @@ guides:
       a prosthesis or reconstruction follow-up.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/mastectomy/
+    links:
+      Breast cancer in women: /health/conditions/breast-cancer-women/
   moles:
     reader_question:
       heading: How can I show my GP which mole has changed?
@@ -9161,6 +9524,11 @@ guides:
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/mouth-ulcers/
   nasal-polyps:
+    reader_question:
+      heading: What information helps at an ENT review for nasal polyps?
+      answer: Tell the clinician whether the blockage is on one side or both, how your sense of smell has changed and how
+        long you have used any nasal spray. Ask for a demonstration of technique if needed. Before leaving, agree how response
+        will be assessed and when other options may be discussed.
     aliases: nasal polyps nose blockage loss of smell chronic sinus disease
     summary: Nasal polyps are soft growths in the nose or sinuses. A persistent blocked nose or loss of smell is a reason to discuss
       an examination with a clinician.
@@ -9186,6 +9554,8 @@ guides:
       around an eye or trouble with vision.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/nasal-polyps/
+    links:
+      Lost or changed sense of smell: /health/conditions/lost-or-changed-sense-of-smell/
   palliative-care:
     reader_question:
       heading: Who coordinates palliative support at home?
@@ -9248,6 +9618,11 @@ guides:
     links:
       Heel pain: /health/conditions/heel-pain/
   red-eye:
+    reader_question:
+      heading: When does a red eye need urgent attention?
+      answer: Seek urgent assessment for a painful red eye with light sensitivity, reduced vision or an injury. Mention contact
+        lenses when booking. If the main problem is itch or sticky discharge and vision is normal, describe it to your pharmacist
+        or GP. Chemicals splashed in the eye require immediate first aid and emergency advice.
     kind: symptom
     aliases: red eye painful red eye blurred vision contact lens eye redness
     summary: A red eye can come from irritation or infection. Pain, vision changes, light sensitivity or a red eye in a contact lens
@@ -9274,7 +9649,14 @@ guides:
       or penetrating injury get emergency help.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/red-eye/
+    links:
+      Conjunctivitis: /health/conditions/conjunctivitis/
   ringworm:
+    reader_question:
+      heading: What should I ask about a ring-shaped or scaly patch?
+      answer: Show the pharmacist or GP where it started, how it spread and whether anyone else at home or a pet has skin
+        changes. Mention scalp involvement, broken hairs or a rash that persists despite treatment. Ask how to prevent sharing
+        towels or combs and whom else may need assessment.
     aliases: ringworm tinea fungal skin ring rash scalp ringworm
     summary: Ringworm is a fungal skin infection that can appear as a scaly, expanding patch. Infection on the scalp usually needs
       different treatment from a patch on the body.
@@ -9300,6 +9682,8 @@ guides:
       advised treatment.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/ringworm/
+    links:
+      Athlete's foot: /health/conditions/athletes-foot/
   scabies:
     reader_question:
       heading: Who needs advice when one person in the household has scabies?
@@ -9525,6 +9909,11 @@ guides:
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/stye/
   targeted-therapy:
+    reader_question:
+      heading: What should I ask when a biomarker test is discussed?
+      answer: Ask what the team is testing for, whether the result could change treatment and how long results usually take
+        at your centre. If a targeted medicine is recommended, ask what monitoring is needed, how to check interactions with
+        other products and whom to contact about side effects between visits.
     kind: treatment
     aliases: targeted therapy cancer precision medicine HER2 EGFR oncology
     summary: Targeted cancer therapy acts on a specific feature involved in cancer growth. Tumour testing can help determine whether
@@ -9550,6 +9939,9 @@ guides:
     - Use the treatment team's contact plan for new or worsening symptoms. Check before stopping, doubling or combining doses.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/targeted-therapy/
+    links:
+      Immunotherapy: /health/conditions/immunotherapy/
+      Cancer: /health/conditions/cancer/
   tendonitis:
     reader_question:
       heading: Which movements matter at a tendon assessment?
@@ -9584,6 +9976,11 @@ guides:
     links:
       Tennis elbow: /health/conditions/tennis-elbow/
   tennis-elbow:
+    reader_question:
+      heading: How do I explain tennis elbow caused by work or sport?
+      answer: Describe the grip, tool or stroke that triggers pain and how often it is repeated. Bring an example of what
+        changed recently, such as a heavier tool or an extra training session. Ask the physiotherapist which adjustments
+        let you continue essential tasks and when to increase the load again.
     aliases: tennis elbow lateral epicondylitis outer elbow pain grip wrist tendon
     summary: Tennis elbow causes pain on the outside of the elbow, often when gripping or lifting. Work, household tasks and sport
       can all aggravate it.
@@ -9609,7 +10006,14 @@ guides:
       or immobile after injury.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/tennis-elbow/
+    links:
+      Elbow and arm pain: /health/conditions/elbow-and-arm-pain/
   tinnitus:
+    reader_question:
+      heading: What details help at a tinnitus assessment?
+      answer: Describe the sound, which ear it affects, whether it follows your heartbeat and whether hearing changed suddenly.
+        Mention recent noise exposure and the effect on sleep or concentration. Tinnitus with sudden hearing loss needs urgent
+        assessment. Ask who will arrange a hearing test if one is recommended.
     aliases: tinnitus ringing buzzing ears pulsatile tinnitus noise hearing loss
     summary: Tinnitus is hearing a sound without a matching outside source. New tinnitus with sudden hearing loss, or a sound that
       beats with your pulse, needs medical assessment.
@@ -9635,6 +10039,8 @@ guides:
       injury or tinnitus with new severe vertigo or weakness.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/tinnitus/
+    links:
+      Noise sensitivity (hyperacusis): /health/conditions/noise-sensitivity-hyperacusis/
   vertigo:
     reader_question:
       heading: What should I note about a spinning episode?
@@ -9996,6 +10402,11 @@ guides:
       Menopause: /health/conditions/menopause/
       The mini pill: /health/conditions/the-mini-pill/
   eating-disorders:
+    reader_question:
+      heading: Where can I start if I am unsure which eating disorder fits?
+      answer: You can ask a GP for help without knowing a diagnosis or your exact weight. Describe changes in eating, feelings
+        around meals, physical symptoms and how daily life has changed. The guides on restrictive eating, binge eating and
+        bulimia cover different experiences. A family member can also ask for advice about supporting someone.
     aliases: eating disorders anorexia bulimia binge eating disordered eating support
     summary: Eating disorders can affect people at any weight or age. Changes in eating, distress about food or compulsive behaviour
       around exercise are reasons to seek help early.
@@ -10019,7 +10430,16 @@ guides:
       to keep fluids down or serious concerns about safety.
     sources:
       Clinical guidance and further reading: https://about.hse.ie/publications/hcp-eating-disorders-model-of-care/
+    links:
+      Anorexia nervosa: /health/conditions/anorexia-nervosa/
+      Bulimia: /health/conditions/bulimia/
+      Binge eating disorder (BED): /health/conditions/binge-eating-disorder/
   emergency-contraception:
+    reader_question:
+      heading: Where can I ask about emergency contraception today?
+      answer: Contact a pharmacy, GP or family planning clinic as soon as possible. Give the time of sex, your usual contraception
+        and any medicines you take. Ask about a suitable emergency pill or assessment for a copper coil, how to access it
+        in time, costs or scheme coverage and when a pregnancy test is due.
     kind: contraception
     aliases: emergency contraception morning after pill emergency coil unprotected sex
     summary: Emergency contraception can reduce the chance of pregnancy after sex without contraception or after a method fails.
@@ -10045,7 +10465,10 @@ guides:
     - Seek advice promptly from a pharmacy, GP or family planning clinic. Ask about STI care if needed, and seek assessment for severe
       pain or suspected pregnancy.
     sources:
+      HSE Free Contraception Service: https://www2.hse.ie/services/sexual-health/free-contraception/
       Clinical guidance and further reading: https://www2.hse.ie/conditions/emergency-contraception/
+    links:
+      The copper coil: /health/conditions/the-copper-coil/
   external-male-condom:
     reader_question:
       heading: What should we do if a condom breaks or slips off?
@@ -10145,6 +10568,11 @@ guides:
       Iron deficiency anaemia: /health/conditions/iron-deficiency-anaemia/
       Period problems: /health/conditions/period-problems/
   intrauterine-system-ius:
+    reader_question:
+      heading: What should I ask when booking a hormonal coil fitting?
+      answer: Tell the provider whether you want contraception, help with bleeding or replacement of an existing coil. Ask
+        which device is proposed, how long it is suitable for your purpose and what pain relief is available. Before leaving,
+        get aftercare advice and a contact for removal, unexpected pain or bleeding.
     kind: procedure
     aliases: IUS hormonal coil intrauterine system LNG contraception Mirena
     summary: The hormonal coil is fitted inside the womb and releases a small amount of progestogen. Some types are also used to
@@ -10167,6 +10595,8 @@ guides:
     help:
     - Contact the fitting clinic about a change in threads, ongoing pain or suspected pregnancy. Confirm the replacement date for
       the specific device and reason it was fitted.
+    links:
+      The copper coil: /health/conditions/the-copper-coil/
   mastitis:
     reader_question:
       heading: Who can help with feeding when a breast is painful?
@@ -10201,6 +10631,11 @@ guides:
     links:
       Blocked or narrowed duct while breastfeeding: /health/conditions/blocked-plugged-duct-breastfeeding/
   molar-pregnancy:
+    reader_question:
+      heading: Who follows my tests after a molar pregnancy?
+      answer: Ask the maternity or specialist team who organises hormone monitoring, how samples are taken and when you will
+        be told each result. Confirm whom to contact if an appointment or sample is missed. Ask when it is safe to try for
+        another pregnancy under your individual follow-up plan and what emotional support is available.
     aliases: molar pregnancy hydatidiform mole gestational trophoblastic disease GTD hCG
     summary: A molar pregnancy is an uncommon problem with the tissue that would usually form the placenta. Specialist follow-up
       is important even after the pregnancy tissue has been removed.
@@ -10222,6 +10657,8 @@ guides:
     help:
     - Contact your maternity team about bleeding or severe symptoms in pregnancy. After diagnosis, ask who will arrange blood tests
       and whom to call if you miss a result.
+    links:
+      Miscarriage: /health/conditions/miscarriage/
   obsessive-compulsive-disorder:
     reader_question:
       heading: How can I explain OCD symptoms that other people cannot see?
@@ -10288,6 +10725,11 @@ guides:
     links:
       Endometriosis: /health/conditions/endometriosis/
   polyendocrine-metabolic-ovarian-syndrome-pmos:
+    reader_question:
+      heading: My older notes say PCOS. Is PMOS the same condition?
+      answer: The HSE now uses polyendocrine metabolic ovarian syndrome (PMOS) for the condition previously called polycystic
+        ovary syndrome (PCOS). Bring older letters under either name to your appointment. Ask which aspect needs follow-up
+        for you, such as irregular periods, skin symptoms, fertility or metabolic health.
     aliases: PMOS PCOS polycystic ovary syndrome polyendocrine metabolic ovarian syndrome irregular periods
     summary: Polyendocrine metabolic ovarian syndrome, previously called PCOS, can affect ovulation, periods, skin and metabolic
       health. The effects vary from person to person.
@@ -10312,8 +10754,17 @@ guides:
     - Discuss persistent changes in cycles, troublesome hair growth or trouble conceiving with a GP. Ask how the diagnosis was made
       and what follow-up suits your age and circumstances.
     sources:
+      HSE PMOS treatment guidance: https://www.hse.ie/conditions/polyendocrine-metabolic-ovarian-syndrome-pmos/treatment/
       Clinical guidance and further reading: https://www2.hse.ie/conditions/polyendocrine-metabolic-ovarian-syndrome-pmos/
+    links:
+      Irregular periods: /health/conditions/irregular-periods/
+      Fertility problems: /health/conditions/fertility/
   postnatal-depression:
+    reader_question:
+      heading: Who can I tell if I feel persistently low after having a baby?
+      answer: Contact your GP, public health nurse or maternity team and describe how mood, sleep or worry is affecting you.
+        A partner can help make the appointment or raise concerns with a professional. Ask about perinatal mental health
+        support. If you or the baby may be in immediate danger, call 112 or 999.
     aliases: postnatal depression PND postpartum depression mental health after birth
     summary: Postnatal depression can develop in the months after birth. Persistent low mood, anxiety or loss of interest deserves
       support from your GP, midwife or public health nurse.
@@ -10340,7 +10791,14 @@ guides:
       or the baby, or for severe confusion or unusual beliefs.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/postnatal-depression/
+    links:
+      Clinical depression: /health/conditions/clinical-depression/
   psychosis:
+    reader_question:
+      heading: How can I get help if I or someone close to me may be experiencing psychosis?
+      answer: Contact a GP, out-of-hours GP or existing mental health team promptly. Describe what has changed in perception,
+        sleep, behaviour or daily function and when it began. If there is immediate danger or someone cannot be kept safe,
+        use emergency services. A family member can share concrete observations while respecting the person's privacy.
     aliases: psychosis hallucinations delusions hearing voices first episode psychosis mental health
     summary: Psychosis can change how someone experiences or interprets what is happening around them. New symptoms deserve prompt
       medical assessment and can have several different causes.
@@ -10365,7 +10823,10 @@ guides:
     - Contact a GP, mental health service or emergency department promptly about new symptoms. If there is immediate danger or the
       person cannot be kept safe, call emergency services.
     sources:
+      HSE urgent mental health support: https://www2.hse.ie/mental-health/services-support/get-urgent-help/
       Clinical guidance and further reading: https://www2.hse.ie/conditions/psychosis/
+    links:
+      Schizophrenia: /health/conditions/schizophrenia/
   ptsd:
     reader_question:
       heading: How much do I have to explain at a first appointment about trauma?
@@ -10400,6 +10861,11 @@ guides:
     links:
       Anxiety: /health/conditions/anxiety-tips-and-self-help/
   schizophrenia:
+    reader_question:
+      heading: How can a family prepare for a community mental health appointment?
+      answer: With the person's agreement, record their priorities, any medication side effects, sleep changes and the support
+        they want at home. Ask who coordinates the care plan and how to get advice if symptoms return between appointments.
+        Agree what the team can share with a relative and how relatives can pass on concerns.
     aliases: schizophrenia psychosis hallucinations delusions negative symptoms mental health
     summary: Schizophrenia can affect thinking, perception, motivation and daily life. Diagnosis involves looking at the pattern
       over time and considering other causes.
@@ -10425,7 +10891,14 @@ guides:
       person cannot be kept safe.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/schizophrenia/
+    links:
+      Psychosis: /health/conditions/psychosis/
   self-harm:
+    reader_question:
+      heading: How can I ask for help if I have hurt myself or feel at risk?
+      answer: If you need urgent medical care or cannot keep yourself safe, call 112 or 999 or go to an emergency department.
+        If possible, ask someone you trust to stay with you. For ongoing help, tell your GP or mental health team what has
+        happened, even if it is hard to explain. Ask who to contact if the urge returns.
     kind: topic
     aliases: self harm emotional distress crisis injury support safety plan Ireland
     summary: If you have hurt yourself or feel at risk of doing so, you can get help with both the physical harm and what led to
@@ -10449,6 +10922,10 @@ guides:
     help:
     - Go to an emergency department or call emergency services for serious injury or immediate danger. Contact your GP, out-of-hours
       GP or mental health team for urgent support when you are worried about staying safe.
+    sources:
+      HSE getting help for self-harm: https://www2.hse.ie/conditions/self-harm/getting-help/
+    links:
+      Clinical depression: /health/conditions/clinical-depression/
   the-copper-coil:
     reader_question:
       heading: What should I check when booking a copper coil appointment?
@@ -10545,6 +11022,11 @@ guides:
     links:
       Combined oral contraception (the pill): /health/conditions/combined-oral-contraception-the-pill/
   the-patch:
+    reader_question:
+      heading: What should I ask when starting or renewing the contraceptive patch?
+      answer: Ask your provider to confirm suitability, how to use your specific patch and which day to change it. Keep the
+        packet instructions for a detached patch or missed change. If a patch comes off, tell a pharmacist the product, timing
+        and where you are in the cycle before deciding what protection you need.
     kind: contraception
     aliases: contraceptive patch combined hormonal patch weekly oestrogen progestogen
     summary: The contraceptive patch releases hormones through the skin. It needs replacing on the recommended schedule, and advice
@@ -10570,7 +11052,14 @@ guides:
       clinical review if new risk factors or side effects arise.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/the-patch/
+    links:
+      Emergency contraception: /health/conditions/emergency-contraception/
   vaginal-ring:
+    reader_question:
+      heading: What if my contraceptive ring comes out unexpectedly?
+      answer: Keep the packaging and note when it came out, how long it was out and when you last had sex. Contact a pharmacist
+        or prescriber for instructions for your exact ring, including whether you need extra protection or emergency contraception.
+        At renewal, ask how to obtain the next supply on time.
     kind: contraception
     aliases: vaginal ring combined contraceptive ring NuvaRing hormonal vaginal contraception
     summary: The vaginal ring is a flexible contraceptive placed in the vagina. The product has a schedule for insertion, removal
@@ -10596,6 +11085,8 @@ guides:
       scheme eligibility if cost is a concern.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/vaginal-ring/
+    links:
+      Emergency contraception: /health/conditions/emergency-contraception/
   vaginal-thrush:
     reader_question:
       heading: What if symptoms return after thrush treatment?
@@ -10730,6 +11221,11 @@ guides:
       Pneumonia: /health/conditions/pneumonia/
       Bronchitis: /health/conditions/bronchitis/
   common-cold:
+    reader_question:
+      heading: What should I tell the GP if a cold seems to linger?
+      answer: Give the date symptoms began, which have improved and which are getting worse. Mention a fever that returned
+        after you felt better, new breathlessness or pain when breathing. A pharmacist can check the ingredients in cold
+        remedies so you avoid accidentally taking the same medicine twice.
     aliases: Viral cold, runny nose, head cold
     summary: A common cold is a short-lived viral infection of the nose and throat. Most people improve with time and simple symptom
       relief.
@@ -10755,7 +11251,15 @@ guides:
       becomes severely difficult or someone is hard to wake.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/common-cold/
+    links:
+      Flu: /health/conditions/flu/
+      Cough: /health/conditions/cough/
   cough:
+    reader_question:
+      heading: What should a cough diary record?
+      answer: Note when it started, whether it is dry or produces phlegm, what wakes you at night and which activities make
+        you breathless. Include smoking, recent infections and medicine changes. Tell a clinician promptly about coughing
+        up blood or worsening breathing rather than waiting to collect more notes.
     kind: symptom
     aliases: Persistent cough, dry cough, chesty cough
     summary: Cough clears material from the airways. How long it lasts and what else is happening, such as fever or breathlessness,
@@ -10782,6 +11286,9 @@ guides:
       blood, and call 112 or 999 with severe breathing difficulty.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/cough/
+    links:
+      Bronchitis: /health/conditions/bronchitis/
+      Pneumonia: /health/conditions/pneumonia/
   dementia-lewy-bodies:
     reader_question:
       heading: Which changes should we describe if alertness varies day to day?
@@ -10817,6 +11324,12 @@ guides:
       Memory loss (amnesia): /health/conditions/memory-loss-amnesia/
       Vascular dementia: /health/conditions/vascular-dementia/
   diabetes-and-pregnancy:
+    reader_question:
+      heading: Who looks after my diabetes as well as my pregnancy?
+      answer: If you have diabetes before pregnancy, contact your diabetes team promptly when planning pregnancy or after
+        a positive test. Take your medication list, glucose records and usual care plan. Ask which team reviews readings,
+        prescriptions and maternity appointments, and who to contact out of hours. Diabetes first detected during pregnancy
+        has a separate guide.
     aliases: Gestational diabetes, diabetes in pregnancy, GDM
     summary: Diabetes in pregnancy includes diabetes diagnosed before conception and high blood glucose that first develops during
       pregnancy. The maternity and diabetes teams can help you manage either safely.
@@ -10838,6 +11351,10 @@ guides:
     help:
     - Contact your diabetes or maternity team promptly if glucose is outside the limits in your plan. Seek urgent care for vomiting
       with high glucose or ketones, or reduced fetal movement.
+    links:
+      Gestational diabetes: /health/conditions/gestational-diabetes/
+      Type 1 diabetes: /health/conditions/type-1-diabetes/
+      Type 2 diabetes: /health/conditions/type-2-diabetes/
   esbls:
     reader_question:
       heading: My lab result says ESBL. Do I need to tell another hospital?
@@ -11060,6 +11577,11 @@ guides:
     links:
       Slapped cheek syndrome: /health/conditions/slapped-cheek-syndrome/
   pelvic-girdle-pain-pregnancy:
+    reader_question:
+      heading: Which everyday movements help explain pregnancy pelvic girdle pain?
+      answer: Describe which tasks hurt most, such as turning in bed, climbing stairs or getting into a car. Tell your midwife
+        if walking is becoming difficult and ask about referral to maternity physiotherapy. Ask the physiotherapist to demonstrate
+        changes you can realistically use at work, at home or when caring for another child.
     kind: symptom
     aliases: PGP, symphysis pubis dysfunction, SPD
     summary: Pregnancy-related pelvic girdle pain affects the joints and muscles around the pelvis. Daily movements like walking,
@@ -11082,6 +11604,8 @@ guides:
     help:
     - Contact the maternity team if pelvic pain is severe or comes with bleeding, regular tightenings or reduced fetal movements.
       Get urgent help for sudden breathlessness or one-sided leg swelling.
+    links:
+      Back pain: /health/conditions/back-pain/
   pleurisy:
     reader_question:
       heading: How should I describe chest pain that changes with breathing?
@@ -11118,6 +11642,11 @@ guides:
       Shortness of breath: /health/conditions/shortness-breath/
       Chest pain: /health/conditions/chest-pain/
   pneumococcal-vaccine:
+    reader_question:
+      heading: How do I check which pneumococcal vaccine I need?
+      answer: Give your GP or vaccination provider your age, relevant medical conditions and dates of earlier doses if known.
+        Different pneumococcal vaccines and schedules apply to different groups. Ask which vaccine is recommended for you,
+        who provides it and whether another dose or appointment is needed later.
     kind: vaccination
     aliases: Pneumococcal immunisation, pneumococcal jab, PPV23, PCV
     summary: Pneumococcal vaccines reduce the risk of serious disease caused by some types of pneumococcal bacteria. The vaccine
@@ -11140,7 +11669,14 @@ guides:
     help:
     - Discuss a previous severe allergic reaction with a clinician before vaccination. Call 112 or 999 if someone develops breathing
       difficulty or throat swelling after a dose.
+    links:
+      Pneumonia: /health/conditions/pneumonia/
   respiratory-tract-infections:
+    reader_question:
+      heading: Which guide should I read about a respiratory infection?
+      answer: Use the common cold guide for mainly nose and throat symptoms, and the bronchitis or pneumonia guide if that
+        is the diagnosis your clinician gave. For a baby with cough and feeding or breathing changes, use the bronchiolitis
+        guide. Severe breathing difficulty needs emergency help regardless of the suspected infection.
     aliases: RTIs, upper respiratory infection, lower respiratory infection
     summary: Respiratory tract infections affect the nose, throat, airways or lungs. The location, duration and effect on breathing
       matter more for immediate care than the name alone.
@@ -11166,7 +11702,17 @@ guides:
       breathing difficulty or blue lips.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/respiratory-tract-infections/
+    links:
+      Cold: /health/conditions/common-cold/
+      Bronchitis: /health/conditions/bronchitis/
+      Pneumonia: /health/conditions/pneumonia/
+      Bronchiolitis: /health/conditions/bronchiolitis/
   sexually-transmitted-infections:
+    reader_question:
+      heading: Where can I get a confidential STI test in Ireland?
+      answer: Public sexual health clinics provide testing and advice. The HSE also offers a free home testing service for
+        eligible people aged 17 and over living in the Republic of Ireland. With symptoms or a partner's diagnosis, contact
+        a clinic about the right assessment. Ask when to test, how results arrive and what follow-up is included.
     aliases: STIs, sexually transmitted diseases, sexual health testing
     summary: STIs can pass through sexual contact and often have no obvious symptoms. Taking an appropriate test helps you get treatment
       and protect partners.
@@ -11188,6 +11734,13 @@ guides:
     help:
     - Seek prompt advice for possible recent HIV exposure because preventive treatment is time-sensitive. Arrange same-day assessment
       for fever with severe pelvic pain, or sudden severe testicular pain.
+    sources:
+      HSE free home STI tests: https://www2.hse.ie/living-well/sexual-wellbeing/free-home-sti-tests/
+    links:
+      Chlamydia: /health/conditions/chlamydia/
+      Gonorrhoea: /health/conditions/gonorrhoea/
+      Syphilis: /health/conditions/syphilis/
+      HIV: /health/conditions/hiv/
   shortness-of-breath-or-chest-pain-in-pregnancy:
     reader_question:
       heading: Who do I call about sudden breathlessness during pregnancy?
@@ -11513,6 +12066,11 @@ guides:
     links:
       Breast lumps: /health/conditions/breast-lumps/
   childrens-weight:
+    reader_question:
+      heading: What can I ask at my child's growth check?
+      answer: Bring earlier measurements if you have them and ask the public health nurse or GP to show how height and weight
+        have changed together on the growth chart. Mention sleep, appetite, activity and any recent illness. Ask for one
+        practical family routine to focus on and when the next measurement would be useful.
     kind: topic
     aliases: Childhood overweight, childhood obesity, child growth and weight
     summary: Children gain weight as they grow. A healthcare professional can interpret a child’s height and weight together over
@@ -11536,6 +12094,11 @@ guides:
     - Talk to your GP or public health nurse if growth changes unexpectedly or there are concerns about eating, sleep or wellbeing.
       Promptly seek advice for rapid unexplained weight loss.
   headaches-pregnancy:
+    reader_question:
+      heading: Which pregnancy headaches should I phone about immediately?
+      answer: Contact your maternity team immediately about a severe headache, particularly with visual changes, swelling
+        or pain high in your abdomen. Say how many weeks pregnant you are, when it started and how it differs from your usual
+        headaches. Do not wait for a routine blood pressure appointment.
     kind: symptom
     aliases: Pregnancy headache, headache while pregnant
     summary: A mild headache can occur during pregnancy. New severe or persistent pain, particularly with visual symptoms, can signal
@@ -11562,6 +12125,9 @@ guides:
       swelling. Seek emergency help for a sudden worst-ever headache or neurological changes.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/headaches-pregnancy/
+    links:
+      Pre-eclampsia: /health/conditions/pre-eclampsia/
+      Warning signs in pregnancy: /health/conditions/warning-signs-during-pregnancy/
   how-to-check-your-breasts:
     reader_question:
       heading: I found a change while checking my breasts. What next?
@@ -11604,6 +12170,11 @@ guides:
       Breast lumps: /health/conditions/breast-lumps/
       Breast screening (BreastCheck): /health/conditions/breast-screening/
   malnutrition:
+    reader_question:
+      heading: What should a family bring to a nutrition assessment?
+      answer: Bring any previous weights with dates and a short account of what an ordinary day of eating looks like. Tell
+        the team about chewing, swallowing, shopping, cooking or money difficulties that make meals harder. Ask for a plan
+        that fits the person's abilities and who will check progress.
     aliases: Undernutrition, protein-energy malnutrition, nutrition risk
     summary: Malnutrition develops when the body does not get or use enough energy or nutrients. It can occur at any body weight
       and may show up during illness or recovery.
@@ -11625,7 +12196,14 @@ guides:
     help:
     - Contact your GP if weight is falling without explanation or eating has become difficult. Seek urgent advice if you cannot drink,
       are severely weak or have confusion.
+    links:
+      Unintentional weight loss: /health/conditions/unintentional-weight-loss/
   pelvic-organ-prolapse:
+    reader_question:
+      heading: What can I ask before a pelvic floor examination?
+      answer: Describe the sensation of heaviness or a bulge and whether bladder emptying, bowel movements or daily activities
+        have changed. Ask what the clinician wants to check, whether a chaperone is available and what alternatives exist
+        if an examination is difficult. You can pause or withdraw consent at any point.
     aliases: POP, vaginal prolapse, cystocele, rectocele
     summary: Pelvic organ prolapse occurs when support for the bladder, uterus or bowel weakens and the organ bulges into the vagina.
       Treatment depends on which symptoms affect daily life.
@@ -11651,6 +12229,8 @@ guides:
       with fever.
     sources:
       Clinical guidance and further reading: https://www2.healthservice.hse.ie/organisation/national-pppgs/national-clinical-practice-guideline-diagnosis-and-management-of-pelvic-organ-prolapse/
+    links:
+      Urinary incontinence: /health/conditions/urinary-incontinence/
   pressure-ulcers:
     reader_question:
       heading: What should a carer ask about pressure areas before discharge?
@@ -12278,8 +12858,6 @@ guides:
     help:
     - Follow the hospital's wound and exercise instructions. Contact the team for fever or increasing redness, and seek emergency
       care for chest pain or new severe breathlessness.
-    links:
-      Spinal surgery for children: /health/conditions/having-surgery/
   bird-flu:
     reader_question:
       heading: Who should I contact after touching a sick or dead wild bird?
@@ -12455,6 +13033,11 @@ guides:
     - Seek medical advice promptly for unexplained blistering in a newborn or spreading redness, fever or increasing pain around
       a wound. Contact the specialist team about a wound that does not heal.
   female-genital-mutilation:
+    reader_question:
+      heading: Where can I discuss symptoms after female genital cutting in Ireland?
+      answer: You can ask a GP, midwife or the Irish Family Planning Association's specialist FGM treatment service for a
+        private conversation. Ask for a professional interpreter if useful. You can ask what an examination would involve,
+        request a pause and say what you want help with, including pain, urinary symptoms or maternity care.
     kind: topic
     aliases: FGM, female genital cutting, specialist FGM clinic Ireland
     summary: Female genital mutilation can have lasting effects on physical and mental health. In Ireland, specialist care is available
@@ -12485,7 +13068,14 @@ guides:
     help:
     - If a child may be at risk, contact Tusla or Gardaí. If someone is in immediate danger, call 112 or 999. Seek prompt medical
       care for bleeding, infection or severe pain.
+    sources:
+      Irish Family Planning Association specialist FGM service: https://www.ifpa.ie/app/uploads/2025/07/FGM-C-Leaflet-2025-English.pdf
   fetal-alcohol-spectrum-disorders:
+    reader_question:
+      heading: What can families bring to a developmental assessment?
+      answer: Bring examples of learning, attention, movement and everyday tasks across home and school, and describe the
+        support that already helps. Share relevant pregnancy or early health history if known. Ask who will coordinate assessment
+        and what practical school supports can be explored while awaiting a diagnosis.
     aliases: FASD, fetal alcohol syndrome, prenatal alcohol exposure
     summary: Fetal alcohol spectrum disorders describe lasting effects of alcohol exposure before birth. Assessment can help match
       support to a child's learning and daily living needs.
@@ -12508,6 +13098,11 @@ guides:
     - If you are concerned about drinking in pregnancy, talk to your GP or midwife for confidential support. For concerns about a
       child's development, speak to the public health nurse or GP.
   having-surgery:
+    reader_question:
+      heading: What should a family confirm before a child's spinal operation?
+      answer: Ask the spinal team which ward to attend, what the child can eat or drink beforehand and how to manage regular
+        medicines. Confirm transport, support at home and plans for school. Before discharge, get written guidance about
+        wound checks, activity and which service to call if pain or symptoms change.
     kind: procedure
     aliases: Paediatric spinal surgery, spinal fusion recovery, Children's Health Ireland
     summary: Children's spinal surgery is planned with a specialist team. The team explains the operation, what preparation is needed
@@ -12534,6 +13129,8 @@ guides:
       pain. Seek emergency care for sudden new weakness or trouble breathing.
     sources:
       Clinical guidance and further reading: https://www.childrenshealthireland.ie/news/spinal-surgery-updates/
+    links:
+      Scoliosis: /health/conditions/scoliosis/
   hoarding-disorder:
     reader_question:
       heading: How can I raise concerns about possessions without taking over?
@@ -12597,6 +13194,11 @@ guides:
       HPV (human papillomavirus) vaccine: /health/conditions/hpv-vaccine/
       Colposcopy: /health/conditions/colposcopy/
   hypochondria:
+    reader_question:
+      heading: How do I discuss health anxiety without feeling dismissed?
+      answer: Tell the GP both the symptom worrying you and how much time you spend checking, searching or seeking reassurance.
+        Ask how the physical concern will be assessed and whether psychological support could help with the worry. Agree
+        when to follow up and which genuinely new changes warrant earlier contact.
     aliases: Health anxiety, illness anxiety, fear of illness, hypochondria
     summary: Health anxiety can make worries about being seriously ill dominate everyday life. The distress is real, and it can continue
       alongside a diagnosed physical condition.
@@ -12622,7 +13224,14 @@ guides:
       your GP how much worry it is causing.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/hypochondria/
+    links:
+      Generalised anxiety disorder: /health/conditions/generalised-anxiety-disorder/
   lynch-syndrome:
+    reader_question:
+      heading: How can I prepare a family history for genetic counselling?
+      answer: List relatives on both sides of the family, which cancer each had and their approximate age at diagnosis. Mark
+        any details you are unsure about. If a relative has a genetic result or family letter they wish to share, take a
+        copy. Ask what your own result would mean for screening.
     aliases: Hereditary colorectal cancer, HNPCC, mismatch repair, Lynch genetic testing
     summary: Lynch syndrome is an inherited tendency to develop certain cancers, especially bowel and womb cancer. A confirmed result
       can change the screening and prevention options available to you.
@@ -12648,6 +13257,8 @@ guides:
       a confirmed Lynch result.
     sources:
       Clinical guidance and further reading: https://www.cancer.ie/cancer-information/cancer-types/lynch-syndrome
+    links:
+      Bowel cancer: /health/conditions/bowel-cancer/
   pacemaker:
     reader_question:
       heading: What should I take to a pacemaker check?
@@ -12679,6 +13290,11 @@ guides:
     links:
       Electrocardiogram (ECG): /health/conditions/electrocardiogram-ecg/
   phobias:
+    reader_question:
+      heading: How can I ask for help when I usually avoid the thing I fear?
+      answer: Pick one activity you would like to regain, such as taking a lift or attending a medical appointment. Explain
+        what happens when you anticipate it and what you do to avoid it. Ask your GP about psychological support and how
+        a treatment plan can proceed at an agreed pace.
     aliases: Specific phobia, intense fear, exposure therapy
     summary: A phobia is intense fear related to a particular object or situation. A fear becomes a clinical concern when it causes
       ongoing distress or disrupts daily life.
@@ -12704,6 +13320,8 @@ guides:
       early if an appointment involves a known trigger.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/phobias/
+    links:
+      Agoraphobia: /health/conditions/agoraphobia/
   pilonidal-sinus:
     reader_question:
       heading: What happens if a painful pilonidal swelling keeps coming back?
@@ -12738,6 +13356,11 @@ guides:
     links:
       Abscess: /health/conditions/abscess/
   scoliosis:
+    reader_question:
+      heading: What questions should we ask at a spinal assessment for scoliosis?
+      answer: Ask how the curve was measured, whether it has changed and how remaining growth affects follow-up. Tell the
+        team about pain, sport, school or work demands. Ask what activities are suitable and when another examination or
+        X-ray will actually change a decision.
     aliases: Curved spine, adolescent idiopathic scoliosis, spinal curvature
     summary: Scoliosis is a sideways curve and rotation of the spine. In children and teenagers, decisions about monitoring or treatment
       depend partly on how much growth remains.
@@ -12759,7 +13382,14 @@ guides:
     help:
     - Contact a GP if you notice a new asymmetry in your child's back. Seek urgent care for new weakness, loss of bladder or bowel
       control or numbness around the groin.
+    links:
+      Spinal surgery for children: /health/conditions/having-surgery/
   seasonal-affective-disorder:
+    reader_question:
+      heading: How can I describe a seasonal pattern in mood?
+      answer: Note which months symptoms usually start and ease, what happens to sleep and energy and how daily life changes.
+        Include any episode outside the usual season and treatment already tried. Ask your GP how they will distinguish a
+        seasonal pattern and what support can start before the next difficult period.
     aliases: SAD, depression in winter, seasonal depression
     summary: Seasonal affective disorder is depression that returns in a seasonal pattern, most often worsening during autumn or
       winter and improving at another time of year.
@@ -12785,6 +13415,8 @@ guides:
       at immediate risk of harming yourself.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/seasonal-affective-disorder/
+    links:
+      Clinical depression: /health/conditions/clinical-depression/
   selective-mutism:
     reader_question:
       heading: What can home and school record before an assessment?
@@ -12852,6 +13484,11 @@ guides:
     links:
       Anxiety: /health/conditions/anxiety-tips-and-self-help/
   spiking:
+    reader_question:
+      heading: Where can I get help if I think I was spiked?
+      answer: Move to a safer place with someone you trust and seek medical help promptly. Call 112 or 999 if someone is
+        unconscious, difficult to wake or struggling to breathe. If sexual assault may have occurred, a Sexual Assault Treatment
+        Unit can explain care and options, including if you have not decided about reporting to Gardaí.
     kind: topic
     aliases: Drink spiking, suspected spiking, SATU
     summary: Spiking means someone was given a substance without their agreement. If you suspect it, getting to a safe place with
@@ -12882,6 +13519,8 @@ guides:
     help:
     - Call 112 or 999 if the person is hard to wake, has a seizure or has trouble breathing. If you are safe, Gardaí can also advise
       how to report an incident.
+    sources:
+      HSE Sexual Assault Treatment Unit contacts: https://www2.hse.ie/services/satu/contact/
   varicose-veins:
     reader_question:
       heading: What is worth noting before a vein assessment?
@@ -12944,6 +13583,11 @@ guides:
       Vertigo: /health/conditions/vertigo/
       Fainting: /health/conditions/fainting/
   dizziness-and-fainting-pregnancy:
+    reader_question:
+      heading: What should my maternity team know if I nearly fainted?
+      answer: Say how many weeks pregnant you are, what you were doing, whether you lost consciousness or fell and how quickly
+        you recovered. Mention bleeding, abdominal pain, chest pain or breathlessness immediately. If someone saw the episode,
+        their description can help when you phone the maternity unit.
     kind: symptom
     aliases: Feeling faint while pregnant, pregnancy dizziness, pregnancy syncope
     summary: Light-headedness can occur during pregnancy, especially early on. What to do depends on whether it passes quickly and
@@ -12971,7 +13615,14 @@ guides:
       pain or tummy pain. Call 112 or 999 for serious injury, seizure or ongoing unconsciousness.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/dizziness-and-fainting-pregnancy/
+    links:
+      Warning signs in pregnancy: /health/conditions/warning-signs-during-pregnancy/
   erectile-dysfunction:
+    reader_question:
+      heading: How can I raise erection difficulties in a private appointment?
+      answer: You can say how long the change has lasted and whether it happens in every situation. Bring a list of prescribed,
+        non-prescription and online products, especially heart medicines. Ask what checks are appropriate and which options
+        are safe for you before buying or combining treatments.
     aliases: Erection problems, impotence, sexual function, erectile dysfunction
     summary: Erectile dysfunction is recurring difficulty getting or keeping an erection. A GP can help identify physical and psychological
       contributors and discuss treatments that fit your health history.
@@ -12994,6 +13645,11 @@ guides:
     - Contact your GP if the problem keeps happening. Seek emergency care for a painful prolonged erection that lasts four hours
       or more, including after certain treatments.
   excessive-thirst:
+    reader_question:
+      heading: Which symptoms should I mention alongside unusual thirst?
+      answer: Tell your GP if you are also urinating more often, waking at night to drink, losing weight or feeling tired.
+        Say whether the thirst persists despite drinking normally. If you become very unwell with vomiting, drowsiness or
+        rapid breathing, seek urgent medical help.
     kind: symptom
     aliases: Polydipsia, constant thirst, drinking more water, excessive urination
     summary: Thirst after exercise, hot weather or illness often settles once you replace fluids. Persistent unexplained thirst,
@@ -13020,6 +13676,8 @@ guides:
       deep or rapid breathing, confusion or marked drowsiness.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/excessive-thirst/
+    links:
+      Type 1 diabetes: /health/conditions/type-1-diabetes/
   fainting:
     reader_question:
       heading: What can a witness tell the clinician after someone faints?
@@ -13052,6 +13710,11 @@ guides:
     links:
       Dizziness: /health/conditions/dizziness/
   heartburn-indigestion-pregnancy:
+    reader_question:
+      heading: What should I ask a pharmacist about heartburn in pregnancy?
+      answer: Tell them how many weeks pregnant you are, when symptoms occur and what medicines or supplements you already
+        take, including iron. Ask which product is suitable and whether timing matters with other medicines. Contact your
+        maternity team about severe upper abdominal pain rather than assuming it is heartburn.
     aliases: Acid reflux in pregnancy, dyspepsia, burning after meals
     summary: Indigestion can leave you uncomfortably full or bloated after eating. Heartburn is the burning sensation that can occur
       when stomach contents move back towards the throat.
@@ -13077,7 +13740,14 @@ guides:
       upper abdominal pain, especially with headache or changes in vision.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/heartburn-indigestion-pregnancy/
+    links:
+      Warning signs in pregnancy: /health/conditions/warning-signs-during-pregnancy/
   irregular-periods:
+    reader_question:
+      heading: What should I record if the gaps between periods vary?
+      answer: Mark the first day of each period, how long bleeding lasted and any spotting between periods. Add contraception
+        changes and whether pregnancy is possible. Bring the record even if dates are approximate. Use the heavy-period or
+        missed-period guide if one of those is the main change.
     kind: symptom
     aliases: Variable menstrual cycles, irregular bleeding, unpredictable periods
     summary: Irregular periods are cycles that vary in length or timing. A change from your usual pattern matters, especially if
@@ -13104,6 +13774,9 @@ guides:
       advice for severe pain with possible pregnancy.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/irregular-periods/
+    links:
+      Heavy periods: /health/conditions/heavy-periods/
+      Stopped or missed periods: /health/conditions/stopped-or-missed-periods/
   leg-cramps:
     reader_question:
       heading: What details help with recurrent leg cramps?
@@ -13137,6 +13810,11 @@ guides:
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/leg-cramps/
   leg-cramps-pregnancy:
+    reader_question:
+      heading: How can I tell maternity staff about a leg cramp?
+      answer: Describe whether a muscle suddenly tightened and then relaxed, or whether pain, swelling, heat or redness remains
+        in one leg. Persistent one-sided changes need urgent maternity advice about a possible clot. Sudden breathlessness
+        or chest pain needs emergency help. Call 112 or 999.
     kind: symptom
     aliases: Calf spasm in pregnancy, night cramps in pregnancy, foot cramp
     summary: Leg cramps are sudden painful muscle spasms, often in the calf or foot at night. A cramp should ease, while a red, swollen
@@ -13163,6 +13841,8 @@ guides:
       with chest pain or breathlessness.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/leg-cramps-pregnancy/
+    links:
+      Blood clots in pregnancy: /health/conditions/blood-clots-pregnancy/
   low-blood-pressure-hypotension:
     reader_question:
       heading: Which details make a low blood pressure reading useful?
@@ -13194,6 +13874,11 @@ guides:
       Fainting: /health/conditions/fainting/
       Dizziness: /health/conditions/dizziness/
   lymphoedema:
+    reader_question:
+      heading: What should I ask at a lymphoedema assessment?
+      answer: Tell the team when the swelling started and how it affects shoes, sleeves, movement or skin care. If a garment
+        is recommended, ask who measures the fit, how to put it on and who replaces it when worn. Ask which changes, such
+        as redness and fever, need prompt assessment.
     aliases: Lymphatic swelling, primary lymphoedema, secondary lymphoedema
     summary: Lymphoedema is persistent swelling when the lymphatic system cannot drain fluid efficiently. Early advice can reduce
       discomfort and help people manage changes in skin and movement.
@@ -13215,7 +13900,14 @@ guides:
     help:
     - Ask your GP about persistent swelling. Seek urgent assessment if a swollen area becomes hot, red or painful, particularly with
       fever, chills or a sudden change.
+    links:
+      Cellulitis: /health/conditions/cellulitis/
   ovulation-pain:
+    reader_question:
+      heading: What cycle details help explain one-sided pelvic pain?
+      answer: Record when the pain began relative to your period, which side hurt, how long it lasted and whether there was
+        bleeding or a chance of pregnancy. Recurrent pain can be discussed with your GP. Severe new pain, faintness or pain
+        in a possible pregnancy needs urgent medical advice.
     kind: symptom
     aliases: Mid-cycle pain, mittelschmerz, one-sided ovulation pain
     summary: Some people have a short episode of lower abdominal pain around ovulation. Severe pain, pain that does not settle or
@@ -13242,7 +13934,14 @@ guides:
       coming back or disrupts your activities.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/ovulation-pain/
+    links:
+      Ectopic pregnancy: /health/conditions/ectopic-pregnancy/
   period-problems:
+    reader_question:
+      heading: Which period guide fits the change I am noticing?
+      answer: Choose heavy periods if the amount or duration of bleeding has changed, period pain if cramps limit activities,
+        or irregular periods if the interval varies. A missed period has its own guide, including when pregnancy is possible.
+        Bleeding after menopause warrants GP assessment even if it happens just once.
     kind: symptom
     aliases: Menstrual problems, heavy periods, painful periods, period symptoms
     summary: When periods change or symptoms interfere with life, the timing of pain, bleeding and mood changes helps point to the
@@ -13265,6 +13964,12 @@ guides:
     help:
     - Seek advice if symptoms interfere with daily life or bleeding changes unexpectedly. Get urgent help for very heavy bleeding,
       faintness or severe pain when pregnancy is possible.
+    links:
+      Heavy periods: /health/conditions/heavy-periods/
+      Period pain: /health/conditions/period-pain/
+      Irregular periods: /health/conditions/irregular-periods/
+      Stopped or missed periods: /health/conditions/stopped-or-missed-periods/
+      Postmenopausal bleeding: /health/conditions/postmenopausal-bleeding/
   periods:
     reader_question:
       heading: What counts as day one when I keep a period record?
@@ -13305,6 +14010,11 @@ guides:
       Irregular periods: /health/conditions/irregular-periods/
       Period pain: /health/conditions/period-pain/
   pmdd-premenstrual-dysphoric-disorder:
+    reader_question:
+      heading: How can a diary help distinguish PMDD from a bad week?
+      answer: Record mood, sleep, energy and impact on daily life every day, including days you feel well. Mark the start
+        of each period. Bring the pattern to your GP and ask how long to keep recording while arranging support. If you feel
+        unsafe, seek urgent help without waiting for a complete cycle.
     aliases: PMDD, severe premenstrual mood symptoms, premenstrual dysphoric disorder
     summary: PMDD causes severe symptoms in the days before a period, with improvement around or shortly after bleeding starts. Tracking
       the pattern can help a clinician distinguish it from other causes.
@@ -13330,6 +14040,8 @@ guides:
       help and tell someone you trust.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/pmdd-premenstrual-dysphoric-disorder/
+    links:
+      Period problems: /health/conditions/period-problems/
   pubic-lice-crabs:
     reader_question:
       heading: How can I ask privately about possible pubic lice?
@@ -13398,6 +14110,11 @@ guides:
     links:
       Stomach pain and cramps in pregnancy: /health/conditions/stomach-pain-cramps-pregnancy/
   skin-problems-pregnancy:
+    reader_question:
+      heading: Which skin changes should I tell the maternity team about?
+      answer: Describe where the change is, how it feels and whether there is a rash. Report new or persistent itching, particularly
+        on the palms or soles, to your maternity team promptly. For gradual lines appearing as the skin stretches, the stretch
+        marks guide explains what is usual and what products can realistically achieve.
     aliases: Pregnancy rash, melasma, itchy skin while pregnant, PUPPP
     summary: Pregnancy can change skin colour, sensitivity and itching. The pattern of a rash and the location of the itch help determine
       whether a maternity assessment is needed.
@@ -13423,6 +14140,9 @@ guides:
       Call if your baby's movements change.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/skin-problems-pregnancy/
+    links:
+      Stretch marks in pregnancy: /health/conditions/stretch-marks-pregnancy/
+      Warning signs in pregnancy: /health/conditions/warning-signs-during-pregnancy/
   sore-ribs-pregnancy:
     reader_question:
       heading: What should I tell the maternity unit about rib pain?
@@ -13490,6 +14210,11 @@ guides:
       Appendicitis: /health/conditions/appendicitis/
       Ectopic pregnancy: /health/conditions/ectopic-pregnancy/
   stopped-or-missed-periods:
+    reader_question:
+      heading: When is a missed period worth discussing with my GP?
+      answer: If pregnancy is possible, take a pregnancy test following the manufacturer's instructions. Note the date of
+        your last usual period, contraception changes and whether missed periods are recurring. Tell a clinician urgently
+        about pain or bleeding in a possible pregnancy, especially severe pain or faintness.
     kind: symptom
     aliases: Amenorrhoea, missed period, periods stopped, no period
     summary: Pregnancy is one common reason a period is missed. Repeated missed periods can also reflect changes in hormones, medicines,
@@ -13516,7 +14241,14 @@ guides:
       and have severe pain, dizziness or fainting.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/stopped-or-missed-periods/
+    links:
+      Irregular periods: /health/conditions/irregular-periods/
   stretch-marks-pregnancy:
+    reader_question:
+      heading: Can a cream prevent stretch marks during pregnancy?
+      answer: Stretch marks are common, and no cream can promise to prevent them. A moisturiser may make dry or tight skin
+        more comfortable. Tell your midwife about new persistent itching or an unusual rash, especially itching on the palms
+        or soles, rather than assuming it is part of a stretch mark.
     aliases: Striae gravidarum, pregnancy stretch marks, abdominal stretch marks
     summary: Stretch marks are lines that form as the skin changes during pregnancy. They often fade after birth and do not usually
       require treatment.
@@ -13542,7 +14274,14 @@ guides:
       or when the palms or soles are affected.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/stretch-marks-pregnancy/
+    links:
+      Skin problems during pregnancy: /health/conditions/skin-problems-pregnancy/
   swollen-ankles-feet-and-legs-oedema:
+    reader_question:
+      heading: Which details help assess swollen feet or ankles outside pregnancy?
+      answer: Record whether one or both legs are affected, when swelling began and whether it changes overnight. Mention
+        new medicines, recent travel, injury or breathlessness. A suddenly painful, hot or swollen leg needs prompt assessment
+        for a possible clot; sudden breathlessness or chest pain needs emergency help.
     kind: symptom
     aliases: Leg oedema, ankle swelling, fluid retention in the feet
     summary: Swelling in the feet or ankles can follow prolonged standing or sitting. A new swollen leg, breathing symptoms or repeated
@@ -13570,7 +14309,14 @@ guides:
       of breath, chest pain or coughing blood.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/swollen-ankles-feet-and-legs-oedema/
+    links:
+      Deep vein thrombosis: /health/conditions/deep-vein-thrombosis/
   swollen-ankles-feet-fingers-pregnancy:
+    reader_question:
+      heading: Which swelling changes should I phone maternity services about?
+      answer: Describe whether swelling appeared suddenly or gradually, whether one leg or both are affected, and whether
+        you have headache, vision changes or upper abdominal pain. Contact the maternity team straight away about sudden
+        swelling or worrying symptoms. New chest pain or sudden severe breathlessness needs emergency help.
     kind: symptom
     aliases: Pregnancy swelling, oedema in pregnancy, swollen hands in pregnancy
     summary: Gradual swelling of both feet is common as pregnancy progresses. Sudden swelling, changes in vision or swelling mainly
@@ -13598,6 +14344,9 @@ guides:
       for one hot, tender and swollen leg.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/swollen-ankles-feet-fingers-pregnancy/
+    links:
+      Pre-eclampsia: /health/conditions/pre-eclampsia/
+      Blood clots in pregnancy: /health/conditions/blood-clots-pregnancy/
   thrush-pregnancy:
     reader_question:
       heading: What should I ask before buying thrush treatment in pregnancy?
@@ -13733,6 +14482,11 @@ guides:
     links:
       Malnutrition: /health/conditions/malnutrition/
   vaginal-discharge-pregnancy:
+    reader_question:
+      heading: What should I report about a change in pregnancy discharge?
+      answer: Tell your midwife or maternity unit the colour, smell, amount and whether the discharge is watery, itchy, bloodstained
+        or painful. Mention how many weeks pregnant you are. A possible leak of waters or bleeding needs prompt maternity
+        advice. Thrush and bacterial vaginosis have separate guides.
     kind: symptom
     aliases: Normal pregnancy discharge, show before labour, possible waters breaking
     summary: Discharge often increases in pregnancy. A new smell, itching, bleeding or leaking watery fluid changes what advice you
@@ -13759,6 +14513,9 @@ guides:
       if you are less than 37 weeks pregnant.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/vaginal-discharge-pregnancy/
+    links:
+      Thrush in pregnancy: /health/conditions/thrush-pregnancy/
+      Bacterial vaginosis: /health/conditions/bacterial-vaginosis-pregnancy/
   vaginal-dryness:
     reader_question:
       heading: How can I bring up dryness at an appointment?
@@ -13860,6 +14617,11 @@ guides:
     links:
       Blood clots in pregnancy: /health/conditions/blood-clots-pregnancy/
   zika-virus-pregnancy:
+    reader_question:
+      heading: Who should I contact about possible Zika exposure before or during pregnancy?
+      answer: Ask a GP, travel clinic or maternity team for advice specific to the destination and dates, including a partner's
+        travel where relevant. If already pregnant, say how many weeks and whether symptoms occurred during or after travel.
+        Check current destination guidance before booking rather than relying on an earlier trip's advice.
     aliases: Zika and pregnancy, travel advice before pregnancy, congenital Zika
     summary: Zika infection during pregnancy can affect a baby's development. Ask for destination-specific travel advice before travel
       and tell your maternity team about possible exposure afterwards, even if you feel well.
@@ -13881,6 +14643,8 @@ guides:
     help:
     - Contact your GP or midwife after returning from an affected area if you are pregnant, even without symptoms. If planning pregnancy
       or travelling with a partner, ask about precautions in advance.
+    links:
+      Warning signs in pregnancy: /health/conditions/warning-signs-during-pregnancy/
   bow-legs-and-knock-knees-in-children:
     reader_question:
       heading: Which changes should I mention about bowed legs or knock knees?
@@ -14045,6 +14809,11 @@ guides:
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/dupuytrens-contracture/
   elbow-and-arm-pain:
+    reader_question:
+      heading: What should I show a clinician about arm pain?
+      answer: Point to where the pain starts and describe the movement that brings it on, such as gripping, lifting or turning
+        the palm. Mention any injury, loss of strength or altered feeling. Sudden arm pain with chest pressure, sweating
+        or breathlessness needs emergency assessment.
     kind: symptom
     aliases: Sore arm, elbow pain, forearm pain
     summary: Arm and elbow pain can come from an injury, tendon irritation or another condition. Symptoms that appear with chest
@@ -14072,6 +14841,8 @@ guides:
       severe injury or sudden weakness.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/elbow-and-arm-pain/
+    links:
+      Tennis elbow: /health/conditions/tennis-elbow/
   emollients:
     reader_question:
       heading: How can I find an emollient that fits my routine?
@@ -14107,6 +14878,11 @@ guides:
     links:
       Eczema: /health/conditions/eczema/
   erythema-multiforme:
+    reader_question:
+      heading: What clues help a clinician assess a spreading rash?
+      answer: Note where the first patches appeared, how quickly they spread, recent infections and any medicine started
+        recently. If available, bring a photograph from the first day. Mention painful eyes, mouth sores, blistering or difficulty
+        drinking promptly so the team can advise where to be seen.
     aliases: Target-shaped rash, target lesions, erythema multiforme
     summary: Erythema multiforme causes a distinctive rash that may follow an infection. Sores affecting the mouth, eyes or genitals
       need prompt medical advice.
@@ -14132,6 +14908,8 @@ guides:
       or peeling, especially after starting a medicine.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/erythema-multiforme/
+    links:
+      Rash: /health/conditions/rash/
   flat-feet-in-children:
     reader_question:
       heading: What does a clinician check when a child's feet look flat?
@@ -14602,6 +15380,11 @@ guides:
       Plantar fasciitis: /health/conditions/plantar-fasciitis/
       Pain in the ball of the foot: /health/conditions/pain-in-the-ball-of-the-foot/
   pain-in-the-top-of-the-foot:
+    reader_question:
+      heading: What details matter when the top of my foot hurts?
+      answer: Pinpoint the painful spot and say whether it followed an impact, tighter footwear or a change in walking or
+        running. Tell the clinician if you could bear weight immediately and whether there is swelling. Bring the shoes you
+        use most; a new injury with marked pain or deformity needs prompt assessment.
     kind: symptom
     aliases: Dorsal foot pain, sore top of foot, painful instep
     summary: Pain over the top of the foot can follow a twist, repeated exercise or pressure from shoes. Swelling, bruising or difficulty
@@ -14628,6 +15411,8 @@ guides:
       swollen foot without a clear injury.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/pain-in-the-top-of-the-foot/
+    links:
+      Pain in the bottom of the foot: /health/conditions/pain-in-the-bottom-of-the-foot/
   pityriasis-rosea:
     reader_question:
       heading: What should I note about the first patch of a rash?
@@ -14728,6 +15513,11 @@ guides:
     links:
       In-toeing and out-toeing: /health/conditions/in-toeing-and-out-toeing/
   rash:
+    reader_question:
+      heading: Which details matter more than naming a rash?
+      answer: Give the person's age, when the rash appeared and whether they seem well, have a fever, or have new breathing
+        difficulty or swelling. A rapidly worsening illness, especially with a rash that does not fade under pressure, needs
+        emergency assessment. Do not wait for a rash before seeking help for someone seriously unwell.
     kind: symptom
     aliases: Skin rash, spots, blotches on skin, rash assessment
     summary: A rash can reflect infection, allergy, irritation or another illness. The speed of change and symptoms such as fever,
@@ -14755,6 +15545,9 @@ guides:
       or sores affecting eyes or mouth.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/rash/
+    links:
+      Meningitis and septicaemia: /health/conditions/meningitis-and-septicaemia/
+      Hives: /health/conditions/hives/
   shin-splints:
     reader_question:
       heading: What training details help when shin pain keeps returning?
@@ -14789,6 +15582,11 @@ guides:
     links:
       Sprains and strains: /health/conditions/sprains-and-strains/
   sunburn:
+    reader_question:
+      heading: What should I do differently after a sunburn?
+      answer: Get out of the sun, cool the skin gently and avoid further exposure while it heals. Seek medical advice for
+        extensive blistering, a burnt baby or someone who seems unwell. For future exposure, combine shade, clothing and
+        sunscreen, including on bright days that do not feel especially warm.
     aliases: UV burn, red or blistered skin after sun, SunSmart
     summary: Sunburn is a skin injury from ultraviolet radiation. Cool and protect the skin while it heals, and get medical advice
       for severe blistering or signs of heat illness.
@@ -14810,7 +15608,14 @@ guides:
     help:
     - Get urgent advice for extensive blistering, marked swelling, dizziness or vomiting, or a young child with significant sunburn.
       Call emergency services if someone becomes confused or collapses.
+    links:
+      Heat exhaustion and heatstroke: /health/conditions/heat-exhaustion-heatstroke/
   toe-pain:
+    reader_question:
+      heading: What should I tell a clinician about pain in a toe?
+      answer: Say whether it followed a knock, tight footwear or a sudden painful swelling without injury. Point to the nail
+        edge, joint or skin rather than only naming the toe. Mention diabetes, reduced feeling, a wound or spreading redness
+        when booking, as these can change how quickly you need assessment.
     kind: symptom
     aliases: Sore toe, painful big toe, toe injury
     summary: A sore toe can result from shoe pressure, a nail problem, joint inflammation or injury. Severe pain, infection or a
@@ -14837,7 +15642,16 @@ guides:
       a foot problem if you have diabetes.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/toe-pain/
+    links:
+      Ingrown toenail: /health/conditions/ingrown-toenail/
+      Bunions: /health/conditions/bunions/
+      Gout: /health/conditions/gout/
   varicose-eczema:
+    reader_question:
+      heading: Why might my GP examine my leg veins as well as the rash?
+      answer: Varicose eczema affects skin where the leg veins are not moving blood back efficiently. Describe swelling,
+        itching, any broken skin and how standing affects it. Ask whether you need a circulation assessment and what is safe
+        to put on the skin. A sore that remains open needs a wound review.
     aliases: Venous eczema, stasis dermatitis, itchy skin around ankles
     summary: Varicose eczema affects skin on the lower legs where vein circulation is poor. Treating skin inflammation and managing
       swelling can make symptoms easier to control.
@@ -14863,6 +15677,9 @@ guides:
       or is accompanied by fever.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/varicose-eczema/
+    links:
+      Varicose veins: /health/conditions/varicose-veins/
+      Venous leg ulcer: /health/conditions/venous-leg-ulcer/
   venous-leg-ulcer:
     reader_question:
       heading: What should I ask at a leg ulcer dressing appointment?
@@ -14893,6 +15710,11 @@ guides:
     links:
       Varicose eczema: /health/conditions/varicose-eczema/
   wounds:
+    reader_question:
+      heading: Which details matter when getting a wound checked?
+      answer: Describe how and when it happened, whether it was a bite or involved dirt, and whether bleeding has stopped.
+        Mention altered feeling, difficulty moving the area and your last tetanus vaccination if known. For major bleeding,
+        apply firm direct pressure and call 112 or 999; records can wait.
     aliases: Cuts, grazes, skin wound care, signs of wound infection
     summary: Small cuts and grazes often heal with basic care. Heavy bleeding, bites, deeper injuries or a wound that will not heal
       need advice based on the cause.
@@ -14915,6 +15737,8 @@ guides:
     help:
     - Call 112 or 999 for life-threatening bleeding. Get urgent care if there is a deep wound, dirt that cannot be removed, a bite,
       loss of sensation or spreading infection.
+    links:
+      Tetanus: /health/conditions/tetanus/
   catarrh:
     reader_question:
       heading: What should I describe if mucus keeps collecting in my throat?
@@ -15018,6 +15842,11 @@ guides:
       Fever in adults: /health/conditions/fever-adults/
       Sore throat: /health/conditions/sore-throat/
   diaphragm-the-cap:
+    reader_question:
+      heading: What should I ask when getting a diaphragm or cap?
+      answer: Ask a contraception provider to check the fit and show you how to place and remove the device. Practise while
+        help is available. Get the instructions for the exact product, including spermicide, how long it must stay in place
+        and what to do if it moves during sex.
     kind: contraception
     aliases: Contraceptive diaphragm, cervical cap, hormone-free barrier contraception
     summary: A contraceptive diaphragm or cap covers the cervix to reduce the chance of pregnancy. Its protection depends on correct
@@ -15044,7 +15873,14 @@ guides:
       is difficult to remove or symptoms persist.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/diaphragm-the-cap/
+    links:
+      External (male) condom: /health/conditions/external-male-condom/
   dry-mouth:
+    reader_question:
+      heading: What should I review if my mouth stays dry?
+      answer: Bring prescribed and over-the-counter medicines to your pharmacist or GP and describe when the dryness began.
+        Tell your dentist about soreness, new decay or trouble swallowing dry food. Ask which products can protect your mouth
+        and whether a medicine review is appropriate before changing a prescription.
     kind: symptom
     aliases: Xerostomia, sticky mouth, reduced saliva
     summary: A dry mouth can make speaking, eating and swallowing uncomfortable. Medicines and dehydration are common contributors,
@@ -15071,7 +15907,14 @@ guides:
       white or red patch or a mouth ulcer.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/dry-mouth/
+    links:
+      Gum disease (gingivitis and periodontitis): /health/conditions/gum-disease/
   early-or-delayed-puberty:
+    reader_question:
+      heading: What information helps when puberty seems early or delayed?
+      answer: Bring previous height records and approximate dates when you first noticed changes. Mention recent illness,
+        medicines and any family pattern you know. Give the young person an opportunity to describe their own concerns or
+        ask to talk privately. Ask what the clinician will monitor and when to return.
     kind: topic
     aliases: Precocious puberty, late puberty, delayed development in puberty
     summary: Puberty begins at different ages. Development unusually early or late, or changes that progress rapidly, can be checked
@@ -15395,6 +16238,11 @@ guides:
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/hiccups/
   how-to-clean-your-hands:
+    reader_question:
+      heading: Which parts of handwashing are easiest to miss?
+      answer: Wet your hands, use soap and rub palms, backs of hands, between fingers, thumbs, fingertips and around nails.
+        Rinse and dry thoroughly. Wash before handling food and after using the toilet. For a child, demonstrate the movements
+        slowly and help them reach the sink and towel safely.
     kind: service
     aliases: Handwashing, hand hygiene, soap and water, preventing infection
     summary: Cleaning your hands helps protect other people as well as you. Soap and water are especially important after using the
@@ -15421,7 +16269,14 @@ guides:
       when caring for someone with an infection.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/how-to-clean-your-hands/
+    links:
+      Norovirus: /health/conditions/norovirus/
   injectable-contraception:
+    reader_question:
+      heading: What should I know before leaving a contraceptive injection appointment?
+      answer: Write down the product name, injection date and date the next injection is due. Ask who can give the next one
+        if your usual practice is closed. If overdue, contact a provider promptly for product-specific advice about protection
+        and whether emergency contraception is relevant.
     kind: contraception
     aliases: Contraceptive injection, depot progestogen, repeat contraception injection
     summary: A progestogen injection protects against pregnancy for a fixed interval. Discuss side effects, when repeat doses are
@@ -15448,7 +16303,14 @@ guides:
       advice if you might have lost protection.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/injectable-contraception/
+    links:
+      The implant: /health/conditions/the-implant/
   itchy-bottom:
+    reader_question:
+      heading: What will a pharmacist or GP ask about itching around the anus?
+      answer: Note whether the itch is mainly at night, whether others at home are affected and whether there is pain or
+        bleeding. Mention new soaps, wipes or other products. If threadworms are suspected, ask about household advice; recurring
+        bleeding or persistent symptoms deserve examination.
     kind: symptom
     aliases: Anal itching, pruritus ani, itch around anus
     summary: Itching around the anus can come from irritation, an infection or another problem. It often improves with gentle care,
@@ -15475,7 +16337,14 @@ guides:
       for significant bleeding or severe illness.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/itchy-bottom/
+    links:
+      Threadworms: /health/conditions/threadworms/
   lost-or-changed-sense-of-smell:
+    reader_question:
+      heading: What everyday safety issues should I raise if my sense of smell changes?
+      answer: Note whether smells disappeared, became weaker or changed after an illness or injury. Tell your GP how long
+        it has lasted. Check that smoke alarms work and use food storage dates rather than relying on smell. Ask about appropriate
+        safety arrangements if you usually depend on smell to detect gas.
     kind: symptom
     aliases: Anosmia, reduced smell, parosmia, distorted smell
     summary: Smell can become weaker, disappear or change after a cold or another illness. An ongoing change can affect eating and
@@ -15502,7 +16371,14 @@ guides:
       follows a serious head injury.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/lost-or-changed-sense-of-smell/
+    links:
+      Nasal polyps: /health/conditions/nasal-polyps/
   lumps:
+    reader_question:
+      heading: How should I describe a new lump when booking an appointment?
+      answer: Give its location, when you first noticed it and whether its size, tenderness or the overlying skin has changed.
+        Mention any earlier injury or infection in the area. A photograph or approximate measurement can help, but you can
+        book an assessment without either, especially for a new breast or testicular lump.
     kind: symptom
     aliases: New lump, bump under the skin, growing swelling
     summary: Lumps can arise from skin, glands or deeper tissues. Many are benign, but a growing lump, a new breast or testicular
@@ -15529,7 +16405,14 @@ guides:
       redness, severe pain or fever with the lump.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/lumps/
+    links:
+      Breast lumps: /health/conditions/breast-lumps/
   male-menopause:
+    reader_question:
+      heading: Which midlife changes should I discuss instead of assuming a hormone cause?
+      answer: Describe when tiredness, lower mood, sleep problems or sexual symptoms began and whether they appeared together.
+        Bring your medicines and mention work patterns or recent illness. Ask your GP which causes are worth checking and
+        whether an examination or blood test would change the plan.
     kind: topic
     aliases: Midlife symptoms in men, low testosterone, late-onset hypogonadism
     summary: The term male menopause can obscure several different causes of fatigue, low mood or reduced sex drive in midlife. A
@@ -15556,7 +16439,14 @@ guides:
       unsafe or at risk of serious harm.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/male-menopause/
+    links:
+      Erectile dysfunction (impotence): /health/conditions/erectile-dysfunction/
   medically-unexplained-symptoms:
+    reader_question:
+      heading: How do I plan a follow-up when earlier tests have not explained my symptoms?
+      answer: Bring a short timeline, existing results and one example of how symptoms limit daily life. Ask what has been
+        checked, what remains uncertain and what could help symptoms now. Agree a review date and which new changes should
+        bring you back sooner so you are not left coordinating follow-up alone.
     kind: symptom
     aliases: Persistent physical symptoms, ongoing symptoms with normal tests, functional symptoms
     summary: When physical symptoms persist without a clear explanation, they still deserve care. Assessment and treatment can focus
@@ -15584,6 +16474,11 @@ guides:
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/medically-unexplained-symptoms/
   memory-loss-amnesia:
+    reader_question:
+      heading: What makes a memory concern worth bringing to a GP?
+      answer: Give a specific example of something that has changed, such as missing a familiar appointment or getting lost
+        on a usual route. Note when it began and whether it was sudden or gradual. Bring a trusted person if you wish. Sudden
+        confusion or stroke-like symptoms need urgent assessment.
     kind: symptom
     aliases: Amnesia, forgetfulness, memory problems
     summary: Occasional forgetfulness is common. New memory loss, lapses that interfere with everyday tasks or difficulty following
@@ -15611,6 +16506,9 @@ guides:
       memory with stroke signs or a serious head injury.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/memory-loss-amnesia/
+    links:
+      Alzheimer's disease: /health/conditions/alzheimers-disease/
+      Vascular dementia: /health/conditions/vascular-dementia/
   metallic-taste:
     reader_question:
       heading: What details help explain a metallic taste?
@@ -15747,6 +16645,11 @@ guides:
       Fungal nail infection: /health/conditions/fungal-nail-infection/
       Ingrown toenail: /health/conditions/ingrown-toenail/
   night-sweats:
+    reader_question:
+      heading: How do I describe night sweats accurately?
+      answer: Note whether you had to change bedding or clothes, room temperature, how often it happens and whether you also
+        have fever or weight loss. Bring a list of medicines and recent changes. Arrange GP assessment for recurrent soaking
+        sweats, especially if you feel unwell during the day.
     kind: symptom
     aliases: Drenching night sweats, sweating during sleep, waking with wet bedding
     summary: Night sweats mean sweating enough to soak nightwear or bedding in a room that is reasonably cool. Frequent, unexplained
@@ -15773,7 +16676,14 @@ guides:
       care if you are seriously unwell.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/night-sweats/
+    links:
+      Hot flushes: /health/conditions/hot-flushes/
   nightmares-and-night-terrors-in-adults:
+    reader_question:
+      heading: What can a bed partner contribute to a sleep assessment?
+      answer: The sleeper can describe dreams they remember and how they feel the next day. A partner can note the time,
+        movements or sounds, responsiveness and whether the person remembers the event. Mention any risk of injury or new
+        episodes in adulthood. Ask what measures can make the bedroom safer.
     aliases: Adult night terrors, distressing dreams, parasomnia
     summary: Nightmares are frightening dreams you can often remember. In a night terror, someone may seem frightened or active while
       asleep and have little memory of it afterwards.
@@ -15799,6 +16709,8 @@ guides:
       injury or breathing problems.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/nightmares-and-night-terrors-in-adults/
+    links:
+      Sleepwalking: /health/conditions/sleepwalking/
   noise-sensitivity-hyperacusis:
     reader_question:
       heading: What should I tell audiology about sound sensitivity?
@@ -15861,6 +16773,11 @@ guides:
     - Contact the orthodontic team for a broken appliance, wire that is injuring the mouth or ongoing pain. Ask who to contact for
       retainer problems after treatment finishes.
   penis-problems:
+    reader_question:
+      heading: Who should I contact about a penile symptom?
+      answer: For discharge or a possible sexual exposure, a sexual health clinic can advise on testing. A GP can assess
+        a new lump, skin change, urinary problem or ongoing pain. An inability to pass urine or a prolonged painful erection
+        needs urgent medical care. You can request privacy or a chaperone when booking.
     aliases: Penile symptoms, genital rash, discharge, foreskin and erection concerns
     summary: Changes such as pain, discharge, rash or a new lump can have different causes. Mention them to a GP or sexual health
       clinician to find the right assessment.
@@ -15886,6 +16803,9 @@ guides:
       review for unexplained discharge or sores.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/penis-problems/
+    links:
+      Sexually transmitted infections: /health/conditions/sexually-transmitted-infections/
+      Penile cancer: /health/conditions/penile-cancer/
   pins-and-needles:
     reader_question:
       heading: How can I describe exactly where the tingling is?
@@ -16016,6 +16936,11 @@ guides:
     links:
       Bleeding from the bottom (rectal bleeding): /health/conditions/bleeding-from-the-bottom-rectal-bleeding/
   salivary-gland-stones:
+    reader_question:
+      heading: What meal-related pattern helps assess salivary gland swelling?
+      answer: Note where swelling appears, whether pain starts with the first bites of a meal and how long it takes to settle
+        afterwards. Mention fever, discharge or difficulty swallowing. Ask the GP or dentist whether you need an examination
+        or referral. Avoid probing the opening with an object.
     aliases: Salivary stones, sialolithiasis, swelling under jaw at meals
     summary: A salivary gland stone can block the flow of saliva. Pain or swelling that increases during meals is a useful clue,
       particularly if it keeps recurring.
@@ -16075,6 +17000,11 @@ guides:
     links:
       Insomnia: /health/conditions/insomnia/
   sleepwalking:
+    reader_question:
+      heading: What should someone who sees me sleepwalking write down?
+      answer: Ask them to note the time, what you did, how long it lasted and any risk such as stairs or an outside door.
+        Mention sleep loss, new medicines or injuries to the GP. Discuss practical ways to make the route safer at night
+        without blocking a fire escape.
     aliases: Somnambulism, walking in sleep, sleepwalking in children or adults
     summary: Sleepwalking involves getting up or doing things while still asleep. Making the environment safe is important, particularly
       if someone could leave the house or hurt themselves.
@@ -16100,6 +17030,8 @@ guides:
       for help after a serious injury.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/sleepwalking/
+    links:
+      Nightmares and night terrors in adults: /health/conditions/nightmares-and-night-terrors-in-adults/
   smelly-urine:
     reader_question:
       heading: Which details matter when urine smells different?
@@ -16135,6 +17067,11 @@ guides:
     links:
       Urinary tract infections (UTIs): /health/conditions/urinary-tract-infections-uti/
   snoring:
+    reader_question:
+      heading: What should a bed partner note about my snoring?
+      answer: Ask whether the sound is steady or interrupted by pauses, gasps or choking noises and whether position makes
+        a difference. Tell the GP if you are very sleepy during the day or drowsy while driving. The sleep apnoea guide explains
+        what a clinic may ask when arranging overnight assessment.
     kind: symptom
     aliases: Loud snoring, noisy breathing during sleep, sleep apnoea warning signs
     summary: Snoring comes from vibration as air moves through a narrowed upper airway during sleep. Pauses in breathing, choking
@@ -16161,6 +17098,8 @@ guides:
       advice promptly.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/snoring/
+    links:
+      Obstructive sleep apnoea: /health/conditions/obstructive-sleep-apnoea/
   sore-or-dry-lips:
     reader_question:
       heading: What should I tell a pharmacist about persistently sore lips?
@@ -16194,6 +17133,11 @@ guides:
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/sore-or-dry-lips/
   sore-or-white-tongue:
+    reader_question:
+      heading: What should I show a dentist or GP about tongue changes?
+      answer: Point out exactly where the soreness or patch is, how long it has lasted and whether eating or swallowing is
+        affected. Bring a list of recent antibiotics, inhalers and mouth products. A patch that persists, bleeds or changes
+        needs examination before assuming it is thrush.
     kind: symptom
     aliases: White tongue coating, sore tongue, pale patches on tongue
     summary: A sore tongue or white coating can have several causes, including irritation, an infection or a change in the tongue's
@@ -16220,6 +17164,8 @@ guides:
       assessment if breathing becomes difficult.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/sore-or-white-tongue/
+    links:
+      Oral thrush (mouth thrush): /health/conditions/oral-thrush/
   sterilisation:
     reader_question:
       heading: Which questions help compare permanent contraception options?
@@ -16290,6 +17236,11 @@ guides:
     links:
       Conjunctivitis: /health/conditions/conjunctivitis/
   surfers-ear:
+    reader_question:
+      heading: What does an ENT clinician need to know about cold-water exposure?
+      answer: Give the years spent surfing, swimming or kayaking and describe any repeated blocked ears, infections or hearing
+        changes. Mention whether one side is worse and what ear protection you use. Ask whether an examination or hearing
+        test is needed and how to reduce future irritation.
     aliases: External auditory exostoses, bony ear canal growths, cold-water ear
     summary: Surfer's ear is bony growth in the ear canal associated with repeated cold-water exposure. It can trap water or wax
       and contribute to repeated ear infections.
@@ -16315,6 +17266,8 @@ guides:
       loss or severe pain with fever.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/surfers-ear/
+    links:
+      Earache: /health/conditions/earache/
   swallowing-pills:
     reader_question:
       heading: Can my pharmacist change a tablet that is difficult to swallow?
@@ -16477,6 +17430,11 @@ guides:
       Vitamin B12 or folate deficiency anaemia: /health/conditions/vitamin-b12-or-folate-deficiency-anaemia/
       Iron deficiency anaemia: /health/conditions/iron-deficiency-anaemia/
   vomiting-babies-children:
+    reader_question:
+      heading: What information helps when a baby or child keeps vomiting?
+      answer: Give the child's age, when they last kept a feed or drink down, when they last passed urine and whether they
+        seem alert. Mention the colour of vomit; green or bloody vomit needs urgent assessment. If your child is difficult
+        to wake, has breathing trouble or appears seriously unwell, seek emergency help.
     kind: symptom
     aliases: Child vomiting, baby throwing up, dehydration in children
     summary: Vomiting in a child is often short-lived. The child's age, hydration and whether the vomit is green, bloody or associated
@@ -16504,7 +17462,15 @@ guides:
       months. Call emergency services for severe deterioration.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/vomiting-babies-children/
+    links:
+      Dehydration: /health/conditions/dehydration/
+      Diarrhoea in babies and children: /health/conditions/diarrhoea-babies-children/
   watering-eyes:
+    reader_question:
+      heading: What should I describe when my eyes keep watering?
+      answer: Say whether one or both eyes water indoors as well as outside, and whether wind, screens or contact lenses
+        make it worse. Mention itching, discharge, pain and any change in sight. New pain, light sensitivity or reduced vision
+        warrants prompt eye assessment rather than trying repeated drops.
     kind: symptom
     aliases: Watery eyes, epiphora, blocked tear duct, tearing
     summary: Eyes can water when the surface is irritated or tears do not drain normally. New pain, redness or a change in vision
@@ -16531,6 +17497,9 @@ guides:
       injury or a change in sight.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/watering-eyes/
+    links:
+      Dry eyes: /health/conditions/dry-eyes/
+      Red eye: /health/conditions/red-eye/
   womens-health:
     reader_question:
       heading: Where can I go for a symptom, screening or contraception question?
@@ -16570,6 +17539,11 @@ guides:
       Cervical screening (CervicalCheck): /health/conditions/cervical-screening/
       Breast screening (BreastCheck): /health/conditions/breast-screening/
   womens-health-a-z:
+    reader_question:
+      heading: Should I use the A–Z or a symptoms guide?
+      answer: Use the A–Z when you know a name from a letter or appointment, such as endometriosis or colposcopy. If you
+        are trying to decide where to start with a change in bleeding, a contraception question or a screening invitation,
+        open the women's health overview for routes by concern.
     kind: service
     aliases: Women's health A to Z, menopause, period conditions, pelvic health
     summary: The women's health A to Z is a starting point for finding information on periods, pelvic symptoms, reproductive conditions
@@ -16596,6 +17570,10 @@ guides:
       pain, faintness or bleeding, seek emergency assessment.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/womens-health-a-z/
+    links:
+      Women's health: /health/conditions/womens-health/
+      Menopause: /health/conditions/menopause/
+      Cervical screening (CervicalCheck): /health/conditions/cervical-screening/
   worms-in-humans:
     reader_question:
       heading: What should I report if I think I saw a worm?
