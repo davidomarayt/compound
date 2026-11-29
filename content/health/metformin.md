@@ -1,15 +1,13 @@
 ---
-title: 'Metformin in Ireland: how it works, slow-release tablets and side effects'
+title: "Metformin: do I have standard or slow-release tablets?"
 slug: metformin
 pillar: health
 canonical_path: /health/medicines/metformin/
 date: '2026-11-19'
 research_checked: '2026-11-20'
 editorial_review_status: pending
-summary: Learn how metformin lowers blood glucose, how standard and slow-release tablets differ, and what to discuss
-  with your pharmacist or GP.
-meta_description: An Irish adult guide to metformin for type 2 diabetes, how it works, standard versus slow-release
-  tablets, side effects and when to ask for help.
+summary: "Check the formulation on your pack and bring it to the pharmacist if the instructions or tablet appearance have changed."
+meta_description: "Check the formulation on your pack and bring it to the pharmacist if the instructions or tablet appearance have changed."
 tags:
 - medicines
 - diabetes
@@ -43,9 +41,22 @@ medicine_search_aliases:
 - Glucophage
 - type 2 diabetes
 - HbA1c
+medicine_use: "Diabetes and weight management"
+medicine_conditions: ["type-2-diabetes"]
 ---
 
 **Metformin is a prescription medicine that helps lower blood glucose in type 2 diabetes.** It acts partly by reducing how much glucose the liver makes. It comes in standard and prolonged-release forms, with different instructions depending on the product and your prescription. [HSE metformin guide](https://www2.hse.ie/medicines/metformin/) · [HPRA prescribing information](https://assets.hpra.ie/products/Human/41736/Licence_PA1567-009-002_10042026154603.pdf)
+
+## How do standard and slow-release tablets differ?
+
+| Form | What the name means |
+|---|---|
+| Standard or immediate release | The tablet releases the medicine sooner. Depending on the prescription, doses may be split across the day. |
+| Slow release or prolonged release | The tablet is designed to release the medicine over a longer period. Some products are prescribed once daily. |
+
+Check your box and prescription for the exact dose and timing. HSE advice is to take metformin with or after food to reduce stomach side effects. Swallow prolonged-release tablets whole and ask a pharmacist before changing how you take them. [HSE directions](https://www2.hse.ie/medicines/metformin/how-and-when-to-take-metformin/) · [HPRA prolonged-release directions](https://assets.hpra.ie/products/Human/26561/Licence_PA0281-241-001_10122021143143.pdf)
+
+Condition guides: [Type 2 diabetes](/health/conditions/type-2-diabetes/).
 
 ## The Science Behind the Drug
 
@@ -56,15 +67,6 @@ The molecular explanation is still being worked out. One line of research looks 
 ### Glucose production in the liver, gut effects and monitoring
 
 Metformin reduces glucose output by the liver, and its effects also involve the gut and insulin-sensitive metabolism. Multiple cellular pathways have been proposed. Its action generally does not directly stimulate the pancreas to release insulin, which helps explain why hypoglycaemia is uncommon when metformin is used on its own. [DailyMed source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=235680e6-1c3e-45b8-902e-866583f1aef3)
-
-## How do standard and slow-release tablets differ?
-
-| Form | What the name means |
-|---|---|
-| Standard or immediate release | The tablet releases the medicine sooner. Depending on the prescription, doses may be split across the day. |
-| Slow release or prolonged release | The tablet is designed to release the medicine over a longer period. Some products are prescribed once daily. |
-
-Check your box and prescription for the exact dose and timing. HSE advice is to take metformin with or after food to reduce stomach side effects. Swallow prolonged-release tablets whole and ask a pharmacist before changing how you take them. [HSE directions](https://www2.hse.ie/medicines/metformin/how-and-when-to-take-metformin/) · [HPRA prolonged-release directions](https://assets.hpra.ie/products/Human/26561/Licence_PA0281-241-001_10122021143143.pdf)
 
 ## What side effects should you know about?
 
@@ -84,7 +86,6 @@ HbA1c summarises longer-term exposure to glucose, while finger-prick measurement
 |---|---|
 | HbA1c | longer-term glucose pattern |
 | Kidney function and B12 | suitability and potential adverse effects |
-
 
 ## Why does the release formulation matter?
 

@@ -1,12 +1,11 @@
 ---
-title: Codeine in Ireland | Opioid receptors, metabolism and why response varies
+title: "Does my codeine medicine also contain paracetamol?"
 slug: codeine
 pillar: health
 canonical_path: /health/medicines/codeine/
 date: '2026-11-19'
-summary: Opioid receptors, metabolism and why response varies.
-meta_description: Codeine explained for Irish readers. Opioid receptors, metabolism and why response varies. See
-  what to ask about safety and where to find the official leaflet.
+summary: "Check every active ingredient on both packs before combining painkillers. A brand name alone can hide an overlap."
+meta_description: "Check every active ingredient on both packs before combining painkillers. A brand name alone can hide an overlap."
 tags:
 - medicines
 - medicines-a-z
@@ -29,11 +28,19 @@ medicine_index_name: Codeine
 medicine_search_aliases:
 - opioid
 - co-codamol
+medicine_use: "Pain and inflammation"
+medicine_conditions: ["back-pain"]
 ---
 
 ## At a glance
 
 Codeine is an opioid found in some pain treatments. Some packs also contain paracetamol or another ingredient, which changes what you need to check for duplication. [HSE guide](https://www2.hse.ie/medicines/codeine/)
+
+## Two labels can hide the same painkiller
+
+One box may say codeine plus paracetamol and another may simply be branded as a pain or cold remedy. Both could contribute to total exposure. A practical check is to line up the boxes and write down every active ingredient, even where there is only one brand name on the front. Ask a pharmacist about overlap before taking them together. If there may have been a paracetamol overdose, seek urgent advice even when you feel well. [HSE codeine guidance](https://www2.hse.ie/medicines/codeine/) · [Paracetamol guide](/health/medicines/paracetamol/)
+
+Condition guides: [Back pain](/health/conditions/back-pain/).
 
 ## The Science Behind the Drug
 
@@ -52,7 +59,6 @@ Review whether there was meaningful pain relief or improvement in activity, and 
 | Opioid ingredient | check for codeine and other sedating medicines |
 | Other active ingredient | check the whole medicine list for duplication |
 
-
 ## How can a combination tablet hide a second medicine?
 
 The front of a pack may emphasise the brand. Read the active ingredients and check other products for the same ingredients before asking a pharmacist about combining them.
@@ -60,10 +66,6 @@ The front of a pack may emphasise the brand. Read the active ingredients and che
 ## When to ask for help or a medication review
 
 Combining opioids with alcohol, benzodiazepines or other sedatives can increase breathing risk. Abnormally slow breathing or inability to wake someone needs emergency help. [HSE patient guidance](https://www2.hse.ie/medicines/codeine/)
-
-## Two labels can hide the same painkiller
-
-One box may say codeine plus paracetamol and another may simply be branded as a pain or cold remedy. Both could contribute to total exposure. A practical check is to line up the boxes and write down every active ingredient, even where there is only one brand name on the front. Ask a pharmacist about overlap before taking them together. If there may have been a paracetamol overdose, seek urgent advice even when you feel well. [HSE codeine guidance](https://www2.hse.ie/medicines/codeine/) · [Paracetamol guide](/health/medicines/paracetamol/)
 
 ## Why one person gets more effect or more sleepiness
 

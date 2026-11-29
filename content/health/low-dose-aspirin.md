@@ -1,12 +1,11 @@
 ---
-title: Low-dose aspirin in Ireland | Platelets, thromboxane and prevention decisions
+title: "Why have I been prescribed low-dose aspirin?"
 slug: low-dose-aspirin
 pillar: health
 canonical_path: /health/medicines/low-dose-aspirin/
 date: '2026-11-19'
-summary: Platelets, thromboxane and prevention decisions.
-meta_description: Low-dose aspirin explained for Irish readers. Platelets, thromboxane and prevention decisions.
-  See what to ask about safety and where to find the official leaflet.
+summary: "Ask which event the prescription aims to prevent and how your clinician has weighed the benefit against bleeding risk."
+meta_description: "Ask which event the prescription aims to prevent and how your clinician has weighed the benefit against bleeding risk."
 tags:
 - medicines
 - medicines-a-z
@@ -33,11 +32,22 @@ medicine_index_name: Low-dose aspirin
 medicine_search_aliases:
 - acetylsalicylic acid
 - antiplatelet
+medicine_use: "Heart and circulation"
+medicine_conditions: ["coronary-heart-disease-chd"]
 ---
 
 ## At a glance
 
 Low-dose aspirin is an antiplatelet medicine. The balance of benefit and harm depends strongly on the reason it was prescribed, including whether someone has already had a vascular event. [HSE guide](https://www2.hse.ie/medicines/low-dose-aspirin/)
+
+## Two different prevention questions
+
+| What to check | Why it matters |
+|---|---|
+| After an event | what is my reason for ongoing antiplatelet treatment? |
+| Before any event | how would my baseline risk and bleeding history affect the decision? |
+
+Condition guides: [Coronary heart disease (CHD)](/health/conditions/coronary-heart-disease-chd/).
 
 ## The Science Behind the Drug
 
@@ -50,14 +60,6 @@ Platelets use cyclo-oxygenase-1, also called COX-1, to make thromboxane A2. This
 For people with established vascular disease, evidence is often about preventing another event. For people without it, the starting risk differs and serious bleeding must be weighed against any reduction in vascular events. Look for absolute risks over a stated period when comparing studies.
 
 In ASPREE, 19,114 generally healthy older adults without established cardiovascular disease were followed for a median of 4.7 years. The rates of cardiovascular events were 10.7 with aspirin and 11.3 with placebo per 1,000 person-years. The difference was not statistically clear. Major bleeding rates were 8.6 and 6.2 per 1,000 person-years respectively. A person-year measures time under observation, so these rates are not the same as five-year risks per 1,000 people. The trial addressed prevention of a first event in this group. [ASPREE trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC6289056/)
-
-## Two different prevention questions
-
-| What to check | Why it matters |
-|---|---|
-| After an event | what is my reason for ongoing antiplatelet treatment? |
-| Before any event | how would my baseline risk and bleeding history affect the decision? |
-
 
 ## Why do prevention studies report bleeding and vascular events separately?
 

@@ -1,12 +1,11 @@
 ---
-title: Pantoprazole in Ireland | Proton pump inhibition and indication-specific review
+title: "Why am I taking pantoprazole if I have no heartburn?"
 slug: pantoprazole
 pillar: health
 canonical_path: /health/medicines/pantoprazole/
 date: '2026-11-19'
-summary: Proton pump inhibition and indication-specific review.
-meta_description: Pantoprazole explained for Irish readers. Proton pump inhibition and indication-specific review.
-  See what to ask about safety and where to find the official leaflet.
+summary: "Ask whether the prescription is for symptoms, healing or stomach protection before discussing a change with your prescriber."
+meta_description: "Ask whether the prescription is for symptoms, healing or stomach protection before discussing a change with your prescriber."
 tags:
 - medicines
 - medicines-a-z
@@ -32,11 +31,22 @@ medicine_search_aliases:
 - Protium
 - PPI
 - reflux
+medicine_use: "Digestion and reflux"
+medicine_conditions: ["heartburn-and-acid-reflux"]
 ---
 
 ## At a glance
 
 Pantoprazole treats selected acid-related conditions. It comes in different formulations; review plans depend on the clinical reason for acid suppression. [HSE guide](https://www2.hse.ie/medicines/pantoprazole/)
+
+## Ask why this product appears on the list
+
+| What to check | Why it matters |
+|---|---|
+| Short-term course | what condition is being treated? |
+| Continuing treatment | what ongoing risk or symptom supports it? |
+
+Condition guides: [Heartburn and acid reflux](/health/conditions/heartburn-and-acid-reflux/).
 
 ## The Science Behind the Drug
 
@@ -47,14 +57,6 @@ Pantoprazole concentrates in the acidic secretion channel of the stomach’s par
 ## What the evidence measures
 
 Reflux relief and prevention of an ulcer complication are distinct outcomes. For long-term use, ask at review what indication still applies and what the prescriber wants monitored.
-
-## Ask why this product appears on the list
-
-| What to check | Why it matters |
-|---|---|
-| Short-term course | what condition is being treated? |
-| Continuing treatment | what ongoing risk or symptom supports it? |
-
 
 ## Does a normal day without symptoms tell me I can stop?
 

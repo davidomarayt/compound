@@ -13,7 +13,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":{{ (site_url ~ '/')|tojson }}},{"@type":"ListItem","position":2,"name":"Health","item":{{ (site_url ~ '/health/')|tojson }}},{"@type":"ListItem","position":3,"name":"Common Medicines","item":{{ hub_url|tojson }}}]}</script>
 {% endblock %}
 {% block post_styles %}
-<link rel="stylesheet" href="/static/medicines.css?v=5">
+<link rel="stylesheet" href="/static/medicines.css?v=6">
 <script defer src="/static/medicines.js?v=2"></script>
 {% endblock %}
 {% block content %}
@@ -47,6 +47,23 @@
     </form>
   </header>
 
+  {% set uses = guides|selectattr("medicine_use")|list %}
+  {% if uses %}
+  <section class="medicines-uses" aria-labelledby="medicine-uses-heading">
+    <h2 id="medicine-uses-heading">Browse by what the medicine is used for</h2>
+    <div class="medicines-use-list">
+      {% for use, entries in uses|groupby("medicine_use") %}
+      <details>
+        <summary>{{ use }}</summary>
+        <ul>{% for guide in entries %}
+          <li><a href="{{ guide.url }}">{{ guide.medicine_index_name or medicines.get(guide.slug, (guide.title, ''))[0] }}</a></li>
+        {% endfor %}</ul>
+      </details>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
   <div class="medicines-dashboard">
     <section aria-labelledby="medicine-guides-heading">
       <div class="medicines-section-heading">
@@ -59,7 +76,7 @@
           <h3 id="medicines-a-z-heading">Medicines A–Z</h3>
           <ul class="medicines-az-list">
           {% for guide in az_guides %}
-            <li data-medicine-guide data-search="{{ guide.medicine_index_name }} {{ guide.medicine_search_aliases|join(' ') }}">
+            <li data-medicine-guide data-search="{{ guide.medicine_index_name }} {{ guide.medicine_search_aliases|join(' ') }} {{ guide.medicine_use }} {{ guide.medicine_conditions|join(' ')|replace('-', ' ') }}">
               <a href="{{ guide.url }}"><strong>{{ guide.medicine_index_name }}</strong><span>{{ guide.summary }}</span></a>
             </li>
           {% endfor %}
@@ -86,7 +103,7 @@
           <div class="medicines-guides">
           {% for guide in group_guides %}
             {% set name, brand = medicines.get(guide.slug, (guide.title, '')) %}
-            <article class="medicines-guide" data-medicine-guide data-search="{{ name }} {{ brand }} {{ guide.title }}">
+            <article class="medicines-guide" data-medicine-guide data-search="{{ name }} {{ brand }} {{ guide.title }} {{ guide.medicine_use }} {{ guide.medicine_conditions|join(' ')|replace('-', ' ') }}">
               {% if guide.image %}
               <img src="{{ guide.image }}" alt="{{ guide.image_alt }}" width="1200" height="675">
               {% endif %}

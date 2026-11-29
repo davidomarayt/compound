@@ -1,12 +1,11 @@
 ---
-title: Esomeprazole in Ireland | The stomach proton pump and time to acid suppression
+title: "Why am I taking esomeprazole, and what should I review?"
 slug: esomeprazole
 pillar: health
 canonical_path: /health/medicines/esomeprazole/
 date: '2026-11-19'
-summary: The stomach proton pump and time to acid suppression.
-meta_description: Esomeprazole explained for Irish readers. The stomach proton pump and time to acid suppression.
-  See what to ask about safety and where to find the official leaflet.
+summary: "Ask whether the aim is reflux relief, healing or stomach protection. That helps explain what a follow-up should cover."
+meta_description: "Ask whether the aim is reflux relief, healing or stomach protection. That helps explain what a follow-up should cover."
 tags:
 - medicines
 - medicines-a-z
@@ -34,11 +33,22 @@ medicine_search_aliases:
 - Nexium
 - PPI
 - reflux
+medicine_use: "Digestion and reflux"
+medicine_conditions: ["heartburn-and-acid-reflux"]
 ---
 
 ## At a glance
 
 Esomeprazole is a proton pump inhibitor used for acid-related disorders. It is one specific molecular form of omeprazole and has its own product information. [HSE guide](https://www2.hse.ie/medicines/esomeprazole/)
+
+## Identify the intended outcome
+
+| What to check | Why it matters |
+|---|---|
+| Relief | record the frequency and pattern of reflux symptoms |
+| Protection or healing | ask what condition and review date the prescription addresses |
+
+Condition guides: [Heartburn and acid reflux](/health/conditions/heartburn-and-acid-reflux/).
 
 ## The Science Behind the Drug
 
@@ -49,14 +59,6 @@ After absorption, the drug reaches acid-secreting parietal cells. The acidic env
 ## What the evidence measures
 
 Symptoms, healing of acid-related injury and protection from bleeding are different outcomes. A person taking it as part of ulcer treatment may have a different review plan from someone taking it for reflux symptoms.
-
-## Identify the intended outcome
-
-| What to check | Why it matters |
-|---|---|
-| Relief | record the frequency and pattern of reflux symptoms |
-| Protection or healing | ask what condition and review date the prescription addresses |
-
 
 ## How is it different from omeprazole?
 

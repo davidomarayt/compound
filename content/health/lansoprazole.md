@@ -1,12 +1,11 @@
 ---
-title: Lansoprazole in Ireland | Acid pump blockade and why formulations matter
+title: "Lansoprazole: what if my capsule or tablet looks different?"
 slug: lansoprazole
 pillar: health
 canonical_path: /health/medicines/lansoprazole/
 date: '2026-11-19'
-summary: Acid pump blockade and why formulations matter.
-meta_description: Lansoprazole explained for Irish readers. Acid pump blockade and why formulations matter. See
-  what to ask about safety and where to find the official leaflet.
+summary: "Check the exact formulation with your pharmacist before changing how you take it, especially if swallowing is difficult."
+meta_description: "Check the exact formulation with your pharmacist before changing how you take it, especially if swallowing is difficult."
 tags:
 - medicines
 - medicines-a-z
@@ -32,11 +31,22 @@ medicine_search_aliases:
 - Zoton
 - PPI
 - reflux
+medicine_use: "Digestion and reflux"
+medicine_conditions: ["heartburn-and-acid-reflux"]
 ---
 
 ## At a glance
 
 Lansoprazole is a proton pump inhibitor used in acid-related conditions. Formulation and treatment duration should match the reason for use and the product supplied. [HSE guide](https://www2.hse.ie/medicines/lansoprazole/)
+
+## Understand a formulation switch
+
+| What to check | Why it matters |
+|---|---|
+| Capsule or dispersible tablet | check the package instructions for that product |
+| Temporary or ongoing use | confirm the reason and review date |
+
+Condition guides: [Heartburn and acid reflux](/health/conditions/heartburn-and-acid-reflux/).
 
 ## The Science Behind the Drug
 
@@ -47,14 +57,6 @@ Lansoprazole reaches the gastric parietal cell, where an acidic compartment acti
 ## What the evidence measures
 
 Reflux symptoms may change over a different timeframe from ulcer healing. Some prescriptions are part of a wider strategy for an infection or protection against another medicine. Check what the treatment is intended to achieve.
-
-## Understand a formulation switch
-
-| What to check | Why it matters |
-|---|---|
-| Capsule or dispersible tablet | check the package instructions for that product |
-| Temporary or ongoing use | confirm the reason and review date |
-
 
 ## Why do some products have a gastro-resistant label?
 

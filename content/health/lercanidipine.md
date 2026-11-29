@@ -1,12 +1,11 @@
 ---
-title: Lercanidipine in Ireland | Calcium channel blockade and exposure-sensitive interactions
+title: "Why do lercanidipine instructions mention food?"
 slug: lercanidipine
 pillar: health
 canonical_path: /health/medicines/lercanidipine/
 date: '2026-11-19'
-summary: Calcium channel blockade and exposure-sensitive interactions.
-meta_description: Lercanidipine explained for Irish readers. Calcium channel blockade and exposure-sensitive interactions.
-  See what to ask about safety and where to find the official leaflet.
+summary: "Check the directions for meals on your own pack and show your pharmacist any new medicines when reviewing your routine."
+meta_description: "Check the directions for meals on your own pack and show your pharmacist any new medicines when reviewing your routine."
 tags:
 - medicines
 - medicines-a-z
@@ -29,11 +28,19 @@ research_checked: '2026-11-20'
 editorial_review_status: pending
 medicine_index_name: Lercanidipine
 medicine_search_aliases: []
+medicine_use: "Heart and circulation"
+medicine_conditions: ["high-blood-pressure-hypertension"]
 ---
 
 ## At a glance
 
 Lercanidipine is a dihydropyridine calcium channel blocker used for high blood pressure. It belongs to the same family as amlodipine, with its own food and interaction instructions. [HSE guide](https://www2.hse.ie/medicines/lercanidipine/)
+
+## Why do product instructions mention food?
+
+The circumstances in which the tablet is taken can change systemic exposure. Bring the pack to the pharmacist if your routine is difficult or another medicine has been prescribed.
+
+Condition guides: [High blood pressure (hypertension)](/health/conditions/high-blood-pressure-hypertension/).
 
 ## The Science Behind the Drug
 
@@ -51,11 +58,6 @@ Serial home blood pressure readings and a symptom record help separate treatment
 |---|---|
 | Medicine pack | name and strength |
 | Interaction list | new prescriptions and any grapefruit products |
-
-
-## Why do product instructions mention food?
-
-The circumstances in which the tablet is taken can change systemic exposure. Bring the pack to the pharmacist if your routine is difficult or another medicine has been prescribed.
 
 ## When to ask for help or a medication review
 

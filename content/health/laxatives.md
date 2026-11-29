@@ -1,12 +1,11 @@
 ---
-title: Laxatives in Ireland | Water, fibre, bowel movement and differences between types
+title: "Which details help a pharmacist advise me about laxatives?"
 slug: laxatives
 pillar: health
 canonical_path: /health/medicines/laxatives/
 date: '2026-11-19'
-summary: Water, fibre, bowel movement and differences between types.
-meta_description: Laxatives explained for Irish readers. Water, fibre, bowel movement and differences between types.
-  See what to ask about safety and where to find the official leaflet.
+summary: "Describe stool consistency, straining, how long the problem has lasted and what you have already tried."
+meta_description: "Describe stool consistency, straining, how long the problem has lasted and what you have already tried."
 tags:
 - medicines
 - medicines-a-z
@@ -27,11 +26,22 @@ research_checked: '2026-11-20'
 editorial_review_status: pending
 medicine_index_name: Laxatives
 medicine_search_aliases: []
+medicine_use: "Digestion and reflux"
+medicine_conditions: ["constipation"]
 ---
 
 ## At a glance
 
 Laxatives are used for constipation and certain other indications. How they work and how rapidly they act depend on the active ingredient and route. [HSE guide](https://www2.hse.ie/medicines/laxatives/)
+
+## Describe the problem before picking a product
+
+| What to check | Why it matters |
+|---|---|
+| Stool | record hardness, consistency and frequency |
+| Symptoms | note straining, pain, bloating and recent medicine changes |
+
+Condition guides: [Constipation](/health/conditions/constipation/).
 
 ## The Science Behind the Drug
 
@@ -42,14 +52,6 @@ Bulk-forming products hold water and increase stool bulk. Osmotic laxatives reta
 ## What the evidence measures
 
 A useful outcome is easier bowel movements with less straining, not simply a higher count. New symptoms, effects of other medicines and duration of constipation all inform the review.
-
-## Describe the problem before picking a product
-
-| What to check | Why it matters |
-|---|---|
-| Stool | record hardness, consistency and frequency |
-| Symptoms | note straining, pain, bloating and recent medicine changes |
-
 
 ## What is worth recording besides the number of bowel movements?
 

@@ -1,12 +1,11 @@
 ---
-title: NSAIDs in Ireland | Cyclo-oxygenase, inflammation and where risk comes from
+title: "Am I taking two NSAID painkillers without realising it?"
 slug: nsaids
 pillar: health
 canonical_path: /health/medicines/nsaids/
 date: '2026-11-19'
-summary: Cyclo-oxygenase, inflammation and where risk comes from.
-meta_description: NSAIDs explained for Irish readers. Cyclo-oxygenase, inflammation and where risk comes from. See
-  what to ask about safety and where to find the official leaflet.
+summary: "List the active ingredients in tablets, gels and over-the-counter products before adding another anti-inflammatory."
+meta_description: "List the active ingredients in tablets, gels and over-the-counter products before adding another anti-inflammatory."
 tags:
 - medicines
 - medicines-a-z
@@ -28,11 +27,22 @@ medicine_search_aliases:
 - ibuprofen
 - naproxen
 - anti-inflammatory
+medicine_use: "Pain and inflammation"
+medicine_conditions: ["sprains-and-strains"]
 ---
 
 ## At a glance
 
 Non-steroidal anti-inflammatory drugs are used for pain and inflammation. Oral and topical products have different exposure, and medicines within the class have different safety profiles. [HSE guide](https://www2.hse.ie/medicines/nsaids/)
+
+## Check your list for duplicate NSAIDs
+
+| What to check | Why it matters |
+|---|---|
+| Prescriptions | list any tablets, capsules and gels by ingredient |
+| Over-the-counter items | check combination cold and pain products |
+
+Condition guides: [Sprains and strains](/health/conditions/sprains-and-strains/).
 
 ## The Science Behind the Drug
 
@@ -43,14 +53,6 @@ COX enzymes help make prostaglandins. Reducing prostaglandin production can redu
 ## What the evidence measures
 
 Look for a meaningful change in movement or the activity that prompted treatment. Evidence varies by condition, duration and formulation. A short-term pain score does not measure the chance of gastrointestinal or kidney complications.
-
-## Check your list for duplicate NSAIDs
-
-| What to check | Why it matters |
-|---|---|
-| Prescriptions | list any tablets, capsules and gels by ingredient |
-| Over-the-counter items | check combination cold and pain products |
-
 
 ## Why include gels at a medicines review?
 
