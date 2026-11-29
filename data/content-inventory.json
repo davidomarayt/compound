@@ -68,6 +68,21 @@
         "status": "published"
       },
       {
+        "title": "After a steroid injection, what should I record about my joint?",
+        "url": "/health/medicines/steroid-injections/",
+        "source": "content/health/steroid-injections.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "steroid-injections",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
         "title": "AI therapy in Ireland: 61% say they use AI for mental health — but what does the evidence actually show?",
         "url": "/news/ai-therapy-ireland-chatgpt-mental-health/",
         "source": "content/happiness/ai-therapy-ireland-chatgpt-mental-health.md",
@@ -123,21 +138,6 @@
           "stocks",
           "company-research",
           "abnb"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Allopurinol in Ireland | Xanthine oxidase, urate and gout",
-        "url": "/health/medicines/allopurinol/",
-        "source": "content/health/allopurinol.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "allopurinol",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -212,6 +212,21 @@
           "stock-googl",
           "googl",
           "editorial"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Am I taking two NSAID painkillers without realising it?",
+        "url": "/health/medicines/nsaids/",
+        "source": "content/health/nsaids.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "nsaids",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -326,7 +341,7 @@
         "status": "published"
       },
       {
-        "title": "Amitriptyline for depression in Ireland | A tricyclic antidepressant and its different receptor effects",
+        "title": "Amitriptyline for depression: how can I tell if it is helping?",
         "url": "/health/medicines/amitriptyline-for-depression/",
         "source": "content/health/amitriptyline-for-depression.md",
         "kind": "Editorial article / guide",
@@ -341,7 +356,7 @@
         "status": "published"
       },
       {
-        "title": "Amitriptyline for pain and migraine in Ireland | Pain signalling and migraine prevention",
+        "title": "Amitriptyline for pain or migraine: what should I put in a diary?",
         "url": "/health/medicines/amitriptyline-for-pain-and-migraine/",
         "source": "content/health/amitriptyline-for-pain-and-migraine.md",
         "kind": "Editorial article / guide",
@@ -356,7 +371,7 @@
         "status": "published"
       },
       {
-        "title": "Amlodipine in Ireland | Calcium channels, blood vessels and ankle swelling",
+        "title": "Amlodipine and swollen ankles: what should I tell my GP?",
         "url": "/health/medicines/amlodipine/",
         "source": "content/health/amlodipine.md",
         "kind": "Editorial article / guide",
@@ -371,7 +386,7 @@
         "status": "published"
       },
       {
-        "title": "Amoxicillin in Ireland: how it works, prescriptions and penicillin allergy",
+        "title": "Amoxicillin and penicillin allergy: what should I tell my prescriber?",
         "url": "/health/medicines/amoxicillin/",
         "source": "content/health/amoxicillin.md",
         "kind": "Editorial article / guide",
@@ -440,21 +455,6 @@
           "autonomous-vessels",
           "navy",
           "defence-tech"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Antacids in Ireland | Neutralising stomach acid and adding a reflux barrier",
-        "url": "/health/medicines/antacids/",
-        "source": "content/health/antacids.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "antacids",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -731,57 +731,12 @@
         "status": "published"
       },
       {
-        "title": "Antibiotics in Ireland | How bacterial targets and resistance shape treatment",
-        "url": "/health/medicines/antibiotics/",
-        "source": "content/health/antibiotics.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "antibiotics",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Antidepressants in Ireland | Transporters, receptors and the time course of treatment",
-        "url": "/health/medicines/antidepressants/",
-        "source": "content/health/antidepressants.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "antidepressants",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Antifungal medicines in Ireland | Fungal membranes, cell walls and treatment route",
+        "title": "Antifungal medicines: is the infection on skin, nails or in the mouth?",
         "url": "/health/medicines/antifungal-medicines/",
         "source": "content/health/antifungal-medicines.md",
         "kind": "Editorial article / guide",
         "category": "Health",
         "slug": "antifungal-medicines",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Antihistamines in Ireland | Histamine signalling and why some tablets cause drowsiness",
-        "url": "/health/medicines/antihistamines/",
-        "source": "content/health/antihistamines.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "antihistamines",
         "date": "2026-11-19",
         "reviewed": "",
         "tags": [
@@ -1045,21 +1000,6 @@
         "status": "published"
       },
       {
-        "title": "Beta blockers in Ireland | Adrenaline signals, heart rate and differences between products",
-        "url": "/health/medicines/beta-blockers/",
-        "source": "content/health/beta-blockers.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "beta-blockers",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
         "title": "Binance Investigates Suspected Hack as Billions in Crypto Are Frozen",
         "url": "/news/binance-hack-october-2026/",
         "source": "content/wealth/binance-hack-october-2026.md",
@@ -1185,21 +1125,6 @@
           "stocks",
           "company-research",
           "ba"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Bronchodilators in Ireland | Relaxing the airway by two different routes",
-        "url": "/health/medicines/bronchodilators/",
-        "source": "content/health/bronchodilators.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "bronchodilators",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -1347,6 +1272,53 @@
         "status": "published"
       },
       {
+        "title": "Can cetirizine make me drowsy?",
+        "url": "/health/medicines/cetirizine/",
+        "source": "content/health/cetirizine.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "cetirizine",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "allergies",
+          "cetirizine"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Can diazepam still affect me the next morning?",
+        "url": "/health/medicines/diazepam/",
+        "source": "content/health/diazepam.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "diazepam",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Can I take ibuprofen with my other medicines?",
+        "url": "/health/medicines/ibuprofen/",
+        "source": "content/health/ibuprofen.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "ibuprofen",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "pain-relief",
+          "ibuprofen"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Can Xbox grow again while Microsoft sells fewer consoles?",
         "url": "/wealth/microsoft-xbox-content-recovery/",
         "source": "content/wealth/microsoft-xbox-content-recovery.md",
@@ -1468,22 +1440,6 @@
         "status": "published"
       },
       {
-        "title": "Cetirizine in Ireland: what it’s used for and can it make you drowsy?",
-        "url": "/health/medicines/cetirizine/",
-        "source": "content/health/cetirizine.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "cetirizine",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "allergies",
-          "cetirizine"
-        ],
-        "status": "published"
-      },
-      {
         "title": "Changing Jobs and Pension Transfers in Ireland",
         "url": "/wealth/changing-jobs-transfer-pension-ireland/",
         "source": "content/wealth/changing-jobs-transfer-pension-ireland.md",
@@ -1563,6 +1519,21 @@
           "codex",
           "artificial-intelligence",
           "ai-pricing"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Children’s paracetamol: which strength and measuring syringe do I have?",
+        "url": "/health/medicines/paracetamol-for-children/",
+        "source": "content/health/paracetamol-for-children.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "paracetamol-for-children",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -1679,21 +1650,6 @@
         "status": "published"
       },
       {
-        "title": "Clopidogrel in Ireland | P2Y12 signalling and how the liver activates the drug",
-        "url": "/health/medicines/clopidogrel/",
-        "source": "content/health/clopidogrel.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "clopidogrel",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
         "title": "Closing on a House in Ireland: Keys, First Payments and What Comes Next",
         "url": "/wealth/closing-buying-home-ireland/",
         "source": "content/wealth/closing-buying-home-ireland.md",
@@ -1709,21 +1665,6 @@
           "local property tax",
           "mortgage",
           "home ownership"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Codeine in Ireland | Opioid receptors, metabolism and why response varies",
-        "url": "/health/medicines/codeine/",
-        "source": "content/health/codeine.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "codeine",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -1745,7 +1686,7 @@
         "status": "published"
       },
       {
-        "title": "Continuous combined HRT in Ireland | Oestrogen and continuous protection of the womb lining",
+        "title": "Continuous combined HRT: how do I keep track of both hormones?",
         "url": "/health/medicines/continuous-combined-hrt/",
         "source": "content/health/continuous-combined-hrt.md",
         "kind": "Editorial article / guide",
@@ -1932,21 +1873,6 @@
         "status": "published"
       },
       {
-        "title": "Diazepam in Ireland | GABA signalling, sedation and persistence",
-        "url": "/health/medicines/diazepam/",
-        "source": "content/health/diazepam.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "diazepam",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
         "title": "Did Claude Solve the Riemann Hypothesis? What the Proof Claim Says",
         "url": "/news/claude-riemann-hypothesis-proof/",
         "source": "content/wealth/claude-riemann-hypothesis-proof.md",
@@ -2080,6 +2006,37 @@
         "status": "published"
       },
       {
+        "title": "Does my codeine medicine also contain paracetamol?",
+        "url": "/health/medicines/codeine/",
+        "source": "content/health/codeine.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "codeine",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Does my cold or flu medicine already contain paracetamol?",
+        "url": "/health/medicines/paracetamol/",
+        "source": "content/health/paracetamol.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "paracetamol",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "pain-relief",
+          "paracetamol"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Dublin Theatre Festival 2026: what’s on, when it runs and how to plan a visit",
         "url": "/news/dublin-theatre-festival-2026-guide/",
         "source": "content/happiness/dublin-theatre-festival-2026-guide.md",
@@ -2113,21 +2070,6 @@
           "stocks",
           "company-research",
           "duk"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Duloxetine in Ireland | Serotonin, noradrenaline and pain-modulating pathways",
-        "url": "/health/medicines/duloxetine/",
-        "source": "content/health/duloxetine.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "duloxetine",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -2320,27 +2262,12 @@
         "status": "published"
       },
       {
-        "title": "Escitalopram in Ireland | The serotonin transporter and the delay in symptom change",
+        "title": "Escitalopram: what changes should I report in the first weeks?",
         "url": "/health/medicines/escitalopram/",
         "source": "content/health/escitalopram.md",
         "kind": "Editorial article / guide",
         "category": "Health",
         "slug": "escitalopram",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Esomeprazole in Ireland | The stomach proton pump and time to acid suppression",
-        "url": "/health/medicines/esomeprazole/",
-        "source": "content/health/esomeprazole.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "esomeprazole",
         "date": "2026-11-19",
         "reviewed": "",
         "tags": [
@@ -2443,7 +2370,7 @@
         "status": "published"
       },
       {
-        "title": "Ferrous fumarate in Ireland | Iron absorption, haemoglobin and the difference between two blood tests",
+        "title": "Ferrous fumarate: which iron blood test am I looking at?",
         "url": "/health/medicines/ferrous-fumarate/",
         "source": "content/health/ferrous-fumarate.md",
         "kind": "Editorial article / guide",
@@ -2475,21 +2402,6 @@
           "prsa",
           "standard-fund-threshold",
           "tax"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Finding your patient information leaflet in Ireland | Read the exact Irish leaflet and locate the pharmacology",
-        "url": "/health/medicines/how-to-find-your-patient-information-leaflet-online/",
-        "source": "content/health/how-to-find-your-patient-information-leaflet-online.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "how-to-find-your-patient-information-leaflet-online",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -2545,21 +2457,6 @@
           "mortgage rates",
           "cashback",
           "home buying"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Folic acid in Ireland | Folate metabolism, new cells and two distinct uses",
-        "url": "/health/medicines/folic-acid/",
-        "source": "content/health/folic-acid.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "folic-acid",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -2620,7 +2517,7 @@
         "status": "published"
       },
       {
-        "title": "Furosemide in Ireland | Salt transport in the kidney and monitoring fluid balance",
+        "title": "Furosemide: what should I track besides passing more urine?",
         "url": "/health/medicines/furosemide/",
         "source": "content/health/furosemide.md",
         "kind": "Editorial article / guide",
@@ -2988,21 +2885,6 @@
         "status": "published"
       },
       {
-        "title": "Hormone replacement therapy (HRT) in Ireland | Systemic and local hormone effects during menopause",
-        "url": "/health/medicines/hrt/",
-        "source": "content/health/hrt.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "hrt",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
         "title": "House Extension Planning Permission Ireland: The 45 m² Rule Explained",
         "url": "/wealth/house-extension-planning-permission-ireland/",
         "source": "content/wealth/house-extension-planning-permission-ireland.md",
@@ -3059,34 +2941,62 @@
         "status": "published"
       },
       {
-        "title": "How does Mounjaro work? Tirzepatide and the science of GIP and GLP-1",
-        "url": "/health/medicines/tirzepatide/",
-        "source": "content/health/tirzepatide.md",
+        "title": "How can I tell whether duloxetine is helping me?",
+        "url": "/health/medicines/duloxetine/",
+        "source": "content/health/duloxetine.md",
         "kind": "Editorial article / guide",
         "category": "Health",
-        "slug": "tirzepatide",
+        "slug": "duloxetine",
         "date": "2026-11-19",
         "reviewed": "",
         "tags": [
           "medicines",
-          "glp-1",
-          "tirzepatide"
+          "medicines-a-z"
         ],
         "status": "published"
       },
       {
-        "title": "How does semaglutide work? Ozempic, Wegovy and Rybelsus explained",
-        "url": "/health/medicines/semaglutide/",
-        "source": "content/health/semaglutide.md",
+        "title": "How can I tell whether zopiclone is helping my sleep?",
+        "url": "/health/medicines/zopiclone/",
+        "source": "content/health/zopiclone.md",
         "kind": "Editorial article / guide",
         "category": "Health",
-        "slug": "semaglutide",
+        "slug": "zopiclone",
         "date": "2026-11-19",
         "reviewed": "",
         "tags": [
           "medicines",
-          "glp-1",
-          "semaglutide"
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "How do I find the Irish leaflet for my exact medicine?",
+        "url": "/health/medicines/how-to-find-your-patient-information-leaflet-online/",
+        "source": "content/health/how-to-find-your-patient-information-leaflet-online.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "how-to-find-your-patient-information-leaflet-online",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "How does Utrogestan fit into my HRT schedule?",
+        "url": "/health/medicines/utrogestan/",
+        "source": "content/health/utrogestan.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "utrogestan",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -3128,6 +3038,22 @@
           "weight-management",
           "medicines",
           "ireland"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "How long does omeprazole take to help heartburn?",
+        "url": "/health/medicines/omeprazole/",
+        "source": "content/health/omeprazole.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "omeprazole",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "digestive-health",
+          "omeprazole"
         ],
         "status": "published"
       },
@@ -4257,6 +4183,22 @@
         "status": "published"
       },
       {
+        "title": "Is orforglipron (Foundayo) available in Ireland?",
+        "url": "/health/medicines/orforglipron/",
+        "source": "content/health/orforglipron.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "orforglipron",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "glp-1",
+          "orforglipron"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Is switching your mortgage worth it in Ireland? A worked €250,000 example",
         "url": "/wealth/is-switching-your-mortgage-worth-it-ireland/",
         "source": "content/wealth/is-switching-your-mortgage-worth-it-ireland.md",
@@ -4388,27 +4330,12 @@
         "status": "published"
       },
       {
-        "title": "Lansoprazole in Ireland | Acid pump blockade and why formulations matter",
+        "title": "Lansoprazole: what if my capsule or tablet looks different?",
         "url": "/health/medicines/lansoprazole/",
         "source": "content/health/lansoprazole.md",
         "kind": "Editorial article / guide",
         "category": "Health",
         "slug": "lansoprazole",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Laxatives in Ireland | Water, fibre, bowel movement and differences between types",
-        "url": "/health/medicines/laxatives/",
-        "source": "content/health/laxatives.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "laxatives",
         "date": "2026-11-19",
         "reviewed": "",
         "tags": [
@@ -4454,36 +4381,6 @@
           "marketing",
           "toys",
           "retail"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Lercanidipine in Ireland | Calcium channel blockade and exposure-sensitive interactions",
-        "url": "/health/medicines/lercanidipine/",
-        "source": "content/health/lercanidipine.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "lercanidipine",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Levothyroxine in Ireland | Thyroid feedback, absorption and how to interpret TSH",
-        "url": "/health/medicines/levothyroxine/",
-        "source": "content/health/levothyroxine.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "levothyroxine",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -4581,7 +4478,7 @@
         "status": "published"
       },
       {
-        "title": "Liraglutide (Saxenda): what it is and how it works",
+        "title": "Liraglutide and Saxenda: which product have I been prescribed?",
         "url": "/health/medicines/liraglutide/",
         "source": "content/health/liraglutide.md",
         "kind": "Editorial article / guide",
@@ -4597,7 +4494,7 @@
         "status": "published"
       },
       {
-        "title": "Lithium in Ireland | Brain signalling and a narrow therapeutic range",
+        "title": "Lithium blood tests: why does the time of my last dose matter?",
         "url": "/health/medicines/lithium/",
         "source": "content/health/lithium.md",
         "kind": "Editorial article / guide",
@@ -4700,21 +4597,6 @@
           "attractiveness",
           "social-media",
           "health"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Low-dose aspirin in Ireland | Platelets, thromboxane and prevention decisions",
-        "url": "/health/medicines/low-dose-aspirin/",
-        "source": "content/health/low-dose-aspirin.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "low-dose-aspirin",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -4974,7 +4856,7 @@
         "status": "published"
       },
       {
-        "title": "Metformin in Ireland: how it works, slow-release tablets and side effects",
+        "title": "Metformin: do I have standard or slow-release tablets?",
         "url": "/health/medicines/metformin/",
         "source": "content/health/metformin.md",
         "kind": "Editorial article / guide",
@@ -5130,7 +5012,7 @@
         "status": "published"
       },
       {
-        "title": "Mirtazapine in Ireland | Receptor signalling, wakefulness and appetite",
+        "title": "Mirtazapine: why track sleep, appetite and mood separately?",
         "url": "/health/medicines/mirtazapine/",
         "source": "content/health/mirtazapine.md",
         "kind": "Editorial article / guide",
@@ -5296,6 +5178,22 @@
           "cancer-survivors",
           "right-to-be-forgotten",
           "ireland"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Mounjaro in Ireland: what should I ask before starting tirzepatide?",
+        "url": "/health/medicines/tirzepatide/",
+        "source": "content/health/tirzepatide.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "tirzepatide",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "glp-1",
+          "tirzepatide"
         ],
         "status": "published"
       },
@@ -5527,21 +5425,6 @@
         "status": "published"
       },
       {
-        "title": "NSAIDs in Ireland | Cyclo-oxygenase, inflammation and where risk comes from",
-        "url": "/health/medicines/nsaids/",
-        "source": "content/health/nsaids.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "nsaids",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
         "title": "Nvidia Creates National Security Committee: What It Means for NVDA Stock",
         "url": "/news/nvidia-national-security-export-control-committee-2026/",
         "source": "content/wealth/nvidia-national-security-export-control-committee-2026.md",
@@ -5681,7 +5564,7 @@
         "status": "published"
       },
       {
-        "title": "Oestrogen tablets, patches, gel and spray in Ireland | Route of delivery and how systemic oestrogen reaches the body",
+        "title": "Oestrogen HRT: what changes between a patch, gel, spray and tablet?",
         "url": "/health/medicines/oestrogen-tablets-patches-gel-spray/",
         "source": "content/health/oestrogen-tablets-patches-gel-spray.md",
         "kind": "Editorial article / guide",
@@ -6109,6 +5992,22 @@
         "status": "published"
       },
       {
+        "title": "Ozempic, Wegovy or Rybelsus: which semaglutide product do I have?",
+        "url": "/health/medicines/semaglutide/",
+        "source": "content/health/semaglutide.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "semaglutide",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "glp-1",
+          "semaglutide"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Padel in Ireland: Rules, Courts, Costs & How to Start Playing",
         "url": "/life/padel-ireland/",
         "source": "content/happiness/padel-ireland.md",
@@ -6170,51 +6069,6 @@
           "stocks",
           "company-research",
           "panw"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Pantoprazole in Ireland | Proton pump inhibition and indication-specific review",
-        "url": "/health/medicines/pantoprazole/",
-        "source": "content/health/pantoprazole.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "pantoprazole",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Paracetamol for children in Ireland | Fever signalling, liquid strengths and safe measurement",
-        "url": "/health/medicines/paracetamol-for-children/",
-        "source": "content/health/paracetamol-for-children.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "paracetamol-for-children",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Paxlovid in Ireland | Blocking a viral protease and slowing drug breakdown",
-        "url": "/health/medicines/paxlovid/",
-        "source": "content/health/paxlovid.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "paxlovid",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -6369,21 +6223,6 @@
           "tax relief",
           "avc",
           "wealth"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Perindopril in Ireland | The ACE pathway and blood test follow-up",
-        "url": "/health/medicines/perindopril/",
-        "source": "content/health/perindopril.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "perindopril",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -6568,22 +6407,7 @@
         "status": "published"
       },
       {
-        "title": "Prednisolone in Ireland | Glucocorticoid receptors and why treatment length matters",
-        "url": "/health/medicines/prednisolone/",
-        "source": "content/health/prednisolone.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "prednisolone",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Pregabalin in Ireland | Calcium channel subunits and nerve signalling",
+        "title": "Pregabalin: what should I record before a review?",
         "url": "/health/medicines/pregabalin/",
         "source": "content/health/pregabalin.md",
         "kind": "Editorial article / guide",
@@ -6776,21 +6600,6 @@
           "stocks",
           "company-research",
           "rl"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Ramipril in Ireland | ACE, bradykinin and follow-up blood tests",
-        "url": "/health/medicines/ramipril/",
-        "source": "content/health/ramipril.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "ramipril",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -7146,23 +6955,6 @@
         "status": "published"
       },
       {
-        "title": "Salbutamol inhalers in Ireland: how Ventolin works and when to get help",
-        "url": "/health/medicines/salbutamol/",
-        "source": "content/health/salbutamol.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "salbutamol",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "inhalers",
-          "salbutamol",
-          "asthma"
-        ],
-        "status": "published"
-      },
-      {
         "title": "Sale Agreed in Ireland: Survey, Valuation and Property Checks",
         "url": "/wealth/sale-agreed-survey-valuation-ireland/",
         "source": "content/wealth/sale-agreed-survey-valuation-ireland.md",
@@ -7313,27 +7105,12 @@
         "status": "published"
       },
       {
-        "title": "Sequential combined HRT in Ireland | Cyclical progestogen and what bleeding can mean",
+        "title": "Sequential combined HRT: what should I put on my calendar?",
         "url": "/health/medicines/sequential-combined-hormone-replacement-therapy/",
         "source": "content/health/sequential-combined-hormone-replacement-therapy.md",
         "kind": "Editorial article / guide",
         "category": "Health",
         "slug": "sequential-combined-hormone-replacement-therapy",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Sertraline in Ireland | Serotonin reuptake and assessing change over time",
-        "url": "/health/medicines/sertraline/",
-        "source": "content/health/sertraline.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "sertraline",
         "date": "2026-11-19",
         "reviewed": "",
         "tags": [
@@ -7646,7 +7423,7 @@
         "status": "published"
       },
       {
-        "title": "Statins in Ireland | The liver cholesterol pathway and reading risk reduction",
+        "title": "Statins: what does a change in my cholesterol result tell me?",
         "url": "/health/medicines/statins/",
         "source": "content/health/statins.md",
         "kind": "Editorial article / guide",
@@ -7661,7 +7438,7 @@
         "status": "published"
       },
       {
-        "title": "Steroid inhalers in Ireland | Airway inflammation, deposition and controller use",
+        "title": "Steroid inhalers: which device is part of my regular asthma plan?",
         "url": "/health/medicines/steroid-inhalers/",
         "source": "content/health/steroid-inhalers.md",
         "kind": "Editorial article / guide",
@@ -7676,22 +7453,7 @@
         "status": "published"
       },
       {
-        "title": "Steroid injections in Ireland | Local anti-inflammatory action and short-term assessment",
-        "url": "/health/medicines/steroid-injections/",
-        "source": "content/health/steroid-injections.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "steroid-injections",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Steroid nasal sprays in Ireland | Inflammation at the nasal lining and technique",
+        "title": "Steroid nasal spray: what should I check about my technique?",
         "url": "/health/medicines/steroid-nasal-sprays/",
         "source": "content/health/steroid-nasal-sprays.md",
         "kind": "Editorial article / guide",
@@ -7706,27 +7468,12 @@
         "status": "published"
       },
       {
-        "title": "Steroid tablets in Ireland | Whole-body exposure and the adrenal response",
+        "title": "Steroid tablets: which instructions apply at the end of my course?",
         "url": "/health/medicines/steroid-tablets/",
         "source": "content/health/steroid-tablets.md",
         "kind": "Editorial article / guide",
         "category": "Health",
         "slug": "steroid-tablets",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Steroids (corticosteroids) in Ireland | Anti-inflammatory receptors and why the route changes exposure",
-        "url": "/health/medicines/steroids/",
-        "source": "content/health/steroids.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "steroids",
         "date": "2026-11-19",
         "reviewed": "",
         "tags": [
@@ -7793,6 +7540,36 @@
           "hsbc",
           "tap-to-pay",
           "small-business"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Taking clopidogrel: what should I tell my dentist or surgical team?",
+        "url": "/health/medicines/clopidogrel/",
+        "source": "content/health/clopidogrel.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "clopidogrel",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Taking levothyroxine: what should I mention before a thyroid test?",
+        "url": "/health/medicines/levothyroxine/",
+        "source": "content/health/levothyroxine.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "levothyroxine",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -8086,27 +7863,12 @@
         "status": "published"
       },
       {
-        "title": "Tibolone in Ireland | Active metabolites and tissue-specific effects",
+        "title": "Tibolone: what should I discuss at my menopause review?",
         "url": "/health/medicines/tibolone/",
         "source": "content/health/tibolone.md",
         "kind": "Editorial article / guide",
         "category": "Health",
         "slug": "tibolone",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Topical corticosteroids in Ireland | Skin barrier, steroid strength and site of application",
-        "url": "/health/medicines/topical-corticosteroids/",
-        "source": "content/health/topical-corticosteroids.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "topical-corticosteroids",
         "date": "2026-11-19",
         "reviewed": "",
         "tags": [
@@ -8190,22 +7952,7 @@
         "status": "published"
       },
       {
-        "title": "Utrogestan in Ireland | Micronised progesterone and protection of the womb lining",
-        "url": "/health/medicines/utrogestan/",
-        "source": "content/health/utrogestan.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "utrogestan",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Vaginal oestrogen in Ireland | Local tissue changes in the vagina and urinary tract",
+        "title": "Vaginal oestrogen: which symptoms should I track?",
         "url": "/health/medicines/vaginal-oestrogen/",
         "source": "content/health/vaginal-oestrogen.md",
         "kind": "Editorial article / guide",
@@ -8238,7 +7985,7 @@
         "status": "published"
       },
       {
-        "title": "Venlafaxine in Ireland | Serotonin and noradrenaline transporters and formulation differences",
+        "title": "Venlafaxine: why does my pack say prolonged release?",
         "url": "/health/medicines/venlafaxine/",
         "source": "content/health/venlafaxine.md",
         "kind": "Editorial article / guide",
@@ -8306,7 +8053,7 @@
         "status": "published"
       },
       {
-        "title": "Warfarin in Ireland | Vitamin K recycling, clotting factors and reading an INR",
+        "title": "Warfarin: what should I bring to my next INR check?",
         "url": "/health/medicines/warfarin/",
         "source": "content/health/warfarin.md",
         "kind": "Editorial article / guide",
@@ -8509,6 +8256,21 @@
         "status": "published"
       },
       {
+        "title": "What if antidepressant side effects appear before I feel better?",
+        "url": "/health/medicines/antidepressants/",
+        "source": "content/health/antidepressants.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "antidepressants",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
         "title": "What if GTA 6 sells 100 million copies? A Take-Two stock valuation",
         "url": "/wealth/gta-6-100-million-ttwo-valuation/",
         "source": "content/wealth/gta-6-100-million-ttwo-valuation.md",
@@ -8525,6 +8287,23 @@
           "gaming",
           "company-research",
           "investing"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "What if I need my salbutamol reliever more often?",
+        "url": "/health/medicines/salbutamol/",
+        "source": "content/health/salbutamol.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "salbutamol",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "inhalers",
+          "salbutamol",
+          "asthma"
         ],
         "status": "published"
       },
@@ -8551,66 +8330,17 @@
         "status": "published"
       },
       {
-        "title": "What is ibuprofen? Uses, adult doses and safety in Ireland",
-        "url": "/health/medicines/ibuprofen/",
-        "source": "content/health/ibuprofen.md",
+        "title": "What is my beta blocker meant to help with?",
+        "url": "/health/medicines/beta-blockers/",
+        "source": "content/health/beta-blockers.md",
         "kind": "Editorial article / guide",
         "category": "Health",
-        "slug": "ibuprofen",
+        "slug": "beta-blockers",
         "date": "2026-11-19",
         "reviewed": "",
         "tags": [
           "medicines",
-          "pain-relief",
-          "ibuprofen"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "What is omeprazole? Uses, side effects and how long it takes to work",
-        "url": "/health/medicines/omeprazole/",
-        "source": "content/health/omeprazole.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "omeprazole",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "digestive-health",
-          "omeprazole"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "What is orforglipron? How the Foundayo GLP-1 tablet works",
-        "url": "/health/medicines/orforglipron/",
-        "source": "content/health/orforglipron.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "orforglipron",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "glp-1",
-          "orforglipron"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "What is paracetamol? Uses, adult doses and safety in Ireland",
-        "url": "/health/medicines/paracetamol/",
-        "source": "content/health/paracetamol.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "paracetamol",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "pain-relief",
-          "paracetamol"
+          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -8632,6 +8362,51 @@
           "barbiturates",
           "anaesthesia",
           "united-states"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "What medicine list do I need for a Paxlovid assessment?",
+        "url": "/health/medicines/paxlovid/",
+        "source": "content/health/paxlovid.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "paxlovid",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "What should I check before my prednisolone course ends?",
+        "url": "/health/medicines/prednisolone/",
+        "source": "content/health/prednisolone.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "prednisolone",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "What should I track before my first sertraline review?",
+        "url": "/health/medicines/sertraline/",
+        "source": "content/health/sertraline.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "sertraline",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -8725,6 +8500,96 @@
         "status": "published"
       },
       {
+        "title": "Which antacid am I taking for heartburn?",
+        "url": "/health/medicines/antacids/",
+        "source": "content/health/antacids.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "antacids",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Which details help a pharmacist advise me about laxatives?",
+        "url": "/health/medicines/laxatives/",
+        "source": "content/health/laxatives.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "laxatives",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Which kind of steroid medicine am I using?",
+        "url": "/health/medicines/steroids/",
+        "source": "content/health/steroids.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "steroids",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Which menopause symptoms is my HRT meant to treat?",
+        "url": "/health/medicines/hrt/",
+        "source": "content/health/hrt.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "hrt",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Which of my inhalers is for relief and which is for regular use?",
+        "url": "/health/medicines/bronchodilators/",
+        "source": "content/health/bronchodilators.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "bronchodilators",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Which steroid cream should I use on which area?",
+        "url": "/health/medicines/topical-corticosteroids/",
+        "source": "content/health/topical-corticosteroids.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "topical-corticosteroids",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Who carries the risk on Waymo’s $5 billion loan?",
         "url": "/wealth/alphabet-waymo-term-loan/",
         "source": "content/wealth/alphabet-waymo-term-loan.md",
@@ -8782,6 +8647,126 @@
         "status": "published"
       },
       {
+        "title": "Why am I taking esomeprazole, and what should I review?",
+        "url": "/health/medicines/esomeprazole/",
+        "source": "content/health/esomeprazole.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "esomeprazole",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Why am I taking folic acid, and which instructions apply?",
+        "url": "/health/medicines/folic-acid/",
+        "source": "content/health/folic-acid.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "folic-acid",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Why am I taking pantoprazole if I have no heartburn?",
+        "url": "/health/medicines/pantoprazole/",
+        "source": "content/health/pantoprazole.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "pantoprazole",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Why can gout still flare while taking allopurinol?",
+        "url": "/health/medicines/allopurinol/",
+        "source": "content/health/allopurinol.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "allopurinol",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Why do I need blood tests when taking ramipril?",
+        "url": "/health/medicines/ramipril/",
+        "source": "content/health/ramipril.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "ramipril",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Why do lercanidipine instructions mention food?",
+        "url": "/health/medicines/lercanidipine/",
+        "source": "content/health/lercanidipine.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "lercanidipine",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Why does my new perindopril pack show a different number?",
+        "url": "/health/medicines/perindopril/",
+        "source": "content/health/perindopril.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "perindopril",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Why have I been prescribed low-dose aspirin?",
+        "url": "/health/medicines/low-dose-aspirin/",
+        "source": "content/health/low-dose-aspirin.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "low-dose-aspirin",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Why HP’s printers earned more than twice as much as its PCs",
         "url": "/wealth/hp-printing-pc-profit-mix/",
         "source": "content/wealth/hp-printing-pc-profit-mix.md",
@@ -8796,6 +8781,21 @@
           "company-research",
           "hpq",
           "stock-hpq"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Why might my antibiotic change after a test?",
+        "url": "/health/medicines/antibiotics/",
+        "source": "content/health/antibiotics.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "antibiotics",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -8898,6 +8898,21 @@
           "trading",
           "etfs",
           "ireland"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Will my antihistamine make me sleepy?",
+        "url": "/health/medicines/antihistamines/",
+        "source": "content/health/antihistamines.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "antihistamines",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -9059,7 +9074,7 @@
         "status": "published"
       },
       {
-        "title": "Zolpidem in Ireland | The GABA-A receptor and the difference between sleep and next-day function",
+        "title": "Zolpidem: what if I feel groggy the next morning?",
         "url": "/health/medicines/zolpidem/",
         "source": "content/health/zolpidem.md",
         "kind": "Editorial article / guide",
@@ -9087,21 +9102,6 @@
           "stocks",
           "company-research",
           "zm"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Zopiclone in Ireland | GABA signalling, short-term benefit and stopping plans",
-        "url": "/health/medicines/zopiclone/",
-        "source": "content/health/zopiclone.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "zopiclone",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
         ],
         "status": "published"
       },
