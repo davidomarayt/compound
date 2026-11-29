@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "edition": "morning",
-  "news_search_cutoff": "2026-11-29T07:17:00+00:00",
+  "news_search_cutoff": "2026-11-29T07:25:00+00:00",
   "timezone": "Europe/Dublin",
   "confirmed_live_new_articles": 0,
   "articles": [
@@ -16,12 +16,45 @@
         "https://enterprise.gov.ie/en/news-and-events/department-news/2026/may/20260513.html"
       ],
       "edition": "morning",
-      "status": "pending_ci",
+      "status": "merged_pending_live_verification",
       "action": "new_article",
       "claim_checks": [
         "€25 per unit; 2 units €50; inclusive 21-night limit; 2 December expected opening, two months to register. 23 October 2028 planning declaration only for settlements below 20,000. Fáilte Ireland still says not open."
       ],
-      "image_source": "https://commons.wikimedia.org/wiki/File:Holiday_Cottages_at_Ross_Carbery_-_geograph.org.uk_-_499528.jpg"
+      "image_source": "https://commons.wikimedia.org/wiki/File:Holiday_Cottages_at_Ross_Carbery_-_geograph.org.uk_-_499528.jpg",
+      "release_pr": 337
+    },
+    {
+      "topic": "clonmel-credit-union-rebate",
+      "fingerprint": "20261127-clonmel-credit-union-rebate",
+      "source_path": "content/wealth/clonmel-credit-union-rebate.md",
+      "edition": "morning",
+      "status": "pending_ci",
+      "action": "new_article",
+      "canonical_url": "https://compound.ie/news/clonmel-credit-union-rebate/",
+      "primary_sources": [
+        "https://www.clonmelcu.ie/news/clonmel-credit-union-agm-2026",
+        "https://www.revenue.ie/en/additional-incomes/dirt/what-dirt-rate-is-applicable.aspx"
+      ],
+      "claim_checks": [
+        "26 Nov AGM approved, 27 Nov statement, 4 Dec lodgement; 20% of €600 = €120, eligible €5000 × 0.5% = €25, after 33% DIRT €16.75. 5% over two years matches 2.47% AER."
+      ]
+    },
+    {
+      "topic": "irish-deposit-clone-warning",
+      "fingerprint": "20261127-irish-deposit-clone-warning",
+      "source_path": "content/wealth/irish-deposit-clone-warning.md",
+      "edition": "morning",
+      "status": "pending_ci",
+      "action": "new_article",
+      "canonical_url": "https://compound.ie/news/irish-deposit-clone-warning/",
+      "primary_sources": [
+        "https://www.centralbank.ie/news/article/bnp-paribas-s.a.--dublin-branch-(clone)---central-bank-of-ireland-issues-warning-on-unauthorised-firm",
+        "https://www.centralbank.ie/regulation/how-we-regulate/authorisation/unauthorised-firms/avoiding-scams-and-unauthorised-activity"
+      ],
+      "claim_checks": [
+        "CBI notice 27 Nov, genuine firm reference C26888, cloned name and address, four emails listed; no suggestion of fault on genuine bank's part."
+      ]
     }
   ],
   "screened": [
