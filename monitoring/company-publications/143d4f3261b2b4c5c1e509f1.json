@@ -3,8 +3,8 @@
   "date": "2026-11-29",
   "company": "Autodesk, Inc.",
   "ticker": "ADSK",
-  "status": "staged",
-  "publication_state": "pending_ci_and_release",
+  "status": "published",
+  "publication_state": "live_verified",
   "publication_kind": "new_analysis",
   "canonical_url": "https://compound.ie/wealth/autodesk-maintainx-goodwill-financing/",
   "article_path": "content/wealth/autodesk-maintainx-goodwill-financing.md",
@@ -46,10 +46,25 @@
     "depiction": "Industrial maintenance at Thomas Labs. No Autodesk customer endorsement asserted."
   },
   "gates": {
-    "independent_editorial_qa": "pending",
-    "ci": "pending",
-    "deployment": "pending",
-    "live_verification": "pending"
+    "source_verification": "passed",
+    "duplicate_originality": "passed",
+    "independent_editorial_qa": "Passed independent automated review of Note 7 consideration, preliminary goodwill, bond coupons, scenario and interpretation. No human review claimed.",
+    "offline_tests": "38 related image, finance-discovery and earnings-review tests passed with network disabled.",
+    "ci": "Exact-head test and performance passed, including static build.",
+    "deployment": "GitHub Pages build and deploy succeeded on descendant merge 6cd1e1d6cf915de9ccb5868c77c229f14d258e81.",
+    "live_verification": "Passed HTTP 200, unique body and canonical, indexing, hero, credit, OG/Twitter, stock backlink, finance catalogue and sitemap.",
+    "ads": "Production AdSense loader and consent checked. Configured article_top and article_bottom slots are blank."
   },
-  "human_reviewed": false
+  "human_reviewed": false,
+  "publication": {
+    "pull_request": "https://github.com/davidomarayt/compound/pull/339",
+    "validated_head_sha": "ea0b5ebaec8fa7a3d658ac25ae66cc8f9b122453",
+    "ci_run": "https://github.com/davidomarayt/compound/actions/runs/46237508986",
+    "merge_commit_sha": "a8ad55b6011394258e1c839445d011470aa2944a",
+    "deployment_run": "https://github.com/davidomarayt/compound/actions/runs/46238404654",
+    "live_verified_at": "2026-11-29T07:36:00Z",
+    "live_url": "https://compound.ie/wealth/autodesk-maintainx-goodwill-financing/",
+    "live_cover_sha256": "ded14884a3a344eaf6e346f8e37cf8007c303cc3c22bc6db717b87c0157b1ad0",
+    "live_social_image_sha256": "0f0a839be8e859ebeee81d06fe4004754245241ec1f9ae15e28ef47950c98a99"
+  }
 }
