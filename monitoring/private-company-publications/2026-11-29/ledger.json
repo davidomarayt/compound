@@ -39,13 +39,39 @@
     },
     {
       "slug": "openai",
-      "status": "screened",
-      "note": "Dublin forward-deployment vacancy predates the current reports. It gives no realised hiring, margin or growth figures. Prior metering/private inference covered."
+      "status": "pending_ci",
+      "note": "Dublin forward-deployment vacancy predates the current reports. It gives no realised hiring, margin or growth figures. Prior metering/private inference covered.",
+      "event_date": "2026-11-24",
+      "action": "new_article",
+      "story_fingerprint": "OpenAI-healthcare-standard-token-review-cost",
+      "canonical_url": "https://compound.ie/wealth/openai-healthcare-api-economics/",
+      "profile_url": "https://compound.ie/companies/openai/",
+      "primary_source_urls": [
+        "https://developers.openai.com/api/docs/changelog",
+        "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api",
+        "https://developers.openai.com/api/docs/pricing"
+      ],
+      "claim_checks": [
+        "10k × 2000 input + 500 output: 20m/5m tokens. Sol 20×2+5×10=$90. Astra 20×8+5×40=$360. $270 premium/10000=$0.027 -> 1.62 seconds at hypothetical $60/hour.",
+        "Existing API access does not authorise PHI; verify applicable BAA and account/tool conditions. No deployment/clinical outcome or company sales inferred."
+      ]
     },
     {
       "slug": "anthropic",
-      "status": "screened",
-      "note": "Listed ANT. November pricing and research-limit coverage already live. Undated applied AI vacancy overlaps OpenAI hiring thesis."
+      "status": "pending_ci",
+      "note": "Listed ANT. November pricing and research-limit coverage already live. Undated applied AI vacancy overlaps OpenAI hiring thesis.",
+      "event_date": "2026-11-25",
+      "action": "canonical_update",
+      "story_fingerprint": "ANT-IPO-net-proceeds-option-commissions",
+      "canonical_url": "https://compound.ie/news/anthropic-ipo-pricing-nasdaq/",
+      "profile_url": "https://compound.ie/stocks/ant/",
+      "primary_source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+        "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm"
+      ],
+      "claim_checks": [
+        "Final prospectus estimated $117.0bn net including Class N on full option exercise. 8-K filed Nov 25 confirms full exercise and placement. 147m×$83=$12.201bn; no option/placement underwriting commission."
+      ]
     }
   ]
 }
