@@ -1,0 +1,48 @@
+{
+  "series": "mag8",
+  "date": "2026-11-29",
+  "timezone": "Europe/Dublin",
+  "company": "Apple Inc.",
+  "ticker": "AAPL",
+  "selection": "Least recently featured: Apple last published 19 November, followed by Alphabet 20, Amazon 21, Microsoft 23, Nvidia 25, Tesla 26, Meta 27 and Lilly 28. The 18 November override has expired.",
+  "status": "staged",
+  "publication_state": "pending_release_verification",
+  "new_articles_published": 0,
+  "canonical_updates_published": 0,
+  "article_path": "content/wealth/apple-deferred-revenue.md",
+  "canonical_url": "https://compound.ie/wealth/apple-deferred-revenue/",
+  "article_sha256": "683a1d56f4f8530ad37f5804084fb483d86fdf49e1dd96a3e685146ba6b21b3b",
+  "story_fingerprint": "AAPL-FY2026-contract-liability-timing-opening-balance-Q4-recognition-device-bundles",
+  "duplicate_checks": [
+    "Checked title index, full inventory, JSON, five Apple Wealth articles, private and public company ledgers, 14 days of publications, current PRs and same-day Mag8 and legacy Mag7. No matching thesis or ledger. Existing Apple work concerns vendor receivables, supply commitments, tariff refunds and product economics.",
+    "Morning PRs for HP and Burlington, private-company LEGO analysis and Irish news concern other subjects; recent FairPath work concerns respite care and HIQA reports."
+  ],
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+    "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+    "https://s2.q4cdn.com/470004039/files/doc_earnings/2026/q4/filing/10K-Q4-2026-as-filed.pdf"
+  ],
+  "claim_checks": [
+    "Form 10-K Note 2: total deferred $14.8bn vs $13.7bn, 65%, 22%, 11%, 2%; 14.8 times shares = $9.62bn, $3.256bn, $1.628bn, $0.296bn. Current line $9.636bn, remainder about $5.2bn. FY sales $478.834bn, Services $123.301bn. 9.62 / 478.834 = 2.01%.",
+    "Q3 10-Q Note 2: June total $14.9bn; 64% less than one year; $7.260bn recognised during nine months from opening balance. FY annual $8.717bn from same opening balance; Q4 $1.457bn; FY recognition about 63.6% of reported $13.7bn. Closing less opening approx $1.1bn.",
+    "10-K Note 2 supports relative estimated stand-alone prices, hardware and software upon transfer and bundled services recognised straight-line over expected service period. Separate disclosure explicitly excludes certain long-term unbilled services. No subscriber count, forecast or new payment inferred."
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Apple_iPhone_13_Pro_on_MacBook_Pro_01.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Apple_iPhone_13_Pro_on_MacBook_Pro_01.jpg",
+    "original_sha1": "91f2263af5b1f243d30d925ea0074537f93f7873",
+    "credit": "SimonWaldherr",
+    "license": "CC BY-SA 4.0",
+    "capture_date": "2021-09-24",
+    "archival": true,
+    "qa": "Original file SHA-1 matches Commons. Resized to 1500x1000; licensed with attribution and crop notice. Visually inspected 1200x675 and 1200x1200 generated images; iPhone and MacBook visible on both."
+  },
+  "editorial_qa": {
+    "human_reviewed_by": null,
+    "independent_second_pass": "Separate automated editor checked both filings, timing and cohort, calculations, comparisons and article text and approved the draft.",
+    "release_gates_pending": [
+      "Passing exact-head CI",
+      "Successful Pages deployment and live verification"
+    ]
+  }
+}
