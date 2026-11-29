@@ -2591,8 +2591,13 @@ guides:
       breathe air out. Tobacco smoke is a major risk factor. Workplace dust, fumes and some inherited conditions can
       also contribute.
     diagnosis:
-    - A GP reviews symptoms and exposure history and may arrange spirometry, a test that measures how much and how quickly
-      you can breathe air out. Other tests can help investigate alternative explanations.
+    - Before the visit, note when the cough or breathlessness began and one activity that has become harder, such as walking
+      uphill. Tell your GP about chest infections, smoking history and any regular exposure to dust or fumes at work.
+    - Your GP listens to your chest and asks about symptoms and family history. They may arrange spirometry at a hospital
+      or community respiratory hub. You blow into a mouthpiece so the team can measure the amount and speed of air you breathe
+      out.
+    - Ask who will discuss the results with you. The GP may also arrange a chest X-ray to investigate another cause of the
+      symptoms.
     care:
     - If you smoke, your clinician can offer support to quit. Depending on symptoms, treatment may also include inhalers,
       vaccination advice and pulmonary rehabilitation.
@@ -2604,6 +2609,13 @@ guides:
     help:
     - Book a GP assessment if you have ongoing breathlessness or a cough that persists. If you have COPD and your breathing
       changes suddenly, follow your action plan and contact your clinical team promptly.
+    headings:
+      diagnosis: What happens when my GP checks for COPD?
+    care_links:
+      What happens at a spirometry test: /health/conditions/spirometry/
+      What to expect from pulmonary rehabilitation: /health/conditions/pulmonary-rehabilitation-exercise-and-education-programme/
+    sources:
+      HSE guide to COPD diagnosis and testing: https://www2.hse.ie/conditions/copd/copd-diagnosis/
   atrial-fibrillation:
     aliases: af afib irregular heartbeat arrhythmia
     summary: Atrial fibrillation is an irregular heart rhythm that can cause palpitations and raise the risk of stroke.
@@ -4019,7 +4031,8 @@ guides:
       HSE urgent advice for eczema herpeticum: https://www2.hse.ie/conditions/eczema/
   psoriasis:
     aliases: psoriasis plaque psoriasis scalp psoriasis nail psoriasis psoriatic arthritis
-    summary: Psoriasis can cause persistent scaly patches on the skin or changes in the nails. Tell your GP if you also have swollen or stiff joints, as this can need separate treatment.
+    summary: Psoriasis can affect your skin, scalp, nails and joints. In Ireland, your GP can start treatment and refer you
+      to a dermatologist if symptoms remain difficult to manage.
     symptoms:
     - Plaque psoriasis often causes thick, scaly patches on the scalp, elbows, knees or lower back. Their colour varies with skin tone. Patches can itch, crack or bleed.
     - Nail changes can include tiny pits, thickening or separation from the nail bed. Mention joint swelling, morning stiffness or a whole swollen finger or toe to your GP.
@@ -4028,8 +4041,13 @@ guides:
     diagnosis:
     - A GP usually examines the skin and nails and may refer you to a dermatologist if the diagnosis is unclear or the impact is significant. Joint symptoms may need assessment by a rheumatologist.
     care:
-    - Treatment depends on where the plaques are, how extensive they are and their effect on everyday life. Creams or ointments are often used first. Specialists can offer light therapy or medicines that act throughout the body when appropriate.
-    - Tell your GP if applying treatment to the scalp, hands or other areas is difficult or if it affects sleep, work or confidence. These details can inform treatment choices.
+    - Your GP may prescribe a treatment you apply to affected skin, such as a cream for plaques or a preparation for the
+      scalp. Ask them to show you where to apply it, how long to use it and when to come back to review the effect.
+    - Bring the names of products you have tried and how long you used them. Mention if itching wakes you at night, cracked
+      hands make work difficult, or your joints are swollen or stiff in the morning. Those details can change the assessment.
+    - If topical treatment gives too little relief or psoriasis substantially affects daily life, ask about a dermatology
+      referral. A dermatologist can assess whether light treatment (phototherapy) or a medicine that works throughout the
+      body would suit you.
     complications:
     - Psoriatic arthritis can damage joints over time if untreated. Uncommon forms of psoriasis can cause widespread redness or pus-filled blisters and may need emergency treatment.
     help:
@@ -4037,6 +4055,10 @@ guides:
     sources:
       HSE diagnosis and joint symptoms: https://www2.hse.ie/conditions/psoriasis/
       HSE treatment options: https://www2.hse.ie/conditions/psoriasis/treatment/
+    headings:
+      care: 'Psoriasis treatment in Ireland: what can my GP offer?'
+    care_links:
+      Emollients and how they are used: /health/conditions/emollients/
   hidradenitis-suppurativa:
     aliases: hidradenitis suppurativa HS recurrent boils armpit groin abscess
     summary: Hidradenitis suppurativa causes recurrent painful lumps in places such as the armpits or groin. Recognising the pattern early can help prevent scarring and make treatment easier to plan.
@@ -4479,28 +4501,45 @@ guides:
   bowel-screening:
     kind: test
     aliases: bowelscreen FIT bowel cancer stool home screening kit
-    summary: BowelScreen offers a home stool test for eligible people in Ireland. The result tells you whether further checks are
-      needed for blood in the sample.
+    summary: Find out who can order a free BowelScreen home kit in Ireland, how to return your sample and what to do when
+      your results arrive.
     symptoms:
-    - Screening is for eligible people who feel well. Check the current age range and your registration with BowelScreen. Tell your
-      GP about symptoms even if you are eligible for screening.
+    - BowelScreen currently offers screening to people aged 57 to 71 who have no symptoms of bowel cancer. If you have noticed
+      blood in your poo or a persistent change in bowel habits, contact your GP even if you recently had a normal screening
+      result.
     causes:
     - The faecal immunochemical test or FIT detects small amounts of blood in a stool sample. Several conditions can cause bleeding,
       so a result above the threshold needs investigation.
     diagnosis:
-    - Check the instructions and expiry date on the kit. It explains how to collect the sample so it does not touch toilet water
-      and how to return it.
+    - For your first kit, call BowelScreen on 1800 45 45 55 or order online. Have your PPS number and date of birth ready.
+      The online form also asks for the Colorectal ID on your invitation letter or screening register record.
+    - If the kit has gone missing, has expired or cannot be used, contact BowelScreen for help getting a replacement. Check
+      that the programme has your current postal address.
     care:
-    - You collect a small sample at home, seal it in the tube and post it according to the kit instructions. The programme will contact
-      you about the result and arrange next steps where needed.
+    - Read the instructions supplied with your kit before collecting the sample. Use the collection stick as shown, close
+      the tube and return it in the supplied packaging.
     complications:
-    - A test above the threshold usually leads to an assessment for colonoscopy. A result below the threshold cannot rule out bowel
-      cancer or other causes of symptoms.
+    - BowelScreen writes to you with the result. A normal result means the sample contained little or no detectable blood.
+      BowelScreen usually sends the next kit two years later.
+    - If the amount of blood is above the programme threshold, BowelScreen arranges a colonoscopy to investigate. Several
+      conditions can cause bleeding, including bowel polyps. A screening result alone cannot diagnose cancer.
     help:
-    - Contact your GP if you notice bleeding, a persistent change in bowel habits or unexplained weight loss. Contact BowelScreen
-      if you are eligible and have not received an invitation or expected result.
+    - If four weeks have passed since you sent the sample and you have no result, call BowelScreen on 1800 45 45 55. Contact
+      your GP about symptoms at any age, including between screening rounds.
     sources:
-      Clinical guidance and further reading: https://www2.healthservice.hse.ie/organisation/nss/activity-and-performance-data/
+      HSE eligibility and screening steps: https://www2.hse.ie/conditions/bowel-screening/about/who-for/
+      HSE ordering a home kit: https://www2.hse.ie/conditions/bowel-screening/home-test-kit/get/
+      HSE results and next steps: https://www2.hse.ie/conditions/bowel-screening/results/
+      National Screening Service activity data: https://www2.healthservice.hse.ie/organisation/nss/activity-and-performance-data/
+    headings:
+      symptoms: Who can use BowelScreen?
+      diagnosis: How to order or replace a home kit
+      care: Taking and returning your sample
+      complications: What the result means
+      help: Getting a result or help with symptoms
+    links:
+      Understanding bowel polyps: /health/conditions/bowel-polyps/
+      Bowel cancer symptoms and assessment: /health/conditions/bowel-cancer/
   braxton-hicks:
     kind: topic
     aliases: Braxton Hicks practice contractions false labour tightenings pregnancy
@@ -6689,6 +6728,8 @@ guides:
       blood pressure medicine and find out you are pregnant, contact the prescriber promptly for a review.
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/pre-eclampsia/
+    links:
+      Pregnancy appointments and scans by week in Ireland: /health/pregnancy-week-by-week-ireland-appointments/
   reflux-babies:
     aliases: baby reflux infant posseting milk spit up silent reflux GORD
     summary: Many babies bring up a little milk after feeding. A baby who is growing and comfortable usually needs different care

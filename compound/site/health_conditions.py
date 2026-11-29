@@ -115,6 +115,7 @@ def load_conditions(content, article_urls):
     sources = editorial["sources"]
     evidence = editorial["evidence"]
     guides = editorial["guides"]
+    related_urls = article_urls | {f"{CONDITIONS_URL}{slug}/" for slug in guides}
     checked = editorial["checked"].isoformat()
     grouped = defaultdict(list)
     by_slug = {}
@@ -147,7 +148,7 @@ def load_conditions(content, article_urls):
                 raise ValueError(f"Incomplete condition guide: {slug}")
             for links_key in ("links", "care_links"):
                 for label, target in guide.get(links_key, {}).items():
-                    if target not in article_urls:
+                    if target not in related_urls:
                         raise ValueError(f"Unknown related article for {slug}: {label} ({target})")
         kind = guide.get("kind", "condition") if guide else "condition"
         if kind not in GUIDE_FORMATS:
