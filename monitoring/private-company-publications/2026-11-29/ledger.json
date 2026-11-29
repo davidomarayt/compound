@@ -2,8 +2,8 @@
   "date": "2026-11-29",
   "timezone": "Europe/Dublin",
   "target_new_articles": 3,
-  "confirmed_live_new_articles": 0,
-  "status": "partial_pending_ci",
+  "confirmed_live_new_articles": 1,
+  "status": "partial_verified_live",
   "recovery": "28 November ledger verified all three; earlier #269 drafts resolved.",
   "articles": [
     {
@@ -21,7 +21,21 @@
       "image_source": "https://commons.wikimedia.org/wiki/File:Casting_machine_in_Lego_House_01.jpg",
       "profile_url": "https://compound.ie/companies/lego/",
       "canonical_url": "https://compound.ie/wealth/lego-portugal-capacity/",
-      "status": "pending_ci"
+      "status": "verified_live",
+      "publication_date": "2026-11-29",
+      "release_pr": 334,
+      "tested_sha": "dd6ccb0a3ad8314b30f5160fafc66052bb692a85",
+      "merge_sha": "af4f81dda9a77bb516862dea0fa8d2bc3022a560",
+      "ci_url": "https://github.com/davidomarayt/compound/actions/runs/46237095639",
+      "production_deployment": "https://github.com/davidomarayt/compound/actions/runs/46237497081",
+      "live_http_verified": true,
+      "cover_image_verified": true,
+      "social_image_verified": true,
+      "company_profile_backlink_verified": true,
+      "ads_presence_verified": true,
+      "human_reviewed": false,
+      "editorial_review_status": "pending",
+      "independent_qa": "Checked LEGO’s two primary releases, arithmetic, canonical scope, original human photograph and CC BY-SA 4.0 archive details. Production 200, exact canonical, credited 1200×630 cover, matching OG/Twitter 1200×675, standard AdSense script, consent controls, profile backlink, revised profile text, sitemap and finance catalogue verified. Manual article slot IDs are blank in site configuration; ad fill unmeasured."
     },
     {
       "slug": "openai",
