@@ -1,5 +1,6 @@
 ---
 title: Cookie policy
+meta_description: Learn which analytics and advertising cookies Compound uses and how to change your consent choices on the site or in your browser.
 ---
 *Last updated: 14 September 2026*
 

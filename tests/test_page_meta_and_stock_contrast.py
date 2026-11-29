@@ -1,5 +1,6 @@
 """Pages with front-matter descriptions render them; stock labels meet WCAG AA contrast."""
 import re
+from html import unescape
 from pathlib import Path
 
 from compound.config import load_settings
@@ -28,6 +29,18 @@ def test_map_and_sun_tools_no_longer_use_sitewide_default():
     for url in ("/ireland-rent-map/", "/rent-commute-map/", "/sun-path-explorer/"):
         page = by_url[url]
         assert _descriptions(page) == [page.meta_description.replace("'", "&#39;")]
+
+
+def test_publisher_pages_render_distinct_descriptions():
+    pages = {p.slug: p for p in load_pages(ROOT / "content")}
+    descriptions = set()
+    for slug in ("about", "contact", "editorial-policy", "privacy", "cookies", "disclaimer"):
+        page = pages[slug]
+        assert page.meta_description, slug
+        assert [unescape(value) for value in _descriptions(page)] == [page.meta_description], slug
+        assert page.meta_description != DEFAULT, slug
+        descriptions.add(page.meta_description)
+    assert len(descriptions) == 6
 
 
 def _lum(hex_colour):
