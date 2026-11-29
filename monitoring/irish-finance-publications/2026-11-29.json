@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-29",
+  "edition": "morning",
+  "news_search_cutoff": "2026-11-29T07:17:00+00:00",
+  "timezone": "Europe/Dublin",
+  "confirmed_live_new_articles": 0,
+  "articles": [
+    {
+      "topic": "November DETE timetable supersedes May register dates",
+      "fingerprint": "DETE-20261127-short-term-let-fees-planning-window",
+      "canonical_url": "https://compound.ie/news/irish-short-term-let-register-december-2026/",
+      "source_path": "content/wealth/irish-short-term-let-register-december-2026.md",
+      "primary_sources": [
+        "https://enterprise.gov.ie/en/news-and-events/department-news/2026/november/20261127.html",
+        "https://www.failteireland.ie/en/short-term-letting-register",
+        "https://enterprise.gov.ie/en/news-and-events/department-news/2026/may/20260513.html"
+      ],
+      "edition": "morning",
+      "status": "pending_ci",
+      "action": "new_article",
+      "claim_checks": [
+        "€25 per unit; 2 units €50; inclusive 21-night limit; 2 December expected opening, two months to register. 23 October 2028 planning declaration only for settlements below 20,000. Fáilte Ireland still says not open."
+      ],
+      "image_source": "https://commons.wikimedia.org/wiki/File:Holiday_Cottages_at_Ross_Carbery_-_geograph.org.uk_-_499528.jpg"
+    }
+  ],
+  "screened": [
+    "27 November school-bus comments did not establish a changed fare.",
+    "CSO retail and Central Bank household wealth already published on 28 November. National birth counts do not establish local childcare availability or prices."
+  ]
+}
