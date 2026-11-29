@@ -157,7 +157,7 @@ def load_conditions(content, article_urls):
         if guide and (headings := guide.get("headings")):
             sections = tuple((key, headings.get(key, label)) for key, label in sections)
         entry = {
-            "name": name,
+            "name": name.partition(", see ")[2] or name,
             "official_url": official_url,
             "url": f"{CONDITIONS_URL}{slug}/" if guide else official_url,
             "guide": guide,
@@ -168,7 +168,7 @@ def load_conditions(content, article_urls):
         }
         by_slug[slug] = entry
         seen_urls[official_url] = entry
-        grouped[letter].append(entry)
+        grouped[letter].append({**entry, "name": name})
 
     unknown = (set(guides) | set(evidence)) - set(by_slug)
     if unknown:
