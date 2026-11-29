@@ -2,8 +2,8 @@
   "date": "2026-11-29",
   "timezone": "Europe/Dublin",
   "target_new_articles": 3,
-  "confirmed_live_new_articles": 1,
-  "status": "partial_verified_live",
+  "confirmed_live_new_articles": 2,
+  "status": "verified_live_all_assignments",
   "recovery": "28 November ledger verified all three; earlier #269 drafts resolved.",
   "articles": [
     {
@@ -39,7 +39,7 @@
     },
     {
       "slug": "openai",
-      "status": "pending_ci",
+      "status": "verified_live",
       "note": "Dublin forward-deployment vacancy predates the current reports. It gives no realised hiring, margin or growth figures. Prior metering/private inference covered.",
       "event_date": "2026-11-24",
       "action": "new_article",
@@ -54,14 +54,46 @@
       "claim_checks": [
         "10k × 2000 input + 500 output: 20m/5m tokens. Sol 20×2+5×10=$90. Astra 20×8+5×40=$360. $270 premium/10000=$0.027 -> 1.62 seconds at hypothetical $60/hour.",
         "Existing API access does not authorise PHI; verify applicable BAA and account/tool conditions. No deployment/clinical outcome or company sales inferred."
-      ]
+      ],
+      "verified_on": "2026-11-29",
+      "verification": {
+        "url": "https://compound.ie/wealth/openai-healthcare-api-economics/",
+        "canonical": "https://compound.ie/wealth/openai-healthcare-api-economics/",
+        "passage": true,
+        "cover": "/static/images/evergreen/openai-healthcare-api-economics.jpg",
+        "og": "https://compound.ie/static/discover/openai-healthcare-api-economics-16x9.webp",
+        "social_match": true,
+        "ads": true,
+        "cmp": true,
+        "manual_slots": 0,
+        "title": "OpenAI’s healthcare API gives buyers a price they can model, and a cost they still have to measure · Compound",
+        "cover_size": [
+          1200,
+          630
+        ],
+        "og_size": [
+          1200,
+          675
+        ],
+        "indexable": true,
+        "credit": "Douglas H. Stutz",
+        "catalogue": true,
+        "profile_link": true,
+        "sitemap": true
+      },
+      "release_pr": 341,
+      "tested_sha": "b7a57f047b78aedd294614dbbc966f88608cbe57",
+      "merge_sha": "6cd1e1d6cf915de9ccb5868c77c229f14d258e81",
+      "production_deployment": "https://github.com/davidomarayt/compound/actions/runs/46238404654",
+      "editorial_review_status": "pending",
+      "human_reviewed": false
     },
     {
       "slug": "anthropic",
-      "status": "pending_ci",
+      "status": "verified_live",
       "note": "Listed ANT. November pricing and research-limit coverage already live. Undated applied AI vacancy overlaps OpenAI hiring thesis.",
       "event_date": "2026-11-25",
-      "action": "canonical_update",
+      "action": "substantive_canonical_update",
       "story_fingerprint": "ANT-IPO-net-proceeds-option-commissions",
       "canonical_url": "https://compound.ie/news/anthropic-ipo-pricing-nasdaq/",
       "profile_url": "https://compound.ie/stocks/ant/",
@@ -71,7 +103,42 @@
       ],
       "claim_checks": [
         "Final prospectus estimated $117.0bn net including Class N on full option exercise. 8-K filed Nov 25 confirms full exercise and placement. 147m×$83=$12.201bn; no option/placement underwriting commission."
-      ]
+      ],
+      "verified_on": "2026-11-29",
+      "live_required_fingerprint": "$117.0 billion in net proceeds",
+      "verification": {
+        "url": "https://compound.ie/news/anthropic-ipo-pricing-nasdaq/",
+        "canonical": "https://compound.ie/news/anthropic-ipo-pricing-nasdaq/",
+        "passage": true,
+        "cover": "/static/images/evergreen/anthropic-ipo-pricing-nasdaq.jpg",
+        "og": "https://compound.ie/static/discover/anthropic-ipo-pricing-nasdaq-16x9.webp",
+        "social_match": true,
+        "ads": true,
+        "cmp": true,
+        "manual_slots": 0,
+        "title": "Anthropic IPO: $83 Issue Price, $111.50 Open, $97.17 First Close · Compound",
+        "cover_size": [
+          1280,
+          1280
+        ],
+        "og_size": [
+          1200,
+          675
+        ],
+        "indexable": true,
+        "credit": "Ajay Suresh",
+        "catalogue": false,
+        "profile_link": true,
+        "sitemap": true
+      },
+      "release_pr": 341,
+      "tested_sha": "b7a57f047b78aedd294614dbbc966f88608cbe57",
+      "merge_sha": "6cd1e1d6cf915de9ccb5868c77c229f14d258e81",
+      "production_deployment": "https://github.com/davidomarayt/compound/actions/runs/46238404654",
+      "editorial_review_status": "pending",
+      "human_reviewed": false
     }
-  ]
+  ],
+  "confirmed_live_canonical_updates": 1,
+  "verification_note": "Release build and deploy passed. Later post-deploy jobs superseded by subsequent release. Verified production URLs individually including canonical text, images, company backlinks, indexing, ads loader and CMP. No separate article duplication for ANT."
 }
