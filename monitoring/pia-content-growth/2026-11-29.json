@@ -5,7 +5,7 @@
   "topic_fingerprint": "pia-gross-contribution-rule-747L2c-Dail-passed-print-plus-AIB-stated-launch-target",
   "action": "update_existing",
   "new_articles": 0,
-  "status": "staged_pending_ci",
+  "status": "verified_live",
   "pr": "https://github.com/davidomarayt/compound/pull/270",
   "canonical_urls": [
     "https://compound.ie/pia-calculator/",
@@ -31,5 +31,28 @@
   ],
   "recovery": "PR 329, yesterday’s moving-abroad article, confirmed self-canonical HTTP 200 with its January departure rule, departure-gates photo metadata and matching OG/Twitter routes. Reconciled outstanding PR 270 with current publishing files instead of adding a second article or overlapping PR. 27 November article already explains excess contribution charges.",
   "tracker": "No change to legislative stage or July target; global checked date untouched. AIB source record and corresponding source-only export updated.",
-  "publication": "Pending exact-head CI and live verification. No change to ads, consent, existing imagery or human review date. Source data contains no fee estimates."
+  "publication": "Two existing editorial canonicals corrected; provider comparison and existing source export updated. No new article.",
+  "exact_head": "256063327f1c1b9994675560a9690fdf78d29736",
+  "merge_sha": "8a1d2947a84ef4ce8a2f0cc3f2a7ae7e09c0d12c",
+  "verified_live_at": "2026-11-29T07:36:00Z",
+  "quality": {
+    "local": "443 passed and 2 subtests passed on exact head",
+    "ci": "https://github.com/davidomarayt/compound/actions/runs/46237747651",
+    "jobs": [
+      "test: success",
+      "performance: success, including static build"
+    ],
+    "independent_check": "Separate automated editorial check confirmed official Dáil bill section and clause, worked examples, and conditional AIB wording. Human review date preserved."
+  },
+  "deployment": {
+    "run": "https://github.com/davidomarayt/compound/actions/runs/46238404654",
+    "commit": "6cd1e1d6cf915de9ccb5868c77c229f14d258e81",
+    "ancestor_verified": true,
+    "build": "success",
+    "deploy": "success",
+    "finance_discovery": "success",
+    "verify_live_job": "cancelled after deployment",
+    "mobile_audit_job": "cancelled after deployment",
+    "verification": "Direct production GETs independently confirmed the new passages on both guides and AIB provider record, four self-canonical indexable pages, standard ad loader and consent. Fixed article ad slot IDs are empty by site configuration. Original guide hero JPEG and matching OG/Twitter WebP decoded successfully. Source-only export returned AIB launch-planned, checked 2026-11-29; no account-opening or final-fee claim."
+  }
 }
