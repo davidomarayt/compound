@@ -36,12 +36,12 @@ sources:
 
 | Course | Who it suits | Time to allow | What you can earn |
 | --- | --- | --- | --- |
-| [AIReady – Getting started with AI](https://aiready.ie/) | A first-time user | About 20–30 minutes, based on the launch format | The public course overview does not specify an award |
-| [AIReady – AI in your job](https://aiready.ie/) | Someone looking for a workplace use | Short modules, originally about 10 minutes each | The public course overview does not specify an award |
+| [AIReady – Getting started with AI](https://aiready.ie/landingpage/courses/getting-started-with-ai/) | A first-time user | 20 minutes across two modules | The public course overview does not specify an award |
+| [AIReady – AI in your job](https://aiready.ie/) | Someone looking for a workplace use | 30 minutes across three modules | The public course overview does not specify an award |
 | [IBM SkillsBuild – Generative AI Essentials: Using LLMs to Work with Data](https://skillsbuild.org/digital-credentials) | Someone who wants a practical workplace credential | 4 hours | IBM digital credential |
 | [Elements of AI – Introduction to AI](https://www.elementsofai.com/ie) | Someone who wants to understand how AI works | 4–8 hours per part, at your own pace | Free course completion certificate |
 
-These are online options available to Irish learners. AIReady is the Irish national programme. IBM and Elements of AI are international providers. Timings come from course listings and the [reported AIReady launch format](https://www.prii.ie/resource/government-launches-national-ai-skills-platform.html). We checked the listings on 29 November 2026.
+These are online options available to Irish learners. AIReady is the Irish national programme. IBM and Elements of AI are international providers. Timings come from course listings and the [AIReady course catalogue](https://aiready.ie/landingpage/). We checked the listings on 29 November 2026.
 
 ## I have half an hour. Where do I start?
 

@@ -16,6 +16,9 @@
 {% block head %}
 <link rel="canonical" href="{{ site_url }}{{ page.url }}">
 {% if page.slug == 'solar-installer-portal' %}<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+{% elif page.slug == 'ai' %}
+<meta property="og:type" content="website"><meta property="og:title" content="AI in Ireland | Compound"><meta property="og:description" content="{{ page.meta_description }}"><meta property="og:url" content="{{ site_url }}{{ page.url }}">
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"CollectionPage","name":page.title,"url":site_url ~ page.url,"description":page.meta_description,"inLanguage":"en-IE"}|tojson }}</script>
 {% elif page.is_claims_page %}
 <meta property="og:type" content="{{ 'article' if page.hero_image_url else 'website' }}">
 <meta property="og:title" content="{{ page.title }}">
@@ -84,6 +87,7 @@
 {% endif %}
 {% endblock %}
 {% block post_styles %}
+{% if page.slug == 'ai' %}<link rel="stylesheet" href="/static/ai-hub.css?v=1">{% endif %}
 {% if page.is_claims_page %}<link rel="stylesheet" href="/static/claims-directory.css?v=3"><script src="/static/claims-directory.js?v=1" defer></script>
 {% elif page.slug == 'caffeine-calculator' %}<link rel="stylesheet" href="/static/caffeine-page.css?v=1"><script type="module" src="/static/caffeine-page.js?v=1"></script>
 {% elif page.slug == 'pia-invest-now-or-wait' %}<link rel="stylesheet" href="/static/pia-wait.css?v=20261117-1"><script src="/static/pia-wait.js?v=20261117-1" defer></script>
@@ -131,7 +135,7 @@
   </div>
   <footer class="caf-credit"><p>Interactive chart: <a href="https://github.com/charles-postiaux/caffeine-day" rel="noopener noreferrer">Caffeine Day</a> by <a href="https://baobun.studio" rel="noopener noreferrer">Charles Postiaux / Baobun Studio</a>, reused under the <a href="/static/caffeine-day-LICENSE.txt">MIT licence</a>. Health explanation and page layout by Compound.</p></footer>
 </div>
-{% elif page.slug == 'ai' %}<section class="info-page" aria-labelledby="ai-heading"><p class="eyebrow">Compound AI</p><h1 id="ai-heading">{{ page.title }}</h1><div class="article-prose">{{ page.body_html|safe }}</div></section>
+{% elif page.slug == 'ai' %}{% include 'ai_hub.html' %}
 {% elif page.slug == 'life' %}<div class="life-hub">{{ page.body_html|safe }}</div>
 {% elif page.slug == 'insurance' %}{{ page.body_html|safe }}
 {% elif is_solar %}{{ page.body_html|safe }}
