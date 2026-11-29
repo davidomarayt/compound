@@ -1,12 +1,11 @@
 ---
-title: Antihistamines in Ireland | Histamine signalling and why some tablets cause drowsiness
+title: "Will my antihistamine make me sleepy?"
 slug: antihistamines
 pillar: health
 canonical_path: /health/medicines/antihistamines/
 date: '2026-11-19'
-summary: Histamine signalling and why some tablets cause drowsiness.
-meta_description: Antihistamines explained for Irish readers. Histamine signalling and why some tablets cause drowsiness.
-  See what to ask about safety and where to find the official leaflet.
+summary: "Check the active ingredient and the driving advice on your own pack, including on products labelled less drowsy."
+meta_description: "Check the active ingredient and the driving advice on your own pack, including on products labelled less drowsy."
 tags:
 - medicines
 - medicines-a-z
@@ -27,11 +26,19 @@ research_checked: '2026-11-20'
 editorial_review_status: pending
 medicine_index_name: Antihistamines
 medicine_search_aliases: []
+medicine_use: "Allergies and breathing"
+medicine_conditions: ["hay-fever", "hives"]
 ---
 
 ## At a glance
 
 H1 antihistamines help relieve symptoms such as sneezing, itching and hives driven by histamine. Check which active ingredient is in the pack, as sleepiness and duration differ across products. [HSE guide](https://www2.hse.ie/medicines/antihistamines/)
+
+## What if the product says less drowsy?
+
+The chance of drowsiness depends on the particular medicine and individual response. Check the leaflet and describe any sleepiness to a pharmacist, especially if taking other sedatives.
+
+Condition guides: [Hay fever](/health/conditions/hay-fever/) · [Hives](/health/conditions/hives/).
 
 ## The Science Behind the Drug
 
@@ -49,11 +56,6 @@ Record which symptoms improve. Relief of itching or sneezing does not automatica
 |---|---|
 | Active ingredient | look for duplication in cold, allergy or sleep products |
 | Alertness | check the product-specific driving and alcohol advice |
-
-
-## What if the product says less drowsy?
-
-The chance of drowsiness depends on the particular medicine and individual response. Check the leaflet and describe any sleepiness to a pharmacist, especially if taking other sedatives.
 
 ## When to ask for help or a medication review
 

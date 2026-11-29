@@ -1,12 +1,11 @@
 ---
-title: Ramipril in Ireland | ACE, bradykinin and follow-up blood tests
+title: "Why do I need blood tests when taking ramipril?"
 slug: ramipril
 pillar: health
 canonical_path: /health/medicines/ramipril/
 date: '2026-11-19'
-summary: ACE, bradykinin and follow-up blood tests.
-meta_description: Ramipril explained for Irish readers. ACE, bradykinin and follow-up blood tests. See what to ask
-  about safety and where to find the official leaflet.
+summary: "Ask when kidney function and potassium will be checked and whether any recent illness or medicine changes matter."
+meta_description: "Ask when kidney function and potassium will be checked and whether any recent illness or medicine changes matter."
 tags:
 - medicines
 - medicines-a-z
@@ -32,11 +31,19 @@ medicine_search_aliases:
 - Tritace
 - ACE inhibitor
 - blood pressure
+medicine_use: "Heart and circulation"
+medicine_conditions: ["high-blood-pressure-hypertension"]
 ---
 
 ## At a glance
 
 Ramipril is an ACE inhibitor prescribed for several cardiovascular indications. A clinician may use it to lower blood pressure, manage heart failure or reduce risk in particular situations. [HSE guide](https://www2.hse.ie/medicines/ramipril/)
+
+## Why a kidney blood test can change after treatment starts
+
+Angiotensin II helps regulate pressure within the kidney's filtering units. ACE inhibition can change that pressure, which is one reason clinicians follow creatinine or estimated kidney function after starting or changing treatment. The change is interpreted together with previous results and circumstances such as illness, dehydration or other medicines. Potassium is monitored for a different reason, related to changes in how the body handles that electrolyte. [ACE inhibitor monitoring guidance](https://sps.nhs.uk/monitorings/ace-inhibitors-and-angiotensin-ii-receptor-blockers-monitoring/)
+
+Condition guides: [High blood pressure (hypertension)](/health/conditions/high-blood-pressure-hypertension/).
 
 ## The Science Behind the Drug
 
@@ -55,7 +62,6 @@ Blood pressure readings assess one intended effect. Creatinine and potassium hel
 | Creatinine or eGFR | helps assess kidney function |
 | Potassium | helps assess the effect of changes in kidney handling and aldosterone |
 
-
 ## What can cause a change in the next blood result?
 
 Illness, dehydration or other medicines can affect the same measurements. Record changes and dates rather than attributing the whole result to ramipril by itself.
@@ -63,10 +69,6 @@ Illness, dehydration or other medicines can affect the same measurements. Record
 ## When to ask for help or a medication review
 
 Tongue or throat swelling is an emergency. Check anti-inflammatory painkillers, potassium products and pregnancy plans with your care team. Ask for an individual plan for illness or dehydration. [HSE patient guidance](https://www2.hse.ie/medicines/ramipril/)
-
-## Why a kidney blood test can change after treatment starts
-
-Angiotensin II helps regulate pressure within the kidney's filtering units. ACE inhibition can change that pressure, which is one reason clinicians follow creatinine or estimated kidney function after starting or changing treatment. The change is interpreted together with previous results and circumstances such as illness, dehydration or other medicines. Potassium is monitored for a different reason, related to changes in how the body handles that electrolyte. [ACE inhibitor monitoring guidance](https://sps.nhs.uk/monitorings/ace-inhibitors-and-angiotensin-ii-receptor-blockers-monitoring/)
 
 ## Notes to bring when the treatment is reviewed
 

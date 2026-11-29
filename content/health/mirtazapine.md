@@ -1,12 +1,11 @@
 ---
-title: Mirtazapine in Ireland | Receptor signalling, wakefulness and appetite
+title: "Mirtazapine: why track sleep, appetite and mood separately?"
 slug: mirtazapine
 pillar: health
 canonical_path: /health/medicines/mirtazapine/
 date: '2026-11-19'
-summary: Receptor signalling, wakefulness and appetite.
-meta_description: Mirtazapine explained for Irish readers. Receptor signalling, wakefulness and appetite. See what
-  to ask about safety and where to find the official leaflet.
+summary: "Record changes in each area so you and your prescriber can discuss early effects alongside your longer-term treatment goals."
+meta_description: "Record changes in each area so you and your prescriber can discuss early effects alongside your longer-term treatment goals."
 tags:
 - medicines
 - medicines-a-z
@@ -31,11 +30,19 @@ medicine_index_name: Mirtazapine
 medicine_search_aliases:
 - Zispin
 - Remeron
+medicine_use: "Mood, anxiety and sleep"
+medicine_conditions: ["clinical-depression"]
 ---
 
 ## At a glance
 
 Mirtazapine is an antidepressant with a receptor profile that differs from SSRIs. Its effects on sleep and appetite may be prominent during treatment. [HSE guide](https://www2.hse.ie/medicines/mirtazapine/)
+
+## Why sleep, appetite and mood need separate columns
+
+Sedation can emerge from mirtazapine's action at histamine receptors. Appetite effects and the eventual change in depression symptoms can have different timelines. In the weeks before a review, note when you go to sleep and how you function the next morning. Keep a separate note of whether you can do the activities depression had interrupted. That makes it possible to discuss a change in sleep without assuming mood has improved in the same way. [HSE mirtazapine guidance](https://www2.hse.ie/medicines/mirtazapine/) · [Depression treatment guideline](https://www.nice.org.uk/guidance/ng222/chapter/Recommendations)
+
+Condition guides: [Clinical depression](/health/conditions/clinical-depression/).
 
 ## The Science Behind the Drug
 
@@ -54,7 +61,6 @@ Record daytime alertness, appetite and mood separately. Sleep improvement can oc
 | Potential benefit | mood, sleep and participation in usual activities |
 | Potential harm | daytime drowsiness, appetite and weight changes |
 
-
 ## Can increased appetite happen before mood changes?
 
 Different receptor effects can occur on different timescales. Tracking appetite, sleep and mood separately helps make a better assessment at review.
@@ -62,10 +68,6 @@ Different receptor effects can occur on different timescales. Tracking appetite,
 ## When to ask for help or a medication review
 
 Discuss other sedating medicines and alcohol. Seek urgent clinical advice if severe infection symptoms or significant mental health deterioration occur. [HSE patient guidance](https://www2.hse.ie/medicines/mirtazapine/)
-
-## Why sleep, appetite and mood need separate columns
-
-Sedation can emerge from mirtazapine's action at histamine receptors. Appetite effects and the eventual change in depression symptoms can have different timelines. In the weeks before a review, note when you go to sleep and how you function the next morning. Keep a separate note of whether you can do the activities depression had interrupted. That makes it possible to discuss a change in sleep without assuming mood has improved in the same way. [HSE mirtazapine guidance](https://www2.hse.ie/medicines/mirtazapine/) · [Depression treatment guideline](https://www.nice.org.uk/guidance/ng222/chapter/Recommendations)
 
 ## Decide which changes would make you contact the prescriber
 

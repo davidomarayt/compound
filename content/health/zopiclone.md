@@ -1,12 +1,11 @@
 ---
-title: Zopiclone in Ireland | GABA signalling, short-term benefit and stopping plans
+title: "How can I tell whether zopiclone is helping my sleep?"
 slug: zopiclone
 pillar: health
 canonical_path: /health/medicines/zopiclone/
 date: '2026-11-19'
-summary: GABA signalling, short-term benefit and stopping plans.
-meta_description: Zopiclone explained for Irish readers. GABA signalling, short-term benefit and stopping plans.
-  See what to ask about safety and where to find the official leaflet.
+summary: "Record the night’s sleep alongside how alert you feel the following day, then review both with your prescriber."
+meta_description: "Record the night’s sleep alongside how alert you feel the following day, then review both with your prescriber."
 tags:
 - medicines
 - medicines-a-z
@@ -29,11 +28,22 @@ medicine_index_name: Zopiclone
 medicine_search_aliases:
 - Zimovane
 - hypnotic
+medicine_use: "Mood, anxiety and sleep"
+medicine_conditions: ["insomnia"]
 ---
 
 ## At a glance
 
 Zopiclone is a hypnotic sometimes prescribed for short-term insomnia. It affects sleep and alertness, so how the person functions the next day matters when reviewing benefit. [HSE guide](https://www2.hse.ie/medicines/zopiclone/)
+
+## Bring two observations to the sleep review
+
+| What to check | Why it matters |
+|---|---|
+| Sleep | when you fell asleep and woke up |
+| Daytime | sleepiness, falls, unusual behaviour or memory problems |
+
+Condition guides: [Insomnia](/health/conditions/insomnia/).
 
 ## The Science Behind the Drug
 
@@ -44,14 +54,6 @@ Zopiclone enhances inhibitory signalling through the GABA-A receptor complex. Th
 ## What the evidence measures
 
 Separate changes in sleep from alertness, falls or functioning during the day. Short trial periods do not capture every risk of prolonged treatment. Report whether insomnia returns or changes during treatment review.
-
-## Bring two observations to the sleep review
-
-| What to check | Why it matters |
-|---|---|
-| Sleep | when you fell asleep and woke up |
-| Daytime | sleepiness, falls, unusual behaviour or memory problems |
-
 
 ## What if sleep worsens during a change in treatment?
 

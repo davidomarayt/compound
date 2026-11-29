@@ -1,12 +1,11 @@
 ---
-title: Venlafaxine in Ireland | Serotonin and noradrenaline transporters and formulation differences
+title: "Venlafaxine: why does my pack say prolonged release?"
 slug: venlafaxine
 pillar: health
 canonical_path: /health/medicines/venlafaxine/
 date: '2026-11-19'
-summary: Serotonin and noradrenaline transporters and formulation differences.
-meta_description: Venlafaxine explained for Irish readers. Serotonin and noradrenaline transporters and formulation
-  differences. See what to ask about safety and where to find the official leaflet.
+summary: "Bring the exact pack to your pharmacist when discussing timing, missed doses or a change of formulation."
+meta_description: "Bring the exact pack to your pharmacist when discussing timing, missed doses or a change of formulation."
 tags:
 - medicines
 - medicines-a-z
@@ -32,11 +31,19 @@ medicine_search_aliases:
 - Efexor
 - Effexor
 - SNRI
+medicine_use: "Mood, anxiety and sleep"
+medicine_conditions: ["clinical-depression"]
 ---
 
 ## At a glance
 
 Venlafaxine is an SNRI used for depression and certain anxiety disorders. Immediate-release and prolonged-release products have different instructions. [HSE guide](https://www2.hse.ie/medicines/venlafaxine/)
+
+## Why check whether it says prolonged release?
+
+The release pattern changes how the product is taken. If a refill looks different or you missed a dose, refer to the exact leaflet and pharmacist rather than following another formulation’s directions.
+
+Condition guides: [Clinical depression](/health/conditions/clinical-depression/).
 
 ## The Science Behind the Drug
 
@@ -54,11 +61,6 @@ Assess benefit against the condition being treated, including function as well a
 |---|---|
 | Formulation | check for a modified-release label |
 | Review | note symptoms, blood pressure checks and any missed doses |
-
-
-## Why check whether it says prolonged release?
-
-The release pattern changes how the product is taken. If a refill looks different or you missed a dose, refer to the exact leaflet and pharmacist rather than following another formulation’s directions.
 
 ## When to ask for help or a medication review
 

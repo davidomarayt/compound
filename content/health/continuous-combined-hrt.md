@@ -1,12 +1,11 @@
 ---
-title: Continuous combined HRT in Ireland | Oestrogen and continuous protection of the womb lining
+title: "Continuous combined HRT: how do I keep track of both hormones?"
 slug: continuous-combined-hrt
 pillar: health
 canonical_path: /health/medicines/continuous-combined-hrt/
 date: '2026-11-19'
-summary: Oestrogen and continuous protection of the womb lining.
-meta_description: Continuous combined HRT explained for Irish readers. Oestrogen and continuous protection of the
-  womb lining. See what to ask about safety and where to find the official leaflet.
+summary: "Write down the name and schedule of each product, especially if your oestrogen and progestogen come in separate packs."
+meta_description: "Write down the name and schedule of each product, especially if your oestrogen and progestogen come in separate packs."
 tags:
 - medicines
 - medicines-a-z
@@ -27,11 +26,19 @@ research_checked: '2026-11-20'
 editorial_review_status: pending
 medicine_index_name: Continuous combined HRT
 medicine_search_aliases: []
+medicine_use: "Menopause and HRT"
+medicine_conditions: ["menopause"]
 ---
 
 ## At a glance
 
 Continuous combined HRT combines systemic oestrogen with a progestogen taken continuously. It is generally considered for people who still have a uterus and are at an appropriate stage after menopause. [HSE guide](https://www2.hse.ie/medicines/continuous-combined-hrt/)
+
+## When the combination is split across two packs
+
+The daily progestogen may be in the same product or prescribed separately from the oestrogen. Write down the product names, route and instructions for both. This matters when a pharmacy changes a brand or a GP adjusts one component. If you still have a uterus, the clinician needs to know how the progestogen part is being supplied when considering a change to the systemic oestrogen. [HSE continuous combined HRT guidance](https://www2.hse.ie/medicines/continuous-combined-hrt/) · [Menopause guideline](https://www.nice.org.uk/guidance/ng23/chapter/Recommendations)
+
+Condition guides: [Menopause](/health/conditions/menopause/).
 
 ## The Science Behind the Drug
 
@@ -50,7 +57,6 @@ Track the original symptom, tolerability and any bleeding pattern. Benefits and 
 | Symptom to review | hot flushes, night sweats or sleep disruption |
 | Bleeding history | record timing and whether the pattern changed |
 
-
 ## Why is a symptom diary useful?
 
 Timing can reveal whether bleeding or side effects began after a formulation, schedule or adherence change. Record the detail and share it with the clinician instead of inferring the cause.
@@ -58,10 +64,6 @@ Timing can reveal whether bleeding or side effects began after a formulation, sc
 ## When to ask for help or a medication review
 
 Report unexpected bleeding according to the care plan, particularly new or persistent bleeding. Ask the prescriber to review any change in the regimen so both components remain appropriate. [HSE patient guidance](https://www2.hse.ie/medicines/continuous-combined-hrt/)
-
-## When the combination is split across two packs
-
-The daily progestogen may be in the same product or prescribed separately from the oestrogen. Write down the product names, route and instructions for both. This matters when a pharmacy changes a brand or a GP adjusts one component. If you still have a uterus, the clinician needs to know how the progestogen part is being supplied when considering a change to the systemic oestrogen. [HSE continuous combined HRT guidance](https://www2.hse.ie/medicines/continuous-combined-hrt/) · [Menopause guideline](https://www.nice.org.uk/guidance/ng23/chapter/Recommendations)
 
 ## What to include in a bleeding and symptom diary
 

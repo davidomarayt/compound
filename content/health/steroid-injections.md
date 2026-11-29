@@ -1,12 +1,11 @@
 ---
-title: Steroid injections in Ireland | Local anti-inflammatory action and short-term assessment
+title: "After a steroid injection, what should I record about my joint?"
 slug: steroid-injections
 pillar: health
 canonical_path: /health/medicines/steroid-injections/
 date: '2026-11-19'
-summary: Local anti-inflammatory action and short-term assessment.
-meta_description: Steroid injections explained for Irish readers. Local anti-inflammatory action and short-term
-  assessment. See what to ask about safety and where to find the official leaflet.
+summary: "Note the injection site and date, then track changes in pain and the activities you can manage."
+meta_description: "Note the injection site and date, then track changes in pain and the activities you can manage."
 tags:
 - medicines
 - medicines-a-z
@@ -25,11 +24,22 @@ research_checked: '2026-11-20'
 editorial_review_status: pending
 medicine_index_name: Steroid injections
 medicine_search_aliases: []
+medicine_use: "Steroid treatments"
+medicine_conditions: ["shoulder-pain"]
 ---
 
 ## At a glance
 
 Corticosteroid injections can be used in selected joints or soft tissues. The proposed target, expected duration of benefit and any other active ingredient should be explained before the procedure. [HSE guide](https://www2.hse.ie/medicines/steroid-injections/)
+
+## Track the result over time
+
+| What to check | Why it matters |
+|---|---|
+| Immediately | record the initial change and whether numbing medicine was used |
+| Later | record pain, movement and the activities you wanted to regain |
+
+Condition guides: [Shoulder pain](/health/conditions/shoulder-pain/).
 
 ## The Science Behind the Drug
 
@@ -40,14 +50,6 @@ A corticosteroid binds the glucocorticoid receptor and reduces inflammation-rela
 ## What the evidence measures
 
 Compare pain and function before and after the procedure. Benefit varies by diagnosis, injection site and time elapsed. A short-lived effect can have a different interpretation when an anaesthetic was also given.
-
-## Track the result over time
-
-| What to check | Why it matters |
-|---|---|
-| Immediately | record the initial change and whether numbing medicine was used |
-| Later | record pain, movement and the activities you wanted to regain |
-
 
 ## Why keep a record of the injection site and date?
 

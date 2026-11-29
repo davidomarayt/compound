@@ -1,12 +1,11 @@
 ---
-title: Antacids in Ireland | Neutralising stomach acid and adding a reflux barrier
+title: "Which antacid am I taking for heartburn?"
 slug: antacids
 pillar: health
 canonical_path: /health/medicines/antacids/
 date: '2026-11-19'
-summary: Neutralising stomach acid and adding a reflux barrier.
-meta_description: Antacids explained for Irish readers. Neutralising stomach acid and adding a reflux barrier. See
-  what to ask about safety and where to find the official leaflet.
+summary: "Check the active ingredients on the pack. Some products also contain an alginate that forms a barrier against reflux."
+meta_description: "Check the active ingredients on the pack. Some products also contain an alginate that forms a barrier against reflux."
 tags:
 - medicines
 - medicines-a-z
@@ -27,11 +26,22 @@ research_checked: '2026-11-20'
 editorial_review_status: pending
 medicine_index_name: Antacids
 medicine_search_aliases: []
+medicine_use: "Digestion and reflux"
+medicine_conditions: ["heartburn-and-acid-reflux"]
 ---
 
 ## At a glance
 
 Antacids are products used for short-term relief of symptoms such as heartburn and indigestion. The ingredient list matters because some products also contain an alginate or other components. [HSE guide](https://www2.hse.ie/medicines/antacids/)
+
+## Read the active-ingredient panel
+
+| What to check | Why it matters |
+|---|---|
+| Neutraliser | look for a calcium, magnesium or aluminium salt |
+| Alginate | look for an added ingredient intended to form a barrier |
+
+Condition guides: [Heartburn and acid reflux](/health/conditions/heartburn-and-acid-reflux/).
 
 ## The Science Behind the Drug
 
@@ -42,14 +52,6 @@ Acid-neutralising salts react with acid already in the stomach. Raising the pH c
 ## What the evidence measures
 
 A useful symptom record separates the speed of relief from how often the symptoms return. Frequent symptoms, trouble swallowing or persistent vomiting deserve a medical review even if an antacid gives temporary relief.
-
-## Read the active-ingredient panel
-
-| What to check | Why it matters |
-|---|---|
-| Neutraliser | look for a calcium, magnesium or aluminium salt |
-| Alginate | look for an added ingredient intended to form a barrier |
-
 
 ## Does relief prove the symptoms were caused by excess acid?
 

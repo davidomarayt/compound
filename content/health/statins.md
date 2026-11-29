@@ -1,12 +1,11 @@
 ---
-title: Statins in Ireland | The liver cholesterol pathway and reading risk reduction
+title: "Statins: what does a change in my cholesterol result tell me?"
 slug: statins
 pillar: health
 canonical_path: /health/medicines/statins/
 date: '2026-11-19'
-summary: The liver cholesterol pathway and reading risk reduction.
-meta_description: Statins explained for Irish readers. The liver cholesterol pathway and reading risk reduction.
-  See what to ask about safety and where to find the official leaflet.
+summary: "Look at your LDL result and your longer-term cardiovascular risk separately when discussing benefit with your GP."
+meta_description: "Look at your LDL result and your longer-term cardiovascular risk separately when discussing benefit with your GP."
 tags:
 - medicines
 - medicines-a-z
@@ -32,11 +31,22 @@ medicine_search_aliases:
 - simvastatin
 - LDL
 - cholesterol
+medicine_use: "Heart and circulation"
+medicine_conditions: ["high-cholesterol"]
 ---
 
 ## At a glance
 
 Statins lower LDL cholesterol and can reduce cardiovascular risk in appropriate people. The decision depends on baseline risk, indication and suitability of the individual medicine. [HSE guide](https://www2.hse.ie/medicines/statins/)
+
+## Read two outcomes separately
+
+| What to check | Why it matters |
+|---|---|
+| LDL | biomarker response to treatment |
+| Vascular events | absolute difference in events over a stated period |
+
+Condition guides: [High cholesterol](/health/conditions/high-cholesterol/).
 
 ## The Science Behind the Drug
 
@@ -49,14 +59,6 @@ Statins inhibit HMG-CoA reductase in the liver, lowering cholesterol synthesis. 
 A relative risk reduction can correspond to very different absolute benefits depending on starting risk and follow-up. Look for the same patient group, comparison and timeframe when reading benefit estimates.
 
 The Cholesterol Treatment Trialists pooled 27 randomised trials. In participants whose estimated five-year risk of a major vascular event was below 10%, a reduction of 1 mmol/L in LDL cholesterol was associated with about **11 fewer major vascular events per 1,000 people over five years**. That estimate describes the study population and the amount of LDL lowering. Different starting risks or different LDL responses can change the expected absolute benefit. [Cholesterol Treatment Trialists analysis](https://pubmed.ncbi.nlm.nih.gov/22607822/)
-
-## Read two outcomes separately
-
-| What to check | Why it matters |
-|---|---|
-| LDL | biomarker response to treatment |
-| Vascular events | absolute difference in events over a stated period |
-
 
 ## What makes an absolute-risk figure useful?
 

@@ -1,12 +1,11 @@
 ---
-title: Duloxetine in Ireland | Serotonin, noradrenaline and pain-modulating pathways
+title: "How can I tell whether duloxetine is helping me?"
 slug: duloxetine
 pillar: health
 canonical_path: /health/medicines/duloxetine/
 date: '2026-11-19'
-summary: Serotonin, noradrenaline and pain-modulating pathways.
-meta_description: Duloxetine explained for Irish readers. Serotonin, noradrenaline and pain-modulating pathways.
-  See what to ask about safety and where to find the official leaflet.
+summary: "Choose a measure that matches why it was prescribed, such as everyday function with pain or changes in mood."
+meta_description: "Choose a measure that matches why it was prescribed, such as everyday function with pain or changes in mood."
 tags:
 - medicines
 - medicines-a-z
@@ -33,11 +32,22 @@ medicine_index_name: Duloxetine
 medicine_search_aliases:
 - Cymbalta
 - SNRI
+medicine_use: "Mood, anxiety and sleep"
+medicine_conditions: ["clinical-depression", "generalised-anxiety-disorder"]
 ---
 
 ## At a glance
 
 Duloxetine is an SNRI. It can be prescribed for depression, anxiety or some types of nerve pain. The outcome to monitor depends on the reason for prescribing it. [HSE guide](https://www2.hse.ie/medicines/duloxetine/)
+
+## Pick a review measure for the indication
+
+| What to check | Why it matters |
+|---|---|
+| Mood or anxiety | track function and the pattern over time |
+| Nerve pain | use a consistent pain and activity measure |
+
+Condition guides: [Clinical depression](/health/conditions/clinical-depression/) · [Generalised anxiety disorder](/health/conditions/generalised-anxiety-disorder/).
 
 ## The Science Behind the Drug
 
@@ -48,14 +58,6 @@ Duloxetine inhibits transporters that clear serotonin and noradrenaline from syn
 ## What the evidence measures
 
 For depression or anxiety, follow symptoms and daily functioning over time. For nerve pain, a diary can compare sleep quality and activity alongside pain scores. Change in one outcome should be interpreted in context.
-
-## Pick a review measure for the indication
-
-| What to check | Why it matters |
-|---|---|
-| Mood or anxiety | track function and the pattern over time |
-| Nerve pain | use a consistent pain and activity measure |
-
 
 ## Can a pain score miss a useful change?
 

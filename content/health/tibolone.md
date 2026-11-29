@@ -1,12 +1,11 @@
 ---
-title: Tibolone in Ireland | Active metabolites and tissue-specific effects
+title: "Tibolone: what should I discuss at my menopause review?"
 slug: tibolone
 pillar: health
 canonical_path: /health/medicines/tibolone/
 date: '2026-11-19'
-summary: Active metabolites and tissue-specific effects.
-meta_description: Tibolone explained for Irish readers. Active metabolites and tissue-specific effects. See what
-  to ask about safety and where to find the official leaflet.
+summary: "Note which symptoms you want to improve and any bleeding changes so you can discuss both with your clinician."
+meta_description: "Note which symptoms you want to improve and any bleeding changes so you can discuss both with your clinician."
 tags:
 - medicines
 - medicines-a-z
@@ -28,11 +27,22 @@ editorial_review_status: pending
 medicine_index_name: Tibolone
 medicine_search_aliases:
 - Livial
+medicine_use: "Menopause and HRT"
+medicine_conditions: ["menopause"]
 ---
 
 ## At a glance
 
 Tibolone is a systemic menopause treatment for selected people after menopause. Eligibility depends on personal history and the reason treatment is being considered. [HSE guide](https://www2.hse.ie/medicines/tibolone/)
+
+## Frame the treatment discussion
+
+| What to check | Why it matters |
+|---|---|
+| Potential benefit | what symptom or clinical concern should change? |
+| Personal history | what factors would affect the risk assessment? |
+
+Condition guides: [Menopause](/health/conditions/menopause/).
 
 ## The Science Behind the Drug
 
@@ -45,14 +55,6 @@ After absorption, tibolone is converted to active metabolites. Some have oestrog
 Discuss relief of the original symptoms and longer-term risks for the relevant age group and medical history. Results from one type of HRT should not simply be transferred to tibolone.
 
 Bone outcomes and symptom relief need different measures. A DXA scan measures bone mineral density. A fracture is a clinical outcome. The Irish Livial leaflet describes the circumstances in which the product may be considered for preventing osteoporosis after menopause. [HPRA Irish product information](https://www.hpra.ie/find-a-medicine/for-human-use/authorised-medicines/details/23294)
-
-## Frame the treatment discussion
-
-| What to check | Why it matters |
-|---|---|
-| Potential benefit | what symptom or clinical concern should change? |
-| Personal history | what factors would affect the risk assessment? |
-
 
 ## Can I compare it with other HRT just by looking at the tablet strength?
 

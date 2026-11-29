@@ -1,12 +1,11 @@
 ---
-title: Escitalopram in Ireland | The serotonin transporter and the delay in symptom change
+title: "Escitalopram: what changes should I report in the first weeks?"
 slug: escitalopram
 pillar: health
 canonical_path: /health/medicines/escitalopram/
 date: '2026-11-19'
-summary: The serotonin transporter and the delay in symptom change.
-meta_description: Escitalopram explained for Irish readers. The serotonin transporter and the delay in symptom change.
-  See what to ask about safety and where to find the official leaflet.
+summary: "Keep a timeline of mood, daily activities and side effects so your prescriber can see which changes came first."
+meta_description: "Keep a timeline of mood, daily activities and side effects so your prescriber can see which changes came first."
 tags:
 - medicines
 - medicines-a-z
@@ -32,11 +31,22 @@ medicine_search_aliases:
 - Cipralex
 - Lexapro
 - SSRI
+medicine_use: "Mood, anxiety and sleep"
+medicine_conditions: ["clinical-depression"]
 ---
 
 ## At a glance
 
 Escitalopram is an SSRI used for depression and some anxiety disorders. The clinic’s review interval will depend on the indication and how you are tolerating treatment. [HSE guide](https://www2.hse.ie/medicines/escitalopram/)
+
+## Track symptoms without relying on memory
+
+| What to check | Why it matters |
+|---|---|
+| Baseline | note the main symptom and its effect on work, sleep or social activity |
+| Follow-up | note benefits separately from side effects |
+
+Condition guides: [Clinical depression](/health/conditions/clinical-depression/).
 
 ## The Science Behind the Drug
 
@@ -47,14 +57,6 @@ The serotonin transporter normally returns serotonin from the synapse to the rel
 ## What the evidence measures
 
 Look for change over weeks in a consistent symptom or daily task. Early changes in sleep or appetite can be useful to report, but they are only part of judging the overall response.
-
-## Track symptoms without relying on memory
-
-| What to check | Why it matters |
-|---|---|
-| Baseline | note the main symptom and its effect on work, sleep or social activity |
-| Follow-up | note benefits separately from side effects |
-
 
 ## What if I feel different in the first week?
 

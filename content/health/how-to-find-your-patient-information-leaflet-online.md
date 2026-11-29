@@ -1,12 +1,11 @@
 ---
-title: Finding your patient information leaflet in Ireland | Read the exact Irish leaflet and locate the pharmacology
+title: "How do I find the Irish leaflet for my exact medicine?"
 slug: how-to-find-your-patient-information-leaflet-online
 pillar: health
 canonical_path: /health/medicines/how-to-find-your-patient-information-leaflet-online/
 date: '2026-11-19'
-summary: Read the exact Irish leaflet and locate the pharmacology.
-meta_description: Finding your patient information leaflet explained for Irish readers. Read the exact Irish leaflet
-  and locate the pharmacology. See what to ask about safety and where to find the official leaflet.
+summary: "Copy the name, strength and form from your pack, then match all three when you search for the patient leaflet."
+meta_description: "Copy the name, strength and form from your pack, then match all three when you search for the patient leaflet."
 tags:
 - medicines
 - medicines-a-z
@@ -32,11 +31,20 @@ medicine_search_aliases:
 - SmPC
 - HPRA
 - medicine leaflet
+medicine_use: "Finding your product leaflet"
+medicine_conditions: []
 ---
 
 ## At a glance
 
 Find the leaflet that matches the name, strength and form on the pack. Similar-looking products can have different strengths, release mechanisms, ingredients or instructions. [HSE guide](https://www2.hse.ie/medicines/how-to-find-your-patient-information-leaflet-online/)
+
+## Copy these details before searching
+
+| What to check | Why it matters |
+|---|---|
+| Pack | active ingredient, strength and dosage form |
+| Record | exact product name, marketing authorisation number and revision date |
 
 ## The science in your product information
 
@@ -47,14 +55,6 @@ The leaflet is written for patients. The Summary of Product Characteristics is t
 ## What the evidence measures
 
 Use the regulator’s product record and revision information to assess whether the leaflet matches your pack. The physical leaflet is useful for product identification but online records can have a newer approved version. Confirm discrepancies with a pharmacist.
-
-## Copy these details before searching
-
-| What to check | Why it matters |
-|---|---|
-| Pack | active ingredient, strength and dosage form |
-| Record | exact product name, marketing authorisation number and revision date |
-
 
 ## What if a leaflet search returns several results with the same brand?
 

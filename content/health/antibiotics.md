@@ -1,12 +1,11 @@
 ---
-title: Antibiotics in Ireland | How bacterial targets and resistance shape treatment
+title: "Why might my antibiotic change after a test?"
 slug: antibiotics
 pillar: health
 canonical_path: /health/medicines/antibiotics/
 date: '2026-11-19'
-summary: How bacterial targets and resistance shape treatment.
-meta_description: Antibiotics explained for Irish readers. How bacterial targets and resistance shape treatment.
-  See what to ask about safety and where to find the official leaflet.
+summary: "Your prescriber considers the infection site, your symptoms and any laboratory results when reviewing treatment."
+meta_description: "Your prescriber considers the infection site, your symptoms and any laboratory results when reviewing treatment."
 tags:
 - medicines
 - medicines-a-z
@@ -27,11 +26,22 @@ research_checked: '2026-11-20'
 editorial_review_status: pending
 medicine_index_name: Antibiotics
 medicine_search_aliases: []
+medicine_use: "Infections"
+medicine_conditions: ["respiratory-tract-infections"]
 ---
 
 ## At a glance
 
 Antibiotics treat particular bacterial infections. Choosing one depends on the likely organism, site of infection, local resistance and the person’s allergy and medical history. [HSE guide](https://www2.hse.ie/medicines/antibiotics/)
+
+## Why two infections may need different treatment
+
+| What to check | Why it matters |
+|---|---|
+| Site | ask whether the antibiotic reaches the infected tissue |
+| Organism | organism and susceptibility can change the preferred drug |
+
+Condition guides: [Respiratory tract infections](/health/conditions/respiratory-tract-infections/).
 
 ## The Science Behind the Drug
 
@@ -42,14 +52,6 @@ Some antibiotics block the enzymes that build bacterial cell walls. Others inter
 ## What the evidence measures
 
 Evidence for one infection and one regimen cannot simply be carried over to another. Cultures can refine an initial decision when appropriate. Improvement in symptoms, resolution of infection and side effects all matter, and unnecessary exposure can encourage selection of resistant bacteria.
-
-## Why two infections may need different treatment
-
-| What to check | Why it matters |
-|---|---|
-| Site | ask whether the antibiotic reaches the infected tissue |
-| Organism | organism and susceptibility can change the preferred drug |
-
 
 ## What does a laboratory susceptibility report tell us?
 

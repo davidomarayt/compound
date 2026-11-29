@@ -1,12 +1,11 @@
 ---
-title: Paxlovid in Ireland | Blocking a viral protease and slowing drug breakdown
+title: "What medicine list do I need for a Paxlovid assessment?"
 slug: paxlovid
 pillar: health
 canonical_path: /health/medicines/paxlovid/
 date: '2026-11-19'
-summary: Blocking a viral protease and slowing drug breakdown.
-meta_description: Paxlovid explained for Irish readers. Blocking a viral protease and slowing drug breakdown. See
-  what to ask about safety and where to find the official leaflet.
+summary: "Include regular prescriptions, supplements and recently stopped medicines so the treatment team can check interactions."
+meta_description: "Include regular prescriptions, supplements and recently stopped medicines so the treatment team can check interactions."
 tags:
 - medicines
 - medicines-a-z
@@ -32,11 +31,22 @@ medicine_search_aliases:
 - nirmatrelvir
 - ritonavir
 - COVID-19
+medicine_use: "Infections"
+medicine_conditions: ["covid19"]
 ---
 
 ## At a glance
 
 Paxlovid combines nirmatrelvir and ritonavir for eligible people with COVID-19. Eligibility, timing and interaction checks depend on the current Irish pathway and the person’s medicines and medical history. [HSE guide](https://www2.hse.ie/medicines/paxlovid/)
+
+## Have two lists ready for a treatment call
+
+| What to check | Why it matters |
+|---|---|
+| Illness | symptom onset date and relevant medical history |
+| Medicines | all regular and recently used prescriptions, products and supplements |
+
+Condition guides: [COVID-19 (coronavirus)](/health/conditions/covid19/).
 
 ## The Science Behind the Drug
 
@@ -47,14 +57,6 @@ SARS-CoV-2 makes long protein chains that its main protease cuts into working pr
 ## What the evidence measures
 
 Antiviral trials often measure hospitalisation or death in people at higher risk. Absolute benefit depends on baseline risk, population and when treatment starts. Results should be read in the context of the population studied.
-
-## Have two lists ready for a treatment call
-
-| What to check | Why it matters |
-|---|---|
-| Illness | symptom onset date and relevant medical history |
-| Medicines | all regular and recently used prescriptions, products and supplements |
-
 
 ## Why do clinicians ask about recently stopped medicines?
 

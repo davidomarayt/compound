@@ -1,16 +1,14 @@
 ---
-title: What is omeprazole? Uses, side effects and how long it takes to work
-seo_title: Omeprazole in Ireland | Uses, Side Effects and How Long It Takes
+title: "How long does omeprazole take to help heartburn?"
+seo_title: "How long does omeprazole take to help heartburn? | Ireland"
 slug: omeprazole
 pillar: health
 canonical_path: /health/medicines/omeprazole/
 date: '2026-11-19'
 research_checked: '2026-11-20'
 editorial_review_status: pending
-summary: Omeprazole reduces stomach acid. Learn how long it takes to help with reflux, what to expect from a pharmacy
-  course, and when to ask for help.
-meta_description: Irish adult guide to omeprazole and Losec. Learn how long it takes to work, pharmacy vs prescription
-  use, side effects and important interactions.
+summary: "Reflux symptoms may start to improve after two to three days. Check the course length on your own pack and when to seek a review."
+meta_description: "Reflux symptoms may start to improve after two to three days. Check the course length on your own pack and when to seek a review."
 tags:
 - medicines
 - digestive-health
@@ -45,11 +43,19 @@ medicine_search_aliases:
 - Losec
 - PPI
 - reflux
+medicine_use: "Digestion and reflux"
+medicine_conditions: ["heartburn-and-acid-reflux"]
 ---
 
 **Omeprazole is a proton pump inhibitor (PPI) that reduces stomach acid.** It’s used for heartburn and acid reflux, and doctors also prescribe it for some stomach ulcers. If you’re taking it for reflux, you may need **two to three days** of treatment before symptoms start to improve. [HSE omeprazole guidance](https://www2.hse.ie/medicines/omeprazole/)
 
 This guide covers adults in Ireland. Follow the leaflet for your exact product or the directions on your prescription. Sources checked 19 November 2026.
+
+## How long does omeprazole take to work?
+
+The Irish **Losec Control 20 mg** leaflet says improvement can take two to three days. If your symptoms clear completely, the leaflet says to stop the pharmacy course. If symptoms get worse or are still there after 14 days, speak to your GP. For recurring heartburn, ask a pharmacist or your GP about the cause and the best next step. [HPRA patient leaflet](https://assets.hpra.ie/products/Human/28005/7d53c61b-f1e6-46a0-9f45-5bd4a67a1546.pdf) · [HSE reflux guidance](https://www2.hse.ie/conditions/heartburn-and-acid-reflux/)
+
+Condition guides: [Heartburn and acid reflux](/health/conditions/heartburn-and-acid-reflux/).
 
 ## The Science Behind the Drug
 
@@ -60,10 +66,6 @@ Omeprazole starts as an inactive **prodrug**. The very acidic environment next t
 ### The proton pump and staged symptom assessment
 
 After it is absorbed, omeprazole becomes activated in the acidic channels of stomach parietal cells. It blocks the hydrogen-potassium ATPase that releases acid into the stomach. New active pumps gradually replace ones it has blocked. This explains why its time course differs from an antacid that neutralises acid already present. [DailyMed source](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ceaec04-3ca3-4c7c-9184-51a42686a595)
-
-## How long does omeprazole take to work?
-
-The Irish **Losec Control 20 mg** leaflet says improvement can take two to three days. If your symptoms clear completely, the leaflet says to stop the pharmacy course. If symptoms get worse or are still there after 14 days, speak to your GP. For recurring heartburn, ask a pharmacist or your GP about the cause and the best next step. [HPRA patient leaflet](https://assets.hpra.ie/products/Human/28005/7d53c61b-f1e6-46a0-9f45-5bd4a67a1546.pdf) · [HSE reflux guidance](https://www2.hse.ie/conditions/heartburn-and-acid-reflux/)
 
 ## Can you buy omeprazole without a prescription in Ireland?
 
@@ -103,7 +105,6 @@ Ask whether the expected outcome is less heartburn, healing or protection while 
 |---|---|
 | Antacid | acts on acid already in the stomach |
 | Omeprazole | reduces the acid made by active pumps |
-
 
 ## Why do clinicians ask how long I have taken it?
 
