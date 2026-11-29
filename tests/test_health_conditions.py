@@ -101,3 +101,17 @@ def test_abortion_uses_procedure_language():
     assert dict(entry["sections"])["complications"] == "Aftercare and warning signs"
     assert entry["records"][0]["measure"] == "procedure"
     assert entry["records"][0]["label"] == "Reported terminations of pregnancy"
+
+
+def test_early_pregnancy_spotting_uses_primary_name(tmp_path, catalogue):
+    url = "https://www2.hse.ie/conditions/test-topic/"
+    alias = "Bleeding during early pregnancy (spotting), see Spotting during early pregnancy"
+    primary = "Spotting during early pregnancy"
+    rows = [["B", alias, url], ["S", primary, url]]
+    (tmp_path / "health-conditions-index.json").write_text(json.dumps(rows))
+    catalogue["guides"]["test-topic"]["evidence_gap"] = "No national count."
+    (tmp_path / "health-conditions.yml").write_text(yaml.safe_dump(catalogue))
+    directory = load_conditions(tmp_path, set())
+    assert [entry["name"] for entry in directory["featured"]] == [primary]
+    assert directory["groups"]["B"][0]["name"] == alias
+    assert directory["groups"]["S"][0]["url"] == directory["groups"]["B"][0]["url"]
