@@ -5,9 +5,9 @@
   "company": "Apple Inc.",
   "ticker": "AAPL",
   "selection": "Least recently featured: Apple last published 19 November, followed by Alphabet 20, Amazon 21, Microsoft 23, Nvidia 25, Tesla 26, Meta 27 and Lilly 28. The 18 November override has expired.",
-  "status": "staged",
-  "publication_state": "pending_release_verification",
-  "new_articles_published": 0,
+  "status": "published",
+  "publication_state": "live_verified",
+  "new_articles_published": 1,
   "canonical_updates_published": 0,
   "article_path": "content/wealth/apple-deferred-revenue.md",
   "canonical_url": "https://compound.ie/wealth/apple-deferred-revenue/",
@@ -40,9 +40,46 @@
   "editorial_qa": {
     "human_reviewed_by": null,
     "independent_second_pass": "Separate automated editor checked both filings, timing and cohort, calculations, comparisons and article text and approved the draft.",
-    "release_gates_pending": [
-      "Passing exact-head CI",
-      "Successful Pages deployment and live verification"
-    ]
+    "release_gates_pending": []
+  },
+  "pr": "https://github.com/davidomarayt/compound/pull/340",
+  "merge_commit": "eaa61034611d3e2795b7896eabfaac1e0bc17710",
+  "ci": {
+    "head": "c3a469c954ce6e2d739401740c1dfd25b4d4f4a3",
+    "run": 46237795880,
+    "test": "success",
+    "performance": "success",
+    "local_targeted_tests": 15
+  },
+  "deployment": {
+    "run": 46238404654,
+    "head": "6cd1e1d6cf915de9ccb5868c77c229f14d258e81",
+    "build": "success",
+    "deploy": "success",
+    "finance_discovery": "success",
+    "mobile_audit": "cancelled after successful deployment",
+    "verify_live_job": "cancelled after successful deployment; direct verification recorded below"
+  },
+  "verification": {
+    "verified_at": "2026-11-29T07:35:33Z",
+    "status": 200,
+    "canonical": "https://compound.ie/wealth/apple-deferred-revenue/",
+    "indexable": true,
+    "hero_and_credit": true,
+    "og_twitter_match": true,
+    "social_dimensions": [
+      1200,
+      675
+    ],
+    "social_sha256": "25038c69f63972930b103f3e48ea0322cf4048efac9df067fad82e50b1644ddf",
+    "live_social_bytes_match_inspected_local_crop": true,
+    "article_links_stock": true,
+    "profile_links_article": true,
+    "sitemap": true,
+    "wealth_hub": true,
+    "standard_ad_loader": true,
+    "consent_default_present": true,
+    "article_fixed_slots": "Both IDs are blank in site configuration; no fixed slot expected.",
+    "stock_mid_and_lower": "Both configured IDs rendered on /stocks/aapl/."
   }
 }
