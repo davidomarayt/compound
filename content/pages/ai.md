@@ -16,6 +16,8 @@ The three individual plans we checked on the Irish iPhone App Store were within 
 
 [AIReady.ie](https://aiready.ie/) is a free starting point for beginners. SOLAS developed the national platform with the National Skills Council. Its short online courses cover foundational AI skills for work, study and everyday life. You can start there before deciding whether a paid tool or a longer course is worth your money. [Read the Government’s introduction to AIReady](https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/press-releases/minister-lawless-launches-aireadyie-to-upskill-one-million-people-in-ai/).
 
+[Compare free AI courses in Ireland](/ai/free-ai-courses-ireland/) by time commitment, workplace relevance and whether you can earn a free certificate.
+
 To put a first lesson into practice, choose a public page you know well. Ask an assistant to turn it into a five-point checklist and quote the sentence behind each point. Open the original and check whether the quotes support the answer. A missing exception is often more revealing than a spelling mistake.
 
 ## How can I use AI at work?
