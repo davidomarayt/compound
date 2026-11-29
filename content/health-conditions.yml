@@ -309,9 +309,9 @@ sources:
   tilda_syncope_2017:
     name: Bhangu and colleagues, Irish Longitudinal Study on Ageing analysis of falls and syncope
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5521793/
-  hse_sunburn_2024parents:
-    name: HSE National Cancer Control Programme, 2024 survey of parents and guardians
-    url: https://about.hse.ie/news/hse-reminds-parents-to-protect-childrens-skin-and-be-sunsmart-for-the-return-to-school/
+  hbsc_ireland_2022:
+    name: The Irish Health Behaviour in School-aged Children (HBSC) Study 2022
+    url: https://www.universityofgalway.ie/media/healthpromotionresearchcentre/hbscdocs/nationalreports/HBSC-2022-National-Report.pdf
   ireland_vascular_model_2023:
     name: National Clinical Programme in Surgery, Vascular Surgery A Model of Care for Ireland
     url: https://rcsisurgicalaffairs.newsweaver.com/icfiles/1/47755/202433/7102763/912f351f50009149d25775e1/vascular%20surgery%20a%20model%20of%20care%20for%20ireland%202023.pdf
@@ -2237,15 +2237,14 @@ evidence:
     locator: Table 1, Zika virus infection row
     measure: notifications
   sunburn:
-  - value: 26% of surveyed parents reported a child was sunburnt that year
-    period: '2024'
-    population: Parents and guardians surveyed by the National Cancer Control Programme in Ireland
-    note: The survey reflects reports from respondents about their children. It is not a count of sunburn episodes or a prevalence
-      estimate for every age group.
-    source: hse_sunburn_2024parents
-    locator: Research findings on reported childhood sunburn
+  - value: 75% reported at least one sunburn the previous summer
+    period: '2022 survey'
+    population: Schoolchildren surveyed in Ireland in the HBSC study
+    note: Children reported their own experience. The percentage describes the surveyed schoolchildren and does not measure sunburn across all ages.
+    source: hbsc_ireland_2022
+    locator: Executive summary, Sunburn last summer, and Figures 60 and 61
     measure: prevalence
-    label: Parent-reported sunburn
+    label: Self-reported sunburn
   venous-leg-ulcer:
   - value: Around 1 in 500 people
     period: 2023 model of care publication
@@ -3625,7 +3624,7 @@ guides:
     help:
     - Book a GP appointment for a sore that has not healed within four weeks or for an unexplained lump, bleeding or discharge. An infection or skin condition can cause similar changes, and an examination helps distinguish them.
     sources:
-      National Cancer Control Programme patient booklet: https://www.hse.ie/eng/services/list/5/cancer/patient/leaflets/nccp-penile-cancer-booklet.pdf
+      National Cancer Control Programme patient booklet: https://www.cancer.ie/sites/default/files/2024-12/nccp-penile-cancer-booklet.pdf
     links:
       Penis problems: /health/conditions/penis-problems/
   non-melanoma-skin-cancer:
@@ -5363,7 +5362,7 @@ guides:
     - If you are told you carry Candida auris, ask what precautions apply to you and inform future healthcare teams. Seek immediate
       medical assessment if a vulnerable patient becomes severely unwell.
     sources:
-      Clinical guidance and further reading: https://hpsc.ie/a-z/microbiologyantimicrobialresistance/infectioncontrolandhai/candidaauris
+      Clinical guidance and further reading: https://www.hpsc.ie/a-z/microbiologyantimicrobialresistance/infectioncontrolandhai/candidaauris/
     links:
       Healthcare-associated infections: /health/conditions/healthcare-associated-infections/
   carbon-monoxide-poisoning:
