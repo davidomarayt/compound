@@ -1,14 +1,14 @@
 # Compound PIA comparison — official-provider statements only.
 # PIA-specific fees and referral contracts are NOT yet verified.
 # Future sponsored/referral placements require approval and a disclosed paid relationship.
-updated: '2026-11-20'
+updated: '2026-11-29'
 providers:
   - name: AIB
     slug: aib
     category: Bank
-    stage: intent
-    status: 'Plans to offer, subject to final rules'
-    statement: 'AIB says it plans to offer a PIA after the scheme rules are finalised and the necessary services are developed.'
+    stage: launch-planned
+    status: 'Plans to offer from July 2027'
+    statement: 'AIB names 1 July 2027 as its planned date for customers. The bank says the account is not yet available and final scheme details may change.'
     availability: 'Not open yet'
     annual_fee: 'Not published'
     dealing_fee: 'Not published'
@@ -17,7 +17,7 @@ providers:
     minimum_investment: 'Not published'
     transfer_terms: 'Not published'
     investment_range: 'Not published'
-    checked: '2026-11-20'
+    checked: '2026-11-29'
     source_url: 'https://www.aib.ie/make-a-plan/investments/personal-investment-account'
     source_label: 'AIB — Personal Investment Account'
     fee_model:

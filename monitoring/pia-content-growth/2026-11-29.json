@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-29",
+  "timezone": "Europe/Dublin",
+  "run_type": "pia_content_growth",
+  "topic_fingerprint": "pia-gross-contribution-rule-747L2c-Dail-passed-print-plus-AIB-stated-launch-target",
+  "action": "update_existing",
+  "new_articles": 0,
+  "status": "staged_pending_ci",
+  "pr": "https://github.com/davidomarayt/compound/pull/270",
+  "canonical_urls": [
+    "https://compound.ie/pia-calculator/",
+    "https://compound.ie/wealth/personal-investment-account-ireland/",
+    "https://compound.ie/pia/providers/",
+    "https://compound.ie/pia/"
+  ],
+  "source_urls": [
+    "https://api.oireachtas.ie/v1/legislation?bill_year=2026&bill_no=98",
+    "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf",
+    "https://www.revenue.ie/en/corporate/press-office/press-releases/index.aspx",
+    "https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx",
+    "https://www.newireland.ie/investments/individual-investment-account-faqs/",
+    "https://www.aib.ie/make-a-plan/investments/personal-investment-account",
+    "https://personalbanking.bankofireland.com/save-and-invest/investments/personal-investment-account/",
+    "https://www.irishlife.ie/investments/pia/",
+    "https://www.ptsb.ie/saving-and-investing/investments/state-investment-account/",
+    "https://www.zurich.ie/blog/a-guide-to-irelands-new-investment-account/"
+  ],
+  "source_checks": [
+    "Official bill API returned Dáil Fifth Stage completed 25 November; last update 26 November 15:08 UTC. Section 31 in the as-passed PDF proposes Part 27A. Section 747H defines the annual €12,000 limit. Gross contribution wording is now 747L(2)(c), not (d). 747R(3)-(6) applies 1% of excess at month end. €12,000 - €8,000 = €4,000 even after €3,000 withdrawn. €1,000 x 1% x 3 = €30. Terms remain proposed.",
+    "Direct 200 on all six named provider sources. AIB explicitly names 1 July 2027 as its planned customer date; the same FAQ says final scheme details have not been confirmed. This is an attributed plan, not account availability. The other five give no verified final fee schedule or open applications. Irish Life and Zurich accept registrations of interest. Revenue press index lists 7 October technical notice; no later account notice identified."
+  ],
+  "recovery": "PR 329, yesterday’s moving-abroad article, confirmed self-canonical HTTP 200 with its January departure rule, departure-gates photo metadata and matching OG/Twitter routes. Reconciled outstanding PR 270 with current publishing files instead of adding a second article or overlapping PR. 27 November article already explains excess contribution charges.",
+  "tracker": "No change to legislative stage or July target; global checked date untouched. AIB source record and corresponding source-only export updated.",
+  "publication": "Pending exact-head CI and live verification. No change to ads, consent, existing imagery or human review date. Source data contains no fee estimates."
+}

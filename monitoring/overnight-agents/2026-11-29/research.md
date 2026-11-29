@@ -1,0 +1,5 @@
+# Research · 29 November 2026
+
+Original Research — review-only. https://www.cso.ie/en/releasesandpublications/ep/p-vs/vitalstatisticssecondquarter2026/ (27 Nov, table 1). Birth registrations Q2 2025 → Q2 2026: 13,284 → 13,286; first births 5,541 → 5,636 (+95), other births 7,743 → 7,650 (−93); first-birth share 41.7% → 42.4%. National registrations by quarter cannot establish local demand for childcare. Fingerprint CSO-VS-Q2-2026-first-birth-share. No matching overnight research or article found. October retail repeated yesterday; skipped.
+
+Private Company Intelligence — review-only. OpenAI Dublin forward-deployed engineering vacancy predates this week: https://openai.com/careers/forward-deployed-engineer-dublin-dublin-ireland/ . Anthropic's applied AI vacancy is undated. Neither establishes hiring growth or realised margins. ANT is listed (19 Nov SEC filing https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm). LEGO Portugal belongs to the separate daily publisher (#334). No overlapping profile work.
