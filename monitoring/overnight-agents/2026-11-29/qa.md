@@ -9,4 +9,11 @@ Independent automated review of the four dated worker ledgers and their two subs
 
 Both merges used expected head SHAs. Intervening records and independently reviewed changes reconciled without conflict. Revert either PR to roll back its scoped change. Neither changed ad or consent configuration, canonical URLs, editorial attribution or imagery. The independently reviewed [LEGO publication #334](https://github.com/davidomarayt/compound/pull/334) belongs to the private-company ledger and is excluded from overnight publication totals.
 
-Production status: cumulative [Pages build 46237497081](https://github.com/davidomarayt/compound/actions/runs/46237497081) in progress. Prior to deployment, all six pages still returned the shared description and the Budget article still declared 1200×675. Live verification pending.
+## Verified in production
+
+Cumulative [Pages release 46237497081](https://github.com/davidomarayt/compound/actions/runs/46237497081) built and deployed merge af4f81dda9a77bb516862dea0fa8d2bc3022a560. The verify-live and finance-discovery jobs passed. Direct HTTP checks after deployment found the following:
+
+- All six updated descriptions exactly match the tested front matter. Each served HTTP 200 with the correct canonical: [About](https://compound.ie/about/), [Contact](https://compound.ie/contact/), [Cookies](https://compound.ie/cookies/), [Disclaimer](https://compound.ie/disclaimer/), [Editorial policy](https://compound.ie/editorial-policy/), [Privacy](https://compound.ie/privacy/).
+- The [Budget 2027 guide](https://compound.ie/wealth/budget-2027-what-to-watch/) serves the original 640×360 WebP and omits the incorrect Open Graph dimensions. The new LEGO article served a genuine generated 1200×675 social derivative. Both template paths are covered by the exact-head regression.
+
+Overnight totals: two validated improvements merged and verified live, zero new overnight articles. No current-date overnight PR held. Google Search Console was outside the roster, GA4 and AdSense reporting access remained unverified, and no human editorial approval is claimed.
