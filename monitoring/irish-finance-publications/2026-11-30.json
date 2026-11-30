@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-30",
+  "edition": "morning",
+  "timezone": "Europe/Dublin",
+  "news_search_cutoff": "2026-11-30T12:20:00+00:00",
+  "confirmed_live_new_articles": 0,
+  "articles": [
+    {
+      "topic": "Irish pyrite scheme closes to applications on 30 November: what to finish today",
+      "fingerprint": "20261130-pyrite-scheme-closing-date",
+      "canonical_url": "https://compound.ie/news/pyrite-scheme-closing-date/",
+      "source_path": "content/wealth/pyrite-scheme-closing-date.md",
+      "primary_sources": [
+        "https://www.housingagency.ie/wp-content/uploads/2026/08/Pyrite-Remediation-Scheme-2026-14-01-26_4-1.pdf",
+        "https://www.housingagency.ie/remediation-programmes/pyrite-remediation-scheme-2/",
+        "https://www.pyriteboard.ie/",
+        "https://www.pyriteboard.ie/Before-you-apply/Eligibility-Conditions.aspx"
+      ],
+      "edition": "morning",
+      "status": "prepared_pending_ci_and_deployment",
+      "action": "new_article",
+      "claim_checks": [
+        "Board requires complete online submission by 23:59 on 30 Nov. DCR1 needs current progression, DCR2 remains eligible. Nine administrative areas and construction dates checked. Scheme section 3.6 qualifies later-purchaser exclusion by actual or constructive knowledge of reactive pyrite.",
+        "Re-check 30 Nov 14:10 Dublin: pyriteboard.ie homepage showed no closing time or 'Confirm and Submit' wording to this run, so the 11.59pm time and that rule were removed. Closing date confirmed by scheme s.19.1 (Housing Agency copy) and Housing Agency page; DCR1 with current progression by s.3.3; post-12 Dec 2013 purchaser knowledge test by s.3.6."
+      ],
+      "image_source": "https://commons.wikimedia.org/wiki/File:Pyrite_Crystals.jpg",
+      "image_credit": "TimBomBom1, Pyrite Crystals / Wikimedia Commons. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Archival photograph, 3 May 2024. Resized and cropped under the same licence."
+    },
+    {
+      "topic": "Christmas borrowing in Ireland: what a €691 balance means for January",
+      "fingerprint": "20261130-christmas-spending-ireland-2026",
+      "canonical_url": "https://compound.ie/news/christmas-spending-ireland-2026/",
+      "source_path": "content/wealth/christmas-spending-ireland-2026.md",
+      "primary_sources": [
+        "https://www.ccpc.ie/news-and-media/news/article/2026/11/30/one-in-four-irish-consumers-worried-about-paying-for-christmas-with-one-in-five-intending-to-borrow",
+        "https://www.ccpc.ie/about-us/advocacy-and-research/research/publication-details/ccpc-christmas-shopping-research-2026"
+      ],
+      "edition": "morning",
+      "status": "prepared_pending_ci_and_deployment",
+      "action": "new_article",
+      "claim_checks": [
+        "Ipsos B&A interviewed 1,012 people. All-respondent mean €1,183 versus borrower-only mean €691. €691/3=€230.33; €691−3×€160=€211 before costs. 32%−20%=12 percentage points."
+      ],
+      "image_source": "https://commons.wikimedia.org/wiki/File:Xmas_shopping_-_Dublin,_Ireland_-_Color_street_photography_(31553960042).jpg",
+      "image_credit": "Giuseppe Milo, Xmas shopping – Dublin, Ireland / Flickr via Wikimedia Commons. CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Archival photograph, 17 December 2016. Resized for publication."
+    },
+    {
+      "topic": "Irish energy prices fell in November. Why are they still 15.7% above last year?",
+      "fingerprint": "20261130-irish-inflation-november-2026",
+      "canonical_url": "https://compound.ie/news/irish-inflation-november-2026/",
+      "source_path": "content/wealth/irish-inflation-november-2026.md",
+      "primary_sources": [
+        "https://www.cso.ie/en/csolatestnews/pressreleases/2026pressreleases/pressstatement-flashestimatefortheharmonisedindexofconsumerpricesnovember2026/",
+        "https://www.cso.ie/en/releasesandpublications/ep/p-cpi/consumerpriceindexoctober2026/"
+      ],
+      "edition": "morning",
+      "status": "prepared_pending_ci_and_deployment",
+      "action": "new_article",
+      "claim_checks": [
+        "Flash HICP +4.0% annual vs final October +4.2%; −0.5% monthly. Energy +15.7% annual and −1.5% monthly; €200×1.157=€231.40; €231.40/0.985=€234.92. Food excluding alcohol and tobacco +0.9% annual. Final November HICP due 10 December."
+      ],
+      "image_source": "https://commons.wikimedia.org/wiki/File:Forecourt_of_a_Texaco_fuel_station,_Kenmare_-_geograph.org.uk_-_7764121.jpg",
+      "image_credit": "Steven Brown, Forecourt of a Texaco fuel station, Kenmare / Geograph. CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/). Archival photograph, 2 May 2024. Resized and cropped under the same licence."
+    }
+  ]
+}
