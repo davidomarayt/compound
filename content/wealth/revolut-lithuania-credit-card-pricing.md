@@ -27,7 +27,7 @@ That makes this a useful example of how a digital bank can use a small change in
 
 ## The limit, the rate and the actual cost
 
-The promotion runs from 00:00 GMT on 30 November to 23:59 GMT on 31 December 2026. The terms say applicants must be Lithuanian customers aged at least 18, pass a credit check and enter the agreement within the promotional period. Existing Revolut credit card holders are excluded. Revolut Bank UAB describes the benefit as a **1% reduction in the credit limit interest rate** and gives a worked example at a 15% fixed annual rate. It does not give a comparison APR for an otherwise identical non-promotional applicant.
+The promotion runs from 00:00 GMT on 30 November to 23:59 GMT on 31 December 2026. The terms say applicants must be Lithuanian customers aged at least 18, pass a credit check, and both apply for and enter the agreement within the promotional period. Existing Revolut credit card holders are excluded. Revolut Bank UAB describes the benefit as a **1% reduction in the credit limit interest rate** and gives a worked example at a 15% fixed annual rate. It does not give a comparison APR for an otherwise identical non-promotional applicant.
 
 In the example the credit limit is €4,100. Assuming the credit is used for three months on the terms shown, the total payable is €4,255.01. Subtracting the principal leaves **€155.01**. The example's APR is **16.08%**. These are different measures. One is the euro cost under the stated borrowing assumptions, another is an annualised comparison figure. Applying 16.08% to €4,100 and presenting that as the three-month bill would give readers the wrong answer.
 
