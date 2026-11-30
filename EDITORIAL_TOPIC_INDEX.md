@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 489 published articles and guides, 69 tools,
+**Included:** 492 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -144,6 +144,7 @@ For the complete register (including 510+ company profiles), open
 - [First-Time Buyer Supports in Ireland: Help to Buy and First Home Scheme](https://compound.ie/wealth/first-time-buyer-supports-ireland/) — **Wealth**
 - [FirstEnergy Lifted Its Capital Plan to $38 Billion. Who Funds the Extra Growth?](https://compound.ie/wealth/firstenergy-capex-equity-funding/) — **Wealth**
 - [Fixed vs Variable Mortgage in Ireland: How to Choose](https://compound.ie/wealth/fixed-vs-variable-mortgage-ireland/) — **Wealth**
+- [Foot Locker’s sales turned positive. How far is Dick’s from breaking even on the business?](https://compound.ie/wealth/dicks-foot-locker-breakeven/) — **Wealth**
 - [Free AI courses in Ireland: which one should you start with?](https://compound.ie/ai/free-ai-courses-ireland/) — **Wealth**
 - [Frontline’s Tanker Rates Surged, but How Much of the Windfall Is Durable?](https://compound.ie/wealth/frontline-tanker-rates-dividends-fleet/) — **Wealth**
 - [Fuel protests return ahead of Budget 2027 — and the next price shock could be bigger](https://compound.ie/news/fuel-protests-budget-2027-ireland/) — **Wealth**
@@ -166,6 +167,7 @@ For the complete register (including 510+ company profiles), open
 - [Health insurance prices are rising — but some plan benefits are being cut](https://compound.ie/news/health-insurance-price-rises-benefit-cuts-ireland/) — **Wealth**
 - [Heat Pumps in Ireland: Costs, Grants, Running Costs & Suitability](https://compound.ie/wealth/heat-pumps-ireland/) — **Wealth**
 - [Hershey Raised Prices 11% and Volume Fell 10%. How Durable Is the Margin Recovery?](https://compound.ie/wealth/hershey-pricing-volume-margin/) — **Wealth**
+- [Hollister supplied half of Abercrombie & Fitch’s extra sales. Did the profit follow?](https://compound.ie/wealth/abercrombie-hollister-comparable-sales-inventory/) — **Wealth**
 - [Honeywell Raises Guidance: What the Headline Growth Number Misses](https://compound.ie/wealth/honeywell-earnings-organic-growth-guidance/) — **Wealth**
 - [House Extension Planning Permission Ireland: The 45 m² Rule Explained](https://compound.ie/wealth/house-extension-planning-permission-ireland/) — **Wealth**
 - [House Hunting and Bidding in Ireland: How to Stay Disciplined](https://compound.ie/wealth/house-hunting-bidding-ireland/) — **Wealth**
@@ -476,6 +478,7 @@ For the complete register (including 510+ company profiles), open
 - [Why am I taking folic acid, and which instructions apply?](https://compound.ie/health/medicines/folic-acid/) — **Health**
 - [Why am I taking pantoprazole if I have no heartburn?](https://compound.ie/health/medicines/pantoprazole/) — **Health**
 - [Why can gout still flare while taking allopurinol?](https://compound.ie/health/medicines/allopurinol/) — **Health**
+- [Why CrossLab earns almost half of Agilent’s segment profit](https://compound.ie/wealth/agilent-crosslab-share-of-operating-profit/) — **Wealth**
 - [Why do I need blood tests when taking ramipril?](https://compound.ie/health/medicines/ramipril/) — **Health**
 - [Why do lercanidipine instructions mention food?](https://compound.ie/health/medicines/lercanidipine/) — **Health**
 - [Why does my new perindopril pack show a different number?](https://compound.ie/health/medicines/perindopril/) — **Health**
