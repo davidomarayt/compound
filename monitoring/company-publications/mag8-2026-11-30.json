@@ -14,7 +14,8 @@
   "story_fingerprint": "GOOGL-2026Q3-contract-backlog-24month-cloud-Crux",
   "duplicate_checks": [
     "Topic index, content inventory, active workflow records and existing Alphabet articles reviewed. Credit backstops, cash spending, Waymo financing and search monetisation address different investor questions.",
-    "Hamina photograph filename absent from editorial content and ledgers."
+    "Hamina photograph filename absent from editorial content and ledgers.",
+    "Rechecked 30 Nov 19:05 UTC: morning batch Agilent, Abercrombie, Dick's (#355); private-company PRs Revolut, OpenAI, Anthropic (#356-358) and PIA/Irish news cover other subjects. No other Mag 8 or legacy Mag 7 record for 30 Nov."
   ],
   "sources": [
     "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
@@ -35,5 +36,16 @@
     "original_sha1": "36626401e7dd6fb193f1d918fe6260ea82db5409",
     "asset_sha256": "5dd35632a7dd462c17b27b413144939af4851855b7a054ed5e1ed9f55154727b",
     "crop": "Archival. 4000x3000 original, checked 1450x816 crop retaining facility and shoreline."
+  },
+  "resumed": "17:47 Mag 8 run resumed the staged Alphabet draft from PR #354 (opened 12:20 UTC) rather than starting a second article. Recommitted unchanged onto the current publishing branch because the base had advanced after #354's CI ran.",
+  "supersedes_pr": "https://github.com/davidomarayt/compound/pull/354",
+  "editorial_qa": {
+    "human_reviewed_by": null,
+    "independent_second_pass": "Resuming run re-downloaded all three SEC documents and checked every figure: Q3 10-Q Note 2 ($567.7bn total, $560.8bn Cloud, just over 55% within 24 months, $16.8bn Crux AI, Q1 2026 change to include contracts of one year or less, amounts invoiced in future periods); Q2 10-Q Note 2 ($519.5bn, $513.9bn, just over 50%); Q3 release Cloud revenue $30,709m. Crux described as unconsolidated equity-method JV and related party, $10.0bn backstop in Note 3. Arithmetic: 46.9/513.9=9.1%, 567.7x0.55=312.2, 560.8/30.709=18.3, 560.8/567.7=98.8%, 16.8/567.7=3.0%. Cover image visually inspected: Google Hamina data centre, labelled archival.",
+    "release_gates_pending": [
+      "exact-head CI",
+      "site deploy",
+      "live verification"
+    ]
   }
 }
