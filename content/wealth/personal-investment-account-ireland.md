@@ -41,6 +41,8 @@ sources:
     url: https://www.oireachtas.ie/en/debates/debate/dail/2026-11-25/17/
   - title: "Houses of the Oireachtas: Finance (No. 2) Bill 2026 Report Stage numbered list of amendments, dated 23 November 2026. Checked 25 November 2026."
     url: https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/dail/4/amendment/numberedList/eng/b98a26d-drnl.pdf
+  - title: "Houses of the Oireachtas: Finance (No. 2) Bill 2026, No. 98b as passed by Dáil Éireann, dated 25 November 2026. Proposed sections 747L(2), 747M(5) and 747V–747X (provider transfers) read 30 November 2026; not enacted law."
+    url: https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf
   - title: "RTÉ: Irish Investment Account to open on 1 July 2027 — Budget 2027 announcement. 6 October 2026."
     url: https://www.rte.ie/news/business/2026/1006/1594235-investment-accounts-budget-2027/
   - title: "RTÉ: At a glance — key points from Budget 2027. 6 October 2026."
@@ -492,15 +494,23 @@ There may also be normal market and provider mechanics involved in selling inves
 
 <h2 id="transfers">Can you transfer a PIA to another provider?</h2>
 
-The policy intention is **yes, on a tax-neutral basis**.
+**Update, 30 November 2026.** Yes, under the draft rules, and switching would not count as a withdrawal. But the [Bill as passed by the Dáil on 25 November](https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf) (proposed sections 747V to 747X) shows three practical limits that the earlier roadmap did not spell out. These are **proposed rules, not law**: the Bill still needs Seanad stages and signing, and no provider has published transfer terms or fees yet.
 
-The roadmap says investors should, where possible, be able to move a portfolio from one PIA provider to another without creating a tax event.
+**1. Your investments may be sold, not moved.** Holdings move across "in specie" (kept as they are) only where **both providers expressly agree** (proposed section 747W(6)). In any other case, the old provider sells them and sends the cash, less fees, costs or charges "reasonably and necessarily incurred" in the sale (747W(8)). Cash in the account always moves as cash.
 
-It also envisages **in-specie transfers** where practical. That means moving the investments themselves rather than selling everything to cash first.
+**2. The account is frozen while the move happens.** From the day the old provider receives the new provider's request until it completes the transfer, it cannot accept contributions or process withdrawals, and no other transactions can take place except those needed for the move (747W(9)). The new provider also cannot accept contributions until the transfer is complete (747W(4)). If your holdings are sold, your money is out of the market during that gap.
 
-But the Department acknowledges that in-specie transfers will not always be possible because two providers may not support the same products.
+**3. Switching does not reset your €12,000 allowance.** Contributions already made this year carry across as if made to the new account (747X(2)). Any outstanding over-limit excess also carries across (see [what happens if you put more than €12,000 into a PIA](/wealth/pia-over-12000-limit/)).
 
-This portability is important because it should make it easier to switch if a competitor later offers lower fees, better investment options or a better service.
+The 1% charge follows the account too. The new provider pays it for the year of the switch, using the old provider's record of daily values plus its own (747X(4)).
+
+**Worked example (hypothetical figures, under the draft rules).** Aoife pays €8,000 into a PIA with Provider A between January and May 2028, then switches to Provider B in June.
+
+- **Allowance:** €12,000 − €8,000 = **€4,000** left for the rest of 2028 with Provider B, not a fresh €12,000.
+- **If her holdings are sold:** say the account is worth €8,400 across three ETFs, and Provider A charged an assumed €15 per sale. €8,400 − (3 × €15) = **€8,355** arrives at Provider B. No provider has published a real figure for this.
+- **The 1% charge:** with a balance of about €8,400, her average account value is far below €50,000, so the draft charge would be **€0**.
+
+Two further limits: **you cannot request a switch while you are non-resident** (747M(5)(b)), unless your provider is leaving the market; see [moving abroad with a PIA](/wealth/pia-moving-abroad-ireland/). And the move is not tax-neutral by magic: it is tax-neutral because the Bill says it is not a withdrawal (747X(6)) and treats the new account as a continuation (747X(3)). Before switching, ask both providers whether they will agree an in-specie transfer, what each charges, and how long it takes. The [PIA fee-quote comparison](/pia/compare-fee-quotes/) helps you add transfer and exit fees into the comparison.
 
 <h2 id="pia-on-death">What happens to a proposed PIA if the account holder dies?</h2>
 
@@ -648,15 +658,9 @@ When provider terms are published, compare the **total cost of ownership**, not 
 
 <h2 id="existing-investments">Can you move existing shares or ETFs into a PIA?</h2>
 
-This is one of the biggest practical questions that is **not yet fully answered**.
+**Not under the Bill as passed by the Dáil.** Proposed section 747L(2)(e) and (f) in the [Dáil-passed text](https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf) say investments in the account can only be bought with money contributed to it, or with income, gains and sale proceeds made inside it. There is no route for moving shares or ETFs you already own in an ordinary account into a PIA, unless future regulations under the Bill add one.
 
-The roadmap clearly discusses tax-neutral transfers **between PIA providers**.
-
-That is not the same as saying an existing investment held today in an ordinary brokerage account can automatically be moved into a new PIA in 2027 without triggering the normal tax rules.
-
-Until the legislation and Revenue/provider guidance address migration of pre-existing assets, investors should not assume there will be a tax-free route for moving existing holdings into the wrapper.
-
-This page will be updated when that is clarified.
+In practice, using a PIA for existing holdings would mean selling them outside the account, where the normal tax rules apply (see the [investment tax guide](/wealth/investment-tax-ireland/)), then contributing cash within the €12,000 yearly limit. The in-specie transfers in the Bill apply **only between PIA providers** (see [transfers](#transfers) above). These are proposed rules until the Bill is enacted.
 
 <h2 id="account-growth">What happens if €50,000 grows to €100,000?</h2>
 
@@ -739,7 +743,7 @@ There is no proposed minimum holding or lock-in period.
 
 ### 5. Tax-neutral provider switching
 
-The framework aims to let customers move between PIA providers without creating a tax charge.
+Under the Dáil-passed Bill, a switch between PIA providers is not treated as a withdrawal and the new account continues the old one. Your holdings may be sold rather than moved unless both providers agree, and the account is frozen during the move. See [transfers](#transfers).
 
 ### 6. A meaningful initial threshold
 
@@ -806,12 +810,12 @@ If you are starting from scratch, the [Investing in Ireland 101 guide](/wealth/h
 
 Budget 2027 filled in the biggest missing numbers, but several practical details still matter.
 
-Following the 19 November 2026 targeted check of the committee-amended text, practical matters still requiring final law or provider confirmation include:
+Following the 30 November 2026 check of the Bill as passed by the Dáil, practical matters still requiring final law or provider confirmation include:
 
 * final regulations on valuation, including foreign-currency holdings;
 * whether the final Act retains the draft annual cap on gross contributions and its absence of carry-forward;
-* the detailed treatment of existing investments moved into a PIA;
-* the final process for provider-to-provider transfers;
+* whether the final Act keeps the draft bar on moving existing investments into a PIA;
+* provider transfer times, fees and whether providers will agree in-specie transfers;
 * how providers will implement the proposed death/estate and non-residence procedures (see [what happens to your PIA if you move abroad](/wealth/pia-moving-abroad-ireland/));
 * the full provider market;
 * each provider's investment menu;
@@ -863,7 +867,7 @@ No. Crypto-assets and derivatives are excluded from the proposed framework.
 
 ### Can I withdraw money whenever I want?
 
-The roadmap proposes **no minimum holding period or lock-in**. The detailed interaction between withdrawals and annual contribution capacity still needs to be confirmed.
+The roadmap proposes **no minimum holding period or lock-in**. Under proposed section 747L(2)(c) of the Dáil-passed Bill, withdrawals do not restore contribution room in the same year; see [withdrawals](#withdrawals) above.
 
 ### Can I have more than one PIA?
 
@@ -891,11 +895,11 @@ The proposed model requires the **provider to calculate, report and pay** the PI
 
 ### Can I transfer my PIA to another provider?
 
-The roadmap intends provider-to-provider transfers to be tax-neutral, with in-specie transfers where possible. Practical availability will depend on the products supported by both providers.
+Yes, under the Bill as passed by the Dáil, and the switch does not count as a withdrawal. Your investments move as they are only if both providers agree; otherwise they are sold and the cash moves, less reasonable selling costs. No contributions or withdrawals are possible during the move, and contributions already made that year still count against your €12,000 limit. These are proposed rules until enacted. See [transfers](#transfers).
 
 ### Can I transfer investments I already own into a PIA?
 
-A tax-neutral route for moving pre-existing investments from an ordinary account into a new PIA has not yet been fully established in the published framework. Wait for the Finance Bill and provider guidance before assuming this is possible without tax consequences.
+No route exists in the Bill as passed by the Dáil, unless future regulations add one. Investments in a PIA must be bought with cash contributed to the account or with money made inside it, so existing holdings would have to be sold outside the account under the normal tax rules first. See [existing investments](#existing-investments).
 
 ### What happens to my PIA if I die?
 
