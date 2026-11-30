@@ -492,15 +492,12 @@ There may also be normal market and provider mechanics involved in selling inves
 
 <h2 id="transfers">Can you transfer a PIA to another provider?</h2>
 
-The policy intention is **yes, on a tax-neutral basis**.
+Under the [Bill as passed by the Dáil, proposed sections 747W and 747X](https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf), you would ask the **new provider** to take over the account. If it agrees, it would notify Revenue and request your investments, cash and account history from your current provider. These provisions still require enactment and commencement.
 
-The roadmap says investors should, where possible, be able to move a portfolio from one PIA provider to another without creating a tax event.
+**Can you keep the investments you own?** For each investment, both providers would have to expressly agree to move it in its existing form (an *in-specie* transfer). Otherwise, the current provider would sell it and send the proceeds to the new provider. Reasonable and necessary costs of that sale could reduce the amount transferred. Before switching, ask which holdings both providers will accept and what selling and repurchasing the others would cost.
 
-It also envisages **in-specie transfers** where practical. That means moving the investments themselves rather than selling everything to cash first.
+**Would you get another €12,000 allowance?** The new account would continue the existing one. The transfer itself would use no contribution room, but contributions already made in the year would carry over. If you had paid in €9,000 before switching, you would have €3,000 left that year. Any outstanding excess would also follow the account. The new provider could accept fresh contributions only after the old provider supplied the transfer response.
 
-But the Department acknowledges that in-specie transfers will not always be possible because two providers may not support the same products.
-
-This portability is important because it should make it easier to switch if a competitor later offers lower fees, better investment options or a better service.
 
 <h2 id="pia-on-death">What happens to a proposed PIA if the account holder dies?</h2>
 
@@ -891,7 +888,7 @@ The proposed model requires the **provider to calculate, report and pay** the PI
 
 ### Can I transfer my PIA to another provider?
 
-The roadmap intends provider-to-provider transfers to be tax-neutral, with in-specie transfers where possible. Practical availability will depend on the products supported by both providers.
+Under the Dáil-passed Bill, you would approach the new provider. Both providers would have to agree to transfer each investment intact. Your existing contribution history would follow you. See [how provider transfers would work](#transfers).
 
 ### Can I transfer investments I already own into a PIA?
 
