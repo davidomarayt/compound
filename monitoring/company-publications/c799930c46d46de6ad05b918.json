@@ -1,0 +1,31 @@
+{
+  "story_fingerprint": "c799930c46d46de6ad05b918",
+  "date": "2026-11-30",
+  "workflow": "daily_company_analysis",
+  "company": "Dick's Sporting Goods",
+  "ticker": "DKS",
+  "thesis": "Foot Locker’s sales turned positive. How far is Dick’s from breaking even on the business?",
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1089063/000108906326000039/dks-20261031xex991earnings.htm",
+    "https://www.sec.gov/Archives/edgar/data/1089063/000108906326000036/R20.htm"
+  ],
+  "claim_checks": [
+    "USD millions. Gross margin 469.591/1796.628=26.14%; segment loss margin 40.909/1796.628=2.28%.",
+    "Q2 31.876/1736.928=1.84%; loss Q3 as share of legacy segment profit 40.909/290.649=14.08%.",
+    "FY segment loss bounds -80 to -40 less 39-week result -55.323 => Q4 -24.677 to +15.323. Pro forma comp +0.5%, prior-year period only 8 weeks in consolidated results."
+  ],
+  "deduplication": "Checked company queue, title and URL indexes, current stock profile availability, recent company reviews and November 29–30 PRs. Separate from November 29 HP, Autodesk and Burlington and from Mag 8/private schedules. No existing article found on this company-specific question.",
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:A_Foot_Locker_shoe_store_chain_location_at_West_Town_Mall_in_Knoxville,_Tennessee.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/0f/A_Foot_Locker_shoe_store_chain_location_at_West_Town_Mall_in_Knoxville%2C_Tennessee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Harrison Keely",
+    "license": "CC BY 4.0",
+    "date": "2026-11-15",
+    "sha256": "8006a088378a0e717b449a35ba2c5620177043c77c69435fd0697c2ac36edfa0"
+  },
+  "article_path": "content/wealth/dicks-foot-locker-breakeven.md",
+  "canonical_url": "https://compound.ie/wealth/dicks-foot-locker-breakeven/",
+  "status": "prepared_pending_ci_and_live_verification",
+  "verified_live": false,
+  "human_reviewed": false
+}

@@ -1,0 +1,31 @@
+{
+  "story_fingerprint": "81a23c3997529ee3652242d5",
+  "date": "2026-11-30",
+  "workflow": "daily_company_analysis",
+  "company": "Abercrombie & Fitch",
+  "ticker": "ANF",
+  "thesis": "Hollister supplied half of Abercrombie & Fitch’s extra sales. Did the profit follow?",
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000052/q32026pressrelease.htm",
+    "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000041/q22026pressrelease.htm"
+  ],
+  "claim_checks": [
+    "USD millions. Hollister increment 746.602-673.274=73.328; group increment 1435.441-1290.619=144.822; share 50.63%.",
+    "Q3 margin 15.5%-1.5pp=14.0% versus prior 12%. Q2 19.9%-7.9pp=12.0%.",
+    "EPS ex refund 3.82-0.40=3.42, 44.9% above 2.36; 763/730-1=4.52% inventory growth."
+  ],
+  "deduplication": "Checked company queue, title and URL indexes, current stock profile availability, recent company reviews and November 29–30 PRs. Separate from November 29 HP, Autodesk and Burlington and from Mag 8/private schedules. No existing article found on this company-specific question.",
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Abercrombie_%26_Fitch_Ginza_Store_2018.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Abercrombie_%26_Fitch_Ginza_Store_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Wpcpey",
+    "license": "CC BY-SA 4.0",
+    "date": "2018-06-03",
+    "sha256": "fe77baeb5b83f2585aa15aacb9a6beda5e1672df4504ec12e8164d7272bea10c"
+  },
+  "article_path": "content/wealth/abercrombie-hollister-comparable-sales-inventory.md",
+  "canonical_url": "https://compound.ie/wealth/abercrombie-hollister-comparable-sales-inventory/",
+  "status": "prepared_pending_ci_and_live_verification",
+  "verified_live": false,
+  "human_reviewed": false
+}
