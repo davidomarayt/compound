@@ -6,21 +6,22 @@
   "confirmed_live_new_articles": 0,
   "articles": [
     {
-      "topic": "Irish pyrite scheme closes at 11.59pm on 30 November: a saved application is insufficient",
+      "topic": "Irish pyrite scheme closes to applications on 30 November: what to finish today",
       "fingerprint": "20261130-pyrite-scheme-closing-date",
       "canonical_url": "https://compound.ie/news/pyrite-scheme-closing-date/",
       "source_path": "content/wealth/pyrite-scheme-closing-date.md",
       "primary_sources": [
+        "https://www.housingagency.ie/wp-content/uploads/2026/08/Pyrite-Remediation-Scheme-2026-14-01-26_4-1.pdf",
+        "https://www.housingagency.ie/remediation-programmes/pyrite-remediation-scheme-2/",
         "https://www.pyriteboard.ie/",
-        "https://www.pyriteboard.ie/Before-you-apply/Eligibility-Conditions.aspx",
-        "https://www.pyriteboard.ie/Pyrite/media/Pyrite/Updated/Pyrite-Remediation-Scheme-2026-14-01-26_1.pdf",
-        "https://www.housingagency.ie/remediation-programmes/pyrite-remediation-scheme-2/"
+        "https://www.pyriteboard.ie/Before-you-apply/Eligibility-Conditions.aspx"
       ],
       "edition": "morning",
       "status": "prepared_pending_ci_and_deployment",
       "action": "new_article",
       "claim_checks": [
-        "Board requires complete online submission by 23:59 on 30 Nov. DCR1 needs current progression, DCR2 remains eligible. Nine administrative areas and construction dates checked. Scheme section 3.6 qualifies later-purchaser exclusion by actual or constructive knowledge of reactive pyrite."
+        "Board requires complete online submission by 23:59 on 30 Nov. DCR1 needs current progression, DCR2 remains eligible. Nine administrative areas and construction dates checked. Scheme section 3.6 qualifies later-purchaser exclusion by actual or constructive knowledge of reactive pyrite.",
+        "Re-check 30 Nov 14:10 Dublin: pyriteboard.ie homepage showed no closing time or 'Confirm and Submit' wording to this run, so the 11.59pm time and that rule were removed. Closing date confirmed by scheme s.19.1 (Housing Agency copy) and Housing Agency page; DCR1 with current progression by s.3.3; post-12 Dec 2013 purchaser knowledge test by s.3.6."
       ],
       "image_source": "https://commons.wikimedia.org/wiki/File:Pyrite_Crystals.jpg",
       "image_credit": "TimBomBom1, Pyrite Crystals / Wikimedia Commons. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Archival photograph, 3 May 2024. Resized and cropped under the same licence."
