@@ -30,6 +30,7 @@
   "independent_qa": "Separate fact-check agent read the article against ver_b Part 27A: core legal claims, part-year reading and all arithmetic confirmed; wording fixes applied (no-grant closure citation, closure on sale of last investment, flat-value caveat, 'even if', Revenue source for launch target).",
   "image": "Four Courts, Dublin (seat of the High Court), N Chadwick via Geograph/Wikimedia Commons, CC BY-SA 2.0, 3 Aug 2018, labelled archival. Wikimedia blocked downloads from this environment (429); image viewed via Geograph original.",
   "dedupe": "Death rules were a section of the canonical guide only (#pia-on-death); no standalone page, and no page explained the non-prorated €50,000 in a closure year. Canonical section updated to cite the Dáil-passed text and link the new article.",
-  "status": "pr_pending",
-  "live_verification": "pending"
+  "status": "published",
+  "live_verification": "verified 2026-11-30 ~14:40 Dublin after site run 46438341011 (build, deploy, verify-live, mobile-audit all success; earlier run for merge commit 31e8998 was cancelled by a newer inventory commit that contains it): /wealth/pia-death-inheritance-ireland/ returns 200 with correct title, self canonical, hero photo (200, image/jpeg) with N Chadwick CC BY-SA 2.0 credit, og/twitter image (200, image/webp), AdSense loader and unique text 'The €50,000 deduction stays at €50,000'; /pia/, the canonical guide and /pia-calculator/ link to it.",
+  "pr": "https://github.com/davidomarayt/compound/pull/362"
 }
