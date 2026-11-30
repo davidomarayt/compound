@@ -42,5 +42,42 @@
   "jobs": "build, deploy, verify-live, mobile-audit, verify-finance-discovery all success"
  },
  "verified_live_at": "2026-11-30T14:35:00Z",
- "verification": "Direct production GET: HTTP 200, self-canonical, unique new passages present ('Update, 30 November 2026', '€8,355', 'unless future regulations under the Bill add one', withdrawal FAQ text), standard AdSense loader present, OG/Twitter WebP 200 image/webp, fee-quote link target 200."
+ "verification": "Direct production GET: HTTP 200, self-canonical, unique new passages present ('Update, 30 November 2026', '€8,355', 'unless future regulations under the Bill add one', withdrawal FAQ text), standard AdSense loader present, OG/Twitter WebP 200 image/webp, fee-quote link target 200.",
+ "concurrent_run_note": "Two sessions ran today's PIA routine in parallel after the 10:17 run was cut off by an API error. Both changes are distinct topics and both verified live: PR 361 (provider transfers, canonical guide update) recorded above, and PR 362 (new article on a PIA after a death) recorded in additional_run. Future runs should treat 30 Nov as having one new article and one canonical update.",
+ "additional_run": {
+  "date": "2026-11-30",
+  "timezone": "Europe/Dublin",
+  "run_type": "pia_content_growth",
+  "trigger": "scheduled_10_17_run_resumed_after_api_error_at_14_04_dublin",
+  "topic_fingerprint": "2026-11-30-iia-section-747y-death-of-qualifying-individual-no-grant-closure-transition-period-747q2-part-year-threshold-not-prorated",
+  "action": "new_article",
+  "new_articles": 1,
+  "existing_canonical_page_updates": 1,
+  "new_article_url": "https://compound.ie/wealth/pia-death-inheritance-ireland/",
+  "canonical_urls": [
+   "https://compound.ie/wealth/pia-death-inheritance-ireland/",
+   "https://compound.ie/wealth/personal-investment-account-ireland/",
+   "https://compound.ie/pia/"
+  ],
+  "source_urls": [
+   "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf",
+   "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_a/b98a26d.pdf",
+   "https://api.oireachtas.ie/v1/legislation?bill_year=2026&bill_no=98",
+   "https://www.revenue.ie/en/corporate/press-office/press-releases/index.aspx",
+   "https://www.revenue.ie/en/gains-gifts-and-inheritance/cat-exemptions/index.aspx",
+   "https://personalbanking.bankofireland.com/save-and-invest/investments/personal-investment-account/"
+  ],
+  "source_checks": {
+   "legislative_stage": "Oireachtas API checked ~14:05 Dublin: lastUpdated 26 Nov 15:08 UTC, most recent stage Dáil Fifth Stage 25 Nov, versions unchanged (initiated, committee, as passed by Dáil). Seanad debates API lists nothing 27 Nov to 5 Dec. No material change; launch tracker unchanged, checked date left at 2026-11-26.",
+   "article_claims": "747Y in ver_b compared word by word with ver_a: only change is a cross-reference '747P(1)' to '747P'. Read in ver_b: 747H 'relevant day' and 'daily market value'; 747P; 747Q(2) part-year closure, (3)-(5) A-B with B fixed at €50,000 and average over relevant days; 747Y(1)-(12). Part 27A and Bill Part 5 (CAT) contain no IIA CAT exemption. Arithmetic: 1% x (140,000-50,000)=900; 1% x (80,000-50,000)=300; 30,000 -> 0; transition from 2 Oct 2030 grant ends 1 Oct 2031; 1-12 Jan = 12 relevant days.",
+   "revenue": "Revenue press index to 30 Nov: no new investment account release.",
+   "providers": "Bank of Ireland page now says PIAs are 'expected to be available from 1 July 2027, subject to the required legislation being passed' (pia-providers.yml still lists BoI as intent). NOT synced this run: AIB and PTSB returned 403 to this environment, and the provider export requires one shared check date for all five providers. Next run that can read all five should sync BoI to launch-planned. Irish Life, New Ireland and Zurich pages unchanged in substance (July 2027, no fees)."
+  },
+  "independent_qa": "Separate fact-check agent read the article against ver_b Part 27A: core legal claims, part-year reading and all arithmetic confirmed; wording fixes applied (no-grant closure citation, closure on sale of last investment, flat-value caveat, 'even if', Revenue source for launch target).",
+  "image": "Four Courts, Dublin (seat of the High Court), N Chadwick via Geograph/Wikimedia Commons, CC BY-SA 2.0, 3 Aug 2018, labelled archival. Wikimedia blocked downloads from this environment (429); image viewed via Geograph original.",
+  "dedupe": "Death rules were a section of the canonical guide only (#pia-on-death); no standalone page, and no page explained the non-prorated €50,000 in a closure year. Canonical section updated to cite the Dáil-passed text and link the new article.",
+  "status": "published",
+  "live_verification": "verified 2026-11-30 ~14:40 Dublin after site run 46438341011 (build, deploy, verify-live, mobile-audit all success; earlier run for merge commit 31e8998 was cancelled by a newer inventory commit that contains it): /wealth/pia-death-inheritance-ireland/ returns 200 with correct title, self canonical, hero photo (200, image/jpeg) with N Chadwick CC BY-SA 2.0 credit, og/twitter image (200, image/webp), AdSense loader and unique text 'The €50,000 deduction stays at €50,000'; /pia/, the canonical guide and /pia-calculator/ link to it.",
+  "pr": "https://github.com/davidomarayt/compound/pull/362"
+ }
 }
