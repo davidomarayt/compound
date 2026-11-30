@@ -10,6 +10,7 @@
 | Can my partner and I each have a PIA? | See [PIAs for couples](/wealth/pia-for-couples-ireland/) for separate accounts, gifts, two contribution limits and worked household tax examples. |
 | What if I pay in more than €12,000 in a year? | See [over the €12,000 PIA limit](/wealth/pia-over-12000-limit/) for the proposed 1% monthly charge on the excess, the 30-day removal rule and worked examples. |
 | What if I move abroad? | See [what happens to your PIA if you move abroad](/wealth/pia-moving-abroad-ireland/): under the Dáil-passed rules the account stays open, contributions stop and the 1% charge above €50,000 continues. |
+| What happens to a PIA when someone dies? | See [what happens to a PIA when someone dies](/wealth/pia-death-inheritance-ireland/): under the Dáil-passed rules the executor must wind the account up, and the 1% charge above €50,000 runs until it closes. |
 | Could I use investments in a PIA for my home deposit? | Read [PIAs and Irish mortgage deposits](/wealth/pia-mortgage-deposit-ireland/) on lenders’ savings and source-of-funds checks, ETF risk and frequent trading. |
 
 To compare scenarios, select **Save for comparison** before changing one input. Keep the contribution amount and time horizon the same when comparing return or fee assumptions, so you can see what caused the difference. A projection illustrates your assumptions; it does not establish which investment is suitable for you.
