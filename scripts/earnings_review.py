@@ -137,10 +137,11 @@ def articles(root):
         text = path.read_text(encoding='utf-8')
         if not text.startswith('---\n'):
             continue
-        parts = text.split('---', 2)
-        if len(parts) < 3:
+        # Split on the closing '---' line only; URLs in front matter can contain '---'.
+        match = re.match(r'---\n(.*?)\n---[ \t]*(?:\n|$)', text, re.S)
+        if not match:
             continue
-        metadata = yaml.safe_load(parts[1]) or {}
+        metadata = yaml.safe_load(match.group(1)) or {}
         tags = metadata.get('tags', [])
         if not isinstance(tags, list) or not ({'company-research', 'earnings-analysis'} & set(tags)):
             continue
