@@ -658,7 +658,7 @@ When provider terms are published, compare the **total cost of ownership**, not 
 
 <h2 id="existing-investments">Can you move existing shares or ETFs into a PIA?</h2>
 
-**Not under the Bill as passed by the Dáil.** Proposed section 747L(2)(e) and (f) in the [Dáil-passed text](https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf) say investments in the account can only be bought with money contributed to it, or with income, gains and sale proceeds made inside it. There is no route for moving shares or ETFs you already own in an ordinary account into a PIA.
+**Not under the Bill as passed by the Dáil.** Proposed section 747L(2)(e) and (f) in the [Dáil-passed text](https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf) say investments in the account can only be bought with money contributed to it, or with income, gains and sale proceeds made inside it. There is no route for moving shares or ETFs you already own in an ordinary account into a PIA, unless future regulations under the Bill add one.
 
 In practice, using a PIA for existing holdings would mean selling them outside the account, where the normal tax rules apply (see the [investment tax guide](/wealth/investment-tax-ireland/)), then contributing cash within the €12,000 yearly limit. The in-specie transfers in the Bill apply **only between PIA providers** (see [transfers](#transfers) above). These are proposed rules until the Bill is enacted.
 
@@ -810,12 +810,12 @@ If you are starting from scratch, the [Investing in Ireland 101 guide](/wealth/h
 
 Budget 2027 filled in the biggest missing numbers, but several practical details still matter.
 
-Following the 19 November 2026 targeted check of the committee-amended text, practical matters still requiring final law or provider confirmation include:
+Following the 30 November 2026 check of the Bill as passed by the Dáil, practical matters still requiring final law or provider confirmation include:
 
 * final regulations on valuation, including foreign-currency holdings;
 * whether the final Act retains the draft annual cap on gross contributions and its absence of carry-forward;
-* the detailed treatment of existing investments moved into a PIA;
-* the final process for provider-to-provider transfers;
+* whether the final Act keeps the draft bar on moving existing investments into a PIA;
+* provider transfer times, fees and whether providers will agree in-specie transfers;
 * how providers will implement the proposed death/estate and non-residence procedures (see [what happens to your PIA if you move abroad](/wealth/pia-moving-abroad-ireland/));
 * the full provider market;
 * each provider's investment menu;
@@ -867,7 +867,7 @@ No. Crypto-assets and derivatives are excluded from the proposed framework.
 
 ### Can I withdraw money whenever I want?
 
-The roadmap proposes **no minimum holding period or lock-in**. The detailed interaction between withdrawals and annual contribution capacity still needs to be confirmed.
+The roadmap proposes **no minimum holding period or lock-in**. Under proposed section 747L(2)(c) of the Dáil-passed Bill, withdrawals do not restore contribution room in the same year; see [withdrawals](#withdrawals) above.
 
 ### Can I have more than one PIA?
 
@@ -899,7 +899,7 @@ Yes, under the Bill as passed by the Dáil, and the switch does not count as a w
 
 ### Can I transfer investments I already own into a PIA?
 
-No route exists in the Bill as passed by the Dáil. Investments in a PIA must be bought with cash contributed to the account or with money made inside it, so existing holdings would have to be sold outside the account under the normal tax rules first. See [existing investments](#existing-investments).
+No route exists in the Bill as passed by the Dáil, unless future regulations add one. Investments in a PIA must be bought with cash contributed to the account or with money made inside it, so existing holdings would have to be sold outside the account under the normal tax rules first. See [existing investments](#existing-investments).
 
 ### What happens to my PIA if I die?
 
