@@ -188,12 +188,12 @@
       "slug": "revolut",
       "name": "Revolut",
       "sector": "Financial technology",
-      "summary": "Private financial technology company offering consumer and business banking and payments; Italian branch subject to a preventive court-supervised AML remediation order reported 16 November.",
+      "summary": "Private financial technology company offering consumer and business banking and payments; Italian branch subject to a preventive court-supervised AML remediation order reported 16 November. In Lithuania, a rate offer for eligible new card agreements runs from 30 November to 31 December 2026, with the reduction lasting for the agreement.",
       "website": "https://www.revolut.com/",
       "latest_development": {
-        "date": "2026-11-30",
-        "text": "Revolut Bank UAB opened a Lithuania-only rate promotion on 30 November for qualifying new credit card customers. Its published reduction lasts for the full credit limit agreement. Applications run through 31 December 2026.",
-        "source": "https://cdn.revolut.com/terms_and_conditions/pdf/credit_card_interest_rate_discount_promotion_november_2026_ba3e9c97_1.0.0_1795790557_en.pdf"
+        "date": "2026-11-16",
+        "text": "Reuters, citing a 39-page Milan court ruling, reported that Revolut Bank UAB's Italian operation was put under one-year judicial administration concerning AML controls. Reuters said Revolut itself was not under criminal investigation, services were uninterrupted and oversight applied only in Italy.",
+        "source": "https://www.reuters.com/business/finance/italian-court-places-revolut-unit-under-supervision-over-money-laundering-2026-11-16/"
       }
     },
     {
