@@ -1,0 +1,39 @@
+{
+  "series": "mag8",
+  "date": "2026-11-30",
+  "timezone": "Europe/Dublin",
+  "company": "Alphabet Inc.",
+  "ticker": "GOOGL",
+  "selection": "Alphabet last featured 20 November. Apple featured 29 November. No legacy or Mag 8 publication found for 30 November on the publishing branch or in the initial current-date PR check.",
+  "status": "staged",
+  "publication_state": "pending_ci_and_live_verification",
+  "new_articles_published": 0,
+  "article_path": "content/wealth/alphabet-cloud-backlog.md",
+  "canonical_url": "https://compound.ie/wealth/alphabet-cloud-backlog/",
+  "article_sha256": "52e8dbcac4461bd14e96b1fbfd802592e818c2375da8ae9056891564d9225bc6",
+  "story_fingerprint": "GOOGL-2026Q3-contract-backlog-24month-cloud-Crux",
+  "duplicate_checks": [
+    "Topic index, content inventory, active workflow records and existing Alphabet articles reviewed. Credit backstops, cash spending, Waymo financing and search monetisation address different investor questions.",
+    "Hamina photograph filename absent from editorial content and ledgers."
+  ],
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm",
+    "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm"
+  ],
+  "claim_checks": [
+    "560.8 - 513.9 = 46.9 billion USD net growth; 46.9 / 513.9 = 9.13%.",
+    "567.7 x 55% = 312.235. Just over 55% applies to all Alphabet backlog, not Cloud alone. June used just over 50% of 519.5.",
+    "560.8 / 30.7 = 18.27; stock-to-flow comparison only. 560.8 / 567.7 = 98.78%.",
+    "16.8 / 567.7 = 2.96%; 567.7 - 16.8 = 550.9. Neither change in backlog nor related-party balance measures bookings, cash or profit."
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Googlen_palvelinkeskus_Hamina_1.jpg",
+    "credit": "IA",
+    "license": "CC BY-SA 4.0",
+    "capture_date": "2016-07-29",
+    "original_sha1": "36626401e7dd6fb193f1d918fe6260ea82db5409",
+    "asset_sha256": "5dd35632a7dd462c17b27b413144939af4851855b7a054ed5e1ed9f55154727b",
+    "crop": "Archival. 4000x3000 original, checked 1450x816 crop retaining facility and shoreline."
+  }
+}
