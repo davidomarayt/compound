@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-11-29",
+  "snapshot_date": "2026-11-30",
   "source": "Compound.ie GitHub publishing files",
   "sections": {
     "articles": [
@@ -1551,6 +1551,24 @@
         "tags": [
           "medicines",
           "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Christmas borrowing in Ireland: what a €691 balance means for January",
+        "url": "/news/christmas-spending-ireland-2026/",
+        "source": "content/wealth/christmas-spending-ireland-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "christmas-spending-ireland-2026",
+        "date": "2026-11-30",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "personal-finance",
+          "christmas",
+          "borrowing"
         ],
         "status": "published"
       },
@@ -4055,6 +4073,25 @@
         "status": "published"
       },
       {
+        "title": "Irish energy prices fell in November. Why are they still 15.7% above last year?",
+        "url": "/news/irish-inflation-november-2026/",
+        "source": "content/wealth/irish-inflation-november-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "irish-inflation-november-2026",
+        "date": "2026-11-30",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "personal-finance",
+          "inflation",
+          "energy",
+          "cso"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Irish EV Buyers Put Running Costs First — and Home Charging Matters More",
         "url": "/news/irish-ev-running-costs-home-charging-2026/",
         "source": "content/wealth/irish-ev-running-costs-home-charging-2026.md",
@@ -4155,6 +4192,24 @@
           "farming",
           "milk-prices",
           "household-income"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Irish pyrite scheme closes to applications on 30 November: what to finish today",
+        "url": "/news/pyrite-scheme-closing-date/",
+        "source": "content/wealth/pyrite-scheme-closing-date.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "pyrite-scheme-closing-date",
+        "date": "2026-11-30",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "personal-finance",
+          "housing",
+          "pyrite"
         ],
         "status": "published"
       },
