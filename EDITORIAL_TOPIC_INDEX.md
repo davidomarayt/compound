@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 502 published articles and guides, 69 tools,
+**Included:** 505 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -84,6 +84,7 @@ For the complete register (including 510+ company profiles), open
 - [ByteDance's Reported $400 Billion Buyback Is a Liquidity Deal, Not an IPO](https://compound.ie/wealth/bytedance-400-billion-buyback-private-ipo-liquidity/) — **Wealth**
 - [Can cetirizine make me drowsy?](https://compound.ie/health/medicines/cetirizine/) — **Health**
 - [Can diazepam still affect me the next morning?](https://compound.ie/health/medicines/diazepam/) — **Health**
+- [Can Embecta pay down its debt while earnings fall?](https://compound.ie/wealth/embecta-debt-paydown-earnings-guidance/) — **Wealth**
 - [Can I take ibuprofen with my other medicines?](https://compound.ie/health/medicines/ibuprofen/) — **Health**
 - [Can Xbox grow again while Microsoft sells fewer consoles?](https://compound.ie/wealth/microsoft-xbox-content-recovery/) — **Wealth**
 - [Canva Now Lets Users Turn Off Generative AI. Could More Choice Be Good for Its Business?](https://compound.ie/wealth/canva-ai-controls-opt-out-creator-economics/) — **Wealth**
@@ -127,6 +128,7 @@ For the complete register (including 510+ company profiles), open
 - [Does my cold or flu medicine already contain paracetamol?](https://compound.ie/health/medicines/paracetamol/) — **Health**
 - [Dublin Theatre Festival 2026: what’s on, when it runs and how to plan a visit](https://compound.ie/news/dublin-theatre-festival-2026-guide/) — **Life**
 - [Duke Energy Is Spending $12.6 Billion Before the New Load Arrives. Who Funds the Gap?](https://compound.ie/wealth/duke-energy-capital-spending-load-growth/) — **Wealth**
+- [Dycom’s record backlog is not yet turning into cash](https://compound.ie/wealth/dycom-receivables-cash-conversion/) — **Wealth**
 - [East- and West-Facing Solar Panels in Ireland: Are They Worth It?](https://compound.ie/wealth/east-west-facing-solar-panels-ireland/) — **Wealth**
 - [ECB Holds Rates as Lagarde Announces Departure: What It Means for Your Money](https://compound.ie/news/ecb-rates-lagarde-departure-ireland-october-2026/) — **Wealth**
 - [El Niño could be one of the strongest on record — what it actually means for Ireland](https://compound.ie/news/el-nino-2026-ireland-weather-food-transport/) — **Life**
@@ -188,6 +190,7 @@ For the complete register (including 510+ company profiles), open
 - [How much electricity does an Irish home use? A practical 2026 guide](https://compound.ie/wealth/average-home-electricity-use-ireland/) — **Wealth**
 - [How much extra should I get for working a Sunday in Ireland?](https://compound.ie/wealth/sunday-premium-pay-ireland/) — **Wealth**
 - [How much of Apple’s next year of sales is already on the books?](https://compound.ie/wealth/apple-deferred-revenue/) — **Wealth**
+- [How much of Dollar Tree’s profit jump came from tariff refunds?](https://compound.ie/wealth/dollar-tree-tariff-refunds-underlying-profit/) — **Wealth**
 - [How much protein do you actually need? An Irish evidence-based guide](https://compound.ie/health/how-much-protein-do-you-need-ireland/) — **Health**
 - [How Much Should I Contribute to My Pension in Ireland?](https://compound.ie/wealth/how-much-pension-contribute-ireland/) — **Wealth**
 - [How Much Should You Invest Each Month in Ireland?](https://compound.ie/wealth/how-much-to-invest-per-month-ireland/) — **Wealth**
