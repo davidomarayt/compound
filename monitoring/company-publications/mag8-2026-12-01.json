@@ -4,9 +4,9 @@
   "timezone": "Europe/Dublin",
   "ticker": "AMZN",
   "company": "Amazon.com Inc.",
-  "status": "held-for-review",
-  "publication_state": "awaiting_exact_head_ci_and_render_verification",
-  "new_articles_published": 0,
+  "status": "published",
+  "publication_state": "live_verified",
+  "new_articles_published": 1,
   "canonical_updates_published": 0,
   "article_path": "content/wealth/amazon-uncommenced-lease-commitments.md",
   "canonical_url": "https://compound.ie/wealth/amazon-uncommenced-lease-commitments/",
@@ -32,11 +32,22 @@
   "editorial_qa": {
     "human_reviewed_by": null,
     "release_gates_pending": [
-      "Independent editorial QA",
-      "Local tests/build (DNS failure on GitHub checkout)",
-      "Exact-head CI test/performance",
-      "Rendered image and social crop, ad loader, canonical and live deployment verification"
+      "Independent editorial QA (editorial_review_status remains pending; no human approval recorded)"
     ]
   },
-  "outcome_notes": "Not merged or published. Standard ads and consent unchanged. No social posting."
+  "outcome_notes": "Merged by publisher via PR #375 on 1 Dec 15:39 UTC and verified live 20:10 UTC. Daily quota (1) filled; the 17:47 Claude run published nothing further. Standard ads and consent unchanged. No social posting by this task.",
+  "merged_pr": "https://github.com/davidomarayt/compound/pull/375",
+  "merged_at": "2026-12-01T15:39:33Z",
+  "live_verification": {
+    "checked_at": "2026-12-01T20:10:00Z",
+    "method": "direct fetch of compound.ie after site workflow success (3870433, 7183cb4)",
+    "canonical_url_http": 200,
+    "canonical_tag_matches": true,
+    "og_image": "https://compound.ie/static/discover/amazon-uncommenced-lease-commitments-16x9.webp",
+    "og_image_http": 200,
+    "stock_profile_backlink": "/stocks/amzn/ links to article",
+    "article_links_profile": true,
+    "ad_loader_present": true,
+    "in_sitemap": true
+  }
 }
