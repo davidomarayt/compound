@@ -15284,7 +15284,26 @@
         "kind": "Private-company profile"
       }
     ],
-    "drafts": []
+    "drafts": [
+      {
+        "title": "Ibuprofen vs paracetamol: what is the difference?",
+        "url": "/health/medicines/ibuprofen-vs-paracetamol/",
+        "source": "content/health/ibuprofen-vs-paracetamol.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "ibuprofen-vs-paracetamol",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "pain-relief",
+          "ibuprofen",
+          "paracetamol",
+          "medicine-comparison"
+        ],
+        "status": "draft"
+      }
+    ]
   },
   "warnings": [],
   "caveat": "Source inventory, not proof of live HTTP 200 or Google indexation. Legacy earnings URLs may redirect."

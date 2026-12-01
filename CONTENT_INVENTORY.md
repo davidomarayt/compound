@@ -16,7 +16,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - Main hubs: 11
 - Public-company directory profiles: 512
 - Private-company directory profiles: 12
-- Draft or unpublished editorial files: 0
+- Draft or unpublished editorial files: 1
 
 ## Health articles and guides — 95
 
@@ -1299,6 +1299,12 @@ These are generated directory profiles, not individually written evergreen artic
 - [Revolut Private Company Research](https://compound.ie/companies/revolut/)
 - [Stripe Private Company Research](https://compound.ie/companies/stripe/)
 - [Valve Private Company Research](https://compound.ie/companies/valve/)
+
+## Draft / unpublished content — 1
+
+Excluded from the published count.
+
+- Ibuprofen vs paracetamol: what is the difference? | content/health/ibuprofen-vs-paracetamol.md
 
 ## Duplicate-prevention procedure
 
