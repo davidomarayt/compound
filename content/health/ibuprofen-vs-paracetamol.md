@@ -5,6 +5,7 @@ slug: ibuprofen-vs-paracetamol
 pillar: health
 canonical_path: /health/medicines/ibuprofen-vs-paracetamol/
 draft: false
+publication_status: published
 date: '2026-12-01'
 editorial_review_status: pending
 summary: 'Compare how the two painkillers work, what can affect the choice for adults in Ireland and how to check for overlapping ingredients.'
