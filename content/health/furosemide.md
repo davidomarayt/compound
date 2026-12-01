@@ -1,12 +1,11 @@
 ---
-title: Furosemide in Ireland | Salt transport in the kidney and monitoring fluid balance
+title: "Furosemide: what should I track besides passing more urine?"
 slug: furosemide
 pillar: health
 canonical_path: /health/medicines/furosemide/
 date: '2026-11-19'
-summary: Salt transport in the kidney and monitoring fluid balance.
-meta_description: Furosemide explained for Irish readers. Salt transport in the kidney and monitoring fluid balance.
-  See what to ask about safety and where to find the official leaflet.
+summary: "Ask which changes in swelling, weight or breathlessness your team wants recorded and when your blood tests are due."
+meta_description: "Ask which changes in swelling, weight or breathlessness your team wants recorded and when your blood tests are due."
 tags:
 - medicines
 - medicines-a-z
@@ -31,11 +30,22 @@ medicine_index_name: Furosemide
 medicine_search_aliases:
 - Lasix
 - diuretic
+medicine_use: "Heart and circulation"
+medicine_conditions: ["swollen-ankles-feet-and-legs-oedema"]
 ---
 
 ## At a glance
 
 Furosemide is a loop diuretic used to reduce excess fluid in certain conditions. It changes how the kidney handles salt, which increases urine output. [HSE guide](https://www2.hse.ie/medicines/furosemide/)
+
+## A fluid review pairs observations
+
+| What to check | Why it matters |
+|---|---|
+| At home | weight and symptoms as agreed with your team |
+| At the clinic | blood pressure, kidney function and electrolytes |
+
+Condition guides: [Swollen ankles, feet and legs (oedema)](/health/conditions/swollen-ankles-feet-and-legs-oedema/).
 
 ## The Science Behind the Drug
 
@@ -46,14 +56,6 @@ In the thick ascending limb of the loop of Henle, the NKCC2 transporter reabsorb
 ## What the evidence measures
 
 Urine output after a dose is an immediate effect. The benefit of long-term treatment is assessed in context through symptoms, weight trends, examination and blood tests. A change in weight can reflect fluid without revealing the cause by itself.
-
-## A fluid review pairs observations
-
-| What to check | Why it matters |
-|---|---|
-| At home | weight and symptoms as agreed with your team |
-| At the clinic | blood pressure, kidney function and electrolytes |
-
 
 ## Can more frequent urination tell me whether fluid control is adequate?
 

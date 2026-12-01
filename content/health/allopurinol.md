@@ -1,12 +1,11 @@
 ---
-title: Allopurinol in Ireland | Xanthine oxidase, urate and gout
+title: "Why can gout still flare while taking allopurinol?"
 slug: allopurinol
 pillar: health
 canonical_path: /health/medicines/allopurinol/
 date: '2026-11-19'
-summary: Xanthine oxidase, urate and gout.
-meta_description: Allopurinol explained for Irish readers. Xanthine oxidase, urate and gout. See what to ask about
-  safety and where to find the official leaflet.
+summary: "Bring your flare dates and urate results to the same review so your GP can see how each has changed."
+meta_description: "Bring your flare dates and urate results to the same review so your GP can see how each has changed."
 tags:
 - medicines
 - medicines-a-z
@@ -32,11 +31,19 @@ medicine_search_aliases:
 - Zyloric
 - gout
 - urate
+medicine_use: "Pain and inflammation"
+medicine_conditions: ["gout"]
 ---
 
 ## At a glance
 
 Allopurinol lowers urate over time. It is used to prevent problems from urate accumulation, including recurrent gout, and has other specialist uses. An acute flare and the long-term urate burden are separate treatment problems. [HSE guide](https://www2.hse.ie/medicines/allopurinol/)
+
+## Why can flares continue when urate is improving?
+
+The blood level can change before old deposits have cleared. Judge long-term urate lowering and short-term flare treatment separately. Tell the team if flares are increasing or your plan for a flare is unclear.
+
+Condition guides: [Gout](/health/conditions/gout/).
 
 ## The Science Behind the Drug
 
@@ -54,11 +61,6 @@ Use serial serum urate measurements to understand whether treatment is moving to
 |---|---|
 | Urate check | ask what result the team is aiming for |
 | Flare history | note dates and which joints were affected |
-
-
-## Why can flares continue when urate is improving?
-
-The blood level can change before old deposits have cleared. Judge long-term urate lowering and short-term flare treatment separately. Tell the team if flares are increasing or your plan for a flare is unclear.
 
 ## When to ask for help or a medication review
 

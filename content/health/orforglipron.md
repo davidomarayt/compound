@@ -1,13 +1,13 @@
 ---
-title: 'What is orforglipron? How the Foundayo GLP-1 tablet works'
+title: "Is orforglipron (Foundayo) available in Ireland?"
 slug: orforglipron
 pillar: health
 canonical_path: /health/medicines/orforglipron/
 date: '2026-11-19'
 research_checked: '2026-11-20'
 editorial_review_status: pending
-summary: 'How the Foundayo tablet activates the GLP-1 receptor, what the trials tested and what is known about access in Ireland.'
-meta_description: 'How orforglipron (Foundayo) works, how it differs from oral semaglutide, and what US, UK and EU regulatory decisions mean for Ireland.'
+summary: "Check what has been verified about EU authorisation, Irish pharmacy availability and HSE reimbursement for the Foundayo tablet."
+meta_description: "Check what has been verified about EU authorisation, Irish pharmacy availability and HSE reimbursement for the Foundayo tablet."
 tags: [medicines, glp-1, orforglipron]
 image: /static/images/evergreen/orforglipron-guide.jpg
 image_alt: 'Laboratory testing during orforglipron tablet manufacturing'
@@ -29,9 +29,25 @@ sources:
   url: https://pubmed.ncbi.nlm.nih.gov/40960239/
 - title: EMA  |  Wegovy product information
   url: https://www.ema.europa.eu/en/documents/product-information/wegovy-epar-product-information_en.pdf
+medicine_use: "Diabetes and weight management"
+medicine_conditions: ["obesity", "type-2-diabetes"]
 ---
 
-**Orforglipron is the active ingredient in Foundayo, a daily prescription tablet that activates the GLP-1 receptor.** On 15 October 2026, the European Medicines Agency’s medicines committee recommended EU authorisation for weight management and type 2 diabetes in eligible adults. As of 19 November, we could verify that recommendation. We could not verify a final European Commission authorisation, a launch in the Republic of Ireland or HSE reimbursement. [EMA assessment](https://www.ema.europa.eu/en/medicines/human/EPAR/foundayo) · [European Commission register](https://ec.europa.eu/health/documents/community-register/html/index_en.htm)
+**Orforglipron is the active ingredient in Foundayo, a daily prescription tablet that activates the GLP-1 receptor.** On 15 October 2026, the European Medicines Agency’s medicines committee recommended EU authorisation for weight management and type 2 diabetes in eligible adults. Access checked on 29 November 2026. The EMA records a positive committee opinion. We could not verify a final European Commission authorisation, a launch in the Republic of Ireland or HSE reimbursement for Foundayo. Ask a pharmacist about current supply and check the [HSE reimbursement list](https://www.sspcrs.ie/druglist/pub) for the exact product. [EMA assessment](https://www.ema.europa.eu/en/medicines/human/EPAR/foundayo) · [European Commission register](https://ec.europa.eu/health/documents/community-register/html/index_en.htm)
+
+## Which decisions apply where?
+
+| Jurisdiction | Verified decision checked on 29 November 2026 |
+|---|---|
+| United States | FDA authorised Foundayo for weight management in eligible adults in April 2026. |
+| United Kingdom | MHRA authorised it for weight management and type 2 diabetes in eligible adults in August 2026. |
+| European Union | EMA committee recommended authorisation for both uses in October 2026. A final Commission decision was unverified. |
+
+A decision in the UK or US does not establish access in the Republic of Ireland. EU authorisation, Irish launch and HSE reimbursement are separate milestones. [US FDA](https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program) · [UK MHRA](https://www.gov.uk/government/news/uk-first-in-europe-to-authorise-orforglipron-for-weight-management-and-type-2-diabetes) · [EMA recommendation](https://www.ema.europa.eu/en/medicines/human/EPAR/foundayo)
+
+[Irish GLP-1 costs](/health/wegovy-mounjaro-ozempic-cost-ireland/) · [HSE coverage](/health/glp1-hse-medical-card-ireland/) · [side effects and when to seek help](/health/glp1-side-effects-when-to-seek-help/)
+
+Condition guides: [Obesity](/health/conditions/obesity/) · [Type 2 diabetes](/health/conditions/type-2-diabetes/).
 
 ## The Science Behind the Drug
 
@@ -42,16 +58,6 @@ Orforglipron is a small, non-peptide molecule. [Semaglutide](/health/medicines/s
 ## What did the trials compare?
 
 **ATTAIN-1** compared orforglipron with placebo over 72 weeks in adults with obesity, or overweight with a related condition, who did not have diabetes. **ACHIEVE-3** compared it with oral semaglutide in adults with type 2 diabetes whose blood glucose remained above target on metformin. In ACHIEVE-3, the orforglipron groups had larger reductions in HbA1c, a measure of average blood glucose, at 52 weeks than the corresponding oral semaglutide groups. ACHIEVE-3 tested diabetes treatment using oral semaglutide diabetes doses. The trial leaves open how Foundayo compares directly with the Wegovy tablet used for weight management. [ATTAIN-1](https://pubmed.ncbi.nlm.nih.gov/40960239/) · [ACHIEVE-3](https://pubmed.ncbi.nlm.nih.gov/41765029/) · [EMA evidence summary](https://www.ema.europa.eu/en/news/new-oral-glp-1-medicine-weight-management-type-2-diabetes)
-
-## Which decisions apply where?
-
-| Jurisdiction | Verified decision as of 19 November 2026 |
-|---|---|
-| United States | FDA authorised Foundayo for weight management in eligible adults in April 2026. |
-| United Kingdom | MHRA authorised it for weight management and type 2 diabetes in eligible adults in August 2026. |
-| European Union | EMA committee recommended authorisation for both uses in October 2026. A final Commission decision was unverified. |
-
-A decision in the UK or US does not establish access in the Republic of Ireland. EU authorisation, Irish launch and HSE reimbursement are separate milestones. [US FDA](https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program) · [UK MHRA](https://www.gov.uk/government/news/uk-first-in-europe-to-authorise-orforglipron-for-weight-management-and-type-2-diabetes) · [EMA recommendation](https://www.ema.europa.eu/en/medicines/human/EPAR/foundayo)
 
 ## What are the important safety questions?
 

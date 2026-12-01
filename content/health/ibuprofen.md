@@ -1,13 +1,13 @@
 ---
-title: 'What is ibuprofen? Uses, adult doses and safety in Ireland'
+title: "Can I take ibuprofen with my other medicines?"
 slug: ibuprofen
 pillar: health
 canonical_path: /health/medicines/ibuprofen/
 date: '2026-11-19'
 research_checked: '2026-11-20'
 editorial_review_status: pending
-summary: 'Ibuprofen relieves pain, reduces inflammation and lowers fever. Learn who should check with a pharmacist first and how to read the directions on your pack.'
-meta_description: 'What is ibuprofen? An Irish adult guide to uses, 200 mg tablet dosing, side effects, interactions and precautions for pregnancy, asthma and ulcers.'
+summary: "Bring your medicine list, including gels and non-prescription painkillers, so the pharmacist can check for overlap and interactions."
+meta_description: "Bring your medicine list, including gels and non-prescription painkillers, so the pharmacist can check for overlap and interactions."
 tags: [medicines, pain-relief, ibuprofen]
 image: /static/images/evergreen/ibuprofen-guide.jpg
 social_image: /static/images/evergreen/ibuprofen-guide.jpg
@@ -24,11 +24,19 @@ sources:
   url: https://assets.hpra.ie/products/Human/23657/71b462ca-45d4-4bb3-aaad-41ce4aaebacb.pdf
 - title: 'National Poisons Information Centre | Ireland’s public poisons line'
   url: https://poisons.ie/Contact-Us/
+medicine_use: "Pain and inflammation"
+medicine_conditions: ["sprains-and-strains"]
 ---
 
 **Ibuprofen is an anti-inflammatory painkiller that also lowers a high temperature.** It belongs to a group of medicines called non-steroidal anti-inflammatory drugs (NSAIDs). Adults use it for symptoms such as period pain, toothache, headaches and pain from a sprain or strain. Some oral ibuprofen products, including Nurofen 200 mg coated tablets, are available in Irish pharmacies without a prescription. [HSE NSAID guide](https://www2.hse.ie/medicines/nsaids/)
 
 This guide covers oral ibuprofen for adults in Ireland. Follow the leaflet for your exact product. Sources checked 19 November 2026.
+
+## Can you take ibuprofen with other medicines?
+
+Avoid combining ibuprofen with another NSAID, such as naproxen or aspirin taken for pain, unless a healthcare professional advises it. If you take low-dose aspirin, an anticoagulant such as warfarin, steroid tablets or medicines for blood pressure, check with a pharmacist or GP first. Keep taking prescribed medicines as directed and ask whether ibuprofen is suitable alongside them. The HSE advises against taking ibuprofen and [paracetamol](/health/medicines/paracetamol/) at the same time unless your GP advises it. [HSE interactions](https://www2.hse.ie/medicines/nsaids/) · [HSE paracetamol guide](https://www2.hse.ie/medicines/paracetamol/)
+
+Condition guides: [Sprains and strains](/health/conditions/sprains-and-strains/).
 
 ## The Science Behind the Drug
 
@@ -45,10 +53,6 @@ Speak to your pharmacist or GP first if you have asthma, a history of stomach ul
 ## How much ibuprofen can adults take?
 
 For **Nurofen 200 mg coated tablets**, the Irish patient leaflet gives a starting dose of **two tablets (400 mg)**. If needed, the leaflet allows one or two tablets for later doses, leaving at least four hours between doses. The maximum is **six tablets (1,200 mg) in 24 hours**. Use the lowest effective dose for the shortest time. The leaflet advises contacting a doctor if symptoms worsen or fail to improve after three days. Follow your own packet if you have a different product, a different strength or a prescription. [HPRA patient leaflet](https://assets.hpra.ie/products/Human/23657/71b462ca-45d4-4bb3-aaad-41ce4aaebacb.pdf)
-
-## Can you take ibuprofen with other medicines?
-
-Avoid combining ibuprofen with another NSAID, such as naproxen or aspirin taken for pain, unless a healthcare professional advises it. If you take low-dose aspirin, an anticoagulant such as warfarin, steroid tablets or medicines for blood pressure, check with a pharmacist or GP first. Keep taking prescribed medicines as directed and ask whether ibuprofen is suitable alongside them. The HSE advises against taking ibuprofen and [paracetamol](/health/medicines/paracetamol/) at the same time unless your GP advises it. [HSE interactions](https://www2.hse.ie/medicines/nsaids/) · [HSE paracetamol guide](https://www2.hse.ie/medicines/paracetamol/)
 
 ## What side effects need medical attention?
 

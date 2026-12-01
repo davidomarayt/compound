@@ -2,7 +2,7 @@
 {% set insurance_tools = {"health-insurance-cost-comparison-calculator":"Compare two Irish health insurance plans using premiums, inpatient excesses, shortfalls and outpatient reimbursements. Free 2026 cost calculator.","home-insurance-rebuild-cost-calculator":"Home insurance rebuild cost calculator Ireland: use floor area and a rebuilding rate to estimate buildings cover and potential underinsurance.","critical-illness-cover-calculator":"Critical illness cover calculator Ireland: estimate one-off costs, income interruptions and family care needs, less savings and existing cover.","death-in-service-life-insurance-calculator":"Death-in-service calculator Ireland: translate salary multiples into a lump sum and estimate the family life insurance shortfall.","insurance-premium-savings-calculator":"Insurance savings calculator Ireland: compare annual home, car, health and life insurance premiums and model switching savings after fees."} %}
 {% set is_insurance_calculator = page.slug in insurance_tools %}
 {% set is_solar = page.slug == 'solar' or page.slug.startswith('solar-') %}
-{% block head_title %}{% if page.slug == 'life' %}Compound Life Ireland: Home, Work, Travel & Relationships{% elif page.slug == 'insurance' %}Insurance Tools & Guides Ireland | Life, Mortgage, Income & Health | Compound{% elif is_solar %}{{ page.title }} | Compound{% else %}{{ page.title }} | Compound{% endif %}{% endblock %}
+{% block head_title %}{% if page.slug == 'ai' %}AI in Ireland: A Practical Guide for 2027 | Compound{% elif page.slug == 'life' %}Compound Life Ireland: Home, Work, Travel & Relationships{% elif page.slug == 'insurance' %}Insurance Tools & Guides Ireland | Life, Mortgage, Income & Health | Compound{% elif is_solar %}{{ page.title }} | Compound{% else %}{{ page.title }} | Compound{% endif %}{% endblock %}
 {% block meta %}
 {% if page.slug == 'life' %}<meta name="description" content="Compound Life brings together practical Irish guides and useful tools across relationships, family, work, travel, home, leisure and community.">
 {% elif page.slug == 'insurance' %}<meta name="description" content="Free insurance tools and independent guides for Ireland: life insurance, mortgage protection, income protection and health insurance, with practical calculators.">
@@ -10,11 +10,15 @@
 
 {% elif is_solar or page.is_claims_page or page.url.startswith('/pia/') %}<meta name="description" content="{{ page.meta_description|e }}">
 {% elif is_insurance_calculator %}<meta name="description" content="{{ insurance_tools[page.slug] }}">
+{% elif page.meta_description %}<meta name="description" content="{{ page.meta_description|e }}">
 {% else %}{{ super() }}{% endif %}
 {% endblock %}
 {% block head %}
 <link rel="canonical" href="{{ site_url }}{{ page.url }}">
 {% if page.slug == 'solar-installer-portal' %}<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+{% elif page.slug == 'ai' %}
+<meta property="og:type" content="website"><meta property="og:title" content="AI in Ireland | Compound"><meta property="og:description" content="{{ page.meta_description }}"><meta property="og:url" content="{{ site_url }}{{ page.url }}">
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"CollectionPage","name":page.title,"url":site_url ~ page.url,"description":page.meta_description,"inLanguage":"en-IE"}|tojson }}</script>
 {% elif page.is_claims_page %}
 <meta property="og:type" content="{{ 'article' if page.hero_image_url else 'website' }}">
 <meta property="og:title" content="{{ page.title }}">
@@ -83,6 +87,7 @@
 {% endif %}
 {% endblock %}
 {% block post_styles %}
+{% if page.slug == 'ai' %}<link rel="stylesheet" href="/static/ai-hub.css?v=1">{% endif %}
 {% if page.is_claims_page %}<link rel="stylesheet" href="/static/claims-directory.css?v=3"><script src="/static/claims-directory.js?v=1" defer></script>
 {% elif page.slug == 'caffeine-calculator' %}<link rel="stylesheet" href="/static/caffeine-page.css?v=1"><script type="module" src="/static/caffeine-page.js?v=1"></script>
 {% elif page.slug == 'pia-invest-now-or-wait' %}<link rel="stylesheet" href="/static/pia-wait.css?v=20261117-1"><script src="/static/pia-wait.js?v=20261117-1" defer></script>
@@ -130,6 +135,7 @@
   </div>
   <footer class="caf-credit"><p>Interactive chart: <a href="https://github.com/charles-postiaux/caffeine-day" rel="noopener noreferrer">Caffeine Day</a> by <a href="https://baobun.studio" rel="noopener noreferrer">Charles Postiaux / Baobun Studio</a>, reused under the <a href="/static/caffeine-day-LICENSE.txt">MIT licence</a>. Health explanation and page layout by Compound.</p></footer>
 </div>
+{% elif page.slug == 'ai' %}{% include 'ai_hub.html' %}
 {% elif page.slug == 'life' %}<div class="life-hub">{{ page.body_html|safe }}</div>
 {% elif page.slug == 'insurance' %}{{ page.body_html|safe }}
 {% elif is_solar %}{{ page.body_html|safe }}

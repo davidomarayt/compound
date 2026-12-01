@@ -1,12 +1,11 @@
 ---
-title: Steroid tablets in Ireland | Whole-body exposure and the adrenal response
+title: "Steroid tablets: which instructions apply at the end of my course?"
 slug: steroid-tablets
 pillar: health
 canonical_path: /health/medicines/steroid-tablets/
 date: '2026-11-19'
-summary: Whole-body exposure and the adrenal response.
-meta_description: Steroid tablets explained for Irish readers. Whole-body exposure and the adrenal response. See
-  what to ask about safety and where to find the official leaflet.
+summary: "Check the written course and bring details of recent steroid treatments to your pharmacist or prescriber."
+meta_description: "Check the written course and bring details of recent steroid treatments to your pharmacist or prescriber."
 tags:
 - medicines
 - medicines-a-z
@@ -27,11 +26,19 @@ research_checked: '2026-11-20'
 editorial_review_status: pending
 medicine_index_name: Steroid tablets
 medicine_search_aliases: []
+medicine_use: "Steroid treatments"
+medicine_conditions: ["asthma"]
 ---
 
 ## At a glance
 
 Oral corticosteroids reach the body through the circulation. They may be prescribed as a short course or for longer treatment, with different monitoring and stopping plans. [HSE guide](https://www2.hse.ie/medicines/steroid-tablets/)
+
+## Does finishing a course mean the same thing for everyone?
+
+Stopping instructions depend on the medicine, treatment history and reason for prescribing. Follow the plan provided for your course and double-check if it is unclear.
+
+Condition guides: [Asthma](/health/conditions/asthma/).
 
 ## The Science Behind the Drug
 
@@ -49,11 +56,6 @@ Monitor the reason treatment was started and safety effects that are relevant to
 |---|---|
 | Treatment history | dates, names and any current taper instructions |
 | Safety plan | ask whether illness advice or a steroid card applies |
-
-
-## Does finishing a course mean the same thing for everyone?
-
-Stopping instructions depend on the medicine, treatment history and reason for prescribing. Follow the plan provided for your course and double-check if it is unclear.
 
 ## When to ask for help or a medication review
 

@@ -1,12 +1,11 @@
 ---
-title: Perindopril in Ireland | The ACE pathway and blood test follow-up
+title: "Why does my new perindopril pack show a different number?"
 slug: perindopril
 pillar: health
 canonical_path: /health/medicines/perindopril/
 date: '2026-11-19'
-summary: The ACE pathway and blood test follow-up.
-meta_description: Perindopril explained for Irish readers. The ACE pathway and blood test follow-up. See what to
-  ask about safety and where to find the official leaflet.
+summary: "Show the pharmacist both packs. The salt name and strength matter when checking whether the prescription has changed."
+meta_description: "Show the pharmacist both packs. The salt name and strength matter when checking whether the prescription has changed."
 tags:
 - medicines
 - medicines-a-z
@@ -32,11 +31,22 @@ medicine_search_aliases:
 - Coversyl
 - ACE inhibitor
 - blood pressure
+medicine_use: "Heart and circulation"
+medicine_conditions: ["high-blood-pressure-hypertension"]
 ---
 
 ## At a glance
 
 Perindopril is an ACE inhibitor used for specific cardiovascular indications. Different salts and formulations appear on packs, including combination medicines. [HSE guide](https://www2.hse.ie/medicines/perindopril/)
+
+## Read the pack and the blood form
+
+| What to check | Why it matters |
+|---|---|
+| Pack | exact salt, strength and any other active ingredient |
+| Blood test | ask when kidney function and potassium will be checked |
+
+Condition guides: [High blood pressure (hypertension)](/health/conditions/high-blood-pressure-hypertension/).
 
 ## The Science Behind the Drug
 
@@ -47,14 +57,6 @@ The body converts perindopril to perindoprilat, which inhibits angiotensin-conve
 ## What the evidence measures
 
 Compare blood pressure or other outcomes with the actual indication. Kidney function and potassium are monitored for a different purpose: they help the team assess whether the medicine is being tolerated safely.
-
-## Read the pack and the blood form
-
-| What to check | Why it matters |
-|---|---|
-| Pack | exact salt, strength and any other active ingredient |
-| Blood test | ask when kidney function and potassium will be checked |
-
 
 ## Why can the same drug name have different numbers on boxes?
 

@@ -1,12 +1,11 @@
 ---
-title: Steroids (corticosteroids) in Ireland | Anti-inflammatory receptors and why the route changes exposure
+title: "Which kind of steroid medicine am I using?"
 slug: steroids
 pillar: health
 canonical_path: /health/medicines/steroids/
 date: '2026-11-19'
-summary: Anti-inflammatory receptors and why the route changes exposure.
-meta_description: Steroids (corticosteroids) explained for Irish readers. Anti-inflammatory receptors and why the
-  route changes exposure. See what to ask about safety and where to find the official leaflet.
+summary: "Start with the name and route on your pack. Tablets, creams, inhalers and injections are reviewed differently."
+meta_description: "Start with the name and route on your pack. Tablets, creams, inhalers and injections are reviewed differently."
 tags:
 - medicines
 - medicines-a-z
@@ -27,11 +26,19 @@ research_checked: '2026-11-20'
 editorial_review_status: pending
 medicine_index_name: Steroids (corticosteroids)
 medicine_search_aliases: []
+medicine_use: "Steroid treatments"
+medicine_conditions: ["asthma", "eczema"]
 ---
 
 ## At a glance
 
 This guide covers corticosteroid medicines used to control inflammation or replace hormones in specific conditions. Preparations include tablets, inhalers, injections, sprays and creams. [HSE guide](https://www2.hse.ie/medicines/steroids/)
+
+## What changes between a tablet, an injection and a cream?
+
+A tablet reaches much of the body through the circulation. An injection around a joint can target a particular area, although some exposure can reach the rest of the body. A cream reaches skin tissue, with absorption varying by area, strength and how it is applied. Inhalers and sprays depend on deposition at the target surface. These differences change the expected benefit and which adverse effects are worth watching for. [HSE steroid guidance](https://www2.hse.ie/medicines/steroids/)
+
+Condition guides: [Asthma](/health/conditions/asthma/) · [Eczema](/health/conditions/eczema/).
 
 ## The Science Behind the Drug
 
@@ -50,7 +57,6 @@ Evidence and monitoring are route- and disease-specific. A nasal symptom score, 
 | Target | the tissue or condition being treated |
 | Exposure | list every steroid tablet, inhaler, injection, cream and spray |
 
-
 ## What should go on a complete steroid list?
 
 Include creams, sprays, inhalers and injections as well as tablets. Add the timing, reason for use and whether the product is ongoing or finished.
@@ -58,10 +64,6 @@ Include creams, sprays, inhalers and injections as well as tablets. Add the timi
 ## When to ask for help or a medication review
 
 Ask which stopping instructions apply and whether you need a steroid card. Check both prescribed and over-the-counter steroid products at a medicine review. [HSE patient guidance](https://www2.hse.ie/medicines/steroids/)
-
-## What changes between a tablet, an injection and a cream?
-
-A tablet reaches much of the body through the circulation. An injection around a joint can target a particular area, although some exposure can reach the rest of the body. A cream reaches skin tissue, with absorption varying by area, strength and how it is applied. Inhalers and sprays depend on deposition at the target surface. These differences change the expected benefit and which adverse effects are worth watching for. [HSE steroid guidance](https://www2.hse.ie/medicines/steroids/)
 
 ## Ask how the total exposure is assessed
 

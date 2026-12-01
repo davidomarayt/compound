@@ -1,12 +1,11 @@
 ---
-title: Zolpidem in Ireland | The GABA-A receptor and the difference between sleep and next-day function
+title: "Zolpidem: what if I feel groggy the next morning?"
 slug: zolpidem
 pillar: health
 canonical_path: /health/medicines/zolpidem/
 date: '2026-11-19'
-summary: The GABA-A receptor and the difference between sleep and next-day function.
-meta_description: Zolpidem explained for Irish readers. The GABA-A receptor and the difference between sleep and
-  next-day function. See what to ask about safety and where to find the official leaflet.
+summary: "Record both sleep and next-day alertness. Tell your prescriber about unusual night-time behaviour you do not remember."
+meta_description: "Record both sleep and next-day alertness. Tell your prescriber about unusual night-time behaviour you do not remember."
 tags:
 - medicines
 - medicines-a-z
@@ -31,11 +30,19 @@ medicine_index_name: Zolpidem
 medicine_search_aliases:
 - Stilnoct
 - hypnotic
+medicine_use: "Mood, anxiety and sleep"
+medicine_conditions: ["insomnia"]
 ---
 
 ## At a glance
 
 Zolpidem is a hypnotic used for short-term treatment of certain severe sleep problems. A review should consider the underlying sleep problem and risks from continued use. [HSE guide](https://www2.hse.ie/medicines/zolpidem/)
+
+## Include the next morning in the sleep record
+
+Write when you took the product, when you went to bed and how you functioned the following day. Include balance, alertness, memory and anything another person noticed overnight. Time to fall asleep and whether you are safe to drive or work the next morning are different outcomes. If you notice unusual sleep-related behaviour, contact a clinician promptly and ask what to do about further treatment. [HSE zolpidem guidance](https://www2.hse.ie/medicines/zolpidem/)
+
+Condition guides: [Insomnia](/health/conditions/insomnia/).
 
 ## The Science Behind the Drug
 
@@ -54,7 +61,6 @@ Time to fall asleep, time awake overnight and daytime function are different out
 | Night | record sleep timing, awakenings and any unusual behaviour reported by others |
 | Day | note alertness, balance or memory problems |
 
-
 ## What if somebody tells me I did something I cannot remember?
 
 Report unusual sleep-related behaviour to the prescriber promptly and tell them about alcohol or other sedatives. Ask for clear advice about taking further doses.
@@ -62,10 +68,6 @@ Report unusual sleep-related behaviour to the prescriber promptly and tell them 
 ## When to ask for help or a medication review
 
 Discuss unusual sleep behaviours promptly with a clinician. Alcohol, opioids or other sedatives can add to the risk. Difficulty waking or abnormal breathing needs emergency help. [HSE patient guidance](https://www2.hse.ie/medicines/zolpidem/)
-
-## Include the next morning in the sleep record
-
-Write when you took the product, when you went to bed and how you functioned the following day. Include balance, alertness, memory and anything another person noticed overnight. Time to fall asleep and whether you are safe to drive or work the next morning are different outcomes. If you notice unusual sleep-related behaviour, contact a clinician promptly and ask what to do about further treatment. [HSE zolpidem guidance](https://www2.hse.ie/medicines/zolpidem/)
 
 ## Set a review point for persistent insomnia
 

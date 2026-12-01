@@ -1,12 +1,11 @@
 ---
-title: Sertraline in Ireland | Serotonin reuptake and assessing change over time
+title: "What should I track before my first sertraline review?"
 slug: sertraline
 pillar: health
 canonical_path: /health/medicines/sertraline/
 date: '2026-11-19'
-summary: Serotonin reuptake and assessing change over time.
-meta_description: Sertraline explained for Irish readers. Serotonin reuptake and assessing change over time. See
-  what to ask about safety and where to find the official leaflet.
+summary: "Write down changes in mood, anxiety, sleep and side effects alongside dates, so you can describe the pattern at follow-up."
+meta_description: "Write down changes in mood, anxiety, sleep and side effects alongside dates, so you can describe the pattern at follow-up."
 tags:
 - medicines
 - medicines-a-z
@@ -32,11 +31,22 @@ medicine_search_aliases:
 - Lustral
 - Zoloft
 - SSRI
+medicine_use: "Mood, anxiety and sleep"
+medicine_conditions: ["clinical-depression"]
 ---
 
 ## At a glance
 
 Sertraline is an SSRI used for depression and selected anxiety-related conditions. Improvement is assessed against the original goal of treatment and the side effects that matter to the person. [HSE guide](https://www2.hse.ie/medicines/sertraline/)
+
+## Build a simple timeline
+
+| What to check | Why it matters |
+|---|---|
+| Start | baseline symptoms and what interferes with daily life |
+| Review | changes over time, side effects and any barriers to taking it |
+
+Condition guides: [Clinical depression](/health/conditions/clinical-depression/).
 
 ## The Science Behind the Drug
 
@@ -47,14 +57,6 @@ The serotonin transporter recycles serotonin from the space between nerve cells.
 ## What the evidence measures
 
 When reviewing the evidence, check which condition was studied and which scale or daily activity changed. Early adverse effects and later changes in mood, anxiety or compulsions are worth tracking separately.
-
-## Build a simple timeline
-
-| What to check | Why it matters |
-|---|---|
-| Start | baseline symptoms and what interferes with daily life |
-| Review | changes over time, side effects and any barriers to taking it |
-
 
 ## What should a first follow-up cover besides mood?
 

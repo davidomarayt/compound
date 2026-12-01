@@ -1,12 +1,11 @@
 ---
-title: Levothyroxine in Ireland | Thyroid feedback, absorption and how to interpret TSH
+title: "Taking levothyroxine: what should I mention before a thyroid test?"
 slug: levothyroxine
 pillar: health
 canonical_path: /health/medicines/levothyroxine/
 date: '2026-11-19'
-summary: Thyroid feedback, absorption and how to interpret TSH.
-meta_description: Levothyroxine explained for Irish readers. Thyroid feedback, absorption and how to interpret TSH.
-  See what to ask about safety and where to find the official leaflet.
+summary: "Bring your medicine schedule and a list of supplements. Both can matter when your clinician interprets a thyroid result."
+meta_description: "Bring your medicine schedule and a list of supplements. Both can matter when your clinician interprets a thyroid result."
 tags:
 - medicines
 - medicines-a-z
@@ -34,11 +33,19 @@ medicine_search_aliases:
 - Eltroxin
 - thyroxine
 - TSH
+medicine_use: "Vitamins, iron and thyroid"
+medicine_conditions: ["underactive-thyroid-hypothyroidism"]
 ---
 
 ## At a glance
 
 Levothyroxine replaces the thyroid hormone thyroxine, also called T4. It is used for hypothyroidism and certain specialist indications. Treatment is adjusted with clinical and laboratory follow-up. [HSE guide](https://www2.hse.ie/medicines/levothyroxine/)
+
+## Why should I report a new supplement before a thyroid test?
+
+Some supplements affect absorption, and some can affect how a laboratory test is measured. The clinician needs your actual product and timing to interpret a result.
+
+Condition guides: [Underactive thyroid (hypothyroidism)](/health/conditions/underactive-thyroid-hypothyroidism/).
 
 ## The Science Behind the Drug
 
@@ -56,11 +63,6 @@ TSH and free T4 can take time to settle after a change. Symptoms such as fatigue
 |---|---|
 | TSH | pituitary feedback signal, interpreted for the indication |
 | Free T4 | available circulating T4, useful alongside TSH in some situations |
-
-
-## Why should I report a new supplement before a thyroid test?
-
-Some supplements affect absorption, and some can affect how a laboratory test is measured. The clinician needs your actual product and timing to interpret a result.
 
 ## When to ask for help or a medication review
 

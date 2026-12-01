@@ -1,12 +1,11 @@
 ---
-title: Steroid inhalers in Ireland | Airway inflammation, deposition and controller use
+title: "Steroid inhalers: which device is part of my regular asthma plan?"
 slug: steroid-inhalers
 pillar: health
 canonical_path: /health/medicines/steroid-inhalers/
 date: '2026-11-19'
-summary: Airway inflammation, deposition and controller use.
-meta_description: Steroid inhalers explained for Irish readers. Airway inflammation, deposition and controller use.
-  See what to ask about safety and where to find the official leaflet.
+summary: "Identify the medicine inside each device and check its role and technique against your own asthma plan."
+meta_description: "Identify the medicine inside each device and check its role and technique against your own asthma plan."
 tags:
 - medicines
 - medicines-a-z
@@ -27,11 +26,22 @@ research_checked: '2026-11-20'
 editorial_review_status: pending
 medicine_index_name: Steroid inhalers
 medicine_search_aliases: []
+medicine_use: "Allergies and breathing"
+medicine_conditions: ["asthma"]
 ---
 
 ## At a glance
 
 Inhaled corticosteroids reduce inflammation in the airways. They are used in prescribed asthma and other respiratory regimens. The exact device and whether it contains other active ingredients matter. [HSE guide](https://www2.hse.ie/medicines/steroid-inhalers/)
+
+## Identify the medicine within the device
+
+| What to check | Why it matters |
+|---|---|
+| Ingredients | inhaled steroid alone or a combination |
+| Technique | ask for a demonstration and mouth-care advice for your device |
+
+Condition guides: [Asthma](/health/conditions/asthma/).
 
 ## The Science Behind the Drug
 
@@ -42,14 +52,6 @@ A steroid deposited in airway tissue binds the glucocorticoid receptor and chang
 ## What the evidence measures
 
 Trials assess symptom control and flare-ups over time. Immediate breathing sensations can depend on another ingredient, the condition and technique. Device technique should be checked before drawing conclusions from apparent lack of effect.
-
-## Identify the medicine within the device
-
-| What to check | Why it matters |
-|---|---|
-| Ingredients | inhaled steroid alone or a combination |
-| Technique | ask for a demonstration and mouth-care advice for your device |
-
 
 ## What if rinsing advice differs between devices?
 

@@ -1,12 +1,11 @@
 ---
-title: Hormone replacement therapy (HRT) in Ireland | Systemic and local hormone effects during menopause
+title: "Which menopause symptoms is my HRT meant to treat?"
 slug: hrt
 pillar: health
 canonical_path: /health/medicines/hrt/
 date: '2026-11-19'
-summary: Systemic and local hormone effects during menopause.
-meta_description: Hormone replacement therapy (HRT) explained for Irish readers. Systemic and local hormone effects
-  during menopause. See what to ask about safety and where to find the official leaflet.
+summary: "Identify the symptoms that matter most to you and ask whether the proposed treatment acts locally or throughout the body."
+meta_description: "Identify the symptoms that matter most to you and ask whether the proposed treatment acts locally or throughout the body."
 tags:
 - medicines
 - medicines-a-z
@@ -31,11 +30,22 @@ medicine_search_aliases:
 - oestrogen
 - estrogen
 - hormone replacement
+medicine_use: "Menopause and HRT"
+medicine_conditions: ["menopause"]
 ---
 
 ## At a glance
 
 HRT is an umbrella term for several ways of treating menopause symptoms. The choice depends on the symptoms, whether a uterus is present and individual health risks. [HSE guide](https://www2.hse.ie/medicines/hrt/)
+
+## Three starting questions
+
+| What to check | Why it matters |
+|---|---|
+| Symptoms | are they local, systemic or both? |
+| Regimen | is progestogen needed and what changes require reassessment? |
+
+Condition guides: [Menopause](/health/conditions/menopause/).
 
 ## The Science Behind the Drug
 
@@ -46,14 +56,6 @@ Oestrogen binds receptors that regulate genes in tissues including bone, the bra
 ## What the evidence measures
 
 Evidence for relief of hot flushes, bone outcomes and urogenital symptoms addresses different questions. Risks vary with route, formulation and medical history. Ask how any estimate applies to your starting risk and duration of use.
-
-## Three starting questions
-
-| What to check | Why it matters |
-|---|---|
-| Symptoms | are they local, systemic or both? |
-| Regimen | is progestogen needed and what changes require reassessment? |
-
 
 ## What does systemic mean in a menopause consultation?
 

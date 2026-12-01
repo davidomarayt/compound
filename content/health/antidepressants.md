@@ -1,12 +1,11 @@
 ---
-title: Antidepressants in Ireland | Transporters, receptors and the time course of treatment
+title: "What if antidepressant side effects appear before I feel better?"
 slug: antidepressants
 pillar: health
 canonical_path: /health/medicines/antidepressants/
 date: '2026-11-19'
-summary: Transporters, receptors and the time course of treatment.
-meta_description: Antidepressants explained for Irish readers. Transporters, receptors and the time course of treatment.
-  See what to ask about safety and where to find the official leaflet.
+summary: "Note when each change began and how it affects daily life. Bring the timeline to your treatment review."
+meta_description: "Note when each change began and how it affects daily life. Bring the timeline to your treatment review."
 tags:
 - medicines
 - medicines-a-z
@@ -27,11 +26,19 @@ research_checked: '2026-11-20'
 editorial_review_status: pending
 medicine_index_name: Antidepressants
 medicine_search_aliases: []
+medicine_use: "Mood, anxiety and sleep"
+medicine_conditions: ["clinical-depression"]
 ---
 
 ## At a glance
 
 Antidepressants are a group of medicines used for depression and sometimes for anxiety, pain or other conditions. The group includes several families with different targets and side-effect profiles. [HSE guide](https://www2.hse.ie/medicines/antidepressants/)
+
+## What if a side effect appears before there is benefit?
+
+Record when it started, its severity and which part of day-to-day life it affects. The timing can inform a discussion about managing the effect, changing treatment or continuing to the planned review.
+
+Condition guides: [Clinical depression](/health/conditions/clinical-depression/).
 
 ## The Science Behind the Drug
 
@@ -49,11 +56,6 @@ Trial results depend on the condition studied. A depression symptom scale, retur
 |---|---|
 | Why it was prescribed | depression, anxiety or another indication |
 | What to monitor | mood, sleep, function and side effects over time |
-
-
-## What if a side effect appears before there is benefit?
-
-Record when it started, its severity and which part of day-to-day life it affects. The timing can inform a discussion about managing the effect, changing treatment or continuing to the planned review.
 
 ## When to ask for help or a medication review
 

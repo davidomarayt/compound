@@ -1,12 +1,11 @@
 ---
-title: Amlodipine in Ireland | Calcium channels, blood vessels and ankle swelling
+title: "Amlodipine and swollen ankles: what should I tell my GP?"
 slug: amlodipine
 pillar: health
 canonical_path: /health/medicines/amlodipine/
 date: '2026-11-19'
-summary: Calcium channels, blood vessels and ankle swelling.
-meta_description: Amlodipine explained for Irish readers. Calcium channels, blood vessels and ankle swelling. See
-  what to ask about safety and where to find the official leaflet.
+summary: "Bring your blood pressure readings and a note of when the swelling started or changed."
+meta_description: "Bring your blood pressure readings and a note of when the swelling started or changed."
 tags:
 - medicines
 - medicines-a-z
@@ -35,11 +34,19 @@ medicine_search_aliases:
 - Norvasc
 - calcium channel blocker
 - blood pressure
+medicine_use: "Heart and circulation"
+medicine_conditions: ["high-blood-pressure-hypertension"]
 ---
 
 ## At a glance
 
 Amlodipine is a long-acting calcium channel blocker prescribed for high blood pressure and some kinds of angina. Its effects are most easily understood at the level of a small artery. [HSE guide](https://www2.hse.ie/medicines/amlodipine/)
+
+## Why ankle swelling and blood pressure can move in different directions
+
+Amlodipine can lower blood pressure by opening up the small arteries that resist blood flow. That same dilation can increase pressure in the fine vessels supplying nearby tissue, particularly when someone has spent much of the day standing. Some fluid then moves out into the tissue around the ankle. This type of swelling has a different explanation from fluid retention caused by some heart or kidney problems, and a clinician may need to rule those out. The time of day, whether one or both ankles are affected and the presence of breathlessness all help frame that assessment. [Specialist Pharmacy Service review](https://sps.nhs.uk/articles/managing-peripheral-oedema-caused-by-calcium-channel-blockers/)
+
+Condition guides: [High blood pressure (hypertension)](/health/conditions/high-blood-pressure-hypertension/).
 
 ## The Science Behind the Drug
 
@@ -58,7 +65,6 @@ A home series of blood pressure readings can tell a clinician more than an isola
 | Blood pressure | less calcium entry → arterial relaxation → lower resistance |
 | Ankle swelling | pressure rises in small capillaries → fluid moves into surrounding tissue |
 
-
 ## Can an ankle measurement help at follow-up?
 
 The time swelling starts, whether both ankles are affected and whether there are other symptoms are usually more informative than one measurement. New swelling has several possible causes and deserves its own assessment.
@@ -66,10 +72,6 @@ The time swelling starts, whether both ankles are affected and whether there are
 ## When to ask for help or a medication review
 
 Record whether swelling is new, one-sided or accompanied by other symptoms. New severe chest pain or severe breathlessness needs urgent assessment. Bring recent blood pressure readings and a medication list to your review. [HSE patient guidance](https://www2.hse.ie/medicines/amlodipine/)
-
-## Why ankle swelling and blood pressure can move in different directions
-
-Amlodipine can lower blood pressure by opening up the small arteries that resist blood flow. That same dilation can increase pressure in the fine vessels supplying nearby tissue, particularly when someone has spent much of the day standing. Some fluid then moves out into the tissue around the ankle. This type of swelling has a different explanation from fluid retention caused by some heart or kidney problems, and a clinician may need to rule those out. The time of day, whether one or both ankles are affected and the presence of breathlessness all help frame that assessment. [Specialist Pharmacy Service review](https://sps.nhs.uk/articles/managing-peripheral-oedema-caused-by-calcium-channel-blockers/)
 
 ## What a useful blood pressure record looks like
 

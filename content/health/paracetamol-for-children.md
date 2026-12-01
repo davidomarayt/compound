@@ -1,12 +1,11 @@
 ---
-title: Paracetamol for children in Ireland | Fever signalling, liquid strengths and safe measurement
+title: "Children’s paracetamol: which strength and measuring syringe do I have?"
 slug: paracetamol-for-children
 pillar: health
 canonical_path: /health/medicines/paracetamol-for-children/
 date: '2026-11-19'
-summary: Fever signalling, liquid strengths and safe measurement.
-meta_description: Paracetamol for children explained for Irish readers. Fever signalling, liquid strengths and safe
-  measurement. See what to ask about safety and where to find the official leaflet.
+summary: "Read the strength on the bottle and record when the last dose was given, especially when two adults share care."
+meta_description: "Read the strength on the bottle and record when the last dose was given, especially when two adults share care."
 tags:
 - medicines
 - medicines-a-z
@@ -30,11 +29,19 @@ medicine_search_aliases:
 - Calpol
 - children’s pain relief
 - acetaminophen
+medicine_use: "Pain and inflammation"
+medicine_conditions: ["high-temperature"]
 ---
 
 ## At a glance
 
 Children’s paracetamol is used for pain or fever. Different products can contain different concentrations, so equal volumes of two bottles may deliver different amounts. [HSE guide](https://www2.hse.ie/medicines/paracetamol-for-children/)
+
+## Tell the difference between volume, strength and amount of medicine
+
+Millilitres describe how much liquid is measured. The concentration tells you how much medicine is in a given volume. A second bottle with a different concentration can deliver a different amount of paracetamol even if the volume looks the same on the syringe. Use the device and directions associated with the particular product. Ask a pharmacist to confirm instructions if a new bottle looks different or the measuring device is missing. [HSE children's paracetamol guidance](https://www2.hse.ie/medicines/paracetamol-for-children/)
+
+Condition guides: [Fever in children](/health/conditions/high-temperature/).
 
 ## The Science Behind the Drug
 
@@ -53,7 +60,6 @@ Look at comfort, hydration, alertness and breathing along with temperature. Seri
 | Before giving a product | check the label and included measuring tool |
 | Afterwards | record product, amount and time where both carers can see it |
 
-
 ## Why use the syringe supplied with the medicine?
 
 The device is intended to measure the amount specified by that product. Tell a pharmacist if the device is missing or if the label uses a measurement you are unsure how to read.
@@ -61,10 +67,6 @@ The device is intended to measure the amount specified by that product. Tell a p
 ## When to ask for help or a medication review
 
 If the amount already given is unclear or overdose is suspected, get urgent professional advice. Use the supplied oral syringe or measuring device and the directions for that specific child and product. [HSE patient guidance](https://www2.hse.ie/medicines/paracetamol-for-children/)
-
-## Tell the difference between volume, strength and amount of medicine
-
-Millilitres describe how much liquid is measured. The concentration tells you how much medicine is in a given volume. A second bottle with a different concentration can deliver a different amount of paracetamol even if the volume looks the same on the syringe. Use the device and directions associated with the particular product. Ask a pharmacist to confirm instructions if a new bottle looks different or the measuring device is missing. [HSE children's paracetamol guidance](https://www2.hse.ie/medicines/paracetamol-for-children/)
 
 ## A handover example for two carers
 

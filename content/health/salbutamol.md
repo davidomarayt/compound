@@ -1,15 +1,13 @@
 ---
-title: 'Salbutamol inhalers in Ireland: how Ventolin works and when to get help'
+title: "What if I need my salbutamol reliever more often?"
 slug: salbutamol
 pillar: health
 canonical_path: /health/medicines/salbutamol/
 date: '2026-11-19'
 research_checked: '2026-11-20'
 editorial_review_status: pending
-summary: What a salbutamol reliever inhaler does, how it opens the airways, how it differs from a preventer and
-  when breathing symptoms need urgent help.
-meta_description: An Irish adult guide to salbutamol and Ventolin, how a reliever inhaler opens the airways, how
-  it differs from a preventer and when to seek help.
+summary: "Compare recent use with your action plan and discuss a change with your care team. Bring the inhaler for a technique check."
+meta_description: "Compare recent use with your action plan and discuss a change with your care team. Bring the inhaler for a technique check."
 tags:
 - medicines
 - inhalers
@@ -34,11 +32,19 @@ medicine_search_aliases:
 - Ventolin
 - albuterol
 - asthma
+medicine_use: "Allergies and breathing"
+medicine_conditions: ["asthma", "copd"]
 ---
 
 **Salbutamol is a fast-acting reliever inhaler that widens the airways.** It can ease wheezing, coughing and breathlessness caused by narrowing of the airways in asthma or chronic obstructive pulmonary disease (COPD). In Ireland it is supplied on prescription. Ventolin and Salamol are examples of brand names. [HSE salbutamol guide](https://www2.hse.ie/medicines/salbutamol-inhaler/)
 
 > **Call 112 or 999 immediately if you are struggling to breathe or your asthma symptoms are worsening despite your reliever.** Follow your asthma action plan and the [HSE’s emergency guidance](https://www2.hse.ie/conditions/asthma/asthma-attacks/).
+
+## What if you need it more often?
+
+If your reliever is becoming a regular part of the day or your asthma is waking you at night, ask your GP or pharmacist to review your symptoms and inhaler technique. The HSE specifically advises checking in if you need salbutamol **more than four times in 24 hours** or wake with asthma symptoms **once a week or more**. For an acute attack, follow your action plan and the emergency guidance above. [HSE salbutamol guide](https://www2.hse.ie/medicines/salbutamol-inhaler/)
+
+Condition guides: [Asthma](/health/conditions/asthma/) · [COPD](/health/conditions/copd/).
 
 ## The Science Behind the Drug
 
@@ -56,10 +62,6 @@ Salbutamol activates beta-2 receptors in airway smooth muscle. That raises cycli
 ## What is the difference between a reliever and a preventer?
 
 A salbutamol reliever opens the airways quickly when symptoms occur. A steroid preventer, also called a **controller**, helps lower airway inflammation over time. Some people use a combination inhaler for both maintenance and relief under a plan known as MART. Check the name and instructions on your inhaler and use the schedule in your own asthma action plan. [HSE asthma treatment guidance](https://www2.hse.ie/conditions/asthma/treating-asthma/)
-
-## What if you need it more often?
-
-If your reliever is becoming a regular part of the day or your asthma is waking you at night, ask your GP or pharmacist to review your symptoms and inhaler technique. The HSE specifically advises checking in if you need salbutamol **more than four times in 24 hours** or wake with asthma symptoms **once a week or more**. For an acute attack, follow your action plan and the emergency guidance above. [HSE salbutamol guide](https://www2.hse.ie/medicines/salbutamol-inhaler/)
 
 ## What side effects can salbutamol cause?
 
@@ -79,7 +81,6 @@ Relief of tightness is one outcome. Frequency of symptoms, urgent visits and att
 |---|---|
 | Device | demonstrate how you take a normal puff |
 | Record | share symptom frequency and when you needed a reliever |
-
 
 ## Can an inhaler problem look like a medicine problem?
 

@@ -1,12 +1,11 @@
 ---
-title: Amitriptyline for depression in Ireland | A tricyclic antidepressant and its different receptor effects
+title: "Amitriptyline for depression: how can I tell if it is helping?"
 slug: amitriptyline-for-depression
 pillar: health
 canonical_path: /health/medicines/amitriptyline-for-depression/
 date: '2026-11-19'
-summary: A tricyclic antidepressant and its different receptor effects.
-meta_description: Amitriptyline for depression explained for Irish readers. A tricyclic antidepressant and its different
-  receptor effects. See what to ask about safety and where to find the official leaflet.
+summary: "Track changes in mood and daily activities separately from sleepiness so you can discuss both at follow-up."
+meta_description: "Track changes in mood and daily activities separately from sleepiness so you can discuss both at follow-up."
 tags:
 - medicines
 - medicines-a-z
@@ -29,11 +28,19 @@ research_checked: '2026-11-20'
 editorial_review_status: pending
 medicine_index_name: Amitriptyline for depression
 medicine_search_aliases: []
+medicine_use: "Mood, anxiety and sleep"
+medicine_conditions: ["clinical-depression"]
 ---
 
 ## At a glance
 
 Amitriptyline is a tricyclic antidepressant. This guide focuses on depression. Its use for pain and migraine has a different treatment goal, so instructions and the way progress is assessed may differ. [HSE guide](https://www2.hse.ie/medicines/amitriptyline-for-depression/)
+
+## Does getting sleepy mean that the depression treatment is working?
+
+Sleepiness reflects one of the medicine’s receptor effects and may start early. Mood, motivation and function need their own assessment. Mention any impairment when driving or carrying out safety-sensitive work.
+
+Condition guides: [Clinical depression](/health/conditions/clinical-depression/).
 
 ## The Science Behind the Drug
 
@@ -51,11 +58,6 @@ At follow-up, include sleep, appetite, ability to do daily tasks and mood. Bette
 |---|---|
 | Before review | write down sleep, mood and daily functioning |
 | At review | separate improvement from daytime sedation, dry mouth or constipation |
-
-
-## Does getting sleepy mean that the depression treatment is working?
-
-Sleepiness reflects one of the medicine’s receptor effects and may start early. Mood, motivation and function need their own assessment. Mention any impairment when driving or carrying out safety-sensitive work.
 
 ## When to ask for help or a medication review
 

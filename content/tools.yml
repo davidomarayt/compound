@@ -20,7 +20,7 @@ tools:
       - {id: balance_5y, label: Balance after 5 years}
       - {id: stress_1pp, label: Monthly repayment if rate were 1 percentage point higher}
       - {id: stress_2pp, label: Monthly repayment if rate were 2 percentage points higher}
-      - {id: payment_per_100k, label: Monthly repayment per €100,000 borrowed}
+      - {id: payment_per_100k, label: "Monthly repayment per €100,000 borrowed"}
     guide: |
       ## What this mortgage calculator tells you
 
@@ -1104,7 +1104,7 @@ tools:
     fields:
       - {id: sale, label: Sale proceeds, type: number, prefix: "€", default: 30000, min: 0, step: 100, section_start: Disposal}
       - {id: purchase, label: Original purchase cost, type: number, prefix: "€", default: 15000, min: 0, step: 100}
-      - {id: costs, label: Allowable acquisition, disposal and enhancement costs, type: number, prefix: "€", default: 500, min: 0, step: 10, help: "Use only costs Revenue allows in computing the chargeable gain."}
+      - {id: costs, label: "Allowable acquisition, disposal and enhancement costs", type: number, prefix: "€", default: 500, min: 0, step: 10, help: "Use only costs Revenue allows in computing the chargeable gain."}
       - {id: losses, label: Allowable capital losses available to use, type: number, prefix: "€", default: 0, min: 0, step: 10}
       - id: rate_basis
         label: CGT rate basis
@@ -1115,7 +1115,7 @@ tools:
           - {value: standard_new, label: "Standard disposal on/after 7 Oct 2026 — 31%"}
           - {value: standard_old, label: "Standard disposal before 7 Oct 2026 — 33%"}
           - {value: development_land, label: "Development land — 33%"}
-      - {id: exemption_used, label: Annual €1,270 exemption already used this tax year, type: number, prefix: "€", default: 0, min: 0, max: 1270, step: 10, advanced: true, section_start: Advanced annual position}
+      - {id: exemption_used, label: "Annual €1,270 exemption already used this tax year", type: number, prefix: "€", default: 0, min: 0, max: 1270, step: 10, advanced: true, section_start: Advanced annual position}
     results:
       - {id: gain, label: Gain before losses and exemption}
       - {id: taxable, label: Taxable gain after losses and remaining exemption}
@@ -1585,7 +1585,7 @@ tools:
       - {id: pension, label: Employee pension contribution}
       - {id: deductions, label: Total deductions modelled, advanced: true}
       - {id: effective_deductions, label: Effective deduction rate, advanced: true}
-      - {id: next_1000_net, label: Change in take-home from next €1,000 gross, advanced: true}
+      - {id: next_1000_net, label: "Change in take-home from next €1,000 gross", advanced: true}
     guide: |
       ## What this calculator is doing
 
@@ -1821,7 +1821,7 @@ tools:
         options:
           - {value: inheritance, label: Inheritance}
           - {value: gift, label: Gift — Small Gift Exemption may apply}
-      - {id: small_gift_used, label: €3,000 Small Gift Exemption already used from this giver this year, type: number, prefix: "€", default: 0, min: 0, max: 3000, step: 100, advanced: true, section_start: Advanced gift detail, help: "Used only when Benefit type is Gift. Revenue's €3,000 exemption is per disponer to beneficiary per calendar year."}
+      - {id: small_gift_used, label: "€3,000 Small Gift Exemption already used from this giver this year", type: number, prefix: "€", default: 0, min: 0, max: 3000, step: 100, advanced: true, section_start: Advanced gift detail, help: "Used only when Benefit type is Gift. Revenue's €3,000 exemption is per disponer to beneficiary per calendar year."}
     results:
       - {id: threshold, label: Group threshold}
       - {id: current_taxable_value, label: Current benefit after Small Gift Exemption}
@@ -2017,7 +2017,7 @@ tools:
       - {id: share, label: Equity share needed}
       - {id: max_fhs, label: Current maximum FHS amount by percentage}
       - {id: year6_charge, label: Illustrative service charge in year 6}
-      - {id: charges_to_year10, label: Illustrative service charges, years 6–10}
+      - {id: charges_to_year10, label: "Illustrative service charges, years 6–10"}
       - {id: year16_charge, label: Illustrative annual service charge in year 16, advanced: true}
       - {id: year30_charge, label: Illustrative annual service charge in year 30, advanced: true}
       - {id: charges_to_horizon, label: Cumulative service charges through selected year, advanced: true}
@@ -2296,8 +2296,8 @@ tools:
     fields:
       - {id: monthly_rent, label: Current monthly rent, type: number, prefix: "€", default: 1800, min: 0, step: 50, section_start: Renting}
       - {id: annual_rent_growth, label: Annual rent growth assumption, type: number, suffix: "%", default: 2.5, min: -10, max: 20, step: 0.1, advanced: true, section_start: Advanced assumptions}
-      - {id: buying_costs, label: Legal, valuation & other buying costs (excluding stamp duty), type: number, prefix: "€", default: 3500, min: 0, step: 100, advanced: true}
-      - {id: owner_fixed_annual, label: Annual LPT, insurance & other fixed ownership costs, type: number, prefix: "€", default: 1200, min: 0, step: 100, advanced: true}
+      - {id: buying_costs, label: "Legal, valuation & other buying costs (excluding stamp duty)", type: number, prefix: "€", default: 3500, min: 0, step: 100, advanced: true}
+      - {id: owner_fixed_annual, label: "Annual LPT, insurance & other fixed ownership costs", type: number, prefix: "€", default: 1200, min: 0, step: 100, advanced: true}
       - {id: house_price, label: Home purchase price, type: number, prefix: "€", default: 400000, min: 1, step: 1000, section_start: Buying}
       - {id: deposit, label: Deposit, type: number, prefix: "€", default: 40000, min: 0, step: 1000}
       - {id: mortgage_rate, label: Mortgage interest rate assumption, type: number, suffix: "%", default: 3.5, min: 0, max: 20, step: 0.1}
@@ -2400,11 +2400,11 @@ tools:
     results:
       - {id: deposit, label: Deposit}
       - {id: stamp, label: Residential stamp duty}
-      - {id: other_costs, label: Professional, moving & setup costs}
+      - {id: other_costs, label: "Professional, moving & setup costs"}
       - {id: total_upfront, label: Total upfront cash budget}
       - {id: mortgage_required, label: Mortgage required from price less deposit}
       - {id: professional_costs, label: Professional-cost subtotal, advanced: true}
-      - {id: moving_setup_costs, label: Moving, setup & immediate works, advanced: true}
+      - {id: moving_setup_costs, label: "Moving, setup & immediate works", advanced: true}
       - {id: cash_target, label: Cash target including retained reserve, advanced: true}
       - {id: cash_position, label: Cash surplus / shortfall versus target, advanced: true}
     guide: |
@@ -3030,7 +3030,7 @@ tools:
         label: Already paying into a pension through payroll for this employment
         type: checkbox
         default: false
-      - {id: assume_opt_in, label: If not auto-enrolled but eligible, assume I opt in, type: checkbox, default: false, advanced: true}
+      - {id: assume_opt_in, label: "If not auto-enrolled but eligible, assume I opt in", type: checkbox, default: false, advanced: true}
       - {id: current_fund, label: Existing MyFutureFund balance, type: number, prefix: "€", default: 0, min: 0, step: 100, advanced: true, section_start: Projection assumptions}
       - {id: retirement_age, label: Projection age, type: number, default: 66, min: 18, max: 80, step: 1}
       - {id: salary_growth, label: Assumed annual salary growth, type: number, suffix: "%", default: 2, min: -10, max: 15, step: 0.1, advanced: true}
@@ -3135,9 +3135,9 @@ tools:
     fields:
       - {id: college_fees, label: College fees and levies before grants, type: number, prefix: "€", default: 2350, min: 0, max: 100000, step: 0.01, help: "Use the bill for your course. If you enter a bill already net of a grant, leave that fee grant at zero."}
       - {id: student_rent, label: Monthly accommodation or board, type: number, prefix: "€", default: 800, min: 0, max: 15000, step: 0.01, help: "Use your share of the charge. Enter zero if living at home without a contribution."}
-      - {id: student_living, label: Monthly food, bills and personal costs, type: number, prefix: "€", default: 300, min: 0, max: 15000, step: 0.01, help: "Leave out meals or bills already included in your accommodation quote."}
+      - {id: student_living, label: "Monthly food, bills and personal costs", type: number, prefix: "€", default: 300, min: 0, max: 15000, step: 0.01, help: "Leave out meals or bills already included in your accommodation quote."}
       - {id: student_travel, label: Monthly travel, type: number, prefix: "€", default: 100, min: 0, max: 15000, step: 0.01, help: "Include travel to campus, placements and regular trips home."}
-      - {id: setup_cost, label: Books, equipment and other setup costs, type: number, prefix: "€", default: 400, min: 0, max: 50000, step: 0.01}
+      - {id: setup_cost, label: "Books, equipment and other setup costs", type: number, prefix: "€", default: 400, min: 0, max: 50000, step: 0.01}
       - {id: fee_grant, label: Confirmed grant towards college fees, type: number, prefix: "€", default: 0, min: 0, max: 100000, step: 0.01, help: "Enter only the amount covering charges in your college bill."}
       - {id: maintenance, label: Confirmed maintenance and cash support for the year, type: number, prefix: "€", default: 0, min: 0, max: 100000, step: 0.01, help: "Use your confirmed annual amount. The calculator does not assume it has arrived before term."}
       - {id: rent_months, label: Months paying for accommodation, type: number, default: 9, min: 0, max: 12, step: 0.25, advanced: true, help: "For a fixed term price, divide the contracted total by the months entered as a budgeting equivalent."}
@@ -3384,7 +3384,7 @@ tools:
       - {id: current_years, label: Remaining term, type: number, suffix: years, default: 20, min: 1, max: 50, step: 1}
       - {id: new_rate, label: New / alternative interest rate, type: number, suffix: "%", default: 3.4, min: 0, max: 20, step: 0.01, section_start: Alternative mortgage}
       - {id: new_years, label: New mortgage term, type: number, suffix: years, default: 20, min: 1, max: 50, step: 1}
-      - {id: switching_costs, label: Legal, valuation and other switching costs, type: number, prefix: "€", default: 1500, min: 0, step: 100, advanced: true, section_start: Advanced switching costs}
+      - {id: switching_costs, label: "Legal, valuation and other switching costs", type: number, prefix: "€", default: 1500, min: 0, step: 100, advanced: true, section_start: Advanced switching costs}
       - {id: break_fee, label: Fixed-rate break fee if applicable, type: number, prefix: "€", default: 0, min: 0, step: 100, advanced: true}
       - {id: cashback, label: Cashback / switching incentive, type: number, prefix: "€", default: 0, min: 0, step: 100, advanced: true}
       - {id: comparison_years, label: Comparison horizon, type: number, suffix: years, default: 5, min: 1, max: 30, step: 1, advanced: true, help: "For a fixed-rate comparison, use a horizon no longer than the period for which the entered rates are actually expected to apply."}
@@ -3428,7 +3428,7 @@ tools:
       - {id: food_monthly, label: Groceries / household essentials per month, type: number, prefix: "€", default: 700, min: 0, step: 25, section_start: Recurring household spending}
       - {id: utilities_monthly, label: Utilities / home services per month, type: number, prefix: "€", default: 350, min: 0, step: 25}
       - {id: transport_monthly, label: Transport running cost per month, type: number, prefix: "€", default: 500, min: 0, step: 25}
-      - {id: leisure_monthly, label: Leisure, eating out and subscriptions per month, type: number, prefix: "€", default: 500, min: 0, step: 25}
+      - {id: leisure_monthly, label: "Leisure, eating out and subscriptions per month", type: number, prefix: "€", default: 500, min: 0, step: 25}
       - {id: travel_annual, label: Holidays / travel per year, type: number, prefix: "€", default: 4000, min: 0, step: 100}
       - {id: insurance_health_annual, label: Insurance and health costs per year, type: number, prefix: "€", default: 3500, min: 0, step: 100}
       - {id: childcare_annual, label: Net childcare / child-related recurring cost per year today, type: number, prefix: "€", default: 0, min: 0, step: 100, section_start: Childcare, advanced: true}
@@ -4167,15 +4167,15 @@ tools:
       - {id: fund, label: Pension fund value, type: number, prefix: "€", default: 500000, min: 0, step: 1000, section_start: Retirement lump sum}
       - {id: previous_lump_sums, label: Previous retirement lump sums since 7 December 2005, type: number, prefix: "€", default: 0, min: 0, step: 1000, help: "The €200,000 tax-free limit is a lifetime limit across retirement lump sums, not a fresh allowance for each pension."}
       - {id: custom_lump_sum, label: Override current lump sum, type: number, prefix: "€", default: 0, min: 0, step: 1000, advanced: true, section_start: Advanced scheme estimate, help: "Leave at €0 to use 25% of the fund. Enter your scheme's quoted lump sum here if an occupational-scheme salary/service calculation gives a different amount."}
-      - {id: marginal_rate, label: Assumed PAYE rate on cumulative lump sums above €500,000, type: number, suffix: "%", default: 40, min: 0, max: 60, step: 1, advanced: true, help: "Revenue taxes the portion above the €500,000 cumulative threshold under PAYE at the individual's marginal rate. 40% is a common higher-rate assumption, not a guarantee."}
+      - {id: marginal_rate, label: "Assumed PAYE rate on cumulative lump sums above €500,000", type: number, suffix: "%", default: 40, min: 0, max: 60, step: 1, advanced: true, help: "Revenue taxes the portion above the €500,000 cumulative threshold under PAYE at the individual's marginal rate. 40% is a common higher-rate assumption, not a guarantee."}
     results:
       - {id: gross_lump, label: Estimated current retirement lump sum}
       - {id: remaining_tax_free, label: Tax-free lifetime allowance remaining before this lump sum}
       - {id: tax_free_current, label: Current lump sum estimated tax-free}
       - {id: at_20, label: Current lump sum portion taxed at 20%}
       - {id: tax_20, label: Tax on 20% band}
-      - {id: above_500, label: Current portion above cumulative €500,000 threshold}
-      - {id: marginal_tax, label: Estimated PAYE on amount above €500,000, advanced: true}
+      - {id: above_500, label: "Current portion above cumulative €500,000 threshold"}
+      - {id: marginal_tax, label: "Estimated PAYE on amount above €500,000", advanced: true}
       - {id: total_tax, label: Estimated tax on current lump sum}
       - {id: net_lump, label: Estimated current lump sum after tax}
       - {id: lifetime_after, label: Cumulative retirement lump sums after this payment}

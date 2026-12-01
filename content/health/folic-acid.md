@@ -1,12 +1,11 @@
 ---
-title: Folic acid in Ireland | Folate metabolism, new cells and two distinct uses
+title: "Why am I taking folic acid, and which instructions apply?"
 slug: folic-acid
 pillar: health
 canonical_path: /health/medicines/folic-acid/
 date: '2026-11-19'
-summary: Folate metabolism, new cells and two distinct uses.
-meta_description: Folic acid explained for Irish readers. Folate metabolism, new cells and two distinct uses. See
-  what to ask about safety and where to find the official leaflet.
+summary: "Start with your reason for taking it: pregnancy planning, folate deficiency or a prescription alongside methotrexate."
+meta_description: "Start with your reason for taking it: pregnancy planning, folate deficiency or a prescription alongside methotrexate."
 tags:
 - medicines
 - medicines-a-z
@@ -27,11 +26,23 @@ research_checked: '2026-11-20'
 editorial_review_status: pending
 medicine_index_name: Folic acid
 medicine_search_aliases: []
+medicine_use: "Vitamins, iron and thyroid"
+medicine_conditions: ["vitamin-b12-or-folate-deficiency-anaemia"]
 ---
 
 ## At a glance
 
 Folic acid is a form of vitamin B9 used in settings such as folate deficiency and prevention of neural tube defects around pregnancy. The indication determines the dose and duration. [HSE guide](https://www2.hse.ie/medicines/folic-acid/)
+
+## Ask which use applies
+
+| What to check | Why it matters |
+|---|---|
+| Pregnancy planning | ask when to start and whether your medical history changes the plan |
+| Deficiency | ask how the cause and response will be assessed |
+| Prescribed with methotrexate | ask the pharmacist to check the schedule against both prescriptions |
+
+Condition guides: [Vitamin B12 or folate deficiency anaemia](/health/conditions/vitamin-b12-or-folate-deficiency-anaemia/).
 
 ## The Science Behind the Drug
 
@@ -41,15 +52,7 @@ Cells convert folic acid into folate forms used to transfer one-carbon units. Th
 
 ## What the evidence measures
 
-For deficiency, the clinical story and appropriate blood tests guide follow-up. For pregnancy prevention, timing around conception and individual risk matter. The evidence behind one use does not tell you which supplement regimen is appropriate for the other.
-
-## Ask which use applies
-
-| What to check | Why it matters |
-|---|---|
-| Pregnancy planning | ask when to start and whether your medical history changes the plan |
-| Deficiency | ask how the cause and response will be assessed |
-
+For deficiency, the clinical story and appropriate blood tests guide follow-up. For neural tube defect prevention, timing around conception and individual risk matter. The evidence behind one use does not tell you which supplement regimen is appropriate for the other.
 
 ## Why does timing matter before pregnancy?
 
