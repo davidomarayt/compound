@@ -496,6 +496,7 @@
           "finance",
           "anthropic",
           "company-anthropic",
+          "stock-ant",
           "ipo",
           "nasdaq",
           "investing"
@@ -8280,6 +8281,23 @@
           "company-research",
           "lly",
           "mag8-analysis"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "What does an eight-minute AI support call cost with OpenAI?",
+        "url": "/wealth/openai-voice-standby-cost/",
+        "source": "content/wealth/openai-voice-standby-cost.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "openai-voice-standby-cost",
+        "date": "2026-11-30",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "private-company",
+          "company-openai"
         ],
         "status": "published"
       },
