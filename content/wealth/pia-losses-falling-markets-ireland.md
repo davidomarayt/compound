@@ -42,7 +42,7 @@ Three short rules decide how losses are treated:
 
 1. **Gains are not taxed, except through the account's own charges.** Income, profits or gains from the account are not chargeable to tax, other than through the 1% investment account tax (747Q) or the charge on over-limit contributions (747R). Gains are not chargeable gains for Capital Gains Tax (747P(1)(a) and (2)).
 2. **Losses do not count.** "No loss shall be treated as accruing on the disposal of any eligible investment" held in the account (747P(1)(b)).
-3. **Nothing can be set against the 1% charge.** The charge is worked out without regard to any deductions, and "no credit or set-off of any kind" is allowed against it (747Q(10)(b)). The Bill allows only a refund of tax paid in excess of what was properly due.
+3. **Nothing can be set against the 1% charge.** The charge is worked out without regard to any income tax deductions, and "no credit or set-off of any kind" is allowed against it (747Q(10)(b)). The Bill allows only a refund of tax paid in excess of what was properly due.
 
 The 1% charge itself is 1% of the account's **average daily value above €50,000** for the year (747Q(3) to (7)). It depends on value, not on gains. It does not ask whether you made money.
 
@@ -61,35 +61,35 @@ If her account had stayed flat at €100,000 all year, the charge would have bee
 
 ### Example 2: the same loss outside a PIA
 
-Darragh holds shares directly, outside any PIA. In one tax year he sells some at a **€20,000 loss** and others at an **€8,000 gain**.
+Darragh holds shares directly, outside any PIA. In 2028 he sells some at a **€20,000 loss** and others at an **€8,000 gain**.
 
 Revenue's rules let him deduct an allowable loss from chargeable gains in the same tax year, and carry any unused loss forward to later years.
 
 - Same-year result: €8,000 gain − €8,000 of the loss = **€0** chargeable gain, so **no CGT** that year
 - Loss left to carry forward: €20,000 − €8,000 = **€12,000**
 
-Without the loss, his CGT would have been 31% × (€8,000 − €1,270 exemption) = 31% × €6,730 = **€2,086.30**. The 31% rate is Revenue's standard rate for disposals on or after 7 October 2026.
+Without the loss, his CGT would have been 31% × (€8,000 − €1,270 exemption) = 31% × €6,730 = **€2,086.30**. The 31% rate is Revenue's standard rate for disposals on or after 7 October 2026; the example assumes it is unchanged in 2028.
 
-Had the same shares been inside a PIA, the €8,000 gain would not have been taxed at all and the €20,000 loss would simply vanish. There would be no €12,000 to carry forward. Whether that is better or worse depends on whether Darragh later has taxable gains for that €12,000 to cancel.
+Had the same shares been inside a PIA, the €8,000 gain would not have been taxed as a gain (the account would instead pay the 1% charge if its average value was above €50,000), and the €20,000 loss would simply vanish. There would be no €12,000 to carry forward. Whether that is better or worse depends on whether Darragh later has taxable gains for that €12,000 to cancel.
 
 ### Example 3: a smaller account
 
-Aoife's PIA falls from **€30,000** to **€24,000** in a bad year. The average is below €50,000, so the charge is **€0**. She gets no relief for the €6,000 fall, but if the account later recovers, the recovery is not taxed either. For accounts below €50,000, losing loss relief costs nothing in that year.
+Aoife's PIA falls from **€30,000** to **€24,000** in a bad year. The average is below €50,000, so the charge is **€0**. She gets no relief for the €6,000 fall, but if the account later recovers, the recovery is not taxed either. Below €50,000 there is no 1% charge to pay in a falling year. Whether losing loss relief costs her anything depends on whether she has taxable gains elsewhere that the €6,000 could have cancelled.
 
 ## What follows from this
 
-- **Selling at a loss inside the account does nothing for tax.** Selling one fund and buying another to "lock in" a loss, a common move with shares held outside, has no tax effect inside a PIA.
+- **Selling at a loss inside the account does nothing for tax.** Selling at a loss and buying something similar, a common move with shares held directly, has no tax effect inside a PIA.
 - **A loss outside cannot reduce the 1% charge.** Losses on shares you hold elsewhere still work under the normal CGT rules, but only against other chargeable gains. They cannot be set against the PIA charge (747Q(10)(b)).
-- **Closing the account in a down year does not create a loss either.** The account's investments sit outside the CGT system from start to finish under 747P.
+- **Closing the account in a down year does not create a loss either.** The account's eligible investments sit outside the CGT system from start to finish under 747P.
 - **The real trade-off is symmetrical.** You give up loss relief and, in exchange, gains are not taxed. For a long-term diversified investor, that exchange is usually the point of the account. For someone who expects to realise large taxable gains elsewhere, a loss held outside the PIA may be more useful than one held inside it.
 
 ## One narrow exception: investments that should not be there
 
-If an investment that the account is not allowed to hold ends up in it, section 747N treats it as never having been in the account. The provider must remove it without undue delay and write to you within 30 days. That notice must list any income, gains or losses on it while it was treated as outside the account. The section does not itself spell out how those are then taxed, so ask your provider or a tax adviser if it happens to you.
+If an investment that the account is not allowed to hold ends up in it, section 747N treats it, for the account's tax rules, as not held in the account while it is there. The provider must remove it without undue delay and write to you within 30 days of removing it. That notice must list any income, gains or losses on it while it was treated as outside the account. The section does not itself spell out how those are then taxed, so ask your provider or a tax adviser if it happens to you.
 
 ## What could still change
 
-The Seanad has not yet debated the Bill. Revenue regulations under section 747AA will set how providers value and report accounts. No provider has published its fees or terms. Until the Act is signed and commenced, treat every rule here as proposed.
+The Seanad has not yet debated the Bill. Revenue regulations under section 747AA can set how providers value and report accounts. No provider has published its fees or terms. Until the Act is signed and commenced, treat every rule here as proposed.
 
 To see how the 1% charge above €50,000 and provider fees affect a long-term balance, use the [PIA calculator](/pia-calculator/). For the full rules, read our [complete PIA guide](/wealth/personal-investment-account-ireland/). To compare the tax on ETFs and shares held outside the account, see [PIA vs ordinary investing](/pia/vs-ordinary-investing/) and our [Irish investment tax guide](/wealth/investment-tax-ireland/). Related reading: [how the daily-average valuation works](/pia/daily-valuation/), [what happens if you put more than €12,000 into a PIA](/wealth/pia-over-12000-limit/) and [what happens to a PIA when someone dies](/wealth/pia-death-inheritance-ireland/).
 
