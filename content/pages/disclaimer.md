@@ -1,5 +1,6 @@
 ---
 title: Disclaimer
+meta_description: Understand the limits of Compound’s coverage of money, tax, health and wellbeing, and when to check a source or seek qualified advice.
 ---
 Nothing on Compound is financial, tax, legal or medical advice, and nothing here creates a professional relationship of any kind.
 

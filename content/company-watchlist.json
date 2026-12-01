@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-17",
+  "checked": "2026-11-23",
   "listed": [
     {
       "slug": "spcx",
@@ -11,6 +11,29 @@
       "tv_symbol": "NASDAQ:SPCX",
       "summary": "Space launch, Starlink connectivity and AI infrastructure.",
       "source": "https://ir.spacex.com/updates/releases-details/2026/Space-Exploration-Technologies-Corp--Announces-Closing-of-Initial-Public-Offering-Including-Full-Exercise-of-Underwriters-Option-to-Purchase-Additional-Shares-2026-RgoR-Y1Vwh/"
+    },
+    {
+      "slug": "ant",
+      "name": "Anthropic",
+      "ticker": "ANT",
+      "exchange": "Nasdaq",
+      "sector": "Artificial intelligence",
+      "market": "United States",
+      "tv_symbol": "NASDAQ:ANT",
+      "summary": "Claude AI models and enterprise APIs; Nasdaq-listed as ANT since 19 November 2026. The 20 November IPO close confirmed a $93.5bn gross Class A share sale and separate $26bn Class N strategic placement; sale proceeds are not revenue.",
+      "source": "https://www.nasdaq.com/newsroom/anthropic-marks-ipo-at-nasdaq",
+      "website": "https://www.anthropic.com/",
+      "historical_private_slug": "anthropic",
+      "latest_development": {
+        "date": "2026-11-19",
+        "text": "Nasdaq confirmed on 19 November that Anthropic began public trading under ANT and opened at $111.50 per share. Reuters reported the first session close was $97.17. The $83 issuer offering price on 18 November is a separate allocation price.",
+        "source": "https://www.nasdaq.com/newsroom/anthropic-marks-ipo-at-nasdaq"
+      },
+      "ipo_closing": {
+        "date": "2026-11-20",
+        "text": "Actual 20 November IPO closing: 1,127,000,000 Class A shares at $83, including 1,103,351,354 newly issued shares; approximately $93.5bn public gross including the selling holders' portion. Concurrent separate $26bn Class N placement.",
+        "source": "https://www.anthropic.com/news/ipo-close"
+      }
     },
     {
       "slug": "tsm",
@@ -117,24 +140,12 @@
       "slug": "openai",
       "name": "OpenAI",
       "sector": "Artificial intelligence",
-      "summary": "AI models, enterprise integrations, research and a 16 November partnership with LVMH media combining newsroom tools and attributed ChatGPT journalism discovery.",
+      "summary": "Privately held AI model and enterprise platform provider; on 22 November its chief scientist proposed shared cross-lab pretraining-loss measurements to inform future safety thresholds, without an agreed development cap. Its voice API offers active and standby prices of $0.05 and $0.02 per minute for qualifying WebRTC sessions. It shut Agent Builder, the Evals API and stored prompts on 30 November 2026; new self-serve fine-tuning jobs end on 15 December 2026.",
       "website": "https://openai.com/",
       "latest_development": {
-        "date": "2026-11-16",
-        "text": "OpenAI and LVMH Group's media division announced a partnership covering ChatGPT Enterprise deployment and citation/linking of journalism from the division's 17 brands in ChatGPT. No contract value, referral volumes or licence economics were disclosed.",
-        "source": "https://openai.com/index/lvmh-media-division-partnership/"
-      }
-    },
-    {
-      "slug": "anthropic",
-      "name": "Anthropic",
-      "sector": "Artificial intelligence",
-      "summary": "Claude models and enterprise agents, including a 12 November private beta for self-hosted Managed Agents with customer-operated control plane and session history. Also covers enterprise meetings and safety research.",
-      "website": "https://www.anthropic.com/",
-      "latest_development": {
-        "date": "2026-11-14",
-        "text": "Anthropic's official incident log documents distinct Claude authentication, API and connector disruptions on 13 November, including delayed/skipped scheduled routines, followed by 14 November payment-plan errors that were resolved. The Microsoft connector incident was attributed to its upstream provider; no financial damage or blanket SLA breach is established.",
-        "source": "https://status.claude.com/"
+        "date": "2026-11-22",
+        "text": "OpenAI chief scientist Jakub Pachocki on 22 November proposed common evaluation of held-out pretraining prediction loss (log-perplexity) to inform cross-industry AI safety pacing. The internally reported benchmark is dataset-dependent; the proposal is not a binding pact, law, or company-wide training pause.",
+        "source": "https://openai.com/index/perplexity-and-intelligence/"
       }
     },
     {
@@ -153,11 +164,11 @@
       "slug": "databricks",
       "name": "Databricks",
       "sector": "Data & AI software",
-      "summary": "Enterprise data, analytics and AI platforms; announced an approximately $3 billion three-year EMEA expansion and 16 November beta for governed sharing of agent skills.",
+      "summary": "Private enterprise data and AI platform; Nov 19 cross-regulatory-domain OpenSharing generally available for supported commercial/government cloud pairs, subject to customer governance and phased workspace access. A 50% promotion on Gemini 4 Argon and Carbon model rates on its gateway ended on 30 November 2026; standard rates are twice the promotional ones.",
       "website": "https://www.databricks.com/",
       "latest_development": {
-        "date": "2026-11-16",
-        "text": "Databricks' 16 November product release notes describe beta sharing of Unity Catalog agent skills through OpenSharing and Marketplace. This follows its 11 November planned approximately $3bn EMEA investment and 10 November Netherlands expansion; no new revenue from these developments was reported.",
+        "date": "2026-11-19",
+        "text": "Databricks' November product notes announced generally available cross-regulatory-domain Databricks-to-Databricks Delta Sharing on 19 November 2026 for supported pairs including commercial workspaces and AWS GovCloud, AWS GovCloud DoD and Azure China. Some combinations remain unsupported. Technical access does not confer legal permission or disclose revenue attributable to this feature.",
         "source": "https://docs.databricks.com/aws/en/release-notes/product/2026/november"
       }
     },
@@ -168,55 +179,70 @@
       "summary": "Payments infrastructure, bank-embedded merchant acceptance, financial services and software tooling.",
       "website": "https://stripe.com/",
       "latest_development": {
-        "date": "2026-11-10",
-        "text": "Stripe announced that eligible HSBC UK small-business customers can activate smartphone Tap to Pay in the HSBC Business Banking app. The partnership offers contactless acceptance without an extra card reader but discloses no merchant adoption, contract economics or separate revenue figures.",
-        "source": "https://stripe.com/newsroom/news/stripehsbc-power-tap-to-pay-for-uk-small-businesses"
+        "date": "2026-11-24",
+        "text": "Stripe said on 24 November that Stripe Issuing powers Deel's new stablecoin-funded prepaid Visa card for contractors in 26 markets across Latin America, the Caribbean and Africa, with Bridge issuing the DLUSD stablecoin and Privy powering the wallet. No partnership revenue, fee split, card adoption or Irish availability was disclosed.",
+        "source": "https://stripe.com/newsroom/news/stripe-powers-new-deel-card-that-lets-contractors-spend-their-earnings-in-stablecoins-globally"
       }
     },
     {
       "slug": "revolut",
       "name": "Revolut",
       "sector": "Financial technology",
-      "summary": "Consumer and business financial services.",
+      "summary": "Private financial technology company offering consumer and business banking and payments; Italian branch subject to a preventive court-supervised AML remediation order reported 16 November. In Lithuania, a rate offer for eligible new card agreements runs from 30 November to 31 December 2026, with the reduction lasting for the agreement.",
       "website": "https://www.revolut.com/",
       "latest_development": {
-        "date": "2026-11-11",
-        "text": "Revolut announced an expanded Uber and Uber Eats payment partnership for the UK and Europe, with conditional promotional RevPoints rewards; individual market eligibility must be checked.",
-        "source": "https://www.revolut.com/sv-SE/news/uber_and_revolut_pay_partnership_expansion_delivers_rewarding_payments/"
+        "date": "2026-11-16",
+        "text": "Reuters, citing a 39-page Milan court ruling, reported that Revolut Bank UAB's Italian operation was put under one-year judicial administration concerning AML controls. Reuters said Revolut itself was not under criminal investigation, services were uninterrupted and oversight applied only in Italy.",
+        "source": "https://www.reuters.com/business/finance/italian-court-places-revolut-unit-under-supervision-over-money-laundering-2026-11-16/"
       }
     },
     {
       "slug": "blue-origin",
       "name": "Blue Origin",
       "sector": "Space technology",
-      "summary": "Launch vehicles, engines and space infrastructure.",
+      "summary": "Privately held launch, engine and space-infrastructure firm; New Glenn selected under Google's 19 November Project Suncatcher launch agreement targeting a first dedicated mission in Q1 2029.",
       "website": "https://www.blueorigin.com/",
       "latest_development": {
-        "date": "2026-11-10",
-        "text": "Blue Origin reported that its modified BE-4 main oxygen valve passed qualification tests following the May hotfire anomaly; fleet retrofit is underway and investigation closure was anticipated later in November. No new flight date was confirmed.",
-        "source": "https://www.blueorigin.com/news/gs1-3-hotfire-updates"
+        "date": "2026-11-19",
+        "text": "Blue Origin said Google selected New Glenn for the first dedicated heavy-lift launch of Project Suncatcher's planned solar-powered TPU computing satellites, targeted for Q1 2029. Price, launch cadence, margins and satellite compute economics were not disclosed; the mission has not flown.",
+        "source": "https://www.blueorigin.com/news/google-selects-new-glenn-for-project-suncatcher"
       }
     },
     {
       "slug": "anduril",
       "name": "Anduril Industries",
       "sector": "Defence technology",
-      "summary": "Autonomous systems, sensing and defence software.",
-      "website": "https://www.anduril.com/"
+      "summary": "Privately held defence technology developer of Lattice autonomy, maritime and airborne systems; ASV Alpha prototype launched with HD Hyundai at Ulsan in November 2026.",
+      "website": "https://www.anduril.com/",
+      "latest_development": {
+        "date": "2026-11-15",
+        "text": "HD Hyundai announced on 15 November that it and Anduril had launched the roughly 600-tonne ASV Alpha at Ulsan on 12 November, using VAone for shipboard autonomy and Anduril Lattice for missions. Sea trials were planned in Korea and US testing in early 2027. No funded US Navy production order or unit price was disclosed.",
+        "source": "https://www.navalnews.com/naval-news/2026/11/hd-hhi-anduril-launch-600-ton-asv-alpha/"
+      }
     },
     {
       "slug": "neuralink",
       "name": "Neuralink",
       "sector": "Neurotechnology",
-      "summary": "Brain-computer interface research and devices.",
-      "website": "https://neuralink.com/"
+      "summary": "Privately held brain-computer interface developer; on 25 November 2026 it said the FDA approved its LINK pivotal study of the N1 implant in people with severe paralysis due to ALS.",
+      "website": "https://neuralink.com/",
+      "latest_development": {
+        "date": "2026-11-25",
+        "text": "Neuralink said the FDA approved the launch of its LINK Pivotal Study, which it calls the first US pivotal trial for an implantable brain-computer interface, evaluating safety and effectiveness in people with severe paralysis due to ALS. Enrolment is open. This is approval to run a trial, not marketing authorisation.",
+        "source": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/"
+      }
     },
     {
       "slug": "epic-games",
       "name": "Epic Games",
       "sector": "Gaming software",
-      "summary": "Fortnite, Unreal Engine and gaming distribution.",
-      "website": "https://www.epicgames.com/"
+      "summary": "Privately held maker of Fortnite and Unreal Engine; in November 2026 it said Unreal Engine 6 will ship without Blueprints or the Actor Gameplay Framework, relying on AI to convert UE5 projects to Verse.",
+      "website": "https://www.epicgames.com/",
+      "latest_development": {
+        "date": "2026-11-23",
+        "source": "https://www.unrealengine.com/news/an-update-on-blueprints-and-the-path-to-ue6",
+        "text": "Epic said UE6, including Early Access, will not include Blueprints or the Actor Gameplay Framework; gameplay moves to Verse and Scene Graph. It expects AI to make converting UE5 projects largely automatic and cites a Fortnite prototype of about 3 million lines of Verse ported from more than 20,000 Blueprints. No UE6 release date or UE5 support window was given."
+      }
     },
     {
       "slug": "valve",
@@ -229,15 +255,25 @@
       "slug": "canva",
       "name": "Canva",
       "sector": "Design software",
-      "summary": "Visual design, collaboration and publishing software.",
-      "website": "https://www.canva.com/"
+      "summary": "Privately held visual-design and collaboration company. Its 19 November AI Controls add individual generation opt-outs and reduced AI-generated library discovery for Free and Pro users.",
+      "website": "https://www.canva.com/",
+      "latest_development": {
+        "date": "2026-11-19",
+        "text": "Canva introduced two AI Controls on 19 November 2026: a generative-AI feature switch and a separate option to reduce AI-generated content in discovery, without extra charges on Free and Pro. Assistive editing remains accessible and no customer-revenue impact was disclosed.",
+        "source": "https://www.canva.com/newsroom/news/ai-controls-canva/"
+      }
     },
     {
       "slug": "lego",
       "name": "LEGO Group",
       "sector": "Consumer products",
-      "summary": "LEGO toys, entertainment and branded experiences.",
-      "website": "https://www.lego.com/en-us/aboutus"
+      "summary": "Family-owned Danish toy maker. LEGO plans a fourth European factory in Estarreja, Portugal, with production expected in 2030.",
+      "website": "https://www.lego.com/en-us/aboutus",
+      "latest_development": {
+        "date": "2026-11-23",
+        "text": "LEGO announced a planned €1 billion manufacturing investment in Portugal. Construction is expected in the first half of 2027 and production in 2030.",
+        "source": "https://www.lego.com/en-us/aboutus/news/2026/november/the-lego-group-to-build-new-factory-in-estarreja-portugal"
+      }
     }
   ],
   "notes": "Editorial watchlist only. Listed securities and private businesses are distinct. No valuation or quoted price is inferred. Company status must be rechecked before a new report."

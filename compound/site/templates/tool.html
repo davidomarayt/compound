@@ -1,17 +1,27 @@
 {% extends "base.html" %}
+{% set has_claim_guide = tool.slug in ["home-care-cost-calculator", "childcare-cost-calculator", "rent-tax-credit-calculator"] %}
 {% block head_title %}{{ tool.seo_title or tool.title }} | Compound{% endblock %}
 {% block meta %}<meta name="description" content="{{ tool.meta_description }}">{% endblock %}
 {% block head %}
 <link rel="canonical" href="{{ site_url }}{{ tool.url }}">
-<meta property="og:type" content="website"><meta property="og:title" content="{{ tool.seo_title or tool.title }}"><meta property="og:description" content="{{ tool.meta_description }}"><meta property="og:url" content="{{ site_url }}{{ tool.url }}"><meta name="twitter:card" content="summary">
-{% if tool.slug == "salary-hourly-rate-calculator" %}<link rel="stylesheet" href="/static/tools.css?v=20261117-salary-upgrade">{% else %}<link rel="stylesheet" href="/static/tools.css?v=20261117-gsc-quick-answer">{% endif %}
-{% if tool.slug == "mortgage-calculator" %}<script defer src="/static/mortgage-calculator.js?v=20260927-performance1"></script>{% elif tool.slug == "salary-hourly-rate-calculator" %}<script defer src="/static/tools.js?v=20261117-salary-upgrade"></script>{% else %}<script defer src="/static/tools.js?v=20261113-pia-events"></script>{% endif %}
+<meta property="og:type" content="website"><meta property="og:title" content="{{ tool.seo_title or tool.title }}"><meta property="og:description" content="{{ tool.meta_description }}"><meta property="og:url" content="{{ site_url }}{{ tool.url }}"><meta name="twitter:card" content="{{ 'summary_large_image' if tool.hero_image_url else 'summary' }}">
+{% if tool.slug == "salary-hourly-rate-calculator" %}<link rel="stylesheet" href="/static/tools.css?v=20261117-salary-upgrade">{% else %}<link rel="stylesheet" href="/static/tools.css?v=20261119-nursing-home-cost">{% endif %}
+{% if tool.slug == "mortgage-calculator" %}<script defer src="/static/mortgage-calculator.js?v=20260927-performance1"></script>{% elif tool.slug == "salary-hourly-rate-calculator" %}<script defer src="/static/tools.js?v=20261117-salary-upgrade"></script>{% elif tool.slug == "pia-calculator" %}<script defer src="/static/tools.js?v=20261113-pia-events-20261119-home-care-college"></script>{% else %}<script defer src="/static/tools.js?v=20261119-home-care-college"></script>{% endif %}
+{% if has_claim_guide %}<script defer src="/static/claims-directory.js?v=2"></script>{% endif %}
+{% if tool.hero_image_url %}
+{% set social_image = tool.hero_image_url if tool.hero_image_url.startswith("https://") else site_url ~ tool.hero_image_url %}
+<meta property="og:image" content="{{ social_image }}">
+<meta property="og:image:alt" content="{{ tool.hero_image_alt }}">
+<meta name="twitter:image" content="{{ social_image }}">
+<meta name="twitter:image:alt" content="{{ tool.hero_image_alt }}">
+{% endif %}
 <script type="application/ld+json">{{ tool_jsonld|safe }}</script>
 {% endblock %}
 {% block content %}
 <article class="tool-page" data-calculator="{{ tool.formula }}" data-tool-name="{{ tool.slug }}">
   <div id="tool-interaction-zone" class="tool-interaction-zone">
-  <header class="tool-page-header">
+  <header class="tool-page-header{% if tool.hero_image_url %} tool-page-header-with-photo{% endif %}">
+    {% if tool.hero_image_url %}<div>{% endif %}
     <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/tools/">Tools</a></nav>
     <p class="eyebrow">{{ tool.category|upper }}</p><h1>{{ tool.title }}</h1><p class="tool-standfirst">{{ tool.summary }}</p>
     {% if tool.quick_answer %}
@@ -26,6 +36,13 @@
       <span>{{ tool.sources|length }} source{% if tool.sources|length != 1 %}s{% endif %}</span>
       <span>Reviewed {{ tool.updated|long_date }}</span>
     </div>
+    {% if tool.hero_image_url %}
+    </div>
+    <figure class="tool-header-photo">
+      <img src="{{ tool.hero_image_url }}" alt="{{ tool.hero_image_alt }}" width="1200" height="630">
+      <figcaption>Photo by <a href="{{ tool.hero_image_source }}">{{ tool.hero_image_credit }}</a> · {{ tool.hero_image_provider or "Unsplash" }}</figcaption>
+    </figure>
+    {% endif %}
   </header>
   <noscript><div class="tool-noscript">This calculator needs JavaScript to run. The educational guide and sources below remain available without it.</div></noscript>
   <section class="tool-workspace">
@@ -51,6 +68,9 @@
         <p class="pia-quickstarts-status" data-pia-preset-status role="status" aria-live="polite"></p>
       </div>
       {% endif %}
+      {% if tool.slug == "nursing-home-cost-calculator" %}
+      <p class="tool-field-help">Still waiting for your assessment? <a href="https://fairpath.ie/fair-deal-calculator">Estimate your weekly Fair Deal contribution on FairPath</a>.</p>
+      {% endif %}
       <div class="tool-fields">
       {% for field in tool.fields %}
         {% if field.section_start %}<div class="tool-field-section" data-section-for="{{ field.id }}"{% if field.show_if or field.advanced %} hidden{% endif %}><span>{{ field.section_start }}</span></div>{% endif %}
@@ -70,6 +90,11 @@
           {% endif %}
           {% endif %}
           {% if field.help %}<small class="tool-field-help" id="tool-help-{{ field.id }}">{{ field.help }}</small>{% endif %}
+          {% if tool.slug == "home-care-cost-calculator" and field.id == "day_hse" %}
+          <small class="tool-field-help"><a href="/wheres-my-money/what-can-i-claim/caring-for-a-parent/#home-support" data-claim-guide="caring-for-a-parent" data-claim-source="{{ tool.slug }}">How to apply for HSE Home Support</a></small>
+          {% elif tool.slug == "childcare-cost-calculator" and field.id == "rate_1" %}
+          <small class="tool-field-help"><a href="/wheres-my-money/what-can-i-claim/having-a-baby/#childcare" data-claim-guide="having-a-baby" data-claim-source="{{ tool.slug }}">Check childcare subsidies and what you can claim during leave</a></small>
+          {% endif %}
         </div>
       {% endfor %}
       </div>
@@ -87,6 +112,9 @@
         <ul data-tool-insight-list></ul>
       </div>
       <p class="tool-result-note">{{ tool.result_note or 'Planning estimate only. Read the notes below before relying on the result.' }}</p>
+      {% if tool.slug == "rent-tax-credit-calculator" %}
+      <p class="tool-result-note"><a href="/wheres-my-money/what-can-i-claim/paye-refund-checklist/#file-with-revenue" data-claim-guide="paye-refund-checklist" data-claim-source="{{ tool.slug }}">How to claim through Revenue</a></p>
+      {% endif %}
       <a class="tool-method-link" href="#method-and-limitations">See calculation method & assumptions ↓</a>
       <div class="tool-scenario-summary" data-tool-scenario-summary hidden>
         <span>Scenario</span><div data-tool-scenario-chips></div>
@@ -120,11 +148,18 @@
     <div class="tool-chart-scroll"><div class="tool-chart-canvas" data-chart-canvas></div></div>
     <div class="tool-chart-legend" data-chart-legend></div>
   </section>
+  {% if tool.next_step %}
+  <aside class="tool-more tool-next" aria-labelledby="tool-next-title">
+    <div><h2 id="tool-next-title">{{ tool.next_step.title }}</h2><p>{{ tool.next_step.description }}</p></div>
+    <div class="tool-more-links">{% for link in tool.next_step.links %}<a href="{{ link.url }}">{{ link.label }}</a>{% endfor %}</div>
+  </aside>
+  {% else %}
   <section class="tool-use-strip" aria-label="How to use this calculator">
     <article><span>01</span><h3>Enter your situation</h3><p>Use figures that match your real quote, payslip, bill or plan where possible.</p></article>
     <article><span>02</span><h3>Stress-test it</h3><p>Change the assumptions that matter most instead of relying on one perfect-looking result.</p></article>
     <article><span>03</span><h3>Read the context</h3><p>Use the methodology, Irish rules and limitations below before acting on the estimate.</p></article>
   </section>
+  {% endif %}
   </div>
   <section class="tool-explainer">
     <div class="tool-explainer-main">

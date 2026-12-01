@@ -1,0 +1,5 @@
+# Discovery · 29 November 2026
+
+Technical SEO — change staged in [#333](https://github.com/davidomarayt/compound/pull/333). Six service pages repeat the home description. Checked /about/, /editorial-policy/, /privacy/, /contact/, /disclaimer/, /cookies/; all 200, one H1 and self-canonical. The 1,705-entry sitemap includes all 13 sampled canonicals. Robots and parsed structured data checked. Targeted tests: five pass, regression fails on base. QA owns release.
+
+Content Gap — review-only. Compared 15–28 November records and current inventory (475 articles/guides, 69 tools, 512 listed and 12 private profiles). PIA residence and household wealth questions covered on 28 November. Priorities: #333 staged; existing #270 PIA allowance and #168 rent-credit review remain with original owners. No duplicate proposal.

@@ -26,7 +26,7 @@ def test_tool_formulas_are_supported():
         "contractor_vs_salary", "investment_fees", "fire_number", "retirement_income",
         "pension_projection", "pia", "rent_vs_buy", "mortgage_affordability",
         "house_buying_costs", "solar_payback", "ber_energy",
-        "solar_optimizer", "retrofit_planner", "myfuturefund", "childcare_return",
+        "solar_optimizer", "retrofit_planner", "myfuturefund", "childcare_return", "childcare_cost", "nursing_home_cost", "funeral_cost", "home_care_cost", "college_cost",
         "mortgage_switch", "lifetime_cost", "car_finance",
         "nutrition_needs", "weight_loss", "glp1_cost", "pregnancy_timeline", "alcohol_ireland", "net_worth", "debt_repayment",
         "redundancy_ireland", "self_employed_tax_ireland", "pension_lump_sum_ireland",
@@ -45,7 +45,7 @@ def test_high_intent_tool_routes_present():
         "pension-projection-calculator", "rent-vs-buy-calculator", "mortgage-affordability-calculator",
         "house-buying-costs-calculator", "solar-payback-calculator", "ber-energy-cost-calculator",
         "solar-ev-battery-optimiser", "whole-house-retrofit-planner", "myfuturefund-calculator",
-        "childcare-return-to-work-calculator", "mortgage-switch-calculator", "lifetime-cost-calculator",
+        "childcare-return-to-work-calculator", "childcare-cost-calculator", "nursing-home-cost-calculator", "funeral-cost-calculator", "home-care-cost-calculator", "college-cost-calculator", "mortgage-switch-calculator", "lifetime-cost-calculator",
         "car-finance-calculator",
         "nutrition-needs-calculator", "pregnancy-due-date-calculator",
         "alcohol-units-calories-cost-calculator", "net-worth-calculator", "debt-repayment-calculator",
@@ -668,7 +668,8 @@ def test_bespoke_flagships_match_quality_system():
     assert "dateModified" in compound_template
     assert "cc-trust" in compound_partial
     assert "cc-share" in compound_partial and "cc-export" in compound_partial and "cc-report" in compound_partial
-    assert "Rules checked 22 September 2026" in compound_partial
+    assert "CGT rate checked 22 November 2026" in compound_partial
+    assert "other tax assumptions last checked 22 September 2026" in compound_partial
 
     assert "dateModified" in bmi_template
     assert "bmi-trust" in bmi_template
