@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Europe/Dublin",
+  "company": "Chagee Holdings Limited",
+  "ticker": "CHA",
+  "story_fingerprint": "CHA-2026Q3-owned-shop-incremental-revenue-capital-allocation",
+  "article_path": "content/wealth/chagee-company-owned-store-growth.md",
+  "canonical_url": "https://compound.ie/wealth/chagee-company-owned-store-growth/",
+  "status": "drafted",
+  "publication_state": "awaiting_release_gates",
+  "new_articles_published": 0,
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/2013649/000110465926132563/tm2630722d1_ex99-1.htm",
+    "https://investor.chagee.com/node/7526/html"
+  ],
+  "claim_checks": [
+    "Q3 2026 unaudited SEC exhibit: RMB millions; total revenue 4013.0 versus 3208.3; owned-shop revenue 1105.0 versus 396.7; franchise revenue 2908.0 versus 2811.6.",
+    "708.3 / 804.7 = 88.02%; 396.7 / 3208.3 = 12.36%; 1105 / 4013 = 27.53%.",
+    "Owned locations 915 versus 367; franchise 6787 versus 6971; total 7702 versus 7338. No assumption regarding conversion of individual shops.",
+    "605.7/4013=15.09%; 454.4/3208.3=14.16%; group operating margin is not store-level ROIC.",
+    "12 November 6-K: $1.95 special dividend, record 23 November, expected payment about 4 December; annual policy starting FY2027, at least 50% preceding year net income, board discretion."
+  ],
+  "duplicate_checks": [
+    "12-01 editorial topic index and machine-readable inventory checked: no existing Chagee coverage or stock profile found, so no profile link invented.",
+    "Current-date PRs 369–373 checked; no Chagee assignment. Prior day's company topics Agilent, Abercrombie and Dick's."
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Chagee_store_in_Changsha_20250414N.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Chagee_store_in_Changsha_20250414N.jpg",
+    "author": "Huangdan2060",
+    "license": "CC BY 4.0",
+    "capture_date": "2025-04-14",
+    "notes": "Original photograph visually inspected via web reader; current version has privacy edit. Pin metadata; actual build asset and social crop not yet verified."
+  },
+  "quality": {
+    "source_arithmetic_pass": "First and separate claim-check pass performed against SEC exhibit and issuer 6-K; human review not performed.",
+    "local": "Git checkout failed: Could not resolve host github.com; local pytest and static build not executed.",
+    "pending": [
+      "Exact-head CI test and performance",
+      "Rendered image and social crop, metadata and ad checks",
+      "Independent production URL verification"
+    ]
+  }
+}
