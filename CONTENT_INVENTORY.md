@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 501
+- Published editorial articles and guides: 502
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -116,7 +116,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 380
+## Wealth articles and guides — 381
 
 - [A 2-Point Rate Shock Could Add Over €200 for One in Five Exposed Mortgage Borrowers](https://compound.ie/news/irish-mortgage-rate-stress-central-bank-2026/)
 - [AIB Cuts Four-Year Fixed Mortgage Rates by Up to 0.35%: What You Could Save](https://compound.ie/news/aib-mortgage-rate-cut-october-2026/)
@@ -470,6 +470,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [What Happens If You Die Without a Will in Ireland?](https://compound.ie/wealth/what-happens-if-you-die-without-a-will-ireland/)
 - [What Happens If You Put More Than €12,000 Into a PIA?](https://compound.ie/wealth/pia-over-12000-limit/)
 - [What Happens to a PIA When Someone Dies?](https://compound.ie/wealth/pia-death-inheritance-ireland/)
+- [What Happens to Tax When Your PIA Loses Money?](https://compound.ie/wealth/pia-losses-falling-markets-ireland/)
 - [What Happens to Your PIA If You Move Abroad?](https://compound.ie/wealth/pia-moving-abroad-ireland/)
 - [What if GTA 6 sells 100 million copies? A Take-Two stock valuation](https://compound.ie/wealth/gta-6-100-million-ttwo-valuation/)
 - [What Is a REIT? How Property Investing Can Generate Income and Growth](https://compound.ie/wealth/what-is-a-reit/)
