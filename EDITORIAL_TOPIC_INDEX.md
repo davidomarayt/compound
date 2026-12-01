@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 508 published articles and guides, 69 tools,
+**Included:** 509 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -213,6 +213,7 @@ For the complete register (including 510+ company profiles), open
 - [How to Start Investing in Ireland: A Beginner’s Guide](https://compound.ie/wealth/how-to-start-investing-in-ireland/) — **Wealth**
 - [How to stop worrying and overthinking: what the trials actually show](https://compound.ie/life/how-to-stop-worrying-and-overthinking/) — **Life**
 - [IBM Earnings: Stronger Cash Flow, but the Recovery Is Uneven](https://compound.ie/wealth/ibm-earnings-software-growth-cash-flow/) — **Wealth**
+- [Ibuprofen vs paracetamol: what is the difference?](https://compound.ie/health/medicines/ibuprofen-vs-paracetamol/) — **Health**
 - [IDEXX's Recurring Diagnostics Engine Is Expanding. How Durable Is It?](https://compound.ie/wealth/idexx-recurring-diagnostics-growth-margin/) — **Wealth**
 - [IES’ Data-Centre Backlog Doubled. Can It Fund a $691 Million Acquisition and Bigger Buyback?](https://compound.ie/wealth/ies-data-center-growth-acquisition-cash/) — **Wealth**
 - [Income Protection Insurance in Ireland: The Complete 2026 Guide](https://compound.ie/wealth/income-protection-insurance-ireland/) — **Wealth**

@@ -3797,6 +3797,24 @@
         "status": "published"
       },
       {
+        "title": "Ibuprofen vs paracetamol: what is the difference?",
+        "url": "/health/medicines/ibuprofen-vs-paracetamol/",
+        "source": "content/health/ibuprofen-vs-paracetamol.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "ibuprofen-vs-paracetamol",
+        "date": "2026-12-01",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "pain-relief",
+          "ibuprofen",
+          "paracetamol",
+          "medicine-comparison"
+        ],
+        "status": "published"
+      },
+      {
         "title": "IDEXX's Recurring Diagnostics Engine Is Expanding. How Durable Is It?",
         "url": "/wealth/idexx-recurring-diagnostics-growth-margin/",
         "source": "content/wealth/idexx-recurring-diagnostics-growth-margin.md",
@@ -15284,26 +15302,7 @@
         "kind": "Private-company profile"
       }
     ],
-    "drafts": [
-      {
-        "title": "Ibuprofen vs paracetamol: what is the difference?",
-        "url": "/health/medicines/ibuprofen-vs-paracetamol/",
-        "source": "content/health/ibuprofen-vs-paracetamol.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "ibuprofen-vs-paracetamol",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "pain-relief",
-          "ibuprofen",
-          "paracetamol",
-          "medicine-comparison"
-        ],
-        "status": "draft"
-      }
-    ]
+    "drafts": []
   },
   "warnings": [],
   "caveat": "Source inventory, not proof of live HTTP 200 or Google indexation. Legacy earnings URLs may redirect."
