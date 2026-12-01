@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 507 published articles and guides, 69 tools,
+**Included:** 508 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -220,6 +220,7 @@ For the complete register (including 510+ company profiles), open
 - [Insulation Grants in Ireland: Costs, Grants & What to Upgrade First](https://compound.ie/wealth/insulation-grants-ireland/) — **Wealth**
 - [Intel Earnings: Data-Centre Growth Meets a Weaker Outlook](https://compound.ie/wealth/intel-earnings-data-centre-growth-guidance/) — **Wealth**
 - [Intuitive Surgical Earnings: Robot Growth Meets a $450m Legal Charge](https://compound.ie/wealth/intuitive-surgical-earnings-growth-legal-charge/) — **Wealth**
+- [Intuit’s Mailchimp Sale: Why a 65% Segment Margin Does Not Settle the Valuation](https://compound.ie/wealth/intuit-mailchimp-sale-segment-profit/) — **Wealth**
 - [Investment Fees in Ireland: The Cost That Compounds Against You](https://compound.ie/wealth/investment-fees-ireland/) — **Wealth**
 - [Investment Tax in Ireland: CGT, ETFs, Dividends and Deemed Disposal](https://compound.ie/wealth/investment-tax-ireland/) — **Wealth**
 - [Ireland Collected €137bn in Tax in 2025, and USC Was the Big Tax That Fell](https://compound.ie/news/ireland-tax-statistics-2025-usc-fell/) — **Wealth**
