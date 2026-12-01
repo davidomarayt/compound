@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-29",
+  "timezone": "Europe/Dublin",
+  "run_type": "pia_content_growth",
+  "topic_fingerprint": "pia-gross-contribution-rule-747L2c-Dail-passed-print-plus-AIB-stated-launch-target",
+  "action": "update_existing",
+  "new_articles": 0,
+  "status": "verified_live",
+  "pr": "https://github.com/davidomarayt/compound/pull/270",
+  "canonical_urls": [
+    "https://compound.ie/pia-calculator/",
+    "https://compound.ie/wealth/personal-investment-account-ireland/",
+    "https://compound.ie/pia/providers/",
+    "https://compound.ie/pia/"
+  ],
+  "source_urls": [
+    "https://api.oireachtas.ie/v1/legislation?bill_year=2026&bill_no=98",
+    "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf",
+    "https://www.revenue.ie/en/corporate/press-office/press-releases/index.aspx",
+    "https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx",
+    "https://www.newireland.ie/investments/individual-investment-account-faqs/",
+    "https://www.aib.ie/make-a-plan/investments/personal-investment-account",
+    "https://personalbanking.bankofireland.com/save-and-invest/investments/personal-investment-account/",
+    "https://www.irishlife.ie/investments/pia/",
+    "https://www.ptsb.ie/saving-and-investing/investments/state-investment-account/",
+    "https://www.zurich.ie/blog/a-guide-to-irelands-new-investment-account/"
+  ],
+  "source_checks": [
+    "Official bill API returned Dáil Fifth Stage completed 25 November; last update 26 November 15:08 UTC. Section 31 in the as-passed PDF proposes Part 27A. Section 747H defines the annual €12,000 limit. Gross contribution wording is now 747L(2)(c), not (d). 747R(3)-(6) applies 1% of excess at month end. €12,000 - €8,000 = €4,000 even after €3,000 withdrawn. €1,000 x 1% x 3 = €30. Terms remain proposed.",
+    "Direct 200 on all six named provider sources. AIB explicitly names 1 July 2027 as its planned customer date; the same FAQ says final scheme details have not been confirmed. This is an attributed plan, not account availability. The other five give no verified final fee schedule or open applications. Irish Life and Zurich accept registrations of interest. Revenue press index lists 7 October technical notice; no later account notice identified."
+  ],
+  "recovery": "PR 329, yesterday’s moving-abroad article, confirmed self-canonical HTTP 200 with its January departure rule, departure-gates photo metadata and matching OG/Twitter routes. Reconciled outstanding PR 270 with current publishing files instead of adding a second article or overlapping PR. 27 November article already explains excess contribution charges.",
+  "tracker": "No change to legislative stage or July target; global checked date untouched. AIB source record and corresponding source-only export updated.",
+  "publication": "Two existing editorial canonicals corrected; provider comparison and existing source export updated. No new article.",
+  "exact_head": "256063327f1c1b9994675560a9690fdf78d29736",
+  "merge_sha": "8a1d2947a84ef4ce8a2f0cc3f2a7ae7e09c0d12c",
+  "verified_live_at": "2026-11-29T07:36:00Z",
+  "quality": {
+    "local": "443 passed and 2 subtests passed on exact head",
+    "ci": "https://github.com/davidomarayt/compound/actions/runs/46237747651",
+    "jobs": [
+      "test: success",
+      "performance: success, including static build"
+    ],
+    "independent_check": "Separate automated editorial check confirmed official Dáil bill section and clause, worked examples, and conditional AIB wording. Human review date preserved."
+  },
+  "deployment": {
+    "run": "https://github.com/davidomarayt/compound/actions/runs/46238404654",
+    "commit": "6cd1e1d6cf915de9ccb5868c77c229f14d258e81",
+    "ancestor_verified": true,
+    "build": "success",
+    "deploy": "success",
+    "finance_discovery": "success",
+    "verify_live_job": "cancelled after deployment",
+    "mobile_audit_job": "cancelled after deployment",
+    "verification": "Direct production GETs independently confirmed the new passages on both guides and AIB provider record, four self-canonical indexable pages, standard ad loader and consent. Fixed article ad slot IDs are empty by site configuration. Original guide hero JPEG and matching OG/Twitter WebP decoded successfully. Source-only export returned AIB launch-planned, checked 2026-11-29; no account-opening or final-fee claim."
+  }
+}

@@ -631,6 +631,34 @@
         items.push('The statutory employee contribution rate starts lower and phases upward over time, so future take-home impact will not stay at the 2026 level.');
         items.push('Employer and State contributions are part of the retirement value even though they are not employee take-home deductions.');
         break;
+      case 'home_care_cost':
+        items.push('Count HSE hours only against the visits they replace. If support has not been confirmed for your schedule, use zero hours for your immediate budget.');
+        items.push('Ask the provider about minimum visit charges and backup cover before using the hourly quote.');
+        break;
+      case 'college_cost':
+        items.push('Use the dates on the fee statement and accommodation agreement for your upfront budget. Maintenance payments can arrive later in the year.');
+        if (v.__advanced) items.push('A refundable deposit is cash needed before moving in. It sits outside the academic-year spending total.');
+        break;
+      case 'funeral_cost': {
+        const total = v.director + v.cemetery + v.ceremony + (v.__advanced ? v.reception + v.memorial : 0);
+        items.push('Use each charge once. A deposit credited against the quoted price is part of the total.');
+        if (Math.round(v.upfront_due * 100) > Math.round(total * 100)) {
+          items.push('The upfront payment entered is higher than the total. The estimate caps it at the total. Check for missing costs or confirm the payment amount.');
+        } else {
+          items.push('Ask for the exact due dates. A payment confirmed for later will not reduce what you need before the funeral.');
+        }
+        break;
+      }
+      case 'nursing_home_cost':
+        items.push('The first-year budget uses 52 weeks. The monthly estimate averages that cash cost over 12 months.');
+        items.push(v.use_fair_deal
+          ? 'Check the approved start date and enter any private-pay weeks in Advanced. The estimated HSE payment applies to eligible care only.'
+          : 'This budget assumes private payment for all 52 weeks. Turn on a Fair Deal scenario to compare what changes after approval.');
+        break;
+      case 'childcare_cost':
+        items.push('The monthly number is your annual cost spread across 12 months. A provider that bills every four weeks issues 13 bills over a full 52-week year.');
+        items.push('Use the booked fee for the exact days and the NCS hours agreed with your provider. Change both when comparing schedules.');
+        break;
       case 'childcare_return':
         items.push('This is an immediate cash-flow comparison; employer pension value and future career earnings are not included in the headline household gain.');
         items.push('Using your actual NCS award and provider fee matters more than relying on national averages.');
@@ -705,6 +733,9 @@
   };
 
   const validateRelationships = (name,v) => {
+    if (name === 'home_care_cost' && v.__advanced && v.day_hours + v.weekend_hours + v.night_hours > 168) {
+      return 'The care schedule cannot exceed 168 hours in a week. For concurrent carers, enter the combined rate for those hours.';
+    }
     if(name==='weight_loss'){
       const h=Math.max(0,v.height||0)/100, current=Math.max(0,v.current_weight||0), target=Math.max(0,v.target_weight||0);
       const currentBmi=h>0?current/(h*h):0, targetBmi=h>0?target/(h*h):0;
@@ -1851,6 +1882,158 @@
         __chart:{type:'line',title:'Projected MyFutureFund balance',caption:'The projection applies the statutory calendar-year contribution phases to the annual pay assumption, subject to the €80,000 annual modelling cap. Actual eligibility and payroll collection use NAERSA rules including pay-period assessment.',labels,series:[{label:'Projected fund',values:funds},{label:'Starting fund + all contributions',values:contributionCum}]}
       };
     },
+    home_care_cost(v){
+      const schedules = [[v.day_hours, v.day_rate, v.day_hse]];
+      if (v.__advanced) schedules.push(
+        [v.weekend_hours, v.weekend_rate, v.weekend_hse],
+        [v.night_hours, v.night_rate, v.night_hse]
+      );
+
+      const extras = v.__advanced ? Math.round(v.care_extras * 100) : 0;
+      let fullWeekly = extras;
+      let afterWeekly = extras;
+      let privateHours = 0;
+      for (const [hours, rate, hseHours] of schedules) {
+        const rateCents = Math.round(rate * 100);
+        const hoursToPay = Math.max(0, hours - hseHours);
+        fullWeekly += Math.round(hours * rateCents);
+        afterWeekly += Math.round(hoursToPay * rateCents);
+        privateHours += hoursToPay;
+      }
+
+      const waiting = v.__advanced ? Math.round(v.wait_weeks) : 0;
+      const firstYear = fullWeekly * waiting + afterWeekly * (52 - waiting);
+      return {
+        after_weekly: money(afterWeekly / 100),
+        private_weekly: money(fullWeekly / 100),
+        after_monthly: money(afterWeekly * 52 / 1200),
+        first_year: money(firstYear / 100),
+        private_hours: num(privateHours) + ' hrs',
+        __chart: {
+          type: 'bar', title: 'Weekly home care costs',
+          caption: 'See how the confirmed HSE visits change your weekly bill.',
+          labels: ['Fully private', 'After confirmed HSE hours'],
+          series: [{label: 'Weekly cost', values: [fullWeekly / 100, afterWeekly / 100]}]
+        }
+      };
+    },
+    college_cost(v){
+      const cents = amount => Math.round(amount * 100);
+      const rentMonths = v.__advanced ? v.rent_months : 9;
+      const studyMonths = v.__advanced ? v.study_months : 9;
+      const rentMonth = cents(v.student_rent);
+      const livingMonth = cents(v.student_living) + cents(v.student_travel);
+      const rent = Math.round(rentMonth * rentMonths);
+      const living = Math.round(livingMonth * studyMonths);
+      const setup = cents(v.setup_cost);
+      const fees = cents(v.college_fees);
+      const netFees = Math.max(0, fees - cents(v.fee_grant));
+      const grossYear = fees + setup + rent + living;
+      const netYear = Math.max(0, netFees + setup + rent + living - cents(v.maintenance));
+      const upfront = v.__advanced
+        ? setup + cents(v.deposit) + Math.min(rent, cents(v.rent_upfront)) + Math.min(netFees, cents(v.fees_upfront))
+        : 0;
+      return {
+        net_year: money(netYear / 100),
+        gross_year: money(grossYear / 100),
+        term_month: money(((rentMonths > 0 ? rentMonth : 0) + (studyMonths > 0 ? livingMonth : 0)) / 100),
+        net_fees: money(netFees / 100),
+        upfront_cash: v.__advanced ? money(upfront / 100) : '—',
+        __chart: {
+          type: 'bar', title: 'The academic-year budget',
+          caption: 'Compare the cost of your plans before and after confirmed support.',
+          labels: ['Before support', 'After support'],
+          series: [{label: 'Academic-year spending', values: [grossYear / 100, netYear / 100]}]
+        }
+      };
+    },
+    funeral_cost(v){
+      const cents = value => Math.round(value * 100);
+      const director = cents(v.director);
+      const cemetery = cents(v.cemetery);
+      const ceremony = cents(v.ceremony);
+      const optional = v.__advanced ? cents(v.reception) + cents(v.memorial) : 0;
+      const total = director + cemetery + ceremony + optional;
+      const upfront = Math.min(total, cents(v.upfront_due));
+      const later = total - upfront;
+      const upfrontPayment = v.__advanced ? cents(v.upfront_funds) : 0;
+      const laterPayment = v.__advanced ? cents(v.later_funds) : 0;
+      return {
+        total_cost: money(total / 100),
+        due_upfront: money(upfront / 100),
+        due_later: money(later / 100),
+        upfront_gap: money(Math.max(0, upfront - upfrontPayment) / 100),
+        later_gap: money(Math.max(0, later - laterPayment) / 100),
+        __chart: {
+          type: 'bar', title: 'What makes up the funeral budget',
+          caption: 'The bars show the entered costs before any confirmed payments.',
+          labels: ['Funeral director', 'Cemetery or crematorium', 'Ceremony and other', 'Reception and memorial'],
+          series: [{label: 'Cost', values: [director, cemetery, ceremony, optional].map(amount => amount / 100)}]
+        }
+      };
+    },
+    nursing_home_cost(v){
+      const toCents = value => Math.round(value * 100);
+      const privateFee = toCents(v.private_fee);
+      const extras = toCents(v.weekly_extras);
+      const oneOff = v.__advanced ? toCents(v.once) : 0;
+      const privateBill = privateFee + extras;
+      const approvedRate = v.__advanced && v.approved_rate > 0 ? toCents(v.approved_rate) : privateFee;
+      const careContribution = v.use_fair_deal ? toCents(v.contribution) : 0;
+      const support = v.use_fair_deal ? Math.max(0, approvedRate - careContribution) : 0;
+      const fundedBill = careContribution + extras;
+      const privateWeeks = support > 0 ? (v.__advanced ? Math.round(v.private_weeks) : 0) : 52;
+      const privateYear = privateBill * 52 + oneOff;
+      const firstYear = privateBill * privateWeeks + fundedBill * (52 - privateWeeks) + oneOff;
+      return {
+        first_year: money(firstYear / 100),
+        average_monthly: money(firstYear / 1200),
+        private_weekly: money(privateBill / 100),
+        funded_weekly: support > 0 ? money(fundedBill / 100) : '—',
+        weekly_support: v.use_fair_deal ? money(support / 100) : '—',
+        private_year: money(privateYear / 100),
+        __chart: {
+          type: 'bar', title: 'Compare the first year of care',
+          caption: 'Both totals include the weekly extras and any one-off costs you entered.',
+          labels: ['All private', 'Your scenario'],
+          series: [{label: 'First-year cost to you', values: [privateYear / 100, firstYear / 100]}]
+        }
+      };
+    },
+    childcare_cost(v){
+      const children = [1];
+      if(v.__advanced && v.add_2) children.push(2);
+      if(v.__advanced && v.add_3) children.push(3);
+
+      let weeklyFee = 0, weeklySupport = 0, annualFees = 0, annualSupport = 0;
+      for(const child of children){
+        const fee = Math.round(v['fee_' + child] * 100);
+        const rate = Math.round(v['rate_' + child] * 100);
+        const eligibleHours = Math.min(45, v['booked_' + child], v['funded_' + child]);
+        const subsidy = Math.min(fee, Math.round(rate * eligibleHours));
+        const billedWeeks = v.__advanced ? v['billed_' + child] : 52;
+        const fundedWeeks = v.__advanced ? Math.min(billedWeeks, v['support_' + child]) : 52;
+        weeklyFee += billedWeeks > 0 ? fee : 0;
+        weeklySupport += fundedWeeks > 0 ? subsidy : 0;
+        annualFees += fee * billedWeeks;
+        annualSupport += subsidy * fundedWeeks;
+      }
+      const extras = v.__advanced ? Math.round(v.extras * 100) : 0;
+      const annual = annualFees - annualSupport + extras;
+      return {
+        monthly: money(annual / 1200),
+        weekly: money((weeklyFee - weeklySupport) / 100),
+        weekly_support: money(weeklySupport / 100),
+        annual: money(annual / 100),
+        annual_support: money(annualSupport / 100),
+        __chart: {
+          type: 'bar', title: 'Your annual childcare budget',
+          caption: 'Compare core fees, the NCS amount deducted, and your total cost including any extras.',
+          labels: ['Care fees before NCS', 'NCS subsidy', 'You pay'],
+          series: [{label: 'Annual amount', values: [annualFees / 100, annualSupport / 100, annual / 100]}]
+        }
+      };
+    },
     childcare_return(v){
       const advanced=Boolean(v.__advanced);
       const salary=Math.max(0,v.salary);
@@ -2206,6 +2389,7 @@
       const values={}; let invalid=false, invalidField=null, invalidMessage='';
       root.querySelectorAll('[data-field]').forEach(el=>el.removeAttribute('aria-invalid'));
       root.querySelectorAll('[data-field]').forEach(el=>{
+        if(['childcare_cost','nursing_home_cost','funeral_cost','home_care_cost','college_cost'].includes(root.dataset.calculator) && el.closest('.tool-field')?.hidden) return;
         const raw=el.value;
         if(el.type==='checkbox'){ values[el.dataset.field]=el.checked; return; }
         if(el.type==='date'){

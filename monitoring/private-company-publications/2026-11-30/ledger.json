@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Europe/Dublin",
+  "target_new_articles": 3,
+  "confirmed_live_new_articles": 2,
+  "confirmed_live_canonical_updates": 1,
+  "status": "published_verified_live",
+  "recovery": "29 November’s two releases and one canonical update were recorded verified live. No prior 30 November entry. The stale November held drafts were already reconciled in the 29 November record.",
+  "articles": [
+    {
+      "slug": "openai",
+      "action": "new_article",
+      "event_date": "2026-11-19",
+      "story_fingerprint": "OpenAI-Live-1.1-WebRTC-standby-cost-per-resolved-call",
+      "article_path": "content/wealth/openai-voice-standby-cost.md",
+      "primary_source_urls": [
+        "https://developers.openai.com/api/docs/models/gpt-live-1.1",
+        "https://developers.openai.com/api/docs/changelog"
+      ],
+      "image_source": "https://commons.wikimedia.org/wiki/File:Femme_dans_un_centre_d%27appel.jpg",
+      "profile_url": "https://compound.ie/companies/openai/",
+      "canonical_url": "https://compound.ie/wealth/openai-voice-standby-cost/",
+      "release_pr": 357,
+      "tested_sha": "a9cdfc1e757e286411e1aeb4f97cd39cdeeac071",
+      "independent_editorial_qa": "Passed independent source, arithmetic, deduplication, photo and metadata review. Automated review only.",
+      "status": "published_verified_live",
+      "human_reviewed": false,
+      "merged_sha": "139a05e7f2f0ed9f558c6cb7df90287030a502b9"
+    },
+    {
+      "slug": "anthropic",
+      "action": "substantive_canonical_update",
+      "event_date": "2026-11-25",
+      "story_fingerprint": "ANT-December-lockup-ceiling-final-offering-denominator",
+      "article_path": "content/wealth/anthropic-ipo-lockup-release-schedule.md",
+      "primary_source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm",
+        "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+      ],
+      "image_source": "https://commons.wikimedia.org/wiki/File:NASDAQ_MarketWatch_(48105831361).jpg",
+      "profile_url": "https://compound.ie/stocks/ant/",
+      "canonical_url": "https://compound.ie/news/anthropic-ipo-lockup-release-schedule/",
+      "release_pr": 356,
+      "tested_sha": "6429d0613ce9d3624980a3086787c6b13e181c55",
+      "independent_editorial_qa": "Passed independent source, arithmetic, deduplication, photo and metadata review. Automated review only.",
+      "status": "published_verified_live",
+      "human_reviewed": false,
+      "merged_sha": "fefcc1538f85ac6de793086291866f4d2a90d56a"
+    },
+    {
+      "slug": "revolut",
+      "action": "new_article",
+      "event_date": "2026-11-30",
+      "story_fingerprint": "Revolut-LT-credit-rate-30Nov-agreement-lifetime",
+      "article_path": "content/wealth/revolut-lithuania-credit-card-pricing.md",
+      "primary_source_urls": [
+        "https://cdn.revolut.com/terms_and_conditions/pdf/credit_card_interest_rate_discount_promotion_november_2026_ba3e9c97_1.0.0_1795790557_en.pdf",
+        "https://assets.revolut.com/pdf/RBUAB_Annual_Financial_Report_2025_EN.pdf"
+      ],
+      "image_source": "https://commons.wikimedia.org/wiki/File:Revolut_cards_(48956097018).jpg",
+      "profile_url": "https://compound.ie/companies/revolut/",
+      "canonical_url": "https://compound.ie/wealth/revolut-lithuania-credit-card-pricing/",
+      "release_pr": 358,
+      "tested_sha": "4e65040532554587b498a2a988de1cdee4d71c35",
+      "independent_editorial_qa": "Passed independent source, arithmetic, deduplication, photo and metadata review. Automated review only.",
+      "status": "published_verified_live",
+      "human_reviewed": false,
+      "merged_sha": "e8e369193f4aa6163997b14aadc08dacd9244a22"
+    }
+  ],
+  "live_verification": {
+    "verified_at": "2026-12-01T06:55Z",
+    "method": "Direct HTTPS fetch of compound.ie: HTTP 200, self canonical, og:image 200, ad loader present, profile backlink present on /companies/openai/, /companies/revolut/ and /stocks/ant/.",
+    "merged_by": "1 December private company daily run (merge was awaiting approval in the 30 November thread; routine authorises merge)",
+    "site_run_head": "e8e369193f4aa6163997b14aadc08dacd9244a22"
+  }
+}

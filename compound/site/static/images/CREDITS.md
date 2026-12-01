@@ -25,3 +25,18 @@ Licensed under https://unsplash.com/license. Illustrative photographs; people pi
 - `hobby-painting.jpg`: Paintbrushes and coloured paint. Unsplash, https://images.unsplash.com/photo-1513364776144-60967b0f800f . Illustrative article cover; downloaded 14 September 2026.
 
 - `glp1-injector.jpg`: Semaglutide injector pen, Haberdoedas / Unsplash. https://unsplash.com/photos/a-semaglutide-injection-pen-is-shown-TzKc7FGaL7Y . Unsplash License; downloaded at 1200 px width, 14 September 2026. Illustrative device photograph, not administration instructions or a recommendation.
+
+## Childcare cost calculator
+
+- `evergreen/childcare-cost-ireland.jpg`: Angie Dutton / Unsplash. https://unsplash.com/photos/wooden-shape-sorter-toy-with-colorful-blocks-E1shiIGT8Oo · Unsplash License (https://unsplash.com/license).
+
+## Nursing home cost calculator
+
+- `evergreen/nursing-home-cost-ireland.jpg`: Age Cymru / Unsplash. https://unsplash.com/photos/elderly-couple-clapping-in-wheelchairs-mfyKb-cutSY · Unsplash License (https://unsplash.com/license). Illustrative photograph.
+
+## Home care and college calculators
+
+- `evergreen/home-care-cost-ireland.jpg`: Jsme MILA / Pexels, https://www.pexels.com/photo/elderly-caregiver-assisting-senior-woman-at-home-29372727/.
+- `evergreen/college-cost-ireland.jpg`: Yan Krukau / Pexels, https://www.pexels.com/photo/students-studying-inside-the-library-8199659/.
+
+Illustrative stock photographs licensed under the [Pexels License](https://www.pexels.com/license/).

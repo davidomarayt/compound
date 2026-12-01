@@ -1,0 +1,144 @@
+{
+  "date": "2026-11-29",
+  "timezone": "Europe/Dublin",
+  "target_new_articles": 3,
+  "confirmed_live_new_articles": 2,
+  "status": "verified_live_all_assignments",
+  "recovery": "28 November ledger verified all three; earlier #269 drafts resolved.",
+  "articles": [
+    {
+      "slug": "lego",
+      "event_date": "2026-11-23",
+      "story_fingerprint": "LEGO-Estarreja-2030-capacity-vs-operating-cash",
+      "primary_source_urls": [
+        "https://www.lego.com/en-us/aboutus/news/2026/november/the-lego-group-to-build-new-factory-in-estarreja-portugal",
+        "https://www.lego.com/en-us/aboutus/news/2026/august/strong-demand-and-brand-relevance-drive-lego-group-revenue-up-21-operating-profit-up-22-in-h1-2026"
+      ],
+      "claim_checks": [
+        "4.6/8.6=53.5%; 4.2/5.9=71.2%; 8.6-4.6-1.9=2.1 DKK bn. Rounded figures, six months ended June.",
+        "Approximately EUR1bn expected over several years. Construction H1 2027, production 2030, all prospective."
+      ],
+      "image_source": "https://commons.wikimedia.org/wiki/File:Casting_machine_in_Lego_House_01.jpg",
+      "profile_url": "https://compound.ie/companies/lego/",
+      "canonical_url": "https://compound.ie/wealth/lego-portugal-capacity/",
+      "status": "verified_live",
+      "publication_date": "2026-11-29",
+      "release_pr": 334,
+      "tested_sha": "dd6ccb0a3ad8314b30f5160fafc66052bb692a85",
+      "merge_sha": "af4f81dda9a77bb516862dea0fa8d2bc3022a560",
+      "ci_url": "https://github.com/davidomarayt/compound/actions/runs/46237095639",
+      "production_deployment": "https://github.com/davidomarayt/compound/actions/runs/46237497081",
+      "live_http_verified": true,
+      "cover_image_verified": true,
+      "social_image_verified": true,
+      "company_profile_backlink_verified": true,
+      "ads_presence_verified": true,
+      "human_reviewed": false,
+      "editorial_review_status": "pending",
+      "independent_qa": "Checked LEGO’s two primary releases, arithmetic, canonical scope, original human photograph and CC BY-SA 4.0 archive details. Production 200, exact canonical, credited 1200×630 cover, matching OG/Twitter 1200×675, standard AdSense script, consent controls, profile backlink, revised profile text, sitemap and finance catalogue verified. Manual article slot IDs are blank in site configuration; ad fill unmeasured."
+    },
+    {
+      "slug": "openai",
+      "status": "verified_live",
+      "note": "Dublin forward-deployment vacancy predates the current reports. It gives no realised hiring, margin or growth figures. Prior metering/private inference covered.",
+      "event_date": "2026-11-24",
+      "action": "new_article",
+      "story_fingerprint": "OpenAI-healthcare-standard-token-review-cost",
+      "canonical_url": "https://compound.ie/wealth/openai-healthcare-api-economics/",
+      "profile_url": "https://compound.ie/companies/openai/",
+      "primary_source_urls": [
+        "https://developers.openai.com/api/docs/changelog",
+        "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api",
+        "https://developers.openai.com/api/docs/pricing"
+      ],
+      "claim_checks": [
+        "10k × 2000 input + 500 output: 20m/5m tokens. Sol 20×2+5×10=$90. Astra 20×8+5×40=$360. $270 premium/10000=$0.027 -> 1.62 seconds at hypothetical $60/hour.",
+        "Existing API access does not authorise PHI; verify applicable BAA and account/tool conditions. No deployment/clinical outcome or company sales inferred."
+      ],
+      "verified_on": "2026-11-29",
+      "verification": {
+        "url": "https://compound.ie/wealth/openai-healthcare-api-economics/",
+        "canonical": "https://compound.ie/wealth/openai-healthcare-api-economics/",
+        "passage": true,
+        "cover": "/static/images/evergreen/openai-healthcare-api-economics.jpg",
+        "og": "https://compound.ie/static/discover/openai-healthcare-api-economics-16x9.webp",
+        "social_match": true,
+        "ads": true,
+        "cmp": true,
+        "manual_slots": 0,
+        "title": "OpenAI’s healthcare API gives buyers a price they can model, and a cost they still have to measure · Compound",
+        "cover_size": [
+          1200,
+          630
+        ],
+        "og_size": [
+          1200,
+          675
+        ],
+        "indexable": true,
+        "credit": "Douglas H. Stutz",
+        "catalogue": true,
+        "profile_link": true,
+        "sitemap": true
+      },
+      "release_pr": 341,
+      "tested_sha": "b7a57f047b78aedd294614dbbc966f88608cbe57",
+      "merge_sha": "6cd1e1d6cf915de9ccb5868c77c229f14d258e81",
+      "production_deployment": "https://github.com/davidomarayt/compound/actions/runs/46238404654",
+      "editorial_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "slug": "anthropic",
+      "status": "verified_live",
+      "note": "Listed ANT. November pricing and research-limit coverage already live. Undated applied AI vacancy overlaps OpenAI hiring thesis.",
+      "event_date": "2026-11-25",
+      "action": "substantive_canonical_update",
+      "story_fingerprint": "ANT-IPO-net-proceeds-option-commissions",
+      "canonical_url": "https://compound.ie/news/anthropic-ipo-pricing-nasdaq/",
+      "profile_url": "https://compound.ie/stocks/ant/",
+      "primary_source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+        "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm"
+      ],
+      "claim_checks": [
+        "Final prospectus estimated $117.0bn net including Class N on full option exercise. 8-K filed Nov 25 confirms full exercise and placement. 147m×$83=$12.201bn; no option/placement underwriting commission."
+      ],
+      "verified_on": "2026-11-29",
+      "live_required_fingerprint": "$117.0 billion in net proceeds",
+      "verification": {
+        "url": "https://compound.ie/news/anthropic-ipo-pricing-nasdaq/",
+        "canonical": "https://compound.ie/news/anthropic-ipo-pricing-nasdaq/",
+        "passage": true,
+        "cover": "/static/images/evergreen/anthropic-ipo-pricing-nasdaq.jpg",
+        "og": "https://compound.ie/static/discover/anthropic-ipo-pricing-nasdaq-16x9.webp",
+        "social_match": true,
+        "ads": true,
+        "cmp": true,
+        "manual_slots": 0,
+        "title": "Anthropic IPO: $83 Issue Price, $111.50 Open, $97.17 First Close · Compound",
+        "cover_size": [
+          1280,
+          1280
+        ],
+        "og_size": [
+          1200,
+          675
+        ],
+        "indexable": true,
+        "credit": "Ajay Suresh",
+        "catalogue": false,
+        "profile_link": true,
+        "sitemap": true
+      },
+      "release_pr": 341,
+      "tested_sha": "b7a57f047b78aedd294614dbbc966f88608cbe57",
+      "merge_sha": "6cd1e1d6cf915de9ccb5868c77c229f14d258e81",
+      "production_deployment": "https://github.com/davidomarayt/compound/actions/runs/46238404654",
+      "editorial_review_status": "pending",
+      "human_reviewed": false
+    }
+  ],
+  "confirmed_live_canonical_updates": 1,
+  "verification_note": "Release build and deploy passed. Later post-deploy jobs superseded by subsequent release. Verified production URLs individually including canonical text, images, company backlinks, indexing, ads loader and CMP. No separate article duplication for ANT."
+}

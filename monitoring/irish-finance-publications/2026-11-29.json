@@ -1,0 +1,167 @@
+{
+  "date": "2026-11-29",
+  "edition": "morning",
+  "news_search_cutoff": "2026-11-29T07:25:00+00:00",
+  "timezone": "Europe/Dublin",
+  "confirmed_live_new_articles": 3,
+  "articles": [
+    {
+      "topic": "November DETE timetable supersedes May register dates",
+      "fingerprint": "DETE-20261127-short-term-let-fees-planning-window",
+      "canonical_url": "https://compound.ie/news/irish-short-term-let-register-december-2026/",
+      "source_path": "content/wealth/irish-short-term-let-register-december-2026.md",
+      "primary_sources": [
+        "https://enterprise.gov.ie/en/news-and-events/department-news/2026/november/20261127.html",
+        "https://www.failteireland.ie/en/short-term-letting-register",
+        "https://enterprise.gov.ie/en/news-and-events/department-news/2026/may/20260513.html"
+      ],
+      "edition": "morning",
+      "status": "published_verified_live",
+      "action": "new_article",
+      "claim_checks": [
+        "€25 per unit; 2 units €50; inclusive 21-night limit; 2 December expected opening, two months to register. 23 October 2028 planning declaration only for settlements below 20,000. Fáilte Ireland still says not open."
+      ],
+      "image_source": "https://commons.wikimedia.org/wiki/File:Holiday_Cottages_at_Ross_Carbery_-_geograph.org.uk_-_499528.jpg",
+      "release_pr": 337,
+      "merge_sha": "631b7cdf5916c3140d1cf6e1ef78a8d3ff6a2106",
+      "tested_sha": "707886c510021bb0227d0d75d3ba40f3b507e591",
+      "production_deployment": "https://github.com/davidomarayt/compound/actions/runs/46238404654",
+      "verification": {
+        "url": "https://compound.ie/news/irish-short-term-let-register-december-2026/",
+        "canonical": "https://compound.ie/news/irish-short-term-let-register-december-2026/",
+        "passage": true,
+        "cover": "/static/images/evergreen/irish-short-term-let-register-december-2026.jpg",
+        "og": "https://compound.ie/static/discover/irish-short-term-let-register-december-2026-16x9.webp",
+        "social_match": true,
+        "ads": true,
+        "cmp": true,
+        "manual_slots": 0,
+        "title": "Short-term let register in Ireland: €25 per unit and a two-month window · Compound",
+        "cover_size": [
+          640,
+          480
+        ],
+        "og_size": [
+          1200,
+          675
+        ],
+        "indexable": true,
+        "credit": "Mike Searle",
+        "catalogue": false,
+        "sitemap": true
+      }
+    },
+    {
+      "topic": "clonmel-credit-union-rebate",
+      "fingerprint": "20261127-clonmel-credit-union-rebate",
+      "source_path": "content/wealth/clonmel-credit-union-rebate.md",
+      "edition": "morning",
+      "status": "published_verified_live",
+      "action": "new_article",
+      "canonical_url": "https://compound.ie/news/clonmel-credit-union-rebate/",
+      "primary_sources": [
+        "https://www.clonmelcu.ie/news/clonmel-credit-union-agm-2026",
+        "https://www.revenue.ie/en/additional-incomes/dirt/what-dirt-rate-is-applicable.aspx"
+      ],
+      "claim_checks": [
+        "26 Nov AGM approved, 27 Nov statement, 4 Dec lodgement; 20% of €600 = €120, eligible €5000 × 0.5% = €25, after 33% DIRT €16.75. 5% over two years matches 2.47% AER."
+      ],
+      "release_pr": 342,
+      "merge_sha": "6a6895d1b6c1b2b0028dca0a2d2364557770ebc3",
+      "tested_sha": "2f372edb7bf17c31dbb4e8615085fd4a1ae9a05e",
+      "production_deployment": "https://github.com/davidomarayt/compound/actions/runs/46238730065",
+      "verification": {
+        "url": "https://compound.ie/news/clonmel-credit-union-rebate/",
+        "canonical": "https://compound.ie/news/clonmel-credit-union-rebate/",
+        "passage": true,
+        "cover": "/static/images/evergreen/clonmel-credit-union-rebate.jpg",
+        "og": "https://compound.ie/static/discover/clonmel-credit-union-rebate-16x9.webp",
+        "social_match": true,
+        "ads": true,
+        "cmp": true,
+        "manual_slots": 0,
+        "title": "Clonmel Credit Union’s 20% rebate: what members should expect on 4 December · Compound",
+        "cover_size": [
+          1200,
+          630
+        ],
+        "og_size": [
+          1200,
+          675
+        ],
+        "indexable": true,
+        "credit": "Humphrey Bolton",
+        "catalogue": false,
+        "sitemap": true
+      }
+    },
+    {
+      "topic": "irish-deposit-clone-warning",
+      "fingerprint": "20261127-irish-deposit-clone-warning",
+      "source_path": "content/wealth/irish-deposit-clone-warning.md",
+      "edition": "morning",
+      "status": "published_verified_live",
+      "action": "new_article",
+      "canonical_url": "https://compound.ie/news/irish-deposit-clone-warning/",
+      "primary_sources": [
+        "https://www.centralbank.ie/news/article/bnp-paribas-s.a.--dublin-branch-(clone)---central-bank-of-ireland-issues-warning-on-unauthorised-firm",
+        "https://www.centralbank.ie/regulation/how-we-regulate/authorisation/unauthorised-firms/avoiding-scams-and-unauthorised-activity"
+      ],
+      "claim_checks": [
+        "CBI notice 27 Nov, genuine firm reference C26888, cloned name and address, four emails listed; no suggestion of fault on genuine bank's part."
+      ],
+      "release_pr": 342,
+      "merge_sha": "6a6895d1b6c1b2b0028dca0a2d2364557770ebc3",
+      "tested_sha": "2f372edb7bf17c31dbb4e8615085fd4a1ae9a05e",
+      "production_deployment": "https://github.com/davidomarayt/compound/actions/runs/46238730065",
+      "verification": {
+        "url": "https://compound.ie/news/irish-deposit-clone-warning/",
+        "canonical": "https://compound.ie/news/irish-deposit-clone-warning/",
+        "passage": true,
+        "cover": "/static/images/evergreen/irish-deposit-clone-warning.jpg",
+        "og": "https://compound.ie/static/discover/irish-deposit-clone-warning-16x9.webp",
+        "social_match": true,
+        "ads": true,
+        "cmp": true,
+        "manual_slots": 0,
+        "title": "Irish deposit savers warned about a clone using BNP Paribas’s Dublin details · Compound",
+        "cover_size": [
+          1200,
+          630
+        ],
+        "og_size": [
+          1200,
+          675
+        ],
+        "indexable": true,
+        "credit": "William Murphy",
+        "catalogue": false,
+        "sitemap": true
+      }
+    }
+  ],
+  "screened": [
+    "27 November school-bus comments did not establish a changed fare.",
+    "CSO retail and Central Bank household wealth already published on 28 November. National birth counts do not establish local childcare availability or prices."
+  ],
+  "confirmed_publications": 3,
+  "new_articles": 3,
+  "programme_status": "published_verified_live",
+  "run_date": "2026-11-29",
+  "new_articles_published": 3,
+  "weekly_reporting": {
+    "period": "23–29 November 2026",
+    "documented_new_morning_articles": 16,
+    "by_date": {
+      "23": 3,
+      "24": null,
+      "25": 2,
+      "26": 3,
+      "27": 3,
+      "28": 2,
+      "29": 3
+    },
+    "scope": "No 24 Nov date ledger; PR #278 was a separate Claude test. 26 Nov includes two previously published morning slots. No Google organic, social or revenue attribution measured."
+  },
+  "prior_recovery": "Rechecked 25 Nov energy affordability, tax statistics and plug-in solar canonical URLs, body, images, ads loader and sitemap. All live; no republication required."
+}

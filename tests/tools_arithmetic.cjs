@@ -429,6 +429,103 @@ assert.equal(retrofitAdvanced.net_cost, '€2,550.00');
 
 
 // Family & Life Planning + Health flagship regression coverage.
+// HSE support only replaces matching visits, and the full quote applies while waiting.
+const homeCareInputs = {day_hours: 14, day_rate: 30, day_hse: 5};
+const homeCare = calculators.home_care_cost(homeCareInputs);
+assert.equal(homeCare.after_weekly, '€270.00');
+assert.equal(homeCare.after_monthly, '€1,170.00');
+assert.equal(homeCare.private_weekly, '€420.00');
+const careDelay = calculators.home_care_cost({
+  ...homeCareInputs, __advanced: true, weekend_hours: 0, weekend_rate: 35, weekend_hse: 0,
+  night_hours: 0, night_rate: 40, night_hse: 0, care_extras: 0, wait_weeks: 6
+});
+assert.equal(careDelay.first_year, '€14,940.00');
+const careShifts = calculators.home_care_cost({
+  ...homeCareInputs, __advanced: true, weekend_hours: 2, weekend_rate: 35, weekend_hse: 4,
+  night_hours: 8, night_rate: 40, night_hse: 0, care_extras: 10, wait_weeks: 0
+});
+assert.equal(careShifts.after_weekly, '€600.00');
+assert.equal(careShifts.private_weekly, '€820.00');
+assert.equal(careShifts.private_hours, '17 hrs');
+
+// Student funding reduces annual spending; refundable deposits affect upfront cash only.
+const collegeInputs = {college_fees: 2350, student_rent: 800, student_living: 300,
+  student_travel: 100, setup_cost: 400, fee_grant: 1000, maintenance: 2000};
+const collegeBasic = calculators.college_cost(collegeInputs);
+assert.equal(collegeBasic.gross_year, '€13,550.00');
+assert.equal(collegeBasic.net_year, '€10,550.00');
+assert.equal(collegeBasic.term_month, '€1,200.00');
+const collegeUpfront = calculators.college_cost({...collegeInputs, __advanced: true,
+  rent_months: 9, study_months: 9, deposit: 800, rent_upfront: 800, fees_upfront: 1350});
+assert.equal(collegeUpfront.upfront_cash, '€3,350.00');
+assert.equal(collegeUpfront.net_fees, '€1,350.00');
+const collegeCommuter = calculators.college_cost({...collegeInputs, student_rent: 0, student_travel: 180,
+  fee_grant: 3000, maintenance: 5000});
+assert.equal(collegeCommuter.net_fees, '€0.00');
+assert.equal(collegeCommuter.net_year, '€0.00');
+
+// Funeral deposits are part of the bill, and later payments cannot cover an upfront gap.
+const funeralQuote = {director: 2500, cemetery: 950, ceremony: 300, upfront_due: 1000};
+const funeralBasic = calculators.funeral_cost(funeralQuote);
+assert.equal(funeralBasic.total_cost, '€3,750.00');
+assert.equal(funeralBasic.due_upfront, '€1,000.00');
+assert.equal(funeralBasic.due_later, '€2,750.00');
+const funeralAdvanced = calculators.funeral_cost({
+  ...funeralQuote, __advanced: true, reception: 350, memorial: 900, upfront_funds: 400, later_funds: 500
+});
+assert.equal(funeralAdvanced.total_cost, '€5,000.00');
+assert.equal(funeralAdvanced.upfront_gap, '€600.00');
+assert.equal(funeralAdvanced.later_gap, '€3,500.00');
+const funeralOverpayment = calculators.funeral_cost({
+  ...funeralQuote, upfront_due: 4000, __advanced: true, reception: 0, memorial: 0, upfront_funds: 5000, later_funds: 0
+});
+assert.equal(funeralOverpayment.due_upfront, '€3,750.00');
+assert.equal(funeralOverpayment.due_later, '€0.00');
+assert.equal(funeralOverpayment.upfront_gap, '€0.00');
+
+// Fair Deal budgets use a separate private quote and optional approved rate.
+const nursingQuote = {private_fee: 1300, weekly_extras: 50, use_fair_deal: true, contribution: 450};
+const nursingDefault = calculators.nursing_home_cost(nursingQuote);
+assert.equal(nursingDefault.first_year, '€26,000.00');
+assert.equal(nursingDefault.weekly_support, '€850.00');
+assert.equal(nursingDefault.private_weekly, '€1,350.00');
+const nursingWithWait = calculators.nursing_home_cost({
+  ...nursingQuote, __advanced: true, private_weeks: 6, approved_rate: 1400, once: 100
+});
+assert.equal(nursingWithWait.first_year, '€31,200.00');
+assert.equal(nursingWithWait.average_monthly, '€2,600.00');
+assert.equal(nursingWithWait.weekly_support, '€950.00');
+assert.equal(nursingWithWait.private_year, '€70,300.00');
+const noNursingSupport = calculators.nursing_home_cost({...nursingQuote, contribution: 1500});
+assert.equal(noNursingSupport.first_year, noNursingSupport.private_year);
+assert.equal(noNursingSupport.weekly_support, '€0.00');
+assert.equal(noNursingSupport.funded_weekly, '—');
+const privateCare = calculators.nursing_home_cost({private_fee: 1300, weekly_extras: 50, use_fair_deal: false});
+assert.equal(privateCare.first_year, '€70,200.00');
+assert.equal(privateCare.weekly_support, '—');
+
+// Department example, split coverage years and independent sibling awards.
+const childcareQuote = {fee_1: 280, rate_1: 2.14, booked_1: 45, funded_1: 45};
+const childcareCost = calculators.childcare_cost(childcareQuote);
+assert.equal(childcareCost.weekly, '€183.70');
+assert.equal(childcareCost.weekly_support, '€96.30');
+assert.equal(childcareCost.annual, '€9,552.40');
+assert.equal(childcareCost.monthly, '€796.03');
+
+const familyChildcare = calculators.childcare_cost({
+  ...childcareQuote, __advanced: true, billed_1: 52, support_1: 48, extras: 100,
+  add_2: true, fee_2: 70, rate_2: 3, booked_2: 10, funded_2: 20,
+  billed_2: 38, support_2: 45,
+  add_3: true, fee_3: 200, rate_3: 2.14, booked_3: 40, funded_3: 30,
+  billed_3: 0, support_3: 0,
+});
+assert.equal(familyChildcare.weekly, '€223.70');
+assert.equal(familyChildcare.annual_support, '€5,762.40');
+assert.equal(familyChildcare.annual, '€11,557.60');
+assert.equal(familyChildcare.monthly, '€963.13');
+assert.equal(calculators.childcare_cost({...childcareQuote, fee_1: 30}).weekly, '€0.00');
+assert.equal(calculators.childcare_cost({...childcareQuote, rate_1: 0}).weekly, '€280.00');
+
 const childcareBasic = calculators.childcare_return({
   salary: 45000, pension_pct: 8, work_hours: 35, children: 1, childcare_hours: 40,
   childcare_fee: 8, ncs_rate: 2.14, childcare_weeks: 48, commute_weekly: 80,

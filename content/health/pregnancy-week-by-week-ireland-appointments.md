@@ -30,15 +30,11 @@ sources:
   url: https://www2.hse.ie/conditions/warning-signs-during-pregnancy/
 ---
 
-Pregnancy care in Ireland can feel confusing at the start because you are not usually seen by one person in one place.
+In Ireland, routine pregnancy appointments are usually shared between your GP and maternity unit. Where to start depends on what you need today.
 
-For many uncomplicated pregnancies, care is **shared between your GP and your maternity hospital or maternity unit**.
-
-The result is an alternating schedule of appointments that becomes much more frequent in the final trimester.
-
-This guide puts that schedule in one place.
-
-If you know your last menstrual period or due date, start with the [Pregnancy Due Date & Timeline Calculator](/pregnancy-due-date-calculator/) to work out exactly how many weeks pregnant you are.
+- **Work out your dates.** Use the [pregnancy due date calculator](/pregnancy-due-date-calculator/) to estimate your due date and current week.
+- **Find your next appointment.** The [week-by-week schedule below](#pregnancy-appointment-schedule-in-ireland-at-a-glance) shows when routine visits and scans usually take place. Follow the dates your maternity team gives you.
+- **Get advice about a symptom.** If a symptom worries you, contact your midwife, GP or obstetrician promptly. The [pregnancy warning signs guide](/health/conditions/warning-signs-during-pregnancy/) covers concerns such as bleeding, severe pain and a change in your baby's usual movements.
 
 > **The short version:** contact your GP early, expect a hospital booking visit in early pregnancy, a dating scan before 15 weeks, an anatomy scan around 18–22 weeks, and then increasingly frequent GP and hospital appointments from 24 weeks onward.
 
@@ -46,7 +42,7 @@ This article describes the **routine national schedule**. Your own maternity tea
 
 If you became pregnant while using Ozempic, Wegovy, Mounjaro or another GLP-1-based medicine, see [GLP-1s and pregnancy: what the evidence says](/health/glp1-pregnancy-ozempic-wegovy-mounjaro-ireland/). It covers accidental early exposure, preconception washout periods and the current European pregnancy advice.
 
-## Pregnancy appointment schedule in Ireland at a glance
+## Pregnancy appointment schedule in Ireland at a glance {#pregnancy-appointment-schedule-in-ireland-at-a-glance}
 
 Under the HSE's Maternity and Infant Care Scheme, routine antenatal care is shared between general practice and your chosen maternity unit.
 

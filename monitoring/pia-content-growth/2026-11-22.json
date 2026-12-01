@@ -1,0 +1,115 @@
+{
+  "date": "2026-11-22",
+  "timezone": "Europe/Dublin",
+  "run_type": "pia_content_growth",
+  "topic_fingerprint": "2026-11-12-finance-bill-98a-section27-pia-vs-pension-death-estate-comparison-2026-11-22",
+  "action": "substantive_existing_canonical_pia_vs_pension_update",
+  "status": "merged_git_pages_deployed_specific_public_update_fingerprint_unverified",
+  "new_articles": 0,
+  "existing_canonical_page_updates": 1,
+  "canonical_urls": [
+    "https://compound.ie/pia/vs-pension/"
+  ],
+  "proposed_changes": [
+    "Replace outdated 19 October as-introduced legislative source with 12 November committee-amended Finance (No. 2) Bill 2026 No. 98a, section 27; describe Individual Investment Account (IIA) as draft legal term and PIA as reader-facing shorthand",
+    "Add source-backed practical comparison of proposed account closure on death with existing PRSA/pension death-benefit rules, explicitly separating estate administration from inheritance-tax treatment",
+    "Preserve original 13 November calculator inputs, projections, mathematical review date, canonical URL, metadata, internal links, site advertising and consent settings"
+  ],
+  "source_urls": [
+    "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_a/b98a26d.pdf",
+    "https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx",
+    "https://www.oireachtas.ie/en/bills/bill/2026/98/",
+    "https://data.oireachtas.ie/ie/oireachtas/committee/dail/34/business_committee_dail_eireann/reports/2026/2026-11-20_report-of-the-business-committee-for-24-26-november-2026_en.pdf",
+    "https://pensionsauthority.ie/web-page/personal-retirement-savings-accounts-prsas/",
+    "https://pensionsauthority.ie/scheme-members-and-prsa-contributors/understanding-pensions/benefits_payable_on_death/benefits_payable_on_death_after_leaving_service/",
+    "https://www.revenue.ie/en/jobs-and-pensions/pension/relief/index.aspx",
+    "https://www.revenue.ie/en/jobs-and-pensions/pension/relief/tax-relief-limits.aspx",
+    "https://www.aib.ie/make-a-plan/investments/personal-investment-account",
+    "https://personalbanking.bankofireland.com/save-and-invest/investments/personal-investment-account/",
+    "https://www.irishlife.ie/investments/pia/",
+    "https://www.ptsb.ie/saving-and-investing/investments/state-investment-account/",
+    "https://www.zurich.ie/blog/a-guide-to-irelands-new-investment-account/",
+    "https://www.newireland.ie/investments/individual-investment-account-faqs/"
+  ],
+  "source_checks": {
+    "checked_date": "2026-11-22",
+    "bill_draft": "Official committee-amended No. 98a dated 12 November contains draft IIA provisions in section 27, proposed section 747Y dealing with administration after death; parliamentary PDF independently inspected; not final law",
+    "death_comparison": "Pensions Authority original PRSA page describes estate payment on death before retirement and possible inheritance tax; occupational pension death benefits differ by arrangement",
+    "proposed_stage": "Dáil Business Committee report published 20 November proposes, not confirms, Report and Final Stages on 24 and 25 November; future dates as of this run",
+    "launch_status": "Revenue notice dated 7 October conditions 1 July 2027 target on enactment, with provider readiness also not established",
+    "provider_findings": "Original statements from AIB, Bank of Ireland, Irish Life, PTSB, Zurich and New Ireland rechecked; no verified new complete provider-specific fee schedule or open application",
+    "blocked_sources": [
+      "Canonical Oireachtas Bill 98 listing returned HTTP 403; independent confirmation of latest official stage unavailable"
+    ]
+  },
+  "launch_tracker": {
+    "path": "content/pia-launch-tracker.yml",
+    "changed": false,
+    "global_checked_date_retained": "2026-11-15",
+    "reason": "No independently verified new legislative outcome, numerical provider fee, opening date or commencement; one official bill source remains blocked",
+    "provider_dataset_changed": false,
+    "provider_csv_changed": false
+  },
+  "deduplication": "Read 22 Nov EDITORIAL_TOPIC_INDEX.md, CONTENT_INVENTORY.md, data/content-inventory.json, all existing PIA canonical tool guides and 19–21 Nov PIA ledgers; compared 21 Nov couples and mortgage PRs #240/#241, open PIA PR search, private company workflows and prior Guide/launch tracker releases. No standalone new page or near-duplicate.",
+  "prior_release_recovery": {
+    "date": "2026-11-21",
+    "affected_urls": [
+      "https://compound.ie/pia/#pia-launch-tracker",
+      "https://compound.ie/wealth/personal-investment-account-ireland/"
+    ],
+    "current_result": "22 November web reader now shows the unique 24–25 November proposed stages passage and tracker heading on both public canonical pages. Their content fingerprint is visibly recovered; exact ad loader/CMP and image HTTP asset responses remain unverified.",
+    "status": "public_updated_content_visible_assets_and_ads_not_fully_verified"
+  },
+  "qa": {
+    "factual": "12 November committee-amended draft and Revenue conditional target separated from enacted law; PRSA death benefits checked with Pensions Authority; no provider fees or inheritance exemptions invented",
+    "arithmetic": "PIA and pension numerical calculator and 12 existing worked scenarios unchanged",
+    "originality": "Distinct decision question: legacy PIA vs pension source status and inheritance on death, incorporated in established canonical page",
+    "links": "All internal links target existing canonical PIA, pensions and couples pages; external sources HTTPS",
+    "images": "No new images, photos or social previews; existing page metadata unchanged",
+    "advertising": "No changes to site ad loader, standard placements or consent controls. Production page-specific ad/CMP presence remains to verify.",
+    "tests": "Editorial PR #247 head 0fc558729e97b63aa9b1f16fcedd701ed3f6946f: GitHub Actions CI run 45005909481 test and performance both SUCCESS on exact latest head; static compound build succeeded; no tests changed. Production Pages run 45006543332 on merge d907c5e541ae55d04fe17cfc81bc4b889df00310: build, deploy, generic verify-live, mobile-audit and finance-discovery all SUCCESS.",
+    "public_fingerprint": "Independent public web reader on 22 November after successful Pages deploy still returned the OLD 13 November introductory sentence ('The PIA examples use the Finance Bill as introduced on 19 October 2026') and did not show 'What happens if the account holder dies? PIA versus pension inheritance'. Therefore do not mark new text as verified live. Raw HTTPS direct fetch from container was blocked by DNS, not proof of failed deployment.",
+    "ad_and_social_assets": "Site verifier checks standard ad configuration on other canonical pages. The exact updated /pia/vs-pension/ raw HTML ad loader/CMP/slot and OG/Twitter image requests not independently fetched; no full page-specific asset claim. Existing canonical page metadata preserved."
+  },
+  "production_branch": "claude/clever-babbage-uibieq",
+  "base_sha_at_branch_creation": "6ff85f6a05a9f97e6f1debe5031c0bc65a80440f",
+  "work_branch": "automation/pia-2026-11-22-pension-estate-source-update",
+  "release": {
+    "editorial_commit_sha": "b5f1ab2e831097e063007328c665269e6793c7d7",
+    "pr_url": "https://github.com/davidomarayt/compound/pull/247",
+    "pr_head_sha": "0fc558729e97b63aa9b1f16fcedd701ed3f6946f",
+    "exact_head_test": "success",
+    "exact_head_performance": "success",
+    "merge_sha": "d907c5e541ae55d04fe17cfc81bc4b889df00310",
+    "github_pages_run": 45006543332,
+    "exact_head_ci_run_id": 45005909481,
+    "merged_at_dublin_date": "2026-11-22",
+    "github_pages_url": "https://github.com/davidomarayt/compound/actions/runs/45006543332",
+    "github_pages_jobs": {
+      "build": "success",
+      "deploy": "success",
+      "verify_live_generic": "success",
+      "mobile_audit": "success",
+      "finance_discovery": "success"
+    }
+  },
+  "live_http_verified": false,
+  "verified_live_result": {
+    "canonical_url": "https://compound.ie/pia/vs-pension/",
+    "expected_fingerprint": "What happens if the account holder dies? PIA versus pension inheritance",
+    "date_checked": "2026-11-22",
+    "raw_http_result": "unverified_from_this_runtime",
+    "web_reader_result": "Old 13 November introduction returned; updated unique estate heading not found",
+    "ad_loader_cmp": "not_verified_for_updated_canonical",
+    "social_image_http": "not_verified_for_updated_canonical",
+    "status": "exact_new_content_not_independently_verified",
+    "follow_up": "Re-fetch canonical HTML from production with a fresh reader or permitted GitHub Pages runner, assert unique estate section and updated 22 November amended-Bill opening, verify ad script, CMP, OG/Twitter image URLs and assets, then reconcile ledger without new content."
+  },
+  "production_deployment_confirmed": true,
+  "communication": "No email or social posting",
+  "follow_up": [
+    "Verify exact newly added 22 November proposed IIA section-747Y vs pension estate text on canonical live /pia/vs-pension/; generic GitHub Pages success does not prove updated passage.",
+    "Fetch live page raw canonical HTML for ads/CMP and social-image URLs and HTTP status.",
+    "Retain unchanged 15 Nov tracker-wide checked date until all sources, including 403 Oireachtas Bill stage page, can be independently checked."
+  ]
+}

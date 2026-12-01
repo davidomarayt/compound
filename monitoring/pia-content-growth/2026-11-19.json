@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-19",
+  "timezone": "Europe/Dublin",
+  "run_type": "pia_content_growth",
+  "topic_fingerprint": "2026-11-12-oireachtas-committee-amended-finance-bill-98a-pia-section27-death-estate",
+  "action": "substantive_canonical_guide_and_launch_tracker_update",
+  "status": "merged_git_pages_deployed_individual_public_fingerprint_not_verified",
+  "new_articles": 0,
+  "existing_guide_updates": 1,
+  "canonical_urls": [
+    "https://compound.ie/wealth/personal-investment-account-ireland/",
+    "https://compound.ie/pia/#pia-launch-tracker"
+  ],
+  "source_urls": [
+    "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_a/b98a26d.pdf",
+    "https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx",
+    "https://www.oireachtas.ie/en/bills/bill/2026/98/",
+    "https://www.aib.ie/make-a-plan/investments/personal-investment-account",
+    "https://personalbanking.bankofireland.com/save-and-invest/investments/personal-investment-account/",
+    "https://www.irishlife.ie/investments/pia/",
+    "https://www.ptsb.ie/saving-and-investing/investments/state-investment-account/",
+    "https://www.zurich.ie/blog/a-guide-to-irelands-new-investment-account/"
+  ],
+  "research": {
+    "verified_primary": "Official Oireachtas committee-amended Bill No. 98a released as version dated 12 November 2026; source was independently read 19 November. Proposed IIA appears as section 27 versus section 26 in initiated text.",
+    "legal_status": "Committee-amended draft verified, not enactment or commencement; latest final Bill stage still unverified as live Oireachtas landing page returned HTTP 403.",
+    "tax": "Amended text preserves proposed 1% charge on annual average value above €50,000 and up to €12,000 annual contributions; no enacted law implied.",
+    "distinct_reader_value": "Consolidated new source-backed estate/death procedures in the existing complete guide rather than duplicating its search intent.",
+    "death_provisions": "Proposed section 747Y: no contributions after death, personal representatives interim control, possible no-grant closure, transition deadline tied to grant or three years and max one year, tax reporting continues; not an inheritance-tax exemption.",
+    "provider_findings": "Original AIB, Bank of Ireland, Irish Life, PTSB and Zurich information pages reviewed. No complete priced IIA/PIA account-specific fee schedule or open applications independently verified.",
+    "source_blockers": [
+      "Oireachtas Bill 98 live listing HTTP 403; official amended Bill PDF directly available",
+      "No provider-specific numerical quotes confirmed"
+    ]
+  },
+  "tracker": {
+    "path": "content/pia-launch-tracker.yml",
+    "change": "Source-backed 12 November committee-amended milestone and updated headline only; enacted-law and provider-open entries remain unverified; target remains conditional 2027-07-01",
+    "global_checked_retained": "2026-11-15",
+    "why_not_advance_checked": "Current final Oireachtas status unavailable; cannot claim all tracker sources fully reverified",
+    "provider_dataset_changed": false,
+    "provider_csv_regeneration_required": false
+  },
+  "release_recovery": {
+    "prior_guide_updates_2026_11_16_17": "Source-backed passages were publicly confirmed on 18 November; no deployment retry indicated",
+    "asset_ad_checks": "Raw ad/CMP and OG/Twitter image fetch remained outstanding from previous verification; do not claim complete audit"
+  },
+  "duplication_checks": "Compared existing guide, /pia/ hub, /pia-calculator/, prior 16-18 November PIA ledgers, editor index and recent PRs. Material amended primary legal text expands established guide rather than adding duplicate new article.",
+  "image_policy": "Existing canonical guide image left unchanged, no new image introduced.",
+  "qa": {
+    "editorial": "Source-backed amendment terminology, source version, uncertainty and estate provisions checked manually",
+    "source_dates": "Initiated Bill 19 Oct; committee-amended version 12 Nov; Revenue notice 7 Oct; primary checked 19 Nov",
+    "tests": "CI run 44493727739: test and performance both success on exact PR head SHA 9c8d7f7c00e4a23574f87a39a80a7c6b5dca69b2; Github Pages build and deploy completed",
+    "live_guide_fingerprint": "Not independently confirmed: live web reader continued serving earlier 15 November legislative status, and did not show the 19 November section 747Y estate addition after merge",
+    "live_tracker_fingerprint": "Not independently confirmed: live web reader did not show 12 November committee-amended milestone after merge",
+    "ads_and_social": "Generic Pages site verification includes some canonical/ad checks but not this guide's exact live AdSense markup, CMP or social asset response; remain pending"
+  },
+  "work_branch": "automation/pia-committee-amended-bill-2026-11-19",
+  "production_branch": "claude/clever-babbage-uibieq",
+  "live_http_verified": false,
+  "verified_live_result": null,
+  "release": {
+    "pr_number": 183,
+    "pr_url": "https://github.com/davidomarayt/compound/pull/183",
+    "head_sha": "9c8d7f7c00e4a23574f87a39a80a7c6b5dca69b2",
+    "merge_sha": "76f62bef054547ceca33315c2fa3761137333f2c",
+    "merged_at_utc": "2026-11-19T09:18:56Z",
+    "required_pr_ci": {
+      "run_id": 44493727739,
+      "test": "success",
+      "performance": "success"
+    },
+    "github_pages": {
+      "run_id": 44495277037,
+      "url": "https://github.com/davidomarayt/compound/actions/runs/44495277037",
+      "build": "success",
+      "deploy": "success",
+      "general_verify_live": "success",
+      "finance_discovery_verify_live": "success",
+      "mobile_audit": "pending_at_reconciliation"
+    },
+    "note": "GitHub Pages checks verified general site and generic PIA canonical presence, not the exact new PIA text or tracker milestone"
+  },
+  "production_deployment_confirmed": true,
+  "production_deployment_note": "GitHub Pages deploy completed on merge SHA; new PIA-specific passage not yet independently verified publicly",
+  "follow_up": [
+    "Confirm the exact 19 November estate subsection and 12 November 98a tracker milestone on public canonical HTML after deployment/cache propagation, not merely generic HTTP 200",
+    "Check live guide OG/Twitter assets and AdSense script/CMP on the exact pages",
+    "Once verified, reconcile ledger without creating a competing article or resetting the global tracker source-check date"
+  ]
+}
