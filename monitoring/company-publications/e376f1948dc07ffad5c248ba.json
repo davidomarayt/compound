@@ -1,0 +1,77 @@
+{
+  "story_fingerprint": "e376f1948dc07ffad5c248ba",
+  "date": "2026-12-01",
+  "workflow": "daily_company_analysis",
+  "company": "Dollar Tree, Inc.",
+  "ticker": "DLTR",
+  "thesis": "Stripping out IEEPA tariff refunds and the reinvestment they funded, Dollar Tree's nine-month operating income still rose about 29%, but buybacks ran ahead of refund-adjusted cash generation.",
+  "article_path": "content/wealth/dollar-tree-tariff-refunds-underlying-profit.md",
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/935703/000093570326000136/ex991q3-26earningspressrel.htm",
+    "https://www.sec.gov/Archives/edgar/data/935703/000093570326000137/dltr-20261031.htm"
+  ],
+  "identity": {
+    "CIK": 935703,
+    "fiscal_period": "FY2026 Q3 (39 weeks)",
+    "period_end": "2026-10-31",
+    "release_accession": "0000935703-26-000136",
+    "10q_accession": "0000935703-26-000137",
+    "currency": "USD",
+    "basis": "continuing operations"
+  },
+  "claim_checks": [
+    "Refund claims 379.0m; received 372.4m plus 14.4m interest; 3.7m in Q3 so 368.7m earlier; remaining not material (10-Q tariff refunds note).",
+    "Reinvestment ~49.0m cost of sales + ~90.3m SG&A over 39 weeks; Q3 27.0m + 75.6m; $40m donation.",
+    "Op income 1,472.0m vs 958.4m (+53.6%); net refund effect 372.4-49.0-90.3 = 233.1m; ex-refund 1,238.9m (+29.3%) (Compound).",
+    "Q3 op income 308.6m vs 343.3m (-10.1%); add back net 98.9m = 407.5m (+18.7%) (Compound).",
+    "FY26 adj EPS guide 8.05-8.25 incl ~0.65; ex = 7.40-7.60; Q4 2.46-2.66 incl ~0.25 cost; YTD 0.90 benefit.",
+    "OCF continuing 1,940.8m incl 386.8m refunds+interest; capex 752.5m; OCF-capex 1,188.3m, ex-refund 801.5m (Compound); buybacks 12.9m shares for 1.4bn; cash 966m; 2.3bn authorisation.",
+    "Comps +4.0% YTD, +4.6% Q3 with traffic +3.8%; ~7,400 multi-price stores."
+  ],
+  "canonical_url": "https://compound.ie/wealth/dollar-tree-tariff-refunds-underlying-profit/",
+  "deduplication": "Checked EDITORIAL_TOPIC_INDEX.md, CONTENT_INVENTORY.md, data/content-inventory.json, company-publication ledgers for the past 14 days, Mag 8 and private-company schedules, and open PRs #374-#376 (Chagee, Amazon, Intuit, in progress today). No existing article on this company question; distinct from the 30 November batch (Agilent, Abercrombie, Dick's).",
+  "candidate_review": {
+    "screened": [
+      "Rubrik (verified; held because no licensed company-specific photograph could be found)",
+      "Dycom Industries (selected)",
+      "Embecta (selected)",
+      "Dollar Tree (selected)",
+      "Ambarella",
+      "Nutanix",
+      "CleanSpark",
+      "Kohl's",
+      "Titan Machinery",
+      "Movado"
+    ],
+    "rotation": "Industrial contractor, medical supplies and discount retail; none covered in the previous run."
+  },
+  "status": "published",
+  "verified_live": true,
+  "human_reviewed": false,
+  "independent_qa": "Key figures re-checked against the SEC documents in source_urls on 2026-12-01. Automated review only.",
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Interior_of_a_Dollar_Tree_discount_store_in_Greenville,_South_Carolina_01.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/45/Interior_of_a_Dollar_Tree_discount_store_in_Greenville%2C_South_Carolina_01.jpg",
+    "author": "Harrison Keely",
+    "license": "CC BY 4.0",
+    "date": "2025-08-31",
+    "note": "Authentic Dollar Tree store interior.",
+    "pipeline": "Pinned via hero_image_url; downloaded by the site build (Wikimedia upload host returned HTTP 429 to this session). Visual inspection of the rendered cover and social image is part of live verification.",
+    "live_cover_sha256": "cb4ec481795e29062fc07a90bc4ba0068bf44bab82bf6dec1293fa2d363fb6e3",
+    "visual_inspection": "passed: rendered 1200x675 social image inspected 2026-12-01"
+  },
+  "release_pr": 383,
+  "merge_commit": "9d8a212c63dc46678fe3b8de8e585d48f7c6667c",
+  "live_verification": {
+    "checked_at": "2026-12-01T12:05Z",
+    "site_run": 46636546434,
+    "site_jobs": "build, deploy, verify-live, mobile-audit and verify-finance-discovery all succeeded",
+    "http": 200,
+    "canonical": true,
+    "og_image": "200 image/webp 1200x675",
+    "hero": "200 image/jpeg",
+    "ad_loader": true,
+    "credit_rendered": true,
+    "profile_or_hub_link": true
+  }
+}

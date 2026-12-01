@@ -1,6 +1,6 @@
 # Compound.ie — Quick Editorial Topic Index
 
-Updated: 2026-11-30 | Automatically rebuilt from published source
+Updated: 2026-12-01 | Automatically rebuilt from published source
 
 **Before recommending a new article:** search this page by keyword, synonym,
 and reader question. An existing article or tool may already cover the idea.
@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 494 published articles and guides, 69 tools,
+**Included:** 505 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -43,6 +43,7 @@ For the complete register (including 510+ company profiles), open
 - [Anthropic IPO: $83 Offer, $111.50 Opening and $97.17 First Close](https://compound.ie/news/anthropic-ipo-pricing-nasdaq/) — **Wealth**
 - [Anthropic Lets Customers Pay for Claude Usage Inside Other Apps. Who Keeps the Margin?](https://compound.ie/wealth/anthropic-linked-billing-api-customer-pays-agent-economics/) — **Wealth**
 - [Anthropic Rebuilt Its Messages API in Rust: What a 70% CPU Cut Does, and Does Not, Mean for ANT](https://compound.ie/wealth/anthropic-messages-api-rust-migration-serving-cost-economics/) — **Wealth**
+- [Anthropic retired Claude Sonnet 4.5 yesterday. Why the cheaper replacement is not a third cheaper](https://compound.ie/wealth/anthropic-sonnet-4-5-retirement-migration-economics/) — **Wealth**
 - [Anthropic Wants Claude to Work During Meetings. Will That Reduce the Follow-Up?](https://compound.ie/wealth/anthropic-claude-meetings-live-work-enterprise-economics/) — **Wealth**
 - [Anthropic's Always-On Agent Blueprint: The Hidden Costs Are Permissions and Recovery](https://compound.ie/wealth/anthropic-always-on-agents-business-case-permissions-cost/) — **Wealth**
 - [Anthropic's Anvil Found AI Safeguard Gaps Faster Than Human Testers. What Is That Worth?](https://compound.ie/wealth/anthropic-anvil-automated-red-teaming-safety-economics/) — **Wealth**
@@ -51,6 +52,7 @@ For the complete register (including 510+ company profiles), open
 - [Anthropic's Fable and Mythos 5.2: The Expensive Model Is Not Always the Best Deal](https://compound.ie/wealth/anthropic-fable-mythos-52-pricing-routing-economics/) — **Wealth**
 - [Anthropic's Self-Hosted Agents Shift the Security Boundary—and the Operating Bill](https://compound.ie/wealth/anthropic-self-hosted-managed-agents-enterprise-control-economics/) — **Wealth**
 - [Anthropic’s $80.7 Billion Loss: The Real Question Is the IPO Price](https://compound.ie/wealth/anthropic-loss-ipo-valuation/) — **Wealth**
+- [Anthropic’s Encryption Breakthrough: What Claude Discovered and Why It Matters](https://compound.ie/news/anthropic-encryption-breakthrough/) — **Wealth**
 - [Antifungal medicines: is the infection on skin, nails or in the mouth?](https://compound.ie/health/medicines/antifungal-medicines/) — **Health**
 - [Apple Stock Guide: iPhone, Services, Buybacks and Valuation](https://compound.ie/wealth/apple-iphone-services-profit-2026/) — **Wealth**
 - [Apple's earnings growth: what remains after the tariff-refund boost?](https://compound.ie/wealth/apple-earnings-tariff-refunds-services/) — **Wealth**
@@ -82,6 +84,7 @@ For the complete register (including 510+ company profiles), open
 - [ByteDance's Reported $400 Billion Buyback Is a Liquidity Deal, Not an IPO](https://compound.ie/wealth/bytedance-400-billion-buyback-private-ipo-liquidity/) — **Wealth**
 - [Can cetirizine make me drowsy?](https://compound.ie/health/medicines/cetirizine/) — **Health**
 - [Can diazepam still affect me the next morning?](https://compound.ie/health/medicines/diazepam/) — **Health**
+- [Can Embecta pay down its debt while earnings fall?](https://compound.ie/wealth/embecta-debt-paydown-earnings-guidance/) — **Wealth**
 - [Can I take ibuprofen with my other medicines?](https://compound.ie/health/medicines/ibuprofen/) — **Health**
 - [Can Xbox grow again while Microsoft sells fewer consoles?](https://compound.ie/wealth/microsoft-xbox-content-recovery/) — **Wealth**
 - [Canva Now Lets Users Turn Off Generative AI. Could More Choice Be Good for Its Business?](https://compound.ie/wealth/canva-ai-controls-opt-out-creator-economics/) — **Wealth**
@@ -125,6 +128,7 @@ For the complete register (including 510+ company profiles), open
 - [Does my cold or flu medicine already contain paracetamol?](https://compound.ie/health/medicines/paracetamol/) — **Health**
 - [Dublin Theatre Festival 2026: what’s on, when it runs and how to plan a visit](https://compound.ie/news/dublin-theatre-festival-2026-guide/) — **Life**
 - [Duke Energy Is Spending $12.6 Billion Before the New Load Arrives. Who Funds the Gap?](https://compound.ie/wealth/duke-energy-capital-spending-load-growth/) — **Wealth**
+- [Dycom’s record backlog is not yet turning into cash](https://compound.ie/wealth/dycom-receivables-cash-conversion/) — **Wealth**
 - [East- and West-Facing Solar Panels in Ireland: Are They Worth It?](https://compound.ie/wealth/east-west-facing-solar-panels-ireland/) — **Wealth**
 - [ECB Holds Rates as Lagarde Announces Departure: What It Means for Your Money](https://compound.ie/news/ecb-rates-lagarde-departure-ireland-october-2026/) — **Wealth**
 - [El Niño could be one of the strongest on record — what it actually means for Ireland](https://compound.ie/news/el-nino-2026-ireland-weather-food-transport/) — **Life**
@@ -153,6 +157,7 @@ For the complete register (including 510+ company profiles), open
 - [Garage Conversion & Change of Use Planning Permission Ireland](https://compound.ie/wealth/garage-conversion-change-of-use-planning-ireland/) — **Wealth**
 - [Gartner’s Contract Value Is Growing Slowly. Are Buybacks Doing Too Much Work?](https://compound.ie/wealth/gartner-contract-value-buybacks/) — **Wealth**
 - [GE Vernova: The $197 Billion Backlog Still Has to Become Profit](https://compound.ie/wealth/ge-vernova-backlog-cash-flow/) — **Wealth**
+- [Gemini 4 on Databricks just doubled in price. What the end of a launch discount tests](https://compound.ie/wealth/databricks-gemini-4-promotion-ends-ai-gateway-pricing/) — **Wealth**
 - [Gift Tax in Ireland 2027: How Much Can You Give Tax-Free?](https://compound.ie/wealth/gift-tax-ireland/) — **Wealth**
 - [Gift Voucher Problems: The Rights Irish Shoppers Can Actually Enforce](https://compound.ie/news/irish-gift-voucher-rights-ccpc-2026/) — **Wealth**
 - [Gilead Earnings: Strong HIV Sales, but Acquisitions Reshape the Profit Story](https://compound.ie/wealth/gilead-earnings-hiv-growth-acquisition-cost/) — **Wealth**
@@ -185,6 +190,7 @@ For the complete register (including 510+ company profiles), open
 - [How much electricity does an Irish home use? A practical 2026 guide](https://compound.ie/wealth/average-home-electricity-use-ireland/) — **Wealth**
 - [How much extra should I get for working a Sunday in Ireland?](https://compound.ie/wealth/sunday-premium-pay-ireland/) — **Wealth**
 - [How much of Apple’s next year of sales is already on the books?](https://compound.ie/wealth/apple-deferred-revenue/) — **Wealth**
+- [How much of Dollar Tree’s profit jump came from tariff refunds?](https://compound.ie/wealth/dollar-tree-tariff-refunds-underlying-profit/) — **Wealth**
 - [How much protein do you actually need? An Irish evidence-based guide](https://compound.ie/health/how-much-protein-do-you-need-ireland/) — **Health**
 - [How Much Should I Contribute to My Pension in Ireland?](https://compound.ie/wealth/how-much-pension-contribute-ireland/) — **Wealth**
 - [How Much Should You Invest Each Month in Ireland?](https://compound.ie/wealth/how-much-to-invest-per-month-ireland/) — **Wealth**
@@ -235,6 +241,7 @@ For the complete register (including 510+ company profiles), open
 - [Irish housing market is cooling — but buyers are not suddenly getting cheap homes](https://compound.ie/news/ireland-house-prices-cooling-daft-dublin-2026/) — **Wealth**
 - [Irish milk prices set to fall 18.1% as fertiliser costs rise, CSO estimates](https://compound.ie/news/irish-farm-prices-2026-milk-fertiliser-cso/) — **Wealth**
 - [Irish pyrite scheme closes to applications on 30 November: what to finish today](https://compound.ie/news/pyrite-scheme-closing-date/) — **Wealth**
+- [Irish savers added €8.2bn in a year. Most of it went where banks pay 0.23%](https://compound.ie/news/irish-household-deposits-october-2026/) — **Wealth**
 - [Irish Tolls Rise in January 2027: M50 Up, Port Tunnel €15, M3 Cars Spared](https://compound.ie/news/ireland-toll-increases-2027/) — **Wealth**
 - [Is Claude Sabotaging ML Research? What Anthropic Actually Limits, and Why It Matters for ANT](https://compound.ie/wealth/anthropic-claude-ml-research-limits-sabotage-claims-customer-trust/) — **Wealth**
 - [Is it financially worth returning to work after having children in Ireland?](https://compound.ie/wealth/returning-to-work-childcare-costs-ireland/) — **Wealth**
@@ -319,6 +326,7 @@ For the complete register (including 510+ company profiles), open
 - [OpenAI Is Building a Business Channel Inside ChatGPT. Who Captures the Value?](https://compound.ie/wealth/openai-business-agents-chatgpt-merchant-economics-2026/) — **Wealth**
 - [OpenAI Launches GPT-6.2 Astra and Sol: The Cost of the New AI Race](https://compound.ie/news/openai-gpt-6-2-astra-sol-pricing-performance-2026/) — **Wealth**
 - [OpenAI Says NATO Used Up to 300 Billion Tokens a Month. What Does That Prove?](https://compound.ie/wealth/openai-nato-cybersecurity-300-billion-tokens-economics/) — **Wealth**
+- [OpenAI switched off Agent Builder and Evals. Fine-tuning is next](https://compound.ie/wealth/openai-developer-platform-shutdowns-fine-tuning/) — **Wealth**
 - [OpenAI Tested AI on 100 Real Lab Tasks. The Hard Problem Is Knowing When Not to Trust It](https://compound.ie/wealth/openai-biobasicsbench-wet-lab-ai-evidence-reliability/) — **Wealth**
 - [OpenAI Wants a Shared AI Capability Meter. Could It Change the Economics of the Model Race?](https://compound.ie/wealth/openai-perplexity-ai-safety-thresholds-business-economics/) — **Wealth**
 - [OpenAI's Accounting Plugin: Can AI Reconcile the Books Without Creating New Errors?](https://compound.ie/wealth/openai-accounting-plugin-bookkeeping-controls-economics/) — **Wealth**
@@ -446,10 +454,12 @@ For the complete register (including 510+ company profiles), open
 - [WeRide Says One Robotaxi Market Has Positive Unit Economics. Can the Whole Business Follow?](https://compound.ie/wealth/weride-robotaxi-unit-economics/) — **Wealth**
 - [Western Digital Earnings: The AI Storage Boom Is Turning Into Cash](https://compound.ie/wealth/western-digital-earnings-ai-storage-cash-flow/) — **Wealth**
 - [What did Lilly gain by accepting a lower Mounjaro price in China?](https://compound.ie/wealth/lilly-mounjaro-china-reimbursement/) — **Wealth**
+- [What does an eight-minute AI support call cost with OpenAI?](https://compound.ie/wealth/openai-voice-standby-cost/) — **Wealth**
 - [What does Nvidia’s $2.94 billion warranty reserve tell investors?](https://compound.ie/wealth/nvidia-warranty-reserve/) — **Wealth**
 - [What Happens If You Die Without a Will in Ireland?](https://compound.ie/wealth/what-happens-if-you-die-without-a-will-ireland/) — **Wealth**
 - [What Happens If You Put More Than €12,000 Into a PIA?](https://compound.ie/wealth/pia-over-12000-limit/) — **Wealth**
 - [What Happens to a PIA When Someone Dies?](https://compound.ie/wealth/pia-death-inheritance-ireland/) — **Wealth**
+- [What Happens to Tax When Your PIA Loses Money?](https://compound.ie/wealth/pia-losses-falling-markets-ireland/) — **Wealth**
 - [What Happens to Your PIA If You Move Abroad?](https://compound.ie/wealth/pia-moving-abroad-ireland/) — **Wealth**
 - [What happens when you stop taking a GLP-1 medicine?](https://compound.ie/health/stopping-glp1-weight-regain/) — **Health**
 - [What if antidepressant side effects appear before I feel better?](https://compound.ie/health/medicines/antidepressants/) — **Health**
@@ -487,6 +497,7 @@ For the complete register (including 510+ company profiles), open
 - [Why have I been prescribed low-dose aspirin?](https://compound.ie/health/medicines/low-dose-aspirin/) — **Health**
 - [Why HP’s printers earned more than twice as much as its PCs](https://compound.ie/wealth/hp-printing-pc-profit-mix/) — **Wealth**
 - [Why might my antibiotic change after a test?](https://compound.ie/health/medicines/antibiotics/) — **Health**
+- [Why Revolut’s Lithuanian credit card discount can outlast its December campaign](https://compound.ie/wealth/revolut-lithuania-credit-card-pricing/) — **Wealth**
 - [Why Some of Lilly's 2026 Deals Hit Its Adjusted EPS and Bigger Ones Did Not](https://compound.ie/wealth/lilly-deal-charges-earnings/) — **Wealth**
 - [Why SpaceX’s Lenders Reportedly Want Its AI Chips to Stay on Earth](https://compound.ie/news/spacex-gpu-financing-orbit-collateral/) — **Wealth**
 - [Why you feel more tired in autumn: what darker days do to sleep and mood](https://compound.ie/life/why-you-feel-tired-in-autumn-dark-evenings-ireland/) — **Life**

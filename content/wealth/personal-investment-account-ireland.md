@@ -769,7 +769,7 @@ No pension-style upfront income-tax relief has been announced for PIA contributi
 
 ### Investment risk remains
 
-The wrapper does not protect you from market losses.
+The wrapper does not protect you from market losses. Under the Dáil-passed text, a loss inside the account also gets no tax relief, and the 1% charge above €50,000 can still apply in a falling year. See [what happens to tax when your PIA loses money](/wealth/pia-losses-falling-markets-ireland/).
 
 ### Fees could determine real value
 
