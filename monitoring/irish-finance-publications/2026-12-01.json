@@ -3,7 +3,7 @@
   "edition": "morning",
   "timezone": "Europe/Dublin",
   "news_search_cutoff": "2026-12-01T10:30:00+00:00",
-  "confirmed_live_new_articles": 0,
+  "confirmed_live_new_articles": 1,
   "articles": [
     {
       "topic": "Irish household deposits reach €178.7bn (Central Bank Money and Banking Statistics, October 2026): €6.5bn of €8.2bn annual growth in overnight deposits averaging 0.23%",
@@ -18,7 +18,7 @@
         "https://www.depositguarantee.ie/"
       ],
       "edition": "morning",
-      "status": "pending_merge",
+      "status": "verified_live",
       "action": "new_article",
       "claim_checks": [
         "Central Bank Oct 2026 PDF: stock €178.7bn; +€1.7bn in month; +€8.2bn / 4.8% annual; overnight annual flow €6.5bn; agreed maturity up to 2y €1.3bn (highlights page; section 2 text misprints as €1.3 million, not used); notice €560m; lowest annual increase since August 2026. 6.5/8.2 = 79%.",
@@ -28,7 +28,7 @@
       ],
       "image_source": "https://www.geograph.org.uk/photo/5920317",
       "image_credit": "P L Chadwick, Permanent TSB, Davitt's Quay, Dungarvan, Co. Waterford / Geograph (also on Wikimedia Commons). CC BY-SA 2.0. Archival photograph, 7 September 2018. Resized and cropped under the same licence.",
-      "live_check": null
+      "live_check": "HTTP 200 with matching <title>, canonical link, ad loader and Discover og:image at canonical URL, 2026-12-01 10:25 Europe/Dublin"
     }
   ],
   "skipped": [
@@ -37,8 +37,11 @@
     "No other verified Irish household-money release in the past 48 hours from CSO, Revenue, CCPC, CRU or Central Bank that is not already covered (CCPC Christmas survey and HICP flash were published 30 Nov)."
   ],
   "publication": {
-    "pr": null,
-    "merge_commit": null,
+    "pr": 378,
+    "merge_commit": "be77e3a7be2ebba45ec05a15915f36654d16f015",
+    "tested_head": "d72a7e2e8898af280eabb0217e51d26dba6992dd",
+    "site_deploy_run": "https://github.com/davidomarayt/compound/actions/runs/46625441684",
+    "verified_live_at": "2026-12-01T10:25:54Z",
     "human_reviewed": false
   }
 }
