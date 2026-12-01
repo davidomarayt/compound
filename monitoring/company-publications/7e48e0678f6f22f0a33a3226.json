@@ -1,0 +1,77 @@
+{
+  "story_fingerprint": "7e48e0678f6f22f0a33a3226",
+  "date": "2026-12-01",
+  "workflow": "daily_company_analysis",
+  "company": "Embecta Corp.",
+  "ticker": "EMBC",
+  "thesis": "Embecta's debt reduction must be funded from falling free cash flow while 2027 guidance points to lower adjusted earnings and tighter lender terms.",
+  "article_path": "content/wealth/embecta-debt-paydown-earnings-guidance.md",
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1872789/000187278926000037/q42026ex-991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1872789/000187278926000033/embc-20260630.htm"
+  ],
+  "identity": {
+    "CIK": 1872789,
+    "fiscal_period": "FY2026 Q4 and full year",
+    "period_end": "2026-09-30",
+    "release_accession": "0001872789-26-000037",
+    "10q_accession": "0001872789-26-000033",
+    "currency": "USD"
+  },
+  "claim_checks": [
+    "Debt principal 1,432m and cash+restricted 187.8m at 30 Sep 2026 (release liquidity section).",
+    "FCF 112.9m vs 182.4m; OCF 126.2m vs 191.7m; receivables -46.8m; net interest 96.1m; adj EBITDA 343.1m vs 415.3m.",
+    "1,432/343.1 = 4.17x; (1,432-187.8)/343.1 = 3.63x; 1,432/112.9 = 12.7 years (Compound, not covenant definitions).",
+    "Repayments 79.8m term + 85.2m revolver = 165.0m; revolver draw 180m; Owen Mumford 133.1m net of cash; debt carrying 1,418.7m vs 1,398.2m.",
+    "June 30 principal 639.4+500+200+129.9 = 1,469.3m (10-Q Note 13).",
+    "Amended credit agreement: revolver 500m to 310m, 210m extended to Dec 2028; first-lien net leverage max 4.75x stepping to 3.75x from Apr 2028; interest cover 2.5x to 3.0x from Jan 2028; monthly liquidity reporting (10-Q).",
+    "FY27 guidance revenue 1,070-1,090m, adj op margin 21.25-22.75% vs 26.1%, adj EPS 1.60-1.90 vs 2.23 (midpoint 1.75 = -21.5%).",
+    "US revenue -14.5% reported, -16.9% organic cc; pen needles -9.3%; Q4 tax benefit 20.8m; adjusted NI 40.7m; dividends 18.9m vs 35.0m; buybacks 16.6m."
+  ],
+  "canonical_url": "https://compound.ie/wealth/embecta-debt-paydown-earnings-guidance/",
+  "deduplication": "Checked EDITORIAL_TOPIC_INDEX.md, CONTENT_INVENTORY.md, data/content-inventory.json, company-publication ledgers for the past 14 days, Mag 8 and private-company schedules, and open PRs #374-#376 (Chagee, Amazon, Intuit, in progress today). No existing article on this company question; distinct from the 30 November batch (Agilent, Abercrombie, Dick's).",
+  "candidate_review": {
+    "screened": [
+      "Rubrik (verified; held because no licensed company-specific photograph could be found)",
+      "Dycom Industries (selected)",
+      "Embecta (selected)",
+      "Dollar Tree (selected)",
+      "Ambarella",
+      "Nutanix",
+      "CleanSpark",
+      "Kohl's",
+      "Titan Machinery",
+      "Movado"
+    ],
+    "rotation": "Industrial contractor, medical supplies and discount retail; none covered in the previous run."
+  },
+  "status": "published",
+  "verified_live": true,
+  "human_reviewed": false,
+  "independent_qa": "Key figures re-checked against the SEC documents in source_urls on 2026-12-01. Automated review only.",
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Accu-Fine_Pen_Needle_4_mm,_32_G_and_Accu-Fine_Pen_Needle_6_mm,_31_G_next_to_eachother.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Accu-Fine_Pen_Needle_4_mm%2C_32_G_and_Accu-Fine_Pen_Needle_6_mm%2C_31_G_next_to_eachother.jpg",
+    "author": "Marius Vassnes",
+    "license": "CC BY-SA 4.0",
+    "date": "2022-12-26",
+    "note": "Representative pen needles of another brand; not Embecta products.",
+    "pipeline": "Pinned via hero_image_url; downloaded by the site build (Wikimedia upload host returned HTTP 429 to this session). Visual inspection of the rendered cover and social image is part of live verification.",
+    "live_cover_sha256": "834f5a2c6708e963e64548dc709c04d6bd962058a07f1500a12599f161af93c5",
+    "visual_inspection": "passed: rendered 1200x675 social image inspected 2026-12-01"
+  },
+  "release_pr": 383,
+  "merge_commit": "9d8a212c63dc46678fe3b8de8e585d48f7c6667c",
+  "live_verification": {
+    "checked_at": "2026-12-01T12:05Z",
+    "site_run": 46636546434,
+    "site_jobs": "build, deploy, verify-live, mobile-audit and verify-finance-discovery all succeeded",
+    "http": 200,
+    "canonical": true,
+    "og_image": "200 image/webp 1200x675",
+    "hero": "200 image/jpeg",
+    "ad_loader": true,
+    "credit_rendered": true,
+    "profile_or_hub_link": true
+  }
+}

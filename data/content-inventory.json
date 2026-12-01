@@ -751,6 +751,25 @@
         "status": "published"
       },
       {
+        "title": "Anthropic’s Encryption Breakthrough: What Claude Discovered and Why It Matters",
+        "url": "/news/anthropic-encryption-breakthrough/",
+        "source": "content/wealth/anthropic-encryption-breakthrough.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "anthropic-encryption-breakthrough",
+        "date": "2026-12-01",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "news",
+          "company-anthropic",
+          "stock-ant",
+          "artificial-intelligence",
+          "cybersecurity"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Antifungal medicines: is the infection on skin, nails or in the mouth?",
         "url": "/health/medicines/antifungal-medicines/",
         "source": "content/health/antifungal-medicines.md",
@@ -1319,6 +1338,23 @@
         "tags": [
           "medicines",
           "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Can Embecta pay down its debt while earnings fall?",
+        "url": "/wealth/embecta-debt-paydown-earnings-guidance/",
+        "source": "content/wealth/embecta-debt-paydown-earnings-guidance.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "embecta-debt-paydown-earnings-guidance",
+        "date": "2026-12-01",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "embc"
         ],
         "status": "published"
       },
@@ -2129,6 +2165,23 @@
         "status": "published"
       },
       {
+        "title": "Dycom’s record backlog is not yet turning into cash",
+        "url": "/wealth/dycom-receivables-cash-conversion/",
+        "source": "content/wealth/dycom-receivables-cash-conversion.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "dycom-receivables-cash-conversion",
+        "date": "2026-12-01",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "dy"
+        ],
+        "status": "published"
+      },
+      {
         "title": "East- and West-Facing Solar Panels in Ireland: Are They Worth It?",
         "url": "/wealth/east-west-facing-solar-panels-ireland/",
         "source": "content/wealth/east-west-facing-solar-panels-ireland.md",
@@ -2671,6 +2724,26 @@
           "stocks",
           "company-research",
           "gev"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Gemini 4 on Databricks just doubled in price. What the end of a launch discount tests",
+        "url": "/wealth/databricks-gemini-4-promotion-ends-ai-gateway-pricing/",
+        "source": "content/wealth/databricks-gemini-4-promotion-ends-ai-gateway-pricing.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "databricks-gemini-4-promotion-ends-ai-gateway-pricing",
+        "date": "2026-12-01",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "private-company",
+          "company-databricks",
+          "databricks",
+          "artificial-intelligence",
+          "cloud-economics"
         ],
         "status": "published"
       },
@@ -3276,6 +3349,24 @@
           "aapl",
           "stock-aapl",
           "mag8-analysis"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "How much of Dollar Tree’s profit jump came from tariff refunds?",
+        "url": "/wealth/dollar-tree-tariff-refunds-underlying-profit/",
+        "source": "content/wealth/dollar-tree-tariff-refunds-underlying-profit.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "dollar-tree-tariff-refunds-underlying-profit",
+        "date": "2026-12-01",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "stock-dltr",
+          "dltr"
         ],
         "status": "published"
       },
@@ -4266,6 +4357,25 @@
           "personal-finance",
           "housing",
           "pyrite"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Irish savers added €8.2bn in a year. Most of it went where banks pay 0.23%",
+        "url": "/news/irish-household-deposits-october-2026/",
+        "source": "content/wealth/irish-household-deposits-october-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "irish-household-deposits-october-2026",
+        "date": "2026-12-01",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "savings",
+          "deposits",
+          "personal-finance",
+          "central-bank"
         ],
         "status": "published"
       },
@@ -8413,6 +8523,27 @@
           "probate",
           "inheritance",
           "executor",
+          "investment-tax",
+          "finance-bill-2026",
+          "ireland"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "What Happens to Tax When Your PIA Loses Money?",
+        "url": "/wealth/pia-losses-falling-markets-ireland/",
+        "source": "content/wealth/pia-losses-falling-markets-ireland.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "pia-losses-falling-markets-ireland",
+        "date": "2026-12-01",
+        "reviewed": "",
+        "tags": [
+          "pia-ireland",
+          "personal-investment-account",
+          "individual-investment-account",
+          "capital-gains-tax",
+          "losses",
           "investment-tax",
           "finance-bill-2026",
           "ireland"
