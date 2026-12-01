@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 498
+- Published editorial articles and guides: 500
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -116,7 +116,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 377
+## Wealth articles and guides — 379
 
 - [A 2-Point Rate Shock Could Add Over €200 for One in Five Exposed Mortgage Borrowers](https://compound.ie/news/irish-mortgage-rate-stress-central-bank-2026/)
 - [AIB Cuts Four-Year Fixed Mortgage Rates by Up to 0.35%: What You Could Save](https://compound.ie/news/aib-mortgage-rate-cut-october-2026/)
@@ -148,6 +148,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Anthropic's Fable and Mythos 5.2: The Expensive Model Is Not Always the Best Deal](https://compound.ie/wealth/anthropic-fable-mythos-52-pricing-routing-economics/)
 - [Anthropic's Self-Hosted Agents Shift the Security Boundary—and the Operating Bill](https://compound.ie/wealth/anthropic-self-hosted-managed-agents-enterprise-control-economics/)
 - [Anthropic’s $80.7 Billion Loss: The Real Question Is the IPO Price](https://compound.ie/wealth/anthropic-loss-ipo-valuation/)
+- [Anthropic’s Encryption Breakthrough: What Claude Discovered and Why It Matters](https://compound.ie/news/anthropic-encryption-breakthrough/)
 - [Apple Stock Guide: iPhone, Services, Buybacks and Valuation](https://compound.ie/wealth/apple-iphone-services-profit-2026/)
 - [Apple's earnings growth: what remains after the tariff-refund boost?](https://compound.ie/wealth/apple-earnings-tariff-refunds-services/)
 - [Apple’s $39.9 Billion Vendor Receivables: How Much Sits With Two Manufacturers?](https://compound.ie/wealth/apple-vendor-receivables-concentration/)
@@ -233,6 +234,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Garage Conversion & Change of Use Planning Permission Ireland](https://compound.ie/wealth/garage-conversion-change-of-use-planning-ireland/)
 - [Gartner’s Contract Value Is Growing Slowly. Are Buybacks Doing Too Much Work?](https://compound.ie/wealth/gartner-contract-value-buybacks/)
 - [GE Vernova: The $197 Billion Backlog Still Has to Become Profit](https://compound.ie/wealth/ge-vernova-backlog-cash-flow/)
+- [Gemini 4 on Databricks just doubled in price. What the end of a launch discount tests](https://compound.ie/wealth/databricks-gemini-4-promotion-ends-ai-gateway-pricing/)
 - [Gift Tax in Ireland 2027: How Much Can You Give Tax-Free?](https://compound.ie/wealth/gift-tax-ireland/)
 - [Gift Voucher Problems: The Rights Irish Shoppers Can Actually Enforce](https://compound.ie/news/irish-gift-voucher-rights-ccpc-2026/)
 - [Gilead Earnings: Strong HIV Sales, but Acquisitions Reshape the Profit Story](https://compound.ie/wealth/gilead-earnings-hiv-growth-acquisition-cost/)

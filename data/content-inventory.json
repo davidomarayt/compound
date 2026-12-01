@@ -751,6 +751,25 @@
         "status": "published"
       },
       {
+        "title": "Anthropic’s Encryption Breakthrough: What Claude Discovered and Why It Matters",
+        "url": "/news/anthropic-encryption-breakthrough/",
+        "source": "content/wealth/anthropic-encryption-breakthrough.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "anthropic-encryption-breakthrough",
+        "date": "2026-12-01",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "news",
+          "company-anthropic",
+          "stock-ant",
+          "artificial-intelligence",
+          "cybersecurity"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Antifungal medicines: is the infection on skin, nails or in the mouth?",
         "url": "/health/medicines/antifungal-medicines/",
         "source": "content/health/antifungal-medicines.md",
@@ -2671,6 +2690,26 @@
           "stocks",
           "company-research",
           "gev"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Gemini 4 on Databricks just doubled in price. What the end of a launch discount tests",
+        "url": "/wealth/databricks-gemini-4-promotion-ends-ai-gateway-pricing/",
+        "source": "content/wealth/databricks-gemini-4-promotion-ends-ai-gateway-pricing.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "databricks-gemini-4-promotion-ends-ai-gateway-pricing",
+        "date": "2026-12-01",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "private-company",
+          "company-databricks",
+          "databricks",
+          "artificial-intelligence",
+          "cloud-economics"
         ],
         "status": "published"
       },
