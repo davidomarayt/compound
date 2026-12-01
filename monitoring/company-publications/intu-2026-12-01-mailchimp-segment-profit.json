@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Europe/Dublin",
+  "series": "daily-company-analysis",
+  "ticker": "INTU",
+  "company": "Intuit Inc.",
+  "status": "held-for-review",
+  "publication_state": "awaiting_exact_head_ci_and_render_verification",
+  "new_articles_published": 0,
+  "canonical_updates_published": 0,
+  "article_path": "content/wealth/intuit-mailchimp-sale-segment-profit.md",
+  "canonical_url": "https://compound.ie/wealth/intuit-mailchimp-sale-segment-profit/",
+  "story_fingerprint": "INTU-FY27Q1-mailchimp-recast-segment-margin-disposal-buybacks",
+  "duplicate_checks": [
+    "Company inventory and topic index checked; no existing Intuit article matching this topic and stock profile exists.",
+    "Distinct from Chagee revenue mix and Amazon lease commitments."
+  ],
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/896878/000089687826000045/intu-20261031.htm",
+    "https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000043/fy27q1earningspressrelease.htm"
+  ],
+  "claim_checks": [
+    "313-317=-4;111-178=-67;202-139=63. Margins 139/317=43.85%;202/313=64.54%; difference 20.69 percentage points.",
+    "31+19+8=58; 67-58=9 net other cost movements.",
+    "3680/(4*202)=4.55; expressly not standalone valuation.",
+    "Illustrative EPS change 0.95/0.97-1=-2.06%; not forecast.",
+    "Closing conditional; signing cash $3.31bn and equity $368m; Q1 no disposal gain or loss, guidance excludes sale."
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:2700coastavenue.jpg",
+    "credit": "Coolcaesar",
+    "license": "CC BY-SA 4.0",
+    "capture_date": "2017-04-29",
+    "original_visually_inspected": true
+  },
+  "editorial_qa": {
+    "human_reviewed_by": null,
+    "release_gates_pending": [
+      "Independent editorial QA",
+      "Local tests/build (checkout DNS failure)",
+      "Exact-head CI",
+      "Rendered cover/social and ad verification",
+      "Live deployment verification"
+    ]
+  },
+  "outcome_notes": "Not merged. Standard ads and consent unchanged."
+}
