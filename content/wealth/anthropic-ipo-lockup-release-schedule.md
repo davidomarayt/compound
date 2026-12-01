@@ -7,7 +7,7 @@ pillar: wealth
 draft: false
 publication_status: published
 date: '2026-11-19'
-research_checked: '2026-11-19'
+research_checked: '2026-11-30'
 editorial_review_status: pending
 summary: ANT opened 34.3% above its $83 IPO price. See all 23 Anthropic lock-up tranches, the next release date and the biggest 2027 unlocks.
 meta_description: ANT opened 34.3% above its $83 IPO price. See all 23 Anthropic lock-up tranches, the next release date and the biggest 2027 unlocks.
@@ -16,6 +16,7 @@ tags:
 - finance
 - anthropic
 - company-anthropic
+- stock-ant
 - ipo
 - nasdaq
 - investing
@@ -30,6 +31,8 @@ image_alt: The illuminated Nasdaq MarketSite sign above Times Square in New York
 image_credit: Ajay Suresh via Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Archival photograph from 20 June 2019, resized for publication.
 image_source: https://commons.wikimedia.org/wiki/File:NASDAQ_MarketWatch_(48105831361).jpg
 sources:
+- title: Anthropic closing Form 8-K, filed 25 November 2026
+  url: https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm
 - title: SEC — Anthropic final IPO prospectus, shares eligible for future sale and underwriting
   url: https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
 - title: Barron’s — opening trade and time, 19 November 2026
@@ -42,6 +45,12 @@ sources:
 <p>Anthropic began trading on the Nasdaq Global Select Market under the ticker <strong>ANT</strong> on Thursday, 19 November. Its first trade was <strong>$111.50</strong>, a gain of <strong>$28.50 per share, or 34.3%</strong>, over the $83 IPO price. Barron’s reported that the stock opened at 11:48 a.m. New York time, or 4:48 p.m. in Ireland. <a href="https://www.barrons.com/livecoverage/ipo-anthropic-claude-stock-price-ticker/card/trading-begins--TRJxXbELHbbrMH3SBlW3">Barron’s</a> · <a href="https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/">Reuters</a></p>
 
 <p>The next date for ANT investors is <strong>15 December 2026</strong>, when up to 303 million shares are scheduled to become eligible for resale. It is the second of 23 tranches in the final prospectus. The largest single release, up to <strong>3 billion shares</strong>, is tied to Anthropic’s first-quarter 2027 results or the 180-day deadline, whichever comes first. <a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm">Final SEC prospectus, pp. 318–319</a></p>
+
+## How large is the 15 December tranche against the completed IPO?
+
+<p>At pricing, the 303 million-share ceiling amounted to 30.9% of the 980 million shares in the base public offer. The underwriters then exercised their option in full. <a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm">Anthropic’s closing filing</a> confirms that the completed public sale comprised 1.127 billion Class A shares. Measured against that final deal, the same December ceiling is <strong>26.9%</strong> (303 million divided by 1.127 billion). The date and the number eligible stayed the same. The comparison changed because the public offer grew by 147 million shares.</p>
+
+<p>Of the December ceiling, 174 million are Class A and 129 million are Class N. An investor estimating the possible trading effect must distinguish a permitted transfer from an actual sale. Nor does the ratio measure dilution or the percentage of all outstanding ANT shares. A resale by an existing holder sends the purchase money to that holder. It does not refill Anthropic’s cash balance. The <a href="/stocks/ant/">listed Anthropic profile</a> links the sale terms and the company’s subsequent coverage.</p>
 
 ## Anthropic’s first five lock-up releases
 
