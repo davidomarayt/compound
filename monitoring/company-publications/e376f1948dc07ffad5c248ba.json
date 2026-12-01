@@ -46,7 +46,7 @@
     "rotation": "Industrial contractor, medical supplies and discount retail; none covered in the previous run."
   },
   "status": "published",
-  "verified_live": false,
+  "verified_live": true,
   "human_reviewed": false,
   "independent_qa": "Key figures re-checked against the SEC documents in source_urls on 2026-12-01. Automated review only.",
   "image": {
@@ -56,6 +56,22 @@
     "license": "CC BY 4.0",
     "date": "2025-08-31",
     "note": "Authentic Dollar Tree store interior.",
-    "pipeline": "Pinned via hero_image_url; downloaded by the site build (Wikimedia upload host returned HTTP 429 to this session). Visual inspection of the rendered cover and social image is part of live verification."
+    "pipeline": "Pinned via hero_image_url; downloaded by the site build (Wikimedia upload host returned HTTP 429 to this session). Visual inspection of the rendered cover and social image is part of live verification.",
+    "live_cover_sha256": "cb4ec481795e29062fc07a90bc4ba0068bf44bab82bf6dec1293fa2d363fb6e3",
+    "visual_inspection": "passed: rendered 1200x675 social image inspected 2026-12-01"
+  },
+  "release_pr": 383,
+  "merge_commit": "9d8a212c63dc46678fe3b8de8e585d48f7c6667c",
+  "live_verification": {
+    "checked_at": "2026-12-01T12:05Z",
+    "site_run": 46636546434,
+    "site_jobs": "build, deploy, verify-live, mobile-audit and verify-finance-discovery all succeeded",
+    "http": 200,
+    "canonical": true,
+    "og_image": "200 image/webp 1200x675",
+    "hero": "200 image/jpeg",
+    "ad_loader": true,
+    "credit_rendered": true,
+    "profile_or_hub_link": true
   }
 }
