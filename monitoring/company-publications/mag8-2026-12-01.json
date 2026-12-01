@@ -1,0 +1,42 @@
+{
+  "series": "mag8",
+  "date": "2026-12-01",
+  "timezone": "Europe/Dublin",
+  "ticker": "AMZN",
+  "company": "Amazon.com Inc.",
+  "status": "held-for-review",
+  "publication_state": "awaiting_exact_head_ci_and_render_verification",
+  "new_articles_published": 0,
+  "canonical_updates_published": 0,
+  "article_path": "content/wealth/amazon-uncommenced-lease-commitments.md",
+  "canonical_url": "https://compound.ie/wealth/amazon-uncommenced-lease-commitments/",
+  "selection": "Least recently featured (Amazon 21 Nov, Microsoft 23 Nov, Nvidia 25 Nov, Tesla 26 Nov, Meta 27 Nov, Lilly 28 Nov, Apple 29 Nov, Alphabet 30 Nov). Existing Amazon backlog/customer funding article read; new analysis addresses supplier-side lease commitments and accounting measurement rather than customer funding.",
+  "story_fingerprint": "AMZN-Q3-2026-uncommenced-lease-payment-schedule-versus-recognised-liability",
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm"
+  ],
+  "claim_checks": [
+    "Note 4: 164922 - 137214 = 27708 million; 27708 /137214 = 20.19%; not gross signings.",
+    "114829 /164922 =69.62%; 164922-114829=50093 million.",
+    "12448 /15889=78.34%; different lease categories not predicted rent expense.",
+    "Note 3: 139447 gross recognised lease payments -24664 imputed interest =114783 present-value liabilities, current and long term."
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Amazon_warehouse,_Garner.jpg",
+    "credit": "Indy beetle",
+    "license": "CC0 1.0",
+    "capture_date": "2023-03-05",
+    "original_visually_inspected": true
+  },
+  "editorial_qa": {
+    "human_reviewed_by": null,
+    "release_gates_pending": [
+      "Independent editorial QA",
+      "Local tests/build (DNS failure on GitHub checkout)",
+      "Exact-head CI test/performance",
+      "Rendered image and social crop, ad loader, canonical and live deployment verification"
+    ]
+  },
+  "outcome_notes": "Not merged or published. Standard ads and consent unchanged. No social posting."
+}
