@@ -18,6 +18,7 @@ image_alt: "Christmas shopping in Dublin in December 2016."
 image_credit: "Giuseppe Milo, Xmas shopping – Dublin, Ireland / Flickr via Wikimedia Commons. CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Archival photograph, 17 December 2016. Resized for publication."
 image_source: "https://commons.wikimedia.org/wiki/File:Xmas_shopping_-_Dublin,_Ireland_-_Color_street_photography_(31553960042).jpg"
 require_pinned_hero: true
+related_tools: ["savings-goal-calculator", "loan-repayment-calculator"]
 sources: [{"title": "CCPC Christmas spending announcement, 30 November 2026", "url": "https://www.ccpc.ie/news-and-media/news/article/2026/11/30/one-in-four-irish-consumers-worried-about-paying-for-christmas-with-one-in-five-intending-to-borrow"}, {"title": "CCPC research and methodology, 30 November 2026", "url": "https://www.ccpc.ie/about-us/advocacy-and-research/research/publication-details/ccpc-christmas-shopping-research-2026"}]
 ---
 
@@ -27,9 +28,9 @@ The two headline amounts in the survey describe different groups. The planned �
 
 ## What fits after the January bills?
 
-Suppose a household expects €160 a month left after rent or mortgage, utilities, groceries, travel and existing repayments. Three months at €160 would clear €480. A €691 balance would leave €211 outstanding at the end of March, even before any borrowing costs. To clear it within those three months on that budget, the household would need €211 more upfront or €211 less charged to credit. Any interest and fees widen that gap.
+Suppose a household expects €160 a month left after rent or mortgage, utilities, groceries, travel and existing repayments. Three months at €160 would clear €480. A €691 balance would leave €211 outstanding at the end of March, even before any borrowing costs. To clear it within those three months on that budget, the household would need €211 more upfront or €211 less charged to credit. Any interest and fees widen that gap. If the balance would sit on a loan with a fixed term, Compound's [loan repayment calculator](/loan-repayment-calculator/) shows how the rate and the number of months change the monthly amount and the total repaid.
 
-One way to run this check before December spending starts is to put the due dates of **all** existing card and instalment payments beside the next three pay dates. An instalment of €40 for a single purchase may fit in isolation. Three such instalments falling in the same pay period use €120 of that month's allowance. Include bills already due in January even if they arrive after the gifts are bought.
+One way to run this check before December spending starts is to put the due dates of **all** existing card and instalment payments beside the next three pay dates. An instalment of €40 for a single purchase may fit in isolation. Three such instalments falling in the same pay period use €120 of that month's allowance. Compound's [guide to the consumer credit rules that started on 20 November](/news/ireland-consumer-credit-bnpl-rules-november-2026/) explains what changed for Buy Now Pay Later and small loans. Include bills already due in January even if they arrive after the gifts are bought.
 
 ## Why a national average makes a poor spending target
 
