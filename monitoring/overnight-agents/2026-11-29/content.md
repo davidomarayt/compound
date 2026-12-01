@@ -1,0 +1,5 @@
+# Existing content · 29 November 2026
+
+Internal Linking — review-only. Verified both contextual links on https://compound.ie/news/retire-at-61-ireland-five-year-pension-gap/ and 200 self-canonical savings tool and State Pension destinations. Yesterday's ledger used /wealth/ for this article, which returns 404. The moving-abroad PIA guide and tracker already cross-link and the household wealth article links the net-worth calculator.
+
+Content Freshness — review-only. Resolved the source-fetch item for MyFutureFund. Live calculator matches 1.5% employee + 1.5% employer + 0.5% state and €80,000 earnings ceiling in https://assets.gov.ie/static/documents/754fcab5/Payroll_Information_Note_for_School_Staff.pdf . Age and pay boundaries match https://www.irishstatutebook.ie/eli/2024/act/20/section/50/enacted/en/index.html . Revenue's 15 October guidance https://www.revenue.ie/en/jobs-and-pensions/pension/relief/tax-relief-limits.aspx matches the pension guide. Bill 98 official JSON https://api.oireachtas.ie/v1/legislation?bill_year=2026&bill_no=98 records Dáil fifth stage 25 November. /pia/ accurately describes progress. No changes to financial rules or review dates.

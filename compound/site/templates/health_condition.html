@@ -17,7 +17,13 @@
     <div><h1>{{ entry.name }}</h1><p>{{ entry.guide.summary }}</p><small>Sources checked <time datetime="{{ directory.checked }}">{{ directory.checked }}</time></small></div>
   </header>
   {% if entry.guide.emergency %}<p class="condition-emergency">{{ entry.guide.emergency }} <a href="tel:112">112</a> or <a href="tel:999">999</a>.</p>{% endif %}
-  <nav class="condition-toc" aria-label="On this page"><a href="#irish-data">Irish data</a>{% for key, label in entry.sections %}<a href="#{{ key }}">{{ label }}</a>{% endfor %}</nav>
+  <nav class="condition-toc" aria-label="On this page">{% if entry.guide.reader_question %}<a href="#practical-question">{{ entry.guide.reader_question.heading }}</a>{% endif %}<a href="#irish-data">Irish data</a>{% for key, label in entry.sections %}<a href="#{{ key }}">{{ label }}</a>{% endfor %}</nav>
+  {% if entry.guide.reader_question %}
+  <section class="condition-copy" id="practical-question">
+    <h2>{{ entry.guide.reader_question.heading }}</h2>
+    <p>{{ entry.guide.reader_question.answer }}</p>
+  </section>
+  {% endif %}
   <section class="condition-copy" id="irish-data">
     <h2>{{ entry.evidence_heading }}</h2>
     {% if entry.records %}{% include "_condition_evidence.html" %}{% endif %}
@@ -28,6 +34,14 @@
   <section class="condition-copy" id="{{ key }}">
     <h2>{{ label }}</h2>
     {% for paragraph in entry.guide[key] %}<p>{{ paragraph }}</p>{% endfor %}
+    {% if key == "care" and related_medicines %}
+    {% set existing = entry.guide.get("care_links", {}).values() %}
+    {% set additional = related_medicines|rejectattr("url", "in", existing)|list %}
+    {% if additional %}
+    <h3>Related medicine guides</h3>
+    <ul>{% for medicine in additional %}<li><a href="{{ medicine.url }}">{{ medicine.title }}</a></li>{% endfor %}</ul>
+    {% endif %}
+    {% endif %}
     {% if key == "care" and entry.guide.care_links %}
     <ul>{% for label, target in entry.guide.care_links.items() %}<li><a href="{{ target }}">{{ label }}</a></li>{% endfor %}</ul>
     {% endif %}

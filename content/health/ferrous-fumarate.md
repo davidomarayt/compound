@@ -1,12 +1,11 @@
 ---
-title: Ferrous fumarate in Ireland | Iron absorption, haemoglobin and the difference between two blood tests
+title: "Ferrous fumarate: which iron blood test am I looking at?"
 slug: ferrous-fumarate
 pillar: health
 canonical_path: /health/medicines/ferrous-fumarate/
 date: '2026-11-19'
-summary: Iron absorption, haemoglobin and the difference between two blood tests.
-meta_description: Ferrous fumarate explained for Irish readers. Iron absorption, haemoglobin and the difference
-  between two blood tests. See what to ask about safety and where to find the official leaflet.
+summary: "Haemoglobin and ferritin tell you different things. Bring the test names, dates and your iron pack to follow-up."
+meta_description: "Haemoglobin and ferritin tell you different things. Bring the test names, dates and your iron pack to follow-up."
 tags:
 - medicines
 - medicines-a-z
@@ -29,11 +28,22 @@ medicine_index_name: Ferrous fumarate
 medicine_search_aliases:
 - iron
 - anaemia
+medicine_use: "Vitamins, iron and thyroid"
+medicine_conditions: ["iron-deficiency-anaemia"]
 ---
 
 ## At a glance
 
 Ferrous fumarate is an iron salt used to replace iron. Confirm which salt and amount of elemental iron your product contains when comparing packs. [HSE guide](https://www2.hse.ie/medicines/ferrous-fumarate/)
+
+## Read the test names
+
+| What to check | Why it matters |
+|---|---|
+| Haemoglobin | oxygen-carrying protein in red blood cells |
+| Ferritin | marker of iron stores interpreted alongside the clinical picture |
+
+Condition guides: [Iron deficiency anaemia](/health/conditions/iron-deficiency-anaemia/).
 
 ## The Science Behind the Drug
 
@@ -44,14 +54,6 @@ Absorbed iron enters the circulation, binds to transferrin and becomes available
 ## What the evidence measures
 
 Haemoglobin and ferritin answer different questions. Haemoglobin tracks anaemia, while ferritin helps assess iron stores in context. Improvement in red cells and replenishment of stores can happen on different timescales.
-
-## Read the test names
-
-| What to check | Why it matters |
-|---|---|
-| Haemoglobin | oxygen-carrying protein in red blood cells |
-| Ferritin | marker of iron stores interpreted alongside the clinical picture |
-
 
 ## Why would two iron packs with similar names show different numbers?
 

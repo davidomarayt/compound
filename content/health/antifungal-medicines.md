@@ -1,12 +1,11 @@
 ---
-title: Antifungal medicines in Ireland | Fungal membranes, cell walls and treatment route
+title: "Antifungal medicines: is the infection on skin, nails or in the mouth?"
 slug: antifungal-medicines
 pillar: health
 canonical_path: /health/medicines/antifungal-medicines/
 date: '2026-11-19'
-summary: Fungal membranes, cell walls and treatment route.
-meta_description: Antifungal medicines explained for Irish readers. Fungal membranes, cell walls and treatment route.
-  See what to ask about safety and where to find the official leaflet.
+summary: "The affected site changes what a pharmacist needs to know. Start with the relevant guide and bring the name of any treatment you have tried."
+meta_description: "The affected site changes what a pharmacist needs to know. Start with the relevant guide and bring the name of any treatment you have tried."
 tags:
 - medicines
 - medicines-a-z
@@ -27,11 +26,21 @@ research_checked: '2026-11-20'
 editorial_review_status: pending
 medicine_index_name: Antifungal medicines
 medicine_search_aliases: []
+medicine_use: "Skin and fungal infections"
+medicine_conditions: ["athletes-foot", "fungal-nail-infection", "oral-thrush"]
 ---
 
 ## At a glance
 
 An antifungal treats infection caused by a susceptible fungus. Creams, local treatments, tablets and hospital infusions reach very different tissues, so the site and type of infection matter. [HSE guide](https://www2.hse.ie/medicines/antifungal-medicines/)
+
+## Is the infection on skin, nails or in the mouth?
+
+| Where are the symptoms? | What to ask a pharmacist or clinician |
+|---|---|
+| [Skin between the toes](/health/conditions/athletes-foot/) | Could this be athlete’s foot, and is a local treatment suitable? |
+| [A thickened or discoloured nail](/health/conditions/fungal-nail-infection/) | Should the nail be examined or sampled before treatment? |
+| [Soreness or white patches in the mouth](/health/conditions/oral-thrush/) | Could it be thrush, and does the mouth need assessment? |
 
 ## The Science Behind the Drug
 
@@ -42,14 +51,6 @@ A fungal cell membrane relies on ergosterol. Azoles inhibit an enzyme involved i
 ## What the evidence measures
 
 Visible skin improvement may begin before the planned course ends. Nail appearance can take much longer to change because a healthy nail has to grow out. For deep or recurrent infections, a sample and identification of the fungus may help guide treatment.
-
-## Match the treatment to the site
-
-| What to check | Why it matters |
-|---|---|
-| Superficial skin | local contact may be sufficient for a suitable diagnosis |
-| Nail or deeper tissue | drug delivery and confirmation of the organism matter |
-
 
 ## Why might nails look abnormal after treatment?
 

@@ -1,12 +1,11 @@
 ---
-title: Pregabalin in Ireland | Calcium channel subunits and nerve signalling
+title: "Pregabalin: what should I record before a review?"
 slug: pregabalin
 pillar: health
 canonical_path: /health/medicines/pregabalin/
 date: '2026-11-19'
-summary: Calcium channel subunits and nerve signalling.
-meta_description: Pregabalin explained for Irish readers. Calcium channel subunits and nerve signalling. See what
-  to ask about safety and where to find the official leaflet.
+summary: "Bring the reason it was prescribed and note changes in symptoms, alertness and everyday function."
+meta_description: "Bring the reason it was prescribed and note changes in symptoms, alertness and everyday function."
 tags:
 - medicines
 - medicines-a-z
@@ -33,11 +32,22 @@ medicine_index_name: Pregabalin
 medicine_search_aliases:
 - Lyrica
 - nerve pain
+medicine_use: "Pain and inflammation"
+medicine_conditions: ["epilepsy"]
 ---
 
 ## At a glance
 
 Pregabalin is used for particular indications including some nerve pain, epilepsy and anxiety disorders. Benefit cannot be judged the same way across those conditions. [HSE guide](https://www2.hse.ie/medicines/pregabalin/)
+
+## Keep a useful side-effect record
+
+| What to check | Why it matters |
+|---|---|
+| Timing | note when dizziness or drowsiness occurs |
+| Context | list any opioid, sleep, anxiety or other sedating medicine |
+
+Condition guides: [Epilepsy](/health/conditions/epilepsy/).
 
 ## The Science Behind the Drug
 
@@ -48,14 +58,6 @@ Pregabalin binds the alpha-2-delta subunit of voltage-gated calcium channels. Th
 ## What the evidence measures
 
 For pain, consider sleep and physical function as well as pain intensity. For epilepsy, seizure frequency and severity matter. The care team may review both potential benefit and sedation or balance problems.
-
-## Keep a useful side-effect record
-
-| What to check | Why it matters |
-|---|---|
-| Timing | note when dizziness or drowsiness occurs |
-| Context | list any opioid, sleep, anxiety or other sedating medicine |
-
 
 ## Why does a clinician ask about kidney function?
 

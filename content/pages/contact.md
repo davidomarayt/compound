@@ -1,5 +1,6 @@
 ---
 title: Contact
+meta_description: Contact Compound to report an error in an article, request access to your personal data or ask about press enquiries and partnerships.
 ---
 Email: [david@compound.ie](mailto:david@compound.ie)
 

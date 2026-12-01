@@ -1,13 +1,13 @@
 ---
-title: 'How does Mounjaro work? Tirzepatide and the science of GIP and GLP-1'
+title: "Mounjaro in Ireland: what should I ask before starting tirzepatide?"
 slug: tirzepatide
 pillar: health
 canonical_path: /health/medicines/tirzepatide/
 date: '2026-11-19'
 research_checked: '2026-11-20'
 editorial_review_status: pending
-summary: 'Mounjaro contains tirzepatide. Learn how one molecule activates two hormone receptors, what this changes in the body and what to ask a prescriber.'
-meta_description: 'An Irish guide to how tirzepatide (Mounjaro) works, the difference between GIP and GLP-1, authorised uses and key safety questions.'
+summary: "Check the reason for treatment, the follow-up plan and where to find Irish cost, coverage and side-effect information."
+meta_description: "Check the reason for treatment, the follow-up plan and where to find Irish cost, coverage and side-effect information."
 tags: [medicines, glp-1, tirzepatide]
 image: /static/images/evergreen/tirzepatide-guide.jpg
 image_alt: 'Mounjaro KwikPen containing tirzepatide'
@@ -21,9 +21,19 @@ sources:
   url: https://www.ema.europa.eu/en/documents/product-information/mounjaro-epar-product-information_en.pdf
 - title: 'EMA | Semaglutide prescribing information for comparison'
   url: https://www.ema.europa.eu/en/documents/product-information/wegovy-epar-product-information_en.pdf
+medicine_use: "Diabetes and weight management"
+medicine_conditions: ["obesity", "type-2-diabetes"]
 ---
 
 **Mounjaro contains tirzepatide, a medicine that activates two hormone receptors called GIP and GLP-1.** It is given by weekly injection. Its EU authorisation covers type 2 diabetes and weight management in eligible adults, with criteria and prescribing instructions set out in the product information. [EMA Mounjaro overview](https://www.ema.europa.eu/en/medicines/human/EPAR/mounjaro) · [EMA product information](https://www.ema.europa.eu/en/documents/product-information/mounjaro-epar-product-information_en.pdf)
+
+## What should you discuss with your prescriber?
+
+Nausea, diarrhoea and vomiting can occur. Severe, persistent abdominal pain needs urgent medical advice as it can be a sign of pancreatitis. Tell your prescriber if you use insulin or a sulfonylurea, have significant digestive symptoms, or are pregnant or planning a pregnancy. Tell your procedure team if you are due to receive general anaesthesia or deep sedation. [EMA Mounjaro product information and leaflet](https://www.ema.europa.eu/en/documents/product-information/mounjaro-epar-product-information_en.pdf)
+
+[Irish GLP-1 costs](/health/wegovy-mounjaro-ozempic-cost-ireland/) · [HSE coverage](/health/glp1-hse-medical-card-ireland/) · [side effects and when to seek help](/health/glp1-side-effects-when-to-seek-help/)
+
+Condition guides: [Obesity](/health/conditions/obesity/) · [Type 2 diabetes](/health/conditions/type-2-diabetes/).
 
 ## The Science Behind the Drug
 
@@ -39,10 +49,6 @@ Activation of these receptors affects insulin release and blood glucose. Tirzepa
 ## How does tirzepatide compare with semaglutide?
 
 [Semaglutide](/health/medicines/semaglutide/) acts on the GLP-1 receptor. Tirzepatide acts on GLP-1 and GIP receptors. That distinction explains why tirzepatide is described as a **dual GIP and GLP-1 receptor agonist**. To compare clinical outcomes, look at studies that specify the dose, population and outcome measured. [EMA: Mounjaro](https://www.ema.europa.eu/en/documents/product-information/mounjaro-epar-product-information_en.pdf) · [EMA: Wegovy](https://www.ema.europa.eu/en/documents/product-information/wegovy-epar-product-information_en.pdf)
-
-## What should you discuss with your prescriber?
-
-Nausea, diarrhoea and vomiting can occur. Severe, persistent abdominal pain needs urgent medical advice as it can be a sign of pancreatitis. Tell your prescriber if you use insulin or a sulfonylurea, have significant digestive symptoms, or are pregnant or planning a pregnancy. Tell your procedure team if you are due to receive general anaesthesia or deep sedation. [EMA Mounjaro product information and leaflet](https://www.ema.europa.eu/en/documents/product-information/mounjaro-epar-product-information_en.pdf)
 
 ## What two receptor targets can and cannot tell you
 

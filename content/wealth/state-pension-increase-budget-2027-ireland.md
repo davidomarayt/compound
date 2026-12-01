@@ -49,9 +49,13 @@ sources:
     url: https://www.irishtimes.com/your-money/2026/09/16/budget-2027-heres-what-we-know-so-far/
   - title: "The Irish Times: Budget 2027 unlikely to see return of energy credits"
     url: https://www.irishtimes.com/politics/2026/09/07/taoiseach-cant-see-the-capacity-for-return-of-energy-credits-in-next-months-budget/
+  - title: "Houses of the Oireachtas: Social Welfare Bill 2026 (Bill 105), as amended in Dáil Select Committee, 25 November 2026. Checked 1 December 2026."
+    url: https://data.oireachtas.ie/ie/oireachtas/bill/2026/105/eng/ver_a/b105a26d.pdf
 ---
 
 <p><em>News analysis · 26 September 2026. Budget 2027 will be delivered on 6 October. The final pension increase and energy measures are not official until the Budget is announced.</em></p>
+
+<p><em>Update, 1 December 2026: the post-Budget <a href="https://data.oireachtas.ie/ie/oireachtas/bill/2026/105/eng/ver_a/b105a26d.pdf">Social Welfare Bill 2026</a> proposes a €10 rise from 1 January 2027, taking the maximum State Pension (Contributory) to €309.30 a week at age 66 and the maximum State Pension (Non-Contributory) to €298. The Bill had not been enacted on 1 December. The pre-Budget analysis below is unchanged; current rules are in Compound's <a href="/wealth/state-pension-ireland/">State Pension guide</a>.</em></p>
 
 Ireland's State Pension is now expected to rise by **at least €7.50 a week in Budget 2027**, according to reports ahead of the final negotiations.
 

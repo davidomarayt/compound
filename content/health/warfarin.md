@@ -1,12 +1,11 @@
 ---
-title: Warfarin in Ireland | Vitamin K recycling, clotting factors and reading an INR
+title: "Warfarin: what should I bring to my next INR check?"
 slug: warfarin
 pillar: health
 canonical_path: /health/medicines/warfarin/
 date: '2026-11-19'
-summary: Vitamin K recycling, clotting factors and reading an INR.
-meta_description: Warfarin explained for Irish readers. Vitamin K recycling, clotting factors and reading an INR.
-  See what to ask about safety and where to find the official leaflet.
+summary: "Bring your dosing record, recent INR results and any changes in medicines or health since your last test."
+meta_description: "Bring your dosing record, recent INR results and any changes in medicines or health since your last test."
 tags:
 - medicines
 - medicines-a-z
@@ -30,11 +29,22 @@ medicine_search_aliases:
 - INR
 - anticoagulant
 - Marevan
+medicine_use: "Heart and circulation"
+medicine_conditions: ["atrial-fibrillation", "blood-clots"]
 ---
 
 ## At a glance
 
 Warfarin is an anticoagulant used when a clinician wants to reduce the risk of harmful clots. The appropriate INR target and test schedule depend on the indication and care plan. [HSE guide](https://www2.hse.ie/medicines/warfarin/)
+
+## What an INR record should show
+
+| What to check | Why it matters |
+|---|---|
+| Result | date, reading and the target recorded by your clinic |
+| Context | medicine changes, missed doses, illness or major dietary changes |
+
+Condition guides: [Atrial fibrillation](/health/conditions/atrial-fibrillation/) · [Blood clots](/health/conditions/blood-clots/).
 
 ## The Science Behind the Drug
 
@@ -47,14 +57,6 @@ Warfarin inhibits vitamin K epoxide reductase, the enzyme behind vitamin K recyc
 INR is a safety and treatment marker. Clinical outcomes such as prevention of clots and serious bleeding are separate. A single out-of-range result is interpreted alongside previous results, changes to medicines, illness and diet.
 
 **Example record.** On Monday the clinic receives a reading outside the range it previously agreed with the patient. The person also reports starting a new prescription on Friday and being unwell over the weekend. Those details are useful because the change in the test could reflect several factors. The clinic can review the trend and advise when to repeat the test. The record documents a decision context. It gives no dose or dose change.
-
-## What an INR record should show
-
-| What to check | Why it matters |
-|---|---|
-| Result | date, reading and the target recorded by your clinic |
-| Context | medicine changes, missed doses, illness or major dietary changes |
-
 
 ## What if an INR result is different from the last one?
 

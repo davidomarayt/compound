@@ -1,12 +1,11 @@
 ---
-title: Steroid nasal sprays in Ireland | Inflammation at the nasal lining and technique
+title: "Steroid nasal spray: what should I check about my technique?"
 slug: steroid-nasal-sprays
 pillar: health
 canonical_path: /health/medicines/steroid-nasal-sprays/
 date: '2026-11-19'
-summary: Inflammation at the nasal lining and technique.
-meta_description: Steroid nasal sprays explained for Irish readers. Inflammation at the nasal lining and technique.
-  See what to ask about safety and where to find the official leaflet.
+summary: "Show a pharmacist how you aim and use the spray, especially if symptoms persist or you notice nosebleeds."
+meta_description: "Show a pharmacist how you aim and use the spray, especially if symptoms persist or you notice nosebleeds."
 tags:
 - medicines
 - medicines-a-z
@@ -27,11 +26,22 @@ research_checked: '2026-11-20'
 editorial_review_status: pending
 medicine_index_name: Steroid nasal sprays
 medicine_search_aliases: []
+medicine_use: "Allergies and breathing"
+medicine_conditions: ["allergic-rhinitis"]
 ---
 
 ## At a glance
 
 Nasal corticosteroids reduce inflammation in conditions such as allergic rhinitis. Correct use involves both the individual product and delivery to the lining of the nose. [HSE guide](https://www2.hse.ie/medicines/steroid-nasal-sprays/)
+
+## Two points for a spray technique check
+
+| What to check | Why it matters |
+|---|---|
+| Direction | demonstrate where you aim the nozzle |
+| Pattern | record how regularly you use it and which symptoms persist |
+
+Condition guides: [Allergic rhinitis](/health/conditions/allergic-rhinitis/).
 
 ## The Science Behind the Drug
 
@@ -42,14 +52,6 @@ The spray deposits corticosteroid onto the nasal lining, where it activates gluc
 ## What the evidence measures
 
 Track congestion, sneezing, sleep and nosebleeds over time. Check the prescribed technique and use schedule before interpreting an incomplete response.
-
-## Two points for a spray technique check
-
-| What to check | Why it matters |
-|---|---|
-| Direction | demonstrate where you aim the nozzle |
-| Pattern | record how regularly you use it and which symptoms persist |
-
 
 ## Why discuss technique before changing products?
 

@@ -1,0 +1,124 @@
+{
+  "series": "mag8",
+  "date": "2026-11-25",
+  "timezone": "Europe/Dublin",
+  "ticker": "NVDA",
+  "status": "published",
+  "new_articles_published": 1,
+  "canonical_updates_published": 0,
+  "article_path": "content/wealth/nvidia-private-investment-valuation.md",
+  "canonical_url": "https://compound.ie/wealth/nvidia-private-investment-valuation/",
+  "article_sha256": "cb0535bd44878183eb146fdd420ccac28aa0f2685af038c88497dd1dbfba726a",
+  "selection": "Least recently featured eligible series company: Nvidia 8 November. Expired 18 November Lilly exception not applied.",
+  "story_fingerprint": "NVDA-FY27Q3-private-equity-additions-versus-valuation-bridge",
+  "duplicate_checks": [
+    "AGENTS, topic index, inventories and source articles read; no same-day Mag8 or legacy Mag7 publication record.",
+    "Existing Q3 earnings story discusses total equity gains and gross margins, not private-equity roll-forward. Distinct valuation and capital-allocation question.",
+    "Current Compound open PRs 281/269 held private-company work and recent workflow/25 November watchdog inspected; no morning company publication recorded. Private OpenWorks/Frontier Safeguards/Deel Card distinct.",
+    "FairPath open PR4 unrelated. Past 14 days of Nvidia coverage, source keyword search and live Q3/profile checked."
+  ],
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm",
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+    "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+  ],
+  "claim_checks": [
+    "SEC submissions directly retrieved: latest 10-Q July; November17 earnings 8-K supplemental is unaudited; November23 8-K is later leadership event, not new quarterly statements.",
+    "Q3: 47898+15431+804-637-1846=61650 million; increase13752m/47898m=28.7110%; net valuation804-1846=-1042m.",
+    "Q2 Note6: net additions13106, gains4900, losses121, reclassifications12323, closing47898 million matches Q3 opening. Q2 marks4779; deterioration5821 million.",
+    "Private-equity table61650m is not broader non-marketable balance65528m. No mixing those measures. Net additions not equated to cash or profit; no IRR inferred.",
+    "Release revenue115.8bn and GAAP gross margin74.8% actual FY27Q3; no forecast substituted for result."
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nvidia_HQ.jpg",
+    "credit": "Kevin McCarthy",
+    "license": "CC BY 2.0",
+    "capture_date": "2005-05-26",
+    "archival": true,
+    "unique_in_repository": true,
+    "qa": "Wide and square generated crops visually inspected; campus and Nvidia sign retained; source/licence and resizing disclosed."
+  },
+  "editorial_qa": {
+    "human_reviewed_by": null,
+    "independent_second_pass": "Recomputed both period bridges; checked scope, accounting labels, periods, source wording, original synthesis and uncertainty. No allegation about investees or unsupported causal claim.",
+    "local_checks": [
+      "10 focused tests passed",
+      "Image pipeline and article render passed; neutral byline and ads loader present"
+    ],
+    "pending": [],
+    "live_render": "Browser inspected live title, date, neutral byline, archival cover and credit, table, sources and disclosures. Actual fetched 1200x675 social photo inspected. Standard Auto Ads loader present; fixed article slots unconfigured under existing site settings, stock profile slots 2138650464 and 8512487125 present; consent controls retained. No assertion of ad fill."
+  },
+  "outcome_notes": "One new article counted for 25 November only after HTTP 200 live verification. No paid LLM API, no social posting. Schedule unchanged.",
+  "pr": "https://github.com/davidomarayt/compound/pull/286",
+  "merge_commit": "a9fc0dacae77842bbc49ba86640265a0f43efca2",
+  "verification": {
+    "verified_at": "2026-11-25T18:16:45.246309+00:00",
+    "url": "https://compound.ie/wealth/nvidia-private-investment-valuation/",
+    "status": 200,
+    "canonical": "https://compound.ie/wealth/nvidia-private-investment-valuation/",
+    "images": {
+      "og": {
+        "url": "https://compound.ie/static/discover/nvidia-private-investment-valuation-16x9.webp",
+        "dimensions": [
+          1200,
+          675
+        ],
+        "sha256": "32074099e7ec9f646bddd5e9885a476cb276fa92291226be39d3ce834b54e33b"
+      },
+      "twitter": {
+        "url": "https://compound.ie/static/discover/nvidia-private-investment-valuation-16x9.webp",
+        "dimensions": [
+          1200,
+          675
+        ],
+        "sha256": "32074099e7ec9f646bddd5e9885a476cb276fa92291226be39d3ce834b54e33b"
+      }
+    },
+    "hero_exact_source_hash": true,
+    "sitemap": true,
+    "finance_discovery": true,
+    "stock_backlink": true,
+    "article_ads_loader": true,
+    "stock_ads_loader": true,
+    "stock_slots": [
+      "2138650464",
+      "8512487125"
+    ],
+    "consent_present": true
+  },
+  "ci": {
+    "head": "9987c647ba3791995e55cbd84761191f40a7f4cf",
+    "runs": [
+      45671834473,
+      45671886626
+    ],
+    "result": "success",
+    "tests": "421 passed, 2 subtests passed; subsequent syntax and arithmetic checks passed"
+  },
+  "deployment": {
+    "run": 45672646296,
+    "jobs": [
+      {
+        "name": "build",
+        "conclusion": "success"
+      },
+      {
+        "name": "deploy",
+        "conclusion": "success"
+      },
+      {
+        "name": "verify-live",
+        "conclusion": "success"
+      },
+      {
+        "name": "mobile-audit",
+        "conclusion": "success"
+      },
+      {
+        "name": "verify-finance-discovery",
+        "conclusion": "success"
+      }
+    ]
+  }
+}

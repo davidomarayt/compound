@@ -1,0 +1,70 @@
+{
+  "story_fingerprint": "143d4f3261b2b4c5c1e509f1",
+  "date": "2026-11-29",
+  "company": "Autodesk, Inc.",
+  "ticker": "ADSK",
+  "status": "published",
+  "publication_state": "live_verified",
+  "publication_kind": "new_analysis",
+  "canonical_url": "https://compound.ie/wealth/autodesk-maintainx-goodwill-financing/",
+  "article_path": "content/wealth/autodesk-maintainx-goodwill-financing.md",
+  "identity": {
+    "CIK": 769397,
+    "results_accession": "0000769397-26-000069",
+    "10q_accession": "0000769397-26-000071",
+    "fiscal_period": "Q3 FY2027",
+    "period_end": "2026-10-31",
+    "currency": "USD"
+  },
+  "story_thesis": "MaintainX purchase allocation and financing set measurable tests for return from connecting industrial maintenance with design.",
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/769397/000076939726000069/q327pressrelease.htm",
+    "https://www.sec.gov/Archives/edgar/data/769397/000076939726000071/adsk-20261031.htm",
+    "https://adsknews.autodesk.com/en/news/welcoming-maintainx/",
+    "https://adsknews.autodesk.com/en/news/autodesk-connected-operations-au-2026/"
+  ],
+  "duplicate_check": "No MaintainX article or ledger, ADSK appeared only as an unselected candidate. Stock profile HTTP 200.",
+  "claim_checks": [
+    "10-Q Note 7: $3,660m gross less $122m cash = $3,538m net; $3,120m goodwill / $3,660m = 85.25%. Allocation preliminary.",
+    "10-Q Note 7: $262m technology and $216m relationships, weighted useful lives 5 and 10 years respectively.",
+    "10-Q Note 11: $500m x 5.05% + $500m x 5.65% = $53.5m annual coupons; proceeds plus cash replaced $1bn acquisition term loan.",
+    "Illustrative yield only: 8% of $3,538m = $283.04m. No company forecast of deal returns.",
+    "Release: FY27 revenue guidance $8,360m-$8,375m includes MaintainX; group quarterly revenue +17%.",
+    "Issuer 3 August and 15 September: acquisition closed and operations platform links."
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Equipment_Maintenance.jpg",
+    "photographer": "ThomasLabs",
+    "license": "CC BY-SA 4.0",
+    "capture_date": "2017-05-05",
+    "repository_image_sha256": "ded14884a3a344eaf6e346f8e37cf8007c303cc3c22bc6db717b87c0157b1ad0",
+    "archival": true,
+    "dimensions": [
+      1200,
+      675
+    ],
+    "depiction": "Industrial maintenance at Thomas Labs. No Autodesk customer endorsement asserted."
+  },
+  "gates": {
+    "source_verification": "passed",
+    "duplicate_originality": "passed",
+    "independent_editorial_qa": "Passed independent automated review of Note 7 consideration, preliminary goodwill, bond coupons, scenario and interpretation. No human review claimed.",
+    "offline_tests": "38 related image, finance-discovery and earnings-review tests passed with network disabled.",
+    "ci": "Exact-head test and performance passed, including static build.",
+    "deployment": "GitHub Pages build and deploy succeeded on descendant merge 6cd1e1d6cf915de9ccb5868c77c229f14d258e81.",
+    "live_verification": "Passed HTTP 200, unique body and canonical, indexing, hero, credit, OG/Twitter, stock backlink, finance catalogue and sitemap.",
+    "ads": "Production AdSense loader and consent checked. Configured article_top and article_bottom slots are blank."
+  },
+  "human_reviewed": false,
+  "publication": {
+    "pull_request": "https://github.com/davidomarayt/compound/pull/339",
+    "validated_head_sha": "ea0b5ebaec8fa7a3d658ac25ae66cc8f9b122453",
+    "ci_run": "https://github.com/davidomarayt/compound/actions/runs/46237508986",
+    "merge_commit_sha": "a8ad55b6011394258e1c839445d011470aa2944a",
+    "deployment_run": "https://github.com/davidomarayt/compound/actions/runs/46238404654",
+    "live_verified_at": "2026-11-29T07:36:00Z",
+    "live_url": "https://compound.ie/wealth/autodesk-maintainx-goodwill-financing/",
+    "live_cover_sha256": "ded14884a3a344eaf6e346f8e37cf8007c303cc3c22bc6db717b87c0157b1ad0",
+    "live_social_image_sha256": "0f0a839be8e859ebeee81d06fe4004754245241ec1f9ae15e28ef47950c98a99"
+  }
+}

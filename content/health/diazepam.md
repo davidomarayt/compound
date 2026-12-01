@@ -1,12 +1,11 @@
 ---
-title: Diazepam in Ireland | GABA signalling, sedation and persistence
+title: "Can diazepam still affect me the next morning?"
 slug: diazepam
 pillar: health
 canonical_path: /health/medicines/diazepam/
 date: '2026-11-19'
-summary: GABA signalling, sedation and persistence.
-meta_description: Diazepam explained for Irish readers. GABA signalling, sedation and persistence. See what to ask
-  about safety and where to find the official leaflet.
+summary: "Note when you took it and how alert you felt the following day. Discuss lingering drowsiness with your pharmacist or prescriber."
+meta_description: "Note when you took it and how alert you felt the following day. Discuss lingering drowsiness with your pharmacist or prescriber."
 tags:
 - medicines
 - medicines-a-z
@@ -29,11 +28,19 @@ medicine_index_name: Diazepam
 medicine_search_aliases:
 - Valium
 - benzodiazepine
+medicine_use: "Mood, anxiety and sleep"
+medicine_conditions: ["generalised-anxiety-disorder"]
 ---
 
 ## At a glance
 
 Diazepam is a benzodiazepine used in specific circumstances including some short-term anxiety, muscle spasm, seizure or withdrawal settings. The intended duration and supervision depend on the reason for treatment. [HSE guide](https://www2.hse.ie/medicines/diazepam/)
+
+## Why can its effects persist beyond the evening?
+
+The parent medicine and some active breakdown products stay in the body for a relatively long time. Other sedatives, age and individual clearance affect how noticeable that is the next day.
+
+Condition guides: [Generalised anxiety disorder](/health/conditions/generalised-anxiety-disorder/).
 
 ## The Science Behind the Drug
 
@@ -51,11 +58,6 @@ Track the target symptom and the effect on alertness, memory and balance. A shor
 |---|---|
 | When it was used | reason, time and any missed doses |
 | What followed | symptom relief, daytime sleepiness, falls or memory changes |
-
-
-## Why can its effects persist beyond the evening?
-
-The parent medicine and some active breakdown products stay in the body for a relatively long time. Other sedatives, age and individual clearance affect how noticeable that is the next day.
 
 ## When to ask for help or a medication review
 

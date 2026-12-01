@@ -1,12 +1,11 @@
 ---
-title: Utrogestan in Ireland | Micronised progesterone and protection of the womb lining
+title: "How does Utrogestan fit into my HRT schedule?"
 slug: utrogestan
 pillar: health
 canonical_path: /health/medicines/utrogestan/
 date: '2026-11-19'
-summary: Micronised progesterone and protection of the womb lining.
-meta_description: Utrogestan explained for Irish readers. Micronised progesterone and protection of the womb lining.
-  See what to ask about safety and where to find the official leaflet.
+summary: "Read the progesterone and oestrogen prescriptions together and ask which days apply to each product."
+meta_description: "Read the progesterone and oestrogen prescriptions together and ask which days apply to each product."
 tags:
 - medicines
 - medicines-a-z
@@ -28,11 +27,19 @@ editorial_review_status: pending
 medicine_index_name: Utrogestan
 medicine_search_aliases:
 - micronised progesterone
+medicine_use: "Menopause and HRT"
+medicine_conditions: ["menopause"]
 ---
 
 ## At a glance
 
 Utrogestan is a brand of micronised progesterone. This guide focuses on its use as part of menopause HRT. Products and routes can differ by indication. [HSE guide](https://www2.hse.ie/medicines/utrogestan/)
+
+## How to read the schedule with the oestrogen prescription
+
+For menopause HRT, the progesterone schedule depends on the overall regimen. A continuous plan and a sequential plan use the medicine differently. Write the days shown on the prescription next to the oestrogen product and route. If either pack changes, check both parts together with your pharmacist or prescriber. This is particularly important if systemic oestrogen is being used and the uterus is present. [HSE Utrogestan guidance](https://www2.hse.ie/medicines/utrogestan/) · [Menopause guideline](https://www.nice.org.uk/guidance/ng23/chapter/Recommendations)
+
+Condition guides: [Menopause](/health/conditions/menopause/).
 
 ## The Science Behind the Drug
 
@@ -51,7 +58,6 @@ Review whether the progesterone schedule matches the oestrogen regimen. Symptoms
 | Oestrogen | exact product and route |
 | Progesterone | prescribed route, days used and any symptoms to review |
 
-
 ## Why check both hormones after an HRT change?
 
 A change in oestrogen or progesterone may change how the regimen works as a whole. Ask the prescriber to confirm the route and schedule of both products.
@@ -59,10 +65,6 @@ A change in oestrogen or progesterone may change how the regimen works as a whol
 ## When to ask for help or a medication review
 
 Check the specific leaflet and discuss unexpected bleeding or difficulty following the schedule. Do not switch route or borrow instructions from another progesterone product. [HSE patient guidance](https://www2.hse.ie/medicines/utrogestan/)
-
-## How to read the schedule with the oestrogen prescription
-
-For menopause HRT, the progesterone schedule depends on the overall regimen. A continuous plan and a sequential plan use the medicine differently. Write the days shown on the prescription next to the oestrogen product and route. If either pack changes, check both parts together with your pharmacist or prescriber. This is particularly important if systemic oestrogen is being used and the uterus is present. [HSE Utrogestan guidance](https://www2.hse.ie/medicines/utrogestan/) · [Menopause guideline](https://www.nice.org.uk/guidance/ng23/chapter/Recommendations)
 
 ## Why the route and exact product matter
 

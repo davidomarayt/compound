@@ -48,6 +48,8 @@ sources:
     url: https://www.revenue.ie/en/jobs-and-pensions/pension/dsp/index.aspx
   - title: "Department of Enterprise: Contractual retirement age — new employment right effective 29 June 2026. Checked 4 October 2026."
     url: https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/contractual-retirement-age/
+  - title: "Houses of the Oireachtas: Social Welfare Bill 2026 (Bill 105), as amended in Dáil Select Committee, 25 November 2026 — Schedules 1 and 2 rates from January 2027. Checked 1 December 2026."
+    url: https://data.oireachtas.ie/ie/oireachtas/bill/2026/105/eng/ver_a/b105a26d.pdf
 ---
 
 The State Pension is one of the most important numbers in an Irish retirement plan.
@@ -68,6 +70,8 @@ The amount depends on whether you qualify for the **State Pension (Contributory)
 </div>
 
 This guide reflects published Department of Social Protection and Revenue rules checked on **4 October 2026**.
+
+**Proposed rates from January 2027.** The [Social Welfare Bill 2026](https://data.oireachtas.ie/ie/oireachtas/bill/2026/105/eng/ver_a/b105a26d.pdf), as amended at Dáil committee on 25 November 2026, would raise the maximum State Pension (Contributory) to **€309.30 a week** at age 66 and the maximum State Pension (Non-Contributory) to **€298 a week**, from 1 January 2027. Both are €10 above the 2026 rates. The [Oireachtas record](https://www.oireachtas.ie/en/bills/bill/2026/105/) showed the Bill had not been enacted when Compound checked it on 1 December 2026, so the 2026 figures below still apply until then.
 
 ## State Pension rates in Ireland in 2026
 

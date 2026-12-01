@@ -1,0 +1,43 @@
+{
+  "story_fingerprint": "301293c63e54492f67d9fd08",
+  "date": "2026-11-30",
+  "workflow": "daily_company_analysis",
+  "company": "Agilent Technologies",
+  "ticker": "A",
+  "thesis": "Why CrossLab earns almost half of Agilent’s segment profit",
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000082/exhibit991-q426pressrelease.htm",
+    "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000062/exhibit991-q326pressrelease.htm"
+  ],
+  "claim_checks": [
+    "USD millions, Q4: 799/2040=39.17% sales; 276/(218+276+117)=45.17% segment profit.",
+    "FY: 1028/(664+1028+376)=49.71%, 3102/7551=41.08%; divisions outside CrossLab account for (46+30)/106=71.70% of Q4 segment income growth.",
+    "Non-GAAP operating margin guide reconciles 27.4%+0.1pp=26.8%+0.7pp. FY GAAP operating margin 22.6%."
+  ],
+  "deduplication": "Checked company queue, title and URL indexes, current stock profile availability, recent company reviews and November 29–30 PRs. Separate from November 29 HP, Autodesk and Burlington and from Mag 8/private schedules. No existing article found on this company-specific question.",
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Liquid_chromatograph_Agilent_1200.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/3/32/Liquid_chromatograph_Agilent_1200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "https://rebcenter-moscow.ru",
+    "license": "CC BY-SA 4.0",
+    "date": "2018-11-16",
+    "sha256": "ac3e4b2bf208260f794205744d61748424dfe5c3fb2c39559c869c4564c34718"
+  },
+  "article_path": "content/wealth/agilent-crosslab-share-of-operating-profit.md",
+  "canonical_url": "https://compound.ie/wealth/agilent-crosslab-share-of-operating-profit/",
+  "status": "published",
+  "verified_live": true,
+  "human_reviewed": false,
+  "release_pr": 355,
+  "merge_commit": "11d97932d52ff598d47b4a42c0c81997ff603716",
+  "live_verification": {
+    "checked_at": "2026-11-30T15:00Z",
+    "site_run": 46438341011,
+    "http": 200,
+    "og_image": "200 image/webp",
+    "ad_loader": true,
+    "consent": true,
+    "profile_or_hub_link": true
+  },
+  "independent_qa": "Key figures re-checked against the SEC exhibits listed in source_urls on 2026-11-30. Automated review only."
+}
