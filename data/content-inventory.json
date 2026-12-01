@@ -568,6 +568,25 @@
         "status": "published"
       },
       {
+        "title": "Anthropic retired Claude Sonnet 4.5 yesterday. Why the cheaper replacement is not a third cheaper",
+        "url": "/wealth/anthropic-sonnet-4-5-retirement-migration-economics/",
+        "source": "content/wealth/anthropic-sonnet-4-5-retirement-migration-economics.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "anthropic-sonnet-4-5-retirement-migration-economics",
+        "date": "2026-12-01",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "company-anthropic",
+          "stock-ant",
+          "anthropic",
+          "artificial-intelligence"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Anthropic Wants Claude to Work During Meetings. Will That Reduce the Follow-Up?",
         "url": "/wealth/anthropic-claude-meetings-live-work-enterprise-economics/",
         "source": "content/wealth/anthropic-claude-meetings-live-work-enterprise-economics.md",
@@ -5847,6 +5866,24 @@
           "nato",
           "enterprise-ai",
           "government-procurement"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "OpenAI switched off Agent Builder and Evals. Fine-tuning is next",
+        "url": "/wealth/openai-developer-platform-shutdowns-fine-tuning/",
+        "source": "content/wealth/openai-developer-platform-shutdowns-fine-tuning.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "openai-developer-platform-shutdowns-fine-tuning",
+        "date": "2026-12-01",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "private-company",
+          "company-openai",
+          "artificial-intelligence"
         ],
         "status": "published"
       },
