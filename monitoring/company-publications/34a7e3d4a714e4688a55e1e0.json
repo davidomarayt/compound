@@ -1,0 +1,61 @@
+{
+  "story_fingerprint": "34a7e3d4a714e4688a55e1e0",
+  "date": "2026-12-01",
+  "workflow": "daily_company_analysis",
+  "company": "Dycom Industries, Inc.",
+  "ticker": "DY",
+  "thesis": "Dycom's record backlog is not yet turning into cash: receivables absorbed $794m in nine months and Brightspeed carries $194m of exposure.",
+  "article_path": "content/wealth/dycom-receivables-cash-conversion.md",
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/67215/000006721526000048/dyfy2027q3earningsreleasee.htm",
+    "https://www.sec.gov/Archives/edgar/data/67215/000006721526000050/dy-20261031.htm"
+  ],
+  "identity": {
+    "CIK": 67215,
+    "fiscal_period": "FY2027 Q3",
+    "period_end": "2026-10-31",
+    "release_accession": "0000067215-26-000048",
+    "10q_accession": "0000067215-26-000050",
+    "currency": "USD",
+    "accounting": "US GAAP plus company non-GAAP"
+  },
+  "claim_checks": [
+    "Q3 revenue 2,056.3m vs 1,451.8m (+41.6%); organic 11.2%; backlog 12,911m, next-12-months 6,715m (release tables).",
+    "9M AR change -793.7m, contract assets -62.0m, OCF 93.2m vs 223.5m, capex 191.3m; OCF-capex = -98.2m (Compound). Acquisitions 238.3m, buybacks 136.4m, RSU tax 30.9m (10-Q cash flow).",
+    "Cash 709.2m (31 Jan) to 202.8m (31 Oct); DSO 112 vs 105 (10-Q MD&A).",
+    "Brightspeed: Q3 revenue 188.2m = 9.15% of 2,056.3m; AR+contract assets 194.3m = 2.02x Q3 net income 96.2m; no specific reserve (10-Q liquidity).",
+    "Bad-debt provision 22.7m for two small customers; GAAP NI -9.5%, adjusted NI 158.1m +37.2%.",
+    "Communications adj EBITDA margin 12.8% vs 15.1%; Building Systems 441.7m revenue, 23.8%; AT&T 20.8% of Q3 revenue.",
+    "Debt 2,771.1m long-term + 47.6m current = 2,818.8m; no revolver borrowings; new $200m buyback 24 Nov replacing 49.5m."
+  ],
+  "canonical_url": "https://compound.ie/wealth/dycom-receivables-cash-conversion/",
+  "deduplication": "Checked EDITORIAL_TOPIC_INDEX.md, CONTENT_INVENTORY.md, data/content-inventory.json, company-publication ledgers for the past 14 days, Mag 8 and private-company schedules, and open PRs #374-#376 (Chagee, Amazon, Intuit, in progress today). No existing article on this company question; distinct from the 30 November batch (Agilent, Abercrombie, Dick's).",
+  "candidate_review": {
+    "screened": [
+      "Rubrik (verified; held because no licensed company-specific photograph could be found)",
+      "Dycom Industries (selected)",
+      "Embecta (selected)",
+      "Dollar Tree (selected)",
+      "Ambarella",
+      "Nutanix",
+      "CleanSpark",
+      "Kohl's",
+      "Titan Machinery",
+      "Movado"
+    ],
+    "rotation": "Industrial contractor, medical supplies and discount retail; none covered in the previous run."
+  },
+  "status": "published",
+  "verified_live": false,
+  "human_reviewed": false,
+  "independent_qa": "Key figures re-checked against the SEC documents in source_urls on 2026-12-01. Automated review only.",
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:20240319-USDA-RD-AL-LSC-A1-0076_(53748235877).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/7/75/20240319-USDA-RD-AL-LSC-A1-0076_%2853748235877%29.jpg",
+    "author": "Lance Cheung, U.S. Department of Agriculture",
+    "license": "Public domain (US federal government work)",
+    "date": "2024-03-19",
+    "note": "Representative rural fibre construction by PACfiber in Evans County, Georgia; not a Dycom project.",
+    "pipeline": "Pinned via hero_image_url; downloaded by the site build (Wikimedia upload host returned HTTP 429 to this session). Visual inspection of the rendered cover and social image is part of live verification."
+  }
+}
