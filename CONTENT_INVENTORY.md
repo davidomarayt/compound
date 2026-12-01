@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 495
+- Published editorial articles and guides: 496
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -116,7 +116,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 374
+## Wealth articles and guides — 375
 
 - [A 2-Point Rate Shock Could Add Over €200 for One in Five Exposed Mortgage Borrowers](https://compound.ie/news/irish-mortgage-rate-stress-central-bank-2026/)
 - [AIB Cuts Four-Year Fixed Mortgage Rates by Up to 0.35%: What You Could Save](https://compound.ie/news/aib-mortgage-rate-cut-october-2026/)
@@ -478,6 +478,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Who Would Pay for Palmer Luckey’s SLAB? The First Customer Could Decide](https://compound.ie/news/palmer-luckey-slab-first-customer-financing/)
 - [Why CrossLab earns almost half of Agilent’s segment profit](https://compound.ie/wealth/agilent-crosslab-share-of-operating-profit/)
 - [Why HP’s printers earned more than twice as much as its PCs](https://compound.ie/wealth/hp-printing-pc-profit-mix/)
+- [Why Revolut’s Lithuanian credit card discount can outlast its December campaign](https://compound.ie/wealth/revolut-lithuania-credit-card-pricing/)
 - [Why Some of Lilly's 2026 Deals Hit Its Adjusted EPS and Bigger Ones Did Not](https://compound.ie/wealth/lilly-deal-charges-earnings/)
 - [Why SpaceX’s Lenders Reportedly Want Its AI Chips to Stay on Earth](https://compound.ie/news/spacex-gpu-financing-orbit-collateral/)
 - [Will Irish Banks Accept a PIA for a Mortgage Deposit? Investing vs Trading Explained](https://compound.ie/wealth/pia-mortgage-deposit-ireland/)

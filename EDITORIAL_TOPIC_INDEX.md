@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 495 published articles and guides, 69 tools,
+**Included:** 496 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -488,6 +488,7 @@ For the complete register (including 510+ company profiles), open
 - [Why have I been prescribed low-dose aspirin?](https://compound.ie/health/medicines/low-dose-aspirin/) — **Health**
 - [Why HP’s printers earned more than twice as much as its PCs](https://compound.ie/wealth/hp-printing-pc-profit-mix/) — **Wealth**
 - [Why might my antibiotic change after a test?](https://compound.ie/health/medicines/antibiotics/) — **Health**
+- [Why Revolut’s Lithuanian credit card discount can outlast its December campaign](https://compound.ie/wealth/revolut-lithuania-credit-card-pricing/) — **Wealth**
 - [Why Some of Lilly's 2026 Deals Hit Its Adjusted EPS and Bigger Ones Did Not](https://compound.ie/wealth/lilly-deal-charges-earnings/) — **Wealth**
 - [Why SpaceX’s Lenders Reportedly Want Its AI Chips to Stay on Earth](https://compound.ie/news/spacex-gpu-financing-orbit-collateral/) — **Wealth**
 - [Why you feel more tired in autumn: what darker days do to sleep and mood](https://compound.ie/life/why-you-feel-tired-in-autumn-dark-evenings-ireland/) — **Life**
