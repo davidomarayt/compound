@@ -2,9 +2,9 @@
   "date": "2026-11-30",
   "timezone": "Europe/Dublin",
   "target_new_articles": 3,
-  "confirmed_live_new_articles": 0,
-  "confirmed_live_canonical_updates": 0,
-  "status": "awaiting_ci",
+  "confirmed_live_new_articles": 2,
+  "confirmed_live_canonical_updates": 1,
+  "status": "published_verified_live",
   "recovery": "29 November’s two releases and one canonical update were recorded verified live. No prior 30 November entry. The stale November held drafts were already reconciled in the 29 November record.",
   "articles": [
     {
@@ -23,8 +23,9 @@
       "release_pr": 357,
       "tested_sha": "a9cdfc1e757e286411e1aeb4f97cd39cdeeac071",
       "independent_editorial_qa": "Passed independent source, arithmetic, deduplication, photo and metadata review. Automated review only.",
-      "status": "awaiting_ci",
-      "human_reviewed": false
+      "status": "published_verified_live",
+      "human_reviewed": false,
+      "merged_sha": "139a05e7f2f0ed9f558c6cb7df90287030a502b9"
     },
     {
       "slug": "anthropic",
@@ -42,8 +43,9 @@
       "release_pr": 356,
       "tested_sha": "6429d0613ce9d3624980a3086787c6b13e181c55",
       "independent_editorial_qa": "Passed independent source, arithmetic, deduplication, photo and metadata review. Automated review only.",
-      "status": "awaiting_ci",
-      "human_reviewed": false
+      "status": "published_verified_live",
+      "human_reviewed": false,
+      "merged_sha": "fefcc1538f85ac6de793086291866f4d2a90d56a"
     },
     {
       "slug": "revolut",
@@ -61,8 +63,15 @@
       "release_pr": 358,
       "tested_sha": "4e65040532554587b498a2a988de1cdee4d71c35",
       "independent_editorial_qa": "Passed independent source, arithmetic, deduplication, photo and metadata review. Automated review only.",
-      "status": "awaiting_ci",
-      "human_reviewed": false
+      "status": "published_verified_live",
+      "human_reviewed": false,
+      "merged_sha": "e8e369193f4aa6163997b14aadc08dacd9244a22"
     }
-  ]
+  ],
+  "live_verification": {
+    "verified_at": "2026-12-01T06:55Z",
+    "method": "Direct HTTPS fetch of compound.ie: HTTP 200, self canonical, og:image 200, ad loader present, profile backlink present on /companies/openai/, /companies/revolut/ and /stocks/ant/.",
+    "merged_by": "1 December private company daily run (merge was awaiting approval in the 30 November thread; routine authorises merge)",
+    "site_run_head": "e8e369193f4aa6163997b14aadc08dacd9244a22"
+  }
 }
