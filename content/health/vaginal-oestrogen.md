@@ -1,12 +1,11 @@
 ---
-title: Vaginal oestrogen in Ireland | Local tissue changes in the vagina and urinary tract
+title: "Vaginal oestrogen: which symptoms should I track?"
 slug: vaginal-oestrogen
 pillar: health
 canonical_path: /health/medicines/vaginal-oestrogen/
 date: '2026-11-19'
-summary: Local tissue changes in the vagina and urinary tract.
-meta_description: Vaginal oestrogen explained for Irish readers. Local tissue changes in the vagina and urinary
-  tract. See what to ask about safety and where to find the official leaflet.
+summary: "Describe dryness, soreness or urinary symptoms separately so the clinician can review what has changed."
+meta_description: "Describe dryness, soreness or urinary symptoms separately so the clinician can review what has changed."
 tags:
 - medicines
 - medicines-a-z
@@ -27,11 +26,22 @@ research_checked: '2026-11-20'
 editorial_review_status: pending
 medicine_index_name: Vaginal oestrogen
 medicine_search_aliases: []
+medicine_use: "Menopause and HRT"
+medicine_conditions: ["menopause"]
 ---
 
 ## At a glance
 
 Vaginal oestrogen is used for selected genital or urinary symptoms associated with lower oestrogen after menopause. Products can include creams, tablets, pessaries or rings. [HSE guide](https://www2.hse.ie/medicines/vaginal-oestrogen/)
+
+## Describe the symptoms you want reviewed
+
+| What to check | Why it matters |
+|---|---|
+| Local symptoms | dryness, irritation or discomfort |
+| Other symptoms | record urinary symptoms or any unexpected bleeding |
+
+Condition guides: [Menopause](/health/conditions/menopause/).
 
 ## The Science Behind the Drug
 
@@ -42,14 +52,6 @@ Oestrogen receptors in tissues around the vagina respond to local treatment. Cha
 ## What the evidence measures
 
 Follow the particular local symptoms the treatment was chosen for. Persistent pain, bleeding or recurrent urinary symptoms may need assessment for another cause.
-
-## Describe the symptoms you want reviewed
-
-| What to check | Why it matters |
-|---|---|
-| Local symptoms | dryness, irritation or discomfort |
-| Other symptoms | record urinary symptoms or any unexpected bleeding |
-
 
 ## What if urinary symptoms continue?
 

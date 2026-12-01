@@ -1,14 +1,14 @@
 ---
-title: 'Cetirizine in Ireland: what it’s used for and can it make you drowsy?'
-seo_title: 'Cetirizine (Zirtek) in Ireland | Uses, Drowsiness and How It Works'
+title: "Can cetirizine make me drowsy?"
+seo_title: "Can cetirizine make me drowsy? | Ireland"
 slug: cetirizine
 pillar: health
 canonical_path: /health/medicines/cetirizine/
 date: '2026-11-19'
 research_checked: '2026-11-20'
 editorial_review_status: pending
-summary: 'Cetirizine is an antihistamine used for hay fever and hives. Learn how it blocks histamine signals, what to know about drowsiness and when to get help.'
-meta_description: 'An Irish adult guide to cetirizine (Zirtek), including hay fever and hives, H1 receptor blockade, drowsiness, pharmacy access and when to get help.'
+summary: "Check how you feel after taking it and read the driving advice on your pack. Ask a pharmacist if it interferes with daily activities."
+meta_description: "Check how you feel after taking it and read the driving advice on your pack. Ask a pharmacist if it interferes with daily activities."
 tags: [medicines, allergies, cetirizine]
 image: /static/images/evergreen/cetirizine-guide.jpg
 social_image: /static/images/evergreen/cetirizine-guide.jpg
@@ -29,11 +29,21 @@ sources:
   url: https://www2.hse.ie/conditions/anaphylaxis/
 - title: HSE  |  Allergic rhinitis
   url: https://www2.hse.ie/conditions/allergic-rhinitis/
+medicine_use: "Allergies and breathing"
+medicine_conditions: ["hay-fever", "hives"]
 ---
 
 **Cetirizine is an antihistamine that can ease sneezing, a runny nose and itchy or watery eyes caused by allergies.** It can also relieve symptoms of chronic hives. Zirtek is one brand listed in Ireland. Cetirizine can cause drowsiness in some people. [HPRA Irish product information](https://www.hpra.ie/find-a-medicine/for-human-use/authorised-medicines/details/22531) · [HSE antihistamine guide](https://www2.hse.ie/medicines/antihistamines/)
 
 This guide covers adults in Ireland. Use the leaflet for your exact product. Sources checked 19 November 2026.
+
+## Can cetirizine make you drowsy?
+
+**Yes.** The tablet leaflet lists sleepiness as a common side effect. Avoid driving or operating machinery if you feel sleepy or less alert. Check with your pharmacist if you also take medicine that can make you sleepy, and avoid alcohol while taking cetirizine. [HPRA patient leaflet](https://assets.hpra.ie/products/Human/22531/9e1e2fe3-b2cd-4538-ac45-bb326fa7398e.pdf) · [HSE antihistamine guide](https://www2.hse.ie/medicines/antihistamines/)
+
+Headache, dizziness, tiredness and dry mouth are also listed. Check with a pharmacist or GP if side effects persist or if you’re pregnant, breastfeeding or taking other medicines. [HPRA patient leaflet](https://assets.hpra.ie/products/Human/22531/9e1e2fe3-b2cd-4538-ac45-bb326fa7398e.pdf)
+
+Condition guides: [Hay fever](/health/conditions/hay-fever/) · [Hives](/health/conditions/hives/).
 
 ## The Science Behind the Drug
 
@@ -46,12 +56,6 @@ Cetirizine binds to H1 receptors and reduces their response to histamine. Its pr
 For **Zirtek 10 mg tablets**, the HPRA lists pharmacy sale without a prescription in packs of up to seven tablets. Larger packs of that product require a prescription. A pharmacist can check the available options and whether cetirizine suits you. [HPRA Irish supply conditions](https://www.hpra.ie/find-a-medicine/for-human-use/authorised-medicines/details/22531)
 
 The cited 10 mg tablet leaflet gives one tablet once daily as the usual adult dose. Check the instructions for your exact product. **Ask your pharmacist or GP first if you have kidney disease**, as it can affect which dose or medicine is suitable. [HPRA patient leaflet](https://assets.hpra.ie/products/Human/22531/9e1e2fe3-b2cd-4538-ac45-bb326fa7398e.pdf)
-
-## Can cetirizine make you drowsy?
-
-**Yes.** The tablet leaflet lists sleepiness as a common side effect. Avoid driving or operating machinery if you feel sleepy or less alert. Check with your pharmacist if you also take medicine that can make you sleepy, and avoid alcohol while taking cetirizine. [HPRA patient leaflet](https://assets.hpra.ie/products/Human/22531/9e1e2fe3-b2cd-4538-ac45-bb326fa7398e.pdf) · [HSE antihistamine guide](https://www2.hse.ie/medicines/antihistamines/)
-
-Headache, dizziness, tiredness and dry mouth are also listed. Check with a pharmacist or GP if side effects persist or if you’re pregnant, breastfeeding or taking other medicines. [HPRA patient leaflet](https://assets.hpra.ie/products/Human/22531/9e1e2fe3-b2cd-4538-ac45-bb326fa7398e.pdf)
 
 ## When should you get medical help?
 

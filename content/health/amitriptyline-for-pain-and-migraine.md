@@ -1,12 +1,11 @@
 ---
-title: Amitriptyline for pain and migraine in Ireland | Pain signalling and migraine prevention
+title: "Amitriptyline for pain or migraine: what should I put in a diary?"
 slug: amitriptyline-for-pain-and-migraine
 pillar: health
 canonical_path: /health/medicines/amitriptyline-for-pain-and-migraine/
 date: '2026-11-19'
-summary: Pain signalling and migraine prevention.
-meta_description: Amitriptyline for pain and migraine explained for Irish readers. Pain signalling and migraine
-  prevention. See what to ask about safety and where to find the official leaflet.
+summary: "For migraine, record headache days and their impact. For nerve pain, note what you can do more comfortably."
+meta_description: "For migraine, record headache days and their impact. For nerve pain, note what you can do more comfortably."
 tags:
 - medicines
 - medicines-a-z
@@ -29,11 +28,22 @@ research_checked: '2026-11-20'
 editorial_review_status: pending
 medicine_index_name: Amitriptyline for pain and migraine
 medicine_search_aliases: []
+medicine_use: "Pain and inflammation"
+medicine_conditions: ["migraine"]
 ---
 
 ## At a glance
 
 Amitriptyline can be used as a preventive medicine for migraine and for certain types of persistent pain. The purpose and review plan depend on why it was prescribed. [HSE guide](https://www2.hse.ie/medicines/amitriptyline-for-pain-and-migraine/)
+
+## A diary for two different goals
+
+| What to check | Why it matters |
+|---|---|
+| Migraine | log headache days, disrupted activities and rescue medicine use |
+| Nerve pain | track sleep, walking or another activity that matters to you |
+
+Condition guides: [Migraine](/health/conditions/migraine/).
 
 ## The Science Behind the Drug
 
@@ -44,14 +54,6 @@ Serotonin and noradrenaline transporters help regulate signalling between nerve 
 ## What the evidence measures
 
 Migraine prevention is usually assessed by changes in attack days and impact over time. For persistent nerve pain, improved function and sleep may count alongside pain intensity. A diary records the context that a single pain score misses.
-
-## A diary for two different goals
-
-| What to check | Why it matters |
-|---|---|
-| Migraine | log headache days, disrupted activities and rescue medicine use |
-| Nerve pain | track sleep, walking or another activity that matters to you |
-
 
 ## What should a useful migraine diary record?
 

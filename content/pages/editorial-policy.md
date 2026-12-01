@@ -1,5 +1,6 @@
 ---
 title: Editorial and Corrections Policy
+meta_description: Read how Compound selects sources, checks articles before publication, credits photographs and handles corrections reported by readers.
 ---
 Compound publishes practical, evidence-led articles about health, wealth and life in Ireland. This policy explains how we choose, research, review and correct them.
 

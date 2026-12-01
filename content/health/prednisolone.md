@@ -1,12 +1,11 @@
 ---
-title: Prednisolone in Ireland | Glucocorticoid receptors and why treatment length matters
+title: "What should I check before my prednisolone course ends?"
 slug: prednisolone
 pillar: health
 canonical_path: /health/medicines/prednisolone/
 date: '2026-11-19'
-summary: Glucocorticoid receptors and why treatment length matters.
-meta_description: Prednisolone explained for Irish readers. Glucocorticoid receptors and why treatment length matters.
-  See what to ask about safety and where to find the official leaflet.
+summary: "Read the written plan for your own course and tell the prescriber about other recent steroid treatment."
+meta_description: "Read the written plan for your own course and tell the prescriber about other recent steroid treatment."
 tags:
 - medicines
 - medicines-a-z
@@ -30,11 +29,22 @@ research_checked: '2026-11-20'
 editorial_review_status: pending
 medicine_index_name: Prednisolone
 medicine_search_aliases: []
+medicine_use: "Steroid treatments"
+medicine_conditions: ["asthma"]
 ---
 
 ## At a glance
 
 Prednisolone is a corticosteroid used to control inflammation or immune activity in many conditions. The dose, duration and whether it needs tapering are specific to the prescription. [HSE guide](https://www2.hse.ie/medicines/prednisolone/)
+
+## Put the course in context
+
+| What to check | Why it matters |
+|---|---|
+| Original problem | symptom or test the course aims to improve |
+| Exposure | note each recent course and other steroid products |
+
+Condition guides: [Asthma](/health/conditions/asthma/).
 
 ## The Science Behind the Drug
 
@@ -47,14 +57,6 @@ Once inside a cell, prednisolone binds the glucocorticoid receptor. The resultin
 Track the symptoms or clinical measures relevant to the condition. Ask about a stopping plan for treatment that has lasted long enough to affect adrenal function. For repeated courses, the combined exposure may be important.
 
 Glucocorticoid effects on glucose can matter even when the inflammation is improving. A clinician can explain whether glucose monitoring is relevant and what pattern to report. Keep any glucose records with the course dates so changes can be interpreted in context.
-
-## Put the course in context
-
-| What to check | Why it matters |
-|---|---|
-| Original problem | symptom or test the course aims to improve |
-| Exposure | note each recent course and other steroid products |
-
 
 ## Why should I list inhalers and creams too?
 

@@ -1,12 +1,11 @@
 ---
-title: Lithium in Ireland | Brain signalling and a narrow therapeutic range
+title: "Lithium blood tests: why does the time of my last dose matter?"
 slug: lithium
 pillar: health
 canonical_path: /health/medicines/lithium/
 date: '2026-11-19'
-summary: Brain signalling and a narrow therapeutic range.
-meta_description: Lithium explained for Irish readers. Brain signalling and a narrow therapeutic range. See what
-  to ask about safety and where to find the official leaflet.
+summary: "Record the time of your last dose and the time the sample was taken so your team can interpret the result."
+meta_description: "Record the time of your last dose and the time the sample was taken so your team can interpret the result."
 tags:
 - medicines
 - medicines-a-z
@@ -29,11 +28,19 @@ medicine_index_name: Lithium
 medicine_search_aliases:
 - Priadel
 - lithium carbonate
+medicine_use: "Mood, anxiety and sleep"
+medicine_conditions: ["bipolar-disorder"]
 ---
 
 ## At a glance
 
 Lithium is a mood stabiliser used in certain mood disorders. It requires regular blood tests and a plan for what to do if illness, other medicines or fluid intake changes. [HSE guide](https://www2.hse.ie/medicines/lithium/)
+
+## Why does the time of a blood sample matter?
+
+A blood level changes after a dose. The clinic wants a measurement at a defined time so it can compare the result with previous tests and the range used for that treatment plan.
+
+Condition guides: [Bipolar disorder](/health/conditions/bipolar-disorder/).
 
 ## The Science Behind the Drug
 
@@ -51,11 +58,6 @@ Treatment reviews combine symptom course and relapse prevention with a blood lev
 |---|---|
 | Dose time | record when the last dose was taken |
 | Context | note recent illness and changes to prescribed or over-the-counter medicines |
-
-
-## Why does the time of a blood sample matter?
-
-A blood level changes after a dose. The clinic wants a measurement at a defined time so it can compare the result with previous tests and the range used for that treatment plan.
 
 ## When to ask for help or a medication review
 

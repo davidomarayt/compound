@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-11-24",
+  "snapshot_date": "2026-12-01",
   "source": "Compound.ie GitHub publishing files",
   "sections": {
     "articles": [
@@ -68,6 +68,21 @@
         "status": "published"
       },
       {
+        "title": "After a steroid injection, what should I record about my joint?",
+        "url": "/health/medicines/steroid-injections/",
+        "source": "content/health/steroid-injections.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "steroid-injections",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
         "title": "AI therapy in Ireland: 61% say they use AI for mental health — but what does the evidence actually show?",
         "url": "/news/ai-therapy-ireland-chatgpt-mental-health/",
         "source": "content/happiness/ai-therapy-ireland-chatgpt-mental-health.md",
@@ -123,21 +138,6 @@
           "stocks",
           "company-research",
           "abnb"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Allopurinol in Ireland | Xanthine oxidase, urate and gout",
-        "url": "/health/medicines/allopurinol/",
-        "source": "content/health/allopurinol.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "allopurinol",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -212,6 +212,21 @@
           "stock-googl",
           "googl",
           "editorial"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Am I taking two NSAID painkillers without realising it?",
+        "url": "/health/medicines/nsaids/",
+        "source": "content/health/nsaids.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "nsaids",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -326,7 +341,7 @@
         "status": "published"
       },
       {
-        "title": "Amitriptyline for depression in Ireland | A tricyclic antidepressant and its different receptor effects",
+        "title": "Amitriptyline for depression: how can I tell if it is helping?",
         "url": "/health/medicines/amitriptyline-for-depression/",
         "source": "content/health/amitriptyline-for-depression.md",
         "kind": "Editorial article / guide",
@@ -341,7 +356,7 @@
         "status": "published"
       },
       {
-        "title": "Amitriptyline for pain and migraine in Ireland | Pain signalling and migraine prevention",
+        "title": "Amitriptyline for pain or migraine: what should I put in a diary?",
         "url": "/health/medicines/amitriptyline-for-pain-and-migraine/",
         "source": "content/health/amitriptyline-for-pain-and-migraine.md",
         "kind": "Editorial article / guide",
@@ -356,7 +371,7 @@
         "status": "published"
       },
       {
-        "title": "Amlodipine in Ireland | Calcium channels, blood vessels and ankle swelling",
+        "title": "Amlodipine and swollen ankles: what should I tell my GP?",
         "url": "/health/medicines/amlodipine/",
         "source": "content/health/amlodipine.md",
         "kind": "Editorial article / guide",
@@ -371,7 +386,7 @@
         "status": "published"
       },
       {
-        "title": "Amoxicillin in Ireland: how it works, prescriptions and penicillin allergy",
+        "title": "Amoxicillin and penicillin allergy: what should I tell my prescriber?",
         "url": "/health/medicines/amoxicillin/",
         "source": "content/health/amoxicillin.md",
         "kind": "Editorial article / guide",
@@ -405,6 +420,23 @@
         "status": "published"
       },
       {
+        "title": "Analog Devices Plans to More Than Double Capital Spending. Can Cash Returns Keep Pace?",
+        "url": "/wealth/analog-devices-capex-cash-returns/",
+        "source": "content/wealth/analog-devices-capex-cash-returns.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "analog-devices-capex-cash-returns",
+        "date": "2026-11-28",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "adi"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Anduril and HD Hyundai Built a 600-Tonne Autonomous Ship. Who Will Pay for a Fleet?",
         "url": "/wealth/anduril-hd-hyundai-asv-alpha-navy-procurement-economics/",
         "source": "content/wealth/anduril-hd-hyundai-asv-alpha-navy-procurement-economics.md",
@@ -423,21 +455,6 @@
           "autonomous-vessels",
           "navy",
           "defence-tech"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Antacids in Ireland | Neutralising stomach acid and adding a reflux barrier",
-        "url": "/health/medicines/antacids/",
-        "source": "content/health/antacids.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "antacids",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -479,6 +496,7 @@
           "finance",
           "anthropic",
           "company-anthropic",
+          "stock-ant",
           "ipo",
           "nasdaq",
           "investing"
@@ -526,6 +544,45 @@
           "saas",
           "enterprise-ai",
           "developer-economics"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Anthropic Rebuilt Its Messages API in Rust: What a 70% CPU Cut Does, and Does Not, Mean for ANT",
+        "url": "/wealth/anthropic-messages-api-rust-migration-serving-cost-economics/",
+        "source": "content/wealth/anthropic-messages-api-rust-migration-serving-cost-economics.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "anthropic-messages-api-rust-migration-serving-cost-economics",
+        "date": "2026-11-27",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "company-anthropic",
+          "stock-ant",
+          "anthropic",
+          "artificial-intelligence",
+          "ai-infrastructure"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Anthropic retired Claude Sonnet 4.5 yesterday. Why the cheaper replacement is not a third cheaper",
+        "url": "/wealth/anthropic-sonnet-4-5-retirement-migration-economics/",
+        "source": "content/wealth/anthropic-sonnet-4-5-retirement-migration-economics.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "anthropic-sonnet-4-5-retirement-migration-economics",
+        "date": "2026-12-01",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "company-anthropic",
+          "stock-ant",
+          "anthropic",
+          "artificial-intelligence"
         ],
         "status": "published"
       },
@@ -595,6 +652,44 @@
         "status": "published"
       },
       {
+        "title": "Anthropic's Claude Ship: Does Automating Pull-Request Review Make Software Delivery Cheaper?",
+        "url": "/wealth/anthropic-claude-ship-code-review-cost-economics/",
+        "source": "content/wealth/anthropic-claude-ship-code-review-cost-economics.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "anthropic-claude-ship-code-review-cost-economics",
+        "date": "2026-11-24",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "company-anthropic",
+          "stock-ant",
+          "anthropic",
+          "artificial-intelligence"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Anthropic's Enterprise Frontier Safeguards: Who Pays for Private AI Monitoring?",
+        "url": "/wealth/anthropic-enterprise-frontier-safeguards-monitoring-costs/",
+        "source": "content/wealth/anthropic-enterprise-frontier-safeguards-monitoring-costs.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "anthropic-enterprise-frontier-safeguards-monitoring-costs",
+        "date": "2026-11-26",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "company-anthropic",
+          "stock-ant",
+          "anthropic",
+          "artificial-intelligence"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Anthropic's Fable and Mythos 5.2: The Expensive Model Is Not Always the Best Deal",
         "url": "/wealth/anthropic-fable-mythos-52-pricing-routing-economics/",
         "source": "content/wealth/anthropic-fable-mythos-52-pricing-routing-economics.md",
@@ -656,57 +751,31 @@
         "status": "published"
       },
       {
-        "title": "Antibiotics in Ireland | How bacterial targets and resistance shape treatment",
-        "url": "/health/medicines/antibiotics/",
-        "source": "content/health/antibiotics.md",
+        "title": "Anthropic’s Encryption Breakthrough: What Claude Discovered and Why It Matters",
+        "url": "/news/anthropic-encryption-breakthrough/",
+        "source": "content/wealth/anthropic-encryption-breakthrough.md",
         "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "antibiotics",
-        "date": "2026-11-19",
+        "category": "Wealth",
+        "slug": "anthropic-encryption-breakthrough",
+        "date": "2026-12-01",
         "reviewed": "",
         "tags": [
-          "medicines",
-          "medicines-a-z"
+          "wealth",
+          "news",
+          "company-anthropic",
+          "stock-ant",
+          "artificial-intelligence",
+          "cybersecurity"
         ],
         "status": "published"
       },
       {
-        "title": "Antidepressants in Ireland | Transporters, receptors and the time course of treatment",
-        "url": "/health/medicines/antidepressants/",
-        "source": "content/health/antidepressants.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "antidepressants",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Antifungal medicines in Ireland | Fungal membranes, cell walls and treatment route",
+        "title": "Antifungal medicines: is the infection on skin, nails or in the mouth?",
         "url": "/health/medicines/antifungal-medicines/",
         "source": "content/health/antifungal-medicines.md",
         "kind": "Editorial article / guide",
         "category": "Health",
         "slug": "antifungal-medicines",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Antihistamines in Ireland | Histamine signalling and why some tablets cause drowsiness",
-        "url": "/health/medicines/antihistamines/",
-        "source": "content/health/antihistamines.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "antihistamines",
         "date": "2026-11-19",
         "reviewed": "",
         "tags": [
@@ -863,6 +932,24 @@
         "status": "published"
       },
       {
+        "title": "Autodesk paid $3.66 billion for MaintainX. What does the $3.12 billion of goodwill buy?",
+        "url": "/wealth/autodesk-maintainx-goodwill-financing/",
+        "source": "content/wealth/autodesk-maintainx-goodwill-financing.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "autodesk-maintainx-goodwill-financing",
+        "date": "2026-11-29",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "adsk",
+          "stock-adsk"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Axon’s Software Is Accelerating. Is Hardware and Drone Investment Changing the Risk?",
         "url": "/wealth/axon-software-growth-skydio-capital-risk/",
         "source": "content/wealth/axon-software-growth-skydio-capital-risk.md",
@@ -876,6 +963,24 @@
           "stocks",
           "company-research",
           "axon"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Bank of Ireland Launches 5% Savings Account: Is KickstartSaver Worth It?",
+        "url": "/news/bank-of-ireland-5-percent-savings-account/",
+        "source": "content/wealth/bank-of-ireland-5-percent-savings-account.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "bank-of-ireland-5-percent-savings-account",
+        "date": "2026-11-25",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "savings",
+          "bank-of-ireland",
+          "ireland",
+          "personal-finance"
         ],
         "status": "published"
       },
@@ -917,17 +1022,19 @@
         "status": "published"
       },
       {
-        "title": "Beta blockers in Ireland | Adrenaline signals, heart rate and differences between products",
-        "url": "/health/medicines/beta-blockers/",
-        "source": "content/health/beta-blockers.md",
+        "title": "Best Buy's Strongest Sales in Five Years Barely Moved Its Margin. What Is Doing the Work?",
+        "url": "/wealth/best-buy-sales-growth-margin-tariff-refunds/",
+        "source": "content/wealth/best-buy-sales-growth-margin-tariff-refunds.md",
         "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "beta-blockers",
-        "date": "2026-11-19",
+        "category": "Wealth",
+        "slug": "best-buy-sales-growth-margin-tariff-refunds",
+        "date": "2026-11-28",
         "reviewed": "",
         "tags": [
-          "medicines",
-          "medicines-a-z"
+          "wealth",
+          "stocks",
+          "company-research",
+          "bby"
         ],
         "status": "published"
       },
@@ -963,6 +1070,26 @@
           "stocks",
           "company-research",
           "bj"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Black Friday in Ireland: Your Rights on Refunds, Returns and \"Was\" Prices",
+        "url": "/news/black-friday-ireland-consumer-rights-2026/",
+        "source": "content/wealth/black-friday-ireland-consumer-rights-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "black-friday-ireland-consumer-rights-2026",
+        "date": "2026-11-24",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "consumer-rights",
+          "black-friday",
+          "shopping",
+          "ccpc",
+          "household-costs"
         ],
         "status": "published"
       },
@@ -1037,21 +1164,6 @@
           "stocks",
           "company-research",
           "ba"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Bronchodilators in Ireland | Relaxing the airway by two different routes",
-        "url": "/health/medicines/bronchodilators/",
-        "source": "content/health/bronchodilators.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "bronchodilators",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -1199,6 +1311,70 @@
         "status": "published"
       },
       {
+        "title": "Can cetirizine make me drowsy?",
+        "url": "/health/medicines/cetirizine/",
+        "source": "content/health/cetirizine.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "cetirizine",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "allergies",
+          "cetirizine"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Can diazepam still affect me the next morning?",
+        "url": "/health/medicines/diazepam/",
+        "source": "content/health/diazepam.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "diazepam",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Can Embecta pay down its debt while earnings fall?",
+        "url": "/wealth/embecta-debt-paydown-earnings-guidance/",
+        "source": "content/wealth/embecta-debt-paydown-earnings-guidance.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "embecta-debt-paydown-earnings-guidance",
+        "date": "2026-12-01",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "embc"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Can I take ibuprofen with my other medicines?",
+        "url": "/health/medicines/ibuprofen/",
+        "source": "content/health/ibuprofen.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "ibuprofen",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "pain-relief",
+          "ibuprofen"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Can Xbox grow again while Microsoft sells fewer consoles?",
         "url": "/wealth/microsoft-xbox-content-recovery/",
         "source": "content/wealth/microsoft-xbox-content-recovery.md",
@@ -1320,22 +1496,6 @@
         "status": "published"
       },
       {
-        "title": "Cetirizine in Ireland: what it’s used for and can it make you drowsy?",
-        "url": "/health/medicines/cetirizine/",
-        "source": "content/health/cetirizine.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "cetirizine",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "allergies",
-          "cetirizine"
-        ],
-        "status": "published"
-      },
-      {
         "title": "Changing Jobs and Pension Transfers in Ireland",
         "url": "/wealth/changing-jobs-transfer-pension-ireland/",
         "source": "content/wealth/changing-jobs-transfer-pension-ireland.md",
@@ -1397,6 +1557,78 @@
         "status": "published"
       },
       {
+        "title": "ChatGPT's Shared Usage Meter: Why OpenAI Is Turning Subscriptions Into Compute Budgets",
+        "url": "/wealth/openai-chatgpt-shared-usage-allowance-codex-metering-economics/",
+        "source": "content/wealth/openai-chatgpt-shared-usage-allowance-codex-metering-economics.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "openai-chatgpt-shared-usage-allowance-codex-metering-economics",
+        "date": "2026-11-27",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "private-company",
+          "company-research",
+          "company-openai",
+          "openai",
+          "chatgpt",
+          "codex",
+          "artificial-intelligence",
+          "ai-pricing"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "ChatGPT, Claude or Gemini: Which AI subscription is worth paying for in Ireland?",
+        "url": "/ai/ai-subscriptions-ireland/",
+        "source": "content/wealth/ai-subscriptions-ireland.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ai-subscriptions-ireland",
+        "date": "2026-11-29",
+        "reviewed": "",
+        "tags": [
+          "artificial-intelligence",
+          "ireland",
+          "subscriptions",
+          "household-budget"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Children’s paracetamol: which strength and measuring syringe do I have?",
+        "url": "/health/medicines/paracetamol-for-children/",
+        "source": "content/health/paracetamol-for-children.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "paracetamol-for-children",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Christmas borrowing in Ireland: what a €691 balance means for January",
+        "url": "/news/christmas-spending-ireland-2026/",
+        "source": "content/wealth/christmas-spending-ireland-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "christmas-spending-ireland-2026",
+        "date": "2026-11-30",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "personal-finance",
+          "christmas",
+          "borrowing"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Cigna’s Pharmacy Revenue Rose 9% While Profit Fell 22%. Can $3 Billion Fix the Margin?",
         "url": "/wealth/cigna-pharmacy-margin-modernization/",
         "source": "content/wealth/cigna-pharmacy-margin-modernization.md",
@@ -1427,6 +1659,26 @@
           "stocks",
           "company-research",
           "csco"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Claude Apps: How to Install Claude Artifacts on Mac and Windows",
+        "url": "/wealth/claude-apps-install-artifacts-mac-windows/",
+        "source": "content/wealth/claude-apps-install-artifacts-mac-windows.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "claude-apps-install-artifacts-mac-windows",
+        "date": "2026-11-26",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "company-anthropic",
+          "stock-ant",
+          "anthropic",
+          "claude",
+          "productivity"
         ],
         "status": "published"
       },
@@ -1472,17 +1724,19 @@
         "status": "published"
       },
       {
-        "title": "Clopidogrel in Ireland | P2Y12 signalling and how the liver activates the drug",
-        "url": "/health/medicines/clopidogrel/",
-        "source": "content/health/clopidogrel.md",
+        "title": "Clonmel Credit Union’s 20% rebate: what members should expect on 4 December",
+        "url": "/news/clonmel-credit-union-rebate/",
+        "source": "content/wealth/clonmel-credit-union-rebate.md",
         "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "clopidogrel",
-        "date": "2026-11-19",
+        "category": "Wealth",
+        "slug": "clonmel-credit-union-rebate",
+        "date": "2026-11-29",
         "reviewed": "",
         "tags": [
-          "medicines",
-          "medicines-a-z"
+          "news",
+          "ireland",
+          "personal-finance",
+          "savings"
         ],
         "status": "published"
       },
@@ -1506,21 +1760,6 @@
         "status": "published"
       },
       {
-        "title": "Codeine in Ireland | Opioid receptors, metabolism and why response varies",
-        "url": "/health/medicines/codeine/",
-        "source": "content/health/codeine.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "codeine",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
         "title": "ConocoPhillips Returned 45% of Cash Flow. How Durable Is It When Price Does the Work?",
         "url": "/wealth/conocophillips-cash-flow-shareholder-returns/",
         "source": "content/wealth/conocophillips-cash-flow-shareholder-returns.md",
@@ -1538,7 +1777,7 @@
         "status": "published"
       },
       {
-        "title": "Continuous combined HRT in Ireland | Oestrogen and continuous protection of the womb lining",
+        "title": "Continuous combined HRT: how do I keep track of both hormones?",
         "url": "/health/medicines/continuous-combined-hrt/",
         "source": "content/health/continuous-combined-hrt.md",
         "kind": "Editorial article / guide",
@@ -1691,17 +1930,36 @@
         "status": "published"
       },
       {
-        "title": "Diazepam in Ireland | GABA signalling, sedation and persistence",
-        "url": "/health/medicines/diazepam/",
-        "source": "content/health/diazepam.md",
+        "title": "Deere Expects a Large-Ag Upturn in 2027. Why Does Its Profit Guide Barely Move?",
+        "url": "/wealth/deere-2027-outlook-large-ag-recovery/",
+        "source": "content/wealth/deere-2027-outlook-large-ag-recovery.md",
         "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "diazepam",
-        "date": "2026-11-19",
+        "category": "Wealth",
+        "slug": "deere-2027-outlook-large-ag-recovery",
+        "date": "2026-11-26",
         "reviewed": "",
         "tags": [
-          "medicines",
-          "medicines-a-z"
+          "wealth",
+          "stocks",
+          "company-research",
+          "de"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Dell's $132 Billion AI Backlog: Who Is Paying for the Build?",
+        "url": "/wealth/dell-ai-backlog-working-capital-cash/",
+        "source": "content/wealth/dell-ai-backlog-working-capital-cash.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "dell-ai-backlog-working-capital-cash",
+        "date": "2026-11-27",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "dell"
         ],
         "status": "published"
       },
@@ -1839,6 +2097,37 @@
         "status": "published"
       },
       {
+        "title": "Does my codeine medicine also contain paracetamol?",
+        "url": "/health/medicines/codeine/",
+        "source": "content/health/codeine.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "codeine",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Does my cold or flu medicine already contain paracetamol?",
+        "url": "/health/medicines/paracetamol/",
+        "source": "content/health/paracetamol.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "paracetamol",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "pain-relief",
+          "paracetamol"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Dublin Theatre Festival 2026: what’s on, when it runs and how to plan a visit",
         "url": "/news/dublin-theatre-festival-2026-guide/",
         "source": "content/happiness/dublin-theatre-festival-2026-guide.md",
@@ -1876,17 +2165,19 @@
         "status": "published"
       },
       {
-        "title": "Duloxetine in Ireland | Serotonin, noradrenaline and pain-modulating pathways",
-        "url": "/health/medicines/duloxetine/",
-        "source": "content/health/duloxetine.md",
+        "title": "Dycom’s record backlog is not yet turning into cash",
+        "url": "/wealth/dycom-receivables-cash-conversion/",
+        "source": "content/wealth/dycom-receivables-cash-conversion.md",
         "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "duloxetine",
-        "date": "2026-11-19",
+        "category": "Wealth",
+        "slug": "dycom-receivables-cash-conversion",
+        "date": "2026-12-01",
         "reviewed": "",
         "tags": [
-          "medicines",
-          "medicines-a-z"
+          "wealth",
+          "stocks",
+          "company-research",
+          "dy"
         ],
         "status": "published"
       },
@@ -2038,27 +2329,53 @@
         "status": "published"
       },
       {
-        "title": "Escitalopram in Ireland | The serotonin transporter and the delay in symptom change",
+        "title": "Energy Affordability Plan: What Households Get Now and What Is Still a Promise",
+        "url": "/news/ireland-energy-affordability-action-plan-2026/",
+        "source": "content/wealth/ireland-energy-affordability-action-plan-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ireland-energy-affordability-action-plan-2026",
+        "date": "2026-11-25",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "electricity",
+          "energy-bills",
+          "plug-in-solar",
+          "household-costs",
+          "home-energy"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Epic Drops Blueprints From Unreal Engine 6: Who Pays for the AI Migration?",
+        "url": "/wealth/epic-games-unreal-engine-6-blueprints-ai-conversion-economics/",
+        "source": "content/wealth/epic-games-unreal-engine-6-blueprints-ai-conversion-economics.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "epic-games-unreal-engine-6-blueprints-ai-conversion-economics",
+        "date": "2026-11-28",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "private-company",
+          "company-research",
+          "company-epic-games",
+          "epic-games",
+          "video-games",
+          "game-engines",
+          "artificial-intelligence"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Escitalopram: what changes should I report in the first weeks?",
         "url": "/health/medicines/escitalopram/",
         "source": "content/health/escitalopram.md",
         "kind": "Editorial article / guide",
         "category": "Health",
         "slug": "escitalopram",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Esomeprazole in Ireland | The stomach proton pump and time to acid suppression",
-        "url": "/health/medicines/esomeprazole/",
-        "source": "content/health/esomeprazole.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "esomeprazole",
         "date": "2026-11-19",
         "reviewed": "",
         "tags": [
@@ -2161,7 +2478,7 @@
         "status": "published"
       },
       {
-        "title": "Ferrous fumarate in Ireland | Iron absorption, haemoglobin and the difference between two blood tests",
+        "title": "Ferrous fumarate: which iron blood test am I looking at?",
         "url": "/health/medicines/ferrous-fumarate/",
         "source": "content/health/ferrous-fumarate.md",
         "kind": "Editorial article / guide",
@@ -2176,17 +2493,23 @@
         "status": "published"
       },
       {
-        "title": "Finding your patient information leaflet in Ireland | Read the exact Irish leaflet and locate the pharmacology",
-        "url": "/health/medicines/how-to-find-your-patient-information-leaflet-online/",
-        "source": "content/health/how-to-find-your-patient-information-leaflet-online.md",
+        "title": "Finance Bill: The Redundancy Lump-Sum Fix Was Paused, and Big Pensions Got a New Valuation",
+        "url": "/news/finance-bill-2026-redundancy-lump-sum-sft-pension-changes/",
+        "source": "content/wealth/finance-bill-2026-redundancy-lump-sum-sft-pension-changes.md",
         "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "how-to-find-your-patient-information-leaflet-online",
-        "date": "2026-11-19",
+        "category": "Wealth",
+        "slug": "finance-bill-2026-redundancy-lump-sum-sft-pension-changes",
+        "date": "2026-11-27",
         "reviewed": "",
         "tags": [
-          "medicines",
-          "medicines-a-z"
+          "news",
+          "ireland",
+          "finance-bill",
+          "pensions",
+          "redundancy",
+          "prsa",
+          "standard-fund-threshold",
+          "tax"
         ],
         "status": "published"
       },
@@ -2246,17 +2569,37 @@
         "status": "published"
       },
       {
-        "title": "Folic acid in Ireland | Folate metabolism, new cells and two distinct uses",
-        "url": "/health/medicines/folic-acid/",
-        "source": "content/health/folic-acid.md",
+        "title": "Foot Locker’s sales turned positive. How far is Dick’s from breaking even on the business?",
+        "url": "/wealth/dicks-foot-locker-breakeven/",
+        "source": "content/wealth/dicks-foot-locker-breakeven.md",
         "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "folic-acid",
-        "date": "2026-11-19",
+        "category": "Wealth",
+        "slug": "dicks-foot-locker-breakeven",
+        "date": "2026-11-30",
         "reviewed": "",
         "tags": [
-          "medicines",
-          "medicines-a-z"
+          "wealth",
+          "stocks",
+          "company-research",
+          "stock-dks",
+          "dks"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Free AI courses in Ireland: which one should you start with?",
+        "url": "/ai/free-ai-courses-ireland/",
+        "source": "content/wealth/free-ai-courses-ireland.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "free-ai-courses-ireland",
+        "date": "2026-11-29",
+        "reviewed": "",
+        "tags": [
+          "artificial-intelligence",
+          "ireland",
+          "education",
+          "careers"
         ],
         "status": "published"
       },
@@ -2300,7 +2643,24 @@
         "status": "published"
       },
       {
-        "title": "Furosemide in Ireland | Salt transport in the kidney and monitoring fluid balance",
+        "title": "Funeral Costs in Ireland: How to Prepare for an Unexpected Bill",
+        "url": "/news/funeral-cost-financial-stress-ireland-2026/",
+        "source": "content/wealth/funeral-cost-financial-stress-ireland-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "funeral-cost-financial-stress-ireland-2026",
+        "date": "2026-11-26",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "funeral-costs",
+          "household-finance"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Furosemide: what should I track besides passing more urine?",
         "url": "/health/medicines/furosemide/",
         "source": "content/health/furosemide.md",
         "kind": "Editorial article / guide",
@@ -2364,6 +2724,26 @@
           "stocks",
           "company-research",
           "gev"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Gemini 4 on Databricks just doubled in price. What the end of a launch discount tests",
+        "url": "/wealth/databricks-gemini-4-promotion-ends-ai-gateway-pricing/",
+        "source": "content/wealth/databricks-gemini-4-promotion-ends-ai-gateway-pricing.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "databricks-gemini-4-promotion-ends-ai-gateway-pricing",
+        "date": "2026-12-01",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "private-company",
+          "company-databricks",
+          "databricks",
+          "artificial-intelligence",
+          "cloud-economics"
         ],
         "status": "published"
       },
@@ -2648,6 +3028,24 @@
         "status": "published"
       },
       {
+        "title": "Hollister supplied half of Abercrombie & Fitch’s extra sales. Did the profit follow?",
+        "url": "/wealth/abercrombie-hollister-comparable-sales-inventory/",
+        "source": "content/wealth/abercrombie-hollister-comparable-sales-inventory.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "abercrombie-hollister-comparable-sales-inventory",
+        "date": "2026-11-30",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "stock-anf",
+          "anf"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Honeywell Raises Guidance: What the Headline Growth Number Misses",
         "url": "/wealth/honeywell-earnings-organic-growth-guidance/",
         "source": "content/wealth/honeywell-earnings-organic-growth-guidance.md",
@@ -2664,21 +3062,6 @@
           "honeywell",
           "earnings-analysis",
           "automation"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Hormone replacement therapy (HRT) in Ireland | Systemic and local hormone effects during menopause",
-        "url": "/health/medicines/hrt/",
-        "source": "content/health/hrt.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "hrt",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -2739,34 +3122,62 @@
         "status": "published"
       },
       {
-        "title": "How does Mounjaro work? Tirzepatide and the science of GIP and GLP-1",
-        "url": "/health/medicines/tirzepatide/",
-        "source": "content/health/tirzepatide.md",
+        "title": "How can I tell whether duloxetine is helping me?",
+        "url": "/health/medicines/duloxetine/",
+        "source": "content/health/duloxetine.md",
         "kind": "Editorial article / guide",
         "category": "Health",
-        "slug": "tirzepatide",
+        "slug": "duloxetine",
         "date": "2026-11-19",
         "reviewed": "",
         "tags": [
           "medicines",
-          "glp-1",
-          "tirzepatide"
+          "medicines-a-z"
         ],
         "status": "published"
       },
       {
-        "title": "How does semaglutide work? Ozempic, Wegovy and Rybelsus explained",
-        "url": "/health/medicines/semaglutide/",
-        "source": "content/health/semaglutide.md",
+        "title": "How can I tell whether zopiclone is helping my sleep?",
+        "url": "/health/medicines/zopiclone/",
+        "source": "content/health/zopiclone.md",
         "kind": "Editorial article / guide",
         "category": "Health",
-        "slug": "semaglutide",
+        "slug": "zopiclone",
         "date": "2026-11-19",
         "reviewed": "",
         "tags": [
           "medicines",
-          "glp-1",
-          "semaglutide"
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "How do I find the Irish leaflet for my exact medicine?",
+        "url": "/health/medicines/how-to-find-your-patient-information-leaflet-online/",
+        "source": "content/health/how-to-find-your-patient-information-leaflet-online.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "how-to-find-your-patient-information-leaflet-online",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "How does Utrogestan fit into my HRT schedule?",
+        "url": "/health/medicines/utrogestan/",
+        "source": "content/health/utrogestan.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "utrogestan",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -2808,6 +3219,22 @@
           "weight-management",
           "medicines",
           "ireland"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "How long does omeprazole take to help heartburn?",
+        "url": "/health/medicines/omeprazole/",
+        "source": "content/health/omeprazole.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "omeprazole",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "digestive-health",
+          "omeprazole"
         ],
         "status": "published"
       },
@@ -2903,6 +3330,43 @@
           "employment",
           "shift-work",
           "ireland"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "How much of Apple’s next year of sales is already on the books?",
+        "url": "/wealth/apple-deferred-revenue/",
+        "source": "content/wealth/apple-deferred-revenue.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "apple-deferred-revenue",
+        "date": "2026-11-29",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "aapl",
+          "stock-aapl",
+          "mag8-analysis"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "How much of Dollar Tree’s profit jump came from tariff refunds?",
+        "url": "/wealth/dollar-tree-tariff-refunds-underlying-profit/",
+        "source": "content/wealth/dollar-tree-tariff-refunds-underlying-profit.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "dollar-tree-tariff-refunds-underlying-profit",
+        "date": "2026-12-01",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "stock-dltr",
+          "dltr"
         ],
         "status": "published"
       },
@@ -3468,6 +3932,26 @@
         "status": "published"
       },
       {
+        "title": "Ireland Collected €137bn in Tax in 2025, and USC Was the Big Tax That Fell",
+        "url": "/news/ireland-tax-statistics-2025-usc-fell/",
+        "source": "content/wealth/ireland-tax-statistics-2025-usc-fell.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ireland-tax-statistics-2025-usc-fell",
+        "date": "2026-11-25",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "tax",
+          "usc",
+          "income-tax",
+          "cso",
+          "public-finances"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Ireland has a new five-year sepsis strategy — here are the warning signs the HSE wants people to know",
         "url": "/news/ireland-sepsis-strategy-warning-signs-2026/",
         "source": "content/health/ireland-sepsis-strategy-warning-signs-2026.md",
@@ -3527,6 +4011,28 @@
           "asylum",
           "public-spending",
           "accommodation"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Ireland Reports the Most Payment Fraud Attempts in the Euro Area, and Cash Is Getting Harder to Reach",
+        "url": "/news/ecb-space-2026-ireland-cash-cards-fraud/",
+        "source": "content/wealth/ecb-space-2026-ireland-cash-cards-fraud.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ecb-space-2026-ireland-cash-cards-fraud",
+        "date": "2026-11-27",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "payments",
+          "cash",
+          "fraud",
+          "scams",
+          "atm-fees",
+          "ecb",
+          "consumer-rights"
         ],
         "status": "published"
       },
@@ -3637,6 +4143,23 @@
         "status": "published"
       },
       {
+        "title": "Ireland’s short-term let register is due on 2 December. What does a host pay?",
+        "url": "/news/irish-short-term-let-register-december-2026/",
+        "source": "content/wealth/irish-short-term-let-register-december-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "irish-short-term-let-register-december-2026",
+        "date": "2026-11-29",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "housing",
+          "short-term-letting"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Ireland’s TV Licence Is Dying. The Numbers Show Why.",
         "url": "/news/ireland-tv-licence-decline-2026/",
         "source": "content/happiness/ireland-tv-licence-decline-2026.md",
@@ -3658,6 +4181,23 @@
         "status": "published"
       },
       {
+        "title": "Irish deposit savers warned about a clone using BNP Paribas’s Dublin details",
+        "url": "/news/irish-deposit-clone-warning/",
+        "source": "content/wealth/irish-deposit-clone-warning.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "irish-deposit-clone-warning",
+        "date": "2026-11-29",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "personal-finance",
+          "savings"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Irish Employment Hits a Record, but 130,200 Part-Time Workers Want More Hours",
         "url": "/news/ireland-employment-q3-2026-underemployment/",
         "source": "content/wealth/ireland-employment-q3-2026-underemployment.md",
@@ -3675,6 +4215,25 @@
           "underemployment",
           "unemployment",
           "labour-market",
+          "cso"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Irish energy prices fell in November. Why are they still 15.7% above last year?",
+        "url": "/news/irish-inflation-november-2026/",
+        "source": "content/wealth/irish-inflation-november-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "irish-inflation-november-2026",
+        "date": "2026-11-30",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "personal-finance",
+          "inflation",
+          "energy",
           "cso"
         ],
         "status": "published"
@@ -3784,6 +4343,43 @@
         "status": "published"
       },
       {
+        "title": "Irish pyrite scheme closes to applications on 30 November: what to finish today",
+        "url": "/news/pyrite-scheme-closing-date/",
+        "source": "content/wealth/pyrite-scheme-closing-date.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "pyrite-scheme-closing-date",
+        "date": "2026-11-30",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "personal-finance",
+          "housing",
+          "pyrite"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Irish savers added €8.2bn in a year. Most of it went where banks pay 0.23%",
+        "url": "/news/irish-household-deposits-october-2026/",
+        "source": "content/wealth/irish-household-deposits-october-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "irish-household-deposits-october-2026",
+        "date": "2026-12-01",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "savings",
+          "deposits",
+          "personal-finance",
+          "central-bank"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Irish Tolls Rise in January 2027: M50 Up, Port Tunnel €15, M3 Cars Spared",
         "url": "/news/ireland-toll-increases-2027/",
         "source": "content/wealth/ireland-toll-increases-2027.md",
@@ -3799,6 +4395,26 @@
           "m50",
           "commuting",
           "cost-of-living"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Is Claude Sabotaging ML Research? What Anthropic Actually Limits, and Why It Matters for ANT",
+        "url": "/wealth/anthropic-claude-ml-research-limits-sabotage-claims-customer-trust/",
+        "source": "content/wealth/anthropic-claude-ml-research-limits-sabotage-claims-customer-trust.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "anthropic-claude-ml-research-limits-sabotage-claims-customer-trust",
+        "date": "2026-11-28",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "company-anthropic",
+          "stock-ant",
+          "anthropic",
+          "artificial-intelligence",
+          "ai-safety"
         ],
         "status": "published"
       },
@@ -3822,6 +4438,22 @@
         "status": "published"
       },
       {
+        "title": "Is orforglipron (Foundayo) available in Ireland?",
+        "url": "/health/medicines/orforglipron/",
+        "source": "content/health/orforglipron.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "orforglipron",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "glp-1",
+          "orforglipron"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Is switching your mortgage worth it in Ireland? A worked €250,000 example",
         "url": "/wealth/is-switching-your-mortgage-worth-it-ireland/",
         "source": "content/wealth/is-switching-your-mortgage-worth-it-ireland.md",
@@ -3836,6 +4468,23 @@
           "interest-rates",
           "household-money",
           "ireland"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Jacobs Has a Record Backlog. Is Cash Keeping Up With It?",
+        "url": "/wealth/jacobs-backlog-cash-conversion-debt/",
+        "source": "content/wealth/jacobs-backlog-cash-conversion-debt.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "jacobs-backlog-cash-conversion-debt",
+        "date": "2026-11-26",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "j"
         ],
         "status": "published"
       },
@@ -3936,7 +4585,7 @@
         "status": "published"
       },
       {
-        "title": "Lansoprazole in Ireland | Acid pump blockade and why formulations matter",
+        "title": "Lansoprazole: what if my capsule or tablet looks different?",
         "url": "/health/medicines/lansoprazole/",
         "source": "content/health/lansoprazole.md",
         "kind": "Editorial article / guide",
@@ -3951,17 +4600,19 @@
         "status": "published"
       },
       {
-        "title": "Laxatives in Ireland | Water, fibre, bowel movement and differences between types",
-        "url": "/health/medicines/laxatives/",
-        "source": "content/health/laxatives.md",
+        "title": "LEGO has the cash for a €1 billion factory. What will Portugal have to deliver?",
+        "url": "/wealth/lego-portugal-capacity/",
+        "source": "content/wealth/lego-portugal-capacity.md",
         "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "laxatives",
-        "date": "2026-11-19",
+        "category": "Wealth",
+        "slug": "lego-portugal-capacity",
+        "date": "2026-11-29",
         "reviewed": "",
         "tags": [
-          "medicines",
-          "medicines-a-z"
+          "wealth",
+          "company-research",
+          "private-company",
+          "company-lego"
         ],
         "status": "published"
       },
@@ -3989,32 +4640,19 @@
         "status": "published"
       },
       {
-        "title": "Lercanidipine in Ireland | Calcium channel blockade and exposure-sensitive interactions",
-        "url": "/health/medicines/lercanidipine/",
-        "source": "content/health/lercanidipine.md",
+        "title": "Li Auto Is Earning More per Car Again. Can It Sell Enough of Them?",
+        "url": "/wealth/li-auto-pricing-mix-deliveries-cash-flow/",
+        "source": "content/wealth/li-auto-pricing-mix-deliveries-cash-flow.md",
         "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "lercanidipine",
-        "date": "2026-11-19",
+        "category": "Wealth",
+        "slug": "li-auto-pricing-mix-deliveries-cash-flow",
+        "date": "2026-11-28",
         "reviewed": "",
         "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Levothyroxine in Ireland | Thyroid feedback, absorption and how to interpret TSH",
-        "url": "/health/medicines/levothyroxine/",
-        "source": "content/health/levothyroxine.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "levothyroxine",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
+          "wealth",
+          "stocks",
+          "company-research",
+          "li"
         ],
         "status": "published"
       },
@@ -4095,7 +4733,7 @@
         "status": "published"
       },
       {
-        "title": "Liraglutide (Saxenda): what it is and how it works",
+        "title": "Liraglutide and Saxenda: which product have I been prescribed?",
         "url": "/health/medicines/liraglutide/",
         "source": "content/health/liraglutide.md",
         "kind": "Editorial article / guide",
@@ -4111,7 +4749,7 @@
         "status": "published"
       },
       {
-        "title": "Lithium in Ireland | Brain signalling and a narrow therapeutic range",
+        "title": "Lithium blood tests: why does the time of my last dose matter?",
         "url": "/health/medicines/lithium/",
         "source": "content/health/lithium.md",
         "kind": "Editorial article / guide",
@@ -4214,21 +4852,6 @@
           "attractiveness",
           "social-media",
           "health"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Low-dose aspirin in Ireland | Platelets, thromboxane and prevention decisions",
-        "url": "/health/medicines/low-dose-aspirin/",
-        "source": "content/health/low-dose-aspirin.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "low-dose-aspirin",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -4379,6 +5002,23 @@
         "status": "published"
       },
       {
+        "title": "Medtronic After MiniMed: Is One Heart Franchise Carrying the Growth Story?",
+        "url": "/wealth/medtronic-after-minimed-ablation-eps/",
+        "source": "content/wealth/medtronic-after-minimed-ablation-eps.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "medtronic-after-minimed-ablation-eps",
+        "date": "2026-11-26",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "mdt"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Meta Earnings: Advertising Surges, but the AI Bill Consumes the Cash",
         "url": "/wealth/meta-advertising-ai-spending-earnings/",
         "source": "content/wealth/meta-advertising-ai-spending-earnings.md",
@@ -4393,6 +5033,25 @@
           "stock-meta",
           "meta",
           "earnings-analysis"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Meta Has Raised Billions Since October. What Does the Class C Pause Hold Back?",
+        "url": "/wealth/meta-class-c-pause-funding/",
+        "source": "content/wealth/meta-class-c-pause-funding.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "meta-class-c-pause-funding",
+        "date": "2026-11-27",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "meta",
+          "stock-meta",
+          "mag8-analysis"
         ],
         "status": "published"
       },
@@ -4452,7 +5111,7 @@
         "status": "published"
       },
       {
-        "title": "Metformin in Ireland: how it works, slow-release tablets and side effects",
+        "title": "Metformin: do I have standard or slow-release tablets?",
         "url": "/health/medicines/metformin/",
         "source": "content/health/metformin.md",
         "kind": "Editorial article / guide",
@@ -4608,7 +5267,7 @@
         "status": "published"
       },
       {
-        "title": "Mirtazapine in Ireland | Receptor signalling, wakefulness and appetite",
+        "title": "Mirtazapine: why track sleep, appetite and mood separately?",
         "url": "/health/medicines/mirtazapine/",
         "source": "content/health/mirtazapine.md",
         "kind": "Editorial article / guide",
@@ -4716,6 +5375,26 @@
         "status": "published"
       },
       {
+        "title": "Mortgage Approvals Hit a 10-Month Record: First-Time Buyers Borrow €330,000 on Average, and Switching Is Up 29%",
+        "url": "/news/mortgage-approvals-october-2026-first-time-buyers-switching/",
+        "source": "content/wealth/mortgage-approvals-october-2026-first-time-buyers-switching.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "mortgage-approvals-october-2026-first-time-buyers-switching",
+        "date": "2026-11-27",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "mortgages",
+          "first-time-buyers",
+          "mortgage-switching",
+          "housing",
+          "bpfi"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Mortgage Protection and Drawdown in Ireland: Final Approval Checklist",
         "url": "/wealth/mortgage-protection-drawdown-ireland/",
         "source": "content/wealth/mortgage-protection-drawdown-ireland.md",
@@ -4758,6 +5437,22 @@
         "status": "published"
       },
       {
+        "title": "Mounjaro in Ireland: what should I ask before starting tirzepatide?",
+        "url": "/health/medicines/tirzepatide/",
+        "source": "content/health/tirzepatide.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "tirzepatide",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "glp-1",
+          "tirzepatide"
+        ],
+        "status": "published"
+      },
+      {
         "title": "MyFutureFund vs a private pension in Ireland: how auto-enrolment compares",
         "url": "/wealth/myfuturefund-vs-private-pension-ireland/",
         "source": "content/wealth/myfuturefund-vs-private-pension-ireland.md",
@@ -4794,6 +5489,26 @@
           "netflix",
           "earnings-analysis",
           "streaming"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Neuralink's LINK Pivotal Trial: FDA Approval Opens the Road to Market, Not the Market Itself",
+        "url": "/wealth/neuralink-link-pivotal-trial-fda-approval-commercial-path/",
+        "source": "content/wealth/neuralink-link-pivotal-trial-fda-approval-commercial-path.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "neuralink-link-pivotal-trial-fda-approval-commercial-path",
+        "date": "2026-11-27",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "private-company",
+          "company-research",
+          "company-neuralink",
+          "neuralink",
+          "medical-devices",
+          "brain-computer-interface"
         ],
         "status": "published"
       },
@@ -4965,21 +5680,6 @@
         "status": "published"
       },
       {
-        "title": "NSAIDs in Ireland | Cyclo-oxygenase, inflammation and where risk comes from",
-        "url": "/health/medicines/nsaids/",
-        "source": "content/health/nsaids.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "nsaids",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
         "title": "Nvidia Creates National Security Committee: What It Means for NVDA Stock",
         "url": "/news/nvidia-national-security-export-control-committee-2026/",
         "source": "content/wealth/nvidia-national-security-export-control-committee-2026.md",
@@ -5100,7 +5800,26 @@
         "status": "published"
       },
       {
-        "title": "Oestrogen tablets, patches, gel and spray in Ireland | Route of delivery and how systemic oestrogen reaches the body",
+        "title": "Nvidia’s Private Investment Portfolio Grew Despite a $1 Billion Valuation Setback",
+        "url": "/wealth/nvidia-private-investment-valuation/",
+        "source": "content/wealth/nvidia-private-investment-valuation.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "nvidia-private-investment-valuation",
+        "date": "2026-11-25",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "nvda",
+          "stock-nvda",
+          "mag8-analysis"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Oestrogen HRT: what changes between a patch, gel, spray and tablet?",
         "url": "/health/medicines/oestrogen-tablets-patches-gel-spray/",
         "source": "content/health/oestrogen-tablets-patches-gel-spray.md",
         "kind": "Editorial article / guide",
@@ -5176,6 +5895,25 @@
         "status": "published"
       },
       {
+        "title": "OpenAI and Cisco's Shirudo: Can Live Security Protection Reduce the Cost of Waiting for a Patch?",
+        "url": "/wealth/openai-cisco-shirudo-runtime-patch-cost/",
+        "source": "content/wealth/openai-cisco-shirudo-runtime-patch-cost.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "openai-cisco-shirudo-runtime-patch-cost",
+        "date": "2026-11-24",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "private-company",
+          "company-research",
+          "company-openai",
+          "openai",
+          "cybersecurity"
+        ],
+        "status": "published"
+      },
+      {
         "title": "OpenAI Is Building a Business Channel Inside ChatGPT. Who Captures the Value?",
         "url": "/wealth/openai-business-agents-chatgpt-merchant-economics-2026/",
         "source": "content/wealth/openai-business-agents-chatgpt-merchant-economics-2026.md",
@@ -5238,6 +5976,24 @@
           "nato",
           "enterprise-ai",
           "government-procurement"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "OpenAI switched off Agent Builder and Evals. Fine-tuning is next",
+        "url": "/wealth/openai-developer-platform-shutdowns-fine-tuning/",
+        "source": "content/wealth/openai-developer-platform-shutdowns-fine-tuning.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "openai-developer-platform-shutdowns-fine-tuning",
+        "date": "2026-12-01",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "private-company",
+          "company-openai",
+          "artificial-intelligence"
         ],
         "status": "published"
       },
@@ -5417,6 +6173,64 @@
         "status": "published"
       },
       {
+        "title": "OpenAI's OpenWorks: Can Subsidised AI Training Turn Small Businesses Into Lasting Customers?",
+        "url": "/wealth/openai-openworks-small-business-ai-subsidy-economics/",
+        "source": "content/wealth/openai-openworks-small-business-ai-subsidy-economics.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "openai-openworks-small-business-ai-subsidy-economics",
+        "date": "2026-11-26",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "private-company",
+          "company-research",
+          "company-openai",
+          "openai",
+          "artificial-intelligence",
+          "small-business"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "OpenAI's Private Inference Test: Why Business Privacy Is Becoming a Hardware-Capacity Product",
+        "url": "/wealth/openai-private-inference-confidential-computing-enterprise-economics/",
+        "source": "content/wealth/openai-private-inference-confidential-computing-enterprise-economics.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "openai-private-inference-confidential-computing-enterprise-economics",
+        "date": "2026-11-28",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "private-company",
+          "company-research",
+          "company-openai",
+          "openai",
+          "artificial-intelligence",
+          "enterprise-software",
+          "data-privacy"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "OpenAI’s healthcare API gives buyers a price they can model, and a cost they still have to measure",
+        "url": "/wealth/openai-healthcare-api-economics/",
+        "source": "content/wealth/openai-healthcare-api-economics.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "openai-healthcare-api-economics",
+        "date": "2026-11-29",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "private-company",
+          "company-openai"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Oral GLP-1 medicines in Ireland: Foundayo, Wegovy tablets and Rybelsus",
         "url": "/health/oral-glp-1-medicines-ireland/",
         "source": "content/health/oral-glp-1-medicines-ireland.md",
@@ -5447,6 +6261,22 @@
           "obesity",
           "medicines",
           "irish-healthcare"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Ozempic, Wegovy or Rybelsus: which semaglutide product do I have?",
+        "url": "/health/medicines/semaglutide/",
+        "source": "content/health/semaglutide.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "semaglutide",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "glp-1",
+          "semaglutide"
         ],
         "status": "published"
       },
@@ -5512,51 +6342,6 @@
           "stocks",
           "company-research",
           "panw"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Pantoprazole in Ireland | Proton pump inhibition and indication-specific review",
-        "url": "/health/medicines/pantoprazole/",
-        "source": "content/health/pantoprazole.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "pantoprazole",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Paracetamol for children in Ireland | Fever signalling, liquid strengths and safe measurement",
-        "url": "/health/medicines/paracetamol-for-children/",
-        "source": "content/health/paracetamol-for-children.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "paracetamol-for-children",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Paxlovid in Ireland | Blocking a viral protease and slowing drug breakdown",
-        "url": "/health/medicines/paxlovid/",
-        "source": "content/health/paxlovid.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "paxlovid",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -5711,21 +6496,6 @@
           "tax relief",
           "avc",
           "wealth"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Perindopril in Ireland | The ACE pathway and blood test follow-up",
-        "url": "/health/medicines/perindopril/",
-        "source": "content/health/perindopril.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "perindopril",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -5910,22 +6680,7 @@
         "status": "published"
       },
       {
-        "title": "Prednisolone in Ireland | Glucocorticoid receptors and why treatment length matters",
-        "url": "/health/medicines/prednisolone/",
-        "source": "content/health/prednisolone.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "prednisolone",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Pregabalin in Ireland | Calcium channel subunits and nerve signalling",
+        "title": "Pregabalin: what should I record before a review?",
         "url": "/health/medicines/pregabalin/",
         "source": "content/health/pregabalin.md",
         "kind": "Editorial article / guide",
@@ -6122,21 +6877,6 @@
         "status": "published"
       },
       {
-        "title": "Ramipril in Ireland | ACE, bradykinin and follow-up blood tests",
-        "url": "/health/medicines/ramipril/",
-        "source": "content/health/ramipril.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "ramipril",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
         "title": "Reddit’s Revenue Is Outrunning User Growth. Can It Last?",
         "url": "/wealth/reddit-revenue-user-growth/",
         "source": "content/wealth/reddit-revenue-user-growth.md",
@@ -6161,7 +6901,7 @@
         "category": "Wealth",
         "slug": "redundancy-ireland-statutory-ex-gratia-tax",
         "date": "2026-09-23",
-        "reviewed": "2026-10-09",
+        "reviewed": "2026-11-27",
         "tags": [
           "redundancy",
           "statutory-redundancy",
@@ -6249,21 +6989,20 @@
         "status": "published"
       },
       {
-        "title": "Rent-a-Room Relief Could Rise to €20,000 in Budget 2027",
+        "title": "Rent-a-Room Relief 2027: Will the €16,000 Limit Require Two Rooms?",
         "url": "/news/rent-a-room-relief-20000-budget-2027/",
         "source": "content/wealth/rent-a-room-relief-20000-budget-2027.md",
         "kind": "Editorial article / guide",
         "category": "Wealth",
         "slug": "rent-a-room-relief-20000-budget-2027",
         "date": "2026-09-23",
-        "reviewed": "2026-09-23",
+        "reviewed": "",
         "tags": [
           "news",
           "budget-2027",
           "rent-a-room",
           "housing",
           "tax",
-          "students",
           "ireland"
         ],
         "status": "published"
@@ -6305,6 +7044,24 @@
           "unauthorised-development",
           "property",
           "ireland"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Retire at 61 or Work Until 66? The Five-Year Pension Gap in Ireland",
+        "url": "/news/retire-at-61-ireland-five-year-pension-gap/",
+        "source": "content/wealth/retire-at-61-ireland-five-year-pension-gap.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "retire-at-61-ireland-five-year-pension-gap",
+        "date": "2026-11-26",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "pensions",
+          "retirement",
+          "personal-finance"
         ],
         "status": "published"
       },
@@ -6471,23 +7228,6 @@
         "status": "published"
       },
       {
-        "title": "Salbutamol inhalers in Ireland: how Ventolin works and when to get help",
-        "url": "/health/medicines/salbutamol/",
-        "source": "content/health/salbutamol.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "salbutamol",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "inhalers",
-          "salbutamol",
-          "asthma"
-        ],
-        "status": "published"
-      },
-      {
         "title": "Sale Agreed in Ireland: Survey, Valuation and Property Checks",
         "url": "/wealth/sale-agreed-survey-valuation-ireland/",
         "source": "content/wealth/sale-agreed-survey-valuation-ireland.md",
@@ -6504,6 +7244,26 @@
           "ireland",
           "buying a home",
           "first-time buyer"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Same Fuel, 5.9% More Money: What October's Retail Figures Show About Irish Shopping Bills",
+        "url": "/news/irish-retail-sales-october-2026-value-vs-volume/",
+        "source": "content/wealth/irish-retail-sales-october-2026-value-vs-volume.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "irish-retail-sales-october-2026-value-vs-volume",
+        "date": "2026-11-28",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "retail-sales",
+          "cost-of-living",
+          "fuel-prices",
+          "cso",
+          "household-budget"
         ],
         "status": "published"
       },
@@ -6559,7 +7319,7 @@
         "status": "published"
       },
       {
-        "title": "School Transport Fees Are Rising in 2027: What Families Will Actually Pay",
+        "title": "School Transport Fees 2027: Government Reviews €350 School Bus Charge",
         "url": "/news/ireland-school-transport-fees-2027/",
         "source": "content/wealth/ireland-school-transport-fees-2027.md",
         "kind": "Editorial article / guide",
@@ -6618,27 +7378,12 @@
         "status": "published"
       },
       {
-        "title": "Sequential combined HRT in Ireland | Cyclical progestogen and what bleeding can mean",
+        "title": "Sequential combined HRT: what should I put on my calendar?",
         "url": "/health/medicines/sequential-combined-hormone-replacement-therapy/",
         "source": "content/health/sequential-combined-hormone-replacement-therapy.md",
         "kind": "Editorial article / guide",
         "category": "Health",
         "slug": "sequential-combined-hormone-replacement-therapy",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Sertraline in Ireland | Serotonin reuptake and assessing change over time",
-        "url": "/health/medicines/sertraline/",
-        "source": "content/health/sertraline.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "sertraline",
         "date": "2026-11-19",
         "reviewed": "",
         "tags": [
@@ -6701,6 +7446,23 @@
           "stocks",
           "company-research",
           "shop"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Smucker's Coffee Profit Doubled. How Much of It Will Last?",
+        "url": "/wealth/smucker-coffee-profit-tariff-refunds/",
+        "source": "content/wealth/smucker-coffee-profit-tariff-refunds.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "smucker-coffee-profit-tariff-refunds",
+        "date": "2026-11-27",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "sjm"
         ],
         "status": "published"
       },
@@ -6934,7 +7696,7 @@
         "status": "published"
       },
       {
-        "title": "Statins in Ireland | The liver cholesterol pathway and reading risk reduction",
+        "title": "Statins: what does a change in my cholesterol result tell me?",
         "url": "/health/medicines/statins/",
         "source": "content/health/statins.md",
         "kind": "Editorial article / guide",
@@ -6949,7 +7711,7 @@
         "status": "published"
       },
       {
-        "title": "Steroid inhalers in Ireland | Airway inflammation, deposition and controller use",
+        "title": "Steroid inhalers: which device is part of my regular asthma plan?",
         "url": "/health/medicines/steroid-inhalers/",
         "source": "content/health/steroid-inhalers.md",
         "kind": "Editorial article / guide",
@@ -6964,22 +7726,7 @@
         "status": "published"
       },
       {
-        "title": "Steroid injections in Ireland | Local anti-inflammatory action and short-term assessment",
-        "url": "/health/medicines/steroid-injections/",
-        "source": "content/health/steroid-injections.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "steroid-injections",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Steroid nasal sprays in Ireland | Inflammation at the nasal lining and technique",
+        "title": "Steroid nasal spray: what should I check about my technique?",
         "url": "/health/medicines/steroid-nasal-sprays/",
         "source": "content/health/steroid-nasal-sprays.md",
         "kind": "Editorial article / guide",
@@ -6994,27 +7741,12 @@
         "status": "published"
       },
       {
-        "title": "Steroid tablets in Ireland | Whole-body exposure and the adrenal response",
+        "title": "Steroid tablets: which instructions apply at the end of my course?",
         "url": "/health/medicines/steroid-tablets/",
         "source": "content/health/steroid-tablets.md",
         "kind": "Editorial article / guide",
         "category": "Health",
         "slug": "steroid-tablets",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Steroids (corticosteroids) in Ireland | Anti-inflammatory receptors and why the route changes exposure",
-        "url": "/health/medicines/steroids/",
-        "source": "content/health/steroids.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "steroids",
         "date": "2026-11-19",
         "reviewed": "",
         "tags": [
@@ -7043,6 +7775,26 @@
         "status": "published"
       },
       {
+        "title": "Stripe and Deel's Stablecoin Card: Can Keeping Contractor Pay in One App Create More Payment Revenue?",
+        "url": "/wealth/stripe-deel-card-stablecoin-contractor-spending-economics/",
+        "source": "content/wealth/stripe-deel-card-stablecoin-contractor-spending-economics.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "stripe-deel-card-stablecoin-contractor-spending-economics",
+        "date": "2026-11-26",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "private-company",
+          "company-research",
+          "company-stripe",
+          "stripe",
+          "payments",
+          "stablecoins"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Stripe Is Going Through HSBC's Banking App. Can That Change Small-Business Payments?",
         "url": "/wealth/stripe-hsbc-tap-to-pay-bank-distribution-small-business/",
         "source": "content/wealth/stripe-hsbc-tap-to-pay-bank-distribution-small-business.md",
@@ -7061,6 +7813,36 @@
           "hsbc",
           "tap-to-pay",
           "small-business"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Taking clopidogrel: what should I tell my dentist or surgical team?",
+        "url": "/health/medicines/clopidogrel/",
+        "source": "content/health/clopidogrel.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "clopidogrel",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Taking levothyroxine: what should I mention before a thyroid test?",
+        "url": "/health/medicines/levothyroxine/",
+        "source": "content/health/levothyroxine.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "levothyroxine",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -7101,6 +7883,27 @@
         "status": "published"
       },
       {
+        "title": "Temu's EU Promises: What Changes for Irish Shoppers, and What Was Already the Law",
+        "url": "/news/temu-eu-consumer-commitments-ireland-2026/",
+        "source": "content/wealth/temu-eu-consumer-commitments-ireland-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "temu-eu-consumer-commitments-ireland-2026",
+        "date": "2026-11-26",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "consumer-rights",
+          "online-shopping",
+          "temu",
+          "ccpc",
+          "black-friday",
+          "household-costs"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Tesla Earnings: Cash Flow Recovers, but Profit Remains Under Pressure",
         "url": "/wealth/tesla-earnings-cash-flow-profit-investment/",
         "source": "content/wealth/tesla-earnings-cash-flow-profit-investment.md",
@@ -7115,6 +7918,25 @@
           "stock-tsla",
           "tsla",
           "earnings-analysis"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Tesla Has $45 Billion in Cash. Why Did It Line Up $30 Billion of Bank Credit?",
+        "url": "/wealth/tesla-30-billion-credit-facilities/",
+        "source": "content/wealth/tesla-30-billion-credit-facilities.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "tesla-30-billion-credit-facilities",
+        "date": "2026-11-26",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "tsla",
+          "stock-tsla",
+          "mag8-analysis"
         ],
         "status": "published"
       },
@@ -7255,6 +8077,26 @@
         "status": "published"
       },
       {
+        "title": "The Typical Irish Household Is Worth €438,000, Not €724,000. Renters Average €85,000",
+        "url": "/news/irish-household-wealth-median-q2-2026/",
+        "source": "content/wealth/irish-household-wealth-median-q2-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "irish-household-wealth-median-q2-2026",
+        "date": "2026-11-28",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "household-wealth",
+          "net-worth",
+          "central-bank",
+          "housing",
+          "savings"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Thermo Fisher Earnings: Stronger Growth, Better Margins—and a Cash-Flow Test",
         "url": "/wealth/thermo-fisher-earnings-organic-growth-cash-flow/",
         "source": "content/wealth/thermo-fisher-earnings-organic-growth-cash-flow.md",
@@ -7294,27 +8136,12 @@
         "status": "published"
       },
       {
-        "title": "Tibolone in Ireland | Active metabolites and tissue-specific effects",
+        "title": "Tibolone: what should I discuss at my menopause review?",
         "url": "/health/medicines/tibolone/",
         "source": "content/health/tibolone.md",
         "kind": "Editorial article / guide",
         "category": "Health",
         "slug": "tibolone",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Topical corticosteroids in Ireland | Skin barrier, steroid strength and site of application",
-        "url": "/health/medicines/topical-corticosteroids/",
-        "source": "content/health/topical-corticosteroids.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "topical-corticosteroids",
         "date": "2026-11-19",
         "reviewed": "",
         "tags": [
@@ -7398,22 +8225,7 @@
         "status": "published"
       },
       {
-        "title": "Utrogestan in Ireland | Micronised progesterone and protection of the womb lining",
-        "url": "/health/medicines/utrogestan/",
-        "source": "content/health/utrogestan.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "utrogestan",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Vaginal oestrogen in Ireland | Local tissue changes in the vagina and urinary tract",
+        "title": "Vaginal oestrogen: which symptoms should I track?",
         "url": "/health/medicines/vaginal-oestrogen/",
         "source": "content/health/vaginal-oestrogen.md",
         "kind": "Editorial article / guide",
@@ -7428,7 +8240,25 @@
         "status": "published"
       },
       {
-        "title": "Venlafaxine in Ireland | Serotonin and noradrenaline transporters and formulation differences",
+        "title": "Valve's Steam Machine Supply Problem: When Should a Gaming Platform Absorb Rising Hardware Costs?",
+        "url": "/wealth/valve-steam-machine-memory-cost-platform-economics/",
+        "source": "content/wealth/valve-steam-machine-memory-cost-platform-economics.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "valve-steam-machine-memory-cost-platform-economics",
+        "date": "2026-11-24",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "private-company",
+          "company-research",
+          "company-valve",
+          "gaming"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Venlafaxine: why does my pack say prolonged release?",
         "url": "/health/medicines/venlafaxine/",
         "source": "content/health/venlafaxine.md",
         "kind": "Editorial article / guide",
@@ -7496,7 +8326,7 @@
         "status": "published"
       },
       {
-        "title": "Warfarin in Ireland | Vitamin K recycling, clotting factors and reading an INR",
+        "title": "Warfarin: what should I bring to my next INR check?",
         "url": "/health/medicines/warfarin/",
         "source": "content/health/warfarin.md",
         "kind": "Editorial article / guide",
@@ -7602,6 +8432,23 @@
         "status": "published"
       },
       {
+        "title": "What does an eight-minute AI support call cost with OpenAI?",
+        "url": "/wealth/openai-voice-standby-cost/",
+        "source": "content/wealth/openai-voice-standby-cost.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "openai-voice-standby-cost",
+        "date": "2026-11-30",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "private-company",
+          "company-openai"
+        ],
+        "status": "published"
+      },
+      {
         "title": "What does Nvidia’s $2.94 billion warranty reserve tell investors?",
         "url": "/wealth/nvidia-warranty-reserve/",
         "source": "content/wealth/nvidia-warranty-reserve.md",
@@ -7641,6 +8488,90 @@
         "status": "published"
       },
       {
+        "title": "What Happens If You Put More Than €12,000 Into a PIA?",
+        "url": "/wealth/pia-over-12000-limit/",
+        "source": "content/wealth/pia-over-12000-limit.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "pia-over-12000-limit",
+        "date": "2026-11-27",
+        "reviewed": "",
+        "tags": [
+          "pia-ireland",
+          "personal-investment-account",
+          "individual-investment-account",
+          "contribution-limit",
+          "investment-tax",
+          "finance-bill-2026",
+          "ireland"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "What Happens to a PIA When Someone Dies?",
+        "url": "/wealth/pia-death-inheritance-ireland/",
+        "source": "content/wealth/pia-death-inheritance-ireland.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "pia-death-inheritance-ireland",
+        "date": "2026-11-30",
+        "reviewed": "",
+        "tags": [
+          "pia-ireland",
+          "personal-investment-account",
+          "individual-investment-account",
+          "probate",
+          "inheritance",
+          "executor",
+          "investment-tax",
+          "finance-bill-2026",
+          "ireland"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "What Happens to Tax When Your PIA Loses Money?",
+        "url": "/wealth/pia-losses-falling-markets-ireland/",
+        "source": "content/wealth/pia-losses-falling-markets-ireland.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "pia-losses-falling-markets-ireland",
+        "date": "2026-12-01",
+        "reviewed": "",
+        "tags": [
+          "pia-ireland",
+          "personal-investment-account",
+          "individual-investment-account",
+          "capital-gains-tax",
+          "losses",
+          "investment-tax",
+          "finance-bill-2026",
+          "ireland"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "What Happens to Your PIA If You Move Abroad?",
+        "url": "/wealth/pia-moving-abroad-ireland/",
+        "source": "content/wealth/pia-moving-abroad-ireland.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "pia-moving-abroad-ireland",
+        "date": "2026-11-28",
+        "reviewed": "",
+        "tags": [
+          "pia-ireland",
+          "personal-investment-account",
+          "individual-investment-account",
+          "emigration",
+          "tax-residence",
+          "investment-tax",
+          "finance-bill-2026",
+          "ireland"
+        ],
+        "status": "published"
+      },
+      {
         "title": "What happens when you stop taking a GLP-1 medicine?",
         "url": "/health/stopping-glp1-weight-regain/",
         "source": "content/health/stopping-glp1-weight-regain.md",
@@ -7654,6 +8585,21 @@
           "obesity",
           "medicines",
           "weight-management"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "What if antidepressant side effects appear before I feel better?",
+        "url": "/health/medicines/antidepressants/",
+        "source": "content/health/antidepressants.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "antidepressants",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -7674,6 +8620,23 @@
           "gaming",
           "company-research",
           "investing"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "What if I need my salbutamol reliever more often?",
+        "url": "/health/medicines/salbutamol/",
+        "source": "content/health/salbutamol.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "salbutamol",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "inhalers",
+          "salbutamol",
+          "asthma"
         ],
         "status": "published"
       },
@@ -7700,66 +8663,17 @@
         "status": "published"
       },
       {
-        "title": "What is ibuprofen? Uses, adult doses and safety in Ireland",
-        "url": "/health/medicines/ibuprofen/",
-        "source": "content/health/ibuprofen.md",
+        "title": "What is my beta blocker meant to help with?",
+        "url": "/health/medicines/beta-blockers/",
+        "source": "content/health/beta-blockers.md",
         "kind": "Editorial article / guide",
         "category": "Health",
-        "slug": "ibuprofen",
+        "slug": "beta-blockers",
         "date": "2026-11-19",
         "reviewed": "",
         "tags": [
           "medicines",
-          "pain-relief",
-          "ibuprofen"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "What is omeprazole? Uses, side effects and how long it takes to work",
-        "url": "/health/medicines/omeprazole/",
-        "source": "content/health/omeprazole.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "omeprazole",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "digestive-health",
-          "omeprazole"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "What is orforglipron? How the Foundayo GLP-1 tablet works",
-        "url": "/health/medicines/orforglipron/",
-        "source": "content/health/orforglipron.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "orforglipron",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "glp-1",
-          "orforglipron"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "What is paracetamol? Uses, adult doses and safety in Ireland",
-        "url": "/health/medicines/paracetamol/",
-        "source": "content/health/paracetamol.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "paracetamol",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "pain-relief",
-          "paracetamol"
+          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -7781,6 +8695,51 @@
           "barbiturates",
           "anaesthesia",
           "united-states"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "What medicine list do I need for a Paxlovid assessment?",
+        "url": "/health/medicines/paxlovid/",
+        "source": "content/health/paxlovid.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "paxlovid",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "What should I check before my prednisolone course ends?",
+        "url": "/health/medicines/prednisolone/",
+        "source": "content/health/prednisolone.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "prednisolone",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "What should I track before my first sertraline review?",
+        "url": "/health/medicines/sertraline/",
+        "source": "content/health/sertraline.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "sertraline",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -7837,6 +8796,44 @@
         "status": "published"
       },
       {
+        "title": "When will Google Cloud’s $561 billion order book turn into sales?",
+        "url": "/wealth/alphabet-cloud-backlog/",
+        "source": "content/wealth/alphabet-cloud-backlog.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "alphabet-cloud-backlog",
+        "date": "2026-11-30",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "googl",
+          "stock-googl",
+          "mag8-analysis"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Where Burlington Found Its Extra $226 Million in Sales",
+        "url": "/wealth/burlington-store-growth-inventory/",
+        "source": "content/wealth/burlington-store-growth-inventory.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "burlington-store-growth-inventory",
+        "date": "2026-11-29",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "stock-burl",
+          "burl",
+          "retail"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Where did Tesla’s gross-profit growth come from? Start with services",
         "url": "/wealth/tesla-services-gross-profit/",
         "source": "content/wealth/tesla-services-gross-profit.md",
@@ -7851,6 +8848,96 @@
           "company-research",
           "tsla",
           "mag8-analysis"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Which antacid am I taking for heartburn?",
+        "url": "/health/medicines/antacids/",
+        "source": "content/health/antacids.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "antacids",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Which details help a pharmacist advise me about laxatives?",
+        "url": "/health/medicines/laxatives/",
+        "source": "content/health/laxatives.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "laxatives",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Which kind of steroid medicine am I using?",
+        "url": "/health/medicines/steroids/",
+        "source": "content/health/steroids.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "steroids",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Which menopause symptoms is my HRT meant to treat?",
+        "url": "/health/medicines/hrt/",
+        "source": "content/health/hrt.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "hrt",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Which of my inhalers is for relief and which is for regular use?",
+        "url": "/health/medicines/bronchodilators/",
+        "source": "content/health/bronchodilators.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "bronchodilators",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Which steroid cream should I use on which area?",
+        "url": "/health/medicines/topical-corticosteroids/",
+        "source": "content/health/topical-corticosteroids.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "topical-corticosteroids",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -7908,6 +8995,213 @@
           "industrial-infrastructure",
           "project-finance",
           "investing"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Why am I taking esomeprazole, and what should I review?",
+        "url": "/health/medicines/esomeprazole/",
+        "source": "content/health/esomeprazole.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "esomeprazole",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Why am I taking folic acid, and which instructions apply?",
+        "url": "/health/medicines/folic-acid/",
+        "source": "content/health/folic-acid.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "folic-acid",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Why am I taking pantoprazole if I have no heartburn?",
+        "url": "/health/medicines/pantoprazole/",
+        "source": "content/health/pantoprazole.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "pantoprazole",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Why can gout still flare while taking allopurinol?",
+        "url": "/health/medicines/allopurinol/",
+        "source": "content/health/allopurinol.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "allopurinol",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Why CrossLab earns almost half of Agilent’s segment profit",
+        "url": "/wealth/agilent-crosslab-share-of-operating-profit/",
+        "source": "content/wealth/agilent-crosslab-share-of-operating-profit.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "agilent-crosslab-share-of-operating-profit",
+        "date": "2026-11-30",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "stock-a",
+          "a"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Why do I need blood tests when taking ramipril?",
+        "url": "/health/medicines/ramipril/",
+        "source": "content/health/ramipril.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "ramipril",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Why do lercanidipine instructions mention food?",
+        "url": "/health/medicines/lercanidipine/",
+        "source": "content/health/lercanidipine.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "lercanidipine",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Why does my new perindopril pack show a different number?",
+        "url": "/health/medicines/perindopril/",
+        "source": "content/health/perindopril.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "perindopril",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Why have I been prescribed low-dose aspirin?",
+        "url": "/health/medicines/low-dose-aspirin/",
+        "source": "content/health/low-dose-aspirin.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "low-dose-aspirin",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Why HP’s printers earned more than twice as much as its PCs",
+        "url": "/wealth/hp-printing-pc-profit-mix/",
+        "source": "content/wealth/hp-printing-pc-profit-mix.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "hp-printing-pc-profit-mix",
+        "date": "2026-11-29",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "hpq",
+          "stock-hpq"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Why might my antibiotic change after a test?",
+        "url": "/health/medicines/antibiotics/",
+        "source": "content/health/antibiotics.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "antibiotics",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Why Revolut’s Lithuanian credit card discount can outlast its December campaign",
+        "url": "/wealth/revolut-lithuania-credit-card-pricing/",
+        "source": "content/wealth/revolut-lithuania-credit-card-pricing.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "revolut-lithuania-credit-card-pricing",
+        "date": "2026-11-30",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "private-company",
+          "company-revolut"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Why Some of Lilly's 2026 Deals Hit Its Adjusted EPS and Bigger Ones Did Not",
+        "url": "/wealth/lilly-deal-charges-earnings/",
+        "source": "content/wealth/lilly-deal-charges-earnings.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "lilly-deal-charges-earnings",
+        "date": "2026-11-28",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "lly",
+          "stock-lly",
+          "mag8-analysis"
         ],
         "status": "published"
       },
@@ -7995,6 +9289,21 @@
         "status": "published"
       },
       {
+        "title": "Will my antihistamine make me sleepy?",
+        "url": "/health/medicines/antihistamines/",
+        "source": "content/health/antihistamines.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "antihistamines",
+        "date": "2026-11-19",
+        "reviewed": "",
+        "tags": [
+          "medicines",
+          "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Will Tesla and SpaceX Merge in 2027? The Financial Case, Risks and Shareholder Impact",
         "url": "/wealth/tesla-spacex-merger-2027/",
         "source": "content/wealth/tesla-spacex-merger-2027.md",
@@ -8012,6 +9321,23 @@
           "stocks",
           "financial-analysis",
           "merger-2027"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Workday Is Borrowing to Shrink Its Share Count. Is the Business Keeping Up?",
+        "url": "/wealth/workday-buybacks-debt-subscription-growth/",
+        "source": "content/wealth/workday-buybacks-debt-subscription-growth.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "workday-buybacks-debt-subscription-growth",
+        "date": "2026-11-27",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "wday"
         ],
         "status": "published"
       },
@@ -8135,7 +9461,7 @@
         "status": "published"
       },
       {
-        "title": "Zolpidem in Ireland | The GABA-A receptor and the difference between sleep and next-day function",
+        "title": "Zolpidem: what if I feel groggy the next morning?",
         "url": "/health/medicines/zolpidem/",
         "source": "content/health/zolpidem.md",
         "kind": "Editorial article / guide",
@@ -8163,21 +9489,6 @@
           "stocks",
           "company-research",
           "zm"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Zopiclone in Ireland | GABA signalling, short-term benefit and stopping plans",
-        "url": "/health/medicines/zopiclone/",
-        "source": "content/health/zopiclone.md",
-        "kind": "Editorial article / guide",
-        "category": "Health",
-        "slug": "zopiclone",
-        "date": "2026-11-19",
-        "reviewed": "",
-        "tags": [
-          "medicines",
-          "medicines-a-z"
         ],
         "status": "published"
       },
@@ -9469,6 +10780,12 @@
         "title": "About",
         "url": "/about/",
         "source": "content/pages/about.md",
+        "kind": "Information / policy page"
+      },
+      {
+        "title": "AI in Ireland",
+        "url": "/ai/",
+        "source": "content/pages/ai.md",
         "kind": "Information / policy page"
       },
       {

@@ -1,5 +1,6 @@
 ---
 title: Privacy policy
+meta_description: Find out what personal data Compound collects, why it is used, how long it is kept and how to request access, correction or deletion.
 ---
 *Last updated: 13 October 2026*
 

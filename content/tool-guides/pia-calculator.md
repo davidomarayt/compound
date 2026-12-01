@@ -8,6 +8,10 @@
 | Which providers have announced information? | Check the [PIA provider comparison](/pia/providers/), where confirmed information and unpublished terms are distinguished. |
 | Should I use a PIA or add to my pension? | Use the [PIA vs pension calculator](/pia/vs-pension/#pia-pension-comparison) to compare both on the same take-home budget, with pension tax relief and any employer match. |
 | Can my partner and I each have a PIA? | See [PIAs for couples](/wealth/pia-for-couples-ireland/) for separate accounts, gifts, two contribution limits and worked household tax examples. |
+| What if I pay in more than €12,000 in a year? | See [over the €12,000 PIA limit](/wealth/pia-over-12000-limit/) for the proposed 1% monthly charge on the excess, the 30-day removal rule and worked examples. |
+| What if I move abroad? | See [what happens to your PIA if you move abroad](/wealth/pia-moving-abroad-ireland/): under the Dáil-passed rules the account stays open, contributions stop and the 1% charge above €50,000 continues. |
+| What happens to a PIA when someone dies? | See [what happens to a PIA when someone dies](/wealth/pia-death-inheritance-ireland/): under the Dáil-passed rules the executor must wind the account up, and the 1% charge above €50,000 runs until it closes. |
+| Can I claim a loss on a PIA? | See [what happens to tax when your PIA loses money](/wealth/pia-losses-falling-markets-ireland/): under the Dáil-passed rules a loss inside the account gets no relief, and the 1% charge above €50,000 can still apply in a falling year. |
 | Could I use investments in a PIA for my home deposit? | Read [PIAs and Irish mortgage deposits](/wealth/pia-mortgage-deposit-ireland/) on lenders’ savings and source-of-funds checks, ETF risk and frequent trading. |
 
 To compare scenarios, select **Save for comparison** before changing one input. Keep the contribution amount and time horizon the same when comparing return or fee assumptions, so you can see what caused the difference. A projection illustrates your assumptions; it does not establish which investment is suitable for you.
@@ -309,11 +313,13 @@ Budget 2027 announced a maximum contribution of **€12,000 per year** and no mi
 
 ### Does unused PIA contribution room carry forward?
 
-That has not yet been settled clearly in the published high-level rules. The calculator therefore does not model carry-forward of unused allowance.
+The [Finance (No. 2) Bill 2026 as passed by the Dáil on 25 November, section 31, proposed section 747H](https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf) defines the €12,000 limit for each tax year and does not provide for carrying unused allowance into another year. The calculator therefore assumes a fresh annual limit, not accumulated contribution room. This is draft legislation, not an account rule already in force.
 
 ### Do withdrawals give me more contribution room?
 
-The published design provides for flexible withdrawals, but the exact interaction between withdrawals and the annual contribution cap still requires final legislative detail. The calculator does not assume that withdrawn money can automatically be recontributed.
+**No, under the Dáil-passed draft.** [Proposed section 747L(2)(c)](https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf) counts contributions before deducting any withdrawals. For example, after paying in €8,000 and withdrawing €3,000 in the same tax year, normal remaining contribution room would be €4,000, not €7,000. This is why a PIA is not equivalent to a flexible savings account, even if money can be withdrawn. Final law and provider terms still need confirmation.
+
+A separate proposed charge in section 747R would apply to outstanding excess contributions at 1% per month, measured at month end, even if the account is below the €50,000 annual account-value threshold. For example, a €1,000 excess remaining outstanding at the end of each of three months would incur €30 in total under the draft (assuming no earlier excess or other adjustments). A withdrawal can reduce an outstanding excess under section 747R(6), but it does not restore ordinary contribution room. This calculator models neither excess contributions nor their monthly charge. For the month-by-month calculation see [what happens above €12,000](/wealth/pia-over-12000-limit/). See the [full PIA rules guide](/wealth/personal-investment-account-ireland/) and [PIA versus pension comparison](/pia/vs-pension/) before deciding how much accessible savings to invest.
 
 ### Can I use this calculator before PIAs launch?
 

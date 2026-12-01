@@ -1,12 +1,11 @@
 ---
-title: Sequential combined HRT in Ireland | Cyclical progestogen and what bleeding can mean
+title: "Sequential combined HRT: what should I put on my calendar?"
 slug: sequential-combined-hormone-replacement-therapy
 pillar: health
 canonical_path: /health/medicines/sequential-combined-hormone-replacement-therapy/
 date: '2026-11-19'
-summary: Cyclical progestogen and what bleeding can mean.
-meta_description: Sequential combined HRT explained for Irish readers. Cyclical progestogen and what bleeding can
-  mean. See what to ask about safety and where to find the official leaflet.
+summary: "Record the days you use each hormone and when bleeding happens so your clinician can compare the pattern with your schedule."
+meta_description: "Record the days you use each hormone and when bleeding happens so your clinician can compare the pattern with your schedule."
 tags:
 - medicines
 - medicines-a-z
@@ -27,11 +26,22 @@ research_checked: '2026-11-20'
 editorial_review_status: pending
 medicine_index_name: Sequential combined HRT
 medicine_search_aliases: []
+medicine_use: "Menopause and HRT"
+medicine_conditions: ["menopause"]
 ---
 
 ## At a glance
 
 Sequential combined HRT uses oestrogen and adds a progestogen for part of each treatment cycle. It can be used for selected people with a uterus who are still having periods or are relatively close to their last period. [HSE guide](https://www2.hse.ie/medicines/sequential-combined-hormone-replacement-therapy/)
+
+## A calendar you can take to review
+
+| What to check | Why it matters |
+|---|---|
+| Mark | oestrogen and progestogen days from the prescribed plan |
+| Record | bleeding, symptoms and any missed treatment days |
+
+Condition guides: [Menopause](/health/conditions/menopause/).
 
 ## The Science Behind the Drug
 
@@ -42,14 +52,6 @@ Oestrogen acts on receptors in several tissues, including the uterine lining. Th
 ## What the evidence measures
 
 Review symptom relief across the whole cycle, alongside side effects and bleeding timing. A new pattern or unexpected bleeding can have multiple causes and should be interpreted in context.
-
-## A calendar you can take to review
-
-| What to check | Why it matters |
-|---|---|
-| Mark | oestrogen and progestogen days from the prescribed plan |
-| Record | bleeding, symptoms and any missed treatment days |
-
 
 ## What information helps when a bleed is unexpected?
 

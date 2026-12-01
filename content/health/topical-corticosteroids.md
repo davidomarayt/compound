@@ -1,12 +1,11 @@
 ---
-title: Topical corticosteroids in Ireland | Skin barrier, steroid strength and site of application
+title: "Which steroid cream should I use on which area?"
 slug: topical-corticosteroids
 pillar: health
 canonical_path: /health/medicines/topical-corticosteroids/
 date: '2026-11-19'
-summary: Skin barrier, steroid strength and site of application.
-meta_description: Topical corticosteroids explained for Irish readers. Skin barrier, steroid strength and site of
-  application. See what to ask about safety and where to find the official leaflet.
+summary: "Match each prescribed product to its strength, body site and written directions. Bring the tubes if the labels are unclear."
+meta_description: "Match each prescribed product to its strength, body site and written directions. Bring the tubes if the labels are unclear."
 tags:
 - medicines
 - medicines-a-z
@@ -25,11 +24,22 @@ research_checked: '2026-11-20'
 editorial_review_status: pending
 medicine_index_name: Topical corticosteroids
 medicine_search_aliases: []
+medicine_use: "Skin and fungal infections"
+medicine_conditions: ["eczema", "psoriasis"]
 ---
 
 ## At a glance
 
 Topical corticosteroids are used for selected inflammatory skin conditions. Product strength, site of application and length of treatment are important because penetration and sensitivity vary across the body. [HSE guide](https://www2.hse.ie/medicines/topical-corticosteroids/)
+
+## Check the label against the treatment site
+
+| What to check | Why it matters |
+|---|---|
+| Product | identify strength class and formulation |
+| Site | ask exactly where and for how long it should be applied |
+
+Condition guides: [Eczema](/health/conditions/eczema/) · [Psoriasis](/health/conditions/psoriasis/).
 
 ## The Science Behind the Drug
 
@@ -40,14 +50,6 @@ The steroid reaches skin cells and binds glucocorticoid receptors, changing infl
 ## What the evidence measures
 
 Review itching, redness and function together. Changes in spreading, pain or signs of infection may require diagnosis review. The response varies across conditions that can look similar at first.
-
-## Check the label against the treatment site
-
-| What to check | Why it matters |
-|---|---|
-| Product | identify strength class and formulation |
-| Site | ask exactly where and for how long it should be applied |
-
 
 ## Why does body site matter?
 

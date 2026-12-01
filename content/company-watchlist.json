@@ -140,7 +140,7 @@
       "slug": "openai",
       "name": "OpenAI",
       "sector": "Artificial intelligence",
-      "summary": "Privately held AI model and enterprise platform provider; on 22 November its chief scientist proposed shared cross-lab pretraining-loss measurements to inform future safety thresholds, without an agreed development cap.",
+      "summary": "Privately held AI model and enterprise platform provider; on 22 November its chief scientist proposed shared cross-lab pretraining-loss measurements to inform future safety thresholds, without an agreed development cap. Its voice API offers active and standby prices of $0.05 and $0.02 per minute for qualifying WebRTC sessions. It shut Agent Builder, the Evals API and stored prompts on 30 November 2026; new self-serve fine-tuning jobs end on 15 December 2026.",
       "website": "https://openai.com/",
       "latest_development": {
         "date": "2026-11-22",
@@ -164,7 +164,7 @@
       "slug": "databricks",
       "name": "Databricks",
       "sector": "Data & AI software",
-      "summary": "Private enterprise data and AI platform; Nov 19 cross-regulatory-domain OpenSharing generally available for supported commercial/government cloud pairs, subject to customer governance and phased workspace access.",
+      "summary": "Private enterprise data and AI platform; Nov 19 cross-regulatory-domain OpenSharing generally available for supported commercial/government cloud pairs, subject to customer governance and phased workspace access. A 50% promotion on Gemini 4 Argon and Carbon model rates on its gateway ended on 30 November 2026; standard rates are twice the promotional ones.",
       "website": "https://www.databricks.com/",
       "latest_development": {
         "date": "2026-11-19",
@@ -179,16 +179,16 @@
       "summary": "Payments infrastructure, bank-embedded merchant acceptance, financial services and software tooling.",
       "website": "https://stripe.com/",
       "latest_development": {
-        "date": "2026-11-10",
-        "text": "Stripe announced that eligible HSBC UK small-business customers can activate smartphone Tap to Pay in the HSBC Business Banking app. The partnership offers contactless acceptance without an extra card reader but discloses no merchant adoption, contract economics or separate revenue figures.",
-        "source": "https://stripe.com/newsroom/news/stripehsbc-power-tap-to-pay-for-uk-small-businesses"
+        "date": "2026-11-24",
+        "text": "Stripe said on 24 November that Stripe Issuing powers Deel's new stablecoin-funded prepaid Visa card for contractors in 26 markets across Latin America, the Caribbean and Africa, with Bridge issuing the DLUSD stablecoin and Privy powering the wallet. No partnership revenue, fee split, card adoption or Irish availability was disclosed.",
+        "source": "https://stripe.com/newsroom/news/stripe-powers-new-deel-card-that-lets-contractors-spend-their-earnings-in-stablecoins-globally"
       }
     },
     {
       "slug": "revolut",
       "name": "Revolut",
       "sector": "Financial technology",
-      "summary": "Private financial technology company offering consumer and business banking and payments; Italian branch subject to a preventive court-supervised AML remediation order reported 16 November.",
+      "summary": "Private financial technology company offering consumer and business banking and payments; Italian branch subject to a preventive court-supervised AML remediation order reported 16 November. In Lithuania, a rate offer for eligible new card agreements runs from 30 November to 31 December 2026, with the reduction lasting for the agreement.",
       "website": "https://www.revolut.com/",
       "latest_development": {
         "date": "2026-11-16",
@@ -224,15 +224,25 @@
       "slug": "neuralink",
       "name": "Neuralink",
       "sector": "Neurotechnology",
-      "summary": "Brain-computer interface research and devices.",
-      "website": "https://neuralink.com/"
+      "summary": "Privately held brain-computer interface developer; on 25 November 2026 it said the FDA approved its LINK pivotal study of the N1 implant in people with severe paralysis due to ALS.",
+      "website": "https://neuralink.com/",
+      "latest_development": {
+        "date": "2026-11-25",
+        "text": "Neuralink said the FDA approved the launch of its LINK Pivotal Study, which it calls the first US pivotal trial for an implantable brain-computer interface, evaluating safety and effectiveness in people with severe paralysis due to ALS. Enrolment is open. This is approval to run a trial, not marketing authorisation.",
+        "source": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/"
+      }
     },
     {
       "slug": "epic-games",
       "name": "Epic Games",
       "sector": "Gaming software",
-      "summary": "Fortnite, Unreal Engine and gaming distribution.",
-      "website": "https://www.epicgames.com/"
+      "summary": "Privately held maker of Fortnite and Unreal Engine; in November 2026 it said Unreal Engine 6 will ship without Blueprints or the Actor Gameplay Framework, relying on AI to convert UE5 projects to Verse.",
+      "website": "https://www.epicgames.com/",
+      "latest_development": {
+        "date": "2026-11-23",
+        "source": "https://www.unrealengine.com/news/an-update-on-blueprints-and-the-path-to-ue6",
+        "text": "Epic said UE6, including Early Access, will not include Blueprints or the Actor Gameplay Framework; gameplay moves to Verse and Scene Graph. It expects AI to make converting UE5 projects largely automatic and cites a Fortnite prototype of about 3 million lines of Verse ported from more than 20,000 Blueprints. No UE6 release date or UE5 support window was given."
+      }
     },
     {
       "slug": "valve",
@@ -257,12 +267,12 @@
       "slug": "lego",
       "name": "LEGO Group",
       "sector": "Consumer products",
-      "summary": "Privately held Danish toy maker; 21 November 2026 Las Vegas Formula 1 LEGO Race promotion accompanied an announced 2027 Speed Champions portfolio covering 11 teams and 22 drivers.",
+      "summary": "Family-owned Danish toy maker. LEGO plans a fourth European factory in Estarreja, Portugal, with production expected in 2030.",
       "website": "https://www.lego.com/en-us/aboutus",
       "latest_development": {
-        "date": "2026-11-21",
-        "text": "LEGO reported an F1-themed Las Vegas celebrity event with 11 custom-built minicars and 6,400 development hours; an 18 November announcement described LEGO Speed Champions sets for 11 F1 teams and 22 drivers scheduled for sale from 1 March 2027. Campaign returns, royalties and sales impact were not disclosed.",
-        "source": "https://www.lego.com/en-us/aboutus/news/2026/november/lego-f1-las-vegas-grand-prix-lego-race"
+        "date": "2026-11-23",
+        "text": "LEGO announced a planned €1 billion manufacturing investment in Portugal. Construction is expected in the first half of 2027 and production in 2030.",
+        "source": "https://www.lego.com/en-us/aboutus/news/2026/november/the-lego-group-to-build-new-factory-in-estarreja-portugal"
       }
     }
   ],

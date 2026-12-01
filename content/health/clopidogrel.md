@@ -1,12 +1,11 @@
 ---
-title: Clopidogrel in Ireland | P2Y12 signalling and how the liver activates the drug
+title: "Taking clopidogrel: what should I tell my dentist or surgical team?"
 slug: clopidogrel
 pillar: health
 canonical_path: /health/medicines/clopidogrel/
 date: '2026-11-19'
-summary: P2Y12 signalling and how the liver activates the drug.
-meta_description: Clopidogrel explained for Irish readers. P2Y12 signalling and how the liver activates the drug.
-  See what to ask about safety and where to find the official leaflet.
+summary: "Tell the team why you take clopidogrel and who prescribed it, so they can coordinate instructions before your procedure."
+meta_description: "Tell the team why you take clopidogrel and who prescribed it, so they can coordinate instructions before your procedure."
 tags:
 - medicines
 - medicines-a-z
@@ -31,11 +30,22 @@ medicine_index_name: Clopidogrel
 medicine_search_aliases:
 - Plavix
 - antiplatelet
+medicine_use: "Heart and circulation"
+medicine_conditions: ["coronary-heart-disease-chd"]
 ---
 
 ## At a glance
 
 Clopidogrel is an antiplatelet used in situations such as after certain vascular events or procedures. Its purpose and planned duration depend on the indication and the other antiplatelets prescribed. [HSE guide](https://www2.hse.ie/medicines/clopidogrel/)
+
+## Prepare for a medication reconciliation
+
+| What to check | Why it matters |
+|---|---|
+| Vascular history | write down the procedure or event and date |
+| Interaction check | mention acid-suppressing medicines, aspirin and over-the-counter painkillers |
+
+Condition guides: [Coronary heart disease (CHD)](/health/conditions/coronary-heart-disease-chd/).
 
 ## The Science Behind the Drug
 
@@ -46,14 +56,6 @@ A platelet releases ADP after activation. ADP acts on P2Y12 receptors and amplif
 ## What the evidence measures
 
 Assessing benefit involves the outcomes relevant to the original indication, such as preventing heart attacks, strokes or stent thrombosis, alongside bleeding. A timed combination with aspirin can have a different plan from single-drug treatment.
-
-## Prepare for a medication reconciliation
-
-| What to check | Why it matters |
-|---|---|
-| Vascular history | write down the procedure or event and date |
-| Interaction check | mention acid-suppressing medicines, aspirin and over-the-counter painkillers |
-
 
 ## What should I bring before a planned procedure?
 

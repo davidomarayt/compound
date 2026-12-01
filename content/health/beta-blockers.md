@@ -1,12 +1,11 @@
 ---
-title: Beta blockers in Ireland | Adrenaline signals, heart rate and differences between products
+title: "What is my beta blocker meant to help with?"
 slug: beta-blockers
 pillar: health
 canonical_path: /health/medicines/beta-blockers/
 date: '2026-11-19'
-summary: Adrenaline signals, heart rate and differences between products.
-meta_description: Beta blockers explained for Irish readers. Adrenaline signals, heart rate and differences between
-  products. See what to ask about safety and where to find the official leaflet.
+summary: "Ask whether your review is about heart rate, blood pressure or symptoms. The reason for the prescription determines what to track."
+meta_description: "Ask whether your review is about heart rate, blood pressure or symptoms. The reason for the prescription determines what to track."
 tags:
 - medicines
 - medicines-a-z
@@ -25,11 +24,22 @@ research_checked: '2026-11-20'
 editorial_review_status: pending
 medicine_index_name: Beta blockers
 medicine_search_aliases: []
+medicine_use: "Heart and circulation"
+medicine_conditions: ["angina"]
 ---
 
 ## At a glance
 
 Beta blockers are used for several conditions, including some heart rhythm problems, angina and heart failure. Different products have different evidence and selectivity, so the individual prescription matters. [HSE guide](https://www2.hse.ie/medicines/beta-blockers/)
+
+## Check the target of treatment
+
+| What to check | Why it matters |
+|---|---|
+| Pulse or rhythm | ask what readings or symptoms the team wants recorded |
+| Angina or heart failure | note changes in daily activity and symptoms |
+
+Condition guides: [Angina](/health/conditions/angina/).
 
 ## The Science Behind the Drug
 
@@ -40,14 +50,6 @@ Adrenaline and noradrenaline bind beta receptors. Blocking beta-1 receptors in t
 ## What the evidence measures
 
 A change in resting pulse is a measurable effect. Outcomes such as angina frequency, rhythm control or fewer hospital admissions are separate and depend on the indication and product tested.
-
-## Check the target of treatment
-
-| What to check | Why it matters |
-|---|---|
-| Pulse or rhythm | ask what readings or symptoms the team wants recorded |
-| Angina or heart failure | note changes in daily activity and symptoms |
-
 
 ## Are all beta blockers interchangeable?
 

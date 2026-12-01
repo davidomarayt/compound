@@ -300,3 +300,15 @@
     aspect-ratio: 2.5 / 1;
   }
 }
+
+.medicines-uses { margin-block: 2rem; }
+.medicines-use-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: .65rem;
+  align-items: start;
+}
+.medicines-use-list details { border: 1px solid #c8d7d3; border-radius: .55rem; }
+.medicines-use-list summary { padding: .8rem; cursor: pointer; font-weight: 600; }
+.medicines-use-list ul { margin: 0 1rem 1rem; padding-left: 1rem; }
+.medicines-use-list li + li { margin-top: .45rem; }

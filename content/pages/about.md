@@ -1,5 +1,6 @@
 ---
 title: About
+meta_description: Meet the editor behind Compound and learn how this independent Irish publication researches companies, personal finance and the tools readers use.
 ---
 Compound is an independent Irish publication focused on investing and personal finance. We help readers understand businesses, interpret company earnings and explore the decisions that shape long-term wealth.
 

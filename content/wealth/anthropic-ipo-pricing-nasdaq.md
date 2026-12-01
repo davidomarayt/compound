@@ -7,7 +7,7 @@ pillar: wealth
 draft: false
 publication_status: published
 date: '2026-11-18'
-research_checked: '2026-11-22'
+research_checked: '2026-11-29'
 editorial_review_status: pending
 summary: Anthropic closed its $93.54bn IPO and separate $26bn placement on 20 November; its second-session $88.91 close shows why IPO allocations and actual market executions are different investments.
 meta_description: Anthropic ANT closed its second session at $88.91 on 20 November, versus the $83 IPO allocation and $97.17 debut close. See share-sale proceeds and risks.
@@ -82,6 +82,13 @@ The same issuer announcement separately confirms a concurrent **private placemen
 | Separate Class N private placement | 313,253,007 | approximately $26.0bn | Anthropic |
 
 *Arithmetic uses the issuer's exact share counts and $83 price. Gross amounts exclude underwriting discounts, other expenses and future deployment of capital. Class N placement shares and public Class A shares are distinct.*
+
+### How much of the sale did Anthropic expect to keep?
+
+The [final prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm) gives an estimated **$117.0 billion in net proceeds to Anthropic** across the public sale and concurrent private placement if the option was exercised in full. The [closing Form 8-K filed on 25 November](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm) confirms that it was. The figure deducts underwriting discounts and estimated issuer expenses and excludes the selling shareholders’ proceeds. It is the issuer’s prospectus estimate, rather than a subsequent audited cash balance.
+
+The fees applied to a narrower base than the headline transaction. The prospectus shows a $550 million underwriting discount across the base public offering, including the selling holders’ shares. The underwriters took no discount on the additional 147 million shares. At $83 each, that option added $12.201 billion of proceeds to Anthropic before other offering expenses. The closing filing also confirms there was no underwriting commission on the separate $26 billion Class N placement. Applying a single commission percentage to the entire $119.5 billion transaction would therefore overstate the cost.
+
 
 The business question now shifts from **whether funding closes** to **what return the new capital can earn**. Expansion into computing capacity may support revenue growth but may also require large future outlays. A gross fundraising headline cannot establish sustainable cash generation, economic dilution or a fair trading price without current share-class, expense and operating data. Investors should compare the final prospectus and subsequent issuer reports, rather than treating any figure here as a current ANT quote.
 

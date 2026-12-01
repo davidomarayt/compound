@@ -319,6 +319,8 @@ class Article:
     related_tools: list[str] = field(default_factory=list)
     research_review_pending: bool = False
     research_checked: date | None = None
+    medicine_use: str = ""
+    medicine_conditions: list[str] = field(default_factory=list)
     medicine_index_name: str = ""
     medicine_search_aliases: list[str] = field(default_factory=list)
 
@@ -603,6 +605,8 @@ def article_from_file(path: Path, *, include_drafts: bool = False) -> Article | 
         publication_status=status,
         research_review_pending=meta.get("editorial_review_status") == "pending",
         research_checked=_as_date(meta["research_checked"]) if meta.get("research_checked") else None,
+        medicine_use=str(meta.get("medicine_use") or ""),
+        medicine_conditions=list(meta.get("medicine_conditions") or []),
         medicine_index_name=str(meta.get("medicine_index_name") or ""),
         medicine_search_aliases=[str(alias) for alias in (meta.get("medicine_search_aliases") or [])],
         canonical_path=canonical_path,
@@ -1768,6 +1772,10 @@ def build_site(settings: Settings) -> dict:
         key=lambda a: a.slug,
     )
     medicines_hub_url = MEDICINES_HUB_URL if medicine_guides else ""
+    medicines_by_condition: dict[str, list[Article]] = {}
+    for guide in medicine_guides:
+        for slug in guide.medicine_conditions:
+            medicines_by_condition.setdefault(f"{CONDITIONS_URL}{slug}/", []).append(guide)
     if medicine_guides:
         _write(out / MEDICINES_HUB_URL.strip("/") / "index.html",
                env.get_template("medicines.html").render(
@@ -1787,7 +1795,8 @@ def build_site(settings: Settings) -> dict:
             _write(out / entry["url"].strip("/") / "index.html",
                    env.get_template("health_condition.html").render(
                        title=f'{entry["name"]} in Ireland', pillar="health",
-                       entry=entry, directory=conditions, conditions_url=conditions_url))
+                       entry=entry, directory=conditions, conditions_url=conditions_url,
+                       related_medicines=medicines_by_condition.get(entry["url"], [])))
 
     for p in PILLARS:
         if p == "happiness":
@@ -1987,7 +1996,7 @@ def build_site(settings: Settings) -> dict:
         _write(out / "compound-interest-calculator" / "index.html", env.get_template("calculator.html").render(
             title="Compound Interest Calculator Ireland", pillar="wealth", tools_page=True,
             related_articles=linked_articles("compound-interest-calculator", articles),
-            calculator_guide=calculator_guide.replace("<table>", '<div class="guide-table-scroll"><table>').replace("</table>", "</table></div>")))
+            calculator_guide=calculator_guide.replace("<table>", '<div class="guide-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>').replace("</table>", "</table></div>")))
 
     bmi_path = "/bmi-calculator/"
     has_bmi = (settings.content_dir / "bmi-guide.md").is_file()
