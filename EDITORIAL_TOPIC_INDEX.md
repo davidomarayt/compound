@@ -8,11 +8,12 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 510 published articles and guides, 69 tools,
+**Included:** 519 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
 
+- [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/) — **Wealth**
 - [7 in 10 young adults are considering leaving Ireland — but the migration data tells a more complicated story](https://compound.ie/news/young-people-considering-emigration-ireland-2026/) — **Life**
 - [A 2-Point Rate Shock Could Add Over €200 for One in Five Exposed Mortgage Borrowers](https://compound.ie/news/irish-mortgage-rate-stress-central-bank-2026/) — **Wealth**
 - [A Buddhist monk has begun 12 years on a mountain. What can it teach us about the modern mind?](https://compound.ie/news/12-year-buddhist-retreat-meditation-mental-wellbeing/) — **Life**
@@ -89,21 +90,24 @@ For the complete register (including 510+ company profiles), open
 - [Can I take ibuprofen with my other medicines?](https://compound.ie/health/medicines/ibuprofen/) — **Health**
 - [Can Xbox grow again while Microsoft sells fewer consoles?](https://compound.ie/wealth/microsoft-xbox-content-recovery/) — **Wealth**
 - [Canva Now Lets Users Turn Off Generative AI. Could More Choice Be Good for Its Business?](https://compound.ie/wealth/canva-ai-controls-opt-out-creator-economics/) — **Wealth**
+- [Canva's $37.5 Million Rework Estimate: What It Means for an AI Software Budget](https://compound.ie/wealth/canva-rework-cost-ai-software-budget/) — **Wealth**
 - [Capital Gains Tax in Ireland: How Much CGT Do You Pay?](https://compound.ie/wealth/capital-gains-tax-ireland/) — **Wealth**
 - [Caterpillar Earnings: Why the Margin Matters More Than the Sales Headline](https://compound.ie/wealth/caterpillar-margin-growth/) — **Wealth**
 - [CEG vs SRESS in Ireland: which solar export route fits your project?](https://compound.ie/wealth/ceg-vs-sress-ireland/) — **Wealth**
 - [Census 2027 Jobs Open: What the €3,000 Eight-Week Role Involves](https://compound.ie/news/census-2027-field-support-officer-jobs/) — **Wealth**
 - [Chagee’s company-owned tea shops supplied 88% of its extra revenue. Is the change worth the cost?](https://compound.ie/wealth/chagee-company-owned-store-growth/) — **Wealth**
 - [Changing Jobs and Pension Transfers in Ireland](https://compound.ie/wealth/changing-jobs-transfer-pension-ireland/) — **Wealth**
-- [ChatGPT Enterprise Is on AWS Marketplace. Will Easier Buying Make OpenAI Stickier?](https://compound.ie/wealth/openai-aws-marketplace-enterprise-procurement-economics/) — **Wealth**
 - [ChatGPT Space Comes to Plus: Can Collaboration Turn OpenAI's Consumer Users Into Teams?](https://compound.ie/wealth/openai-chatgpt-space-plus-rollout-collaboration-economics/) — **Wealth**
 - [ChatGPT's Shared Usage Meter: Why OpenAI Is Turning Subscriptions Into Compute Budgets](https://compound.ie/wealth/openai-chatgpt-shared-usage-allowance-codex-metering-economics/) — **Wealth**
 - [ChatGPT, Claude or Gemini: Which AI subscription is worth paying for in Ireland?](https://compound.ie/ai/ai-subscriptions-ireland/) — **Wealth**
+- [Cheniere’s $30-per-share cash-flow target needs more than a new LNG train](https://compound.ie/wealth/cheniere-sabine-pass-expansion-cash-flow-per-share/) — **Wealth**
 - [Children’s paracetamol: which strength and measuring syringe do I have?](https://compound.ie/health/medicines/paracetamol-for-children/) — **Health**
 - [Christmas borrowing in Ireland: what a €691 balance means for January](https://compound.ie/news/christmas-spending-ireland-2026/) — **Wealth**
+- [Christmas late trains start on 3 December. Night Luas starts on 11 December.](https://compound.ie/news/christmas-late-night-transport-dublin-2026/) — **Wealth**
 - [Cigna’s Pharmacy Revenue Rose 9% While Profit Fell 22%. Can $3 Billion Fix the Margin?](https://compound.ie/wealth/cigna-pharmacy-margin-modernization/) — **Wealth**
 - [Cisco’s AI Growth Comes With a $21.9 Billion Supply Commitment. Is the Risk Worth It?](https://compound.ie/wealth/cisco-ai-network-supply-commitments/) — **Wealth**
 - [Claude Apps: How to Install Claude Artifacts on Mac and Windows](https://compound.ie/wealth/claude-apps-install-artifacts-mac-windows/) — **Wealth**
+- [Claude Auto-Connect Removes a Login Barrier. Can It Turn Paid Seats Into Useful Work?](https://compound.ie/wealth/anthropic-claude-auto-connect-enterprise-adoption/) — **Wealth**
 - [Claude's November Outages Exposed a Hidden Cost of AI Agents: Missed Work](https://compound.ie/wealth/anthropic-claude-outage-enterprise-agent-reliability-november-2026/) — **Wealth**
 - [Clocks go back in Ireland next Sunday: what changes, and what to check](https://compound.ie/news/clocks-go-back-ireland-october-2026/) — **Life**
 - [Clonmel Credit Union’s 20% rebate: what members should expect on 4 December](https://compound.ie/news/clonmel-credit-union-rebate/) — **Wealth**
@@ -247,6 +251,7 @@ For the complete register (including 510+ company profiles), open
 - [Irish pyrite scheme closes to applications on 30 November: what to finish today](https://compound.ie/news/pyrite-scheme-closing-date/) — **Wealth**
 - [Irish savers added €8.2bn in a year. Most of it went where banks pay 0.23%](https://compound.ie/news/irish-household-deposits-october-2026/) — **Wealth**
 - [Irish Tolls Rise in January 2027: M50 Up, Port Tunnel €15, M3 Cars Spared](https://compound.ie/news/ireland-toll-increases-2027/) — **Wealth**
+- [Is a PIA Protected If the Provider Fails?](https://compound.ie/wealth/pia-provider-failure-protection-ireland/) — **Wealth**
 - [Is Claude Sabotaging ML Research? What Anthropic Actually Limits, and Why It Matters for ANT](https://compound.ie/wealth/anthropic-claude-ml-research-limits-sabotage-claims-customer-trust/) — **Wealth**
 - [Is it financially worth returning to work after having children in Ireland?](https://compound.ie/wealth/returning-to-work-childcare-costs-ireland/) — **Wealth**
 - [Is orforglipron (Foundayo) available in Ireland?](https://compound.ie/health/medicines/orforglipron/) — **Health**
@@ -277,6 +282,7 @@ For the complete register (including 510+ company profiles), open
 - [Making a Will in Ireland: Complete Guide & Costs](https://compound.ie/wealth/how-to-make-a-will-ireland/) — **Wealth**
 - [Manchester City found guilty on 114 financial-rule charges: what the case was really about](https://compound.ie/news/manchester-city-114-financial-rule-breaches-explained/) — **Wealth**
 - [Marriott's Fees Are Outrunning Room Growth. What Is Funding the Buybacks?](https://compound.ie/wealth/marriott-fees-growth-buybacks-debt/) — **Wealth**
+- [Marvell added $3.6 billion of supplier commitments. When does the AI growth pay for them?](https://compound.ie/wealth/marvell-supplier-commitments-ai-growth/) — **Wealth**
 - [Maternity and paternity benefits would rise to €309 a week under new Bill](https://compound.ie/news/social-welfare-bill-maternity-paternity-benefit-january-2027/) — **Wealth**
 - [Mattel’s Gross Margin Jumped 4.8 Points. How Much Survives the Tariff Refund?](https://compound.ie/wealth/mattel-tariff-refund-margin/) — **Wealth**
 - [McDonald’s Profit Grew While US Guest Counts Fell. How Much Protection Does Franchising Provide?](https://compound.ie/wealth/mcdonalds-guest-counts-franchise-margins/) — **Wealth**
@@ -290,6 +296,7 @@ For the complete register (including 510+ company profiles), open
 - [Michael Carrick Sacked? Manchester United Exit Reports and the Financial Risk for $MANU](https://compound.ie/news/michael-carrick-sacked-manchester-united-manu-stock/) — **Wealth**
 - [Microsoft 365 outage: Outlook and Teams disruption continues into Friday](https://compound.ie/news/microsoft-365-outage-outlook-teams-november-13-2026/) — **Wealth**
 - [Microsoft Stock Guide: Azure, Software, AI and Cash Flow](https://compound.ie/wealth/microsoft-azure-ai-returns-2026/) — **Wealth**
+- [Microsoft's $677bn Backlog: Why the Next Year Looks Different](https://compound.ie/wealth/microsoft-backlog-revenue-timing/) — **Wealth**
 - [Microsoft's AI spending: the cash-flow test behind Azure's growth](https://compound.ie/wealth/microsoft-ai-capex-cash-flow/) — **Wealth**
 - [Microsoft's Layoff Wave: What the 60,000-Employee Exit Offer Really Means](https://compound.ie/news/microsoft-layoffs-voluntary-exit-offer-2026/) — **Wealth**
 - [Microsoft’s EPS Growth Got Little Help From a Smaller Share Count](https://compound.ie/wealth/microsoft-buybacks-eps-share-count/) — **Wealth**
@@ -323,9 +330,11 @@ For the complete register (including 510+ company profiles), open
 - [Nvidia’s next competitive test is software portability](https://compound.ie/wealth/nvidia-torchneuron-software-competition/) — **Wealth**
 - [Nvidia’s Private Investment Portfolio Grew Despite a $1 Billion Valuation Setback](https://compound.ie/wealth/nvidia-private-investment-valuation/) — **Wealth**
 - [Oestrogen HRT: what changes between a patch, gel, spray and tablet?](https://compound.ie/health/medicines/oestrogen-tablets-patches-gel-spray/) — **Health**
+- [Okta’s operating profit more than quadrupled. What explains the increase?](https://compound.ie/wealth/okta-operating-profit-stock-compensation/) — **Wealth**
 - [One in Four Irish Pupils Used Back-to-School Support: What Families Can Check](https://compound.ie/news/irish-school-family-supports-cso-2026/) — **Wealth**
 - [One in Seven Irish Adults Now Receive Financial Help From Family](https://compound.ie/news/family-financial-support-ireland-2026/) — **Wealth**
 - [onsemi's Margins Are Recovering. How Much Is AI Doing?](https://compound.ie/wealth/onsemi-margin-recovery-ai-data-centre/) — **Wealth**
+- [OpenAI and AWS: From Easier Buying to Subsidised AI Deployment](https://compound.ie/wealth/openai-aws-marketplace-enterprise-procurement-economics/) — **Wealth**
 - [OpenAI and Cisco's Shirudo: Can Live Security Protection Reduce the Cost of Waiting for a Patch?](https://compound.ie/wealth/openai-cisco-shirudo-runtime-patch-cost/) — **Wealth**
 - [OpenAI Is Building a Business Channel Inside ChatGPT. Who Captures the Value?](https://compound.ie/wealth/openai-business-agents-chatgpt-merchant-economics-2026/) — **Wealth**
 - [OpenAI Launches GPT-6.2 Astra and Sol: The Cost of the New AI Race](https://compound.ie/news/openai-gpt-6-2-astra-sol-pricing-performance-2026/) — **Wealth**

@@ -4,6 +4,26 @@
   "sections": {
     "articles": [
       {
+        "title": "15 more Hampton Demesne homes: what the €370,000 price means",
+        "url": "/news/hampton-demesne-additional-starter-homes-december-2026/",
+        "source": "content/wealth/hampton-demesne-additional-starter-homes-december-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "hampton-demesne-additional-starter-homes-december-2026",
+        "date": "2026-12-02",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "housing",
+          "first-time-buyer",
+          "affordable-purchase",
+          "fingal",
+          "balbriggan"
+        ],
+        "status": "published"
+      },
+      {
         "title": "7 in 10 young adults are considering leaving Ireland — but the migration data tells a more complicated story",
         "url": "/news/young-people-considering-emigration-ireland-2026/",
         "source": "content/happiness/young-people-considering-emigration-ireland-2026.md",
@@ -1434,6 +1454,27 @@
         "status": "published"
       },
       {
+        "title": "Canva's $37.5 Million Rework Estimate: What It Means for an AI Software Budget",
+        "url": "/wealth/canva-rework-cost-ai-software-budget/",
+        "source": "content/wealth/canva-rework-cost-ai-software-budget.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "canva-rework-cost-ai-software-budget",
+        "date": "2026-12-02",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "private-company",
+          "company-research",
+          "company-canva",
+          "canva",
+          "design-software",
+          "artificial-intelligence",
+          "productivity"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Capital Gains Tax in Ireland: How Much CGT Do You Pay?",
         "url": "/wealth/capital-gains-tax-ireland/",
         "source": "content/wealth/capital-gains-tax-ireland.md",
@@ -1554,26 +1595,6 @@
         "status": "published"
       },
       {
-        "title": "ChatGPT Enterprise Is on AWS Marketplace. Will Easier Buying Make OpenAI Stickier?",
-        "url": "/wealth/openai-aws-marketplace-enterprise-procurement-economics/",
-        "source": "content/wealth/openai-aws-marketplace-enterprise-procurement-economics.md",
-        "kind": "Editorial article / guide",
-        "category": "Wealth",
-        "slug": "openai-aws-marketplace-enterprise-procurement-economics",
-        "date": "2026-11-12",
-        "reviewed": "",
-        "tags": [
-          "wealth",
-          "private-company",
-          "company-research",
-          "company-openai",
-          "openai",
-          "artificial-intelligence",
-          "enterprise-software"
-        ],
-        "status": "published"
-      },
-      {
         "title": "ChatGPT Space Comes to Plus: Can Collaboration Turn OpenAI's Consumer Users Into Teams?",
         "url": "/wealth/openai-chatgpt-space-plus-rollout-collaboration-economics/",
         "source": "content/wealth/openai-chatgpt-space-plus-rollout-collaboration-economics.md",
@@ -1635,6 +1656,24 @@
         "status": "published"
       },
       {
+        "title": "Cheniere’s $30-per-share cash-flow target needs more than a new LNG train",
+        "url": "/wealth/cheniere-sabine-pass-expansion-cash-flow-per-share/",
+        "source": "content/wealth/cheniere-sabine-pass-expansion-cash-flow-per-share.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "cheniere-sabine-pass-expansion-cash-flow-per-share",
+        "date": "2026-12-02",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "stock-lng",
+          "lng"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Children’s paracetamol: which strength and measuring syringe do I have?",
         "url": "/health/medicines/paracetamol-for-children/",
         "source": "content/health/paracetamol-for-children.md",
@@ -1664,6 +1703,26 @@
           "personal-finance",
           "christmas",
           "borrowing"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Christmas late trains start on 3 December. Night Luas starts on 11 December.",
+        "url": "/news/christmas-late-night-transport-dublin-2026/",
+        "source": "content/wealth/christmas-late-night-transport-dublin-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "christmas-late-night-transport-dublin-2026",
+        "date": "2026-12-02",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "transport",
+          "christmas",
+          "household-budget",
+          "luas",
+          "dart"
         ],
         "status": "published"
       },
@@ -1718,6 +1777,26 @@
           "anthropic",
           "claude",
           "productivity"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Claude Auto-Connect Removes a Login Barrier. Can It Turn Paid Seats Into Useful Work?",
+        "url": "/wealth/anthropic-claude-auto-connect-enterprise-adoption/",
+        "source": "content/wealth/anthropic-claude-auto-connect-enterprise-adoption.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "anthropic-claude-auto-connect-enterprise-adoption",
+        "date": "2026-12-02",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "company-anthropic",
+          "stock-ant",
+          "anthropic",
+          "enterprise-software",
+          "artificial-intelligence"
         ],
         "status": "published"
       },
@@ -4474,6 +4553,24 @@
         "status": "published"
       },
       {
+        "title": "Is a PIA Protected If the Provider Fails?",
+        "url": "/wealth/pia-provider-failure-protection-ireland/",
+        "source": "content/wealth/pia-provider-failure-protection-ireland.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "pia-provider-failure-protection-ireland",
+        "date": "2026-12-02",
+        "reviewed": "",
+        "tags": [
+          "pia-ireland",
+          "personal-investment-account",
+          "investor-protection",
+          "investor-compensation",
+          "ireland"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Is Claude Sabotaging ML Research? What Anthropic Actually Limits, and Why It Matters for ANT",
         "url": "/wealth/anthropic-claude-ml-research-limits-sabotage-claims-customer-trust/",
         "source": "content/wealth/anthropic-claude-ml-research-limits-sabotage-claims-customer-trust.md",
@@ -5026,6 +5123,24 @@
         "status": "published"
       },
       {
+        "title": "Marvell added $3.6 billion of supplier commitments. When does the AI growth pay for them?",
+        "url": "/wealth/marvell-supplier-commitments-ai-growth/",
+        "source": "content/wealth/marvell-supplier-commitments-ai-growth.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "marvell-supplier-commitments-ai-growth",
+        "date": "2026-12-02",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "stock-mrvl",
+          "mrvl"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Maternity and paternity benefits would rise to €309 a week under new Bill",
         "url": "/news/social-welfare-bill-maternity-paternity-benefit-january-2027/",
         "source": "content/wealth/social-welfare-bill-maternity-paternity-benefit-january-2027.md",
@@ -5263,6 +5378,25 @@
           "msft",
           "evergreen",
           "investing-guide"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Microsoft's $677bn Backlog: Why the Next Year Looks Different",
+        "url": "/wealth/microsoft-backlog-revenue-timing/",
+        "source": "content/wealth/microsoft-backlog-revenue-timing.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "microsoft-backlog-revenue-timing",
+        "date": "2026-12-02",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "msft",
+          "stock-msft",
+          "mag8-analysis"
         ],
         "status": "published"
       },
@@ -5909,6 +6043,24 @@
         "status": "published"
       },
       {
+        "title": "Okta’s operating profit more than quadrupled. What explains the increase?",
+        "url": "/wealth/okta-operating-profit-stock-compensation/",
+        "source": "content/wealth/okta-operating-profit-stock-compensation.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "okta-operating-profit-stock-compensation",
+        "date": "2026-12-02",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "stock-okta",
+          "okta"
+        ],
+        "status": "published"
+      },
+      {
         "title": "One in Four Irish Pupils Used Back-to-School Support: What Families Can Check",
         "url": "/news/irish-school-family-supports-cso-2026/",
         "source": "content/wealth/irish-school-family-supports-cso-2026.md",
@@ -5966,6 +6118,26 @@
           "stocks",
           "company-research",
           "on"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "OpenAI and AWS: From Easier Buying to Subsidised AI Deployment",
+        "url": "/wealth/openai-aws-marketplace-enterprise-procurement-economics/",
+        "source": "content/wealth/openai-aws-marketplace-enterprise-procurement-economics.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "openai-aws-marketplace-enterprise-procurement-economics",
+        "date": "2026-11-12",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "private-company",
+          "company-research",
+          "company-openai",
+          "openai",
+          "artificial-intelligence",
+          "enterprise-software"
         ],
         "status": "published"
       },
