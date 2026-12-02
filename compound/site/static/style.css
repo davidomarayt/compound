@@ -755,6 +755,8 @@ button {
   width:100%;
   height:auto;
   object-fit:contain}
+.article-cover.article-cover--full-frame > span {
+  display:none}
 .article-cover>span {
   position:absolute;
   bottom:18px;
