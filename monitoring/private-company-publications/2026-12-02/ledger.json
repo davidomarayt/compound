@@ -58,10 +58,14 @@
       "image_source": "https://commons.wikimedia.org/wiki/File:Sam_Altman_speaking_at_TED.jpg",
       "photo_download_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Sam_Altman_speaking_at_TED.jpg",
       "image_license": "CC BY 2.0",
-      "photo_provenance": "Retained existing approved Steve Jurvetson TED photograph, captured 11 April 2025, CC BY 2.0. Original source and archival label preserved. Local bytes restored from existing production cover, not newly substituted.",
+      "photo_provenance": "Same approved Steve Jurvetson TED photograph, captured11April2025, CC BY2.0. Original pinned Wikimedia URL retained; pipeline applied EXIF orientation, RGB conversion and top-aligned1600x900 crop using hero_image_crop_y=0.0. No subject alteration; original source and archival label preserved.",
       "local_photo": {
-        "bytes": 965310,
-        "sha256": "980d677f82a2c77663979bdb69ec748812b577a275a0066b845eba3634321cb7"
+        "bytes": 229409,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "sha256": "cf9e82a32b3d7a11bf40038da1ef4d1fc4ba3b3ffdc73da291bf07085e60db64"
       },
       "claim_checks": [
         "1 December OpenAI announcement: up to $25 million in AWS credits; $50,000 per eligible customer; qualifying Daybreak Bedrock models; credits expire 31 March 2027.",
@@ -84,7 +88,10 @@
       "story_fingerprint": "2026-12-01-openai-aws-daybreak-25m-credit-pool-50k-awards-march31-expiry-joint-engineering",
       "original_publication_date": "2026-11-12",
       "live_required_fingerprint": "December update: what the Daybreak credits actually cover",
-      "profile_update": "Added Dec1 programme summary; preserved dated prior verified-development milestone and existing sourced facts."
+      "profile_update": "Added Dec1 programme summary; preserved dated prior verified-development milestone and existing sourced facts.",
+      "original_photo_sha256": "980d677f82a2c77663979bdb69ec748812b577a275a0066b845eba3634321cb7",
+      "photo_focal_y": 0.0,
+      "social_crop_correction": "Observed the original portrait center crop excluded the face. Keep the approved original Wikimedia URL and attribution, and set hero_image_crop_y=0.0 so the pinned-photo processor creates a top-aligned1600x900 crop before hero/social derivative generation. Source identity, existing historical checks and fail-closed missing-image behavior remain."
     },
     {
       "company": "Anthropic",
@@ -196,5 +203,5 @@
     "additional_ci_gates": "5 Python compilation, 9 JavaScript syntax and 4 Node regression scripts passed",
     "exact_head_ci": "pending"
   },
-  "approved_local_crops": "New Canva and Anthropic hero_image_url fields removed under the existing approved local editorial cover contract. Both licensed 1600x900 cropped photographs are committed, require_pinned_hero remains true, and image/social/source/credit/alt fields remain. Original approved photo URLs, capture dates and adaptation hashes stay in this ledger. A missing asset remains a hard pipeline error."
+  "approved_local_crops": "New Canva and Anthropic hero_image_url fields removed under the existing approved local editorial cover contract. Both licensed1600x900 cropped photographs are committed, require_pinned_hero remains true, and image/social/source/credit/alt fields remain. Original approved photo URLs, capture dates and adaptation hashes stay in this ledger. A missing asset remains a hard pipeline error. The historical OpenAI article instead retains its original pinned Wikimedia URL and uses an explicit top-aligned crop field."
 }

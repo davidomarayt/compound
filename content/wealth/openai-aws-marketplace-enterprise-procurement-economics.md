@@ -12,6 +12,7 @@ summary: "OpenAI's 1 December AWS expansion adds Daybreak credits and engineerin
 meta_description: "OpenAI's AWS expansion offers eligible customers $50,000 in Daybreak credits. Understand the deadline, eligibility and the economics after credits expire."
 tags: [wealth, private-company, company-research, company-openai, openai, artificial-intelligence, enterprise-software]
 hero_image_url: https://upload.wikimedia.org/wikipedia/commons/0/06/Sam_Altman_speaking_at_TED.jpg
+hero_image_crop_y: 0.0
 hero_image_alt: "OpenAI chief executive Sam Altman speaking at TED on 11 April 2025; archival photograph, not the AWS Marketplace announcement"
 hero_image_credit: "Steve Jurvetson / Wikimedia Commons, CC BY 2.0; 11 April 2025 archival photograph, adapted crop"
 hero_image_source: https://commons.wikimedia.org/wiki/File:Sam_Altman_speaking_at_TED.jpg

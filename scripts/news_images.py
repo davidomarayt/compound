@@ -21,6 +21,7 @@ import html
 import hashlib
 import shutil
 import json
+import math
 import os
 import re
 from pathlib import Path
@@ -231,6 +232,17 @@ def download(url: str, destination: Path) -> None:
         destination.write_bytes(response.content)
 
 
+def hero_image_crop_y(meta: dict[str, Any]) -> float | None:
+    """Validate an optional vertical crop position, preserving zero versus absence."""
+    if "hero_image_crop_y" not in meta:
+        return None
+    value = meta["hero_image_crop_y"]
+    if (isinstance(value, bool) or not isinstance(value, (int, float))
+            or not 0 <= value <= 1 or not math.isfinite(value)):
+        raise ValueError("hero_image_crop_y must be a finite number between 0 and 1")
+    return float(value)
+
+
 def wrap(text: str, width: int = 33, max_lines: int = 4) -> list[str]:
     words = text.split()
     lines: list[str] = []
@@ -400,6 +412,7 @@ def process(path: Path, api_key: str, force: bool = False) -> str:
     # downloading the asset locally so the site never hotlinks the publisher.
     pinned_image_url = str(meta.get("hero_image_url") or "").strip()
     if pinned_image_url:
+        crop_y = hero_image_crop_y(meta)
         if image_exists(meta) and not force:
             return "skip:has-pinned-url-image"
         try:
@@ -410,6 +423,15 @@ def process(path: Path, api_key: str, force: bool = False) -> str:
                     if photo.width < 1000 or photo.height < 600:
                         raise ValueError("Mag 7 approved photo is too small for a quality hero")
                     photo.verify()
+            if crop_y is not None:
+                hero_path = STATIC / hero_rel.removeprefix("/static/")
+                with Image.open(hero_path) as photo:
+                    cropped = ImageOps.fit(
+                        ImageOps.exif_transpose(photo).convert("RGB"),
+                        (1600, 900), method=Image.Resampling.LANCZOS,
+                        centering=(0.5, crop_y),
+                    )
+                cropped.save(hero_path, format="JPEG", quality=91, optimize=True)
             fields = {
                 "image": hero_rel,
                 "image_alt": str(meta.get("hero_image_alt") or f"Illustrative photo for {meta.get('title', 'Compound')}"),
@@ -619,6 +641,7 @@ def restore_pinned_photo_from_cache(path: Path, cache_dir: Path) -> bool:
     url = str(meta.get("hero_image_url") or "").strip()
     if not url:
         return False
+    crop_y = hero_image_crop_y(meta)
     expected = f"images/evergreen/{slug}.jpg"
     for record in cache_dir.glob("*.json"):
         try:
@@ -627,6 +650,8 @@ def restore_pinned_photo_from_cache(path: Path, cache_dir: Path) -> bool:
             if not processed_match:
                 continue
             previous = yaml.safe_load(processed_match.group(1)) or {}
+            if hero_image_crop_y(previous) != crop_y:
+                continue
             if (str(previous.get("slug") or slug) != slug
                     or previous.get("hero_image_url") != url
                     or previous.get("image") != f"/static/{expected}"):
