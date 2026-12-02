@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-01",
+  "snapshot_date": "2026-12-02",
   "source": "Compound.ie GitHub publishing files",
   "sections": {
     "articles": [
@@ -8412,6 +8412,24 @@
         "tags": [
           "medicines",
           "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Warren Buffett Dies Aged 96: The Legacy of the Oracle of Omaha",
+        "url": "/wealth/warren-buffett-death/",
+        "source": "content/wealth/warren-buffett-death.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "warren-buffett-death",
+        "date": "2026-12-02",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "news",
+          "investing",
+          "warren-buffett",
+          "berkshire-hathaway"
         ],
         "status": "published"
       },
