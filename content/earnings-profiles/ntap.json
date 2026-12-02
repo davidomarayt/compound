@@ -2,33 +2,33 @@
   "cik": 1002047,
   "company": "NetApp",
   "latest": {
-    "accession": "0001193125-26-380207",
-    "filed": "2026-09-02",
+    "accession": "0001193125-26-483827",
+    "filed": "2026-12-01",
     "form": "10-Q",
-    "fp": "Q1",
-    "fy": 2026,
+    "fp": "Q2",
+    "fy": 2027,
     "metrics": {
       "diluted_eps": {
-        "current": 1.88,
-        "prior_year": 1.15,
+        "current": 2.27,
+        "prior_year": 1.51,
         "tag": "EarningsPerShareDiluted",
         "unit": "USD/shares"
       },
       "net_income": {
-        "current": 375000000,
-        "prior_year": 233000000,
+        "current": 453000000,
+        "prior_year": 305000000,
         "tag": "NetIncomeLoss",
         "unit": "USD"
       },
       "revenue": {
-        "current": 2025000000,
-        "prior_year": 1559000000,
+        "current": 2300000000,
+        "prior_year": 1705000000,
         "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
         "unit": "USD"
       }
     },
-    "period_end": "2026-07-31",
-    "source": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526380207/ntap-20260731.htm"
+    "period_end": "2026-10-30",
+    "source": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483827/ntap-20261030.htm"
   },
   "periods": [
     {
@@ -65,7 +65,7 @@
       "filed": "2026-09-02",
       "form": "10-Q",
       "fp": "Q1",
-      "fy": 2026,
+      "fy": 2027,
       "metrics": {
         "diluted_eps": {
           "current": 1.88,
@@ -88,9 +88,38 @@
       },
       "period_end": "2026-07-31",
       "source": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526380207/ntap-20260731.htm"
+    },
+    {
+      "accession": "0001193125-26-483827",
+      "filed": "2026-12-01",
+      "form": "10-Q",
+      "fp": "Q2",
+      "fy": 2027,
+      "metrics": {
+        "diluted_eps": {
+          "current": 2.27,
+          "prior_year": 1.51,
+          "tag": "EarningsPerShareDiluted",
+          "unit": "USD/shares"
+        },
+        "net_income": {
+          "current": 453000000,
+          "prior_year": 305000000,
+          "tag": "NetIncomeLoss",
+          "unit": "USD"
+        },
+        "revenue": {
+          "current": 2300000000,
+          "prior_year": 1705000000,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD"
+        }
+      },
+      "period_end": "2026-10-30",
+      "source": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483827/ntap-20261030.htm"
     }
   ],
   "source_type": "US SEC XBRL; no analyst estimates",
   "ticker": "NTAP",
-  "updated": "2026-10-15"
+  "updated": "2026-12-02"
 }
