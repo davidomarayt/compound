@@ -2,33 +2,33 @@
   "cik": 1835632,
   "company": "Marvell Technology",
   "latest": {
-    "accession": "0001835632-26-000025",
-    "filed": "2026-08-28",
+    "accession": "0001835632-26-000034",
+    "filed": "2026-12-01",
     "form": "10-Q",
-    "fp": "Q2",
+    "fp": "Q3",
     "fy": 2027,
     "metrics": {
       "diluted_eps": {
-        "current": 0.33,
-        "prior_year": 0.22,
+        "current": 0.75,
+        "prior_year": 2.2,
         "tag": "EarningsPerShareDiluted",
         "unit": "USD/shares"
       },
       "net_income": {
-        "current": 308000000,
-        "prior_year": 194800000,
+        "current": 693100000,
+        "prior_year": 1901300000,
         "tag": "NetIncomeLoss",
         "unit": "USD"
       },
       "revenue": {
-        "current": 2739300000,
-        "prior_year": 2006100000,
+        "current": 3155200000,
+        "prior_year": 2074500000,
         "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
         "unit": "USD"
       }
     },
-    "period_end": "2026-08-01",
-    "source": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/mrvl-20260801.htm"
+    "period_end": "2026-10-31",
+    "source": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm"
   },
   "periods": [
     {
@@ -88,9 +88,38 @@
       },
       "period_end": "2026-08-01",
       "source": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/mrvl-20260801.htm"
+    },
+    {
+      "accession": "0001835632-26-000034",
+      "filed": "2026-12-01",
+      "form": "10-Q",
+      "fp": "Q3",
+      "fy": 2027,
+      "metrics": {
+        "diluted_eps": {
+          "current": 0.75,
+          "prior_year": 2.2,
+          "tag": "EarningsPerShareDiluted",
+          "unit": "USD/shares"
+        },
+        "net_income": {
+          "current": 693100000,
+          "prior_year": 1901300000,
+          "tag": "NetIncomeLoss",
+          "unit": "USD"
+        },
+        "revenue": {
+          "current": 3155200000,
+          "prior_year": 2074500000,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD"
+        }
+      },
+      "period_end": "2026-10-31",
+      "source": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm"
     }
   ],
   "source_type": "US SEC XBRL; no analyst estimates",
   "ticker": "MRVL",
-  "updated": "2026-10-15"
+  "updated": "2026-12-02"
 }
