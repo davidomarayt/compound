@@ -1,0 +1,82 @@
+{
+  "story_fingerprint": "7c415c1cbdb184a321655dbe",
+  "date": "2026-12-02",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "Okta, Inc.",
+  "ticker": "OKTA",
+  "thesis": "Okta’s $80m operating-profit improvement combines better business performance with lower excluded costs. We separate the two and test the growth in large customers.",
+  "article_path": "content/wealth/okta-operating-profit-stock-compensation.md",
+  "canonical_url": "https://compound.ie/wealth/okta-operating-profit-stock-compensation/",
+  "source_urls": [
+    "https://investor.okta.com/news-and-events/news-releases/news-details/2026/Okta-Announces-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx",
+    "https://s205.q4cdn.com/566291348/files/content_files/Q3-FY27-Posted-Commentary.pdf"
+  ],
+  "claim_checks": [
+    "Q3 fiscal 2027 ended 31 October 2026: GAAP operating income $103m versus $23m; non-GAAP $223m versus $178m. GAAP increase of $80m = non-GAAP increase of $45m + reduction in excluded expenses of $35m.",
+    "Stock compensation $138m to $111m = $27m lower; acquired-intangible amortisation $16m to $8m = $8m lower; acquisition/integration $1m unchanged. $45m / $80m = 56.25%; $35m / $80m = 43.75%; $27m / $80m = 33.75%.",
+    "Revenue $834m versus $742m, growth of 12.3989%, rounded to 12% in the company release.",
+    "Prepared commentary: 630 customers with ACV over $1m, +21%; 5,370 with ACV over $100k, +7%, representing about 85% of ACV; trailing dollar-based net retention 109%. Threshold crossings are not necessarily new customers.",
+    "AI-agent upsell examples are attributed to management; no separate AI revenue or profit is inferred."
+  ],
+  "deduplication": "Checked current AGENTS.md, EDITORIAL_TOPIC_INDEX.md, CONTENT_INVENTORY.md, data/content-inventory.json, actual related articles, earnings queue, past 14 days of company ledgers and open pull requests. No 2 December company attempt existed at the initial check. No same-company thesis found. The previous completed batch covered Dycom, Embecta and Dollar Tree. Concurrent Mag8 work covers Microsoft contract timing; Okta covers profit reconciliation and customer economics. Other concurrent streams cover private companies and Irish/PIA topics.",
+  "candidate_review": [
+    "Marvell: selected for supplier commitments and cash timing",
+    "Salesforce: results due later on 2 December",
+    "Hormel: results due on 3 December",
+    "Okta: selected for operating-profit bridge and customer economics",
+    "CrowdStrike: screened; preferred the fresh Okta question",
+    "Donaldson: results due later on 2 December",
+    "PVH: screened; not selected",
+    "NetApp: screened; avoided a third technology company",
+    "Nordic American Tankers: screened; not selected",
+    "Cheniere: selected for approved expansion and per-share cash-flow assumptions"
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Sportsfile_(Web_Summit)_(15709834475).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/64/Sportsfile_%28Web_Summit%29_%2815709834475%29.jpg",
+    "credit": "Ramsey Cardy / SPORTSFILE / Web Summit, via Wikimedia Commons and Flickr. CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Archival photograph taken 4 November 2014; resized and cropped for display.",
+    "license": "CC BY 2.0",
+    "capture_date": "2014-11-04",
+    "asset_path": "compound/site/static/images/evergreen/okta-operating-profit-stock-compensation.jpg",
+    "sha256": "13c990cdc7931126725e35ec82236a703744ea6ab5f8e1730477def0cf2db0a5",
+    "original_visually_inspected": true,
+    "rendered_hero_and_social_pending": true,
+    "dimensions": [
+      1800,
+      1198
+    ],
+    "bytes": 209434,
+    "final_asset_visually_inspected": true
+  },
+  "status": "prepared",
+  "verified_live": false,
+  "human_reviewed": false,
+  "independent_qa": "Independent automated source/arithmetic/licence review passed; exact-head CI, actual rendered and live checks pending. No human-review claim.",
+  "release_gates_pending": [
+    "Integrated static build and rendered article/cover/social inspection",
+    "Exact-head GitHub test/performance",
+    "Production deploy and canonical/social/sitemap verification"
+  ],
+  "checks": {
+    "front_matter": "Parsed with the repository image processor; publication date, canonical path, ticker tag and source metadata checked.",
+    "pinned_image": "skip:approved-custom-editorial-hero",
+    "body_word_count": 846,
+    "local_image": "Decoded with Pillow; original and final photographs visually inspected, including 1.91:1 crop preview. Actual built hero and social inspection remains a release gate.",
+    "linked_existing_pages": "All linked existing profile, related article and earnings-hub URLs fetched with HTTP 200 on 2 December 2026.",
+    "offline_tests": "17 passed: tests/test_news_images.py and tests/test_article_social_dimensions.py.",
+    "ads": "No advertising or consent configuration changed. Rendered standard advertising remains part of integrated publication QA."
+  },
+  "independent_editorial_qa": {
+    "status": "passed",
+    "type": "automated independent source and arithmetic review",
+    "date": "2026-12-02",
+    "human_reviewed": false,
+    "notes": "Independent reviewer checked primary sources, event dates, arithmetic, duplication and limits of inference. PIA institution wording, Okta profit-bridge headline, OpenAI demand/native-Bedrock distinction and Canva rounding note corrected before publication."
+  },
+  "integrated_local_tests": {
+    "pytest": "463 passed, 2 subtests passed",
+    "additional_ci_gates": "5 Python compilation, 9 JavaScript syntax and 4 Node regression scripts passed",
+    "exact_head_ci": "pending"
+  }
+}

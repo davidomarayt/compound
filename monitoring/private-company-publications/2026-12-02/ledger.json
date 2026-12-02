@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Europe/Dublin",
+  "run_type": "private_company_daily",
+  "production_branch": "claude/clever-babbage-uibieq",
+  "work_branch": "run/private-2026-12-02",
+  "base_sha": "e3bd035d5136d7acd23b1b7c7e022774a58a5910",
+  "target_new_articles": 3,
+  "new_article_count_prepared": 2,
+  "canonical_updates_prepared": 1,
+  "confirmed_live_new_articles": 0,
+  "confirmed_live_canonical_updates": 0,
+  "status": "prepared_pending_independent_qa_ci_and_deployment",
+  "prepared_at": "2026-12-02T05:25:00Z",
+  "ads_policy": "Existing standard site advertising and consent configuration preserved; new publication advertising independent of human review. Live presence pending deployment.",
+  "prior_publication_recovery": {
+    "checked_dates": [
+      "2026-11-24",
+      "2026-11-30",
+      "2026-12-01"
+    ],
+    "preexisting_recovery_needed": false,
+    "evidence": "PR269 recovered and verified in 24 Nov recovery ledger; 30 Nov PRs356-358 merged and verified 1 Dec; 1 Dec ledger records3 published_verified_live. No earlier Dec2 record or matching pending topic located.",
+    "current_ledger_preexisting": false
+  },
+  "duplication_checks": {
+    "base_head": "e3bd035d5136d7acd23b1b7c7e022774a58a5910",
+    "sources_checked": [
+      "EDITORIAL_TOPIC_INDEX.md",
+      "CONTENT_INVENTORY.md",
+      "data/content-inventory.json",
+      "content/wealth",
+      "monitoring/private-company-publications",
+      "recent GitHub pull requests"
+    ],
+    "lookback_days": 14,
+    "openai": "Updated existing AWS Marketplace canonical because Dec1 expansion develops same enterprise-procurement topic; preserves URL and original date. Distinct from Dec1 platform shutdown article.",
+    "anthropic": "New Smartsheet auto-connect adoption question; distinct from Nov26 governance and Dec1 encryption/deprecation coverage. Direct cross-link to earlier always-on agent economics.",
+    "third_company": "Canva Dec1 rework-model and software budget question distinct from Nov19 AI Controls; cross-linked existing article.",
+    "competing_workflows": "Parent confirmed Microsoft commercial-backlog topic for Mag8 and Irish provider-failure/compensation explainer; no matching canonical work."
+  },
+  "ledger_format_note": "Uses existing modern directory ledger.json convention, matching 30 Nov and 1 Dec. Legacy verifier glob covers top-level historical ledgers only; current batch requires explicit exact-path artifact/live audit. Historical ANT latest_development is the dated 19 Nov listing and remains intact; Dec1 operational event is explicit here and in the current profile summary.",
+  "quality_gate": "Independent automated editorial/source/arithmetic review passed; rendered hero/social, exact-head required CI, production deployment and actual live URL checks pending. No social posting or claimed human approval.",
+  "articles": [
+    {
+      "company": "OpenAI",
+      "slug": "openai",
+      "action": "substantive_canonical_update",
+      "event_date": "2026-12-01",
+      "article_path": "content/wealth/openai-aws-marketplace-enterprise-procurement-economics.md",
+      "canonical_url": "https://compound.ie/wealth/openai-aws-marketplace-enterprise-procurement-economics/",
+      "profile_url": "https://compound.ie/companies/openai/",
+      "primary_source_urls": [
+        "https://openai.com/index/openai-aws-reinvent-2026/",
+        "https://openai.com/business/partners/aws/",
+        "https://openai.com/index/chatgpt-enterprise-aws-marketplace/"
+      ],
+      "image_source": "https://commons.wikimedia.org/wiki/File:Sam_Altman_speaking_at_TED.jpg",
+      "photo_download_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Sam_Altman_speaking_at_TED.jpg",
+      "image_license": "CC BY 2.0",
+      "photo_provenance": "Retained existing approved Steve Jurvetson TED photograph, captured 11 April 2025, CC BY 2.0. Original source and archival label preserved. Local bytes restored from existing production cover, not newly substituted.",
+      "local_photo": {
+        "bytes": 965310,
+        "sha256": "980d677f82a2c77663979bdb69ec748812b577a275a0066b845eba3634321cb7"
+      },
+      "claim_checks": [
+        "1 December OpenAI announcement: up to $25 million in AWS credits; $50,000 per eligible customer; qualifying Daybreak Bedrock models; credits expire 31 March 2027.",
+        "Programme page distinguishes essential-services eligibility, required joint workshop, and separate model-access approval; registration is no guarantee.",
+        "Joint engineering programme works in customer AWS environments; GPT-6.2 Cyber described as forthcoming, not already on Bedrock.",
+        "$25m / $50k = 500 full-sized awards if entire pool allocated at exact award size; not a customer or revenue count.",
+        "Hypothetical qualifying consumption of $20k/month uses $50k in 2.5 months, $10k/month in 5; deadline may prevent full utilisation.",
+        "Original date 12 November retained; prominent 2 December substantive update and original November context distinguished."
+      ],
+      "status": "prepared_pending_rendered_qa_ci_and_deployment",
+      "human_reviewed": false,
+      "editorial_review_status": "pending",
+      "live_http_verified": false,
+      "new_content_live_verified": false,
+      "cover_image_verified_locally": true,
+      "social_image_verified_locally": false,
+      "company_profile_backlink_verified": false,
+      "ads_presence_verified": false,
+      "independent_editorial_qa": "Passed independent primary-source/arithmetic review; identified precision edits applied. Automated review only.",
+      "story_fingerprint": "2026-12-01-openai-aws-daybreak-25m-credit-pool-50k-awards-march31-expiry-joint-engineering",
+      "original_publication_date": "2026-11-12",
+      "live_required_fingerprint": "December update: what the Daybreak credits actually cover",
+      "profile_update": "Added Dec1 programme summary; preserved dated prior verified-development milestone and existing sourced facts."
+    },
+    {
+      "company": "Anthropic",
+      "slug": "anthropic",
+      "action": "new_article",
+      "event_date": "2026-12-01",
+      "article_path": "content/wealth/anthropic-claude-auto-connect-enterprise-adoption.md",
+      "canonical_url": "https://compound.ie/wealth/anthropic-claude-auto-connect-enterprise-adoption/",
+      "profile_url": "https://compound.ie/stocks/ant/",
+      "primary_source_urls": [
+        "https://www.sttinfo.fi/tiedote/72554372/smartsheet-supports-claude-auto-connect-giving-teams-instant-access-to-smartsheet-in-claude?publisherId=58763726",
+        "https://support.claude.com/en/articles/15537633-auto-connect-your-organization-s-apps-to-claude",
+        "https://support.claude.com/en/articles/13930458-set-up-role-based-permissions-on-enterprise-plans",
+        "https://help.smartsheet.com/articles/2483656-install-smartsheet-connector-claude",
+        "https://www.smartsheet.com/content-center/smartsheet-connector-claude-now-generally-available"
+      ],
+      "image_source": "https://commons.wikimedia.org/wiki/File:Jared_Kaplan_2025.jpg",
+      "photo_download_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Jared_Kaplan_2025.jpg",
+      "image_license": "CC BY 2.0",
+      "photo_provenance": "Nicole (Nico) Henderson / TechCrunch; Jared Kaplan at TC Sessions AI, Berkeley, 5 June 2025. Wikimedia Commons records Flickr CC BY 2.0 and licence review. Genuine archival photo, no Dario Amodei; unique within repository. EXIF-transposed and cropped to 1600x900 with centering (0.5, 0.075), no subject alteration.",
+      "local_photo": {
+        "bytes": 214995,
+        "sha256": "d6840302581500652cb47ab8280f03743661ab23e580a522b55f805fc4e32640"
+      },
+      "claim_checks": [
+        "Smartsheet issuer release distributed by Business Wire, 1 Dec: auto-connect support generally available for Claude Team/Enterprise organisations.",
+        "Original Smartsheet connector was generally available 2 March 2026; article does not claim auto-connect itself first launched on 1 Dec.",
+        "Anthropic docs distinguish identity-provider and Claude-issued assertion routes; latter does not itself enforce connector SSO/MFA/sign-in rules.",
+        "Smartsheet guide limits operations to existing user permissions and distinguishes Smartsheet plan eligibility from Claude plan.",
+        "Anthropic docs distinguish removal in Claude vs connected service and session expiry/revocation; role policy can narrow access; custom roles do not inherit all capabilities; changes may take 15 minutes.",
+        "Hypothetical: 500 x 12 minutes = 100 hours; minus 30 central hours = 70; 70 x EUR50 = EUR3500 capacity. 2 hours x 46 weeks = 92 hours ongoing administration.",
+        "Anthropic is listed Nasdaq ANT, stock-ant and company-anthropic tags, canonical stock hub; no invented price or private-company label."
+      ],
+      "status": "prepared_pending_rendered_qa_ci_and_deployment",
+      "human_reviewed": false,
+      "editorial_review_status": "pending",
+      "live_http_verified": false,
+      "new_content_live_verified": false,
+      "cover_image_verified_locally": true,
+      "social_image_verified_locally": false,
+      "company_profile_backlink_verified": false,
+      "ads_presence_verified": false,
+      "independent_editorial_qa": "Passed independent primary-source/arithmetic review; identified precision edits applied. Automated review only.",
+      "story_fingerprint": "2026-12-01-smartsheet-claude-auto-connect-availability-enterprise-activation-identity-lifecycle-economics",
+      "photo_focal_y": 0.075,
+      "original_photo_sha256": "c5cd15797ed5eba88a8eecfc7eba725efc0990001e13671105c278f797bc4255",
+      "profile_update": "Added Dec1 Smartsheet support to ANT summary; preserved original Nov19 listing milestone and Nov20 IPO-closing fields."
+    },
+    {
+      "company": "Canva",
+      "slug": "canva",
+      "action": "new_article",
+      "event_date": "2026-12-01",
+      "article_path": "content/wealth/canva-rework-cost-ai-software-budget.md",
+      "canonical_url": "https://compound.ie/wealth/canva-rework-cost-ai-software-budget/",
+      "profile_url": "https://compound.ie/companies/canva/",
+      "primary_source_urls": [
+        "https://www.canva.com/newsroom/news/cut-through-report-1/",
+        "https://www.sttinfo.fi/tiedote/72554028/canva-study-consumers-are-walking-away-from-brands-that-feel-too-manufactured?lang=en&publisherId=58763726",
+        "https://www.canva.com/resources/cut-through/"
+      ],
+      "image_source": "https://commons.wikimedia.org/wiki/File:2019_-_Centre_Stage_-_Day_1_DF1_8674_(49019350971).jpg",
+      "photo_download_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/2019_-_Centre_Stage_-_Day_1_DF1_8674_%2849019350971%29.jpg",
+      "image_license": "CC BY 2.0",
+      "photo_provenance": "David Fitzgerald / Web Summit via Sportsfile; Melanie Perkins, Web Summit Lisbon, 5 November 2019. Wikimedia Commons CC BY 2.0 verified; unique within repository. Archival capture date explicit. EXIF-transposed and cropped to 1600x900, centering (0.5, 0.0), no subject alteration.",
+      "local_photo": {
+        "bytes": 203058,
+        "sha256": "4688980e333b3092e13cf2c53d40afb8f1e3cf9a75601191ce66d703eaba2f47"
+      },
+      "claim_checks": [
+        "Canva 1 December Cut Through announcement; company-primary press release is syndicated by Business Wire, not independent confirmation.",
+        "Issuer model values 8.5 weekly rework hours at $88,103 annual US creative-team salary; headline $37.5m for 2,000 people is not audited loss or demonstrated Canva saving.",
+        "Compound reconstruction assumes 40h/week and 52 weeks: 8.5/40=21.25%; salary value $18,721.8875 per person; x2000=$37,443,775. Rounded per-person display does not drive total.",
+        "Methodology: August2026 seven-market survey excludes Ireland;362 executives,1058 creative leaders,1407 consumers;1194 knowledge workers subset. Business-leader samples from employers with >=2000 staff.",
+        "Hypothetical accepted-asset times:10+6+4=20;4+10+8=22;4+10+2=16 minutes. Across200 assets,2 extra minutes=6h40;4 saved minutes=13h20.",
+        "Original analysis separates capacity/cash, cautions double counting, limits inference to Irish small firms and proposes controlled workflow pilot; no forecast Canva sales, margin or share price."
+      ],
+      "status": "prepared_pending_rendered_qa_ci_and_deployment",
+      "human_reviewed": false,
+      "editorial_review_status": "pending",
+      "live_http_verified": false,
+      "new_content_live_verified": false,
+      "cover_image_verified_locally": true,
+      "social_image_verified_locally": false,
+      "company_profile_backlink_verified": false,
+      "ads_presence_verified": false,
+      "independent_editorial_qa": "Passed independent primary-source/arithmetic review; identified precision edits applied. Automated review only.",
+      "story_fingerprint": "2026-12-01-canva-cut-through-visual-rework-37-5m-model-reconstruction-accepted-asset-budget-test",
+      "photo_focal_y": 0.0,
+      "original_photo_sha256": "d41ecb2d541103d90b4097ccf69827d8607bc0628bde452adbab75dec5410a27",
+      "profile_update": "Added Dec1 survey and realised-savings caveat to summary; original AI Controls milestone retained."
+    }
+  ],
+  "local_validation": {
+    "result": "17 passed in 10.98 seconds",
+    "command": "PYTHONPATH=. python -m pytest -q tests/test_private_company_daily_2026_11_12.py tests/test_private_company_2026_11_23.py tests/test_content_internal_links.py tests/test_company_watchlist.py",
+    "scope": "Historical private-source/date regressions, current internal links, and watchlist route/metadata/ad tests. Current article rendering and social image verification pending integrated build.",
+    "photo_review": "Both new 1600x900 covers and restored existing OpenAI cover visually inspected; subjects and archival labels match licence source. No Dario Amodei or repeated new cover."
+  },
+  "independent_editorial_qa": {
+    "status": "passed",
+    "type": "automated independent source and arithmetic review",
+    "date": "2026-12-02",
+    "human_reviewed": false,
+    "notes": "Independent reviewer checked primary sources, event dates, arithmetic, duplication and limits of inference. PIA institution wording, Okta profit-bridge headline, OpenAI demand/native-Bedrock distinction and Canva rounding note corrected before publication."
+  },
+  "integrated_local_tests": {
+    "pytest": "463 passed, 2 subtests passed",
+    "additional_ci_gates": "5 Python compilation, 9 JavaScript syntax and 4 Node regression scripts passed",
+    "exact_head_ci": "pending"
+  },
+  "approved_local_crops": "New Canva and Anthropic hero_image_url fields removed under the existing approved local editorial cover contract. Both licensed 1600x900 cropped photographs are committed, require_pinned_hero remains true, and image/social/source/credit/alt fields remain. Original approved photo URLs, capture dates and adaptation hashes stay in this ledger. A missing asset remains a hard pipeline error."
+}

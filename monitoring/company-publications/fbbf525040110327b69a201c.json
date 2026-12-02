@@ -1,0 +1,84 @@
+{
+  "story_fingerprint": "fbbf525040110327b69a201c",
+  "date": "2026-12-02",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "Cheniere Energy, Inc.",
+  "ticker": "LNG",
+  "thesis": "Sabine Pass Phase 1 has financing and a construction notice. Cheniere’s larger cash-flow ambition also assumes more capacity and a 175m-share denominator. We separate the steps.",
+  "article_path": "content/wealth/cheniere-sabine-pass-expansion-cash-flow-per-share.md",
+  "canonical_url": "https://compound.ie/wealth/cheniere-sabine-pass-expansion-cash-flow-per-share/",
+  "source_urls": [
+    "https://lngir.cheniere.com/news-events/press-releases/detail/354/cheniere-announces-positive-final-investment-decision-on",
+    "https://lngir.cheniere.com/sec-filings/all-sec-filings/content/0001193125-26-482241/d149491d8k.htm",
+    "https://lngir.cheniere.com/_assets/_7a4ab972d21e05c99708c85d12e3f7e5/cheniere/db/778/7579/pdf/11_30_2026_Capital_Allocation_Update_vF.pdf"
+  ],
+  "claim_checks": [
+    "8-K distinguishes investment decision on 23 November, loan close on 24 November, construction notice on 25 November, and public release on 30 November 2026.",
+    "Release: Phase 1 expected production capacity 6.5–7.0 mtpa; $3.25bn loan funds approximately half the project cost. Approximate $6.5bn project-cost inference is explicitly labelled.",
+    "8-K: SPL delayed-draw term loan margin is Term SOFR + 1.375 percentage points through the fifth anniversary, then + 1.625 points. No claim that it is fully drawn.",
+    "Presentation: run-rate DCF scenarios $4.2bn–$4.7bn, $4.7bn–$5.3bn, and $5.2bn–$5.9bn; corresponding per-share ranges $24–$27, $27–$30, and $30–$34. All assume approximately 175m shares. Conditional Corpus Christi Phase 1 is distinguished from approved Sabine Pass Phase 1.",
+    "Sensitivity: midpoint $5.0bn / 175m = $28.5714 per share; $5.0bn / hypothetical 200m = $25.00. The latter is not an actual share-count forecast.",
+    "No Cheniere stock profile link invented: /stocks/lng/ returned HTTP 404 on 2 December. The earnings hub and related ConocoPhillips article return HTTP 200."
+  ],
+  "deduplication": "Checked current AGENTS.md, EDITORIAL_TOPIC_INDEX.md, CONTENT_INVENTORY.md, data/content-inventory.json, actual related articles, earnings queue, past 14 days of company ledgers and open pull requests. No 2 December company attempt existed at the initial check. No same-company thesis found. The previous completed batch covered Dycom, Embecta and Dollar Tree. Concurrent Mag8 work covers Microsoft contract timing; Okta covers profit reconciliation and customer economics. Other concurrent streams cover private companies and Irish/PIA topics.",
+  "candidate_review": [
+    "Marvell: selected for supplier commitments and cash timing",
+    "Salesforce: results due later on 2 December",
+    "Hormel: results due on 3 December",
+    "Okta: selected for operating-profit bridge and customer economics",
+    "CrowdStrike: screened; preferred the fresh Okta question",
+    "Donaldson: results due later on 2 December",
+    "PVH: screened; not selected",
+    "NetApp: screened; avoided a third technology company",
+    "Nordic American Tankers: screened; not selected",
+    "Cheniere: selected for approved expansion and per-share cash-flow assumptions"
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Cheniere_Sabine_Pass_LNG_Terminal.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/42/Cheniere_Sabine_Pass_LNG_Terminal.jpg",
+    "credit": "Quintin Soloviev / Wikimedia Commons, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Archival photograph taken 15 April 2025; resized and cropped for display.",
+    "license": "CC BY 4.0",
+    "capture_date": "2025-04-15",
+    "asset_path": "compound/site/static/images/evergreen/cheniere-sabine-pass-expansion-cash-flow-per-share.jpg",
+    "sha256": "b86c14b2ca4d0882cefea51762bbff6e48476a000424613ac4890e944d82c9dd",
+    "original_visually_inspected": true,
+    "rendered_hero_and_social_pending": true,
+    "dimensions": [
+      1800,
+      1200
+    ],
+    "bytes": 428217,
+    "final_asset_visually_inspected": true
+  },
+  "status": "prepared",
+  "verified_live": false,
+  "human_reviewed": false,
+  "independent_qa": "Independent automated source/arithmetic/licence review passed; exact-head CI, actual rendered and live checks pending. No human-review claim.",
+  "release_gates_pending": [
+    "Integrated static build and rendered article/cover/social inspection",
+    "Exact-head GitHub test/performance",
+    "Production deploy and canonical/social/sitemap verification"
+  ],
+  "checks": {
+    "front_matter": "Parsed with the repository image processor; publication date, canonical path, ticker tag and source metadata checked.",
+    "pinned_image": "skip:approved-custom-editorial-hero",
+    "body_word_count": 873,
+    "local_image": "Decoded with Pillow; original and final photographs visually inspected, including 1.91:1 crop preview. Actual built hero and social inspection remains a release gate.",
+    "linked_existing_pages": "All linked existing profile, related article and earnings-hub URLs fetched with HTTP 200 on 2 December 2026.",
+    "offline_tests": "17 passed: tests/test_news_images.py and tests/test_article_social_dimensions.py.",
+    "ads": "No advertising or consent configuration changed. Rendered standard advertising remains part of integrated publication QA."
+  },
+  "independent_editorial_qa": {
+    "status": "passed",
+    "type": "automated independent source and arithmetic review",
+    "date": "2026-12-02",
+    "human_reviewed": false,
+    "notes": "Independent reviewer checked primary sources, event dates, arithmetic, duplication and limits of inference. PIA institution wording, Okta profit-bridge headline, OpenAI demand/native-Bedrock distinction and Canva rounding note corrected before publication."
+  },
+  "integrated_local_tests": {
+    "pytest": "463 passed, 2 subtests passed",
+    "additional_ci_gates": "5 Python compilation, 9 JavaScript syntax and 4 Node regression scripts passed",
+    "exact_head_ci": "pending"
+  }
+}

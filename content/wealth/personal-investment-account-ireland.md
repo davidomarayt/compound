@@ -589,6 +589,8 @@ The Government itself emphasised on Budget Day that deposit and savings accounts
 
 A PIA may make sense for money with a suitable investment horizon and risk tolerance. It is not a replacement for an emergency fund or cash needed for a known near-term expense.
 
+Provider failure is a separate risk from a fall in the market. Our [PIA protection guide](/wealth/pia-provider-failure-protection-ireland/) explains the existing investor compensation and deposit-guarantee frameworks, with worked examples and the product-specific terms to check before opening an account. The PIA label does not establish a universal compensation entitlement.
+
 <h2 id="irish-isa">Is the Personal Investment Account Ireland's version of an ISA?</h2>
 
 Conceptually, it is understandable why people call the PIA an **Irish ISA**.
