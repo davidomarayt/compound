@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Europe/Dublin",
+  "trigger": "publisher immediate one-off workflow run",
+  "status": "prepared",
+  "publication_state": "pending_rendered_QA_CI_and_production_verification",
+  "article_path": "content/wealth/pia-provider-failure-protection-ireland.md",
+  "canonical_url": "https://compound.ie/wealth/pia-provider-failure-protection-ireland/",
+  "source_urls": [
+    "https://www.ptsb.ie/saving-and-investing/investments/state-investment-account/",
+    "https://www.centralbank.ie/consumer-hub/explainers/what-compensation-schemes-protect-consumers-of-authorised-firms",
+    "https://www.investorcompensation.ie/compensation/eligibility.224.html",
+    "https://www.investorcompensation.ie/claimant/scope-of-compensation-coverage.226.html",
+    "https://www.centralbank.ie/regulation/industry-market-sectors/client-assets",
+    "https://www.depositguarantee.ie/en/what-we-cover/",
+    "https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx",
+    "https://www.oireachtas.ie/en/bills/bill/2026/98/"
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:THE_CENTRAL_BANK_OF_IRELAND_(NEW_HEADQUARTER_BUILDING_ON_NORTH_WALL_QUAY)-_ALONG_BOTANIC_AVENUE_(JANUARY_2018)-135337_(39605114602).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/b2/THE_CENTRAL_BANK_OF_IRELAND_%28NEW_HEADQUARTER_BUILDING_ON_NORTH_WALL_QUAY%29-_ALONG_BOTANIC_AVENUE_%28JANUARY_2018%29-135337_%2839605114602%29.jpg",
+    "credit": "William Murphy via Wikimedia Commons, CC BY-SA 2.0. Archival photograph taken 11 January 2018; resized and cropped. The adapted photograph remains available under CC BY-SA 2.0.",
+    "authentic_source_visually_inspected": true,
+    "rendered_hero_and_social_pending": true,
+    "pinned_crop_y": 0.5,
+    "dimensions": [
+      1600,
+      900
+    ],
+    "bytes": 449689,
+    "sha256": "c694398c12e5235f3ff991ae038c47ab4264888793ab6bcee08ab4af3d3a6893",
+    "processing": "Original approved source retained; explicit centre crop to1600x900 prevents multi-megabyte original downloads on article pages while preserving the visually checked composition."
+  },
+  "human_reviewed_by": null,
+  "new_articles_published": 0,
+  "run_type": "pia_content_growth",
+  "action": "new_article",
+  "topic_fingerprint": "2026-12-02-pia-provider-failure-client-assets-ics-dgs-eligibility",
+  "deduplication": "Read topic index, inventory, current PIA guide, losses article, calculator and recent PIA ledgers. Existing loss article is about tax treatment; new article explains provider failure, asset return and existing compensation frameworks. No current open PIA PR. 1 Dec ledger already published; no recovery needed.",
+  "claim_checks": [
+    "90% of 6000=5400, residual600; 10000=9000,residual1000; 25000=22500 capped20000,residual5000. All examples expressly conditional on compensatable net loss and eligibility.",
+    "No product-specific PIA compensation entitlement claimed; broker/fund/insurance structures and cash treatment require final provider documents.",
+    "Oireachtas API fetched 2026-12-02: lastUpdated26 Nov15:08:39Z, latest DailFifthStage25Nov, Actnull. Revenue press index to30Nov no newer account release."
+  ],
+  "provider_checks": "Read current first-party AIB, Bank of Ireland, Irish Life, PTSB, Zurich and New Ireland pages through web source retrieval. Pre-launch July2027 statements remain; no published fee schedule or verified opened product identified. No material tracker/provider-data change; checked dates left unchanged.",
+  "linked_from": [
+    "/pia/",
+    "/pia-calculator/",
+    "/wealth/personal-investment-account-ireland/"
+  ],
+  "independent_editorial_qa": {
+    "status": "passed",
+    "type": "automated independent source and arithmetic review",
+    "date": "2026-12-02",
+    "human_reviewed": false,
+    "notes": "Independent reviewer checked primary sources, event dates, arithmetic, duplication and limits of inference. PIA institution wording, Okta profit-bridge headline, OpenAI demand/native-Bedrock distinction and Canva rounding note corrected before publication."
+  },
+  "integrated_local_tests": {
+    "pytest": "463 passed, 2 subtests passed",
+    "additional_ci_gates": "5 Python compilation, 9 JavaScript syntax and 4 Node regression scripts passed",
+    "exact_head_ci": "pending"
+  }
+}

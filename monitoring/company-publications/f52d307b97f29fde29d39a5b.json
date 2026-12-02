@@ -1,0 +1,83 @@
+{
+  "story_fingerprint": "f52d307b97f29fde29d39a5b",
+  "date": "2026-12-02",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "Marvell Technology, Inc.",
+  "ticker": "MRVL",
+  "thesis": "Marvell’s supplier commitments rose 42% in a quarter, with fiscal 2028 driving almost all of the increase. We compare the payment schedule with the cash already coming in.",
+  "article_path": "content/wealth/marvell-supplier-commitments-ai-growth.md",
+  "canonical_url": "https://compound.ie/wealth/marvell-supplier-commitments-ai-growth/",
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+    "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/mrvl-20260801.htm",
+    "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction"
+  ],
+  "claim_checks": [
+    "Supplier commitments: $12,091.2m − $8,518.9m = $3,572.3m; increase divided by $8,518.9m = 41.9338%.",
+    "Fiscal 2028 commitments: $5,636.2m − $2,125.4m = $3,510.8m; divided by $3,572.3m = 98.2784% of net total increase.",
+    "Amounts are outstanding commitments, not gross orders. The remaining fiscal 2027 bucket covers a shorter period at the later reporting date.",
+    "Q3 release: revenue $3,155.2m, +52%; operating cash flow $775.5m; data-centre growth 75%; over 100% growth for the following quarter is management guidance.",
+    "10-Q MD&A: nine-month working-capital outflow about $1.1bn; prepaid expenses and other assets increase mainly reflects capacity fees. Supplier cancellations incur costs; customer short-notice cancellations are possible."
+  ],
+  "deduplication": "Checked current AGENTS.md, EDITORIAL_TOPIC_INDEX.md, CONTENT_INVENTORY.md, data/content-inventory.json, actual related articles, earnings queue, past 14 days of company ledgers and open pull requests. No 2 December company attempt existed at the initial check. No same-company thesis found. The previous completed batch covered Dycom, Embecta and Dollar Tree. Concurrent Mag8 work covers Microsoft contract timing; Okta covers profit reconciliation and customer economics. Other concurrent streams cover private companies and Irish/PIA topics.",
+  "candidate_review": [
+    "Marvell: selected for supplier commitments and cash timing",
+    "Salesforce: results due later on 2 December",
+    "Hormel: results due on 3 December",
+    "Okta: selected for operating-profit bridge and customer economics",
+    "CrowdStrike: screened; preferred the fresh Okta question",
+    "Donaldson: results due later on 2 December",
+    "PVH: screened; not selected",
+    "NetApp: screened; avoided a third technology company",
+    "Nordic American Tankers: screened; not selected",
+    "Cheniere: selected for approved expansion and per-share cash-flow assumptions"
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Marvell_88E1115_1000BASE_PHY.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Marvell_88E1115_1000BASE_PHY.jpg",
+    "credit": "Futase_tdkr / Wikimedia Commons. Public domain dedication by the photographer. Archival photograph taken 16 February 2009; resized and cropped for display.",
+    "license": "Public domain (PD-self)",
+    "capture_date": "2009-02-16",
+    "asset_path": "compound/site/static/images/evergreen/marvell-supplier-commitments-ai-growth.jpg",
+    "sha256": "34188c8188913a4c7dfaf2cc895c832c4ab4a74a90fb251fdaae69167b7ef967",
+    "original_visually_inspected": true,
+    "rendered_hero_and_social_pending": true,
+    "dimensions": [
+      1800,
+      1350
+    ],
+    "bytes": 588229,
+    "final_asset_visually_inspected": true
+  },
+  "status": "prepared",
+  "verified_live": false,
+  "human_reviewed": false,
+  "independent_qa": "Independent automated source/arithmetic/licence review passed; exact-head CI, actual rendered and live checks pending. No human-review claim.",
+  "release_gates_pending": [
+    "Integrated static build and rendered article/cover/social inspection",
+    "Exact-head GitHub test/performance",
+    "Production deploy and canonical/social/sitemap verification"
+  ],
+  "checks": {
+    "front_matter": "Parsed with the repository image processor; publication date, canonical path, ticker tag and source metadata checked.",
+    "pinned_image": "skip:approved-custom-editorial-hero",
+    "body_word_count": 814,
+    "local_image": "Decoded with Pillow; original and final photographs visually inspected, including 1.91:1 crop preview. Actual built hero and social inspection remains a release gate.",
+    "linked_existing_pages": "All linked existing profile, related article and earnings-hub URLs fetched with HTTP 200 on 2 December 2026.",
+    "offline_tests": "17 passed: tests/test_news_images.py and tests/test_article_social_dimensions.py.",
+    "ads": "No advertising or consent configuration changed. Rendered standard advertising remains part of integrated publication QA."
+  },
+  "independent_editorial_qa": {
+    "status": "passed",
+    "type": "automated independent source and arithmetic review",
+    "date": "2026-12-02",
+    "human_reviewed": false,
+    "notes": "Independent reviewer checked primary sources, event dates, arithmetic, duplication and limits of inference. PIA institution wording, Okta profit-bridge headline, OpenAI demand/native-Bedrock distinction and Canva rounding note corrected before publication."
+  },
+  "integrated_local_tests": {
+    "pytest": "463 passed, 2 subtests passed",
+    "additional_ci_gates": "5 Python compilation, 9 JavaScript syntax and 4 Node regression scripts passed",
+    "exact_head_ci": "pending"
+  }
+}

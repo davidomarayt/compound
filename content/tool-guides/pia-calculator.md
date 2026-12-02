@@ -267,6 +267,8 @@ The decision should reflect the goal rather than treating either wrapper as univ
 
 ## Investment returns and volatility
 
+The calculator models investment performance, not a provider failure. See [PIA protection and compensation](/wealth/pia-provider-failure-protection-ireland/) for the difference between market losses, returning client assets and any eligible compensation claim.
+
 The calculator uses a constant annual return because a planning model needs a repeatable input.
 
 Markets do not produce constant returns.

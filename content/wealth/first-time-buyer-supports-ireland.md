@@ -286,6 +286,8 @@ These prices and mortgage amounts are illustrative. Keep stamp duty, legal fees,
 
 For a qualifying council affordable purchase contracted on or after 11 October 2023, Revenue can include the council’s Affordable Dwelling Contribution alongside the qualifying mortgage in the **Help to Buy 70% loan-to-value test**. The other Help to Buy conditions still apply. Check [Revenue’s guidance](https://www.revenue.ie/en/tax-professionals/tdm-wm/income-tax-capital-gains-tax-corporation-tax/part-15/15-01-46.pdf) and the council’s offer before depending on the combination.
 
+The [December 2026 Hampton Demesne allocation](/news/hampton-demesne-additional-starter-homes-december-2026/) shows why the full market value matters: a reduced buyer price can sit below €500,000 while the home's market value exceeds the Help to Buy ceiling.
+
 Run your numbers through the [Help to Buy calculator](/help-to-buy-calculator/) and the [First Home Scheme calculator](/first-home-scheme-calculator/), or browse other Irish supports in [What Can I Claim?](/wheres-my-money/what-can-i-claim/).
 
 <p><small>Sources for the buying-route comparison checked 21 November 2026.</small></p>

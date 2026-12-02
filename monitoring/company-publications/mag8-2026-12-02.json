@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Europe/Dublin",
+  "trigger": "publisher immediate one-off workflow run",
+  "status": "prepared",
+  "publication_state": "pending_rendered_QA_CI_and_production_verification",
+  "article_path": "content/wealth/microsoft-backlog-revenue-timing.md",
+  "canonical_url": "https://compound.ie/wealth/microsoft-backlog-revenue-timing/",
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+    "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast",
+    "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1"
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Microsoft_Data_Center_Middenmeer,_the_Netherlands_-_1.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/87/Microsoft_Data_Center_Middenmeer%2C_the_Netherlands_-_1.jpg",
+    "credit": "Hay Kranen via Wikimedia Commons, CC BY 4.0. Archival photograph taken 23 September 2023; resized and cropped.",
+    "authentic_source_visually_inspected": true,
+    "rendered_hero_and_social_pending": true,
+    "pinned_crop_y": 0.5,
+    "dimensions": [
+      1600,
+      900
+    ],
+    "bytes": 373913,
+    "sha256": "22e489b4c3cb2e110790b74a9fadbc9ca7e2c986224ad02abd6b64008c94ddb7",
+    "processing": "Original approved source retained; explicit centre crop to1600x900 prevents multi-megabyte original downloads on article pages while preserving the visually checked composition."
+  },
+  "human_reviewed_by": null,
+  "new_articles_published": 0,
+  "series": "mag8",
+  "ticker": "MSFT",
+  "company": "Microsoft Corporation",
+  "story_fingerprint": "MSFT-2026-09-30-commercial-RPO-near-term-recognition-versus-long-term-growth",
+  "selection": "Microsoft last featured23Nov, before Nvidia25Nov Tesla26Nov Meta27Nov Lilly28Nov Apple29Nov Alphabet30Nov Amazon1Dec. Existing Microsoft capex/buyback/Xbox articles checked. No2Dec Mag8 ledger/open PR.",
+  "claim_checks": [
+    "CommercialRPO677bn, totalRPO683bn and approx30% next12months from Note11; amounts203.1bn and473.9bn calculated from commercial denominator only.",
+    "73%total commercialRPO growth from earnings release; 29%next12month and98%later growth plus12%bookings decline from earnings-call transcript.",
+    "Sensitivity:203.1x0.10=20.31;203.1-20.31=182.79; hypothetical delay of existing balance, expressly not a forecast and excludes newbusiness/cash/costs.",
+    "Rolling12months begins30Sep reporting date, not2Dec publication; weighted2.3yr duration not treated as uniform revenue schedule."
+  ],
+  "independent_editorial_qa": {
+    "status": "passed",
+    "type": "automated independent source and arithmetic review",
+    "date": "2026-12-02",
+    "human_reviewed": false,
+    "notes": "Independent reviewer checked primary sources, event dates, arithmetic, duplication and limits of inference. PIA institution wording, Okta profit-bridge headline, OpenAI demand/native-Bedrock distinction and Canva rounding note corrected before publication."
+  },
+  "integrated_local_tests": {
+    "pytest": "463 passed, 2 subtests passed",
+    "additional_ci_gates": "5 Python compilation, 9 JavaScript syntax and 4 Node regression scripts passed",
+    "exact_head_ci": "pending"
+  }
+}

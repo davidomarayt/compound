@@ -1,5 +1,9 @@
 import pytest
+from io import BytesIO
 from pathlib import Path
+from types import SimpleNamespace
+
+from PIL import Image, ImageDraw
 
 from scripts import news_images
 
@@ -336,3 +340,128 @@ def test_pinned_photo_cache_rejects_changed_licence_provenance(tmp_path, monkeyp
     doc.write_text(saved.replace("Alice / CC BY", "Bob / CC BY", 1))
     assert not news_images.restore_pinned_photo_from_cache(doc, cache)
     assert not asset.exists()
+
+
+@pytest.fixture
+def pinned_portrait(tmp_path, monkeypatch):
+    static = tmp_path / "static"
+    monkeypatch.setattr(news_images, "STATIC", static)
+    article = tmp_path / "portrait.md"
+    asset = static / "images/evergreen/portrait.jpg"
+    downloads = []
+
+    # The red subject is near the top of an upright portrait. Store it sideways
+    # with EXIF orientation, in CMYK, to exercise real photographic input.
+    portrait = Image.new("CMYK", (800, 1600), (255, 255, 0, 0))
+    ImageDraw.Draw(portrait).rectangle((0, 0, 799, 199), fill=(0, 255, 255, 0))
+    stored = portrait.transpose(Image.Transpose.ROTATE_90)
+    exif = stored.getexif()
+    exif[274] = 6
+    buffer = BytesIO()
+    stored.save(buffer, format="JPEG", exif=exif)
+    source_bytes = buffer.getvalue()
+
+    def download(url, destination):
+        downloads.append(url)
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        destination.write_bytes(source_bytes)
+
+    def write_article(crop_yaml=None, body="Original body."):
+        crop = "" if crop_yaml is None else f"hero_image_crop_y: {crop_yaml}\n"
+        article.write_text(
+            "---\ntitle: Portrait research\nslug: portrait\n"
+            "publication_status: published\nrequire_pinned_hero: true\n"
+            "hero_image_url: https://example.org/approved-portrait.jpg\n"
+            "hero_image_alt: Archival company portrait\n"
+            "hero_image_credit: Photographer / CC BY 4.0\n"
+            "hero_image_source: https://example.org/licence-record\n"
+            "image: /static/images/evergreen/portrait.jpg\n"
+            + crop + "---\n" + body,
+            encoding="utf-8",
+        )
+
+    monkeypatch.setattr(news_images, "download", download)
+    return SimpleNamespace(
+        article=article, asset=asset, cache=tmp_path / "cache",
+        downloads=downloads, source_bytes=source_bytes, write_article=write_article,
+    )
+
+
+def test_pinned_top_crop_preserves_portrait_subject_after_exif_rotation(pinned_portrait):
+    photo = pinned_portrait
+    photo.write_article("0.0")
+
+    assert news_images.process(photo.article, "") == "pinned-url"
+
+    with Image.open(photo.asset) as result:
+        assert result.size == (1600, 900)
+        assert result.mode == "RGB" and result.format == "JPEG"
+        assert result.getexif().get(274, 1) == 1
+        red, green, blue = result.getpixel((800, 100))
+        assert red > 200 and green < 50 and blue < 50
+        # A centre crop would lose the top subject; the lower part stays blue.
+        red, green, blue = result.getpixel((800, 800))
+        assert blue > 200 and red < 50 and green < 50
+    meta = news_images.parse(photo.article)[0]
+    assert meta["hero_image_url"] == "https://example.org/approved-portrait.jpg"
+    assert meta["image"] == meta["social_image"] == "/static/images/evergreen/portrait.jpg"
+    assert meta["image_credit"] == "Photographer / CC BY 4.0"
+
+
+def test_pinned_photo_without_crop_keeps_original_download_bytes(pinned_portrait):
+    photo = pinned_portrait
+    photo.write_article()
+
+    assert news_images.process(photo.article, "") == "pinned-url"
+    assert photo.asset.read_bytes() == photo.source_bytes
+
+
+@pytest.mark.parametrize("before,after", [(None, "0.0"), ("0.0", "1.0"), ("0.0", None)])
+def test_changed_crop_cannot_restore_previous_approved_photo(pinned_portrait, before, after):
+    photo = pinned_portrait
+    photo.write_article(before)
+    assert news_images.process_cached(photo.article, "", photo.cache) == "pinned-url"
+    photo.asset.unlink()
+    photo.write_article(after, body="Updated article body.")
+
+    assert not news_images.restore_pinned_photo_from_cache(photo.article, photo.cache)
+    assert not photo.asset.exists()
+    assert news_images.process_cached(photo.article, "", photo.cache) == "pinned-url"
+    assert len(photo.downloads) == 2
+    assert "Updated article body." in photo.article.read_text(encoding="utf-8")
+    if after is None:
+        assert photo.asset.read_bytes() == photo.source_bytes
+    else:
+        with Image.open(photo.asset) as result:
+            assert result.size == (1600, 900)
+
+
+def test_unchanged_zero_crop_restores_across_copy_edits(pinned_portrait):
+    photo = pinned_portrait
+    photo.write_article("0.0")
+    assert news_images.process_cached(photo.article, "", photo.cache) == "pinned-url"
+    expected = photo.asset.read_bytes()
+    photo.asset.unlink()
+    photo.write_article("0.0", body="Updated article body.")
+
+    assert news_images.process_cached(photo.article, "", photo.cache) == "skip:restored-approved-pinned-image"
+    assert photo.asset.read_bytes() == expected
+    assert len(photo.downloads) == 1
+    assert "Updated article body." in photo.article.read_text(encoding="utf-8")
+
+
+@pytest.mark.parametrize("crop_yaml", ["-0.1", "1.1", ".nan", ".inf", "-.inf", '"0.5"', "true", "null"])
+def test_invalid_crop_fails_closed_even_with_an_existing_image(pinned_portrait, crop_yaml):
+    photo = pinned_portrait
+    photo.write_article(crop_yaml)
+    original = photo.article.read_text(encoding="utf-8")
+    photo.asset.parent.mkdir(parents=True)
+    photo.asset.write_bytes(photo.source_bytes)
+
+    with pytest.raises(ValueError, match="hero_image_crop_y.*finite number between 0 and 1"):
+        news_images.process(photo.article, "")
+    with pytest.raises(ValueError, match="hero_image_crop_y.*finite number between 0 and 1"):
+        news_images.process_cached(photo.article, "", photo.cache)
+    assert not photo.downloads
+    assert photo.article.read_text(encoding="utf-8") == original
+    assert photo.asset.read_bytes() == photo.source_bytes
