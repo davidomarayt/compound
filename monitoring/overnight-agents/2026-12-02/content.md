@@ -18,4 +18,4 @@ The [household deposits article](https://compound.ie/news/irish-household-deposi
 - State Pension guide: Bill 105 still at Committee Stage, so "proposed / not enacted" stays correct.
 - gov.ie / citizensinformation.ie not fetched (403 to automated fetches on 1 Dec).
 
-Tests: see PR body (full `pytest -q` on the exact commit).
+Tests: `pytest -q` 465 passed (incl. new `tests/test_tag_urls.py`); `tests/test_content_internal_links.py` re-run after the content edits: passed.
