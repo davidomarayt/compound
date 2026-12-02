@@ -1,6 +1,6 @@
 # Discovery · 2 December 2026
 
-Production branch confirmed: `claude/clever-babbage-uibieq` (GitHub Pages workflow `site`), base 14f712cc73f897a5b9f0b04d2ac9cc938abc273b. Read the runbook incl. 14 Nov efficiency gates, AGENTS.md, 17 Nov–1 Dec records and the 1 Dec QA record. Roster per routine: Technical SEO, Content Gap, Internal Linking, Content Freshness. No GSC/GA4 calls. One group PR (link in the PR body and the QA record), shared with content.md. Run started after an API interruption at ~00:16; resumed ~01:03 Dublin.
+Production branch confirmed: `claude/clever-babbage-uibieq` (GitHub Pages workflow `site`), base 14f712cc73f897a5b9f0b04d2ac9cc938abc273b. Read the runbook incl. 14 Nov efficiency gates, AGENTS.md, 17 Nov–1 Dec records and the 1 Dec QA record. Roster per routine: Technical SEO, Content Gap, Internal Linking, Content Freshness. No GSC/GA4 calls. One group PR: [#388](https://github.com/davidomarayt/compound/pull/388), shared with content.md. Run started after an API interruption at ~00:16; resumed ~01:03 Dublin.
 
 ## 1. Technical SEO — measurable change staged
 

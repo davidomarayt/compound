@@ -1,6 +1,6 @@
 # Existing content · 2 December 2026
 
-One group PR carries the Internal Linking item below and the Technical SEO fix (see [discovery.md](discovery.md)). Base 14f712cc73f897a5b9f0b04d2ac9cc938abc273b. Not merged or published by this worker; QA (06:17) owns release.
+[PR #388](https://github.com/davidomarayt/compound/pull/388) carries the Internal Linking item below and the Technical SEO fix (see [discovery.md](discovery.md)). Base 14f712cc73f897a5b9f0b04d2ac9cc938abc273b. Not merged or published by this worker; QA (06:17) owns release.
 
 ## 3. Internal Linking — measurable change staged
 
