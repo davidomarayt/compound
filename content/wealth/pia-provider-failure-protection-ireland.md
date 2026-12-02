@@ -24,6 +24,7 @@ related_tools:
 social:
   enabled: false
 hero_image_url: https://upload.wikimedia.org/wikipedia/commons/b/b2/THE_CENTRAL_BANK_OF_IRELAND_%28NEW_HEADQUARTER_BUILDING_ON_NORTH_WALL_QUAY%29-_ALONG_BOTANIC_AVENUE_%28JANUARY_2018%29-135337_%2839605114602%29.jpg
+hero_image_crop_y: 0.5
 hero_image_alt: The Central Bank of Ireland headquarters on North Wall Quay, Dublin, photographed in January 2018
 hero_image_credit: William Murphy via Wikimedia Commons, CC BY-SA 2.0. Archival photograph taken 11 January 2018; resized and cropped. The adapted photograph remains available under CC BY-SA 2.0.
 hero_image_source: https://commons.wikimedia.org/wiki/File:THE_CENTRAL_BANK_OF_IRELAND_(NEW_HEADQUARTER_BUILDING_ON_NORTH_WALL_QUAY)-_ALONG_BOTANIC_AVENUE_(JANUARY_2018)-135337_(39605114602).jpg

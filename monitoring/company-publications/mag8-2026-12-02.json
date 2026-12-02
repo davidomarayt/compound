@@ -16,7 +16,15 @@
     "original": "https://upload.wikimedia.org/wikipedia/commons/8/87/Microsoft_Data_Center_Middenmeer%2C_the_Netherlands_-_1.jpg",
     "credit": "Hay Kranen via Wikimedia Commons, CC BY 4.0. Archival photograph taken 23 September 2023; resized and cropped.",
     "authentic_source_visually_inspected": true,
-    "rendered_hero_and_social_pending": true
+    "rendered_hero_and_social_pending": true,
+    "pinned_crop_y": 0.5,
+    "dimensions": [
+      1600,
+      900
+    ],
+    "bytes": 373913,
+    "sha256": "22e489b4c3cb2e110790b74a9fadbc9ca7e2c986224ad02abd6b64008c94ddb7",
+    "processing": "Original approved source retained; explicit centre crop to1600x900 prevents multi-megabyte original downloads on article pages while preserving the visually checked composition."
   },
   "human_reviewed_by": null,
   "new_articles_published": 0,

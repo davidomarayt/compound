@@ -21,7 +21,15 @@
     "original": "https://upload.wikimedia.org/wikipedia/commons/b/b2/THE_CENTRAL_BANK_OF_IRELAND_%28NEW_HEADQUARTER_BUILDING_ON_NORTH_WALL_QUAY%29-_ALONG_BOTANIC_AVENUE_%28JANUARY_2018%29-135337_%2839605114602%29.jpg",
     "credit": "William Murphy via Wikimedia Commons, CC BY-SA 2.0. Archival photograph taken 11 January 2018; resized and cropped. The adapted photograph remains available under CC BY-SA 2.0.",
     "authentic_source_visually_inspected": true,
-    "rendered_hero_and_social_pending": true
+    "rendered_hero_and_social_pending": true,
+    "pinned_crop_y": 0.5,
+    "dimensions": [
+      1600,
+      900
+    ],
+    "bytes": 449689,
+    "sha256": "c694398c12e5235f3ff991ae038c47ab4264888793ab6bcee08ab4af3d3a6893",
+    "processing": "Original approved source retained; explicit centre crop to1600x900 prevents multi-megabyte original downloads on article pages while preserving the visually checked composition."
   },
   "human_reviewed_by": null,
   "new_articles_published": 0,

@@ -22,6 +22,7 @@ tags:
 social:
   enabled: false
 hero_image_url: https://upload.wikimedia.org/wikipedia/commons/8/87/Microsoft_Data_Center_Middenmeer%2C_the_Netherlands_-_1.jpg
+hero_image_crop_y: 0.5
 hero_image_alt: Microsoft's data centre in Middenmeer, the Netherlands, photographed in September 2023
 hero_image_credit: Hay Kranen via Wikimedia Commons, CC BY 4.0. Archival photograph taken 23 September 2023; resized and cropped.
 hero_image_source: https://commons.wikimedia.org/wiki/File:Microsoft_Data_Center_Middenmeer,_the_Netherlands_-_1.jpg
