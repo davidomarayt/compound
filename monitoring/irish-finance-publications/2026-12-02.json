@@ -5,9 +5,9 @@
   "news_search_cutoff": "2026-12-02T05:27:32+00:00",
   "maximum_new_articles": 3,
   "selected_new_articles": 2,
-  "confirmed_live_new_articles": 0,
+  "confirmed_live_new_articles": 2,
   "confirmed_live_substantive_updates": 0,
-  "status": "ready_for_independent_qa",
+  "status": "published_verified_live",
   "base_commit": "e3bd035d5136d7acd23b1b7c7e022774a58a5910",
   "duplication_check": {
     "sources_checked": [
@@ -30,7 +30,7 @@
       "canonical_url": "https://compound.ie/news/christmas-late-night-transport-dublin-2026/",
       "source_path": "content/wealth/christmas-late-night-transport-dublin-2026.md",
       "edition": "morning",
-      "status": "ready_for_independent_qa",
+      "status": "published_verified_live",
       "action": "new_article",
       "news_event": "Night Luas announcement published 30 November 2026; extra rail services scheduled from 3 December and Night Luas from 11 December. Publication time on 30 November was not given by the source.",
       "primary_sources": [
@@ -61,8 +61,73 @@
       ],
       "image_sha256": "e300b6c933fc62d8c749887dab868ab6c038b1d7ae09fb71eeae216bfe89cb69",
       "image_processing": "Downloaded by existing scripts/news_images.py pinned-URL path. Complete hero/image credit, source, alt and matching social_image metadata present; second process call retained the pinned asset.",
-      "live_check": null,
-      "independent_editorial_qa": "Passed independent primary-source/arithmetic review; identified precision edits applied. Automated review only."
+      "live_check": {
+        "status": "passed",
+        "verified_at": "2026-12-02T06:31:23+00:00",
+        "canonical_url": "https://compound.ie/news/christmas-late-night-transport-dublin-2026/",
+        "http_status": 200,
+        "prose_sha256": "82b21692196e3c67c499e79c2053d1291cb940cb27e361a2f2c786596992866d",
+        "images": {
+          "hero": {
+            "url": "https://compound.ie/static/images/evergreen/christmas-late-night-transport-dublin-2026.jpg",
+            "http_status": 200,
+            "sha256": "e300b6c933fc62d8c749887dab868ab6c038b1d7ae09fb71eeae216bfe89cb69",
+            "dimensions": [
+              1280,
+              1081
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "og": {
+            "url": "https://compound.ie/static/discover/christmas-late-night-transport-dublin-2026-16x9.webp",
+            "http_status": 200,
+            "sha256": "f400e5b937f5d7047725bf5423abfde7afc0c88c52baf372f92f1e0d945b35e0",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "twitter": {
+            "url": "https://compound.ie/static/discover/christmas-late-night-transport-dublin-2026-16x9.webp",
+            "http_status": 200,
+            "sha256": "f400e5b937f5d7047725bf5423abfde7afc0c88c52baf372f92f1e0d945b35e0",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          }
+        },
+        "canonical_h1_sources_dates_author_verified": true,
+        "configured_ads_loader_verified": true,
+        "configured_article_slots_match": true,
+        "consent_and_privacy_preserved": true,
+        "ad_fill_claimed": false,
+        "sitemap_verified": true,
+        "required_internal_links_verified": true,
+        "inbound_links": [
+          {
+            "from": "https://compound.ie/news/christmas-spending-ireland-2026/",
+            "to": "https://compound.ie/news/christmas-late-night-transport-dublin-2026/",
+            "verified": true
+          }
+        ],
+        "browser_review": {
+          "status": "passed",
+          "report_sha256": "dcbc3491322acbaa41656fcec8d55b25dd145a484a282e01ede2182a21306c24",
+          "human_reviewed": false
+        }
+      },
+      "independent_editorial_qa": "Passed independent primary-source/arithmetic review; identified precision edits applied. Automated review only.",
+      "verified_live": true,
+      "live_http_verified": true,
+      "human_reviewed": false,
+      "editorial_review_status": "pending",
+      "release_pr": 390
     },
     {
       "topic": "15 additional Hampton Demesne Starter Homes: council equity at the €370,000 starting price and the Help to Buy market-value limit",
@@ -70,7 +135,7 @@
       "canonical_url": "https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/",
       "source_path": "content/wealth/hampton-demesne-additional-starter-homes-december-2026.md",
       "edition": "morning",
-      "status": "ready_for_independent_qa",
+      "status": "published_verified_live",
       "action": "new_article",
       "news_event": "Official Starter Home Supports homepage lists the additional allocation on 1 December 2026, status Coming Soon, applications scheduled for 2 December at 12:00. Article accurately says scheduled to open; portal availability was not asserted before noon.",
       "primary_sources": [
@@ -104,8 +169,73 @@
       ],
       "image_sha256": "56ccdd0b2311ecf9c9c9b7abb6b2c50d08401c80e41764784f88d26f3ac28bf5",
       "image_processing": "Downloaded by existing scripts/news_images.py pinned-URL path. Complete hero/image credit, source, alt and matching social_image metadata present; second process call retained the pinned asset.",
-      "live_check": null,
-      "independent_editorial_qa": "Passed independent primary-source/arithmetic review; identified precision edits applied. Automated review only."
+      "live_check": {
+        "status": "passed",
+        "verified_at": "2026-12-02T06:31:23+00:00",
+        "canonical_url": "https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/",
+        "http_status": 200,
+        "prose_sha256": "c6c415bc817ee1cc4988941de3ee752af503fc6b5fec17166b1eef23b31c0177",
+        "images": {
+          "hero": {
+            "url": "https://compound.ie/static/images/evergreen/hampton-demesne-additional-starter-homes-december-2026.jpg",
+            "http_status": 200,
+            "sha256": "56ccdd0b2311ecf9c9c9b7abb6b2c50d08401c80e41764784f88d26f3ac28bf5",
+            "dimensions": [
+              1280,
+              720
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "og": {
+            "url": "https://compound.ie/static/discover/hampton-demesne-additional-starter-homes-december-2026-16x9.webp",
+            "http_status": 200,
+            "sha256": "c5ad07bce13049863e1607daa894f67e4d741f0929335dcc223493453fce5e6a",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "twitter": {
+            "url": "https://compound.ie/static/discover/hampton-demesne-additional-starter-homes-december-2026-16x9.webp",
+            "http_status": 200,
+            "sha256": "c5ad07bce13049863e1607daa894f67e4d741f0929335dcc223493453fce5e6a",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          }
+        },
+        "canonical_h1_sources_dates_author_verified": true,
+        "configured_ads_loader_verified": true,
+        "configured_article_slots_match": true,
+        "consent_and_privacy_preserved": true,
+        "ad_fill_claimed": false,
+        "sitemap_verified": true,
+        "required_internal_links_verified": true,
+        "inbound_links": [
+          {
+            "from": "https://compound.ie/wealth/first-time-buyer-supports-ireland/",
+            "to": "https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/",
+            "verified": true
+          }
+        ],
+        "browser_review": {
+          "status": "passed",
+          "report_sha256": "dcbc3491322acbaa41656fcec8d55b25dd145a484a282e01ede2182a21306c24",
+          "human_reviewed": false
+        }
+      },
+      "independent_editorial_qa": "Passed independent primary-source/arithmetic review; identified precision edits applied. Automated review only.",
+      "verified_live": true,
+      "live_http_verified": true,
+      "human_reviewed": false,
+      "editorial_review_status": "pending",
+      "release_pr": 390
     }
   ],
   "maintenance_changes": [
@@ -177,19 +307,108 @@
     "source_and_arithmetic_checks": "All material facts checked against the listed primary sources; search system1 verification used for current, legal and financial claims. Euro calculations independently recomputed. Source inconsistencies and date/status limitations are recorded above.",
     "images": "Both actual photographs visually inspected; downloaded local assets verified as 1280px-wide JPEGs; complete pinned metadata and social_image match confirmed. No new synthetic or generic fallback images.",
     "whitespace": "git diff --check clean",
-    "remaining_gates": [
-      "Independent editorial QA and integrated static build by root",
-      "Inspect built article cover and actual Open Graph/Twitter image",
-      "Required PR CI and publication checks",
-      "Fetch specific canonical URLs and deployed image URLs before incrementing confirmed-live counts",
-      "Verify standard rendered ad loader and configured slots with existing consent controls"
-    ]
+    "remaining_gates": [],
+    "final_publication_evidence": {
+      "content_publication": {
+        "pull_request": 390,
+        "url": "https://github.com/davidomarayt/compound/pull/390",
+        "source_head": "9eaa360807320aaa0d7c5d0896b83560ed5268d3",
+        "merge_sha": "e6206e56a4e2231a229da624f5eb66a11a2817c8",
+        "ci": {
+          "head_sha": "9eaa360807320aaa0d7c5d0896b83560ed5268d3",
+          "run_id": 46820656394,
+          "run_url": "https://github.com/davidomarayt/compound/actions/runs/46820656394",
+          "status": "completed",
+          "conclusion": "success",
+          "jobs": {
+            "test": {
+              "id": 143253349889,
+              "conclusion": "success"
+            },
+            "performance": {
+              "id": 143254166521,
+              "conclusion": "success"
+            }
+          },
+          "pytest": {
+            "passed": 477,
+            "subtests_passed": 2,
+            "elapsed_seconds": 95.75
+          },
+          "additional_spending_votes_invocation": {
+            "passed": 6
+          },
+          "lighthouse": {
+            "fresh_audit_on_this_head": false,
+            "daily_gate_reused_run_id": 46780555033
+          }
+        }
+      },
+      "css_repair": {
+        "pull_request": "https://github.com/davidomarayt/compound/pull/391",
+        "source_head": "11a74ddf90060afc5fa4dbb2791c8aedc3ef807f",
+        "merge_sha": "9864c736df2bce1ab3159ac35e53781050eb7998",
+        "ci": {
+          "head_sha": "11a74ddf90060afc5fa4dbb2791c8aedc3ef807f",
+          "run_id": 46823976643,
+          "run_url": "https://github.com/davidomarayt/compound/actions/runs/46823976643",
+          "status": "completed",
+          "conclusion": "success",
+          "jobs": {
+            "test": {
+              "id": 143264438409,
+              "conclusion": "success"
+            },
+            "performance": {
+              "id": 143265327868,
+              "conclusion": "success"
+            }
+          },
+          "pytest": {
+            "passed": 477,
+            "subtests_passed": 2,
+            "elapsed_seconds": 101.12
+          },
+          "lighthouse": {
+            "fresh_audit_on_this_head": false,
+            "daily_gate_reused_run_id": 46780555033
+          }
+        }
+      },
+      "final_deployment": {
+        "head_sha": "9864c736df2bce1ab3159ac35e53781050eb7998",
+        "run_url": "https://github.com/davidomarayt/compound/actions/runs/46824727307",
+        "conclusion": "success"
+      },
+      "live_verification": {
+        "status": "passed",
+        "verified_at": "2026-12-02T06:31:23+00:00",
+        "report_sha256": "83ad5f969a89b8badb62fa70f4b1d9f364c24f43c2a3ef6f98a183c66152640b",
+        "articles_passed": 10,
+        "sitemap_count": 10,
+        "finance_count": 7,
+        "irish_news_count": 2
+      },
+      "browser_review": {
+        "status": "passed",
+        "checked_at": "2026-12-02T06:34:08+00:00",
+        "report_sha256": "dcbc3491322acbaa41656fcec8d55b25dd145a484a282e01ede2182a21306c24",
+        "portrait_header_crop": "passed",
+        "human_reviewed": false
+      },
+      "root_final_confirmation": {
+        "confirmed_at": "2026-12-02 06:34:24 UTC",
+        "confirmed_by": "root",
+        "report_sha256": "284d00b7cc7124c512b9be469c54b90ec57fb5f27fe0968f63ba1f16871b5094"
+      }
+    }
   },
   "publication": {
-    "status": "not_yet_published",
+    "status": "published_verified_live",
     "human_reviewed": false,
     "advertising": "Existing standard advertising configuration preserved; review status does not suppress ads.",
-    "outbound_social": "Disabled in both new article front matters; no messages posted."
+    "outbound_social": "Disabled in both new article front matters; no messages posted.",
+    "verified_at": "2026-12-02T06:31:23+00:00"
   },
   "independent_editorial_qa": {
     "status": "passed",
@@ -201,6 +420,161 @@
   "integrated_local_tests": {
     "pytest": "463 passed, 2 subtests passed",
     "additional_ci_gates": "5 Python compilation, 9 JavaScript syntax and 4 Node regression scripts passed",
-    "exact_head_ci": "pending"
-  }
+    "exact_head_ci": {
+      "head_sha": "9eaa360807320aaa0d7c5d0896b83560ed5268d3",
+      "run_id": 46820656394,
+      "run_url": "https://github.com/davidomarayt/compound/actions/runs/46820656394",
+      "status": "completed",
+      "conclusion": "success",
+      "jobs": {
+        "test": {
+          "id": 143253349889,
+          "conclusion": "success"
+        },
+        "performance": {
+          "id": 143254166521,
+          "conclusion": "success"
+        }
+      },
+      "pytest": {
+        "passed": 477,
+        "subtests_passed": 2,
+        "elapsed_seconds": 95.75
+      },
+      "additional_spending_votes_invocation": {
+        "passed": 6
+      },
+      "lighthouse": {
+        "fresh_audit_on_this_head": false,
+        "daily_gate_reused_run_id": 46780555033
+      }
+    },
+    "css_repair_ci": {
+      "head_sha": "11a74ddf90060afc5fa4dbb2791c8aedc3ef807f",
+      "run_id": 46823976643,
+      "run_url": "https://github.com/davidomarayt/compound/actions/runs/46823976643",
+      "status": "completed",
+      "conclusion": "success",
+      "jobs": {
+        "test": {
+          "id": 143264438409,
+          "conclusion": "success"
+        },
+        "performance": {
+          "id": 143265327868,
+          "conclusion": "success"
+        }
+      },
+      "pytest": {
+        "passed": 477,
+        "subtests_passed": 2,
+        "elapsed_seconds": 101.12
+      },
+      "lighthouse": {
+        "fresh_audit_on_this_head": false,
+        "daily_gate_reused_run_id": 46780555033
+      }
+    }
+  },
+  "verified_live": true,
+  "human_reviewed": false,
+  "editorial_review_status": "pending",
+  "release_pr": 390,
+  "release_head": "9eaa360807320aaa0d7c5d0896b83560ed5268d3",
+  "verified_at": "2026-12-02T06:31:23+00:00",
+  "publication_evidence": {
+    "content_publication": {
+      "pull_request": 390,
+      "url": "https://github.com/davidomarayt/compound/pull/390",
+      "source_head": "9eaa360807320aaa0d7c5d0896b83560ed5268d3",
+      "merge_sha": "e6206e56a4e2231a229da624f5eb66a11a2817c8",
+      "ci": {
+        "head_sha": "9eaa360807320aaa0d7c5d0896b83560ed5268d3",
+        "run_id": 46820656394,
+        "run_url": "https://github.com/davidomarayt/compound/actions/runs/46820656394",
+        "status": "completed",
+        "conclusion": "success",
+        "jobs": {
+          "test": {
+            "id": 143253349889,
+            "conclusion": "success"
+          },
+          "performance": {
+            "id": 143254166521,
+            "conclusion": "success"
+          }
+        },
+        "pytest": {
+          "passed": 477,
+          "subtests_passed": 2,
+          "elapsed_seconds": 95.75
+        },
+        "additional_spending_votes_invocation": {
+          "passed": 6
+        },
+        "lighthouse": {
+          "fresh_audit_on_this_head": false,
+          "daily_gate_reused_run_id": 46780555033
+        }
+      }
+    },
+    "css_repair": {
+      "pull_request": "https://github.com/davidomarayt/compound/pull/391",
+      "source_head": "11a74ddf90060afc5fa4dbb2791c8aedc3ef807f",
+      "merge_sha": "9864c736df2bce1ab3159ac35e53781050eb7998",
+      "ci": {
+        "head_sha": "11a74ddf90060afc5fa4dbb2791c8aedc3ef807f",
+        "run_id": 46823976643,
+        "run_url": "https://github.com/davidomarayt/compound/actions/runs/46823976643",
+        "status": "completed",
+        "conclusion": "success",
+        "jobs": {
+          "test": {
+            "id": 143264438409,
+            "conclusion": "success"
+          },
+          "performance": {
+            "id": 143265327868,
+            "conclusion": "success"
+          }
+        },
+        "pytest": {
+          "passed": 477,
+          "subtests_passed": 2,
+          "elapsed_seconds": 101.12
+        },
+        "lighthouse": {
+          "fresh_audit_on_this_head": false,
+          "daily_gate_reused_run_id": 46780555033
+        }
+      }
+    },
+    "final_deployment": {
+      "head_sha": "9864c736df2bce1ab3159ac35e53781050eb7998",
+      "run_url": "https://github.com/davidomarayt/compound/actions/runs/46824727307",
+      "conclusion": "success"
+    },
+    "live_verification": {
+      "status": "passed",
+      "verified_at": "2026-12-02T06:31:23+00:00",
+      "report_sha256": "83ad5f969a89b8badb62fa70f4b1d9f364c24f43c2a3ef6f98a183c66152640b",
+      "articles_passed": 10,
+      "sitemap_count": 10,
+      "finance_count": 7,
+      "irish_news_count": 2
+    },
+    "browser_review": {
+      "status": "passed",
+      "checked_at": "2026-12-02T06:34:08+00:00",
+      "report_sha256": "dcbc3491322acbaa41656fcec8d55b25dd145a484a282e01ede2182a21306c24",
+      "portrait_header_crop": "passed",
+      "human_reviewed": false
+    },
+    "root_final_confirmation": {
+      "confirmed_at": "2026-12-02 06:34:24 UTC",
+      "confirmed_by": "root",
+      "report_sha256": "284d00b7cc7124c512b9be469c54b90ec57fb5f27fe0968f63ba1f16871b5094"
+    }
+  },
+  "release_gates_pending": []
 }
