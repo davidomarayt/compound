@@ -8,11 +8,11 @@
   "target_new_articles": 3,
   "new_article_count_prepared": 2,
   "canonical_updates_prepared": 1,
-  "confirmed_live_new_articles": 0,
-  "confirmed_live_canonical_updates": 0,
-  "status": "prepared_pending_independent_qa_ci_and_deployment",
+  "confirmed_live_new_articles": 2,
+  "confirmed_live_canonical_updates": 1,
+  "status": "published_verified_live",
   "prepared_at": "2026-12-02T05:25:00Z",
-  "ads_policy": "Existing standard site advertising and consent configuration preserved; new publication advertising independent of human review. Live presence pending deployment.",
+  "ads_policy": "Existing standard advertising and consent configuration preserved and verified live; no ad-fill claim and no dependence on human editorial status.",
   "prior_publication_recovery": {
     "checked_dates": [
       "2026-11-24",
@@ -40,7 +40,7 @@
     "competing_workflows": "Parent confirmed Microsoft commercial-backlog topic for Mag8 and Irish provider-failure/compensation explainer; no matching canonical work."
   },
   "ledger_format_note": "Uses existing modern directory ledger.json convention, matching 30 Nov and 1 Dec. Legacy verifier glob covers top-level historical ledgers only; current batch requires explicit exact-path artifact/live audit. Historical ANT latest_development is the dated 19 Nov listing and remains intact; Dec1 operational event is explicit here and in the current profile summary.",
-  "quality_gate": "Independent automated editorial/source/arithmetic review passed; rendered hero/social, exact-head required CI, production deployment and actual live URL checks pending. No social posting or claimed human approval.",
+  "quality_gate": "Independent automated editorial, source, arithmetic and licence checks; required content and CSS CI; final deployed browser review; and live URL, asset, link and discovery checks passed. No social posting or claimed human approval.",
   "articles": [
     {
       "company": "OpenAI",
@@ -75,15 +75,15 @@
         "Hypothetical qualifying consumption of $20k/month uses $50k in 2.5 months, $10k/month in 5; deadline may prevent full utilisation.",
         "Original date 12 November retained; prominent 2 December substantive update and original November context distinguished."
       ],
-      "status": "prepared_pending_rendered_qa_ci_and_deployment",
+      "status": "updated_existing_canonical_live_verified",
       "human_reviewed": false,
       "editorial_review_status": "pending",
-      "live_http_verified": false,
-      "new_content_live_verified": false,
+      "live_http_verified": true,
+      "new_content_live_verified": true,
       "cover_image_verified_locally": true,
-      "social_image_verified_locally": false,
-      "company_profile_backlink_verified": false,
-      "ads_presence_verified": false,
+      "social_image_verified_locally": true,
+      "company_profile_backlink_verified": true,
+      "ads_presence_verified": true,
       "independent_editorial_qa": "Passed independent primary-source/arithmetic review; identified precision edits applied. Automated review only.",
       "story_fingerprint": "2026-12-01-openai-aws-daybreak-25m-credit-pool-50k-awards-march31-expiry-joint-engineering",
       "original_publication_date": "2026-11-12",
@@ -91,7 +91,72 @@
       "profile_update": "Added Dec1 programme summary; preserved dated prior verified-development milestone and existing sourced facts.",
       "original_photo_sha256": "980d677f82a2c77663979bdb69ec748812b577a275a0066b845eba3634321cb7",
       "photo_focal_y": 0.0,
-      "social_crop_correction": "Observed the original portrait center crop excluded the face. Keep the approved original Wikimedia URL and attribution, and set hero_image_crop_y=0.0 so the pinned-photo processor creates a top-aligned1600x900 crop before hero/social derivative generation. Source identity, existing historical checks and fail-closed missing-image behavior remain."
+      "social_crop_correction": "Observed the original portrait center crop excluded the face. Keep the approved original Wikimedia URL and attribution, and set hero_image_crop_y=0.0 so the pinned-photo processor creates a top-aligned1600x900 crop before hero/social derivative generation. Source identity, existing historical checks and fail-closed missing-image behavior remain.",
+      "verified_live": true,
+      "release_pr": 390,
+      "live_check": {
+        "status": "passed",
+        "verified_at": "2026-12-02T06:31:23+00:00",
+        "canonical_url": "https://compound.ie/wealth/openai-aws-marketplace-enterprise-procurement-economics/",
+        "http_status": 200,
+        "prose_sha256": "4b689363c375b349d7cf61358cc1621f950ebd70632374c697063bb4bc2c06a9",
+        "images": {
+          "hero": {
+            "url": "https://compound.ie/static/images/evergreen/openai-aws-marketplace-enterprise-procurement-economics.jpg",
+            "http_status": 200,
+            "sha256": "cf9e82a32b3d7a11bf40038da1ef4d1fc4ba3b3ffdc73da291bf07085e60db64",
+            "dimensions": [
+              1600,
+              900
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "og": {
+            "url": "https://compound.ie/static/discover/openai-aws-marketplace-enterprise-procurement-economics-16x9.webp",
+            "http_status": 200,
+            "sha256": "0bf64eea69d675513a6b1d31e40e2214b1936ac7f90c35d789a6378b7c6e46e7",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "twitter": {
+            "url": "https://compound.ie/static/discover/openai-aws-marketplace-enterprise-procurement-economics-16x9.webp",
+            "http_status": 200,
+            "sha256": "0bf64eea69d675513a6b1d31e40e2214b1936ac7f90c35d789a6378b7c6e46e7",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          }
+        },
+        "canonical_h1_sources_dates_author_verified": true,
+        "configured_ads_loader_verified": true,
+        "configured_article_slots_match": true,
+        "consent_and_privacy_preserved": true,
+        "ad_fill_claimed": false,
+        "sitemap_verified": true,
+        "required_internal_links_verified": true,
+        "inbound_links": [
+          {
+            "from": "https://compound.ie/companies/openai/",
+            "to": "https://compound.ie/wealth/openai-aws-marketplace-enterprise-procurement-economics/",
+            "verified": true
+          }
+        ],
+        "browser_review": {
+          "status": "passed",
+          "report_sha256": "dcbc3491322acbaa41656fcec8d55b25dd145a484a282e01ede2182a21306c24",
+          "human_reviewed": false
+        }
+      },
+      "cover_image_verified": true,
+      "social_image_verified": true
     },
     {
       "company": "Anthropic",
@@ -125,20 +190,85 @@
         "Hypothetical: 500 x 12 minutes = 100 hours; minus 30 central hours = 70; 70 x EUR50 = EUR3500 capacity. 2 hours x 46 weeks = 92 hours ongoing administration.",
         "Anthropic is listed Nasdaq ANT, stock-ant and company-anthropic tags, canonical stock hub; no invented price or private-company label."
       ],
-      "status": "prepared_pending_rendered_qa_ci_and_deployment",
+      "status": "published_verified_live",
       "human_reviewed": false,
       "editorial_review_status": "pending",
-      "live_http_verified": false,
-      "new_content_live_verified": false,
+      "live_http_verified": true,
+      "new_content_live_verified": true,
       "cover_image_verified_locally": true,
-      "social_image_verified_locally": false,
-      "company_profile_backlink_verified": false,
-      "ads_presence_verified": false,
+      "social_image_verified_locally": true,
+      "company_profile_backlink_verified": true,
+      "ads_presence_verified": true,
       "independent_editorial_qa": "Passed independent primary-source/arithmetic review; identified precision edits applied. Automated review only.",
       "story_fingerprint": "2026-12-01-smartsheet-claude-auto-connect-availability-enterprise-activation-identity-lifecycle-economics",
       "photo_focal_y": 0.075,
       "original_photo_sha256": "c5cd15797ed5eba88a8eecfc7eba725efc0990001e13671105c278f797bc4255",
-      "profile_update": "Added Dec1 Smartsheet support to ANT summary; preserved original Nov19 listing milestone and Nov20 IPO-closing fields."
+      "profile_update": "Added Dec1 Smartsheet support to ANT summary; preserved original Nov19 listing milestone and Nov20 IPO-closing fields.",
+      "verified_live": true,
+      "release_pr": 390,
+      "live_check": {
+        "status": "passed",
+        "verified_at": "2026-12-02T06:31:23+00:00",
+        "canonical_url": "https://compound.ie/wealth/anthropic-claude-auto-connect-enterprise-adoption/",
+        "http_status": 200,
+        "prose_sha256": "0f670635fb67cb68fc34e543a7236895d058a2fb4d211aae75f2e84fe6a4ff49",
+        "images": {
+          "hero": {
+            "url": "https://compound.ie/static/images/evergreen/anthropic-claude-auto-connect-enterprise-adoption.jpg",
+            "http_status": 200,
+            "sha256": "d6840302581500652cb47ab8280f03743661ab23e580a522b55f805fc4e32640",
+            "dimensions": [
+              1600,
+              900
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "og": {
+            "url": "https://compound.ie/static/discover/anthropic-claude-auto-connect-enterprise-adoption-16x9.webp",
+            "http_status": 200,
+            "sha256": "df8dfa7905171dd543a53b9663c5d54c680c84967997e1b865f81d9b0eaef652",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "twitter": {
+            "url": "https://compound.ie/static/discover/anthropic-claude-auto-connect-enterprise-adoption-16x9.webp",
+            "http_status": 200,
+            "sha256": "df8dfa7905171dd543a53b9663c5d54c680c84967997e1b865f81d9b0eaef652",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          }
+        },
+        "canonical_h1_sources_dates_author_verified": true,
+        "configured_ads_loader_verified": true,
+        "configured_article_slots_match": true,
+        "consent_and_privacy_preserved": true,
+        "ad_fill_claimed": false,
+        "sitemap_verified": true,
+        "required_internal_links_verified": true,
+        "inbound_links": [
+          {
+            "from": "https://compound.ie/stocks/ant/",
+            "to": "https://compound.ie/wealth/anthropic-claude-auto-connect-enterprise-adoption/",
+            "verified": true
+          }
+        ],
+        "browser_review": {
+          "status": "passed",
+          "report_sha256": "dcbc3491322acbaa41656fcec8d55b25dd145a484a282e01ede2182a21306c24",
+          "human_reviewed": false
+        }
+      },
+      "cover_image_verified": true,
+      "social_image_verified": true
     },
     {
       "company": "Canva",
@@ -169,26 +299,91 @@
         "Hypothetical accepted-asset times:10+6+4=20;4+10+8=22;4+10+2=16 minutes. Across200 assets,2 extra minutes=6h40;4 saved minutes=13h20.",
         "Original analysis separates capacity/cash, cautions double counting, limits inference to Irish small firms and proposes controlled workflow pilot; no forecast Canva sales, margin or share price."
       ],
-      "status": "prepared_pending_rendered_qa_ci_and_deployment",
+      "status": "published_verified_live",
       "human_reviewed": false,
       "editorial_review_status": "pending",
-      "live_http_verified": false,
-      "new_content_live_verified": false,
+      "live_http_verified": true,
+      "new_content_live_verified": true,
       "cover_image_verified_locally": true,
-      "social_image_verified_locally": false,
-      "company_profile_backlink_verified": false,
-      "ads_presence_verified": false,
+      "social_image_verified_locally": true,
+      "company_profile_backlink_verified": true,
+      "ads_presence_verified": true,
       "independent_editorial_qa": "Passed independent primary-source/arithmetic review; identified precision edits applied. Automated review only.",
       "story_fingerprint": "2026-12-01-canva-cut-through-visual-rework-37-5m-model-reconstruction-accepted-asset-budget-test",
       "photo_focal_y": 0.0,
       "original_photo_sha256": "d41ecb2d541103d90b4097ccf69827d8607bc0628bde452adbab75dec5410a27",
-      "profile_update": "Added Dec1 survey and realised-savings caveat to summary; original AI Controls milestone retained."
+      "profile_update": "Added Dec1 survey and realised-savings caveat to summary; original AI Controls milestone retained.",
+      "verified_live": true,
+      "release_pr": 390,
+      "live_check": {
+        "status": "passed",
+        "verified_at": "2026-12-02T06:31:23+00:00",
+        "canonical_url": "https://compound.ie/wealth/canva-rework-cost-ai-software-budget/",
+        "http_status": 200,
+        "prose_sha256": "5b1f20a6a61f434bf9b50cc6d014bd2c2ee6a0e30c185a677b5781deaf4e63fe",
+        "images": {
+          "hero": {
+            "url": "https://compound.ie/static/images/evergreen/canva-rework-cost-ai-software-budget.jpg",
+            "http_status": 200,
+            "sha256": "4688980e333b3092e13cf2c53d40afb8f1e3cf9a75601191ce66d703eaba2f47",
+            "dimensions": [
+              1600,
+              900
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "og": {
+            "url": "https://compound.ie/static/discover/canva-rework-cost-ai-software-budget-16x9.webp",
+            "http_status": 200,
+            "sha256": "e3d894a25fa44d002f361fbfce6302559ceee7fef864a4c76369f617023d4f0f",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "twitter": {
+            "url": "https://compound.ie/static/discover/canva-rework-cost-ai-software-budget-16x9.webp",
+            "http_status": 200,
+            "sha256": "e3d894a25fa44d002f361fbfce6302559ceee7fef864a4c76369f617023d4f0f",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          }
+        },
+        "canonical_h1_sources_dates_author_verified": true,
+        "configured_ads_loader_verified": true,
+        "configured_article_slots_match": true,
+        "consent_and_privacy_preserved": true,
+        "ad_fill_claimed": false,
+        "sitemap_verified": true,
+        "required_internal_links_verified": true,
+        "inbound_links": [
+          {
+            "from": "https://compound.ie/companies/canva/",
+            "to": "https://compound.ie/wealth/canva-rework-cost-ai-software-budget/",
+            "verified": true
+          }
+        ],
+        "browser_review": {
+          "status": "passed",
+          "report_sha256": "dcbc3491322acbaa41656fcec8d55b25dd145a484a282e01ede2182a21306c24",
+          "human_reviewed": false
+        }
+      },
+      "cover_image_verified": true,
+      "social_image_verified": true
     }
   ],
   "local_validation": {
     "result": "17 passed in 10.98 seconds",
     "command": "PYTHONPATH=. python -m pytest -q tests/test_private_company_daily_2026_11_12.py tests/test_private_company_2026_11_23.py tests/test_content_internal_links.py tests/test_company_watchlist.py",
-    "scope": "Historical private-source/date regressions, current internal links, and watchlist route/metadata/ad tests. Current article rendering and social image verification pending integrated build.",
+    "scope": "Historical private-source/date regressions, current internal links and watchlist behavior passed. Final rendering, social images and live publication proof are recorded in publication_evidence and each live_check.",
     "photo_review": "Both new 1600x900 covers and restored existing OpenAI cover visually inspected; subjects and archival labels match licence source. No Dario Amodei or repeated new cover."
   },
   "independent_editorial_qa": {
@@ -201,7 +396,162 @@
   "integrated_local_tests": {
     "pytest": "463 passed, 2 subtests passed",
     "additional_ci_gates": "5 Python compilation, 9 JavaScript syntax and 4 Node regression scripts passed",
-    "exact_head_ci": "pending"
+    "exact_head_ci": {
+      "head_sha": "9eaa360807320aaa0d7c5d0896b83560ed5268d3",
+      "run_id": 46820656394,
+      "run_url": "https://github.com/davidomarayt/compound/actions/runs/46820656394",
+      "status": "completed",
+      "conclusion": "success",
+      "jobs": {
+        "test": {
+          "id": 143253349889,
+          "conclusion": "success"
+        },
+        "performance": {
+          "id": 143254166521,
+          "conclusion": "success"
+        }
+      },
+      "pytest": {
+        "passed": 477,
+        "subtests_passed": 2,
+        "elapsed_seconds": 95.75
+      },
+      "additional_spending_votes_invocation": {
+        "passed": 6
+      },
+      "lighthouse": {
+        "fresh_audit_on_this_head": false,
+        "daily_gate_reused_run_id": 46780555033
+      }
+    },
+    "css_repair_ci": {
+      "head_sha": "11a74ddf90060afc5fa4dbb2791c8aedc3ef807f",
+      "run_id": 46823976643,
+      "run_url": "https://github.com/davidomarayt/compound/actions/runs/46823976643",
+      "status": "completed",
+      "conclusion": "success",
+      "jobs": {
+        "test": {
+          "id": 143264438409,
+          "conclusion": "success"
+        },
+        "performance": {
+          "id": 143265327868,
+          "conclusion": "success"
+        }
+      },
+      "pytest": {
+        "passed": 477,
+        "subtests_passed": 2,
+        "elapsed_seconds": 101.12
+      },
+      "lighthouse": {
+        "fresh_audit_on_this_head": false,
+        "daily_gate_reused_run_id": 46780555033
+      }
+    }
   },
-  "approved_local_crops": "New Canva and Anthropic hero_image_url fields removed under the existing approved local editorial cover contract. Both licensed1600x900 cropped photographs are committed, require_pinned_hero remains true, and image/social/source/credit/alt fields remain. Original approved photo URLs, capture dates and adaptation hashes stay in this ledger. A missing asset remains a hard pipeline error. The historical OpenAI article instead retains its original pinned Wikimedia URL and uses an explicit top-aligned crop field."
+  "approved_local_crops": "New Canva and Anthropic hero_image_url fields removed under the existing approved local editorial cover contract. Both licensed1600x900 cropped photographs are committed, require_pinned_hero remains true, and image/social/source/credit/alt fields remain. Original approved photo URLs, capture dates and adaptation hashes stay in this ledger. A missing asset remains a hard pipeline error. The historical OpenAI article instead retains its original pinned Wikimedia URL and uses an explicit top-aligned crop field.",
+  "verified_live": true,
+  "human_reviewed": false,
+  "editorial_review_status": "pending",
+  "release_pr": 390,
+  "release_head": "9eaa360807320aaa0d7c5d0896b83560ed5268d3",
+  "verified_at": "2026-12-02T06:31:23+00:00",
+  "publication_evidence": {
+    "content_publication": {
+      "pull_request": 390,
+      "url": "https://github.com/davidomarayt/compound/pull/390",
+      "source_head": "9eaa360807320aaa0d7c5d0896b83560ed5268d3",
+      "merge_sha": "e6206e56a4e2231a229da624f5eb66a11a2817c8",
+      "ci": {
+        "head_sha": "9eaa360807320aaa0d7c5d0896b83560ed5268d3",
+        "run_id": 46820656394,
+        "run_url": "https://github.com/davidomarayt/compound/actions/runs/46820656394",
+        "status": "completed",
+        "conclusion": "success",
+        "jobs": {
+          "test": {
+            "id": 143253349889,
+            "conclusion": "success"
+          },
+          "performance": {
+            "id": 143254166521,
+            "conclusion": "success"
+          }
+        },
+        "pytest": {
+          "passed": 477,
+          "subtests_passed": 2,
+          "elapsed_seconds": 95.75
+        },
+        "additional_spending_votes_invocation": {
+          "passed": 6
+        },
+        "lighthouse": {
+          "fresh_audit_on_this_head": false,
+          "daily_gate_reused_run_id": 46780555033
+        }
+      }
+    },
+    "css_repair": {
+      "pull_request": "https://github.com/davidomarayt/compound/pull/391",
+      "source_head": "11a74ddf90060afc5fa4dbb2791c8aedc3ef807f",
+      "merge_sha": "9864c736df2bce1ab3159ac35e53781050eb7998",
+      "ci": {
+        "head_sha": "11a74ddf90060afc5fa4dbb2791c8aedc3ef807f",
+        "run_id": 46823976643,
+        "run_url": "https://github.com/davidomarayt/compound/actions/runs/46823976643",
+        "status": "completed",
+        "conclusion": "success",
+        "jobs": {
+          "test": {
+            "id": 143264438409,
+            "conclusion": "success"
+          },
+          "performance": {
+            "id": 143265327868,
+            "conclusion": "success"
+          }
+        },
+        "pytest": {
+          "passed": 477,
+          "subtests_passed": 2,
+          "elapsed_seconds": 101.12
+        },
+        "lighthouse": {
+          "fresh_audit_on_this_head": false,
+          "daily_gate_reused_run_id": 46780555033
+        }
+      }
+    },
+    "final_deployment": {
+      "head_sha": "9864c736df2bce1ab3159ac35e53781050eb7998",
+      "run_url": "https://github.com/davidomarayt/compound/actions/runs/46824727307",
+      "conclusion": "success"
+    },
+    "live_verification": {
+      "status": "passed",
+      "verified_at": "2026-12-02T06:31:23+00:00",
+      "report_sha256": "83ad5f969a89b8badb62fa70f4b1d9f364c24f43c2a3ef6f98a183c66152640b",
+      "articles_passed": 10,
+      "sitemap_count": 10,
+      "finance_count": 7,
+      "irish_news_count": 2
+    },
+    "browser_review": {
+      "status": "passed",
+      "checked_at": "2026-12-02T06:34:08+00:00",
+      "report_sha256": "dcbc3491322acbaa41656fcec8d55b25dd145a484a282e01ede2182a21306c24",
+      "portrait_header_crop": "passed",
+      "human_reviewed": false
+    },
+    "root_final_confirmation": {
+      "confirmed_at": "2026-12-02 06:34:24 UTC",
+      "confirmed_by": "root",
+      "report_sha256": "284d00b7cc7124c512b9be469c54b90ec57fb5f27fe0968f63ba1f16871b5094"
+    }
+  },
+  "release_gates_pending": []
 }

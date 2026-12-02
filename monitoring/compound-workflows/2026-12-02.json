@@ -1,0 +1,844 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Europe/Dublin",
+  "trigger": "publisher one-off workflow run",
+  "status": "published_verified_live",
+  "human_reviewed": false,
+  "editorial_review_status": "pending",
+  "confirmed_live_new_articles": 9,
+  "confirmed_live_canonical_updates": 1,
+  "workflow_counts": {
+    "private_company": {
+      "new": 2,
+      "updated": 1
+    },
+    "daily_company_analysis": {
+      "new": 3,
+      "updated": 0
+    },
+    "irish_finance_morning": {
+      "new": 2,
+      "updated": 0
+    },
+    "pia_content_growth": {
+      "new": 1,
+      "updated": 0
+    },
+    "mag8": {
+      "new": 1,
+      "updated": 0
+    }
+  },
+  "automations": {
+    "count": 5,
+    "all_paused": true,
+    "confirmed_at": "2026-12-02 06:22:04 UTC",
+    "confirmation_basis": "Fresh read-only Automations lookup of the five saved workflow IDs; every is_enabled value was false.",
+    "workflows": [
+      {
+        "title": "Daily Company Analysis",
+        "is_enabled": false
+      },
+      {
+        "title": "Compound daily Mag 8 article",
+        "is_enabled": false
+      },
+      {
+        "title": "Compound private company daily",
+        "is_enabled": false
+      },
+      {
+        "title": "Compound PIA Content & Growth",
+        "is_enabled": false
+      },
+      {
+        "title": "Compound Irish money news",
+        "is_enabled": false
+      }
+    ]
+  },
+  "publication_evidence": {
+    "content_publication": {
+      "pull_request": 390,
+      "url": "https://github.com/davidomarayt/compound/pull/390",
+      "source_head": "9eaa360807320aaa0d7c5d0896b83560ed5268d3",
+      "merge_sha": "e6206e56a4e2231a229da624f5eb66a11a2817c8",
+      "ci": {
+        "head_sha": "9eaa360807320aaa0d7c5d0896b83560ed5268d3",
+        "run_id": 46820656394,
+        "run_url": "https://github.com/davidomarayt/compound/actions/runs/46820656394",
+        "status": "completed",
+        "conclusion": "success",
+        "jobs": {
+          "test": {
+            "id": 143253349889,
+            "conclusion": "success"
+          },
+          "performance": {
+            "id": 143254166521,
+            "conclusion": "success"
+          }
+        },
+        "pytest": {
+          "passed": 477,
+          "subtests_passed": 2,
+          "elapsed_seconds": 95.75
+        },
+        "additional_spending_votes_invocation": {
+          "passed": 6
+        },
+        "lighthouse": {
+          "fresh_audit_on_this_head": false,
+          "daily_gate_reused_run_id": 46780555033
+        }
+      }
+    },
+    "css_repair": {
+      "pull_request": "https://github.com/davidomarayt/compound/pull/391",
+      "source_head": "11a74ddf90060afc5fa4dbb2791c8aedc3ef807f",
+      "merge_sha": "9864c736df2bce1ab3159ac35e53781050eb7998",
+      "ci": {
+        "head_sha": "11a74ddf90060afc5fa4dbb2791c8aedc3ef807f",
+        "run_id": 46823976643,
+        "run_url": "https://github.com/davidomarayt/compound/actions/runs/46823976643",
+        "status": "completed",
+        "conclusion": "success",
+        "jobs": {
+          "test": {
+            "id": 143264438409,
+            "conclusion": "success"
+          },
+          "performance": {
+            "id": 143265327868,
+            "conclusion": "success"
+          }
+        },
+        "pytest": {
+          "passed": 477,
+          "subtests_passed": 2,
+          "elapsed_seconds": 101.12
+        },
+        "lighthouse": {
+          "fresh_audit_on_this_head": false,
+          "daily_gate_reused_run_id": 46780555033
+        }
+      }
+    },
+    "final_deployment": {
+      "head_sha": "9864c736df2bce1ab3159ac35e53781050eb7998",
+      "run_url": "https://github.com/davidomarayt/compound/actions/runs/46824727307",
+      "conclusion": "success"
+    },
+    "live_verification": {
+      "status": "passed",
+      "verified_at": "2026-12-02T06:31:23+00:00",
+      "report_sha256": "83ad5f969a89b8badb62fa70f4b1d9f364c24f43c2a3ef6f98a183c66152640b",
+      "articles_passed": 10,
+      "sitemap_count": 10,
+      "finance_count": 7,
+      "irish_news_count": 2
+    },
+    "browser_review": {
+      "status": "passed",
+      "checked_at": "2026-12-02T06:34:08+00:00",
+      "report_sha256": "dcbc3491322acbaa41656fcec8d55b25dd145a484a282e01ede2182a21306c24",
+      "portrait_header_crop": "passed",
+      "human_reviewed": false
+    },
+    "root_final_confirmation": {
+      "confirmed_at": "2026-12-02 06:34:24 UTC",
+      "confirmed_by": "root",
+      "report_sha256": "284d00b7cc7124c512b9be469c54b90ec57fb5f27fe0968f63ba1f16871b5094"
+    }
+  },
+  "articles": [
+    {
+      "workflow": "private",
+      "action": "substantive_canonical_update",
+      "canonical_url": "https://compound.ie/wealth/openai-aws-marketplace-enterprise-procurement-economics/",
+      "status": "updated_existing_canonical_live_verified",
+      "ledger": "monitoring/private-company-publications/2026-12-02/ledger.json",
+      "live_check": {
+        "status": "passed",
+        "verified_at": "2026-12-02T06:31:23+00:00",
+        "canonical_url": "https://compound.ie/wealth/openai-aws-marketplace-enterprise-procurement-economics/",
+        "http_status": 200,
+        "prose_sha256": "4b689363c375b349d7cf61358cc1621f950ebd70632374c697063bb4bc2c06a9",
+        "images": {
+          "hero": {
+            "url": "https://compound.ie/static/images/evergreen/openai-aws-marketplace-enterprise-procurement-economics.jpg",
+            "http_status": 200,
+            "sha256": "cf9e82a32b3d7a11bf40038da1ef4d1fc4ba3b3ffdc73da291bf07085e60db64",
+            "dimensions": [
+              1600,
+              900
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "og": {
+            "url": "https://compound.ie/static/discover/openai-aws-marketplace-enterprise-procurement-economics-16x9.webp",
+            "http_status": 200,
+            "sha256": "0bf64eea69d675513a6b1d31e40e2214b1936ac7f90c35d789a6378b7c6e46e7",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "twitter": {
+            "url": "https://compound.ie/static/discover/openai-aws-marketplace-enterprise-procurement-economics-16x9.webp",
+            "http_status": 200,
+            "sha256": "0bf64eea69d675513a6b1d31e40e2214b1936ac7f90c35d789a6378b7c6e46e7",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          }
+        },
+        "canonical_h1_sources_dates_author_verified": true,
+        "configured_ads_loader_verified": true,
+        "configured_article_slots_match": true,
+        "consent_and_privacy_preserved": true,
+        "ad_fill_claimed": false,
+        "sitemap_verified": true,
+        "required_internal_links_verified": true,
+        "inbound_links": [
+          {
+            "from": "https://compound.ie/companies/openai/",
+            "to": "https://compound.ie/wealth/openai-aws-marketplace-enterprise-procurement-economics/",
+            "verified": true
+          }
+        ],
+        "browser_review": {
+          "status": "passed",
+          "report_sha256": "dcbc3491322acbaa41656fcec8d55b25dd145a484a282e01ede2182a21306c24",
+          "human_reviewed": false
+        }
+      }
+    },
+    {
+      "workflow": "private",
+      "action": "new_article",
+      "canonical_url": "https://compound.ie/wealth/anthropic-claude-auto-connect-enterprise-adoption/",
+      "status": "published_verified_live",
+      "ledger": "monitoring/private-company-publications/2026-12-02/ledger.json",
+      "live_check": {
+        "status": "passed",
+        "verified_at": "2026-12-02T06:31:23+00:00",
+        "canonical_url": "https://compound.ie/wealth/anthropic-claude-auto-connect-enterprise-adoption/",
+        "http_status": 200,
+        "prose_sha256": "0f670635fb67cb68fc34e543a7236895d058a2fb4d211aae75f2e84fe6a4ff49",
+        "images": {
+          "hero": {
+            "url": "https://compound.ie/static/images/evergreen/anthropic-claude-auto-connect-enterprise-adoption.jpg",
+            "http_status": 200,
+            "sha256": "d6840302581500652cb47ab8280f03743661ab23e580a522b55f805fc4e32640",
+            "dimensions": [
+              1600,
+              900
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "og": {
+            "url": "https://compound.ie/static/discover/anthropic-claude-auto-connect-enterprise-adoption-16x9.webp",
+            "http_status": 200,
+            "sha256": "df8dfa7905171dd543a53b9663c5d54c680c84967997e1b865f81d9b0eaef652",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "twitter": {
+            "url": "https://compound.ie/static/discover/anthropic-claude-auto-connect-enterprise-adoption-16x9.webp",
+            "http_status": 200,
+            "sha256": "df8dfa7905171dd543a53b9663c5d54c680c84967997e1b865f81d9b0eaef652",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          }
+        },
+        "canonical_h1_sources_dates_author_verified": true,
+        "configured_ads_loader_verified": true,
+        "configured_article_slots_match": true,
+        "consent_and_privacy_preserved": true,
+        "ad_fill_claimed": false,
+        "sitemap_verified": true,
+        "required_internal_links_verified": true,
+        "inbound_links": [
+          {
+            "from": "https://compound.ie/stocks/ant/",
+            "to": "https://compound.ie/wealth/anthropic-claude-auto-connect-enterprise-adoption/",
+            "verified": true
+          }
+        ],
+        "browser_review": {
+          "status": "passed",
+          "report_sha256": "dcbc3491322acbaa41656fcec8d55b25dd145a484a282e01ede2182a21306c24",
+          "human_reviewed": false
+        }
+      }
+    },
+    {
+      "workflow": "private",
+      "action": "new_article",
+      "canonical_url": "https://compound.ie/wealth/canva-rework-cost-ai-software-budget/",
+      "status": "published_verified_live",
+      "ledger": "monitoring/private-company-publications/2026-12-02/ledger.json",
+      "live_check": {
+        "status": "passed",
+        "verified_at": "2026-12-02T06:31:23+00:00",
+        "canonical_url": "https://compound.ie/wealth/canva-rework-cost-ai-software-budget/",
+        "http_status": 200,
+        "prose_sha256": "5b1f20a6a61f434bf9b50cc6d014bd2c2ee6a0e30c185a677b5781deaf4e63fe",
+        "images": {
+          "hero": {
+            "url": "https://compound.ie/static/images/evergreen/canva-rework-cost-ai-software-budget.jpg",
+            "http_status": 200,
+            "sha256": "4688980e333b3092e13cf2c53d40afb8f1e3cf9a75601191ce66d703eaba2f47",
+            "dimensions": [
+              1600,
+              900
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "og": {
+            "url": "https://compound.ie/static/discover/canva-rework-cost-ai-software-budget-16x9.webp",
+            "http_status": 200,
+            "sha256": "e3d894a25fa44d002f361fbfce6302559ceee7fef864a4c76369f617023d4f0f",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "twitter": {
+            "url": "https://compound.ie/static/discover/canva-rework-cost-ai-software-budget-16x9.webp",
+            "http_status": 200,
+            "sha256": "e3d894a25fa44d002f361fbfce6302559ceee7fef864a4c76369f617023d4f0f",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          }
+        },
+        "canonical_h1_sources_dates_author_verified": true,
+        "configured_ads_loader_verified": true,
+        "configured_article_slots_match": true,
+        "consent_and_privacy_preserved": true,
+        "ad_fill_claimed": false,
+        "sitemap_verified": true,
+        "required_internal_links_verified": true,
+        "inbound_links": [
+          {
+            "from": "https://compound.ie/companies/canva/",
+            "to": "https://compound.ie/wealth/canva-rework-cost-ai-software-budget/",
+            "verified": true
+          }
+        ],
+        "browser_review": {
+          "status": "passed",
+          "report_sha256": "dcbc3491322acbaa41656fcec8d55b25dd145a484a282e01ede2182a21306c24",
+          "human_reviewed": false
+        }
+      }
+    },
+    {
+      "workflow": "irish",
+      "action": "new_article",
+      "canonical_url": "https://compound.ie/news/christmas-late-night-transport-dublin-2026/",
+      "status": "published_verified_live",
+      "ledger": "monitoring/irish-finance-publications/2026-12-02.json",
+      "live_check": {
+        "status": "passed",
+        "verified_at": "2026-12-02T06:31:23+00:00",
+        "canonical_url": "https://compound.ie/news/christmas-late-night-transport-dublin-2026/",
+        "http_status": 200,
+        "prose_sha256": "82b21692196e3c67c499e79c2053d1291cb940cb27e361a2f2c786596992866d",
+        "images": {
+          "hero": {
+            "url": "https://compound.ie/static/images/evergreen/christmas-late-night-transport-dublin-2026.jpg",
+            "http_status": 200,
+            "sha256": "e300b6c933fc62d8c749887dab868ab6c038b1d7ae09fb71eeae216bfe89cb69",
+            "dimensions": [
+              1280,
+              1081
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "og": {
+            "url": "https://compound.ie/static/discover/christmas-late-night-transport-dublin-2026-16x9.webp",
+            "http_status": 200,
+            "sha256": "f400e5b937f5d7047725bf5423abfde7afc0c88c52baf372f92f1e0d945b35e0",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "twitter": {
+            "url": "https://compound.ie/static/discover/christmas-late-night-transport-dublin-2026-16x9.webp",
+            "http_status": 200,
+            "sha256": "f400e5b937f5d7047725bf5423abfde7afc0c88c52baf372f92f1e0d945b35e0",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          }
+        },
+        "canonical_h1_sources_dates_author_verified": true,
+        "configured_ads_loader_verified": true,
+        "configured_article_slots_match": true,
+        "consent_and_privacy_preserved": true,
+        "ad_fill_claimed": false,
+        "sitemap_verified": true,
+        "required_internal_links_verified": true,
+        "inbound_links": [
+          {
+            "from": "https://compound.ie/news/christmas-spending-ireland-2026/",
+            "to": "https://compound.ie/news/christmas-late-night-transport-dublin-2026/",
+            "verified": true
+          }
+        ],
+        "browser_review": {
+          "status": "passed",
+          "report_sha256": "dcbc3491322acbaa41656fcec8d55b25dd145a484a282e01ede2182a21306c24",
+          "human_reviewed": false
+        }
+      }
+    },
+    {
+      "workflow": "irish",
+      "action": "new_article",
+      "canonical_url": "https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/",
+      "status": "published_verified_live",
+      "ledger": "monitoring/irish-finance-publications/2026-12-02.json",
+      "live_check": {
+        "status": "passed",
+        "verified_at": "2026-12-02T06:31:23+00:00",
+        "canonical_url": "https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/",
+        "http_status": 200,
+        "prose_sha256": "c6c415bc817ee1cc4988941de3ee752af503fc6b5fec17166b1eef23b31c0177",
+        "images": {
+          "hero": {
+            "url": "https://compound.ie/static/images/evergreen/hampton-demesne-additional-starter-homes-december-2026.jpg",
+            "http_status": 200,
+            "sha256": "56ccdd0b2311ecf9c9c9b7abb6b2c50d08401c80e41764784f88d26f3ac28bf5",
+            "dimensions": [
+              1280,
+              720
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "og": {
+            "url": "https://compound.ie/static/discover/hampton-demesne-additional-starter-homes-december-2026-16x9.webp",
+            "http_status": 200,
+            "sha256": "c5ad07bce13049863e1607daa894f67e4d741f0929335dcc223493453fce5e6a",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "twitter": {
+            "url": "https://compound.ie/static/discover/hampton-demesne-additional-starter-homes-december-2026-16x9.webp",
+            "http_status": 200,
+            "sha256": "c5ad07bce13049863e1607daa894f67e4d741f0929335dcc223493453fce5e6a",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          }
+        },
+        "canonical_h1_sources_dates_author_verified": true,
+        "configured_ads_loader_verified": true,
+        "configured_article_slots_match": true,
+        "consent_and_privacy_preserved": true,
+        "ad_fill_claimed": false,
+        "sitemap_verified": true,
+        "required_internal_links_verified": true,
+        "inbound_links": [
+          {
+            "from": "https://compound.ie/wealth/first-time-buyer-supports-ireland/",
+            "to": "https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/",
+            "verified": true
+          }
+        ],
+        "browser_review": {
+          "status": "passed",
+          "report_sha256": "dcbc3491322acbaa41656fcec8d55b25dd145a484a282e01ede2182a21306c24",
+          "human_reviewed": false
+        }
+      }
+    },
+    {
+      "workflow": "pia",
+      "action": "new_article",
+      "canonical_url": "https://compound.ie/wealth/pia-provider-failure-protection-ireland/",
+      "status": "published_verified_live",
+      "ledger": "monitoring/pia-content-growth/2026-12-02.json",
+      "live_check": {
+        "status": "passed",
+        "verified_at": "2026-12-02T06:31:23+00:00",
+        "canonical_url": "https://compound.ie/wealth/pia-provider-failure-protection-ireland/",
+        "http_status": 200,
+        "prose_sha256": "15e4420fcac54868aae63dcf57586dcb887a3ab0faec7990b0fdedb5e0a9be30",
+        "images": {
+          "hero": {
+            "url": "https://compound.ie/static/images/evergreen/pia-provider-failure-protection-ireland.jpg",
+            "http_status": 200,
+            "sha256": "c694398c12e5235f3ff991ae038c47ab4264888793ab6bcee08ab4af3d3a6893",
+            "dimensions": [
+              1600,
+              900
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "og": {
+            "url": "https://compound.ie/static/discover/pia-provider-failure-protection-ireland-16x9.webp",
+            "http_status": 200,
+            "sha256": "2e410b1b7dd624daebca089ac97045b759f7def1fb4ca5a1794a2f42ac836889",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "twitter": {
+            "url": "https://compound.ie/static/discover/pia-provider-failure-protection-ireland-16x9.webp",
+            "http_status": 200,
+            "sha256": "2e410b1b7dd624daebca089ac97045b759f7def1fb4ca5a1794a2f42ac836889",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          }
+        },
+        "canonical_h1_sources_dates_author_verified": true,
+        "configured_ads_loader_verified": true,
+        "configured_article_slots_match": true,
+        "consent_and_privacy_preserved": true,
+        "ad_fill_claimed": false,
+        "sitemap_verified": true,
+        "required_internal_links_verified": true,
+        "inbound_links": [
+          {
+            "from": "https://compound.ie/pia/",
+            "to": "https://compound.ie/wealth/pia-provider-failure-protection-ireland/",
+            "verified": true
+          },
+          {
+            "from": "https://compound.ie/pia-calculator/",
+            "to": "https://compound.ie/wealth/pia-provider-failure-protection-ireland/",
+            "verified": true
+          },
+          {
+            "from": "https://compound.ie/wealth/personal-investment-account-ireland/",
+            "to": "https://compound.ie/wealth/pia-provider-failure-protection-ireland/",
+            "verified": true
+          }
+        ],
+        "browser_review": {
+          "status": "passed",
+          "report_sha256": "dcbc3491322acbaa41656fcec8d55b25dd145a484a282e01ede2182a21306c24",
+          "human_reviewed": false
+        }
+      }
+    },
+    {
+      "workflow": "mag8",
+      "action": "new_article",
+      "canonical_url": "https://compound.ie/wealth/microsoft-backlog-revenue-timing/",
+      "status": "published_verified_live",
+      "ledger": "monitoring/company-publications/mag8-2026-12-02.json",
+      "live_check": {
+        "status": "passed",
+        "verified_at": "2026-12-02T06:31:23+00:00",
+        "canonical_url": "https://compound.ie/wealth/microsoft-backlog-revenue-timing/",
+        "http_status": 200,
+        "prose_sha256": "4bad0f91cb067ab3436dc69e5959257ae8ed6c4dfdbdd07c38021c1b7dd537ba",
+        "images": {
+          "hero": {
+            "url": "https://compound.ie/static/images/evergreen/microsoft-backlog-revenue-timing.jpg",
+            "http_status": 200,
+            "sha256": "22e489b4c3cb2e110790b74a9fadbc9ca7e2c986224ad02abd6b64008c94ddb7",
+            "dimensions": [
+              1600,
+              900
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "og": {
+            "url": "https://compound.ie/static/discover/microsoft-backlog-revenue-timing-16x9.webp",
+            "http_status": 200,
+            "sha256": "e046e29c7c5e4c6f1c86307a8203f4627494c296a4679c27f0b8f329b08f63f4",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "twitter": {
+            "url": "https://compound.ie/static/discover/microsoft-backlog-revenue-timing-16x9.webp",
+            "http_status": 200,
+            "sha256": "e046e29c7c5e4c6f1c86307a8203f4627494c296a4679c27f0b8f329b08f63f4",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          }
+        },
+        "canonical_h1_sources_dates_author_verified": true,
+        "configured_ads_loader_verified": true,
+        "configured_article_slots_match": true,
+        "consent_and_privacy_preserved": true,
+        "ad_fill_claimed": false,
+        "sitemap_verified": true,
+        "required_internal_links_verified": true,
+        "inbound_links": [
+          {
+            "from": "https://compound.ie/stocks/msft/",
+            "to": "https://compound.ie/wealth/microsoft-backlog-revenue-timing/",
+            "verified": true
+          }
+        ],
+        "browser_review": {
+          "status": "passed",
+          "report_sha256": "dcbc3491322acbaa41656fcec8d55b25dd145a484a282e01ede2182a21306c24",
+          "human_reviewed": false
+        }
+      }
+    },
+    {
+      "workflow": "public_company",
+      "action": "new_article",
+      "canonical_url": "https://compound.ie/wealth/okta-operating-profit-stock-compensation/",
+      "status": "published_verified_live",
+      "ledger": "monitoring/company-publications/7c415c1cbdb184a321655dbe.json",
+      "live_check": {
+        "status": "passed",
+        "verified_at": "2026-12-02T06:31:23+00:00",
+        "canonical_url": "https://compound.ie/wealth/okta-operating-profit-stock-compensation/",
+        "http_status": 200,
+        "prose_sha256": "8877e596485e57c4f8da8fef10dff1c55bc658d1e6d910532cc50d7b4e11fa66",
+        "images": {
+          "hero": {
+            "url": "https://compound.ie/static/images/evergreen/okta-operating-profit-stock-compensation.jpg",
+            "http_status": 200,
+            "sha256": "13c990cdc7931126725e35ec82236a703744ea6ab5f8e1730477def0cf2db0a5",
+            "dimensions": [
+              1800,
+              1198
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "og": {
+            "url": "https://compound.ie/static/discover/okta-operating-profit-stock-compensation-16x9.webp",
+            "http_status": 200,
+            "sha256": "27a0ed6149bda2ecac01f86df841142f54f35d0d68301b3af16a644391d598a5",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "twitter": {
+            "url": "https://compound.ie/static/discover/okta-operating-profit-stock-compensation-16x9.webp",
+            "http_status": 200,
+            "sha256": "27a0ed6149bda2ecac01f86df841142f54f35d0d68301b3af16a644391d598a5",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          }
+        },
+        "canonical_h1_sources_dates_author_verified": true,
+        "configured_ads_loader_verified": true,
+        "configured_article_slots_match": true,
+        "consent_and_privacy_preserved": true,
+        "ad_fill_claimed": false,
+        "sitemap_verified": true,
+        "required_internal_links_verified": true,
+        "inbound_links": [
+          {
+            "from": "https://compound.ie/stocks/okta/",
+            "to": "https://compound.ie/wealth/okta-operating-profit-stock-compensation/",
+            "verified": true
+          }
+        ],
+        "browser_review": {
+          "status": "passed",
+          "report_sha256": "dcbc3491322acbaa41656fcec8d55b25dd145a484a282e01ede2182a21306c24",
+          "human_reviewed": false
+        }
+      }
+    },
+    {
+      "workflow": "public_company",
+      "action": "new_article",
+      "canonical_url": "https://compound.ie/wealth/marvell-supplier-commitments-ai-growth/",
+      "status": "published_verified_live",
+      "ledger": "monitoring/company-publications/f52d307b97f29fde29d39a5b.json",
+      "live_check": {
+        "status": "passed",
+        "verified_at": "2026-12-02T06:31:23+00:00",
+        "canonical_url": "https://compound.ie/wealth/marvell-supplier-commitments-ai-growth/",
+        "http_status": 200,
+        "prose_sha256": "80c8acf57940031085848d1db2ae59d1531cab161df3a4f5c119cfc44300924e",
+        "images": {
+          "hero": {
+            "url": "https://compound.ie/static/images/evergreen/marvell-supplier-commitments-ai-growth.jpg",
+            "http_status": 200,
+            "sha256": "34188c8188913a4c7dfaf2cc895c832c4ab4a74a90fb251fdaae69167b7ef967",
+            "dimensions": [
+              1800,
+              1350
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "og": {
+            "url": "https://compound.ie/static/discover/marvell-supplier-commitments-ai-growth-16x9.webp",
+            "http_status": 200,
+            "sha256": "3e032f517f37775fd68b28952a1b6d07fb8af1358ef56f5e4c3e63dfee3ab7a0",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "twitter": {
+            "url": "https://compound.ie/static/discover/marvell-supplier-commitments-ai-growth-16x9.webp",
+            "http_status": 200,
+            "sha256": "3e032f517f37775fd68b28952a1b6d07fb8af1358ef56f5e4c3e63dfee3ab7a0",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          }
+        },
+        "canonical_h1_sources_dates_author_verified": true,
+        "configured_ads_loader_verified": true,
+        "configured_article_slots_match": true,
+        "consent_and_privacy_preserved": true,
+        "ad_fill_claimed": false,
+        "sitemap_verified": true,
+        "required_internal_links_verified": true,
+        "inbound_links": [
+          {
+            "from": "https://compound.ie/stocks/mrvl/",
+            "to": "https://compound.ie/wealth/marvell-supplier-commitments-ai-growth/",
+            "verified": true
+          }
+        ],
+        "browser_review": {
+          "status": "passed",
+          "report_sha256": "dcbc3491322acbaa41656fcec8d55b25dd145a484a282e01ede2182a21306c24",
+          "human_reviewed": false
+        }
+      }
+    },
+    {
+      "workflow": "public_company",
+      "action": "new_article",
+      "canonical_url": "https://compound.ie/wealth/cheniere-sabine-pass-expansion-cash-flow-per-share/",
+      "status": "published_verified_live",
+      "ledger": "monitoring/company-publications/fbbf525040110327b69a201c.json",
+      "live_check": {
+        "status": "passed",
+        "verified_at": "2026-12-02T06:31:23+00:00",
+        "canonical_url": "https://compound.ie/wealth/cheniere-sabine-pass-expansion-cash-flow-per-share/",
+        "http_status": 200,
+        "prose_sha256": "ae1278a229dc3a4f9ff2aa9d044ea1f8d4f049eca1a015319909f848cd48fc1f",
+        "images": {
+          "hero": {
+            "url": "https://compound.ie/static/images/evergreen/cheniere-sabine-pass-expansion-cash-flow-per-share.jpg",
+            "http_status": 200,
+            "sha256": "b86c14b2ca4d0882cefea51762bbff6e48476a000424613ac4890e944d82c9dd",
+            "dimensions": [
+              1800,
+              1200
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "og": {
+            "url": "https://compound.ie/static/discover/cheniere-sabine-pass-expansion-cash-flow-per-share-16x9.webp",
+            "http_status": 200,
+            "sha256": "07b8c8334e7aaab4550fd31e08a4d3bb5942893476eb6281361ef70210fde947",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          },
+          "twitter": {
+            "url": "https://compound.ie/static/discover/cheniere-sabine-pass-expansion-cash-flow-per-share-16x9.webp",
+            "http_status": 200,
+            "sha256": "07b8c8334e7aaab4550fd31e08a4d3bb5942893476eb6281361ef70210fde947",
+            "dimensions": [
+              1200,
+              675
+            ],
+            "comparison": "byte_identical",
+            "comparison_status": "passed"
+          }
+        },
+        "canonical_h1_sources_dates_author_verified": true,
+        "configured_ads_loader_verified": true,
+        "configured_article_slots_match": true,
+        "consent_and_privacy_preserved": true,
+        "ad_fill_claimed": false,
+        "sitemap_verified": true,
+        "required_internal_links_verified": true,
+        "inbound_links": [],
+        "browser_review": {
+          "status": "passed",
+          "report_sha256": "dcbc3491322acbaa41656fcec8d55b25dd145a484a282e01ede2182a21306c24",
+          "human_reviewed": false
+        }
+      }
+    }
+  ],
+  "maintenance_not_counted_as_articles": "Contextual backlinks, company-profile summaries and the portrait-header CSS repair.",
+  "advertising": "Existing configuration preserved; configured loader/slots and consent verified; no ad-fill claim.",
+  "outbound_social": "Disabled for new articles; no social messages posted.",
+  "release_gates_pending": []
+}

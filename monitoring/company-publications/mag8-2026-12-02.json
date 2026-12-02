@@ -2,8 +2,8 @@
   "date": "2026-12-02",
   "timezone": "Europe/Dublin",
   "trigger": "publisher immediate one-off workflow run",
-  "status": "prepared",
-  "publication_state": "pending_rendered_QA_CI_and_production_verification",
+  "status": "published_verified_live",
+  "publication_state": "published_verified_live",
   "article_path": "content/wealth/microsoft-backlog-revenue-timing.md",
   "canonical_url": "https://compound.ie/wealth/microsoft-backlog-revenue-timing/",
   "source_urls": [
@@ -16,7 +16,7 @@
     "original": "https://upload.wikimedia.org/wikipedia/commons/8/87/Microsoft_Data_Center_Middenmeer%2C_the_Netherlands_-_1.jpg",
     "credit": "Hay Kranen via Wikimedia Commons, CC BY 4.0. Archival photograph taken 23 September 2023; resized and cropped.",
     "authentic_source_visually_inspected": true,
-    "rendered_hero_and_social_pending": true,
+    "rendered_hero_and_social_pending": false,
     "pinned_crop_y": 0.5,
     "dimensions": [
       1600,
@@ -24,10 +24,11 @@
     ],
     "bytes": 373913,
     "sha256": "22e489b4c3cb2e110790b74a9fadbc9ca7e2c986224ad02abd6b64008c94ddb7",
-    "processing": "Original approved source retained; explicit centre crop to1600x900 prevents multi-megabyte original downloads on article pages while preserving the visually checked composition."
+    "processing": "Original approved source retained; explicit centre crop to1600x900 prevents multi-megabyte original downloads on article pages while preserving the visually checked composition.",
+    "rendered_hero_and_social_verified": true
   },
   "human_reviewed_by": null,
-  "new_articles_published": 0,
+  "new_articles_published": 1,
   "series": "mag8",
   "ticker": "MSFT",
   "company": "Microsoft Corporation",
@@ -49,6 +50,225 @@
   "integrated_local_tests": {
     "pytest": "463 passed, 2 subtests passed",
     "additional_ci_gates": "5 Python compilation, 9 JavaScript syntax and 4 Node regression scripts passed",
-    "exact_head_ci": "pending"
-  }
+    "exact_head_ci": {
+      "head_sha": "9eaa360807320aaa0d7c5d0896b83560ed5268d3",
+      "run_id": 46820656394,
+      "run_url": "https://github.com/davidomarayt/compound/actions/runs/46820656394",
+      "status": "completed",
+      "conclusion": "success",
+      "jobs": {
+        "test": {
+          "id": 143253349889,
+          "conclusion": "success"
+        },
+        "performance": {
+          "id": 143254166521,
+          "conclusion": "success"
+        }
+      },
+      "pytest": {
+        "passed": 477,
+        "subtests_passed": 2,
+        "elapsed_seconds": 95.75
+      },
+      "additional_spending_votes_invocation": {
+        "passed": 6
+      },
+      "lighthouse": {
+        "fresh_audit_on_this_head": false,
+        "daily_gate_reused_run_id": 46780555033
+      }
+    },
+    "css_repair_ci": {
+      "head_sha": "11a74ddf90060afc5fa4dbb2791c8aedc3ef807f",
+      "run_id": 46823976643,
+      "run_url": "https://github.com/davidomarayt/compound/actions/runs/46823976643",
+      "status": "completed",
+      "conclusion": "success",
+      "jobs": {
+        "test": {
+          "id": 143264438409,
+          "conclusion": "success"
+        },
+        "performance": {
+          "id": 143265327868,
+          "conclusion": "success"
+        }
+      },
+      "pytest": {
+        "passed": 477,
+        "subtests_passed": 2,
+        "elapsed_seconds": 101.12
+      },
+      "lighthouse": {
+        "fresh_audit_on_this_head": false,
+        "daily_gate_reused_run_id": 46780555033
+      }
+    }
+  },
+  "verified_live": true,
+  "human_reviewed": false,
+  "editorial_review_status": "pending",
+  "release_pr": 390,
+  "release_head": "9eaa360807320aaa0d7c5d0896b83560ed5268d3",
+  "verified_at": "2026-12-02T06:31:23+00:00",
+  "publication_evidence": {
+    "content_publication": {
+      "pull_request": 390,
+      "url": "https://github.com/davidomarayt/compound/pull/390",
+      "source_head": "9eaa360807320aaa0d7c5d0896b83560ed5268d3",
+      "merge_sha": "e6206e56a4e2231a229da624f5eb66a11a2817c8",
+      "ci": {
+        "head_sha": "9eaa360807320aaa0d7c5d0896b83560ed5268d3",
+        "run_id": 46820656394,
+        "run_url": "https://github.com/davidomarayt/compound/actions/runs/46820656394",
+        "status": "completed",
+        "conclusion": "success",
+        "jobs": {
+          "test": {
+            "id": 143253349889,
+            "conclusion": "success"
+          },
+          "performance": {
+            "id": 143254166521,
+            "conclusion": "success"
+          }
+        },
+        "pytest": {
+          "passed": 477,
+          "subtests_passed": 2,
+          "elapsed_seconds": 95.75
+        },
+        "additional_spending_votes_invocation": {
+          "passed": 6
+        },
+        "lighthouse": {
+          "fresh_audit_on_this_head": false,
+          "daily_gate_reused_run_id": 46780555033
+        }
+      }
+    },
+    "css_repair": {
+      "pull_request": "https://github.com/davidomarayt/compound/pull/391",
+      "source_head": "11a74ddf90060afc5fa4dbb2791c8aedc3ef807f",
+      "merge_sha": "9864c736df2bce1ab3159ac35e53781050eb7998",
+      "ci": {
+        "head_sha": "11a74ddf90060afc5fa4dbb2791c8aedc3ef807f",
+        "run_id": 46823976643,
+        "run_url": "https://github.com/davidomarayt/compound/actions/runs/46823976643",
+        "status": "completed",
+        "conclusion": "success",
+        "jobs": {
+          "test": {
+            "id": 143264438409,
+            "conclusion": "success"
+          },
+          "performance": {
+            "id": 143265327868,
+            "conclusion": "success"
+          }
+        },
+        "pytest": {
+          "passed": 477,
+          "subtests_passed": 2,
+          "elapsed_seconds": 101.12
+        },
+        "lighthouse": {
+          "fresh_audit_on_this_head": false,
+          "daily_gate_reused_run_id": 46780555033
+        }
+      }
+    },
+    "final_deployment": {
+      "head_sha": "9864c736df2bce1ab3159ac35e53781050eb7998",
+      "run_url": "https://github.com/davidomarayt/compound/actions/runs/46824727307",
+      "conclusion": "success"
+    },
+    "live_verification": {
+      "status": "passed",
+      "verified_at": "2026-12-02T06:31:23+00:00",
+      "report_sha256": "83ad5f969a89b8badb62fa70f4b1d9f364c24f43c2a3ef6f98a183c66152640b",
+      "articles_passed": 10,
+      "sitemap_count": 10,
+      "finance_count": 7,
+      "irish_news_count": 2
+    },
+    "browser_review": {
+      "status": "passed",
+      "checked_at": "2026-12-02T06:34:08+00:00",
+      "report_sha256": "dcbc3491322acbaa41656fcec8d55b25dd145a484a282e01ede2182a21306c24",
+      "portrait_header_crop": "passed",
+      "human_reviewed": false
+    },
+    "root_final_confirmation": {
+      "confirmed_at": "2026-12-02 06:34:24 UTC",
+      "confirmed_by": "root",
+      "report_sha256": "284d00b7cc7124c512b9be469c54b90ec57fb5f27fe0968f63ba1f16871b5094"
+    }
+  },
+  "release_gates_pending": [],
+  "live_http_verified": true,
+  "live_check": {
+    "status": "passed",
+    "verified_at": "2026-12-02T06:31:23+00:00",
+    "canonical_url": "https://compound.ie/wealth/microsoft-backlog-revenue-timing/",
+    "http_status": 200,
+    "prose_sha256": "4bad0f91cb067ab3436dc69e5959257ae8ed6c4dfdbdd07c38021c1b7dd537ba",
+    "images": {
+      "hero": {
+        "url": "https://compound.ie/static/images/evergreen/microsoft-backlog-revenue-timing.jpg",
+        "http_status": 200,
+        "sha256": "22e489b4c3cb2e110790b74a9fadbc9ca7e2c986224ad02abd6b64008c94ddb7",
+        "dimensions": [
+          1600,
+          900
+        ],
+        "comparison": "byte_identical",
+        "comparison_status": "passed"
+      },
+      "og": {
+        "url": "https://compound.ie/static/discover/microsoft-backlog-revenue-timing-16x9.webp",
+        "http_status": 200,
+        "sha256": "e046e29c7c5e4c6f1c86307a8203f4627494c296a4679c27f0b8f329b08f63f4",
+        "dimensions": [
+          1200,
+          675
+        ],
+        "comparison": "byte_identical",
+        "comparison_status": "passed"
+      },
+      "twitter": {
+        "url": "https://compound.ie/static/discover/microsoft-backlog-revenue-timing-16x9.webp",
+        "http_status": 200,
+        "sha256": "e046e29c7c5e4c6f1c86307a8203f4627494c296a4679c27f0b8f329b08f63f4",
+        "dimensions": [
+          1200,
+          675
+        ],
+        "comparison": "byte_identical",
+        "comparison_status": "passed"
+      }
+    },
+    "canonical_h1_sources_dates_author_verified": true,
+    "configured_ads_loader_verified": true,
+    "configured_article_slots_match": true,
+    "consent_and_privacy_preserved": true,
+    "ad_fill_claimed": false,
+    "sitemap_verified": true,
+    "required_internal_links_verified": true,
+    "inbound_links": [
+      {
+        "from": "https://compound.ie/stocks/msft/",
+        "to": "https://compound.ie/wealth/microsoft-backlog-revenue-timing/",
+        "verified": true
+      }
+    ],
+    "browser_review": {
+      "status": "passed",
+      "report_sha256": "dcbc3491322acbaa41656fcec8d55b25dd145a484a282e01ede2182a21306c24",
+      "human_reviewed": false
+    }
+  },
+  "confirmed_live_new_articles": 1,
+  "confirmed_live_canonical_updates": 0
 }
