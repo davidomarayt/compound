@@ -1,6 +1,6 @@
 # Compound company review queue
 
-Checked: 2026-12-01
+Checked: 2026-12-02
 
 - 499 saved profiles checked against structural and issuer rules.
 - 191 existing company articles; 135 mapped to monitored issuers.
