@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-02",
+  "snapshot_date": "2026-12-03",
   "source": "Compound.ie GitHub publishing files",
   "sections": {
     "articles": [
@@ -583,6 +583,26 @@
           "saas",
           "enterprise-ai",
           "developer-economics"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Anthropic Opens Its Internal Risk Review: How Investors Can Assess the Disclosure",
+        "url": "/wealth/anthropic-risk-review-disclosure-governance/",
+        "source": "content/wealth/anthropic-risk-review-disclosure-governance.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "anthropic-risk-review-disclosure-governance",
+        "date": "2026-12-03",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "company-anthropic",
+          "stock-ant",
+          "anthropic",
+          "artificial-intelligence",
+          "corporate-governance"
         ],
         "status": "published"
       },
@@ -2005,6 +2025,25 @@
         "status": "published"
       },
       {
+        "title": "Databricks Finds Coding Agents Improve With Retries. Do the Extra Attempts Pay?",
+        "url": "/wealth/databricks-coding-agent-retries-cost-per-task/",
+        "source": "content/wealth/databricks-coding-agent-retries-cost-per-task.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "databricks-coding-agent-retries-cost-per-task",
+        "date": "2026-12-03",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "company-databricks",
+          "databricks",
+          "artificial-intelligence",
+          "enterprise-software"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Databricks Wants Genie to Work Without Being Asked. Who Pays for the Always-On Agent?",
         "url": "/wealth/databricks-always-on-genie-enterprise-agent-economics/",
         "source": "content/wealth/databricks-always-on-genie-enterprise-agent-economics.md",
@@ -2242,6 +2281,25 @@
           "medicines",
           "pain-relief",
           "paracetamol"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Dollar General’s tariff boost faded. Why did operating profit still rise 12%?",
+        "url": "/wealth/dollar-general-tariff-margin-recovery/",
+        "source": "content/wealth/dollar-general-tariff-margin-recovery.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "dollar-general-tariff-margin-recovery",
+        "date": "2026-12-03",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "stock-dg",
+          "dollar-general",
+          "retail"
         ],
         "status": "published"
       },
@@ -3180,6 +3238,25 @@
           "honeywell",
           "earnings-analysis",
           "automation"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Hormel expects higher sales but lower adjusted EPS. What is Brakebush adding?",
+        "url": "/wealth/hormel-brakebush-growth-earnings/",
+        "source": "content/wealth/hormel-brakebush-growth-earnings.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "hormel-brakebush-growth-earnings",
+        "date": "2026-12-03",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "stock-hrl",
+          "hormel",
+          "acquisitions"
         ],
         "status": "published"
       },
@@ -4276,6 +4353,25 @@
         "status": "published"
       },
       {
+        "title": "Ireland's €73.1bn Social-Protection Total: Cash, Care and Housing Explained",
+        "url": "/news/irish-social-protection-2025-cash-services/",
+        "source": "content/wealth/irish-social-protection-2025-cash-services.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "irish-social-protection-2025-cash-services",
+        "date": "2026-12-03",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "social-protection",
+          "cso",
+          "public-spending",
+          "household-finances"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Ireland’s Poultry Housing Order Is Now in Force: What Backyard Hen Owners Must Do",
         "url": "/news/ireland-poultry-housing-order-bird-flu-2026/",
         "source": "content/wealth/ireland-poultry-housing-order-bird-flu-2026.md",
@@ -4549,6 +4645,25 @@
           "m50",
           "commuting",
           "cost-of-living"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Irish Unemployment Holds at 4.7% as the Jobless Count Falls by 2,600",
+        "url": "/news/ireland-november-unemployment-2026/",
+        "source": "content/wealth/ireland-november-unemployment-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ireland-november-unemployment-2026",
+        "date": "2026-12-03",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "unemployment",
+          "employment",
+          "cso",
+          "household-finances"
         ],
         "status": "published"
       },
@@ -6461,6 +6576,26 @@
         "status": "published"
       },
       {
+        "title": "OpenAI's Salesforce Expansion: The Business Case Depends on Approved Work",
+        "url": "/wealth/openai-salesforce-workflow-approval-economics/",
+        "source": "content/wealth/openai-salesforce-workflow-approval-economics.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "openai-salesforce-workflow-approval-economics",
+        "date": "2026-12-03",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "company-openai",
+          "stock-crm",
+          "openai",
+          "enterprise-software",
+          "artificial-intelligence"
+        ],
+        "status": "published"
+      },
+      {
         "title": "OpenAI’s healthcare API gives buyers a price they can model, and a cost they still have to measure",
         "url": "/wealth/openai-healthcare-api-economics/",
         "source": "content/wealth/openai-healthcare-api-economics.md",
@@ -7491,6 +7626,25 @@
           "ireland",
           "buying a home",
           "first-time buyer"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Salesforce’s EPS rose while net profit fell. What did the $25bn buyback change?",
+        "url": "/wealth/salesforce-buyback-eps-debt/",
+        "source": "content/wealth/salesforce-buyback-eps-debt.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "salesforce-buyback-eps-debt",
+        "date": "2026-12-03",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "stock-crm",
+          "salesforce",
+          "capital-allocation"
         ],
         "status": "published"
       },

@@ -20,7 +20,10 @@ def test_pia_guide_retains_original_canonical_and_attribution():
     assert "publication_status: published" in text
     assert "date: 2026-09-25" in text
     assert "reviewed: 2026-11-07" in text  # Do not imply new human review.
-    assert "pexels_photo_id: 34016390" in text
+    assert "require_pinned_hero: true" in text
+    assert "Leinster_House_in_Dublin,_seat_of_the_Oireachtas.jpg" in text
+    assert "David Kernan via Wikimedia Commons, CC BY 4.0" in text
+    assert "Archival photograph taken 18 October 2025" in text
     assert "/pia-calculator/" in text
     assert "/pia/vs-pension/" in text
 

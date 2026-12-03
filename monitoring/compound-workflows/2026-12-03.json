@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Europe/Dublin",
+  "trigger": "Publisher requested immediate execution of the five publishing workflows",
+  "status": "prepared_not_live",
+  "production_branch": "claude/clever-babbage-uibieq",
+  "production_host": "https://compound.ie",
+  "deployment_workflow": ".github/workflows/site.yml (GitHub Pages)",
+  "planned_new_articles": 8,
+  "planned_canonical_updates": 3,
+  "confirmed_live_new_articles": 0,
+  "confirmed_live_canonical_updates": 0,
+  "workflows": {
+    "daily_company_analysis": {
+      "prepared_new": 3,
+      "ledger_paths": [
+        "monitoring/company-publications/d42eee68c63d72e57396bf03.json",
+        "monitoring/company-publications/32739735d7dd7a2ccb0fc634.json",
+        "monitoring/company-publications/de4626ba9b66b5d89e084902.json"
+      ]
+    },
+    "daily_mag8": {
+      "prepared_new": 0,
+      "prepared_updates": 1,
+      "ledger_path": "monitoring/company-publications/mag8-2026-12-03.json"
+    },
+    "private_company_daily": {
+      "prepared_new": 3,
+      "ledger_path": "monitoring/private-company-publications/2026-12-03/ledger.json"
+    },
+    "pia_content_growth": {
+      "prepared_new": 0,
+      "prepared_updates": 1,
+      "ledger_path": "monitoring/pia-content-growth/2026-12-03.json"
+    },
+    "irish_money_news": {
+      "prepared_new": 2,
+      "prepared_updates": 1,
+      "held": 1,
+      "ledger_path": "monitoring/irish-finance-publications/2026-12-03.json"
+    }
+  },
+  "articles": [
+    {
+      "path": "content/wealth/anthropic-risk-review-disclosure-governance.md",
+      "url": "https://compound.ie/wealth/anthropic-risk-review-disclosure-governance/",
+      "title": "Anthropic Opens Its Internal Risk Review: How Investors Can Assess the Disclosure",
+      "date": "2026-12-03",
+      "action": "new_article"
+    },
+    {
+      "path": "content/wealth/databricks-coding-agent-retries-cost-per-task.md",
+      "url": "https://compound.ie/wealth/databricks-coding-agent-retries-cost-per-task/",
+      "title": "Databricks Finds Coding Agents Improve With Retries. Do the Extra Attempts Pay?",
+      "date": "2026-12-03",
+      "action": "new_article"
+    },
+    {
+      "path": "content/wealth/dollar-general-tariff-margin-recovery.md",
+      "url": "https://compound.ie/wealth/dollar-general-tariff-margin-recovery/",
+      "title": "Dollar General’s tariff boost faded. Why did operating profit still rise 12%?",
+      "date": "2026-12-03",
+      "action": "new_article"
+    },
+    {
+      "path": "content/wealth/hormel-brakebush-growth-earnings.md",
+      "url": "https://compound.ie/wealth/hormel-brakebush-growth-earnings/",
+      "title": "Hormel expects higher sales but lower adjusted EPS. What is Brakebush adding?",
+      "date": "2026-12-03",
+      "action": "new_article"
+    },
+    {
+      "path": "content/wealth/ireland-november-unemployment-2026.md",
+      "url": "https://compound.ie/news/ireland-november-unemployment-2026/",
+      "title": "Irish Unemployment Holds at 4.7% as the Jobless Count Falls by 2,600",
+      "date": "2026-12-03",
+      "action": "new_article"
+    },
+    {
+      "path": "content/wealth/irish-gift-voucher-rights-ccpc-2026.md",
+      "url": "https://compound.ie/news/irish-gift-voucher-rights-ccpc-2026/",
+      "title": "Gift Voucher Problems: The Rights Irish Shoppers Can Actually Enforce",
+      "date": "2026-11-22",
+      "action": "canonical_update"
+    },
+    {
+      "path": "content/wealth/irish-social-protection-2025-cash-services.md",
+      "url": "https://compound.ie/news/irish-social-protection-2025-cash-services/",
+      "title": "Ireland's €73.1bn Social-Protection Total: Cash, Care and Housing Explained",
+      "date": "2026-12-03",
+      "action": "new_article"
+    },
+    {
+      "path": "content/wealth/nvidia-q3-fy2027-earnings-numbers.md",
+      "url": "https://compound.ie/news/nvidia-q3-fy2027-earnings-numbers/",
+      "title": "Nvidia Q3 Earnings: $115.8bn Sales, but Lower Q4 Margins Ahead",
+      "date": "2026-11-17",
+      "action": "canonical_update"
+    },
+    {
+      "path": "content/wealth/openai-salesforce-workflow-approval-economics.md",
+      "url": "https://compound.ie/wealth/openai-salesforce-workflow-approval-economics/",
+      "title": "OpenAI's Salesforce Expansion: The Business Case Depends on Approved Work",
+      "date": "2026-12-03",
+      "action": "new_article"
+    },
+    {
+      "path": "content/wealth/personal-investment-account-ireland.md",
+      "url": "https://compound.ie/wealth/personal-investment-account-ireland/",
+      "title": "Personal Investment Account Ireland (PIA): Complete 2027 Guide",
+      "date": "2026-09-25",
+      "action": "canonical_update"
+    },
+    {
+      "path": "content/wealth/salesforce-buyback-eps-debt.md",
+      "url": "https://compound.ie/wealth/salesforce-buyback-eps-debt/",
+      "title": "Salesforce’s EPS rose while net profit fell. What did the $25bn buyback change?",
+      "date": "2026-12-03",
+      "action": "new_article"
+    }
+  ],
+  "independent_editorial_qa": {
+    "status": "passed",
+    "human_reviewed": false,
+    "scope": "Every new article and canonical update independently reviewed against primary documents, arithmetic, duplication, source/date distinctions and photograph provenance."
+  },
+  "local_validation": {
+    "pytest_initial": {
+      "passed": 476,
+      "failed": 1,
+      "subtests_passed": 2,
+      "reason": "One rejection-path test could not construct its HTTP client because the scratch environment lacked socksio."
+    },
+    "pytest_after_environment_repair": {
+      "suite": "tests/test_mag7_failure_recovery.py",
+      "passed": 4,
+      "failed": 0,
+      "elapsed_seconds": 1.13
+    },
+    "additional_gates": "Five Python compilations, nine JavaScript syntax checks and four Node regression scripts passed. No tests or publishing requirements weakened.",
+    "full_build": "pending",
+    "render_and_live": "pending"
+  },
+  "concurrency_reconciliation": "Production advanced to03903227416c2e8a4f8d329eaadbabd47c440cd6 during preparation with a SEC-driven DG stock-profile update only. No competing article or overlapping source edit; to be included by rebasing before PR.",
+  "ads": "Existing standard configuration and consent retained. Ad loader and configured slots require rendered and live checks; no ad-fill claim.",
+  "held_story": "Christmas welfare payment calendar held because a complete current primary calendar could not be reliably verified.",
+  "schedules_changed": false,
+  "social_posts_sent": false,
+  "human_reviewed": false,
+  "release_gates_pending": [
+    "Production build and rendered assets",
+    "Exact PR-head test and performance jobs",
+    "Merge and GitHub Pages deployment",
+    "Live HTML, updated prose, photos and social assets, ads, sitemap, discovery and company backlinks"
+  ]
+}

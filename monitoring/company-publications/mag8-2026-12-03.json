@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Europe/Dublin",
+  "trigger": "publisher immediate one-off workflow run",
+  "workflow": "daily_mag8",
+  "series": "mag8",
+  "ticker": "NVDA",
+  "company": "NVIDIA Corporation",
+  "story_fingerprint": "NVDA-2026-12-03-canonical-Q3-cash-flow-bridge",
+  "status": "prepared_not_live",
+  "publication_state": "prepared_not_live",
+  "action": "canonical_update",
+  "article_path": "content/wealth/nvidia-q3-fy2027-earnings-numbers.md",
+  "canonical_url": "https://compound.ie/news/nvidia-q3-fy2027-earnings-numbers/",
+  "original_publication_date": "2026-11-17",
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm",
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm"
+  ],
+  "selection": "Nvidia leastrecent ineight-companyrotation,last25Nov. Existing17Novearningscanonical alreadyincludedworkingcapital,soexpandedthatsectionratherthancompetingnewpage. No newarticlecount.",
+  "changes": [
+    "Complete grouped bridge65.287+2.560-18.052-8.148-1.366+7.972=48.253bn",
+    "Prior-year operatingcash/netincome23.750/31.910=74.428%,current48.253/65.287=73.909%;stableconversion despite26.2bnAR+inventorycashuse",
+    "Retain companyFCFdefinition48.253-4.422-.054=43.777bn",
+    "Explicit unaudited8Ksupplement rather than10Q;reportdatesunchanged;noassertionofdefaultorinventoryobsolescence"
+  ],
+  "claim_checks": [
+    "All groupedrowscheckedagainst17Nov8KExhibit99.3cashflowstatement and earningsExhibit99.1.",
+    "Noncash2.560=2.088+1.254+.676+.492-1.767-.183;operatingliabilities7.972=4.424+1.651+1.897.",
+    "Acquisition-netcashflowmovements distinguished frombalance-sheetdifferences. EarlierAR+inventory5.583+4.823=10.406."
+  ],
+  "verified_live": false,
+  "human_reviewed": false,
+  "human_reviewed_by": null,
+  "editorial_review_status": "pending",
+  "new_articles_published": 0,
+  "canonical_updates_published": 0,
+  "independent_editorial_qa": {
+    "status": "passed",
+    "type": "Independent automated review of primary sources, arithmetic, duplication, wording, photograph provenance and internal routes",
+    "reviewer": "separate editorial QA agent",
+    "date": "2026-12-03",
+    "human_reviewed": false,
+    "notes": "Dollar General Q2 tariff effect labelled approximate; store-facilities spending described as primarily new stores. No unresolved factual blocker. Rendered and live asset checks remain separate."
+  },
+  "image": {
+    "source": "https://unsplash.com/photos/nvidia-geforce-rtx-graphics-card-with-gold-accents-mEQUQqVk-MU",
+    "original": "https://images.unsplash.com/photo-1760998761449-3ee19cdc45bf?auto=format&fit=crop&fm=jpg&q=85&w=1600&h=900",
+    "credit": "Gavin Phillips / Unsplash; published 20 October 2025; Unsplash License (archival consumer graphics card).",
+    "action": "retain existing specifically approved licensed archival photograph; render and live bytes to be checked",
+    "rendered_hero_and_social_pending": true
+  },
+  "release_gates_pending": [
+    "integrated build and images",
+    "exact-head test and performance CI",
+    "merge and production deployment",
+    "live update,images,ads,sitemap,discovery"
+  ]
+}

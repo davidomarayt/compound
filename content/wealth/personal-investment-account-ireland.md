@@ -7,18 +7,37 @@ draft: false
 publication_status: published
 date: 2026-09-25
 reviewed: 2026-11-07
+research_checked: 2026-12-03
+editorial_review_status: pending
 approved_by: "Explicit evergreen upgrade instruction — 6 October 2026"
 summary: "Ireland's new Personal Investment Account (PIA) is planned for 1 July 2027. This complete guide explains the €50,000 threshold, 1% annual tax, €12,000 contribution limit, ETFs, shares, withdrawals, providers and the rules still awaiting legislation."
 meta_description: "PIA Ireland 2027 explained: €12,000 annual contributions, €50,000 threshold, proposed 1% tax, eligible ETFs and shares, provider fees and July launch."
 tags: [personal-investment-account, pia-account, pia-ireland, investment-account, savings-investment-account, investing, etfs, tax, budget-2027, ireland]
-pexels_photo_id: 34016390
+hero_image_url: https://upload.wikimedia.org/wikipedia/commons/5/5d/Leinster_House_in_Dublin,_seat_of_the_Oireachtas.jpg
+hero_image_crop_y: 0.5
+hero_image_alt: Leinster House in Dublin, seat of the Oireachtas, photographed on 18 October 2025
+hero_image_credit: David Kernan via Wikimedia Commons, CC BY 4.0. Archival photograph taken 18 October 2025; resized and cropped. No endorsement implied.
+hero_image_source: https://commons.wikimedia.org/wiki/File:Leinster_House_in_Dublin,_seat_of_the_Oireachtas.jpg
+require_pinned_hero: true
+image: /static/images/evergreen/personal-investment-account-ireland.jpg
+image_alt: Leinster House in Dublin, seat of the Oireachtas, photographed on 18 October 2025
+image_credit: David Kernan via Wikimedia Commons, CC BY 4.0. Archival photograph taken 18 October 2025; resized and cropped. No endorsement implied.
+image_source: https://commons.wikimedia.org/wiki/File:Leinster_House_in_Dublin,_seat_of_the_Oireachtas.jpg
+social_image: /static/images/evergreen/personal-investment-account-ireland.jpg
 related_tools:
   - pia-calculator
   - compound-interest-calculator
   - investment-fee-calculator
   - regular-savings-calculator
-news_image_query: "Irish person investing at home laptop investment portfolio euro financial planning natural light"
 sources:
+  - title: "Houses of the Oireachtas: Bill 98/2026 official legislative API, checked 3 December 2026. Seanad Second Stage listed for 8 December, stageCompleted false; no Act recorded."
+    url: https://api.oireachtas.ie/v1/legislation?bill_year=2026&bill_no=98
+  - title: "Revenue eBrief 142/26: standard CGT rate reduced to 31% for disposals on or after 7 October 2026. Checked 3 December 2026."
+    url: https://www.revenue.ie/en/tax-professionals/ebrief/2026/no-1422026.aspx
+  - title: "Revenue: how to calculate CGT, annual €1,270 personal exemption, allowable costs and whole-year gains. Checked 3 December 2026."
+    url: https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/how-to-calculate-cgt.aspx
+  - title: "Revenue: CGT payment and return deadlines. Checked 3 December 2026."
+    url: https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/when-and-how-do-you-pay-and-file-cgt.aspx
   - title: "Department of Finance: Individual Investment Account — Economic Impact Assessment, November 2026. Model scenarios and distributional/fiscal sensitivities; checked 17 November 2026."
     url: https://assets.gov.ie/static/documents/4c3e3964/Individual_Investment_Account_Economic_Impact_Assessment_-_November_2026.pdf
   - title: "Department of Finance: Taxation of Retail Investment — A New Path Forward for Ireland. Roadmap published 31 August 2026; checked 6 October 2026."
@@ -97,6 +116,7 @@ But there is an important caveat: **this is a proposed account, not an account y
 <a href="#pia-vs-pension">PIA vs pension</a>
 <a href="#pia-economic-assessment-2026">Government economic assessment</a>
 <a href="#pia-providers">Providers</a>
+<a href="#existing-investments">Moving existing investments</a>
 <a href="#pia-faq">FAQ</a>
 </nav>
 
@@ -104,7 +124,7 @@ But there is an important caveat: **this is a proposed account, not an account y
 
 <p><strong>Choose your next PIA step:</strong> <a href="/pia/">start at the PIA Centre</a>, <a href="/pia-calculator/">model growth and the proposed charge</a>, <a href="/pia/vs-pension/">compare PIA with a pension</a>, <a href="/pia/investment-eligibility/">check an ETF or share</a>, or <a href="/pia/providers/">check verified provider announcements</a>. Provider fees and final product details may still change.</p>
 
-<p class="pia-status"><strong>Committee-amended text verified: 19 November 2026.</strong> The official <a href="https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_a/b98a26d.pdf">Finance (No. 2) Bill 2026, No. 98a, as amended in Select Committee</a> contains proposed <em>Individual Investment Account (IIA)</em> provisions in section 27. The earlier introduced version used section 26. This verifies an amended draft, <strong>not</strong> final enactment, commencement or the latest completed parliamentary stage. The 1 July 2027 target remains conditional. Provider references retain their original source-check dates; this is not a whole-article editorial re-review.</p>
+<p class="pia-status"><strong>Legislative status checked: 3 December 2026.</strong> The <a href="https://api.oireachtas.ie/v1/legislation?bill_year=2026&amp;bill_no=98">official Oireachtas record</a>, updated on 3 December, lists Seanad Second Stage for <strong>8 December 2026</strong> and explicitly marks it <strong>not completed</strong>. The Dáil completed its final stage on 25 November. The current published <a href="https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf">Dáil-passed text, Bill No. 98b</a>, places the proposed Individual Investment Account provisions in section 31. This is a scheduled next stage, with final law and commencement not confirmed. The 1 July 2027 opening target remains subject to enactment and provider readiness. The existing-investments worked example below was also checked on 3 December; other historical source dates remain visible and this is not a whole-article editorial re-review.</p>
 
 <h2 id="pia-next-dail-stages">What changed for the investment account when the Dáil passed the Finance Bill?</h2>
 
@@ -122,7 +142,7 @@ The Minister described the changes as clarifications that "do not make significa
 
 Two opposition amendments on fees were defeated: one to make the yearly account statement show total fees in euro and as a percentage, and one asking the Minister for a report on account fees within a year. So the Bill as passed by the Dáil does not add those fee disclosures; providers' own fee terms are still unpublished.
 
-**What has not happened yet.** Passing the Dáil is not the same as becoming law. The Bill still goes to the Seanad, where the Minister has signalled a further change on information sharing between Revenue and providers when an account is opened, and then it must be signed into law; any commencement steps for the account rules would follow. None of the terms above can be relied on until then, and no provider is taking applications. The 1 July 2027 opening target remains conditional on enactment and provider readiness. Use the <a href="/pia/#pia-launch-tracker">dated PIA launch tracker</a> for milestone evidence and <a href="/pia/providers/">provider announcements</a> for product readiness. To see how fees and the 1% charge affect a long-term balance, try the <a href="/pia-calculator/">PIA calculator</a>.
+**What has not happened yet.** Passing the Dáil is not the same as becoming law. The official record checked on 3 December schedules Seanad Second Stage for 8 December, but does not record its completion. The Minister has signalled a further change on information sharing between Revenue and providers when an account is opened. Signing into law and any commencement steps still follow the parliamentary process. The 1 July 2027 opening target remains conditional on enactment and provider readiness. Use the <a href="/pia/#pia-launch-tracker">dated PIA launch tracker</a> for milestone evidence and <a href="/pia/providers/">provider announcements</a> for product readiness. To see how fees and the 1% charge affect a long-term balance, try the <a href="/pia-calculator/">PIA calculator</a>.
 
 <h2 id="pia-at-a-glance">Personal Investment Account Ireland: the rules at a glance</h2>
 
@@ -664,6 +684,40 @@ When provider terms are published, compare the **total cost of ownership**, not 
 
 In practice, using a PIA for existing holdings would mean selling them outside the account, where the normal tax rules apply (see the [investment tax guide](/wealth/investment-tax-ireland/)), then contributing cash within the €12,000 yearly limit. The in-specie transfers in the Bill apply **only between PIA providers** (see [transfers](#transfers) above). These are proposed rules until the Bill is enacted.
 
+### A €20,000 share portfolio does not become a €20,000 PIA contribution
+
+**Worked example added 3 December 2026.** Suppose an Irish tax-resident individual owns ordinary company shares worth €20,000, bought in one transaction for €12,000. They are considering a sale in a future year when a qualifying PIA is available. Assume today's standard CGT rules remain unchanged, no other gains or losses, the full €1,270 annual exemption unused, no special reliefs, no transaction costs or currency effects, and no PIA contributions already made that year. This is a cash-planning illustration, not a recommendation to sell.
+
+[Revenue confirms a standard CGT rate of 31%](https://www.revenue.ie/en/tax-professionals/ebrief/2026/no-1422026.aspx) for disposals on or after 7 October 2026. Its [calculation guidance](https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/how-to-calculate-cgt.aspx) applies tax to the gain after allowable deductions and the available annual exemption, rather than to all the sale proceeds.
+
+| If all the shares are sold | Calculation | Amount |
+|---|---|---:|
+| Cash from the sale | Assumed sale proceeds | €20,000.00 |
+| Gain before the annual exemption | €20,000 − €12,000 purchase cost | €8,000.00 |
+| Taxable gain in this example | €8,000 − €1,270 | €6,730.00 |
+| CGT to reserve outside the PIA | €6,730 × 31% | €2,086.30 |
+| Cash after reserving that tax | €20,000 − €2,086.30 | €17,913.70 |
+| Maximum contribution under the draft cap | Unused annual allowance | €12,000.00 |
+| Cash still outside after that contribution | €17,913.70 − €12,000 | €5,913.70 |
+
+The €50,000 PIA tax threshold does not increase the annual contribution cap. Nor would putting €12,000 into a PIA erase the CGT arising on the earlier sale. The example reserves the tax in cash; a person paying it from other funds would need to account for that separate cost.
+
+### Selling only €12,000 of shares can still leave less than €12,000 to invest
+
+In the same simplified example, selling 60% of the holding produces €12,000. That portion cost €7,200, so its gain is €4,800. After the unused €1,270 exemption, the taxable amount is €3,530 and assumed CGT is **€1,094.30**. Reserving that tax from the proceeds leaves **€10,905.70** for the PIA, with the remaining shares still outside it.
+
+This calculation assumes no other disposals in the tax year. The exemption is annual, not a fresh allowance for each sale. Multiple purchases, other gains, losses and allowable costs can change the result. A larger PIA contribution would require additional cash, while any later sale needs to be included in the year's overall tax calculation.
+
+### Keeping the holdings and using new money is another option
+
+You do not have to sell an existing portfolio to open a PIA. Keeping suitable holdings outside it and funding the new account from savings or future income would avoid a disposal **solely for the account move**. Existing investments would continue under their own tax rules, including any dividend or fund obligations.
+
+Compare the actual disposal cost, provider fees, available investments and how long you intend to invest. A possible future tax saving is not automatically worth crystallising today's gain. Our [PIA versus ordinary investing comparison](/pia/vs-ordinary-investing/) helps explore future scenarios; it does not calculate the tax on your existing portfolio or establish that a transfer is suitable.
+
+The figures above are for ordinary shares subject to CGT. **Do not copy the 31% rate or €1,270 exemption onto an ETF or investment fund without checking its tax classification.** Funds can fall under a different regime. Use the [investment tax guide](/wealth/investment-tax-ireland/) and the fund's documents before calculating sale proceeds available to contribute.
+
+Finally, the PIA provider's proposed account-tax service would not remove your responsibility for an earlier sale outside the account. [Revenue's current deadlines](https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/when-and-how-do-you-pay-and-file-cgt.aspx) require CGT payment by 15 December for January–November disposals, or 31 January of the next year for December disposals; the return is generally due by 31 October of the following year, including where no tax is due. Keep acquisition and sale records, reserve the tax, and check the final PIA rules before funding the account.
+
 <h2 id="account-growth">What happens if €50,000 grows to €100,000?</h2>
 
 This is one of the most useful examples because it separates **contributions**, **investment growth** and the **PIA tax base**.
@@ -950,3 +1004,5 @@ The most important fact for now is that **Budget 2027 is not the final legal tex
 Compound will keep this page as a living evergreen guide and update it when the legislation, Revenue guidance and actual PIA products are published.
 
 For the wider context, continue with [Investing in Ireland 101](/wealth/how-to-start-investing-in-ireland/), [Investment Tax in Ireland](/wealth/investment-tax-ireland/) or our [guide to choosing an investment broker](/wealth/choose-investment-broker-ireland/).
+
+*Archival cover photograph: Leinster House, seat of the Oireachtas, photographed on 18 October 2025 by David Kernan. [Original and licence record](https://commons.wikimedia.org/wiki/File:Leinster_House_in_Dublin,_seat_of_the_Oireachtas.jpg), licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Resized and cropped; the photograph does not depict a 2026 parliamentary event or imply endorsement.*

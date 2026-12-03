@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Europe/Dublin",
+  "run_type": "private_company_daily",
+  "production_branch": "claude/clever-babbage-uibieq",
+  "work_branch": "codex/compound-workflows-2026-12-03",
+  "base_sha": "eb8be3d22c8ffb8e15859183b8b428e30aa09570",
+  "target_new_articles": 3,
+  "new_article_count_prepared": 3,
+  "canonical_updates_prepared": 0,
+  "confirmed_live_new_articles": 0,
+  "confirmed_live_canonical_updates": 0,
+  "status": "prepared_pending_release_gates",
+  "prepared_at": "2026-12-03T18:14:26.172593+00:00",
+  "human_reviewed": false,
+  "editorial_review_status": "pending",
+  "verified_live": false,
+  "ads_policy": "Standard advertising enabled by existing site conventions from publication, independently of pending human review; consent and placements preserved. Loader and configured slots await parent integrated/live verification. No fill claim.",
+  "prior_publication_recovery": {
+    "checked_dates": [
+      "2026-11-24",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02"
+    ],
+    "preexisting_recovery_needed": false,
+    "evidence": "The previously held 24 November OpenAI/Cisco, Anthropic Ship and Valve drafts now appear in canonical inventory and content. Ledgers from 26 November through 2 December record verified live results; 2 December has two new articles and one canonical update. Parent checked open and recent PRs and found no competing new content. No preexisting 3 December private-company ledger or matching same-day article was present.",
+    "current_ledger_preexisting": false
+  },
+  "duplication_checks": {
+    "sources_checked": [
+      "EDITORIAL_TOPIC_INDEX.md",
+      "CONTENT_INVENTORY.md",
+      "data/content-inventory.json",
+      "content/wealth",
+      "monitoring/private-company-publications",
+      "recent/open GitHub PRs checked by parent"
+    ],
+    "lookback_days": 14,
+    "openai": "The 2 December Salesforce announcement supports a distinct CRM workflow and approval-cost analysis, separate from AWS procurement, voice pricing and developer shutdowns. The parent Salesforce article addresses buybacks, EPS, cash flow and debt.",
+    "anthropic": "Internal review disclosure and evidence chronology are distinct from auto-connect, customer deployment safeguards, IPO analysis and prior research-sabotage claims. Links the existing enterprise-controls article.",
+    "third_company": "The 3 December retry benchmark supports a distinct cost-per-accepted-task question, separate from model discount expiry, cloud sharing, EMEA investment and always-on Genie. Links the existing pricing article.",
+    "image_uniqueness": "All three source filenames were searched against existing content before creation. No other article uses these originals; photographs of the same people used previously are distinct images.",
+    "competing_workflows": "Parent confirmed separate Salesforce capital-allocation coverage and coordinates PIA, Irish news and Mag 8 streams."
+  },
+  "ledger_format_note": "Uses the existing date-directory/ledger.json convention. Historical verifier and test globs cover only top-level ledgers; original dated latest_development milestones remain intact and new facts are in summaries and this sourced ledger. This batch requires direct audit of its three exact URLs, cover and social assets, and profile backlinks.",
+  "articles": [
+    {
+      "company": "OpenAI",
+      "slug": "openai",
+      "event_date": "2026-12-02",
+      "profile_url": "https://compound.ie/companies/openai/",
+      "primary_source_urls": [
+        "https://openai.com/index/expanding-our-salesforce-partnership/",
+        "https://help.openai.com/en/articles/20001727-salesforce-plugin-in-chatgpt"
+      ],
+      "story_fingerprint": "2026-12-02-openai-salesforce-beta-crm-workflows-approval-review-net-capacity-economics",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Disrupt_SF_TechCrunch_Disrupt_2019_(48838144796).jpg",
+      "photo_download_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Disrupt_SF_TechCrunch_Disrupt_2019_%2848838144796%29.jpg",
+      "image_license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "photo_capture_date": "2019-10-03",
+      "photo_credit": "Max Morse for TechCrunch",
+      "photo_provenance": "Sam Altman, centre, with other participants at TechCrunch Disrupt San Francisco. Wikimedia source records original Flickr licence review. Archival capture date explicit. EXIF orientation applied, RGB conversion and 1600x900 crop; no subject alteration.",
+      "claim_checks": [
+        "Official announcement is dated 2 December. Enhanced Salesforce plugin is beta; Sales, Marketing and Revenue Cloud workflows, ongoing dots work, Salesforce approvals and permissions are attributed to OpenAI.",
+        "Support guide distinguishes ChatGPT plan/workspace settings/Salesforce-product access; read/write administrator controls and Salesforce-side setup required for existing Agentforce app users.",
+        "Salesforce making ChatGPT Enterprise and Codex available to developers and knowledge workers is not a disclosed paid-seat number, rollout completion, contract value or measured productivity result.",
+        "No contract value or measured financial return appears in announcement; article makes no revenue or margin forecast.",
+        "Hypothetical weekly 200 briefs: existing 200*12/60 = 40 hours; assisted 200*(5+3)/60 + 4 = 30 hours 40 minutes. Capacity released is 9 hours 20 minutes, valued at EUR466.67 with an assumed EUR50/hour, before fees. At six minutes of review the assisted process takes 40 hours 40 minutes.",
+        "Capacity is distinguished from realised cash savings; commercial thesis and pilot design are labelled Compound interpretation."
+      ],
+      "profile_update": "Appended dated beta Salesforce workflow and undisclosed-financial-effect summary. Preserved previous verified facts, dated latest_development and canonical private profile.",
+      "action": "new_article",
+      "article_path": "content/wealth/openai-salesforce-workflow-approval-economics.md",
+      "canonical_url": "https://compound.ie/wealth/openai-salesforce-workflow-approval-economics/",
+      "status": "prepared_not_live",
+      "human_reviewed": false,
+      "editorial_review_status": "pending",
+      "verified_live": false,
+      "live_http_verified": false,
+      "new_content_live_verified": false,
+      "cover_image_verified_locally": true,
+      "social_image_verified_locally": false,
+      "company_profile_backlink_verified": false,
+      "ads_presence_verified": false,
+      "independent_editorial_qa": "Passed independent automated source, arithmetic, editorial, duplication and licensed-photo review; no correction required. Human review remains pending.",
+      "original_photo_sha256": "5e8b8f5cc86d38cbb62030af0d8aeb838cbbc3c02ff89f31261753c7a8dadbd7",
+      "original_photo_dimensions": [
+        6720,
+        4480
+      ],
+      "original_photo_bytes": 3424872,
+      "photo_crop_centering": [
+        0.5,
+        0.25
+      ],
+      "local_photo": {
+        "local_file": "compound/site/static/images/evergreen/openai-salesforce-workflow-approval-economics.jpg",
+        "dimensions": [
+          1600,
+          900
+        ],
+        "bytes": 171386,
+        "sha256": "c6e2f00d20b079fed5ae98fc49cf89703406c00d3e93d368d46ce0b4aa35bc2c"
+      },
+      "required_social_asset": "/static/discover/openai-salesforce-workflow-approval-economics-16x9.webp",
+      "body_word_count": 960,
+      "metadata_and_unique_photo_checked": true,
+      "image_processor": {
+        "result": "skip:approved-custom-editorial-hero",
+        "article_bytes_unchanged": true
+      }
+    },
+    {
+      "company": "Anthropic",
+      "slug": "anthropic",
+      "event_date": "2026-12-02",
+      "profile_url": "https://compound.ie/stocks/ant/",
+      "primary_source_urls": [
+        "https://www.anthropic.com/responsible-scaling-policy",
+        "https://www.anthropic.com/document/aug-2026-risk-report-review",
+        "https://metr.org/blog/2026-11-05-rd-section-anthropic-risk-report-august-2026-review/",
+        "https://www.anthropic.com/news/ipo-close"
+      ],
+      "story_fingerprint": "2026-12-02-anthropic-ast-internal-risk-review-excerpts-august-july15-cutoff-governance-followthrough",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Jack_Clark_and_Brendan_McCord_on_at_the_Schwarzman_Centre_in_Oxford.jpg",
+      "photo_download_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Jack_Clark_and_Brendan_McCord_on_at_the_Schwarzman_Centre_in_Oxford.jpg",
+      "image_license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "photo_capture_date": "2026-05-20",
+      "photo_credit": "Mvolz",
+      "photo_provenance": "Jack Clark and Brendan McCord at Oxford Schwarzman Centre. Source caption/date and photographer own-work CC0 dedication verified. Original and final bottom-aligned crop visually inspected; no Dario Amodei. Archival capture date explicit.",
+      "claim_checks": [
+        "Policy page dates release of the review excerpts to 2 December. The underlying risk report was published on 14 August with a 15 July evidence cutoff. The internal review was written in August, and the edited excerpts are explicitly not a representative sample.",
+        "The 140-day interval is calendar arithmetic, not an assertion that all safeguards remained unchanged or an incident-reporting delay.",
+        "Authors disclose access to detailed evidence, typical circulation to governance bodies, employee status and lesser independence than external evaluators; views are theirs, not necessarily the company position.",
+        "Two omitted P0 comments are described by authors as largely reiterating already public points. The article makes no concealment allegation or claim that included issues were the most serious.",
+        "METR on 5 November agrees catastrophic risks from models as of 15 July were low, considers threshold crossing plausible and says both teams lean towards not crossed. Warning threshold is distinguished from actual harm.",
+        "ANT listed status is supported by the 20 November IPO closing announcement. Correct company-anthropic and stock-ant tags and canonical stock link; human review remains pending.",
+        "Governance criteria, cost/trust tradeoff and requested follow-up evidence are Compound analysis. No unsupported valuation or share-price inference."
+      ],
+      "profile_update": "Added the 2 December internal-review disclosure and 15 July evidence cutoff to ANT summary. Preserved Nasdaq listing/source, IPO closing fields, historical company slug and canonical stock route.",
+      "action": "new_article",
+      "article_path": "content/wealth/anthropic-risk-review-disclosure-governance.md",
+      "canonical_url": "https://compound.ie/wealth/anthropic-risk-review-disclosure-governance/",
+      "status": "prepared_not_live",
+      "human_reviewed": false,
+      "editorial_review_status": "pending",
+      "verified_live": false,
+      "live_http_verified": false,
+      "new_content_live_verified": false,
+      "cover_image_verified_locally": true,
+      "social_image_verified_locally": false,
+      "company_profile_backlink_verified": false,
+      "ads_presence_verified": false,
+      "independent_editorial_qa": "Passed independent automated source, arithmetic, editorial, duplication and licensed-photo review; no correction required. Human review remains pending.",
+      "original_photo_sha256": "801eed2bf2ba764d058d3fd06e17e2319ded15b43032f5e98e21088167f4cac4",
+      "original_photo_dimensions": [
+        3547,
+        2663
+      ],
+      "original_photo_bytes": 5797555,
+      "photo_crop_centering": [
+        0.5,
+        1.0
+      ],
+      "local_photo": {
+        "local_file": "compound/site/static/images/evergreen/anthropic-risk-review-disclosure-governance.jpg",
+        "dimensions": [
+          1600,
+          900
+        ],
+        "bytes": 311293,
+        "sha256": "ca5de53ccfd60cf48974c78ca2e2ba093d532d856cc99d0b89280b50f7c61dc4"
+      },
+      "required_social_asset": "/static/discover/anthropic-risk-review-disclosure-governance-16x9.webp",
+      "body_word_count": 930,
+      "metadata_and_unique_photo_checked": true,
+      "image_processor": {
+        "result": "skip:approved-custom-editorial-hero",
+        "article_bytes_unchanged": true
+      }
+    },
+    {
+      "company": "Databricks",
+      "slug": "databricks",
+      "event_date": "2026-12-03",
+      "profile_url": "https://compound.ie/companies/databricks/",
+      "primary_source_urls": [
+        "https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard",
+        "https://www.databricks.com/blog/benchmarking-coding-agents-databricks-multi-million-line-codebase",
+        "https://docs.databricks.com/aws/en/ai-gateway/coding-agent-model-selection",
+        "https://docs.databricks.com/aws/en/ai-gateway/coding-agent-costs"
+      ],
+      "story_fingerprint": "2026-12-03-databricks-coding-agent-five-attempts-benchmark-rankings-incremental-cost-per-success",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Databricks_CEO_and_co-founder_Ali_Ghodsi_presents_the_keynote_at_the_2026_Data_%2B_AI_Summit.jpg",
+      "photo_download_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Databricks_CEO_and_co-founder_Ali_Ghodsi_presents_the_keynote_at_the_2026_Data_%2B_AI_Summit.jpg",
+      "image_license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "photo_capture_date": "2026-06-16",
+      "photo_credit": "MockingBird45",
+      "photo_provenance": "Ali Ghodsi at the Data + AI Summit. Source caption, date and photographer own-work CC BY-SA 4.0 licence verified. Original and final top-aligned crop inspected; full head preserved. Crop explicitly offered under the same licence, with no subject alteration.",
+      "claim_checks": [
+        "Research dated 3 December 2026: up to five total attempts in the same workspace, stopping on success; feedback supplies the number of passing checks without identifying failures; 97 curated public tasks and 100 internal tasks.",
+        "On the public benchmark Sonnet 5 starts nearly 10 percentage points ahead of GPT-6 Sol, which finishes five points ahead. The GPT-6 configurations solve 55–67% more tasks, a relative increase rather than percentage points.",
+        "Footnote reports contamination in some latest public-benchmark models; last versions without detected contamination used. Internal dataset uses latest models. No universal current model ranking claimed.",
+        "Earlier 8 July benchmark costs of $2.09 per task for Sonnet 5 and $1.94 for Opus 4.8 are historical experiment results, not current vendor prices. Token use and completion caveats retained.",
+        "Hypothetical 100 tasks: EUR100/60 successes = EUR1.6667; adding EUR60 or EUR20 and 20 successes gives EUR160/80 = EUR2 or EUR120/80 = EUR1.50. Break-even extra spend = EUR100*80/60 - EUR100 = EUR33.3333, or EUR0.8333 per retried task. Expensive case marginal cost = EUR60/20 = EUR3.",
+        "Illustrative model costs exclude review, infrastructure and waiting. Cost-per-accepted-task proposal and stopping rule are Compound analysis, not a financial result from the study.",
+        "Current documentation: Smart Routing beta supports Claude Code, Codex Smart Routing paused. Budget enforcement uses estimates; requests already in progress may complete beyond threshold.",
+        "Fresh 3 December research and retry economics are distinct from the 1 December promotional-price article, which is cross-linked."
+      ],
+      "profile_update": "Added the 3 December retry-study summary and limits of cost inference. Preserved cloud-sharing and pricing facts, milestone source and canonical private profile.",
+      "action": "new_article",
+      "article_path": "content/wealth/databricks-coding-agent-retries-cost-per-task.md",
+      "canonical_url": "https://compound.ie/wealth/databricks-coding-agent-retries-cost-per-task/",
+      "status": "prepared_not_live",
+      "human_reviewed": false,
+      "editorial_review_status": "pending",
+      "verified_live": false,
+      "live_http_verified": false,
+      "new_content_live_verified": false,
+      "cover_image_verified_locally": true,
+      "social_image_verified_locally": false,
+      "company_profile_backlink_verified": false,
+      "ads_presence_verified": false,
+      "independent_editorial_qa": "Passed independent automated source, arithmetic, editorial, duplication and licensed-photo review; no correction required. Human review remains pending.",
+      "original_photo_sha256": "cdf2792d0275623c6da83100ffbeabe22f3f90ad902c379c27ae8e5ecd393a6b",
+      "original_photo_dimensions": [
+        5808,
+        3872
+      ],
+      "original_photo_bytes": 1607308,
+      "photo_crop_centering": [
+        0.5,
+        0.0
+      ],
+      "local_photo": {
+        "local_file": "compound/site/static/images/evergreen/databricks-coding-agent-retries-cost-per-task.jpg",
+        "dimensions": [
+          1600,
+          900
+        ],
+        "bytes": 120115,
+        "sha256": "9ed0f57f8242f6fe6cfcdc5b75d2675e04461e63442678b23a31d17c1c7725c7"
+      },
+      "required_social_asset": "/static/discover/databricks-coding-agent-retries-cost-per-task-16x9.webp",
+      "body_word_count": 975,
+      "metadata_and_unique_photo_checked": true,
+      "image_processor": {
+        "result": "skip:approved-custom-editorial-hero",
+        "article_bytes_unchanged": true
+      }
+    }
+  ],
+  "local_validation": {
+    "result": "17 passed in 13.19 seconds",
+    "command": "PYTHONPATH=. /workspace/scratch/07e82781bddc/compound-env/bin/python -m pytest -q tests/test_private_company_daily_2026_11_12.py tests/test_private_company_2026_11_23.py tests/test_content_internal_links.py tests/test_company_watchlist.py",
+    "scope": "Historical source/date checks, current internal links and watchlist behavior passed. No tests changed. Integrated rendering and live publication proof remain pending.",
+    "photo_review": "All three actual originals and final 1600x900 covers visually inspected; date, subject, credit, licence and adaptation labels match sources. No Dario Amodei in Anthropic photograph. Rendered social derivatives await parent build.",
+    "arithmetic": "Hypothetical calculations independently recomputed; July 15 to December 2 is 140 calendar days.",
+    "image_processor": "All three approved local covers accepted without article mutation or network/API calls; missing pinned files retain existing fail-closed behavior."
+  },
+  "independent_editorial_qa": {
+    "status": "passed",
+    "type": "Independent automated editorial, primary-source, arithmetic, duplication and licensed-photo review",
+    "reviewer": "separate Irish-news workflow agent",
+    "human_reviewed": false,
+    "notes": "Independent reviewer reopened OpenAI announcement and support guide; Anthropic policy page, internal-review PDF, METR external review and IPO closing; both Databricks studies and current routing/cost documentation. Confirmed event dates, study limits, financial distinctions, all hypothetical arithmetic and the 140-day interval. Inspected all three original photographs and final 1600x900 crops and corroborated licences/capture dates. Unique sources and distinct search intents checked. No factual correction required. Rendered social images, ad configuration and live pages remain pending."
+  },
+  "release_gates_pending": [
+    "Integrated image processor, build and rendered article/profile/advertising validation",
+    "Successful required test and performance jobs for current PR head and reconciled base",
+    "Merge/deployment",
+    "Fetch and inspect live canonical, cover, actual OG/Twitter, profile backlinks, sitemap/discovery and ad configuration"
+  ]
+}

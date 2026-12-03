@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-03",
+  "edition": "morning",
+  "timezone": "Europe/Dublin",
+  "run_trigger": "Manual catch-up run requested by publisher; morning-edition allocation, executed in the evening.",
+  "news_search_cutoff": "2026-12-03T18:12:54+00:00",
+  "maximum_new_articles": 3,
+  "selected_new_articles": 2,
+  "selected_substantive_updates": 1,
+  "confirmed_live_new_articles": 0,
+  "confirmed_live_substantive_updates": 0,
+  "status": "prepared_pending_independent_qa_and_deployment",
+  "base_commit": "eb8be3d22c8ffb8e15859183b8b428e30aa09570",
+  "duplication_check": {
+    "sources_checked": [
+      "AGENTS.md",
+      "EDITORIAL_TOPIC_INDEX.md",
+      "CONTENT_INVENTORY.md",
+      "data/content-inventory.json",
+      "Current publishing-branch article sources and tools",
+      "https://compound.ie/news/ (live index including previous 14 days)",
+      "https://compound.ie/news/irish-gift-voucher-rights-ccpc-2026/",
+      "https://compound.ie/news/ireland-employment-q3-2026-underemployment/",
+      "monitoring/irish-finance-publications/2026-12-02.json",
+      "Concurrent PIA and company workflow coordination through parent agent"
+    ],
+    "result": "Two distinct new analyses selected; credit-note intent overlaps existing gift-voucher guide and is updated there. Current releases are dated 2 December. No new 3 December Irish-money ledger was present when work began.",
+    "open_pull_request_check": "Integrating agent checked the open pull-request list and confirmed no competing content for any selected Irish topic."
+  },
+  "articles": [
+    {
+      "edition": "morning",
+      "status": "prepared_pending_independent_qa_and_deployment",
+      "verified_live": false,
+      "live_http_verified": false,
+      "human_reviewed": false,
+      "editorial_review_status": "pending",
+      "independent_editorial_qa": "Pending independent review by integrating agent before publication.",
+      "live_check": {
+        "status": "pending",
+        "reason": "Integrating agent owns build, PR checks, deployment and canonical-URL/hero/social/ad verification."
+      },
+      "topic": "Irish Unemployment Holds at 4.7% as the Jobless Count Falls by 2,600",
+      "fingerprint": "20261203-ireland-november-unemployment-2026",
+      "canonical_url": "https://compound.ie/news/ireland-november-unemployment-2026/",
+      "source_path": "content/wealth/ireland-november-unemployment-2026.md",
+      "action": "new_article",
+      "publication_date": "2026-12-03",
+      "research_checked": "2026-12-03",
+      "primary_sources": [
+        "https://www.cso.ie/en/releasesandpublications/ep/p-mue/monthlyunemploymentnovember2026/",
+        "https://www.cso.ie/en/releasesandpublications/ep/p-mue/monthlyunemploymentnovember2026/backgroundnotes/"
+      ],
+      "image_path": "compound/site/static/images/evergreen/ireland-november-unemployment-2026.jpg",
+      "image_source": "https://www.flickr.com/photos/infomatique/30547799386",
+      "image_credit": "William Murphy / Flickr, CC BY-SA 2.0. Archival photograph taken 13 July 2016; cropped and resized under the same licence. The photograph does not depict November 2026 jobseekers.",
+      "image_dimensions": [
+        1600,
+        900
+      ],
+      "image_sha256": "51746f3ee24eb904e267faae7f7b582c3215346c1c07291ae5690a8813a81a33",
+      "source_sha256_at_preparation": "fa33e866bd2ac3b28b0098b8b578f65a0b7447380fe00cf4ae6daa9646007fcd",
+      "local_validation": {
+        "frontmatter_and_canonical": "passed",
+        "image_and_social_metadata": "passed",
+        "image_processor": "skip:approved-custom-editorial-hero",
+        "image_processor_mutated_article": false,
+        "final_photo_visually_inspected": true,
+        "ads_disabled_in_frontmatter": false
+      },
+      "news_event": "CSO Monthly Unemployment November 2026, published 2 December 2026 at 11:00 Europe/Dublin; the reference month is November 2026.",
+      "distinct_thesis": "Read a falling estimated headcount alongside an unchanged rounded unemployment rate and a forecast/revision caveat; translate income uncertainty into an explicit household cash-gap calculation.",
+      "duplicate_check": "Q3 employment/underemployment article covers quarterly labour-market breadth and insufficient hours; October Live Register article covers administrative benefit claims. Neither answers the November monthly estimate question. Both are linked as complementary context. No new credit-note page created.",
+      "claim_checks": [
+        "CSO latest vintage: seasonally adjusted unemployed 135,900 in November 2025, 142,600 in October 2026, 140,000 in November 2026; respective rates 4.6%, 4.7%, 4.7%. Monthly change -2,600; annual change +4,100.",
+        "Youth ages 15-24: 11.6% October to 11.7% November; ages 25-74: 3.8% to 3.6%. Article does not apply the youth rate to every person of that age.",
+        "Quarterly Labour Force Survey benchmarks incorporated through Q3 2026/September. October and November estimates forecast and subject to revision; latest October revision used consistently.",
+        "Background notes describe monthly Live Register indicator combined with quarterly LFS benchmarks and seasonal adjustment. Article does not equate 2,600 fewer unemployed with 2,600 jobs created, or compare the unadjusted quarterly rate directly with the adjusted monthly rate.",
+        "Illustrative cash budget: €2,200 essentials - €1,400 confirmed reliable household income = €800 monthly gap; €4,000 accessible savings / €800 = five months before irregular expenses. At zero income €4,000 / €2,200 = 1.818..., rounded 1.8 months. No benefit entitlement or unemployment-duration forecast assumed."
+      ],
+      "image_original_file": "https://live.staticflickr.com/8662/30547799386_cb5e1352e6_k.jpg",
+      "image_licence": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "image_licence_evidence": "Flickr photograph page identifies William Murphy, capture date 13 July 2016, and links CC BY-SA 2.0; its HTML provides the downloaded 2048px size URL. Source metadata and actual downloaded photograph inspected.",
+      "image_original_dimensions": [
+        2048,
+        1366
+      ],
+      "image_original_sha256": "bc01fe41d8c294a0c9038589fbd301624f100484f2127428154081adae41c455",
+      "image_processing": "Licensed source photo cropped from the top to 16:9 to retain the lion sculpture, then resized to 1600x900 JPEG; no synthetic content. Final crop inspected; pinned local original is immutable under the existing image processor.",
+      "original_photo_visually_inspected": true
+    },
+    {
+      "edition": "morning",
+      "status": "prepared_pending_independent_qa_and_deployment",
+      "verified_live": false,
+      "live_http_verified": false,
+      "human_reviewed": false,
+      "editorial_review_status": "pending",
+      "independent_editorial_qa": "Pending independent review by integrating agent before publication.",
+      "live_check": {
+        "status": "pending",
+        "reason": "Integrating agent owns build, PR checks, deployment and canonical-URL/hero/social/ad verification."
+      },
+      "topic": "Ireland's €73.1bn Social-Protection Total: Cash, Care and Housing Explained",
+      "fingerprint": "20261203-irish-social-protection-2025-cash-services",
+      "canonical_url": "https://compound.ie/news/irish-social-protection-2025-cash-services/",
+      "source_path": "content/wealth/irish-social-protection-2025-cash-services.md",
+      "action": "new_article",
+      "publication_date": "2026-12-03",
+      "research_checked": "2026-12-03",
+      "primary_sources": [
+        "https://www.cso.ie/en/releasesandpublications/ep/p-spei/socialprotectionexpenditureinireland2025/keyfindings/",
+        "https://www.cso.ie/en/releasesandpublications/ep/p-spei/socialprotectionexpenditureinireland2025/mainresults/",
+        "https://www.cso.ie/en/releasesandpublications/ep/p-spei/socialprotectionexpenditureinireland2025/backgroundnotes/"
+      ],
+      "image_path": "compound/site/static/images/evergreen/irish-social-protection-2025-cash-services.jpg",
+      "image_source": "https://commons.wikimedia.org/wiki/File:St._James's_Hospital,_Dublin_(2019).jpg",
+      "image_credit": "Darren J. Prior / Wikimedia Commons, CC BY-SA 4.0. Archival photograph taken 12 April 2019; cropped and resized under the same licence. Healthcare is one component of the national statistics; this is not a photograph of the 2026 release.",
+      "image_dimensions": [
+        1600,
+        900
+      ],
+      "image_sha256": "b06ec7cca40b32a2f1f9dff009e4bd2826231718d827dee35613527818fa8695",
+      "source_sha256_at_preparation": "91cc81f7fd34dddfb04b251857108884afb6c56f9bc2c56850948a0edaa06fcd",
+      "local_validation": {
+        "frontmatter_and_canonical": "passed",
+        "image_and_social_metadata": "passed",
+        "image_processor": "skip:approved-custom-editorial-hero",
+        "image_processor_mutated_article": false,
+        "final_photo_visually_inspected": true,
+        "ads_disabled_in_frontmatter": false
+      },
+      "news_event": "CSO Social Protection Expenditure in Ireland 2025, preliminary annual data published 2 December 2026 at 11:00 Europe/Dublin. Article distinguishes 2025 spending from its 2026 release and from any future entitlement.",
+      "distinct_thesis": "Original reconciliation of cash benefits, benefits in kind and administration explains the broad public-and-private total, the two growth rates, and why national spending cannot be treated as personal spendable income.",
+      "duplicate_check": "No existing article with the 2025 ESSPROS cash/in-kind/administration decomposition found in current content/inventory or live news index. Existing welfare/pension guides explain individual eligibility and rates; those are not replaced. PIA and concurrent company workflows cover separate topics.",
+      "claim_checks": [
+        "Key findings: 2025 social-protection expenditure €73.1bn; +€3.1bn/+4.5% versus 2024. Sickness/healthcare plus old-age functions €51.3bn or 70.2% of total expenditure. Preliminary estimates, not newly announced household payment rates.",
+        "Table 1.2 units €million: non-means-tested cash 26,260 + means-tested cash 9,339 = 35,599; non-means-tested in-kind 26,725 + means-tested in-kind 8,316 = 35,041; administration 2,441; grand total 73,081.",
+        "Benefits total 35,599 + 35,041 = 70,640. In-kind share of benefits 35,041 / 70,640 * 100 = 49.605...%, rounded 49.6%. Denominator excludes administration.",
+        "Main results/Table 1.1: benefits excluding administration €70.640bn versus €68.417bn in 2024, +3.2%; headline including administration +4.5%. Article explicitly reconciles the definitions.",
+        "Background notes: public/private schemes, occupational pensions, public health, government employment benefits, DSP and Social Insurance Fund; direct-transfer statistics exclude benefits delivered through the fiscal system. Cash, reimbursements and direct goods/services have different household cash-flow implications.",
+        "Background notes explicitly exclude inseparable internal running costs from recorded administrative costs for some schemes; administration share alone is not used as an efficiency rating.",
+        "Hypothetical household example: €120 paid less €40 reimbursed = €80 net cost. Counting both lower net expenditure and the same reimbursement as income would double count it."
+      ],
+      "image_original_file": "https://upload.wikimedia.org/wikipedia/commons/f/f0/St._James's_Hospital,_Dublin_(2019).jpg",
+      "image_licence": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "image_licence_evidence": "Commons file page identifies Darren J. Prior, capture date 12 April 2019 and CC BY-SA 4.0. Original source page and downloaded 2590x1454 photograph inspected. Archive date and same-licence crop attribution shown in metadata.",
+      "image_original_dimensions": [
+        2590,
+        1454
+      ],
+      "image_original_sha256": "3fbdd8c357625d25d72fabea5e41489c0ecfeea83f542e6d220d74ad493b406a",
+      "image_processing": "Centre crop to exact 16:9 and resize to 1600x900 JPEG. Campus sign remains fully visible. No synthetic image alterations; final photo inspected and matching local hero/social paths pinned.",
+      "original_photo_visually_inspected": true
+    },
+    {
+      "edition": "morning",
+      "status": "prepared_pending_independent_qa_and_deployment",
+      "verified_live": false,
+      "live_http_verified": false,
+      "human_reviewed": false,
+      "editorial_review_status": "pending",
+      "independent_editorial_qa": "Pending independent review by integrating agent before publication.",
+      "live_check": {
+        "status": "pending",
+        "reason": "Integrating agent owns build, PR checks, deployment and canonical-URL/hero/social/ad verification."
+      },
+      "topic": "Gift Voucher Problems: The Rights Irish Shoppers Can Actually Enforce",
+      "fingerprint": "20261203-irish-gift-voucher-rights-ccpc-2026",
+      "canonical_url": "https://compound.ie/news/irish-gift-voucher-rights-ccpc-2026/",
+      "source_path": "content/wealth/irish-gift-voucher-rights-ccpc-2026.md",
+      "action": "substantive_canonical_update",
+      "publication_date": "2026-11-22",
+      "research_checked": "2026-12-03",
+      "primary_sources": [
+        "https://www.ccpc.ie/news-and-media/news/article/2026/12/02/what-are-my-rights-when-it-comes-to-a-credit-note",
+        "https://www.ccpc.ie/consumer-advice/faulty-products-and-goods/faulty-goods-faqs",
+        "https://www.ccpc.ie/news-and-media/news/article/2026/11/20/traders-told-to-fix-gift-voucher-faults",
+        "https://www.ccpc.ie/information-for-businesses/selling-goods-and-services/gift-vouchers",
+        "https://www.irishstatutebook.ie/eli/2019/act/38/enacted/en/html",
+        "https://www.ccpc.ie/news-and-media/news/article/2026/07/06/jd-sports-to-honour-over-5-000-expired-vouchers-worth-almost--250-000-to-irish-consumers--following-ccpc-intervention"
+      ],
+      "image_path": "compound/site/static/images/evergreen/irish-gift-voucher-rights-ccpc-2026.jpg",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Gift_card_assortment.jpg",
+      "image_credit": "Tom Eppenberger Jr.; colour-corrected by Daniel Case / Wikimedia Commons, CC BY 2.0. Photograph taken 13 January 2007; cropped for presentation. Brand names shown are illustrative and are not connected with the CCPC action.",
+      "image_dimensions": [
+        1600,
+        900
+      ],
+      "image_sha256": "573bce03007885cf31e30fdf6b2cde712c165e6a7443b5a288fba8652186db29",
+      "source_sha256_at_preparation": "2c93088be55cc11274cf8f2a478f6335028f7117816f6b97fcc87d6d71debcaa",
+      "local_validation": {
+        "frontmatter_and_canonical": "passed",
+        "image_and_social_metadata": "passed",
+        "image_processor": "skip:approved-custom-editorial-hero",
+        "image_processor_mutated_article": false,
+        "final_photo_visually_inspected": true,
+        "ads_disabled_in_frontmatter": false
+      },
+      "news_event": "CCPC credit-note guidance posted 2 December 2026, originally published in the Sunday Independent on 29 November. Canonical update clearly identifies both dates and retains 22 November publication date.",
+      "distinct_thesis": "Expand the established gift-voucher guide with a concrete distinction between a purchased voucher, a voluntary in-store return credit note, and the remedies for faulty goods; clarify the previous JD Sports example using the original undertaking announcement.",
+      "duplicate_check": "Existing gift-voucher canonical already lists returned-goods vouchers as excluded. A new credit-note URL would overlap, so a substantive section and better source-specific JD Sports account were added to the original page instead.",
+      "claim_checks": [
+        "CCPC 2 December article: credit notes/vouchers provided for returned goods are outside the five-year gift-voucher rule; a non-faulty in-store item that does not fit generally carries no automatic return/refund right. Voluntary store policy can specify credit-note deadlines. Goodwill extension is a request, not an automatic right.",
+        "Faulty-goods FAQ: credit note cannot be forced instead of the applicable statutory remedy; early rejection/refund rights within 30 days and later repair/replacement/refund rules are distinguished. Voluntary acceptance of store credit remains possible.",
+        "Equal €150 purchased-voucher and return-credit-note example is hypothetical and shows differing statutory protection without claiming a particular shop policy.",
+        "Current CCPC business gift-voucher guidance and 20 November warning checked for five-year validity, durable-medium disclosure, multiple vouchers, partial spending, balance above €1, named-voucher correction and listed exclusions.",
+        "July 6 primary JD Sports announcement specifies reissuing 5,604 cards with cancelled balances totalling €246,859; deadline 4 January 2027. Old shorthand suggesting completed refunds replaced with accurate replacement-card undertaking and no claim of already-completed cash refunds.",
+        "Original article date and canonical URL retained; research_checked reflects substantive research/update on 3 December. Original gift-voucher arithmetic €100-€63=€37 retained."
+      ],
+      "image_licence": "https://creativecommons.org/licenses/by/2.0/",
+      "image_processing": "Existing canonical approved local photograph retained and visually inspected. No new article or repeated new cover created.",
+      "original_photo_visually_inspected": "Previously approved canonical asset; final existing crop re-inspected in this run."
+    }
+  ],
+  "maintenance_changes": [],
+  "skipped": [
+    {
+      "topic": "Third new Irish money-news article",
+      "status": "skipped_no_quota_padding",
+      "reason": "The worthwhile CCPC development belongs in an existing canonical guide. Updates are counted separately from new articles; no replacement filler was created."
+    }
+  ],
+  "held": [
+    {
+      "topic": "Christmas 2026 welfare collection/payment calendar",
+      "status": "held_unverified_sources",
+      "reason": "The official full calendar could not be retrieved reliably; gov.ie access returned HTTP 403 and secondary accounts conflicted. A Christmas Bonus regulation alone does not establish every holiday payment or collection date. No article or dates published from this lead."
+    }
+  ],
+  "validation": {
+    "preparation_completed_at": "2026-12-03T18:12:54+00:00",
+    "source_and_arithmetic_checks": "passed authoring-agent review; independent QA pending",
+    "frontmatter_parse_and_required_metadata": "passed for all three files",
+    "pinned_image_processor": "passed; all three returned skip:approved-custom-editorial-hero and source bytes were unchanged",
+    "photography": "Two distinct licensed archival photos downloaded; source metadata, original pixels and final 1600x900 crops inspected. Existing canonical gift-card crop retained and inspected.",
+    "image_source_reuse_search": "No use of either new original photo source URL found in other article sources.",
+    "internal_links": "Targets found in existing editorial index/content inventory; rendered HTTP validation remains pending.",
+    "standard_ads": "No suppressing frontmatter added; standard ads and consent templates untouched. Rendered loader and slot verification assigned to integrating agent.",
+    "build": "pending integrating agent",
+    "independent_editorial_qa": "pending",
+    "deployment": "pending",
+    "live_urls": "not yet fetched after deployment",
+    "human_reviewed": false
+  },
+  "independent_editorial_qa": {
+    "status": "passed",
+    "type": "Independent automated source, arithmetic, dates, duplication and licensed-photo review",
+    "date": "2026-12-03",
+    "human_reviewed": false,
+    "notes": "CSO statistics and denominators, CCPC credit-note and JD Sports undertaking, Revenue CGT examples and Oireachtas incomplete Seanad milestone independently verified. Original canonical publication dates retained."
+  }
+}

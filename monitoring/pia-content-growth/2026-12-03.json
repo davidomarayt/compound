@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Europe/Dublin",
+  "trigger": "publisher immediate workflow run",
+  "run_type": "pia_content_growth",
+  "action": "substantive_existing_canonical_update_and_material_launch_tracker_update",
+  "status": "prepared_pending_integrated_qa_and_publication",
+  "publication_state": "prepared_not_live",
+  "article_path": "content/wealth/personal-investment-account-ireland.md",
+  "canonical_url": "https://compound.ie/wealth/personal-investment-account-ireland/",
+  "updated_section_url": "https://compound.ie/wealth/personal-investment-account-ireland/#existing-investments",
+  "tracker_url": "https://compound.ie/pia/#pia-launch-tracker",
+  "topic_fingerprint": "2026-12-03-seanad-second-stage-scheduled-8-dec-not-completed-plus-existing-shares-sale-cgt-reserve-versus-pia-contribution-cap",
+  "proposed_change": "Update existing-investments section with a worked full-sale and partial-sale cash budget, annual CGT exemption, tax-reserve and contribution-cap distinction, and retaining existing investments while funding from new cash. Record newly scheduled Seanad Second Stage accurately in the canonical guide and existing unverified final-law tracker milestone. Replace generic legacy cover with verified archival Leinster House photograph.",
+  "new_articles_prepared": 0,
+  "canonical_updates_prepared": 1,
+  "new_articles_published": 0,
+  "confirmed_live_new_articles": 0,
+  "confirmed_live_canonical_updates": 0,
+  "verified_live": false,
+  "live_http_verified": false,
+  "deduplication": {
+    "inputs_read": [
+      "AGENTS.md",
+      "EDITORIAL_TOPIC_INDEX.md",
+      "CONTENT_INVENTORY.md",
+      "data/content-inventory.json",
+      "content/wealth/personal-investment-account-ireland.md",
+      "content/pages/pia-invest-now-or-wait.md",
+      "content/wealth/pia-dividend-vs-growth-portfolio.md",
+      "content/pages/pia-vs-pension.md",
+      "content/pages/pia-daily-valuation.md",
+      "content/pia-launch-tracker.yml",
+      "content/pia-providers.yml",
+      "monitoring/pia-content-growth/2026-12-02.json"
+    ],
+    "last_30_days_ledgers_reviewed": true,
+    "same_day_ledger_before_run": false,
+    "decision": "Provider switching and cash-only funding already covered in the 30 November canonical update; foreign withholding has its own existing calculator article. Keep the established URL and expand the cash-only section with tax-reserve arithmetic instead of creating a competing article. No loss/failure/death/emigration article created.",
+    "pending_pr_check": "Parent owns cross-workflow coordination and final open-PR check; no separate PR created by this worker."
+  },
+  "prior_publication_recovery": {
+    "latest_run": "2026-12-02 published_verified_live",
+    "live_baseline_fetched": "https://compound.ie/wealth/personal-investment-account-ireland/",
+    "previous_canonical_passages_present": [
+      "Economic assessment: 110 billion",
+      "25 November Dail passage",
+      "In-specie provider-transfer explanation",
+      "8355 transfer worked example",
+      "Provider-failure article link"
+    ],
+    "new_fingerprint_absent_before_edit": "8 December 2026",
+    "baseline_html_sha256": "4fa29ad762aa128d658124b27ebf9735472bc7a21dc40153b5cb48e74224028f",
+    "note": "Later live canonical HTML contains the previously prepared cumulative changes. This source worker has not re-certified old page-specific deployment/ad/image evidence; parent owns integrated release verification."
+  },
+  "source_urls": [
+    "https://api.oireachtas.ie/v1/legislation?bill_year=2026&bill_no=98",
+    "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf",
+    "https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx",
+    "https://www.revenue.ie/en/tax-professionals/ebrief/2026/no-1422026.aspx",
+    "https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/how-to-calculate-cgt.aspx",
+    "https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/when-and-how-do-you-pay-and-file-cgt.aspx",
+    "https://www.revenue.ie/en/companies-and-charities/financial-services/collective-investment-vehicles/funds.aspx",
+    "https://www.revenue.ie/en/tax-professionals/ebrief/2026/no-0162026.aspx"
+  ],
+  "claim_checks": [
+    {
+      "claim": "Current legislative stage is scheduled, not completed or enacted",
+      "source": "https://api.oireachtas.ie/v1/legislation?bill_year=2026&bill_no=98",
+      "evidence": {
+        "lastUpdated": "2026-12-03T10:10:58.730000+00:00",
+        "mostRecentStage": "Seanad Second Stage",
+        "date": "2026-12-08",
+        "stageCompleted": false,
+        "stageOutcome": "Current",
+        "act": null,
+        "latest_completed_stage": "Dail Fifth Stage, 2026-11-25",
+        "normalized_response_sha256": "363e6971d16c384e2d42dfcc373c992f018146891ada4cb934ca2d803a126d0b"
+      }
+    },
+    {
+      "claim": "Cash contributions, eligible investment acquisition and annual cap",
+      "source": "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf",
+      "location": "Dail-passed Bill section 31; proposed sections 747H and 747L(2)(c)-(f), printed pages 67, 77-78",
+      "check": "Existing account-to-account transfer provisions remain distinct from funding a first PIA with an ordinary brokerage portfolio."
+    },
+    {
+      "claim": "Standard CGT 31% from 7 October 2026",
+      "source": "https://www.revenue.ie/en/tax-professionals/ebrief/2026/no-1422026.aspx",
+      "published": "2026-10-06",
+      "effective": "2026-10-07",
+      "check": "Future sale example explicitly assumes current rules remain unchanged."
+    },
+    {
+      "claim": "1270 annual individual CGT exemption; gain calculation and whole-year aggregation",
+      "source": "https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/how-to-calculate-cgt.aspx",
+      "published": "2026-10-07",
+      "check": "Both scenarios are alternatives and expressly assume no other gains/losses, unused exemption, no transaction/currency costs or special reliefs. Exemption is not repeated per sale."
+    },
+    {
+      "claim": "CGT payment and return dates for ordinary share disposals remain separate from PIA account-tax administration",
+      "source": "https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/when-and-how-do-you-pay-and-file-cgt.aspx",
+      "published": "2026-10-27",
+      "check": "Jan-Nov disposals pay 15 Dec; December disposals pay 31 Jan following; return 31 Oct following even if no tax due. Future rules must be rechecked."
+    },
+    {
+      "claim": "Do not apply ordinary-share CGT example automatically to funds/ETFs",
+      "source": "https://www.revenue.ie/en/companies-and-charities/financial-services/collective-investment-vehicles/funds.aspx",
+      "check": "Fund tax depends on classification/domicile. No fund-specific rate is asserted in the new worked example."
+    }
+  ],
+  "arithmetic_checks": {
+    "method": "Independently recomputed with Python decimal.Decimal",
+    "full_sale_gain": "20000 - 12000 = 8000",
+    "full_sale_taxable_gain": "8000 - 1270 = 6730",
+    "full_sale_cgt": "6730 * 0.31 = 2086.30",
+    "cash_after_tax_reserve": "20000 - 2086.30 = 17913.70",
+    "remaining_outside_after_pia_contribution": "17913.70 - 12000 = 5913.70",
+    "partial_sale_cost": "12000 * 0.60 = 7200",
+    "partial_sale_gain": "12000 - 7200 = 4800",
+    "partial_sale_cgt": "(4800 - 1270) * 0.31 = 1094.30",
+    "partial_sale_available_cash": "12000 - 1094.30 = 10905.70",
+    "result": "passed"
+  },
+  "launch_tracker_review": {
+    "material_change_found": true,
+    "change": "Official record now schedules Seanad Second Stage for 8 December; no completion or Act. Update the existing unverified final-law milestone, headline and next checkpoint.",
+    "item_checked_date": "2026-12-03",
+    "global_checked_date_preserved": "2026-11-26",
+    "global_date_reason": "This run rechecked current legislative status, Revenue launch notice and provider pages, but did not reverify every historic tracker source; no cosmetic global refresh.",
+    "provider_source_urls_checked": [
+      "https://www.aib.ie/make-a-plan/investments/personal-investment-account",
+      "https://personalbanking.bankofireland.com/save-and-invest/investments/personal-investment-account/",
+      "https://www.irishlife.ie/investments/pia/",
+      "https://www.ptsb.ie/saving-and-investing/investments/state-investment-account/",
+      "https://www.zurich.ie/blog/a-guide-to-irelands-new-investment-account/",
+      "https://www.newireland.ie/investments/individual-investment-account-faqs/"
+    ],
+    "provider_result": "Retrieved first-party pages still describe planned July 2027 availability. Irish Life registration of interest is not an account opening. No new complete product-specific fee schedule or verified open account found in those pages; provider data and its check dates remain unchanged.",
+    "revenue_result": "7 October technical forum notice still makes 1 July 2027 opening subject to enactment.",
+    "blocked_sources": [
+      "Oireachtas public Bill and debate HTML were inaccessible through web retrieval; official legislative JSON and Dail-passed PDF were retrieved successfully."
+    ],
+    "provider_data_changed": false
+  },
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Leinster_House_in_Dublin,_seat_of_the_Oireachtas.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Leinster_House_in_Dublin,_seat_of_the_Oireachtas.jpg",
+    "credit": "David Kernan",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "photographed": "2025-10-18",
+    "subject": "Leinster House, seat of the Oireachtas, Dublin",
+    "provenance": "Commons own-work record, EXIF date and photographer attribution checked. Relevant legislative location; explicitly archival and not represented as a 2026 parliamentary event.",
+    "source_dimensions": [
+      5748,
+      3832
+    ],
+    "original_sha256": "91e90e5e0420d1dd57d936b4605b59e5f6755b3b88a3e4997fc975293b704a25",
+    "local_path": "compound/site/static/images/evergreen/personal-investment-account-ireland.jpg",
+    "dimensions": [
+      1600,
+      900
+    ],
+    "bytes": 368148,
+    "sha256": "324992117f064a1d02285adb0fd6d72d51afca7c1c1f66d17ec29c23a73eba23",
+    "processing": "EXIF transpose and RGB conversion; centered 16:9 crop and downsize with Pillow LANCZOS; JPEG quality91. Real photographic content preserved; no AI editing.",
+    "authentic_source_visually_inspected": true,
+    "source_review_method": "1200x800 downsample retaining the entire original composition",
+    "final_local_crop_visually_inspected": true,
+    "unique_source_checked_against_repo": true,
+    "required_pinned_hero": true,
+    "rendered_hero_and_social_pending": true
+  },
+  "review": {
+    "human_reviewed": false,
+    "human_reviewed_by": null,
+    "editorial_review_status": "pending",
+    "existing_reviewed_date_preserved": "2026-11-07",
+    "original_publication_date_preserved": "2026-09-25",
+    "research_checked": "2026-12-03",
+    "scope_note_visible": true
+  },
+  "advertising": {
+    "standard_ads_required_from_publication": true,
+    "ad_or_consent_settings_changed": false,
+    "rendered_ad_loader_and_slots_verified": false,
+    "verification_owner": "parent integrated build/live checks",
+    "ad_fill_claimed": false
+  },
+  "local_checks": {
+    "arithmetic": "passed",
+    "frontmatter_and_tracker_loader": "passed",
+    "source_word_count_existing_investments_section": 898,
+    "test_status": "passed",
+    "tests": {
+      "command": "compound-env/bin/python -m pytest -q tests/test_pia_legislative_status_editorial.py tests/test_pia_withdrawal_allowance_editorial.py tests/test_pia_tracker.py tests/test_pia_launch_tracker.py",
+      "passed": 20,
+      "elapsed_seconds": 1.34
+    }
+  },
+  "release_gates_pending": [
+    "Independent source/editorial QA",
+    "Integrated full tests and static build",
+    "Rendered canonical/metadata/internal-link and pinned hero/social/ad checks",
+    "GitHub PR CI and validated merge",
+    "Successful production deployment",
+    "Actual updated live HTML fingerprint, social/hero images and ad loader verification"
+  ],
+  "prepared_at": "2026-12-03T18:09:21.716804+00:00",
+  "independent_editorial_qa": {
+    "status": "passed",
+    "type": "Independent automated source, arithmetic, dates, duplication and licensed-photo review",
+    "date": "2026-12-03",
+    "human_reviewed": false,
+    "notes": "CSO statistics and denominators, CCPC credit-note and JD Sports undertaking, Revenue CGT examples and Oireachtas incomplete Seanad milestone independently verified. Original canonical publication dates retained."
+  }
+}
