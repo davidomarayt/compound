@@ -13,7 +13,7 @@ author: Compound Research
 social: {enabled: false}
 summary: Hormel’s larger sales outlook includes the Brakebush acquisition, while financing and other costs weigh on earnings. We examine the difference between expansion and returns.
 meta_description: Hormel’s larger sales outlook includes the Brakebush acquisition, while financing and other costs weigh on earnings. We examine the difference between expansion and returns.
-tags: [wealth, stocks, company-research, stock-hrl, hormel, acquisitions]
+tags: [wealth, stocks, company-research, stock-hrl, hrl, hormel, acquisitions]
 image: /static/images/evergreen/hormel-brakebush-growth-earnings.jpg
 social_image: /static/images/evergreen/hormel-brakebush-growth-earnings.jpg
 image_alt: Hormel SPAM products on shop shelves in Naha, Japan, on 8 September 2015. Archival photograph of the existing branded-food portfolio.

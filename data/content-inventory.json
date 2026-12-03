@@ -2298,6 +2298,7 @@
           "stocks",
           "company-research",
           "stock-dg",
+          "dg",
           "dollar-general",
           "retail"
         ],
@@ -3255,6 +3256,7 @@
           "stocks",
           "company-research",
           "stock-hrl",
+          "hrl",
           "hormel",
           "acquisitions"
         ],
@@ -6589,6 +6591,7 @@
           "company-research",
           "company-openai",
           "stock-crm",
+          "crm",
           "openai",
           "enterprise-software",
           "artificial-intelligence"
@@ -7643,6 +7646,7 @@
           "stocks",
           "company-research",
           "stock-crm",
+          "crm",
           "salesforce",
           "capital-allocation"
         ],

@@ -12,7 +12,7 @@ author: Compound Research
 social: {enabled: false}
 summary: "OpenAI's expanded Salesforce partnership brings more customer workflows into ChatGPT. Its commercial value depends on accepted changes, review effort and the costs of keeping work current."
 meta_description: "OpenAI expands its Salesforce partnership. Examine the beta workflows, retained approval controls and how to measure the cost of completed customer work."
-tags: [wealth, company-research, company-openai, stock-crm, openai, enterprise-software, artificial-intelligence]
+tags: [wealth, company-research, company-openai, stock-crm, crm, openai, enterprise-software, artificial-intelligence]
 hero_image_alt: "Sam Altman, centre, with other participants at TechCrunch Disrupt San Francisco on 3 October 2019; archival photograph, not the December 2026 Salesforce announcement."
 hero_image_credit: "Max Morse for TechCrunch, via Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Archival 3 October 2019 photograph; resized and cropped."
 hero_image_source: https://commons.wikimedia.org/wiki/File:Disrupt_SF_TechCrunch_Disrupt_2019_(48838144796).jpg

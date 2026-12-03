@@ -138,19 +138,63 @@
       "elapsed_seconds": 1.13
     },
     "additional_gates": "Five Python compilations, nine JavaScript syntax checks and four Node regression scripts passed. No tests or publishing requirements weakened.",
-    "full_build": "pending",
-    "render_and_live": "pending"
+    "full_build": {
+      "initial_production_build": "passed",
+      "articles": 527,
+      "tags": 1031,
+      "pages": 40,
+      "tools": 62,
+      "final_corrected_build": "pending"
+    },
+    "render_and_live": "Initial desktop/mobile rendering covered12routes without image decode errors, JavaScript page errors or document overflow. Seven desktop hero crops required the existing full-frame layout; corrected renders and live verification pending.",
+    "profile_backlinks": "Added bare ticker tags used by the stock-profile index to Salesforce, OpenAI/Salesforce, Dollar General and Hormel. Corrected build verification pending."
   },
-  "concurrency_reconciliation": "Production advanced to03903227416c2e8a4f8d329eaadbabd47c440cd6 during preparation with a SEC-driven DG stock-profile update only. No competing article or overlapping source edit; to be included by rebasing before PR.",
+  "concurrency_reconciliation": "Rebased onto03903227416c2e8a4f8d329eaadbabd47c440cd6. The concurrent change was a SEC-driven DG stock-profile update only; no competing article or overlapping source edit.",
   "ads": "Existing standard configuration and consent retained. Ad loader and configured slots require rendered and live checks; no ad-fill claim.",
   "held_story": "Christmas welfare payment calendar held because a complete current primary calendar could not be reliably verified.",
   "schedules_changed": false,
   "social_posts_sent": false,
   "human_reviewed": false,
   "release_gates_pending": [
-    "Production build and rendered assets",
-    "Exact PR-head test and performance jobs",
+    "Corrected production build, assets and rendered crops",
+    "Exact final PR-head test and performance jobs",
     "Merge and GitHub Pages deployment",
     "Live HTML, updated prose, photos and social assets, ads, sitemap, discovery and company backlinks"
-  ]
+  ],
+  "maintenance": [
+    {
+      "action": "media_repair",
+      "article_path": "content/wealth/uber-audience-growth-operating-leverage.md",
+      "canonical_url": "https://compound.ie/wealth/uber-audience-growth-operating-leverage/",
+      "reason": "Existing pinned Commons image and file-description page both returned HTTP404 during the full image preparation pass. Source is unavailable; replaced with verified topic-specific licensed photography rather than weakening the pinned-photo gate.",
+      "old_source": "https://commons.wikimedia.org/wiki/File:Uber_Eats.jpg",
+      "new_source": "https://commons.wikimedia.org/wiki/File:Uber_Eats._(50736040396).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/92/Uber_Eats._%2850736040396%29.jpg",
+      "credit": "MIKI Yoshihito, via Wikimedia Commons and Flickr. CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Archival photograph taken 19 December 2020; resized and cropped.",
+      "capture_date": "2020-12-19",
+      "license": "CC BY 2.0",
+      "sha256": "88f8ea2df741ab4a4f6f0bb81fb54e46478a11a8f6f32d1f2d07d11dfbcb0bf2",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "article_publication_and_research_dates_preserved": true,
+      "original_visually_inspected": true,
+      "new_article_count": 0,
+      "substantive_update_count": 0,
+      "independent_qa": "Passed: separate reviewer checked original Commons/Flickr provenance, capture date, CC BY2.0 licence, actual courier subject and original photograph. No same-source reuse.",
+      "render_and_live": "pending",
+      "final_asset_visually_inspected": true
+    }
+  ],
+  "preliminary_ci": {
+    "head_sha": "c819fef9516e6db802d750487c9ff6fb5f9d99f7",
+    "pr_run_id": 47173624980,
+    "push_run_id": 47173561378,
+    "test": "success",
+    "performance": "success",
+    "pytest_passed": 477,
+    "subtests_passed": 2,
+    "lighthouse": "Fresh6URLx3run audits completed successfully. Final revision still requires its own test and performance jobs."
+  }
 }

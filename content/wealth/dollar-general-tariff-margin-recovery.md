@@ -13,7 +13,7 @@ author: Compound Research
 social: {enabled: false}
 summary: Dollar General’s smaller tariff-refund benefit makes the margin comparison more revealing. We examine what improved and how much higher operating costs absorbed.
 meta_description: Dollar General’s smaller tariff-refund benefit makes the margin comparison more revealing. We examine what improved and how much higher operating costs absorbed.
-tags: [wealth, stocks, company-research, stock-dg, dollar-general, retail]
+tags: [wealth, stocks, company-research, stock-dg, dg, dollar-general, retail]
 image: /static/images/evergreen/dollar-general-tariff-margin-recovery.jpg
 social_image: /static/images/evergreen/dollar-general-tariff-margin-recovery.jpg
 image_alt: Dollar General store on East Dewey Avenue in Sapulpa, Oklahoma, photographed on 15 September 2026. Archival photograph.

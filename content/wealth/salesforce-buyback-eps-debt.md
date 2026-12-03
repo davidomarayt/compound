@@ -13,7 +13,7 @@ author: Compound Research
 social: {enabled: false}
 summary: Salesforce’s share count fell faster than net profit. We separate the benefit to EPS from the debt and cash-flow questions behind its $25bn repurchase.
 meta_description: Salesforce’s share count fell faster than net profit. We separate the benefit to EPS from the debt and cash-flow questions behind its $25bn repurchase.
-tags: [wealth, stocks, company-research, stock-crm, salesforce, capital-allocation]
+tags: [wealth, stocks, company-research, stock-crm, crm, salesforce, capital-allocation]
 image: /static/images/evergreen/salesforce-buyback-eps-debt.jpg
 social_image: /static/images/evergreen/salesforce-buyback-eps-debt.jpg
 image_alt: Marc Benioff at a meeting on 30 January 2009. Archival photograph of the Salesforce executive.
