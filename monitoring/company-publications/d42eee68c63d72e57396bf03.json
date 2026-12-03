@@ -42,15 +42,58 @@
     "bytes": 189516,
     "original_visually_inspected": true,
     "final_asset_visually_inspected": true,
-    "rendered_hero_and_social_pending": true
+    "rendered_hero_and_social_pending": false,
+    "rendered_hero_and_social_verified": true,
+    "live_hero_and_social_verified": true,
+    "live_assets": {
+      "hero": {
+        "url": "/static/images/evergreen/salesforce-buyback-eps-debt.jpg",
+        "format": "JPEG",
+        "width": 1600,
+        "height": 900,
+        "bytes": 189516,
+        "sha256": "38fcc889fa6d6d6cd866c2c03402848c2c50f400ec382ce1c849d6f0a4af79ca",
+        "pixel_sha256": "6b6a4a85dc234c7fc4bbeab02154fb4370d67af605e34422c50bc95bee515d2f",
+        "status": 200,
+        "approved_build_comparison": {
+          "method": "exact_bytes"
+        }
+      },
+      "og": {
+        "url": "https://compound.ie/static/discover/salesforce-buyback-eps-debt-16x9.webp",
+        "format": "WEBP",
+        "width": 1200,
+        "height": 675,
+        "bytes": 65216,
+        "sha256": "c85d00900299dde133aac0c7e79ce828a5d870bebb8bc43c580d91d8993c8fd0",
+        "pixel_sha256": "7e9537e545d107068d632e7f87785f187a4f9b8d86864fcd642013910a451d60",
+        "status": 200,
+        "approved_build_comparison": {
+          "method": "exact_bytes"
+        }
+      },
+      "twitter": {
+        "url": "https://compound.ie/static/discover/salesforce-buyback-eps-debt-16x9.webp",
+        "format": "WEBP",
+        "width": 1200,
+        "height": 675,
+        "bytes": 65216,
+        "sha256": "c85d00900299dde133aac0c7e79ce828a5d870bebb8bc43c580d91d8993c8fd0",
+        "pixel_sha256": "7e9537e545d107068d632e7f87785f187a4f9b8d86864fcd642013910a451d60",
+        "status": 200,
+        "approved_build_comparison": {
+          "method": "exact_bytes"
+        }
+      }
+    }
   },
-  "status": "prepared_not_live",
-  "publication_state": "prepared_not_live",
-  "verified_live": false,
+  "status": "published_verified_live",
+  "publication_state": "published_verified_live",
+  "verified_live": true,
   "human_reviewed": false,
   "human_reviewed_by": null,
   "editorial_review_status": "pending",
-  "new_articles_published": 0,
+  "new_articles_published": 1,
   "independent_editorial_qa": {
     "status": "passed",
     "type": "Independent automated review of primary sources, arithmetic, duplication, wording, photograph provenance and internal routes",
@@ -59,13 +102,58 @@
     "human_reviewed": false,
     "notes": "Dollar General Q2 tariff effect labelled approximate; store-facilities spending described as primarily new stores. No unresolved factual blocker. Rendered and live asset checks remain separate."
   },
-  "release_gates_pending": [
+  "release_gates_pending": [],
+  "checks": {
+    "body_word_count": 883
+  },
+  "live_http_verified": true,
+  "verified_live_at": "2026-12-03T19:23:03.628785+00:00",
+  "canonical_updates_published": 0,
+  "media_repairs_published": 0,
+  "confirmed_live_new_articles": 1,
+  "confirmed_live_canonical_updates": 0,
+  "confirmed_live_media_repairs": 0,
+  "release_gates_completed": [
     "integrated build and images",
     "exact-head test and performance CI",
     "merge and production deployment",
-    "live canonical, images, ads, sitemap, discovery, backlinks"
+    "live canonical, images, ads, sitemap, discovery, backlinks",
+    "Independent automated source, arithmetic and image-provenance review",
+    "Complete production build and final desktop/mobile/social visual review",
+    "Successful test and performance jobs on the exact final PR head",
+    "Verified merge and successful GitHub Pages deployment",
+    "Post-deployment canonical, metadata, full prose and actual image verification",
+    "Configured ads/consent, sitemap, discovery and company-backlink verification"
   ],
-  "checks": {
-    "body_word_count": 883
+  "release_verification": {
+    "path": "monitoring/compound-workflows/2026-12-03-verification.json",
+    "sha256": "d65d4b2b4472d683e08182041cd4db096460a31331af6e93995cf6b9f7213d99",
+    "checked_at": "2026-12-03T19:23:03.628785+00:00",
+    "release_head_sha": "ecc74a1c2184851cc38bae0726737d5fbcd987c5",
+    "article_urls": [
+      "https://compound.ie/wealth/salesforce-buyback-eps-debt/"
+    ],
+    "scope": "Automated publication and actual HTTP evidence; human editorial review remains pending. Ad delivery is not claimed."
+  },
+  "live_article_metadata_verified": true,
+  "live_authored_prose_matches_approved_build": true,
+  "live_hero_and_social_verified": true,
+  "ads_presence_verified": true,
+  "consent_configuration_preserved": true,
+  "sitemap_verified": true,
+  "company_profile_backlinks_verified": true,
+  "new_article_discovery_verified": true,
+  "live_check": {
+    "status": "passed",
+    "checked_at": "2026-12-03T19:23:03.628785+00:00",
+    "http_status": 200,
+    "source_sha256": "6b1b0c8d64edf7babe0dc60faebe1969268a7bb3833f92f4a4735c8448e07849",
+    "html_sha256": "b1beb4b0b7723a098612ba07e91f435fa9891025e7d466951f94fd61f5a06543",
+    "prose_sha256": "1647c03e8619b248129cd29db3def68ec2c52acc13398d99ca3c6e0560e27b6a",
+    "hero_and_social_verified": true,
+    "configured_ads_and_consent_verified": true,
+    "ad_fill_claimed": false,
+    "evidence_path": "monitoring/compound-workflows/2026-12-03-verification.json#/articles/salesforce-buyback-eps-debt",
+    "evidence_sha256": "d65d4b2b4472d683e08182041cd4db096460a31331af6e93995cf6b9f7213d99"
   }
 }

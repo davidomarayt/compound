@@ -1,0 +1,2179 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Europe/Dublin",
+  "status": "published_verified_live",
+  "checked_at": "2026-12-03T19:23:03.628785+00:00",
+  "counts": {
+    "new_articles": 8,
+    "substantive_canonical_updates": 3,
+    "media_repairs": 1,
+    "verified_routes": 12
+  },
+  "human_reviewed": false,
+  "editorial_review_status": "pending",
+  "provenance": {
+    "release_head_sha": "ecc74a1c2184851cc38bae0726737d5fbcd987c5",
+    "pull_request": {
+      "number": 393,
+      "url": "https://github.com/davidomarayt/compound/pull/393",
+      "head_sha": "ecc74a1c2184851cc38bae0726737d5fbcd987c5",
+      "base_ref": "claude/clever-babbage-uibieq",
+      "base_sha": "03903227416c2e8a4f8d329eaadbabd47c440cd6",
+      "merged": true,
+      "merge_commit_sha": "842ef6d789086b77f693e1b45e9295296088f31f",
+      "merged_at": "2026-12-03T19:00:15Z"
+    },
+    "exact_head_ci": {
+      "head_sha": "ecc74a1c2184851cc38bae0726737d5fbcd987c5",
+      "test": {
+        "conclusion": "success",
+        "head_sha": "ecc74a1c2184851cc38bae0726737d5fbcd987c5",
+        "run_id": 47178242915,
+        "job_id": 144509977851,
+        "url": "https://github.com/davidomarayt/compound/actions/runs/47178242915/job/144509977851",
+        "pytest_passed": 477,
+        "subtests_passed": 2
+      },
+      "performance": {
+        "conclusion": "success",
+        "head_sha": "ecc74a1c2184851cc38bae0726737d5fbcd987c5",
+        "run_id": 47178242915,
+        "job_id": 144513933526,
+        "url": "https://github.com/davidomarayt/compound/actions/runs/47178242915/job/144513933526",
+        "audit_mode": "daily_artifact_reuse",
+        "reused_run_id": 47173624980,
+        "reused_audit": "Fresh same-Dublin-day Lighthouse audit of six representative pages, three runs per page."
+      },
+      "push_confirmation": {
+        "run_id": 47178230663,
+        "url": "https://github.com/davidomarayt/compound/actions/runs/47178230663",
+        "head_sha": "ecc74a1c2184851cc38bae0726737d5fbcd987c5",
+        "test": "success",
+        "performance": "success"
+      }
+    },
+    "pages_deployment": {
+      "conclusion": "success",
+      "conclusion_scope": "GitHub Pages deploy job",
+      "head_sha": "80fc7b50b4e663c0d2c2a45f4efe618eafba61a7",
+      "workflow_path": ".github/workflows/site.yml",
+      "head_branch": "claude/clever-babbage-uibieq",
+      "run_id": 47180481311,
+      "url": "https://github.com/davidomarayt/compound/actions/runs/47180481311",
+      "environment_url": "https://compound.ie",
+      "completed_at": "2026-12-03T19:06:42Z",
+      "deploy_job_id": 144520807674,
+      "deploy_job_url": "https://github.com/davidomarayt/compound/actions/runs/47180481311/job/144520807674",
+      "build_job_id": 144518222612,
+      "build_conclusion": "success",
+      "artifact_id": 15761779728,
+      "artifact_sha256": "5b82f85c19e7e901e3f0a3f48099735d126552ce81346439261b8bf02fee5e5d",
+      "workflow_conclusion": "success",
+      "workflow_run_attempt": 1,
+      "workflow_updated_at": "2026-12-03T19:09:09Z",
+      "downstream_jobs": [
+        {
+          "name": "verify-live",
+          "id": 144521140675,
+          "conclusion": "success"
+        },
+        {
+          "name": "mobile-audit",
+          "id": 144521140754,
+          "conclusion": "success"
+        },
+        {
+          "name": "verify-finance-discovery",
+          "id": 144521140922,
+          "conclusion": "success"
+        }
+      ]
+    },
+    "concurrency_reconciliation": {
+      "reviewed": true,
+      "release_merge_sha": "842ef6d789086b77f693e1b45e9295296088f31f",
+      "deployed_head_sha": "80fc7b50b4e663c0d2c2a45f4efe618eafba61a7",
+      "changed_paths": [
+        "content/earnings-profiles/bby.json",
+        "content/earnings-profiles/crm.json",
+        "content/earnings-profiles/mdt.json",
+        "monitoring/global-earnings-review.json"
+      ],
+      "batch_source_assets_ledgers_unchanged": true,
+      "cancelled_run_id": 47180163615,
+      "reason": "Existing Earnings Monitor updated three SEC-backed stock-profile datasets and its review queue, then explicitly dispatched the replacement Pages build. Root inspected all changed paths, checked the new Salesforce figures against the article, and fast-forwarded the proof branch. No batch article, template, photo or publication-ledger source changed."
+    },
+    "recovery_events": [
+      {
+        "workflow": "Verify Irish morning news live URLs",
+        "run_id": 47180163510,
+        "original_conclusion": "failure",
+        "cause": "Existing verifier ran before Pages deployment: six404responses for the new unemployment URL from19:00:29 through19:00:55.",
+        "action": "Only the failed job was rerun, unchanged, after verified Pages deployment.",
+        "latest_attempt_status": "success",
+        "retry": {
+          "run_id": 47180163510,
+          "run_attempt": 2,
+          "job_id": 144522551920,
+          "conclusion": "success",
+          "url": "https://github.com/davidomarayt/compound/actions/runs/47180163510",
+          "updated_at": "2026-12-03T19:09:01Z"
+        }
+      }
+    ],
+    "branch_protection": {
+      "protected": false,
+      "source": "GitHub branches collection",
+      "manual_release_gate": "Both exact-head test and performance jobs successful, unchanged production base, independent editorial/photo/render verification completed before expected-SHA merge.",
+      "recommendation": "Enable native GitHub branch protection."
+    },
+    "schedules_changed": false,
+    "social_posts_sent": false,
+    "human_reviewed": false,
+    "public_browser_review": {
+      "summary": {
+        "observed_at": "2026-12-03T19:22:29.167Z",
+        "browser": "Chrome cdp",
+        "scope": "Four representative live desktop pages plus their actual OG image URLs; no claim of live mobile emulation",
+        "articles": [
+          {
+            "byline": "By Compound Research / 3 December 2026\nCopy link ↗",
+            "cover": {
+              "alt": "Jack Clark and Brendan McCord at Oxford's Schwarzman Centre in May 2026; archival photograph.",
+              "complete": true,
+              "naturalHeight": 900,
+              "naturalWidth": 1600,
+              "src": "https://compound.ie/static/images/evergreen/anthropic-risk-review-disclosure-governance.jpg"
+            },
+            "h1": "Anthropic Opens Its Internal Risk Review: How Investors Can Assess the Disclosure",
+            "og": "https://compound.ie/static/discover/anthropic-risk-review-disclosure-governance-16x9.webp",
+            "url": "https://compound.ie/wealth/anthropic-risk-review-disclosure-governance/",
+            "viewport": {
+              "height": 936,
+              "scrollWidth": 1363,
+              "width": 1363
+            }
+          },
+          {
+            "byline": "By Compound Research / 3 December 2026\nCopy link ↗",
+            "cover": {
+              "alt": "Marc Benioff at a meeting on 30 January 2009. Archival photograph of the Salesforce executive.",
+              "clip": {
+                "height": 681.578125,
+                "width": 1211.71875,
+                "x": 68.140625,
+                "y": 959.28125
+              },
+              "complete": true,
+              "naturalHeight": 900,
+              "naturalWidth": 1600,
+              "src": "https://compound.ie/static/images/evergreen/salesforce-buyback-eps-debt.jpg"
+            },
+            "h1": "Salesforce’s EPS rose while net profit fell. What did the $25bn buyback change?",
+            "og": "https://compound.ie/static/discover/salesforce-buyback-eps-debt-16x9.webp",
+            "url": "https://compound.ie/wealth/salesforce-buyback-eps-debt/",
+            "viewport": {
+              "height": 936,
+              "scrollWidth": 1348,
+              "width": 1363
+            }
+          },
+          {
+            "byline": "By Compound Research / 25 September 2026\nCopy link ↗",
+            "cover": {
+              "alt": "Leinster House in Dublin, seat of the Oireachtas, photographed on 18 October 2025",
+              "clip": {
+                "height": 681.578125,
+                "width": 1211.71875,
+                "x": 68.140625,
+                "y": 920.046875
+              },
+              "complete": true,
+              "naturalHeight": 900,
+              "naturalWidth": 1600,
+              "src": "https://compound.ie/static/images/evergreen/personal-investment-account-ireland.jpg"
+            },
+            "h1": "Personal Investment Account Ireland (PIA): Complete 2027 Guide",
+            "intro": "But there is an important caveat: this is a proposed account, not an account you can open today. The Finance (No. 2) Bill 2026, introduced on 19 October, contains the draft legal framework under the name Individual Investment Account (IIA). Following the 3 November committee amendments, the version passed by the Dáil on 25 November (Bill No. 98b) now places the proposed account provisions in section 31. The official legislative record checked on 3 December lists Seanad Second Stage for 8 December 2026, with that stage not completed and no Act recorded. Final enactment and commencement remain unconfirmed. The planned 1 July 2027 opening remains subject to enactment and provider readiness.",
+            "introClip": {
+              "height": 243.125,
+              "width": 720,
+              "x": 454,
+              "y": 2318.625
+            },
+            "og": "https://compound.ie/static/discover/personal-investment-account-ireland-16x9.webp",
+            "url": "https://compound.ie/wealth/personal-investment-account-ireland/",
+            "viewport": {
+              "height": 936,
+              "scrollWidth": 1348,
+              "width": 1363
+            }
+          },
+          {
+            "byline": "By Compound Research / 17 November 2026\nCopy link ↗",
+            "cover": {
+              "alt": "Archival 2025 photograph of a real NVIDIA GeForce RTX graphics card with gold accents, not one of the Vera Rubin data-centre systems in the earnings report.",
+              "clip": {
+                "height": 340,
+                "width": 1211.71875,
+                "x": 68.140625,
+                "y": 891.25
+              },
+              "complete": true,
+              "naturalHeight": 900,
+              "naturalWidth": 1600,
+              "src": "https://compound.ie/static/images/evergreen/nvidia-q3-fy2027-earnings-numbers.jpg"
+            },
+            "credit": "Photo: Gavin Phillips / Unsplash; published 20 October 2025; Unsplash License (archival consumer graphics card). · Illustrative image.",
+            "h1": "Nvidia Q3 Earnings: $115.8bn Sales, but Lower Q4 Margins Ahead",
+            "og": "https://compound.ie/static/discover/nvidia-q3-fy2027-earnings-numbers-16x9.webp",
+            "url": "https://compound.ie/news/nvidia-q3-fy2027-earnings-numbers/",
+            "viewport": {
+              "height": 936,
+              "scrollWidth": 1348,
+              "width": 1363
+            }
+          }
+        ],
+        "social_images": [
+          {
+            "clip": {
+              "height": 675,
+              "width": 1200,
+              "x": 81.5,
+              "y": 130.5
+            },
+            "complete": true,
+            "naturalHeight": 675,
+            "naturalWidth": 1200,
+            "url": "https://compound.ie/static/discover/anthropic-risk-review-disclosure-governance-16x9.webp"
+          },
+          {
+            "clip": {
+              "height": 675,
+              "width": 1200,
+              "x": 81.5,
+              "y": 130.5
+            },
+            "complete": true,
+            "naturalHeight": 675,
+            "naturalWidth": 1200,
+            "url": "https://compound.ie/static/discover/salesforce-buyback-eps-debt-16x9.webp"
+          },
+          {
+            "clip": {
+              "height": 675,
+              "width": 1200,
+              "x": 81.5,
+              "y": 130.5
+            },
+            "complete": true,
+            "naturalHeight": 675,
+            "naturalWidth": 1200,
+            "url": "https://compound.ie/static/discover/personal-investment-account-ireland-16x9.webp"
+          },
+          {
+            "clip": {
+              "height": 675,
+              "width": 1200,
+              "x": 81.5,
+              "y": 130.5
+            },
+            "complete": true,
+            "naturalHeight": 675,
+            "naturalWidth": 1200,
+            "url": "https://compound.ie/static/discover/nvidia-q3-fy2027-earnings-numbers-16x9.webp"
+          }
+        ],
+        "status": "live_browser_visual_qa_passed",
+        "human_reviewed": false,
+        "reviewer": "Independent automated browser review by company_private agent",
+        "observations": {
+          "anthropic": "Correct H1, Compound Research byline and 3 December date. Full 16:9 Oxford panel photograph preserves both panelists and event screen; actual 1200x675 OG matches subject and composition.",
+          "salesforce": "Correct H1, Compound Research byline and 3 December date. Full 16:9 Marc Benioff portrait preserves head/face and identifying badge; actual 1200x675 OG matches subject and composition.",
+          "pia": "Original 25 September date preserved. Full 16:9 Leinster House cover and actual OG intact. Current introduction visibly includes the final historical 3 November clause, No. 98b / section 31, Dail passage 25 November, incomplete scheduled Seanad Second Stage 8 December, and enactment/commencement caveat. Text wraps without overflow; the wider context screenshot establishes the full paragraph boundaries.",
+          "nvidia": "Original 17 November date preserved. Live banner and actual 1200x675 OG show the same approved Gavin Phillips gold/black GEFORCE RTX card and composition. Existing desktop 340px banner crops the 16:9 asset as approved; actual OG retains the full 16:9 crop. No visible subject/crop defect. Byte/encoding discrepancy remains documented separately and was not resolved by weakening global thresholds."
+        },
+        "limits": [
+          "Representative live desktop review at 1363x936; prior local 12-route desktop/mobile review is separate.",
+          "Actual image files opened in browser; screenshots are browser-rendered evidence, not original image byte downloads.",
+          "No claim of ad fill or human review."
+        ],
+        "preserved_deliverable": "https://compound.ie/wealth/anthropic-risk-review-disclosure-governance/",
+        "screenshots": [
+          {
+            "file": "anthropic-cover.jpg",
+            "sha256": "192551f3eaecad3b69df3c50a89bf598d576253de1666cc4981e1dab93c6f6dc",
+            "bytes": 123086
+          },
+          {
+            "file": "anthropic-header.jpg",
+            "sha256": "7e0c7b9427a50bfc69eb24e9741d0babe70b6077add035ba216cc39f5fc14c18",
+            "bytes": 56206
+          },
+          {
+            "file": "anthropic-og.jpg",
+            "sha256": "fef6f2b15c0b4f008221047c8a88c6a11659124b2dd8f17e58e02f82d001a1a0",
+            "bytes": 126651
+          },
+          {
+            "file": "nvidia-cover.jpg",
+            "sha256": "99c08bbe80cc4400664da81d0a0af91c87271838d3ea9b8598f77f2b4938d025",
+            "bytes": 52435
+          },
+          {
+            "file": "nvidia-og.jpg",
+            "sha256": "1ea6633fc403fbdeff42c98ea74dc3e7ef3661478091ccd4c695c429005966b3",
+            "bytes": 90442
+          },
+          {
+            "file": "pia-cover.jpg",
+            "sha256": "c7dfe6ad66470db4e75f54b07e6630e66454c81b29c07469a50a8a0bdf4d2c09",
+            "bytes": 137511
+          },
+          {
+            "file": "pia-intro-context.jpg",
+            "sha256": "ae9c8adb223d57fbc8622cbb979050acdcce985236adb353883842401840f416",
+            "bytes": 49634
+          },
+          {
+            "file": "pia-intro.jpg",
+            "sha256": "5a1037924dfbcd04941a6df3e00801727d8294e58173b9c84f019934da408623",
+            "bytes": 44068
+          },
+          {
+            "file": "pia-og.jpg",
+            "sha256": "7ce2a15f7df7f8474a26b6e04d4161f9ffd30a736b40d86ddf9620f5b9fec8e5",
+            "bytes": 143092
+          },
+          {
+            "file": "salesforce-cover.jpg",
+            "sha256": "4d0df6364d3a0d236b58c42e1c8575e3726a2c1ad41efd57c36e3b05a19067c7",
+            "bytes": 76885
+          },
+          {
+            "file": "salesforce-header.jpg",
+            "sha256": "dc1e38f798f2fddf49077db87781a2fd3ff866b4793f0b7d9299295ead78d4ab",
+            "bytes": 46300
+          },
+          {
+            "file": "salesforce-og.jpg",
+            "sha256": "d6d3bb2ae8cd0d4b3767301f8c26a7e91a3f5d1faf5d80e03e3c6d05b7252f87",
+            "bytes": 76497
+          }
+        ]
+      },
+      "sha256": "2df42d32a4025063f4ef41e9db7e501ff0092929c250cd05dc56666758a2e77e",
+      "evidence_path": "/workspace/scratch/07e82781bddc/research/live-browser-qa/live-browser-qa.json"
+    }
+  },
+  "input_evidence": {
+    "http_report": {
+      "scratch_path": "/workspace/scratch/07e82781bddc/research/compound-verification-http-2026-12-03.json",
+      "sha256": "5d94b8c988161804f04c67c0e33a7aa49b7bc1a72999d69002e46433a12088c3"
+    },
+    "provenance": {
+      "scratch_path": "/workspace/scratch/07e82781bddc/research/release-provenance-2026-12-03.json",
+      "sha256": "7041806c113c8ba574535b6fb096cf15dee76ebe97e6a8103226d37129c8571b"
+    },
+    "visual_summary": {
+      "scratch_path": "/workspace/scratch/07e82781bddc/research/rendered-qa/visual-qa-summary.json",
+      "sha256": "1df01824e4694da51b6ecbb1b2ab1b43f69b0ee25b85756cbafa8b4c4ddcb142"
+    }
+  },
+  "local_visual_qa": {
+    "status": "local_rendered_qa_passed",
+    "checked_at": "2026-12-03T18:51:11.061940+00:00",
+    "human_reviewed": false,
+    "scope": {
+      "routes": 12,
+      "new_articles": 8,
+      "substantive_canonical_updates": 3,
+      "media_repairs": 1,
+      "viewports": [
+        [
+          1440,
+          1000
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "final_main_viewport_captures": 24,
+      "distinct_article_tables": 17,
+      "social_images": 12
+    },
+    "results": {
+      "http_200_routes": 12,
+      "broken_local_resources": 0,
+      "broken_images": 0,
+      "page_javascript_errors": 0,
+      "page_horizontal_overflow": 0,
+      "uncontained_text_or_table_overflow": 0,
+      "table_visual_review": "All 17 tables inspected at both viewport sizes; monetary values and columns remain legible. The first unemployment table has 9 px bounded internal horizontal scrolling, successfully moved to its right edge.",
+      "cover_review": "Seven desktop cover crops originally clipped people or building identifiers; approved source crops now display at full frame on both sizes. All other five covers retain their subject.",
+      "h1_byline_body_review": "All12 page headers/bylines and body samples inspected; multiline titles remain within their column; dates and Compound Research attribution preserved, with legacy Uber byline unchanged.",
+      "social_review": "All 12 actual compiled OG/Twitter derivatives opened visually: 1200 × 675, matched metadata, correct distinct subjects and 12 unique SHA256 hashes.",
+      "privacy": {
+        "bannerVisible": true,
+        "declineStored": "denied",
+        "bannerHiddenAfterDecline": true
+      },
+      "advertising": "Exactly one configured AdSense loader on every route; zero fixed article units match deliberately blank article_top/bottom slots. External providers intercepted locally; this does not verify ad serving."
+    },
+    "final_source_head": "ecc74a1c2184851cc38bae0726737d5fbcd987c5",
+    "latest_pia_intro_result": "Passed at both sizes, including the historical 3 November clause and the current No. 98b / section 31 status."
+  },
+  "http_checks": {
+    "article_checks_passed": 427,
+    "global_checks_passed": 40,
+    "blockers": 0
+  },
+  "articles": {
+    "anthropic-risk-review-disclosure-governance": {
+      "url": "https://compound.ie/wealth/anthropic-risk-review-disclosure-governance/",
+      "source_path": "content/wealth/anthropic-risk-review-disclosure-governance.md",
+      "action": "new",
+      "http_status": 200,
+      "source_sha256": "92b92acba53f31199eb7713cbb5692e0c0abca5b8094884e04e84a9099202406",
+      "html_sha256": "8db9145a7e56b873844f1dc64afe09c1831e958fe7c6cc255ee0f48be565471b",
+      "prose_sha256": "571ee372a1b0ecc245172d585bcbd6b6cad975b8030efe3c8134cc588e088c4b",
+      "matches_approved_build": true,
+      "declared_sources_linked_and_cited": 5,
+      "canonical_h1_dates_and_attribution_verified": true,
+      "date_published": "2026-12-03",
+      "date_modified": "2026-12-03",
+      "images": {
+        "hero": {
+          "url": "/static/images/evergreen/anthropic-risk-review-disclosure-governance.jpg",
+          "format": "JPEG",
+          "width": 1600,
+          "height": 900,
+          "bytes": 311293,
+          "sha256": "ca5de53ccfd60cf48974c78ca2e2ba093d532d856cc99d0b89280b50f7c61dc4",
+          "pixel_sha256": "4d1274179c85f9a9c3892ce3aad17a629135efff8bf604acbeec8bf1328b5040",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        },
+        "og": {
+          "url": "https://compound.ie/static/discover/anthropic-risk-review-disclosure-governance-16x9.webp",
+          "format": "WEBP",
+          "width": 1200,
+          "height": 675,
+          "bytes": 122806,
+          "sha256": "47794ba9972cf004e523e207868bde41ae9bfd77d159803af59c37105f1e408b",
+          "pixel_sha256": "5766657c3844bce635574b95613009a599398c9ca6c68ed568300ef2ee6791d4",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        },
+        "twitter": {
+          "url": "https://compound.ie/static/discover/anthropic-risk-review-disclosure-governance-16x9.webp",
+          "format": "WEBP",
+          "width": 1200,
+          "height": 675,
+          "bytes": 122806,
+          "sha256": "47794ba9972cf004e523e207868bde41ae9bfd77d159803af59c37105f1e408b",
+          "pixel_sha256": "5766657c3844bce635574b95613009a599398c9ca6c68ed568300ef2ee6791d4",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        }
+      },
+      "advertising": {
+        "loader": [
+          "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785"
+        ],
+        "fixed_article_slots": [],
+        "consent_tokens_present": true,
+        "scope": "HTML configuration only; no external ad delivery or CMP runtime claim."
+      },
+      "sitemap_verified": true,
+      "new_article_discovery_verified": true,
+      "profile_paths": [
+        "/stocks/ant/"
+      ],
+      "update_fingerprints": [],
+      "checks_passed": 35
+    },
+    "databricks-coding-agent-retries-cost-per-task": {
+      "url": "https://compound.ie/wealth/databricks-coding-agent-retries-cost-per-task/",
+      "source_path": "content/wealth/databricks-coding-agent-retries-cost-per-task.md",
+      "action": "new",
+      "http_status": 200,
+      "source_sha256": "069d957b60ad20a5c06c1ccaf69865f3be69cb4c313894eebffd89221febdd31",
+      "html_sha256": "80b11559bad5dcd5554a4f86b2080e2507e6268b1b348304b0a0e28ec220f738",
+      "prose_sha256": "d542b1af817e772ccfb7e8f8c1d6b5a1707def888144052c83744f1441219ee7",
+      "matches_approved_build": true,
+      "declared_sources_linked_and_cited": 5,
+      "canonical_h1_dates_and_attribution_verified": true,
+      "date_published": "2026-12-03",
+      "date_modified": "2026-12-03",
+      "images": {
+        "hero": {
+          "url": "/static/images/evergreen/databricks-coding-agent-retries-cost-per-task.jpg",
+          "format": "JPEG",
+          "width": 1600,
+          "height": 900,
+          "bytes": 120115,
+          "sha256": "9ed0f57f8242f6fe6cfcdc5b75d2675e04461e63442678b23a31d17c1c7725c7",
+          "pixel_sha256": "0f914c8eac1ee25946a6166378c09e5a2be4d17d94bec7c749cc57f0f1e159de",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        },
+        "og": {
+          "url": "https://compound.ie/static/discover/databricks-coding-agent-retries-cost-per-task-16x9.webp",
+          "format": "WEBP",
+          "width": 1200,
+          "height": 675,
+          "bytes": 37072,
+          "sha256": "f65ba142519e9935af01a6fc9de38b967d1db86c344af165b2415ee5ca961c31",
+          "pixel_sha256": "b447ba96b51afbbcc8993120f1f1e06793ce0eef3f0b892013ab8a6d43dffeca",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        },
+        "twitter": {
+          "url": "https://compound.ie/static/discover/databricks-coding-agent-retries-cost-per-task-16x9.webp",
+          "format": "WEBP",
+          "width": 1200,
+          "height": 675,
+          "bytes": 37072,
+          "sha256": "f65ba142519e9935af01a6fc9de38b967d1db86c344af165b2415ee5ca961c31",
+          "pixel_sha256": "b447ba96b51afbbcc8993120f1f1e06793ce0eef3f0b892013ab8a6d43dffeca",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        }
+      },
+      "advertising": {
+        "loader": [
+          "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785"
+        ],
+        "fixed_article_slots": [],
+        "consent_tokens_present": true,
+        "scope": "HTML configuration only; no external ad delivery or CMP runtime claim."
+      },
+      "sitemap_verified": true,
+      "new_article_discovery_verified": true,
+      "profile_paths": [
+        "/companies/databricks/"
+      ],
+      "update_fingerprints": [],
+      "checks_passed": 35
+    },
+    "dollar-general-tariff-margin-recovery": {
+      "url": "https://compound.ie/wealth/dollar-general-tariff-margin-recovery/",
+      "source_path": "content/wealth/dollar-general-tariff-margin-recovery.md",
+      "action": "new",
+      "http_status": 200,
+      "source_sha256": "000f1159342339843762f81a24f5f221750049373b56bda4eb952515ca5edf50",
+      "html_sha256": "472a6006357ae3003f7d7b9fcc534cc0ef8bc7826a512645c0a21729abf1f799",
+      "prose_sha256": "de4f2fab61b6604e558adcbb1ae0f9365dc0be5d0a18958d1c20b2689fe96584",
+      "matches_approved_build": true,
+      "declared_sources_linked_and_cited": 2,
+      "canonical_h1_dates_and_attribution_verified": true,
+      "date_published": "2026-12-03",
+      "date_modified": "2026-12-03",
+      "images": {
+        "hero": {
+          "url": "/static/images/evergreen/dollar-general-tariff-margin-recovery.jpg",
+          "format": "JPEG",
+          "width": 1600,
+          "height": 900,
+          "bytes": 236493,
+          "sha256": "007f09824356e52e84909a5354d7da392be9891fa7ed85995a0d5cfc039be0df",
+          "pixel_sha256": "6f0a1e62265e4a21120e32ef8f92f834ff656ec90a4f8b09baf69b79d9a05f6f",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        },
+        "og": {
+          "url": "https://compound.ie/static/discover/dollar-general-tariff-margin-recovery-16x9.webp",
+          "format": "WEBP",
+          "width": 1200,
+          "height": 675,
+          "bytes": 99596,
+          "sha256": "3d426dafbf2712bb973fa6712d6fa3a0db77fcf58e0d4a41a5d4ef27b4b1d070",
+          "pixel_sha256": "d0ef06686fb476fe07a25f492c7b04a7fb36a9795f73439a259a5a6d848ad2f6",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        },
+        "twitter": {
+          "url": "https://compound.ie/static/discover/dollar-general-tariff-margin-recovery-16x9.webp",
+          "format": "WEBP",
+          "width": 1200,
+          "height": 675,
+          "bytes": 99596,
+          "sha256": "3d426dafbf2712bb973fa6712d6fa3a0db77fcf58e0d4a41a5d4ef27b4b1d070",
+          "pixel_sha256": "d0ef06686fb476fe07a25f492c7b04a7fb36a9795f73439a259a5a6d848ad2f6",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        }
+      },
+      "advertising": {
+        "loader": [
+          "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785"
+        ],
+        "fixed_article_slots": [],
+        "consent_tokens_present": true,
+        "scope": "HTML configuration only; no external ad delivery or CMP runtime claim."
+      },
+      "sitemap_verified": true,
+      "new_article_discovery_verified": true,
+      "profile_paths": [
+        "/stocks/dg/"
+      ],
+      "update_fingerprints": [],
+      "checks_passed": 35
+    },
+    "hormel-brakebush-growth-earnings": {
+      "url": "https://compound.ie/wealth/hormel-brakebush-growth-earnings/",
+      "source_path": "content/wealth/hormel-brakebush-growth-earnings.md",
+      "action": "new",
+      "http_status": 200,
+      "source_sha256": "4344f0c7f6eeb6175c52167a8326ce2cff4bad0e0d09df5da8ce37a50fc277f7",
+      "html_sha256": "7850309eda40aaab473643973659b02322a8b58a0f4313eb115dc16319dbbd9c",
+      "prose_sha256": "b25771907cb3ff20832aacb26172203fc1d7b43454311e38d2f674cbf2850fa3",
+      "matches_approved_build": true,
+      "declared_sources_linked_and_cited": 3,
+      "canonical_h1_dates_and_attribution_verified": true,
+      "date_published": "2026-12-03",
+      "date_modified": "2026-12-03",
+      "images": {
+        "hero": {
+          "url": "/static/images/evergreen/hormel-brakebush-growth-earnings.jpg",
+          "format": "JPEG",
+          "width": 1600,
+          "height": 900,
+          "bytes": 333598,
+          "sha256": "c3f4c1b086ba50b8078bc5cb676e671705c9d5d9e2d7be597a55597cb312fe66",
+          "pixel_sha256": "3e2a5cd0950748db83aca7d68bbf58c6bda5c41d206e07e0010fd18ec2d557f8",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        },
+        "og": {
+          "url": "https://compound.ie/static/discover/hormel-brakebush-growth-earnings-16x9.webp",
+          "format": "WEBP",
+          "width": 1200,
+          "height": 675,
+          "bytes": 177092,
+          "sha256": "534e0d1ec9b87a4ac25cb3ec53255c2c44a98f1dfd28549662104e8a4a9afa03",
+          "pixel_sha256": "f96ca58171cd0a567188c978f8cd6631b1566d1b8d1945cad577086a08e5f2ec",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        },
+        "twitter": {
+          "url": "https://compound.ie/static/discover/hormel-brakebush-growth-earnings-16x9.webp",
+          "format": "WEBP",
+          "width": 1200,
+          "height": 675,
+          "bytes": 177092,
+          "sha256": "534e0d1ec9b87a4ac25cb3ec53255c2c44a98f1dfd28549662104e8a4a9afa03",
+          "pixel_sha256": "f96ca58171cd0a567188c978f8cd6631b1566d1b8d1945cad577086a08e5f2ec",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        }
+      },
+      "advertising": {
+        "loader": [
+          "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785"
+        ],
+        "fixed_article_slots": [],
+        "consent_tokens_present": true,
+        "scope": "HTML configuration only; no external ad delivery or CMP runtime claim."
+      },
+      "sitemap_verified": true,
+      "new_article_discovery_verified": true,
+      "profile_paths": [
+        "/stocks/hrl/"
+      ],
+      "update_fingerprints": [],
+      "checks_passed": 35
+    },
+    "ireland-november-unemployment-2026": {
+      "url": "https://compound.ie/news/ireland-november-unemployment-2026/",
+      "source_path": "content/wealth/ireland-november-unemployment-2026.md",
+      "action": "new",
+      "http_status": 200,
+      "source_sha256": "fa33e866bd2ac3b28b0098b8b578f65a0b7447380fe00cf4ae6daa9646007fcd",
+      "html_sha256": "862cdce79529b046ffe76b1c76c19bae0f954ba1f357d331bee641f632902177",
+      "prose_sha256": "1539ea8aeb08142b687ebb2e43b9882d9fd4e3a1ce3f273e6eecbb75be4eab99",
+      "matches_approved_build": true,
+      "declared_sources_linked_and_cited": 4,
+      "canonical_h1_dates_and_attribution_verified": true,
+      "date_published": "2026-12-03",
+      "date_modified": "2026-12-03",
+      "images": {
+        "hero": {
+          "url": "/static/images/evergreen/ireland-november-unemployment-2026.jpg",
+          "format": "JPEG",
+          "width": 1600,
+          "height": 900,
+          "bytes": 358101,
+          "sha256": "51746f3ee24eb904e267faae7f7b582c3215346c1c07291ae5690a8813a81a33",
+          "pixel_sha256": "0167c37b57f4c1e4561808457ca416b4f7572ccf9815075f20476c29d3a23f7c",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        },
+        "og": {
+          "url": "https://compound.ie/static/discover/ireland-november-unemployment-2026-16x9.webp",
+          "format": "WEBP",
+          "width": 1200,
+          "height": 675,
+          "bytes": 130966,
+          "sha256": "7813979a73ad31f330a253c535ca403883d0a24e102e24e27a4be6b4a4ff27ee",
+          "pixel_sha256": "7206f5be51348fb9321b3e216b1d34c13585b54b162ffcd358fd19ba90a2c8bd",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        },
+        "twitter": {
+          "url": "https://compound.ie/static/discover/ireland-november-unemployment-2026-16x9.webp",
+          "format": "WEBP",
+          "width": 1200,
+          "height": 675,
+          "bytes": 130966,
+          "sha256": "7813979a73ad31f330a253c535ca403883d0a24e102e24e27a4be6b4a4ff27ee",
+          "pixel_sha256": "7206f5be51348fb9321b3e216b1d34c13585b54b162ffcd358fd19ba90a2c8bd",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        }
+      },
+      "advertising": {
+        "loader": [
+          "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785"
+        ],
+        "fixed_article_slots": [],
+        "consent_tokens_present": true,
+        "scope": "HTML configuration only; no external ad delivery or CMP runtime claim."
+      },
+      "sitemap_verified": true,
+      "new_article_discovery_verified": true,
+      "profile_paths": [],
+      "update_fingerprints": [],
+      "checks_passed": 34
+    },
+    "irish-gift-voucher-rights-ccpc-2026": {
+      "url": "https://compound.ie/news/irish-gift-voucher-rights-ccpc-2026/",
+      "source_path": "content/wealth/irish-gift-voucher-rights-ccpc-2026.md",
+      "action": "update",
+      "http_status": 200,
+      "source_sha256": "2c93088be55cc11274cf8f2a478f6335028f7117816f6b97fcc87d6d71debcaa",
+      "html_sha256": "37348f0b7e36b9d3979ccc4aa8bf62c85254439954c22405d070cf03c1624ae3",
+      "prose_sha256": "a5304e6616d80bd911145025cafe1f9be92bf081ab40fd86a1cfadba6eb35568",
+      "matches_approved_build": true,
+      "declared_sources_linked_and_cited": 7,
+      "canonical_h1_dates_and_attribution_verified": true,
+      "date_published": "2026-11-22",
+      "date_modified": "2026-12-03",
+      "images": {
+        "hero": {
+          "url": "/static/images/evergreen/irish-gift-voucher-rights-ccpc-2026.jpg",
+          "format": "JPEG",
+          "width": 1600,
+          "height": 900,
+          "bytes": 490291,
+          "sha256": "573bce03007885cf31e30fdf6b2cde712c165e6a7443b5a288fba8652186db29",
+          "pixel_sha256": "af6b402f299e729746bdac91378b1535380e530d18292f5b9bcc4e4991db2c9f",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        },
+        "og": {
+          "url": "https://compound.ie/static/discover/irish-gift-voucher-rights-ccpc-2026-16x9.webp",
+          "format": "WEBP",
+          "width": 1200,
+          "height": 675,
+          "bytes": 208236,
+          "sha256": "17265e129ee7c3c0af75503ffb754f70a3311018ab09a815f4329dbfc3eb4b43",
+          "pixel_sha256": "b00a39196a79323528d3be40816f3ccc358e51d76f22494e13a0232d1798ac2b",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        },
+        "twitter": {
+          "url": "https://compound.ie/static/discover/irish-gift-voucher-rights-ccpc-2026-16x9.webp",
+          "format": "WEBP",
+          "width": 1200,
+          "height": 675,
+          "bytes": 208236,
+          "sha256": "17265e129ee7c3c0af75503ffb754f70a3311018ab09a815f4329dbfc3eb4b43",
+          "pixel_sha256": "b00a39196a79323528d3be40816f3ccc358e51d76f22494e13a0232d1798ac2b",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        }
+      },
+      "advertising": {
+        "loader": [
+          "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785"
+        ],
+        "fixed_article_slots": [],
+        "consent_tokens_present": true,
+        "scope": "HTML configuration only; no external ad delivery or CMP runtime claim."
+      },
+      "sitemap_verified": true,
+      "new_article_discovery_verified": null,
+      "profile_paths": [],
+      "update_fingerprints": [
+        {
+          "text": "A credit note after returning clothes has different rules",
+          "absent_from_baseline": true,
+          "present": true
+        },
+        {
+          "text": "5,604 gift cards",
+          "absent_from_baseline": true,
+          "present": true
+        },
+        {
+          "text": "4 January 2027",
+          "absent_from_baseline": true,
+          "present": true
+        }
+      ],
+      "checks_passed": 37
+    },
+    "irish-social-protection-2025-cash-services": {
+      "url": "https://compound.ie/news/irish-social-protection-2025-cash-services/",
+      "source_path": "content/wealth/irish-social-protection-2025-cash-services.md",
+      "action": "new",
+      "http_status": 200,
+      "source_sha256": "91cc81f7fd34dddfb04b251857108884afb6c56f9bc2c56850948a0edaa06fcd",
+      "html_sha256": "2bf9b0f43b362967dfc781e3e3f0f0b8857b47d5af60c11d05458029f07a5769",
+      "prose_sha256": "02fcf79fea4471501ae9417627039d03c87e36d6b5cb241d924b0a850edbb61b",
+      "matches_approved_build": true,
+      "declared_sources_linked_and_cited": 5,
+      "canonical_h1_dates_and_attribution_verified": true,
+      "date_published": "2026-12-03",
+      "date_modified": "2026-12-03",
+      "images": {
+        "hero": {
+          "url": "/static/images/evergreen/irish-social-protection-2025-cash-services.jpg",
+          "format": "JPEG",
+          "width": 1600,
+          "height": 900,
+          "bytes": 399193,
+          "sha256": "b06ec7cca40b32a2f1f9dff009e4bd2826231718d827dee35613527818fa8695",
+          "pixel_sha256": "7216babb67c39fa9b50120eaedb2fb4d7c36d57a09267cceb06a7a9293d3f921",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        },
+        "og": {
+          "url": "https://compound.ie/static/discover/irish-social-protection-2025-cash-services-16x9.webp",
+          "format": "WEBP",
+          "width": 1200,
+          "height": 675,
+          "bytes": 155528,
+          "sha256": "1d0dcf6e0219d2464cbbcaeaa6284569b7abcad7d23b7188712ba268e04271e8",
+          "pixel_sha256": "4f23b88b2f1cd978a47679831c7b232bf104955b9018149b88b2151e64cb389b",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        },
+        "twitter": {
+          "url": "https://compound.ie/static/discover/irish-social-protection-2025-cash-services-16x9.webp",
+          "format": "WEBP",
+          "width": 1200,
+          "height": 675,
+          "bytes": 155528,
+          "sha256": "1d0dcf6e0219d2464cbbcaeaa6284569b7abcad7d23b7188712ba268e04271e8",
+          "pixel_sha256": "4f23b88b2f1cd978a47679831c7b232bf104955b9018149b88b2151e64cb389b",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        }
+      },
+      "advertising": {
+        "loader": [
+          "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785"
+        ],
+        "fixed_article_slots": [],
+        "consent_tokens_present": true,
+        "scope": "HTML configuration only; no external ad delivery or CMP runtime claim."
+      },
+      "sitemap_verified": true,
+      "new_article_discovery_verified": true,
+      "profile_paths": [],
+      "update_fingerprints": [],
+      "checks_passed": 34
+    },
+    "nvidia-q3-fy2027-earnings-numbers": {
+      "url": "https://compound.ie/news/nvidia-q3-fy2027-earnings-numbers/",
+      "source_path": "content/wealth/nvidia-q3-fy2027-earnings-numbers.md",
+      "action": "update",
+      "http_status": 200,
+      "source_sha256": "8018acbc2fe6e0edeed3eeeefd62c1e1e26b3c9af8b7bef0f7b477609e152bae",
+      "html_sha256": "9add08bbcfcc74d949162264c3308818a3df1a4889f45e2bd1db254a0be86d52",
+      "prose_sha256": "b2165807e6896804feea4f35a631886f267715107b8d35dee4f38b515a1461b7",
+      "matches_approved_build": true,
+      "declared_sources_linked_and_cited": 6,
+      "canonical_h1_dates_and_attribution_verified": true,
+      "date_published": "2026-11-17",
+      "date_modified": "2026-12-03",
+      "images": {
+        "hero": {
+          "url": "/static/images/evergreen/nvidia-q3-fy2027-earnings-numbers.jpg",
+          "format": "JPEG",
+          "width": 1600,
+          "height": 900,
+          "bytes": 194464,
+          "sha256": "429bffdee525d1d9091fb569dddc0e175ac560cbdf6e0ba8e31e5f6c6b9753df",
+          "pixel_sha256": "ba292ea19775f584d382d2cd35a0bb93806117cf937a5182766fb11877d15d24",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "independently_reviewed_exact_production_encoding",
+            "approved_build_sha256": "89812314e7f3af0a41cd755c779ac50037d79f2d3b8d0b8ae65d3d1d2b1fbe47",
+            "production_sha256": "429bffdee525d1d9091fb569dddc0e175ac560cbdf6e0ba8e31e5f6c6b9753df",
+            "review_record": "/workspace/scratch/07e82781bddc/research/nvidia-live-encoding-review/independent-review.json",
+            "review_record_sha256": "589f671ef4e8de1719c1b34719d2f7d785e052db3930cf01a3c0f6e9493807bf",
+            "initial_failure_report": "/workspace/scratch/07e82781bddc/research/nvidia-live-encoding-review/initial-http-report.json",
+            "initial_failure_report_sha256": "04c74930fbad3af64662d1c61743804e7d8a26c9ec2dfb8deb17a6095e9c928f",
+            "reviewer": "/root/irish_news",
+            "human_reviewed": false,
+            "original_comparison": {
+              "method": "webp_decoded_pixel_tolerance",
+              "mean_abs_error": 1.378647453703704,
+              "mean_channel_rms": 1.7948758285865811,
+              "threshold_mae": 1.0,
+              "threshold_rms": 3.0
+            },
+            "scope": "Only this exact local/production hash pair; identical source photograph, subject and crop independently inspected. General thresholds unchanged."
+          }
+        },
+        "og": {
+          "url": "https://compound.ie/static/discover/nvidia-q3-fy2027-earnings-numbers-16x9.webp",
+          "format": "WEBP",
+          "width": 1200,
+          "height": 675,
+          "bytes": 75124,
+          "sha256": "06a0b8e69122b91e6002c1dd683eeff3055d8e966aaaded64f3268ac9f409dbc",
+          "pixel_sha256": "d9dc9eb791a5a43f777a3488b995fb84d6c441d4636d06c4a0bf15354a7229a8",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "independently_reviewed_exact_production_encoding",
+            "approved_build_sha256": "1680d20313b7323917c9d827c59e89338635bc5d1454d463d2ecf670e5704586",
+            "production_sha256": "06a0b8e69122b91e6002c1dd683eeff3055d8e966aaaded64f3268ac9f409dbc",
+            "review_record": "/workspace/scratch/07e82781bddc/research/nvidia-live-encoding-review/independent-review.json",
+            "review_record_sha256": "589f671ef4e8de1719c1b34719d2f7d785e052db3930cf01a3c0f6e9493807bf",
+            "initial_failure_report": "/workspace/scratch/07e82781bddc/research/nvidia-live-encoding-review/initial-http-report.json",
+            "initial_failure_report_sha256": "04c74930fbad3af64662d1c61743804e7d8a26c9ec2dfb8deb17a6095e9c928f",
+            "reviewer": "/root/irish_news",
+            "human_reviewed": false,
+            "original_comparison": {
+              "method": "webp_decoded_pixel_tolerance",
+              "mean_abs_error": 1.696249794238683,
+              "mean_channel_rms": 2.3442370158116685,
+              "threshold_mae": 1.0,
+              "threshold_rms": 3.0
+            },
+            "scope": "Only this exact local/production hash pair; identical source photograph, subject and crop independently inspected. General thresholds unchanged."
+          }
+        },
+        "twitter": {
+          "url": "https://compound.ie/static/discover/nvidia-q3-fy2027-earnings-numbers-16x9.webp",
+          "format": "WEBP",
+          "width": 1200,
+          "height": 675,
+          "bytes": 75124,
+          "sha256": "06a0b8e69122b91e6002c1dd683eeff3055d8e966aaaded64f3268ac9f409dbc",
+          "pixel_sha256": "d9dc9eb791a5a43f777a3488b995fb84d6c441d4636d06c4a0bf15354a7229a8",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "independently_reviewed_exact_production_encoding",
+            "approved_build_sha256": "1680d20313b7323917c9d827c59e89338635bc5d1454d463d2ecf670e5704586",
+            "production_sha256": "06a0b8e69122b91e6002c1dd683eeff3055d8e966aaaded64f3268ac9f409dbc",
+            "review_record": "/workspace/scratch/07e82781bddc/research/nvidia-live-encoding-review/independent-review.json",
+            "review_record_sha256": "589f671ef4e8de1719c1b34719d2f7d785e052db3930cf01a3c0f6e9493807bf",
+            "initial_failure_report": "/workspace/scratch/07e82781bddc/research/nvidia-live-encoding-review/initial-http-report.json",
+            "initial_failure_report_sha256": "04c74930fbad3af64662d1c61743804e7d8a26c9ec2dfb8deb17a6095e9c928f",
+            "reviewer": "/root/irish_news",
+            "human_reviewed": false,
+            "original_comparison": {
+              "method": "webp_decoded_pixel_tolerance",
+              "mean_abs_error": 1.696249794238683,
+              "mean_channel_rms": 2.3442370158116685,
+              "threshold_mae": 1.0,
+              "threshold_rms": 3.0
+            },
+            "scope": "Only this exact local/production hash pair; identical source photograph, subject and crop independently inspected. General thresholds unchanged."
+          }
+        }
+      },
+      "advertising": {
+        "loader": [
+          "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785"
+        ],
+        "fixed_article_slots": [],
+        "consent_tokens_present": true,
+        "scope": "HTML configuration only; no external ad delivery or CMP runtime claim."
+      },
+      "sitemap_verified": true,
+      "new_article_discovery_verified": null,
+      "profile_paths": [
+        "/stocks/nvda/"
+      ],
+      "update_fingerprints": [
+        {
+          "text": "Cash-flow analysis expanded on 3 December 2026 using the 17 November financial disclosures.",
+          "absent_from_baseline": true,
+          "present": true
+        },
+        {
+          "text": "Non-cash and other profit adjustments, net",
+          "absent_from_baseline": true,
+          "present": true
+        },
+        {
+          "text": "73.9%",
+          "absent_from_baseline": true,
+          "present": true
+        },
+        {
+          "text": "74.4%",
+          "absent_from_baseline": true,
+          "present": true
+        }
+      ],
+      "checks_passed": 39
+    },
+    "openai-salesforce-workflow-approval-economics": {
+      "url": "https://compound.ie/wealth/openai-salesforce-workflow-approval-economics/",
+      "source_path": "content/wealth/openai-salesforce-workflow-approval-economics.md",
+      "action": "new",
+      "http_status": 200,
+      "source_sha256": "b63236dc69dc40f19b1429b43fddc2cad7b81618b740268606555d89b2882961",
+      "html_sha256": "5f09531ac964b1cfc5ab3480f62909a468af99a4282ad1b65a61d18d090beba9",
+      "prose_sha256": "39aba2637d6d3ccd296fce75834c2825a2583baea73203edd3b3a347b9b5739c",
+      "matches_approved_build": true,
+      "declared_sources_linked_and_cited": 3,
+      "canonical_h1_dates_and_attribution_verified": true,
+      "date_published": "2026-12-03",
+      "date_modified": "2026-12-03",
+      "images": {
+        "hero": {
+          "url": "/static/images/evergreen/openai-salesforce-workflow-approval-economics.jpg",
+          "format": "JPEG",
+          "width": 1600,
+          "height": 900,
+          "bytes": 171386,
+          "sha256": "c6e2f00d20b079fed5ae98fc49cf89703406c00d3e93d368d46ce0b4aa35bc2c",
+          "pixel_sha256": "32bd562a47d84df18ed7d7f41ca81732352e09320969c6844e515e963f16249b",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        },
+        "og": {
+          "url": "https://compound.ie/static/discover/openai-salesforce-workflow-approval-economics-16x9.webp",
+          "format": "WEBP",
+          "width": 1200,
+          "height": 675,
+          "bytes": 55880,
+          "sha256": "b1439440d273598269e54de46143ee4f4d58226fdd9b57ef4fd4ebf28343404b",
+          "pixel_sha256": "7c95c38044e10e61bc081d0e59a252bf98a0d7a2a8e6018aea0d6c260630e8bd",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        },
+        "twitter": {
+          "url": "https://compound.ie/static/discover/openai-salesforce-workflow-approval-economics-16x9.webp",
+          "format": "WEBP",
+          "width": 1200,
+          "height": 675,
+          "bytes": 55880,
+          "sha256": "b1439440d273598269e54de46143ee4f4d58226fdd9b57ef4fd4ebf28343404b",
+          "pixel_sha256": "7c95c38044e10e61bc081d0e59a252bf98a0d7a2a8e6018aea0d6c260630e8bd",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        }
+      },
+      "advertising": {
+        "loader": [
+          "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785"
+        ],
+        "fixed_article_slots": [],
+        "consent_tokens_present": true,
+        "scope": "HTML configuration only; no external ad delivery or CMP runtime claim."
+      },
+      "sitemap_verified": true,
+      "new_article_discovery_verified": true,
+      "profile_paths": [
+        "/companies/openai/",
+        "/stocks/crm/"
+      ],
+      "update_fingerprints": [],
+      "checks_passed": 36
+    },
+    "personal-investment-account-ireland": {
+      "url": "https://compound.ie/wealth/personal-investment-account-ireland/",
+      "source_path": "content/wealth/personal-investment-account-ireland.md",
+      "action": "update",
+      "http_status": 200,
+      "source_sha256": "7241a7af3b9713909211b9897364001363f899898adf3f012cb7779bfcf77728",
+      "html_sha256": "e0e1f913ac0e83afe2b64b182846dcf0c2fbd4643b21f2adb66141309ec27cc6",
+      "prose_sha256": "7f702208cc8743ec4b97b13c1cbd6266d99a290a95847e859c3b5e10b2f9595d",
+      "matches_approved_build": true,
+      "declared_sources_linked_and_cited": 23,
+      "canonical_h1_dates_and_attribution_verified": true,
+      "date_published": "2026-09-25",
+      "date_modified": "2026-12-03",
+      "images": {
+        "hero": {
+          "url": "/static/images/evergreen/personal-investment-account-ireland.jpg",
+          "format": "JPEG",
+          "width": 1600,
+          "height": 900,
+          "bytes": 368148,
+          "sha256": "324992117f064a1d02285adb0fd6d72d51afca7c1c1f66d17ec29c23a73eba23",
+          "pixel_sha256": "af69979fe9a490536c466ea770b4e7efbef404d29ad37c5cde8c5eef068af1c6",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        },
+        "og": {
+          "url": "https://compound.ie/static/discover/personal-investment-account-ireland-16x9.webp",
+          "format": "WEBP",
+          "width": 1200,
+          "height": 675,
+          "bytes": 139540,
+          "sha256": "40d7b1c5a38c36e1a90f2ed3765a7eff7dcc51026470734ceabfa31a06e27742",
+          "pixel_sha256": "a498925277588cc767cb6ac8103b067a85d5dd5b4c39ad9d1a5ba5c8027fa646",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        },
+        "twitter": {
+          "url": "https://compound.ie/static/discover/personal-investment-account-ireland-16x9.webp",
+          "format": "WEBP",
+          "width": 1200,
+          "height": 675,
+          "bytes": 139540,
+          "sha256": "40d7b1c5a38c36e1a90f2ed3765a7eff7dcc51026470734ceabfa31a06e27742",
+          "pixel_sha256": "a498925277588cc767cb6ac8103b067a85d5dd5b4c39ad9d1a5ba5c8027fa646",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        }
+      },
+      "advertising": {
+        "loader": [
+          "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785"
+        ],
+        "fixed_article_slots": [],
+        "consent_tokens_present": true,
+        "scope": "HTML configuration only; no external ad delivery or CMP runtime claim."
+      },
+      "sitemap_verified": true,
+      "new_article_discovery_verified": null,
+      "profile_paths": [],
+      "update_fingerprints": [
+        {
+          "text": "Worked example added 3 December 2026.",
+          "absent_from_baseline": true,
+          "present": true
+        },
+        {
+          "text": "Cash still outside after that contribution",
+          "absent_from_baseline": true,
+          "present": true
+        },
+        {
+          "text": "€10,905.70",
+          "absent_from_baseline": true,
+          "present": true
+        }
+      ],
+      "checks_passed": 37
+    },
+    "salesforce-buyback-eps-debt": {
+      "url": "https://compound.ie/wealth/salesforce-buyback-eps-debt/",
+      "source_path": "content/wealth/salesforce-buyback-eps-debt.md",
+      "action": "new",
+      "http_status": 200,
+      "source_sha256": "6b1b0c8d64edf7babe0dc60faebe1969268a7bb3833f92f4a4735c8448e07849",
+      "html_sha256": "b1beb4b0b7723a098612ba07e91f435fa9891025e7d466951f94fd61f5a06543",
+      "prose_sha256": "1647c03e8619b248129cd29db3def68ec2c52acc13398d99ca3c6e0560e27b6a",
+      "matches_approved_build": true,
+      "declared_sources_linked_and_cited": 3,
+      "canonical_h1_dates_and_attribution_verified": true,
+      "date_published": "2026-12-03",
+      "date_modified": "2026-12-03",
+      "images": {
+        "hero": {
+          "url": "/static/images/evergreen/salesforce-buyback-eps-debt.jpg",
+          "format": "JPEG",
+          "width": 1600,
+          "height": 900,
+          "bytes": 189516,
+          "sha256": "38fcc889fa6d6d6cd866c2c03402848c2c50f400ec382ce1c849d6f0a4af79ca",
+          "pixel_sha256": "6b6a4a85dc234c7fc4bbeab02154fb4370d67af605e34422c50bc95bee515d2f",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        },
+        "og": {
+          "url": "https://compound.ie/static/discover/salesforce-buyback-eps-debt-16x9.webp",
+          "format": "WEBP",
+          "width": 1200,
+          "height": 675,
+          "bytes": 65216,
+          "sha256": "c85d00900299dde133aac0c7e79ce828a5d870bebb8bc43c580d91d8993c8fd0",
+          "pixel_sha256": "7e9537e545d107068d632e7f87785f187a4f9b8d86864fcd642013910a451d60",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        },
+        "twitter": {
+          "url": "https://compound.ie/static/discover/salesforce-buyback-eps-debt-16x9.webp",
+          "format": "WEBP",
+          "width": 1200,
+          "height": 675,
+          "bytes": 65216,
+          "sha256": "c85d00900299dde133aac0c7e79ce828a5d870bebb8bc43c580d91d8993c8fd0",
+          "pixel_sha256": "7e9537e545d107068d632e7f87785f187a4f9b8d86864fcd642013910a451d60",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        }
+      },
+      "advertising": {
+        "loader": [
+          "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785"
+        ],
+        "fixed_article_slots": [],
+        "consent_tokens_present": true,
+        "scope": "HTML configuration only; no external ad delivery or CMP runtime claim."
+      },
+      "sitemap_verified": true,
+      "new_article_discovery_verified": true,
+      "profile_paths": [
+        "/stocks/crm/"
+      ],
+      "update_fingerprints": [],
+      "checks_passed": 35
+    },
+    "uber-audience-growth-operating-leverage": {
+      "url": "https://compound.ie/wealth/uber-audience-growth-operating-leverage/",
+      "source_path": "content/wealth/uber-audience-growth-operating-leverage.md",
+      "action": "media_repair",
+      "http_status": 200,
+      "source_sha256": "53f08bdff3ce7a97e1c3af8c1a69e0d212147902480685f2c30333f373d01192",
+      "html_sha256": "68af47a4ca6d17dfc128f2b0bd3216ed71383102c806fa059f5351dc2209a61c",
+      "prose_sha256": "d2868e74846e067b5a0543c138e14e4c078c84e93046082ae38069eadf2961d3",
+      "matches_approved_build": true,
+      "declared_sources_linked_and_cited": 2,
+      "canonical_h1_dates_and_attribution_verified": true,
+      "date_published": "2026-11-05",
+      "date_modified": "2026-11-05",
+      "images": {
+        "hero": {
+          "url": "/static/images/evergreen/uber-audience-growth-operating-leverage.jpg",
+          "format": "JPEG",
+          "width": 1600,
+          "height": 900,
+          "bytes": 203530,
+          "sha256": "88f8ea2df741ab4a4f6f0bb81fb54e46478a11a8f6f32d1f2d07d11dfbcb0bf2",
+          "pixel_sha256": "ff87e28ff4807d817e9bbb49af55988bd60001b5ce8d81be98cd9256da07ba71",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        },
+        "og": {
+          "url": "https://compound.ie/static/discover/uber-audience-growth-operating-leverage-16x9.webp",
+          "format": "WEBP",
+          "width": 1200,
+          "height": 675,
+          "bytes": 84914,
+          "sha256": "cb5f7e65cf5e85e7a00005b8ba267523e9eaef71332ceb4c6985fcae1a171951",
+          "pixel_sha256": "7f72b2b4eafa69f6a8e62e8fa1e9f9aad75978dc9d2c2c2b525b711b09857a11",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        },
+        "twitter": {
+          "url": "https://compound.ie/static/discover/uber-audience-growth-operating-leverage-16x9.webp",
+          "format": "WEBP",
+          "width": 1200,
+          "height": 675,
+          "bytes": 84914,
+          "sha256": "cb5f7e65cf5e85e7a00005b8ba267523e9eaef71332ceb4c6985fcae1a171951",
+          "pixel_sha256": "7f72b2b4eafa69f6a8e62e8fa1e9f9aad75978dc9d2c2c2b525b711b09857a11",
+          "status": 200,
+          "approved_build_comparison": {
+            "method": "exact_bytes"
+          }
+        }
+      },
+      "advertising": {
+        "loader": [
+          "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785"
+        ],
+        "fixed_article_slots": [],
+        "consent_tokens_present": true,
+        "scope": "HTML configuration only; no external ad delivery or CMP runtime claim."
+      },
+      "sitemap_verified": true,
+      "new_article_discovery_verified": null,
+      "profile_paths": [
+        "/stocks/uber/"
+      ],
+      "update_fingerprints": [],
+      "checks_passed": 35
+    }
+  },
+  "reviewed_production_encoding_variants": {
+    "nvidia-q3-fy2027-earnings-numbers": {
+      "review_record_sha256": "589f671ef4e8de1719c1b34719d2f7d785e052db3930cf01a3c0f6e9493807bf",
+      "independent_review": {
+        "schema_version": 1,
+        "reviewed_at": "2026-12-03T19:21:20.624158+00:00",
+        "reviewer": "/root/irish_news",
+        "review_type": "Independent automated source, licence, actual-pixel visual and exact-hash review",
+        "human_reviewed": false,
+        "approved": true,
+        "decision": "approved_exact_hash_bound_production_encoding_variant",
+        "article_slug": "nvidia-q3-fy2027-earnings-numbers",
+        "canonical_url": "https://compound.ie/news/nvidia-q3-fy2027-earnings-numbers/",
+        "source_path": "/workspace/scratch/07e82781bddc/compound/content/wealth/nvidia-q3-fy2027-earnings-numbers.md",
+        "source_sha256": "8018acbc2fe6e0edeed3eeeefd62c1e1e26b3c9af8b7bef0f7b477609e152bae",
+        "deployment": {
+          "site_run_id": 47180481311,
+          "deployment_job_id": 144520807674,
+          "head_sha": "80fc7b50b4e663c0d2c2a45f4efe618eafba61a7",
+          "reported_success_at": "2026-12-03T19:06:40.7209595Z"
+        },
+        "source_provenance": {
+          "photographer": "Gavin Phillips",
+          "photo_page_url": "https://unsplash.com/photos/nvidia-geforce-rtx-graphics-card-with-gold-accents-mEQUQqVk-MU",
+          "photo_page_id": "mEQUQqVk-MU",
+          "source_image_id": "photo-1760998761449-3ee19cdc45bf",
+          "source_published_date": "2025-10-20",
+          "date_interpretation": "Unsplash publication date; no unsupported claim about camera capture date.",
+          "licence_name": "Unsplash License",
+          "licence_url": "https://unsplash.com/license",
+          "licence_assessment": "Official photo page identifies this as a free photo under the Unsplash License. Official licence permits downloading, modification and commercial editorial use; this article is not resale of the photograph or a competing image collection.",
+          "source_page_and_licence_independently_opened": true,
+          "source_reference_image": {
+            "path": "/workspace/scratch/07e82781bddc/research/nvidia-live-encoding-review/source-reference.jpg",
+            "url": "https://images.unsplash.com/photo-1760998761449-3ee19cdc45bf?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=60&w=3000",
+            "sha256": "7021decaeb10e395d080d10c3a5f399f6e64489e5778a51d2ee7c45d0747cf03",
+            "bytes": 408972,
+            "dimensions": [
+              3000,
+              1761
+            ],
+            "format": "JPEG",
+            "pixel_sha256": "1189546b4df74e04b45218d808113df148f80bfe63f5e6ad4715c25b354e6578"
+          },
+          "source_reference_note": "Independently downloaded HTTP200 image linked by the official Unsplash photo page; 3000px reference variant, not represented as the original camera binary.",
+          "source_reference_visually_inspected": true,
+          "committed_download_url": "https://images.unsplash.com/photo-1760998761449-3ee19cdc45bf?auto=format&fit=crop&fm=jpg&q=85&w=1600&h=900",
+          "committed_credit": "Gavin Phillips / Unsplash; published 20 October 2025; Unsplash License (archival consumer graphics card).",
+          "committed_alt": "Archival 2025 photograph of a real NVIDIA GeForce RTX graphics card with gold accents, not one of the Vera Rubin data-centre systems in the earnings report."
+        },
+        "visual_findings": [
+          "All four compared assets and the official source-page reference were opened and visually inspected.",
+          "The subject is the same physical gold-and-black NVIDIA GeForce RTX consumer graphics card, including the large diagonal GEFORCE RTX lettering, gold upper rail, exposed heat-sink fins, black fan and gold dragon medallion, with its product packaging behind it.",
+          "Approved and live hero images share the same framing: gold upper rail endpoint, lettering baseline, right shroud corner, fan hub and background package boundary align. Approved and live social images preserve the same corresponding landmarks and crop.",
+          "No substituted subject, changed composition, new crop, added overlay or missing photographic detail was observed. The source remains appropriately described as an archival consumer graphics card rather than a 2026 data-centre system.",
+          "Small decoded colour/pixel differences are consistent with encoding variation. The specific encoder, CDN or processing cause was not established. Neither byte identity nor decoded-pixel identity is asserted."
+        ],
+        "comparisons": {
+          "hero": {
+            "roles": [
+              "hero"
+            ],
+            "approved": {
+              "path": "/workspace/scratch/07e82781bddc/compound-build/public/static/images/evergreen/nvidia-q3-fy2027-earnings-numbers.jpg",
+              "url": "https://compound.ie/static/images/evergreen/nvidia-q3-fy2027-earnings-numbers.jpg",
+              "sha256": "89812314e7f3af0a41cd755c779ac50037d79f2d3b8d0b8ae65d3d1d2b1fbe47",
+              "bytes": 194531,
+              "dimensions": [
+                1600,
+                900
+              ],
+              "format": "JPEG",
+              "pixel_sha256": "349c679873dff7ae535263ba905146afdcef1261ebc1bee463b773b0ceb9b55f"
+            },
+            "live": {
+              "path": "/workspace/scratch/07e82781bddc/research/nvidia-live-encoding-review/live-hero.jpg",
+              "url": "https://compound.ie/static/images/evergreen/nvidia-q3-fy2027-earnings-numbers.jpg",
+              "sha256": "429bffdee525d1d9091fb569dddc0e175ac560cbdf6e0ba8e31e5f6c6b9753df",
+              "bytes": 194464,
+              "dimensions": [
+                1600,
+                900
+              ],
+              "format": "JPEG",
+              "pixel_sha256": "ba292ea19775f584d382d2cd35a0bb93806117cf937a5182766fb11877d15d24"
+            },
+            "byte_identical": false,
+            "decoded_pixels_identical": false,
+            "mean_absolute_error": 1.378647453703704,
+            "mean_channel_rms": 1.7948758285865811,
+            "independently_visually_inspected": true,
+            "same_subject_and_framing": true,
+            "decision": "approve_only_this_exact_hash_pair"
+          },
+          "social": {
+            "roles": [
+              "og",
+              "twitter"
+            ],
+            "approved": {
+              "path": "/workspace/scratch/07e82781bddc/compound-build/public/static/discover/nvidia-q3-fy2027-earnings-numbers-16x9.webp",
+              "url": "https://compound.ie/static/discover/nvidia-q3-fy2027-earnings-numbers-16x9.webp",
+              "sha256": "1680d20313b7323917c9d827c59e89338635bc5d1454d463d2ecf670e5704586",
+              "bytes": 75098,
+              "dimensions": [
+                1200,
+                675
+              ],
+              "format": "WEBP",
+              "pixel_sha256": "928db9c148232757851e9575c6a7b0855c8f5234b0d431b9d00d72d34160b4dc"
+            },
+            "live": {
+              "path": "/workspace/scratch/07e82781bddc/research/nvidia-live-encoding-review/live-social.webp",
+              "url": "https://compound.ie/static/discover/nvidia-q3-fy2027-earnings-numbers-16x9.webp",
+              "sha256": "06a0b8e69122b91e6002c1dd683eeff3055d8e966aaaded64f3268ac9f409dbc",
+              "bytes": 75124,
+              "dimensions": [
+                1200,
+                675
+              ],
+              "format": "WEBP",
+              "pixel_sha256": "d9dc9eb791a5a43f777a3488b995fb84d6c441d4636d06c4a0bf15354a7229a8"
+            },
+            "byte_identical": false,
+            "decoded_pixels_identical": false,
+            "mean_absolute_error": 1.696249794238683,
+            "mean_channel_rms": 2.3442370158116685,
+            "independently_visually_inspected": true,
+            "same_subject_and_framing": true,
+            "decision": "approve_only_this_exact_hash_pair"
+          }
+        },
+        "live_metadata": {
+          "status": 200,
+          "url": "https://compound.ie/news/nvidia-q3-fy2027-earnings-numbers/",
+          "page_sha256": "9add08bbcfcc74d949162264c3308818a3df1a4889f45e2bd1db254a0be86d52",
+          "hero": [
+            {
+              "src": "/static/images/evergreen/nvidia-q3-fy2027-earnings-numbers.jpg",
+              "width": "1200",
+              "height": "660",
+              "alt": "Archival 2025 photograph of a real NVIDIA GeForce RTX graphics card with gold accents, not one of the Vera Rubin data-centre systems in the earnings report.",
+              "fetchpriority": "high"
+            }
+          ],
+          "social": {
+            "og:image": "https://compound.ie/static/discover/nvidia-q3-fy2027-earnings-numbers-16x9.webp",
+            "twitter:image": "https://compound.ie/static/discover/nvidia-q3-fy2027-earnings-numbers-16x9.webp"
+          },
+          "canonical": [
+            "https://compound.ie/news/nvidia-q3-fy2027-earnings-numbers/"
+          ],
+          "credit_present": true,
+          "source_link_present": true,
+          "transport_headers": {
+            "content-type": "text/html; charset=utf-8",
+            "last-modified": "Thu, 03 Dec 2026 19:06:36 GMT",
+            "date": "Thu, 03 Dec 2026 19:19:49 GMT"
+          },
+          "scope": "Focused photo metadata verification; broader prose and publication-date verification is recorded in the separate HTTP report."
+        },
+        "live_metadata_record_sha256": "6ff5b8e10e0b3093a2ce5b37ef029fcaa6a8e5933e115382f239bda5d5a638cb",
+        "initial_failure_evidence": {
+          "path": "/workspace/scratch/07e82781bddc/research/nvidia-live-encoding-review/initial-http-report.json",
+          "sha256": "04c74930fbad3af64662d1c61743804e7d8a26c9ec2dfb8deb17a6095e9c928f",
+          "preserved_unmodified": true,
+          "checks_failed": [
+            "hero_matches_approved_build",
+            "og_matches_approved_build",
+            "twitter_matches_approved_build"
+          ],
+          "reason": "Original strict comparisons correctly detected unequal encoded bytes/pixels; those results remain preserved."
+        },
+        "approval_scope": {
+          "only_listed_exact_approved_and_live_sha256_pairs": true,
+          "dimensions_and_formats_must_also_match": true,
+          "source_metadata_must_remain_as_verified": true,
+          "global_comparison_tolerances_changed": false,
+          "repository_files_changed": false,
+          "future_or_different_hashes_require_new_review": true,
+          "broader_human_editorial_approval_granted": false
+        }
+      },
+      "initial_failure": {
+        "checked_at": "2026-12-03T19:12:56.784253+00:00",
+        "passed": false,
+        "blocker_count": 3,
+        "report_sha256": "04c74930fbad3af64662d1c61743804e7d8a26c9ec2dfb8deb17a6095e9c928f",
+        "scratch_report_path": "/workspace/scratch/07e82781bddc/research/nvidia-live-encoding-review/initial-http-report.json",
+        "article_url": "https://compound.ie/news/nvidia-q3-fy2027-earnings-numbers/",
+        "blockers": [
+          {
+            "check": "hero_matches_approved_build",
+            "detail": {
+              "method": "webp_decoded_pixel_tolerance",
+              "mean_abs_error": 1.378647453703704,
+              "mean_channel_rms": 1.7948758285865811,
+              "threshold_mae": 1.0,
+              "threshold_rms": 3.0
+            }
+          },
+          {
+            "check": "og_matches_approved_build",
+            "detail": {
+              "method": "webp_decoded_pixel_tolerance",
+              "mean_abs_error": 1.696249794238683,
+              "mean_channel_rms": 2.3442370158116685,
+              "threshold_mae": 1.0,
+              "threshold_rms": 3.0
+            }
+          },
+          {
+            "check": "twitter_matches_approved_build",
+            "detail": {
+              "method": "webp_decoded_pixel_tolerance",
+              "mean_abs_error": 1.696249794238683,
+              "mean_channel_rms": 2.3442370158116685,
+              "threshold_mae": 1.0,
+              "threshold_rms": 3.0
+            }
+          }
+        ],
+        "images": {
+          "hero": {
+            "url": "/static/images/evergreen/nvidia-q3-fy2027-earnings-numbers.jpg",
+            "format": "JPEG",
+            "width": 1600,
+            "height": 900,
+            "bytes": 194464,
+            "sha256": "429bffdee525d1d9091fb569dddc0e175ac560cbdf6e0ba8e31e5f6c6b9753df",
+            "pixel_sha256": "ba292ea19775f584d382d2cd35a0bb93806117cf937a5182766fb11877d15d24",
+            "status": 200,
+            "approved_build_comparison": {
+              "method": "webp_decoded_pixel_tolerance",
+              "mean_abs_error": 1.378647453703704,
+              "mean_channel_rms": 1.7948758285865811,
+              "threshold_mae": 1.0,
+              "threshold_rms": 3.0
+            }
+          },
+          "og": {
+            "url": "https://compound.ie/static/discover/nvidia-q3-fy2027-earnings-numbers-16x9.webp",
+            "format": "WEBP",
+            "width": 1200,
+            "height": 675,
+            "bytes": 75124,
+            "sha256": "06a0b8e69122b91e6002c1dd683eeff3055d8e966aaaded64f3268ac9f409dbc",
+            "pixel_sha256": "d9dc9eb791a5a43f777a3488b995fb84d6c441d4636d06c4a0bf15354a7229a8",
+            "status": 200,
+            "approved_build_comparison": {
+              "method": "webp_decoded_pixel_tolerance",
+              "mean_abs_error": 1.696249794238683,
+              "mean_channel_rms": 2.3442370158116685,
+              "threshold_mae": 1.0,
+              "threshold_rms": 3.0
+            }
+          },
+          "twitter": {
+            "url": "https://compound.ie/static/discover/nvidia-q3-fy2027-earnings-numbers-16x9.webp",
+            "format": "WEBP",
+            "width": 1200,
+            "height": 675,
+            "bytes": 75124,
+            "sha256": "06a0b8e69122b91e6002c1dd683eeff3055d8e966aaaded64f3268ac9f409dbc",
+            "pixel_sha256": "d9dc9eb791a5a43f777a3488b995fb84d6c441d4636d06c4a0bf15354a7229a8",
+            "status": 200,
+            "approved_build_comparison": {
+              "method": "webp_decoded_pixel_tolerance",
+              "mean_abs_error": 1.696249794238683,
+              "mean_channel_rms": 2.3442370158116685,
+              "threshold_mae": 1.0,
+              "threshold_rms": 3.0
+            }
+          }
+        }
+      },
+      "scope": "Only the exact approved local/production image hash pairs. Initial failure retained; no general tolerance changed."
+    }
+  },
+  "global_checks": [
+    {
+      "name": "consent_ad_source_unchanged",
+      "pass": true,
+      "detail": {
+        "path": "content/site.yml",
+        "sha256": "37f56d251680d8a65cd600f37be59206b57d7851dfbc77980fda52512aabf4a5"
+      }
+    },
+    {
+      "name": "consent_ad_source_unchanged",
+      "pass": true,
+      "detail": {
+        "path": "compound/site/templates/base.html",
+        "sha256": "9e787596e2fff882b28e716eaf0157b1339d694ca57b2104e07183e65a54259e"
+      }
+    },
+    {
+      "name": "consent_ad_source_unchanged",
+      "pass": true,
+      "detail": {
+        "path": "compound/site/templates/_ad.html",
+        "sha256": "57babff5bbe65c9c27c15ed253f3d631f7070ed88f6e0c5e9ed518f3c3b06e99"
+      }
+    },
+    {
+      "name": "consent_ad_source_unchanged",
+      "pass": true,
+      "detail": {
+        "path": "compound/site/static/site.js",
+        "sha256": "51f04b9926defd89e9bb7017a85f65fc3553658c507cf1cfde0c2e7264f69a7c"
+      }
+    },
+    {
+      "name": "all_articles_in_sitemap",
+      "pass": true,
+      "detail": {
+        "expected": 12,
+        "missing": []
+      }
+    },
+    {
+      "name": "finance_discovery",
+      "pass": true,
+      "detail": {
+        "hub": "/wealth/",
+        "expected_count": 6,
+        "found_count": 6,
+        "missing": []
+      }
+    },
+    {
+      "name": "news_discovery",
+      "pass": true,
+      "detail": {
+        "hub": "/news/",
+        "expected_count": 2,
+        "found_count": 2,
+        "missing": []
+      }
+    },
+    {
+      "name": "company_profile_backlinks",
+      "pass": true,
+      "detail": {
+        "profile": "/stocks/ant/",
+        "articles": [
+          "/wealth/anthropic-risk-review-disclosure-governance/"
+        ],
+        "missing": []
+      }
+    },
+    {
+      "name": "profile_exact_ad_loader_and_client",
+      "pass": true,
+      "detail": {
+        "profile": "/stocks/ant/",
+        "expected_loader": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785",
+        "rendered_loaders": [
+          "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785"
+        ]
+      }
+    },
+    {
+      "name": "profile_exact_configured_slots",
+      "pass": true,
+      "detail": {
+        "profile": "/stocks/ant/",
+        "expected_slot_keys": [],
+        "expected_slots": [],
+        "rendered_slots": [],
+        "eligibility_basis": "watchlist_stock.html: no verified report eligible for its conditional stock_mid slot."
+      }
+    },
+    {
+      "name": "profile_fixed_slot_clients",
+      "pass": true,
+      "detail": {
+        "profile": "/stocks/ant/",
+        "expected_client": "ca-pub-6115783809711785",
+        "rendered_unit_clients": [],
+        "scope": "HTML configuration only; no external ad delivery or CMP runtime claim."
+      }
+    },
+    {
+      "name": "company_profile_backlinks",
+      "pass": true,
+      "detail": {
+        "profile": "/companies/databricks/",
+        "articles": [
+          "/wealth/databricks-coding-agent-retries-cost-per-task/"
+        ],
+        "missing": []
+      }
+    },
+    {
+      "name": "profile_exact_ad_loader_and_client",
+      "pass": true,
+      "detail": {
+        "profile": "/companies/databricks/",
+        "expected_loader": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785",
+        "rendered_loaders": [
+          "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785"
+        ]
+      }
+    },
+    {
+      "name": "profile_exact_configured_slots",
+      "pass": true,
+      "detail": {
+        "profile": "/companies/databricks/",
+        "expected_slot_keys": [],
+        "expected_slots": [],
+        "rendered_slots": [],
+        "eligibility_basis": "private_company.html: related coverage permits the base loader; template defines no fixed slots."
+      }
+    },
+    {
+      "name": "profile_fixed_slot_clients",
+      "pass": true,
+      "detail": {
+        "profile": "/companies/databricks/",
+        "expected_client": "ca-pub-6115783809711785",
+        "rendered_unit_clients": [],
+        "scope": "HTML configuration only; no external ad delivery or CMP runtime claim."
+      }
+    },
+    {
+      "name": "company_profile_backlinks",
+      "pass": true,
+      "detail": {
+        "profile": "/stocks/dg/",
+        "articles": [
+          "/wealth/dollar-general-tariff-margin-recovery/"
+        ],
+        "missing": []
+      }
+    },
+    {
+      "name": "profile_exact_ad_loader_and_client",
+      "pass": true,
+      "detail": {
+        "profile": "/stocks/dg/",
+        "expected_loader": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785",
+        "rendered_loaders": [
+          "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785"
+        ]
+      }
+    },
+    {
+      "name": "profile_exact_configured_slots",
+      "pass": true,
+      "detail": {
+        "profile": "/stocks/dg/",
+        "expected_slot_keys": [],
+        "expected_slots": [],
+        "rendered_slots": [],
+        "eligibility_basis": "earnings_company.html: current report/SEO context does not satisfy either fixed-slot condition."
+      }
+    },
+    {
+      "name": "profile_fixed_slot_clients",
+      "pass": true,
+      "detail": {
+        "profile": "/stocks/dg/",
+        "expected_client": "ca-pub-6115783809711785",
+        "rendered_unit_clients": [],
+        "scope": "HTML configuration only; no external ad delivery or CMP runtime claim."
+      }
+    },
+    {
+      "name": "company_profile_backlinks",
+      "pass": true,
+      "detail": {
+        "profile": "/stocks/hrl/",
+        "articles": [
+          "/wealth/hormel-brakebush-growth-earnings/"
+        ],
+        "missing": []
+      }
+    },
+    {
+      "name": "profile_exact_ad_loader_and_client",
+      "pass": true,
+      "detail": {
+        "profile": "/stocks/hrl/",
+        "expected_loader": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785",
+        "rendered_loaders": [
+          "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785"
+        ]
+      }
+    },
+    {
+      "name": "profile_exact_configured_slots",
+      "pass": true,
+      "detail": {
+        "profile": "/stocks/hrl/",
+        "expected_slot_keys": [],
+        "expected_slots": [],
+        "rendered_slots": [],
+        "eligibility_basis": "earnings_company.html: current report/SEO context does not satisfy either fixed-slot condition."
+      }
+    },
+    {
+      "name": "profile_fixed_slot_clients",
+      "pass": true,
+      "detail": {
+        "profile": "/stocks/hrl/",
+        "expected_client": "ca-pub-6115783809711785",
+        "rendered_unit_clients": [],
+        "scope": "HTML configuration only; no external ad delivery or CMP runtime claim."
+      }
+    },
+    {
+      "name": "company_profile_backlinks",
+      "pass": true,
+      "detail": {
+        "profile": "/stocks/nvda/",
+        "articles": [
+          "/news/nvidia-q3-fy2027-earnings-numbers/"
+        ],
+        "missing": []
+      }
+    },
+    {
+      "name": "profile_exact_ad_loader_and_client",
+      "pass": true,
+      "detail": {
+        "profile": "/stocks/nvda/",
+        "expected_loader": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785",
+        "rendered_loaders": [
+          "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785"
+        ]
+      }
+    },
+    {
+      "name": "profile_exact_configured_slots",
+      "pass": true,
+      "detail": {
+        "profile": "/stocks/nvda/",
+        "expected_slot_keys": [
+          "stock_mid",
+          "stock_lower"
+        ],
+        "expected_slots": [
+          "2138650464",
+          "8512487125"
+        ],
+        "rendered_slots": [
+          "2138650464",
+          "8512487125"
+        ],
+        "eligibility_basis": "earnings_company.html: report, SEO and related coverage present; both conditional slots eligible."
+      }
+    },
+    {
+      "name": "profile_fixed_slot_clients",
+      "pass": true,
+      "detail": {
+        "profile": "/stocks/nvda/",
+        "expected_client": "ca-pub-6115783809711785",
+        "rendered_unit_clients": [
+          "ca-pub-6115783809711785",
+          "ca-pub-6115783809711785"
+        ],
+        "scope": "HTML configuration only; no external ad delivery or CMP runtime claim."
+      }
+    },
+    {
+      "name": "company_profile_backlinks",
+      "pass": true,
+      "detail": {
+        "profile": "/companies/openai/",
+        "articles": [
+          "/wealth/openai-salesforce-workflow-approval-economics/"
+        ],
+        "missing": []
+      }
+    },
+    {
+      "name": "profile_exact_ad_loader_and_client",
+      "pass": true,
+      "detail": {
+        "profile": "/companies/openai/",
+        "expected_loader": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785",
+        "rendered_loaders": [
+          "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785"
+        ]
+      }
+    },
+    {
+      "name": "profile_exact_configured_slots",
+      "pass": true,
+      "detail": {
+        "profile": "/companies/openai/",
+        "expected_slot_keys": [],
+        "expected_slots": [],
+        "rendered_slots": [],
+        "eligibility_basis": "private_company.html: related coverage permits the base loader; template defines no fixed slots."
+      }
+    },
+    {
+      "name": "profile_fixed_slot_clients",
+      "pass": true,
+      "detail": {
+        "profile": "/companies/openai/",
+        "expected_client": "ca-pub-6115783809711785",
+        "rendered_unit_clients": [],
+        "scope": "HTML configuration only; no external ad delivery or CMP runtime claim."
+      }
+    },
+    {
+      "name": "company_profile_backlinks",
+      "pass": true,
+      "detail": {
+        "profile": "/stocks/crm/",
+        "articles": [
+          "/wealth/openai-salesforce-workflow-approval-economics/",
+          "/wealth/salesforce-buyback-eps-debt/"
+        ],
+        "missing": []
+      }
+    },
+    {
+      "name": "profile_exact_ad_loader_and_client",
+      "pass": true,
+      "detail": {
+        "profile": "/stocks/crm/",
+        "expected_loader": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785",
+        "rendered_loaders": [
+          "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785"
+        ]
+      }
+    },
+    {
+      "name": "profile_exact_configured_slots",
+      "pass": true,
+      "detail": {
+        "profile": "/stocks/crm/",
+        "expected_slot_keys": [
+          "stock_mid",
+          "stock_lower"
+        ],
+        "expected_slots": [
+          "2138650464",
+          "8512487125"
+        ],
+        "rendered_slots": [
+          "2138650464",
+          "8512487125"
+        ],
+        "eligibility_basis": "earnings_company.html: report, SEO and related coverage present; both conditional slots eligible."
+      }
+    },
+    {
+      "name": "profile_fixed_slot_clients",
+      "pass": true,
+      "detail": {
+        "profile": "/stocks/crm/",
+        "expected_client": "ca-pub-6115783809711785",
+        "rendered_unit_clients": [
+          "ca-pub-6115783809711785",
+          "ca-pub-6115783809711785"
+        ],
+        "scope": "HTML configuration only; no external ad delivery or CMP runtime claim."
+      }
+    },
+    {
+      "name": "company_profile_backlinks",
+      "pass": true,
+      "detail": {
+        "profile": "/stocks/uber/",
+        "articles": [
+          "/wealth/uber-audience-growth-operating-leverage/"
+        ],
+        "missing": []
+      }
+    },
+    {
+      "name": "profile_exact_ad_loader_and_client",
+      "pass": true,
+      "detail": {
+        "profile": "/stocks/uber/",
+        "expected_loader": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785",
+        "rendered_loaders": [
+          "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785"
+        ]
+      }
+    },
+    {
+      "name": "profile_exact_configured_slots",
+      "pass": true,
+      "detail": {
+        "profile": "/stocks/uber/",
+        "expected_slot_keys": [
+          "stock_mid",
+          "stock_lower"
+        ],
+        "expected_slots": [
+          "2138650464",
+          "8512487125"
+        ],
+        "rendered_slots": [
+          "2138650464",
+          "8512487125"
+        ],
+        "eligibility_basis": "earnings_company.html: report, SEO and related coverage present; both conditional slots eligible."
+      }
+    },
+    {
+      "name": "profile_fixed_slot_clients",
+      "pass": true,
+      "detail": {
+        "profile": "/stocks/uber/",
+        "expected_client": "ca-pub-6115783809711785",
+        "rendered_unit_clients": [
+          "ca-pub-6115783809711785",
+          "ca-pub-6115783809711785"
+        ],
+        "scope": "HTML configuration only; no external ad delivery or CMP runtime claim."
+      }
+    },
+    {
+      "name": "pia_tracker_scheduled_not_enacted",
+      "pass": true,
+      "detail": {
+        "source_headline_matches": true,
+        "scheduled_not_completed_marker": true,
+        "headline": "The Dáil passed Finance (No. 2) Bill 2026 on 25 November; the official record checked on 3 December lists Seanad Second Stage for 8 December, not yet completed. Final law and provider opening remain unverified"
+      }
+    }
+  ],
+  "navigation_http_evidence": [
+    {
+      "url": "https://compound.ie/sitemap.xml",
+      "sha256": "bdd67172bf4bce40dbaf621b082dbf89ca547c05b5c40a8c2e111cb5c5aaa83a",
+      "bytes": 185113,
+      "scratch_evidence_path": "/workspace/scratch/07e82781bddc/research/compound-verification-http-assets/be2d8c0922639f7048e9722932f46d94606304e7afb8f2d179e002416444311f.body"
+    },
+    {
+      "url": "https://compound.ie/wealth/",
+      "sha256": "f7cc161fcb820b69f7ebf34bc19e1fc71bfd82b9927bbb5108c79aed62aad4ef",
+      "bytes": 46263,
+      "scratch_evidence_path": "/workspace/scratch/07e82781bddc/research/compound-verification-http-assets/441b58bb1ba609d684a69d283846466240e47bc681a7c290df72e500cf81b884.body"
+    },
+    {
+      "url": "https://compound.ie/news/",
+      "sha256": "a645794c646cc46b5c5859703d96f5ae5e7c298c3cb7ff1849b3d99b1f8d96ae",
+      "bytes": 151722,
+      "scratch_evidence_path": "/workspace/scratch/07e82781bddc/research/compound-verification-http-assets/16efea9a0a542a8c3320c1a22db86921e83fb5cf07712ae506dbe706c4bc51fc.body"
+    },
+    {
+      "url": "https://compound.ie/pia/",
+      "sha256": "86e5ab071d4174e71f91a33d525e43a0b2b283d12616d8a4390563a88f33736b",
+      "bytes": 37147,
+      "scratch_evidence_path": "/workspace/scratch/07e82781bddc/research/compound-verification-http-assets/a420a027150c571b5c032300f4ae1a62134baa0923467a005128b6df732b9096.body"
+    },
+    {
+      "url": "https://compound.ie/stocks/ant/",
+      "sha256": "70b8c5ca2e2f15e6869e7bcae10f228883f5cf2853c10741e4769eba9dce3be9",
+      "bytes": 24276,
+      "scratch_evidence_path": "/workspace/scratch/07e82781bddc/research/compound-verification-http-assets/67277a137d7642ee5e72c4d1e7ade359f3d08d5533a537dd9ab12ba58d989ddf.body"
+    },
+    {
+      "url": "https://compound.ie/companies/databricks/",
+      "sha256": "b6ae7523ae86ce199424bdeb210a6ac3bbdb4fb4440bd315e7f3348be31cc53a",
+      "bytes": 13518,
+      "scratch_evidence_path": "/workspace/scratch/07e82781bddc/research/compound-verification-http-assets/0663efa7522c2a639f9c022b7caf3dabec1870d0bd08f55bc4d939e4582cd007.body"
+    },
+    {
+      "url": "https://compound.ie/stocks/dg/",
+      "sha256": "fddfe44b152002e472794617fd6d1101c31e0de11a1af0542f5b29fd83257f3b",
+      "bytes": 18320,
+      "scratch_evidence_path": "/workspace/scratch/07e82781bddc/research/compound-verification-http-assets/4218ed2707fe9aa0e2f7067e915d91a2dab00ddacdb20141f0f814007dd27bd9.body"
+    },
+    {
+      "url": "https://compound.ie/stocks/hrl/",
+      "sha256": "26acb57cb76944dc1b94ead64837c2bb4232289d4f6a27f4617f88fba0ffc0bf",
+      "bytes": 18298,
+      "scratch_evidence_path": "/workspace/scratch/07e82781bddc/research/compound-verification-http-assets/3d49365316e37281ec6535a9900a664648a6569a33b9968b33e038a5f9657ff8.body"
+    },
+    {
+      "url": "https://compound.ie/companies/openai/",
+      "sha256": "744204d1562cce9a4f9f681ccfa3eea3f3ce22894ca425110f0610026431453b",
+      "bytes": 23877,
+      "scratch_evidence_path": "/workspace/scratch/07e82781bddc/research/compound-verification-http-assets/1c61b1c93b31c536bcc81dac48c0675c32bc72c696f7b7ddaeb87e6b728c3323.body"
+    },
+    {
+      "url": "https://compound.ie/stocks/nvda/",
+      "sha256": "b7bd56150074f325ffd219647cb388b34b3ea4e64b7437c6728adedd422600ab",
+      "bytes": 33259,
+      "scratch_evidence_path": "/workspace/scratch/07e82781bddc/research/compound-verification-http-assets/4dc2ee04ea868f48f86c1c8e4df8be493e9b41f3212a011399bd50c6ac904a29.body"
+    },
+    {
+      "url": "https://compound.ie/stocks/crm/",
+      "sha256": "c841da694f384c7a3df56d467c5777d5e73619b516bcb90d20af8464931995c0",
+      "bytes": 28033,
+      "scratch_evidence_path": "/workspace/scratch/07e82781bddc/research/compound-verification-http-assets/5926b34e558604238c47f4ec56d3ce18a065defa17b46067165f8fd624d194d0.body"
+    },
+    {
+      "url": "https://compound.ie/stocks/uber/",
+      "sha256": "29510e87b4b43fe8a115610b7c439ca3267e88653a623b001fd7546fe6c1daf5",
+      "bytes": 27525,
+      "scratch_evidence_path": "/workspace/scratch/07e82781bddc/research/compound-verification-http-assets/c872a17888261d327d0c5dea9e2954fe95c689ae1fc6422350f91d5f73b59d59.body"
+    }
+  ],
+  "scope_limits": [
+    "HTTP and configured advertising verified; no ad-fill or external CMP-runtime claim.",
+    "Visual QA is an automated browser and screenshot review, not human editorial approval.",
+    "Eight new articles and three substantive updates; the separate Uber repair changes media only."
+  ]
+}

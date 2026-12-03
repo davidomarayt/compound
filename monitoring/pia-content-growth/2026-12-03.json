@@ -4,8 +4,8 @@
   "trigger": "publisher immediate workflow run",
   "run_type": "pia_content_growth",
   "action": "substantive_existing_canonical_update_and_material_launch_tracker_update",
-  "status": "prepared_pending_integrated_qa_and_publication",
-  "publication_state": "prepared_not_live",
+  "status": "published_verified_live",
+  "publication_state": "published_verified_live",
   "article_path": "content/wealth/personal-investment-account-ireland.md",
   "canonical_url": "https://compound.ie/wealth/personal-investment-account-ireland/",
   "updated_section_url": "https://compound.ie/wealth/personal-investment-account-ireland/#existing-investments",
@@ -16,9 +16,9 @@
   "canonical_updates_prepared": 1,
   "new_articles_published": 0,
   "confirmed_live_new_articles": 0,
-  "confirmed_live_canonical_updates": 0,
-  "verified_live": false,
-  "live_http_verified": false,
+  "confirmed_live_canonical_updates": 1,
+  "verified_live": true,
+  "live_http_verified": true,
   "deduplication": {
     "inputs_read": [
       "AGENTS.md",
@@ -141,7 +141,8 @@
     "blocked_sources": [
       "Oireachtas public Bill and debate HTML were inaccessible through web retrieval; official legislative JSON and Dail-passed PDF were retrieved successfully."
     ],
-    "provider_data_changed": false
+    "provider_data_changed": false,
+    "live_scheduled_not_enacted_status_verified": true
   },
   "image": {
     "source": "https://commons.wikimedia.org/wiki/File:Leinster_House_in_Dublin,_seat_of_the_Oireachtas.jpg",
@@ -170,7 +171,50 @@
     "final_local_crop_visually_inspected": true,
     "unique_source_checked_against_repo": true,
     "required_pinned_hero": true,
-    "rendered_hero_and_social_pending": true
+    "rendered_hero_and_social_pending": false,
+    "rendered_hero_and_social_verified": true,
+    "live_hero_and_social_verified": true,
+    "live_assets": {
+      "hero": {
+        "url": "/static/images/evergreen/personal-investment-account-ireland.jpg",
+        "format": "JPEG",
+        "width": 1600,
+        "height": 900,
+        "bytes": 368148,
+        "sha256": "324992117f064a1d02285adb0fd6d72d51afca7c1c1f66d17ec29c23a73eba23",
+        "pixel_sha256": "af69979fe9a490536c466ea770b4e7efbef404d29ad37c5cde8c5eef068af1c6",
+        "status": 200,
+        "approved_build_comparison": {
+          "method": "exact_bytes"
+        }
+      },
+      "og": {
+        "url": "https://compound.ie/static/discover/personal-investment-account-ireland-16x9.webp",
+        "format": "WEBP",
+        "width": 1200,
+        "height": 675,
+        "bytes": 139540,
+        "sha256": "40d7b1c5a38c36e1a90f2ed3765a7eff7dcc51026470734ceabfa31a06e27742",
+        "pixel_sha256": "a498925277588cc767cb6ac8103b067a85d5dd5b4c39ad9d1a5ba5c8027fa646",
+        "status": 200,
+        "approved_build_comparison": {
+          "method": "exact_bytes"
+        }
+      },
+      "twitter": {
+        "url": "https://compound.ie/static/discover/personal-investment-account-ireland-16x9.webp",
+        "format": "WEBP",
+        "width": 1200,
+        "height": 675,
+        "bytes": 139540,
+        "sha256": "40d7b1c5a38c36e1a90f2ed3765a7eff7dcc51026470734ceabfa31a06e27742",
+        "pixel_sha256": "a498925277588cc767cb6ac8103b067a85d5dd5b4c39ad9d1a5ba5c8027fa646",
+        "status": 200,
+        "approved_build_comparison": {
+          "method": "exact_bytes"
+        }
+      }
+    }
   },
   "review": {
     "human_reviewed": false,
@@ -184,9 +228,10 @@
   "advertising": {
     "standard_ads_required_from_publication": true,
     "ad_or_consent_settings_changed": false,
-    "rendered_ad_loader_and_slots_verified": false,
-    "verification_owner": "parent integrated build/live checks",
-    "ad_fill_claimed": false
+    "rendered_ad_loader_and_slots_verified": true,
+    "verification_owner": "Independent automated local/HTTP release verification",
+    "ad_fill_claimed": false,
+    "live_ad_loader_and_slots_verified": true
   },
   "local_checks": {
     "arithmetic": "passed",
@@ -199,14 +244,7 @@
       "elapsed_seconds": 1.73
     }
   },
-  "release_gates_pending": [
-    "Independent source/editorial QA",
-    "Integrated full tests and static build",
-    "Rendered canonical/metadata/internal-link and pinned hero/social/ad checks",
-    "GitHub PR CI and validated merge",
-    "Successful production deployment",
-    "Actual updated live HTML fingerprint, social/hero images and ad loader verification"
-  ],
+  "release_gates_pending": [],
   "prepared_at": "2026-12-03T18:09:21.716804+00:00",
   "independent_editorial_qa": {
     "status": "passed",
@@ -226,11 +264,63 @@
     "publication_date_changed": false,
     "research_checked_date_changed": false,
     "human_reviewed": false,
-    "validation": "All 20 existing tests in the four relevant PIA test files passed after the narrow correction. No test assertions were changed for this continuity correction. The integrating agent owns regenerated HTML and deployment.",
+    "validation": "All 20 existing PIA tests passed without changing assertions. The final introduction passed both rendered viewports and post-deployment full-prose verification.",
     "tests": {
       "command": "compound-env/bin/python -m pytest -q tests/test_pia_legislative_status_editorial.py tests/test_pia_withdrawal_allowance_editorial.py tests/test_pia_tracker.py tests/test_pia_launch_tracker.py",
       "passed": 20,
       "elapsed_seconds": 1.73
     }
+  },
+  "human_reviewed": false,
+  "human_reviewed_by": null,
+  "editorial_review_status": "pending",
+  "verified_live_at": "2026-12-03T19:23:03.628785+00:00",
+  "canonical_updates_published": 1,
+  "media_repairs_published": 0,
+  "confirmed_live_media_repairs": 0,
+  "release_gates_completed": [
+    "Independent source/editorial QA",
+    "Integrated full tests and static build",
+    "Rendered canonical/metadata/internal-link and pinned hero/social/ad checks",
+    "GitHub PR CI and validated merge",
+    "Successful production deployment",
+    "Actual updated live HTML fingerprint, social/hero images and ad loader verification",
+    "Independent automated source, arithmetic and image-provenance review",
+    "Complete production build and final desktop/mobile/social visual review",
+    "Successful test and performance jobs on the exact final PR head",
+    "Verified merge and successful GitHub Pages deployment",
+    "Post-deployment canonical, metadata, full prose and actual image verification",
+    "Configured ads/consent, sitemap, discovery and company-backlink verification"
+  ],
+  "release_verification": {
+    "path": "monitoring/compound-workflows/2026-12-03-verification.json",
+    "sha256": "d65d4b2b4472d683e08182041cd4db096460a31331af6e93995cf6b9f7213d99",
+    "checked_at": "2026-12-03T19:23:03.628785+00:00",
+    "release_head_sha": "ecc74a1c2184851cc38bae0726737d5fbcd987c5",
+    "article_urls": [
+      "https://compound.ie/wealth/personal-investment-account-ireland/"
+    ],
+    "scope": "Automated publication and actual HTTP evidence; human editorial review remains pending. Ad delivery is not claimed."
+  },
+  "live_article_metadata_verified": true,
+  "live_authored_prose_matches_approved_build": true,
+  "live_hero_and_social_verified": true,
+  "ads_presence_verified": true,
+  "consent_configuration_preserved": true,
+  "sitemap_verified": true,
+  "company_profile_backlinks_verified": null,
+  "new_article_discovery_verified": null,
+  "live_check": {
+    "status": "passed",
+    "checked_at": "2026-12-03T19:23:03.628785+00:00",
+    "http_status": 200,
+    "source_sha256": "7241a7af3b9713909211b9897364001363f899898adf3f012cb7779bfcf77728",
+    "html_sha256": "e0e1f913ac0e83afe2b64b182846dcf0c2fbd4643b21f2adb66141309ec27cc6",
+    "prose_sha256": "7f702208cc8743ec4b97b13c1cbd6266d99a290a95847e859c3b5e10b2f9595d",
+    "hero_and_social_verified": true,
+    "configured_ads_and_consent_verified": true,
+    "ad_fill_claimed": false,
+    "evidence_path": "monitoring/compound-workflows/2026-12-03-verification.json#/articles/personal-investment-account-ireland",
+    "evidence_sha256": "d65d4b2b4472d683e08182041cd4db096460a31331af6e93995cf6b9f7213d99"
   }
 }
