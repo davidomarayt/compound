@@ -2,36 +2,33 @@
   "cik": 764478,
   "company": "Best Buy",
   "latest": {
-    "fy": 2027,
+    "accession": "0000764478-26-000049",
+    "filed": "2026-12-02",
+    "form": "10-Q",
     "fp": "Q3",
-    "period_end": "2026-10-31",
-    "filed": "2026-11-24",
-    "form": "8-K",
-    "accession": "0000764478-26-000045",
-    "source": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000045/bby-fy27q3xexx99.htm",
-    "notes": [
-      "Q3 fiscal 2027 (13 weeks ended 31 October 2026) GAAP figures are from Best Buy's 24 November 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the Form 10-Q has not yet been filed."
-    ],
+    "fy": 2027,
     "metrics": {
-      "revenue": {
-        "current": 10236000000,
-        "prior_year": 9672000000,
-        "unit": "USD",
-        "tag": "SEC Exhibit reported GAAP revenue"
+      "diluted_eps": {
+        "current": 1.66,
+        "prior_year": 0.66,
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares"
       },
       "net_income": {
         "current": 353000000,
         "prior_year": 140000000,
-        "unit": "USD",
-        "tag": "SEC Exhibit reported GAAP net_income"
+        "tag": "NetIncomeLoss",
+        "unit": "USD"
       },
-      "diluted_eps": {
-        "current": 1.66,
-        "prior_year": 0.66,
-        "unit": "USD/shares",
-        "tag": "SEC Exhibit reported GAAP diluted_eps"
+      "revenue": {
+        "current": 10236000000,
+        "prior_year": 9672000000,
+        "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
+        "unit": "USD"
       }
-    }
+    },
+    "period_end": "2026-10-31",
+    "source": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000049/bby-20261031.htm"
   },
   "periods": [
     {
@@ -93,39 +90,36 @@
       "source": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000042/bby-20260801.htm"
     },
     {
-      "fy": 2027,
+      "accession": "0000764478-26-000049",
+      "filed": "2026-12-02",
+      "form": "10-Q",
       "fp": "Q3",
-      "period_end": "2026-10-31",
-      "filed": "2026-11-24",
-      "form": "8-K",
-      "accession": "0000764478-26-000045",
-      "source": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000045/bby-fy27q3xexx99.htm",
-      "notes": [
-        "Q3 fiscal 2027 (13 weeks ended 31 October 2026) GAAP figures are from Best Buy's 24 November 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the Form 10-Q has not yet been filed."
-      ],
+      "fy": 2027,
       "metrics": {
-        "revenue": {
-          "current": 10236000000,
-          "prior_year": 9672000000,
-          "unit": "USD",
-          "tag": "SEC Exhibit reported GAAP revenue"
+        "diluted_eps": {
+          "current": 1.66,
+          "prior_year": 0.66,
+          "tag": "EarningsPerShareDiluted",
+          "unit": "USD/shares"
         },
         "net_income": {
           "current": 353000000,
           "prior_year": 140000000,
-          "unit": "USD",
-          "tag": "SEC Exhibit reported GAAP net_income"
+          "tag": "NetIncomeLoss",
+          "unit": "USD"
         },
-        "diluted_eps": {
-          "current": 1.66,
-          "prior_year": 0.66,
-          "unit": "USD/shares",
-          "tag": "SEC Exhibit reported GAAP diluted_eps"
+        "revenue": {
+          "current": 10236000000,
+          "prior_year": 9672000000,
+          "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
+          "unit": "USD"
         }
-      }
+      },
+      "period_end": "2026-10-31",
+      "source": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000049/bby-20261031.htm"
     }
   ],
   "source_type": "US SEC XBRL; no analyst estimates",
   "ticker": "BBY",
-  "updated": "2026-11-26"
+  "updated": "2026-12-03"
 }
