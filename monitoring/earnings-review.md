@@ -1,10 +1,10 @@
 # Compound company review queue
 
-Checked: 2026-12-02
+Checked: 2026-12-03
 
 - 499 saved profiles checked against structural and issuer rules.
-- 191 existing company articles; 135 mapped to monitored issuers.
-- 185 pending review items; 14 recorded decisions.
+- 197 existing company articles; 139 mapped to monitored issuers.
+- 191 pending review items; 14 recorded decisions.
 
 This is a review queue, not a claim that every figure or source has been independently verified.
 The existing SEC monitor updates company datasets. This job never edits or publishes articles.
@@ -74,6 +74,14 @@ ID: `22f61eb2c07d128d93b56315`
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
 
 Files: `content/wealth/stripe-hsbc-tap-to-pay-bank-distribution-small-business.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `24be2d89c8fd237d486030c4`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/canva-rework-cost-ai-software-budget.md`
 
 ### UNMAPPED · article_mapping · medium
 
@@ -258,6 +266,14 @@ ID: `8bb520030ff066c827c2d062`
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
 
 Files: `content/wealth/blue-origin-google-suncatcher-new-glenn-launch-economics.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `8f30318875a8c781c3b54af5`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/cheniere-sabine-pass-expansion-cash-flow-per-share.md`
 
 ### UNMAPPED · article_mapping · medium
 
@@ -875,6 +891,16 @@ Saved evidence: https://www.sec.gov/Archives/edgar/data/769397/00007693972600007
 
 ### AMZN · article_review · low
 
+ID: `123a567745780e8343c5134e`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/openai-aws-marketplace-enterprise-procurement-economics.md`, `content/earnings-profiles/amzn.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-30
+
+### AMZN · article_review · low
+
 ID: `15b1d68c95807c6bff73d570`
 
 Baseline consistency review of this article against the saved company results and its original sources.
@@ -890,16 +916,6 @@ ID: `2130e79722eb732f70551388`
 Baseline consistency review of this article against the saved company results and its original sources.
 
 Files: `content/wealth/amazon-advertising-prime-day-timing.md`, `content/earnings-profiles/amzn.json`
-
-Saved evidence: https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-30
-
-### AMZN · article_review · low
-
-ID: `ad2ec106c4a862d1f8b6f98d`
-
-Baseline consistency review of this article against the saved company results and its original sources.
-
-Files: `content/wealth/openai-aws-marketplace-enterprise-procurement-economics.md`, `content/earnings-profiles/amzn.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-30
 
@@ -960,6 +976,14 @@ ID: `1e34150922976ed4b6e40552`
 Baseline consistency review of this article against the saved company results and its original sources.
 
 Files: `content/wealth/anthropic-self-hosted-managed-agents-enterprise-control-economics.md`, `content/earnings-profiles/ant.json`
+
+### ANT · article_review · low
+
+ID: `22ca2b9e2e97b9ff89ee2d02`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/anthropic-claude-auto-connect-enterprise-adoption.md`, `content/earnings-profiles/ant.json`
 
 ### ANT · article_review · low
 
@@ -1441,6 +1465,36 @@ Files: `content/wealth/monster-case-volume-margin-pressure.md`, `content/earning
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/865752/000110465926123503/mnst-20260930x10q.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-06
 
+### MRVL · article_review · low
+
+ID: `143ebfb089e0c179b3ec05b6`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/marvell-supplier-commitments-ai-growth.md`, `content/earnings-profiles/mrvl.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm · Q3 FY2027 · period end 2026-10-31 · filed 2026-12-01
+
+### MSFT · article_review · low
+
+ID: `07bd17da6e5b5953d76ec7e4`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/openai-aws-marketplace-enterprise-procurement-economics.md`, `content/earnings-profiles/msft.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm · Q1 FY2027 · period end 2026-09-30 · filed 2026-10-28
+
+### MSFT · article_review · low
+
+ID: `3ccb7fcd8a15d28ca85549e8`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/microsoft-backlog-revenue-timing.md`, `content/earnings-profiles/msft.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm · Q1 FY2027 · period end 2026-09-30 · filed 2026-10-28
+
 ### MSFT · article_review · low
 
 ID: `3e6c282c0fd85b798a7b29ab`
@@ -1468,16 +1522,6 @@ ID: `731126de4ca5b95b39a3d6ff`
 Baseline consistency review of this article against the saved company results and its original sources.
 
 Files: `content/wealth/microsoft-buybacks-eps-share-count.md`, `content/earnings-profiles/msft.json`
-
-Saved evidence: https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm · Q1 FY2027 · period end 2026-09-30 · filed 2026-10-28
-
-### MSFT · article_review · low
-
-ID: `b0a5fb3306c0f912d75b0503`
-
-Baseline consistency review of this article against the saved company results and its original sources.
-
-Files: `content/wealth/openai-aws-marketplace-enterprise-procurement-economics.md`, `content/earnings-profiles/msft.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm · Q1 FY2027 · period end 2026-09-30 · filed 2026-10-28
 
@@ -1520,6 +1564,14 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/nvidia-q3-fy2027-earnings-numbers.md`, `content/earnings-profiles/nvda.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-11-17
+
+### OKTA · article_review · low
+
+ID: `43abea19bd4b402d885ff76d`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/okta-operating-profit-stock-compensation.md`, `content/earnings-profiles/okta.json`
 
 ### ON · article_review · low
 
