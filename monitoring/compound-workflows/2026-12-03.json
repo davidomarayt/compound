@@ -2,7 +2,7 @@
   "date": "2026-12-03",
   "timezone": "Europe/Dublin",
   "trigger": "Publisher requested immediate execution of the five publishing workflows",
-  "status": "prepared_not_live",
+  "status": "prepared_pending_final_ci_and_live_verification",
   "production_branch": "claude/clever-babbage-uibieq",
   "production_host": "https://compound.ie",
   "deployment_workflow": ".github/workflows/site.yml (GitHub Pages)",
@@ -139,24 +139,52 @@
     },
     "additional_gates": "Five Python compilations, nine JavaScript syntax checks and four Node regression scripts passed. No tests or publishing requirements weakened.",
     "full_build": {
-      "initial_production_build": "passed",
+      "final_production_build": "passed",
       "articles": 527,
-      "tags": 1031,
+      "tags": 1034,
       "pages": 40,
       "tools": 62,
-      "final_corrected_build": "pending"
+      "article_cache_hits": 516,
+      "article_cache_misses": 7,
+      "log_sha256": "8d433a382b8064835de6a5bf51a2abafb8735cedd1406745cb4741ced9a271e6"
     },
-    "render_and_live": "Initial desktop/mobile rendering covered12routes without image decode errors, JavaScript page errors or document overflow. Seven desktop hero crops required the existing full-frame layout; corrected renders and live verification pending.",
-    "profile_backlinks": "Added bare ticker tags used by the stock-profile index to Salesforce, OpenAI/Salesforce, Dollar General and Hormel. Corrected build verification pending."
+    "render_and_live": "Twelve routes captured at desktop 1440x1000 and mobile390x844. No failed local resources, image decode errors, JavaScript page errors or document overflow. Seven affected desktop covers now use the existing full-frame layout and visually preserve the real subjects. All12 actual1200x675 OG/Twitter images visually inspected. Consent Decline persisted denied and hid banner. Final PIA introduction recheck and public deployment verification pending.",
+    "profile_backlinks": "Verified after adding the bare ticker tags used by the stock-profile index: Salesforce, OpenAI/Salesforce, Dollar General and Hormel now appear on the appropriate profiles.",
+    "post_build_editorial_correction": "PIA current-facing introduction aligned with the verified Dáil-passed No98b, section31 and incomplete Seanad Second Stage scheduled for8December. Historical references retained; no publication date or human approval invented.",
+    "visual_qa": {
+      "status": "passed",
+      "routes": 12,
+      "viewports": [
+        [
+          1440,
+          1000
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "tables_inspected": 17,
+      "social_images_inspected": 12,
+      "issues_fixed": "Seven desktop cover crops, four article ticker-tag backlink omissions, current-facing PIA bill-version reference.",
+      "privacy_decline": "passed",
+      "human_reviewed": false
+    },
+    "pia_continuity_tests": {
+      "passed": 20,
+      "failed": 0,
+      "seconds": 1.73,
+      "test_assertions_changed": false
+    }
   },
-  "concurrency_reconciliation": "Rebased onto03903227416c2e8a4f8d329eaadbabd47c440cd6. The concurrent change was a SEC-driven DG stock-profile update only; no competing article or overlapping source edit.",
-  "ads": "Existing standard configuration and consent retained. Ad loader and configured slots require rendered and live checks; no ad-fill claim.",
+  "concurrency_reconciliation": "Rebased onto 03903227416c2e8a4f8d329eaadbabd47c440cd6. The concurrent change was a SEC-driven DG stock-profile update only; no competing article or overlapping source edit.",
+  "ads": "Production rendering verifies the configured automatic-ad loader exactly once per article and zero fixed units, as configured. Existing consent and advertising files are unchanged. Public HTML and profile-slot verification remain required; no ad-fill claim.",
   "held_story": "Christmas welfare payment calendar held because a complete current primary calendar could not be reliably verified.",
   "schedules_changed": false,
   "social_posts_sent": false,
   "human_reviewed": false,
   "release_gates_pending": [
-    "Corrected production build, assets and rendered crops",
+    "Complete final PIA text/render recheck",
     "Exact final PR-head test and performance jobs",
     "Merge and GitHub Pages deployment",
     "Live HTML, updated prose, photos and social assets, ads, sitemap, discovery and company backlinks"
@@ -183,7 +211,7 @@
       "new_article_count": 0,
       "substantive_update_count": 0,
       "independent_qa": "Passed: separate reviewer checked original Commons/Flickr provenance, capture date, CC BY2.0 licence, actual courier subject and original photograph. No same-source reuse.",
-      "render_and_live": "pending",
+      "render_and_live": "Local actual hero and social assets verified; corrected full-frame courier cover visually inspected. Public HTTP verification pending.",
       "final_asset_visually_inspected": true
     }
   ],
