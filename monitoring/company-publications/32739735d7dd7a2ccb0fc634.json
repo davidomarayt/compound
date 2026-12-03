@@ -41,15 +41,58 @@
     "bytes": 236493,
     "original_visually_inspected": true,
     "final_asset_visually_inspected": true,
-    "rendered_hero_and_social_pending": true
+    "rendered_hero_and_social_pending": false,
+    "rendered_hero_and_social_verified": true,
+    "live_hero_and_social_verified": true,
+    "live_assets": {
+      "hero": {
+        "url": "/static/images/evergreen/dollar-general-tariff-margin-recovery.jpg",
+        "format": "JPEG",
+        "width": 1600,
+        "height": 900,
+        "bytes": 236493,
+        "sha256": "007f09824356e52e84909a5354d7da392be9891fa7ed85995a0d5cfc039be0df",
+        "pixel_sha256": "6f0a1e62265e4a21120e32ef8f92f834ff656ec90a4f8b09baf69b79d9a05f6f",
+        "status": 200,
+        "approved_build_comparison": {
+          "method": "exact_bytes"
+        }
+      },
+      "og": {
+        "url": "https://compound.ie/static/discover/dollar-general-tariff-margin-recovery-16x9.webp",
+        "format": "WEBP",
+        "width": 1200,
+        "height": 675,
+        "bytes": 99596,
+        "sha256": "3d426dafbf2712bb973fa6712d6fa3a0db77fcf58e0d4a41a5d4ef27b4b1d070",
+        "pixel_sha256": "d0ef06686fb476fe07a25f492c7b04a7fb36a9795f73439a259a5a6d848ad2f6",
+        "status": 200,
+        "approved_build_comparison": {
+          "method": "exact_bytes"
+        }
+      },
+      "twitter": {
+        "url": "https://compound.ie/static/discover/dollar-general-tariff-margin-recovery-16x9.webp",
+        "format": "WEBP",
+        "width": 1200,
+        "height": 675,
+        "bytes": 99596,
+        "sha256": "3d426dafbf2712bb973fa6712d6fa3a0db77fcf58e0d4a41a5d4ef27b4b1d070",
+        "pixel_sha256": "d0ef06686fb476fe07a25f492c7b04a7fb36a9795f73439a259a5a6d848ad2f6",
+        "status": 200,
+        "approved_build_comparison": {
+          "method": "exact_bytes"
+        }
+      }
+    }
   },
-  "status": "prepared_not_live",
-  "publication_state": "prepared_not_live",
-  "verified_live": false,
+  "status": "published_verified_live",
+  "publication_state": "published_verified_live",
+  "verified_live": true,
   "human_reviewed": false,
   "human_reviewed_by": null,
   "editorial_review_status": "pending",
-  "new_articles_published": 0,
+  "new_articles_published": 1,
   "independent_editorial_qa": {
     "status": "passed",
     "type": "Independent automated review of primary sources, arithmetic, duplication, wording, photograph provenance and internal routes",
@@ -58,13 +101,58 @@
     "human_reviewed": false,
     "notes": "Dollar General Q2 tariff effect labelled approximate; store-facilities spending described as primarily new stores. No unresolved factual blocker. Rendered and live asset checks remain separate."
   },
-  "release_gates_pending": [
+  "release_gates_pending": [],
+  "checks": {
+    "body_word_count": 907
+  },
+  "live_http_verified": true,
+  "verified_live_at": "2026-12-03T19:23:03.628785+00:00",
+  "canonical_updates_published": 0,
+  "media_repairs_published": 0,
+  "confirmed_live_new_articles": 1,
+  "confirmed_live_canonical_updates": 0,
+  "confirmed_live_media_repairs": 0,
+  "release_gates_completed": [
     "integrated build and images",
     "exact-head test and performance CI",
     "merge and production deployment",
-    "live canonical, images, ads, sitemap, discovery, backlinks"
+    "live canonical, images, ads, sitemap, discovery, backlinks",
+    "Independent automated source, arithmetic and image-provenance review",
+    "Complete production build and final desktop/mobile/social visual review",
+    "Successful test and performance jobs on the exact final PR head",
+    "Verified merge and successful GitHub Pages deployment",
+    "Post-deployment canonical, metadata, full prose and actual image verification",
+    "Configured ads/consent, sitemap, discovery and company-backlink verification"
   ],
-  "checks": {
-    "body_word_count": 907
+  "release_verification": {
+    "path": "monitoring/compound-workflows/2026-12-03-verification.json",
+    "sha256": "d65d4b2b4472d683e08182041cd4db096460a31331af6e93995cf6b9f7213d99",
+    "checked_at": "2026-12-03T19:23:03.628785+00:00",
+    "release_head_sha": "ecc74a1c2184851cc38bae0726737d5fbcd987c5",
+    "article_urls": [
+      "https://compound.ie/wealth/dollar-general-tariff-margin-recovery/"
+    ],
+    "scope": "Automated publication and actual HTTP evidence; human editorial review remains pending. Ad delivery is not claimed."
+  },
+  "live_article_metadata_verified": true,
+  "live_authored_prose_matches_approved_build": true,
+  "live_hero_and_social_verified": true,
+  "ads_presence_verified": true,
+  "consent_configuration_preserved": true,
+  "sitemap_verified": true,
+  "company_profile_backlinks_verified": true,
+  "new_article_discovery_verified": true,
+  "live_check": {
+    "status": "passed",
+    "checked_at": "2026-12-03T19:23:03.628785+00:00",
+    "http_status": 200,
+    "source_sha256": "000f1159342339843762f81a24f5f221750049373b56bda4eb952515ca5edf50",
+    "html_sha256": "472a6006357ae3003f7d7b9fcc534cc0ef8bc7826a512645c0a21729abf1f799",
+    "prose_sha256": "de4f2fab61b6604e558adcbb1ae0f9365dc0be5d0a18958d1c20b2689fe96584",
+    "hero_and_social_verified": true,
+    "configured_ads_and_consent_verified": true,
+    "ad_fill_claimed": false,
+    "evidence_path": "monitoring/compound-workflows/2026-12-03-verification.json#/articles/dollar-general-tariff-margin-recovery",
+    "evidence_sha256": "d65d4b2b4472d683e08182041cd4db096460a31331af6e93995cf6b9f7213d99"
   }
 }

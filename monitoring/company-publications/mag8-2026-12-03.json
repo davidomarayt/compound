@@ -7,8 +7,8 @@
   "ticker": "NVDA",
   "company": "NVIDIA Corporation",
   "story_fingerprint": "NVDA-2026-12-03-canonical-Q3-cash-flow-bridge",
-  "status": "prepared_not_live",
-  "publication_state": "prepared_not_live",
+  "status": "published_verified_live",
+  "publication_state": "published_verified_live",
   "action": "canonical_update",
   "article_path": "content/wealth/nvidia-q3-fy2027-earnings-numbers.md",
   "canonical_url": "https://compound.ie/news/nvidia-q3-fy2027-earnings-numbers/",
@@ -29,12 +29,12 @@
     "Noncash2.560=2.088+1.254+.676+.492-1.767-.183;operatingliabilities7.972=4.424+1.651+1.897.",
     "Acquisition-netcashflowmovements distinguished frombalance-sheetdifferences. EarlierAR+inventory5.583+4.823=10.406."
   ],
-  "verified_live": false,
+  "verified_live": true,
   "human_reviewed": false,
   "human_reviewed_by": null,
   "editorial_review_status": "pending",
   "new_articles_published": 0,
-  "canonical_updates_published": 0,
+  "canonical_updates_published": 1,
   "independent_editorial_qa": {
     "status": "passed",
     "type": "Independent automated review of primary sources, arithmetic, duplication, wording, photograph provenance and internal routes",
@@ -47,13 +47,148 @@
     "source": "https://unsplash.com/photos/nvidia-geforce-rtx-graphics-card-with-gold-accents-mEQUQqVk-MU",
     "original": "https://images.unsplash.com/photo-1760998761449-3ee19cdc45bf?auto=format&fit=crop&fm=jpg&q=85&w=1600&h=900",
     "credit": "Gavin Phillips / Unsplash; published 20 October 2025; Unsplash License (archival consumer graphics card).",
-    "action": "retain existing specifically approved licensed archival photograph; render and live bytes to be checked",
-    "rendered_hero_and_social_pending": true
+    "action": "Retained the approved licensed archival photograph; rendered and live hero/social bytes verified against the approved build.",
+    "rendered_hero_and_social_pending": false,
+    "rendered_hero_and_social_verified": true,
+    "live_hero_and_social_verified": true,
+    "live_assets": {
+      "hero": {
+        "url": "/static/images/evergreen/nvidia-q3-fy2027-earnings-numbers.jpg",
+        "format": "JPEG",
+        "width": 1600,
+        "height": 900,
+        "bytes": 194464,
+        "sha256": "429bffdee525d1d9091fb569dddc0e175ac560cbdf6e0ba8e31e5f6c6b9753df",
+        "pixel_sha256": "ba292ea19775f584d382d2cd35a0bb93806117cf937a5182766fb11877d15d24",
+        "status": 200,
+        "approved_build_comparison": {
+          "method": "independently_reviewed_exact_production_encoding",
+          "approved_build_sha256": "89812314e7f3af0a41cd755c779ac50037d79f2d3b8d0b8ae65d3d1d2b1fbe47",
+          "production_sha256": "429bffdee525d1d9091fb569dddc0e175ac560cbdf6e0ba8e31e5f6c6b9753df",
+          "review_record": "/workspace/scratch/07e82781bddc/research/nvidia-live-encoding-review/independent-review.json",
+          "review_record_sha256": "589f671ef4e8de1719c1b34719d2f7d785e052db3930cf01a3c0f6e9493807bf",
+          "initial_failure_report": "/workspace/scratch/07e82781bddc/research/nvidia-live-encoding-review/initial-http-report.json",
+          "initial_failure_report_sha256": "04c74930fbad3af64662d1c61743804e7d8a26c9ec2dfb8deb17a6095e9c928f",
+          "reviewer": "/root/irish_news",
+          "human_reviewed": false,
+          "original_comparison": {
+            "method": "webp_decoded_pixel_tolerance",
+            "mean_abs_error": 1.378647453703704,
+            "mean_channel_rms": 1.7948758285865811,
+            "threshold_mae": 1.0,
+            "threshold_rms": 3.0
+          },
+          "scope": "Only this exact local/production hash pair; identical source photograph, subject and crop independently inspected. General thresholds unchanged."
+        }
+      },
+      "og": {
+        "url": "https://compound.ie/static/discover/nvidia-q3-fy2027-earnings-numbers-16x9.webp",
+        "format": "WEBP",
+        "width": 1200,
+        "height": 675,
+        "bytes": 75124,
+        "sha256": "06a0b8e69122b91e6002c1dd683eeff3055d8e966aaaded64f3268ac9f409dbc",
+        "pixel_sha256": "d9dc9eb791a5a43f777a3488b995fb84d6c441d4636d06c4a0bf15354a7229a8",
+        "status": 200,
+        "approved_build_comparison": {
+          "method": "independently_reviewed_exact_production_encoding",
+          "approved_build_sha256": "1680d20313b7323917c9d827c59e89338635bc5d1454d463d2ecf670e5704586",
+          "production_sha256": "06a0b8e69122b91e6002c1dd683eeff3055d8e966aaaded64f3268ac9f409dbc",
+          "review_record": "/workspace/scratch/07e82781bddc/research/nvidia-live-encoding-review/independent-review.json",
+          "review_record_sha256": "589f671ef4e8de1719c1b34719d2f7d785e052db3930cf01a3c0f6e9493807bf",
+          "initial_failure_report": "/workspace/scratch/07e82781bddc/research/nvidia-live-encoding-review/initial-http-report.json",
+          "initial_failure_report_sha256": "04c74930fbad3af64662d1c61743804e7d8a26c9ec2dfb8deb17a6095e9c928f",
+          "reviewer": "/root/irish_news",
+          "human_reviewed": false,
+          "original_comparison": {
+            "method": "webp_decoded_pixel_tolerance",
+            "mean_abs_error": 1.696249794238683,
+            "mean_channel_rms": 2.3442370158116685,
+            "threshold_mae": 1.0,
+            "threshold_rms": 3.0
+          },
+          "scope": "Only this exact local/production hash pair; identical source photograph, subject and crop independently inspected. General thresholds unchanged."
+        }
+      },
+      "twitter": {
+        "url": "https://compound.ie/static/discover/nvidia-q3-fy2027-earnings-numbers-16x9.webp",
+        "format": "WEBP",
+        "width": 1200,
+        "height": 675,
+        "bytes": 75124,
+        "sha256": "06a0b8e69122b91e6002c1dd683eeff3055d8e966aaaded64f3268ac9f409dbc",
+        "pixel_sha256": "d9dc9eb791a5a43f777a3488b995fb84d6c441d4636d06c4a0bf15354a7229a8",
+        "status": 200,
+        "approved_build_comparison": {
+          "method": "independently_reviewed_exact_production_encoding",
+          "approved_build_sha256": "1680d20313b7323917c9d827c59e89338635bc5d1454d463d2ecf670e5704586",
+          "production_sha256": "06a0b8e69122b91e6002c1dd683eeff3055d8e966aaaded64f3268ac9f409dbc",
+          "review_record": "/workspace/scratch/07e82781bddc/research/nvidia-live-encoding-review/independent-review.json",
+          "review_record_sha256": "589f671ef4e8de1719c1b34719d2f7d785e052db3930cf01a3c0f6e9493807bf",
+          "initial_failure_report": "/workspace/scratch/07e82781bddc/research/nvidia-live-encoding-review/initial-http-report.json",
+          "initial_failure_report_sha256": "04c74930fbad3af64662d1c61743804e7d8a26c9ec2dfb8deb17a6095e9c928f",
+          "reviewer": "/root/irish_news",
+          "human_reviewed": false,
+          "original_comparison": {
+            "method": "webp_decoded_pixel_tolerance",
+            "mean_abs_error": 1.696249794238683,
+            "mean_channel_rms": 2.3442370158116685,
+            "threshold_mae": 1.0,
+            "threshold_rms": 3.0
+          },
+          "scope": "Only this exact local/production hash pair; identical source photograph, subject and crop independently inspected. General thresholds unchanged."
+        }
+      }
+    }
   },
-  "release_gates_pending": [
+  "release_gates_pending": [],
+  "live_http_verified": true,
+  "verified_live_at": "2026-12-03T19:23:03.628785+00:00",
+  "media_repairs_published": 0,
+  "confirmed_live_new_articles": 0,
+  "confirmed_live_canonical_updates": 1,
+  "confirmed_live_media_repairs": 0,
+  "release_gates_completed": [
     "integrated build and images",
     "exact-head test and performance CI",
     "merge and production deployment",
-    "live update,images,ads,sitemap,discovery"
-  ]
+    "live update,images,ads,sitemap,discovery",
+    "Independent automated source, arithmetic and image-provenance review",
+    "Complete production build and final desktop/mobile/social visual review",
+    "Successful test and performance jobs on the exact final PR head",
+    "Verified merge and successful GitHub Pages deployment",
+    "Post-deployment canonical, metadata, full prose and actual image verification",
+    "Configured ads/consent, sitemap, discovery and company-backlink verification"
+  ],
+  "release_verification": {
+    "path": "monitoring/compound-workflows/2026-12-03-verification.json",
+    "sha256": "d65d4b2b4472d683e08182041cd4db096460a31331af6e93995cf6b9f7213d99",
+    "checked_at": "2026-12-03T19:23:03.628785+00:00",
+    "release_head_sha": "ecc74a1c2184851cc38bae0726737d5fbcd987c5",
+    "article_urls": [
+      "https://compound.ie/news/nvidia-q3-fy2027-earnings-numbers/"
+    ],
+    "scope": "Automated publication and actual HTTP evidence; human editorial review remains pending. Ad delivery is not claimed."
+  },
+  "live_article_metadata_verified": true,
+  "live_authored_prose_matches_approved_build": true,
+  "live_hero_and_social_verified": true,
+  "ads_presence_verified": true,
+  "consent_configuration_preserved": true,
+  "sitemap_verified": true,
+  "company_profile_backlinks_verified": true,
+  "new_article_discovery_verified": null,
+  "live_check": {
+    "status": "passed",
+    "checked_at": "2026-12-03T19:23:03.628785+00:00",
+    "http_status": 200,
+    "source_sha256": "8018acbc2fe6e0edeed3eeeefd62c1e1e26b3c9af8b7bef0f7b477609e152bae",
+    "html_sha256": "9add08bbcfcc74d949162264c3308818a3df1a4889f45e2bd1db254a0be86d52",
+    "prose_sha256": "b2165807e6896804feea4f35a631886f267715107b8d35dee4f38b515a1461b7",
+    "hero_and_social_verified": true,
+    "configured_ads_and_consent_verified": true,
+    "ad_fill_claimed": false,
+    "evidence_path": "monitoring/compound-workflows/2026-12-03-verification.json#/articles/nvidia-q3-fy2027-earnings-numbers",
+    "evidence_sha256": "d65d4b2b4472d683e08182041cd4db096460a31331af6e93995cf6b9f7213d99"
+  }
 }

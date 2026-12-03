@@ -42,15 +42,58 @@
     "bytes": 333598,
     "original_visually_inspected": true,
     "final_asset_visually_inspected": true,
-    "rendered_hero_and_social_pending": true
+    "rendered_hero_and_social_pending": false,
+    "rendered_hero_and_social_verified": true,
+    "live_hero_and_social_verified": true,
+    "live_assets": {
+      "hero": {
+        "url": "/static/images/evergreen/hormel-brakebush-growth-earnings.jpg",
+        "format": "JPEG",
+        "width": 1600,
+        "height": 900,
+        "bytes": 333598,
+        "sha256": "c3f4c1b086ba50b8078bc5cb676e671705c9d5d9e2d7be597a55597cb312fe66",
+        "pixel_sha256": "3e2a5cd0950748db83aca7d68bbf58c6bda5c41d206e07e0010fd18ec2d557f8",
+        "status": 200,
+        "approved_build_comparison": {
+          "method": "exact_bytes"
+        }
+      },
+      "og": {
+        "url": "https://compound.ie/static/discover/hormel-brakebush-growth-earnings-16x9.webp",
+        "format": "WEBP",
+        "width": 1200,
+        "height": 675,
+        "bytes": 177092,
+        "sha256": "534e0d1ec9b87a4ac25cb3ec53255c2c44a98f1dfd28549662104e8a4a9afa03",
+        "pixel_sha256": "f96ca58171cd0a567188c978f8cd6631b1566d1b8d1945cad577086a08e5f2ec",
+        "status": 200,
+        "approved_build_comparison": {
+          "method": "exact_bytes"
+        }
+      },
+      "twitter": {
+        "url": "https://compound.ie/static/discover/hormel-brakebush-growth-earnings-16x9.webp",
+        "format": "WEBP",
+        "width": 1200,
+        "height": 675,
+        "bytes": 177092,
+        "sha256": "534e0d1ec9b87a4ac25cb3ec53255c2c44a98f1dfd28549662104e8a4a9afa03",
+        "pixel_sha256": "f96ca58171cd0a567188c978f8cd6631b1566d1b8d1945cad577086a08e5f2ec",
+        "status": 200,
+        "approved_build_comparison": {
+          "method": "exact_bytes"
+        }
+      }
+    }
   },
-  "status": "prepared_not_live",
-  "publication_state": "prepared_not_live",
-  "verified_live": false,
+  "status": "published_verified_live",
+  "publication_state": "published_verified_live",
+  "verified_live": true,
   "human_reviewed": false,
   "human_reviewed_by": null,
   "editorial_review_status": "pending",
-  "new_articles_published": 0,
+  "new_articles_published": 1,
   "independent_editorial_qa": {
     "status": "passed",
     "type": "Independent automated review of primary sources, arithmetic, duplication, wording, photograph provenance and internal routes",
@@ -59,13 +102,58 @@
     "human_reviewed": false,
     "notes": "Dollar General Q2 tariff effect labelled approximate; store-facilities spending described as primarily new stores. No unresolved factual blocker. Rendered and live asset checks remain separate."
   },
-  "release_gates_pending": [
+  "release_gates_pending": [],
+  "checks": {
+    "body_word_count": 885
+  },
+  "live_http_verified": true,
+  "verified_live_at": "2026-12-03T19:23:03.628785+00:00",
+  "canonical_updates_published": 0,
+  "media_repairs_published": 0,
+  "confirmed_live_new_articles": 1,
+  "confirmed_live_canonical_updates": 0,
+  "confirmed_live_media_repairs": 0,
+  "release_gates_completed": [
     "integrated build and images",
     "exact-head test and performance CI",
     "merge and production deployment",
-    "live canonical, images, ads, sitemap, discovery, backlinks"
+    "live canonical, images, ads, sitemap, discovery, backlinks",
+    "Independent automated source, arithmetic and image-provenance review",
+    "Complete production build and final desktop/mobile/social visual review",
+    "Successful test and performance jobs on the exact final PR head",
+    "Verified merge and successful GitHub Pages deployment",
+    "Post-deployment canonical, metadata, full prose and actual image verification",
+    "Configured ads/consent, sitemap, discovery and company-backlink verification"
   ],
-  "checks": {
-    "body_word_count": 885
+  "release_verification": {
+    "path": "monitoring/compound-workflows/2026-12-03-verification.json",
+    "sha256": "d65d4b2b4472d683e08182041cd4db096460a31331af6e93995cf6b9f7213d99",
+    "checked_at": "2026-12-03T19:23:03.628785+00:00",
+    "release_head_sha": "ecc74a1c2184851cc38bae0726737d5fbcd987c5",
+    "article_urls": [
+      "https://compound.ie/wealth/hormel-brakebush-growth-earnings/"
+    ],
+    "scope": "Automated publication and actual HTTP evidence; human editorial review remains pending. Ad delivery is not claimed."
+  },
+  "live_article_metadata_verified": true,
+  "live_authored_prose_matches_approved_build": true,
+  "live_hero_and_social_verified": true,
+  "ads_presence_verified": true,
+  "consent_configuration_preserved": true,
+  "sitemap_verified": true,
+  "company_profile_backlinks_verified": true,
+  "new_article_discovery_verified": true,
+  "live_check": {
+    "status": "passed",
+    "checked_at": "2026-12-03T19:23:03.628785+00:00",
+    "http_status": 200,
+    "source_sha256": "4344f0c7f6eeb6175c52167a8326ce2cff4bad0e0d09df5da8ce37a50fc277f7",
+    "html_sha256": "7850309eda40aaab473643973659b02322a8b58a0f4313eb115dc16319dbbd9c",
+    "prose_sha256": "b25771907cb3ff20832aacb26172203fc1d7b43454311e38d2f674cbf2850fa3",
+    "hero_and_social_verified": true,
+    "configured_ads_and_consent_verified": true,
+    "ad_fill_claimed": false,
+    "evidence_path": "monitoring/compound-workflows/2026-12-03-verification.json#/articles/hormel-brakebush-growth-earnings",
+    "evidence_sha256": "d65d4b2b4472d683e08182041cd4db096460a31331af6e93995cf6b9f7213d99"
   }
 }
