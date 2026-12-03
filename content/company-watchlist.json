@@ -20,7 +20,7 @@
       "sector": "Artificial intelligence",
       "market": "United States",
       "tv_symbol": "NASDAQ:ANT",
-      "summary": "Claude AI models and enterprise APIs; Nasdaq-listed as ANT since 19 November 2026. The 20 November IPO close confirmed a $93.5bn gross Class A share sale and separate $26bn Class N strategic placement; sale proceeds are not revenue. Smartsheet added support for Claude auto-connect on 1 December, simplifying approved access for Team and Enterprise organisations; financial effects were not quantified.",
+      "summary": "Claude AI models and enterprise APIs; Nasdaq-listed as ANT since 19 November 2026. The 20 November IPO close confirmed a $93.5bn gross Class A share sale and separate $26bn Class N strategic placement; sale proceeds are not revenue. Smartsheet added support for Claude auto-connect on 1 December, simplifying approved access for Team and Enterprise organisations; financial effects were not quantified. On 2 December it published selected internal-review excerpts about its August risk report, whose evidence coverage ends on 15 July; the release is not a new assessment of every current deployment.",
       "source": "https://www.nasdaq.com/newsroom/anthropic-marks-ipo-at-nasdaq",
       "website": "https://www.anthropic.com/",
       "historical_private_slug": "anthropic",
@@ -140,7 +140,7 @@
       "slug": "openai",
       "name": "OpenAI",
       "sector": "Artificial intelligence",
-      "summary": "Privately held AI model and enterprise platform provider; on 22 November its chief scientist proposed shared cross-lab pretraining-loss measurements to inform future safety thresholds, without an agreed development cap. Its voice API offers active and standby prices of $0.05 and $0.02 per minute for qualifying WebRTC sessions. It shut Agent Builder, the Evals API and stored prompts on 30 November 2026; new self-serve fine-tuning jobs end on 15 December 2026. Its 1 December AWS expansion adds a targeted Daybreak credit programme and joint engineering support; the programme does not establish recurring revenue.",
+      "summary": "Privately held AI model and enterprise platform provider; on 22 November its chief scientist proposed shared cross-lab pretraining-loss measurements to inform future safety thresholds, without an agreed development cap. Its voice API offers active and standby prices of $0.05 and $0.02 per minute for qualifying WebRTC sessions. It shut Agent Builder, the Evals API and stored prompts on 30 November 2026; new self-serve fine-tuning jobs end on 15 December 2026. Its 1 December AWS expansion adds a targeted Daybreak credit programme and joint engineering support; the programme does not establish recurring revenue. Its 2 December Salesforce expansion adds beta sales, marketing and revenue workflows in ChatGPT while retaining Salesforce permissions and approvals; contract value and realised returns were not disclosed.",
       "website": "https://openai.com/",
       "latest_development": {
         "date": "2026-11-22",
@@ -164,7 +164,7 @@
       "slug": "databricks",
       "name": "Databricks",
       "sector": "Data & AI software",
-      "summary": "Private enterprise data and AI platform; Nov 19 cross-regulatory-domain OpenSharing generally available for supported commercial/government cloud pairs, subject to customer governance and phased workspace access. A 50% promotion on Gemini 4 Argon and Carbon model rates on its gateway ended on 30 November 2026; standard rates are twice the promotional ones.",
+      "summary": "Private enterprise data and AI platform; Nov 19 cross-regulatory-domain OpenSharing generally available for supported commercial/government cloud pairs, subject to customer governance and phased workspace access. A 50% promotion on Gemini 4 Argon and Carbon model rates on its gateway ended on 30 November 2026; standard rates are twice the promotional ones. Its 3 December coding-agent study finds that repeated attempts can change model rankings across two task sets; higher completion rates alone do not establish lower customer costs.",
       "website": "https://www.databricks.com/",
       "latest_development": {
         "date": "2026-11-19",

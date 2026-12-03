@@ -1,0 +1,71 @@
+{
+  "story_fingerprint": "d42eee68c63d72e57396bf03",
+  "story_key": "CRM-2026-10-31-net-income-versus-weighted-shares-debt-funded-ASR",
+  "date": "2026-12-03",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "Salesforce, Inc.",
+  "ticker": "CRM",
+  "thesis": "Salesforce’s share count fell faster than net profit. We separate the benefit to EPS from the debt and cash-flow questions behind its $25bn repurchase.",
+  "article_path": "content/wealth/salesforce-buyback-eps-debt.md",
+  "canonical_url": "https://compound.ie/wealth/salesforce-buyback-eps-debt/",
+  "source_urls": [
+    "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx",
+    "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000190/crm-20260731.htm",
+    "https://investor.salesforce.com/news/news-details/2026/Salesforce-Commences-Largest-Ever-25-Billion-Accelerated-Share-Repurchase/default.aspx"
+  ],
+  "claim_checks": [
+    "Q3 FY2027 ended31Oct2026: GAAP netincome2034/2086m, diluted weightedshares823/952m, EPS2.47/2.19; changes-2.4928%,-13.5504%,+12.7854%;2034/952=2.13655. Constant denominator is explicitly not a financing-adjusted counterfactual.",
+    "Operating income2657/2188m,+21.4351%;interest467/67m company-wide, not wholly attributed to ASR. Quarter FCF1466/2177m;9month9120/9079m.",
+    "July10Q Note8 confirmsMarch25bn senior-noteissue financedASR. Originalannouncement103m initialshares; latestrelease133m finaltotal. Weighted-average denominator distinguished from point-in-time shares and completed repurchases."
+  ],
+  "deduplication": "Checked AGENTS, topic index, content inventory, actual related files, recent ledgers and open PRs. No earlier3Dec publication or same-company thesis. Salesforce separated from concurrent OpenAI partnership story; all three firms distinct from prior batch and Mag8.",
+  "candidate_review": [
+    "Salesforce: selected capital-allocation and EPS denominator thesis",
+    "Dollar General: selected tariff contribution versus operating economics",
+    "Hormel: selected acquisition, organic growth and EPS divergence",
+    "Snowflake: screened, not selected",
+    "Kroger: screened, not selected"
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Marc_Benioff_in_2009.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Marc_Benioff_in_2009.jpg",
+    "license": "CC BY 2.0",
+    "credit": "Robert Scoble, via Wikimedia Commons and Flickr. CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Archival photograph taken 30 January 2009; resized and cropped.",
+    "capture_date": "2009-01-30",
+    "asset_path": "compound/site/static/images/evergreen/salesforce-buyback-eps-debt.jpg",
+    "sha256": "38fcc889fa6d6d6cd866c2c03402848c2c50f400ec382ce1c849d6f0a4af79ca",
+    "dimensions": [
+      1600,
+      900
+    ],
+    "bytes": 189516,
+    "original_visually_inspected": true,
+    "final_asset_visually_inspected": true,
+    "rendered_hero_and_social_pending": true
+  },
+  "status": "prepared_not_live",
+  "publication_state": "prepared_not_live",
+  "verified_live": false,
+  "human_reviewed": false,
+  "human_reviewed_by": null,
+  "editorial_review_status": "pending",
+  "new_articles_published": 0,
+  "independent_editorial_qa": {
+    "status": "passed",
+    "type": "Independent automated review of primary sources, arithmetic, duplication, wording, photograph provenance and internal routes",
+    "reviewer": "separate editorial QA agent",
+    "date": "2026-12-03",
+    "human_reviewed": false,
+    "notes": "Dollar General Q2 tariff effect labelled approximate; store-facilities spending described as primarily new stores. No unresolved factual blocker. Rendered and live asset checks remain separate."
+  },
+  "release_gates_pending": [
+    "integrated build and images",
+    "exact-head test and performance CI",
+    "merge and production deployment",
+    "live canonical, images, ads, sitemap, discovery, backlinks"
+  ],
+  "checks": {
+    "body_word_count": 883
+  }
+}

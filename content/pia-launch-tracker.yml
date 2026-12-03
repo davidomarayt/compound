@@ -5,8 +5,8 @@
 # State "target" = stated future objective, not a guaranteed product release.
 checked: '2026-11-26'
 target_date: '2027-07-01'
-headline: 'The Dáil passed Finance (No. 2) Bill 2026 on 25 November with the investment account amendments agreed; Seanad stages, signing into law and provider opening remain unverified'
-next_checkpoint: 'Check the official record for Seanad stages of the Bill, including the Minister’s signalled recommendation on Revenue-provider information at account opening; then the signed Act, any commencement order and provider readiness.'
+headline: 'The Dáil passed Finance (No. 2) Bill 2026 on 25 November; the official record checked on 3 December lists Seanad Second Stage for 8 December, not yet completed. Final law and provider opening remain unverified'
+next_checkpoint: 'Check the outcome of Seanad Second Stage listed for 8 December, including any recommendation on Revenue-provider information at account opening; then later parliamentary stages, the signed Act, any commencement order and provider readiness.'
 milestones:
   - id: budget-2027
     title: 'Investment account design announced'
@@ -59,10 +59,10 @@ milestones:
   - id: enacted-law
     title: 'Final law and commencement'
     state: unverified
-    date_label: 'Not yet: Seanad stages and signing still to come'
-    summary: 'The Bill passed the Dáil on 25 November. It must still go through the Seanad and be signed into law, and any commencement steps for the account rules would follow. The Minister has signalled a further change in the Seanad on information sharing between Revenue and providers. None of these later steps is confirmed yet.'
-    source_label: 'Oireachtas Bill 98/2026'
-    source_url: 'https://www.oireachtas.ie/en/bills/bill/2026/98/'
+    date_label: 'Seanad Second Stage listed for 8 December; not completed'
+    summary: 'Item checked 3 December 2026: the official Oireachtas record lists Seanad Second Stage for 8 December and marks it not completed. The Dáil passed the Bill on 25 November. Scheduling a debate does not confirm its outcome, enactment or commencement; no Act is recorded. Later parliamentary stages and signing into law are still required.'
+    source_label: 'Oireachtas Bill 98/2026: official legislative record'
+    source_url: 'https://api.oireachtas.ie/v1/legislation?bill_year=2026&bill_no=98'
   - id: provider-terms
     title: 'Provider fees and account opening'
     state: unverified

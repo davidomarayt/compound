@@ -9,8 +9,10 @@ publication_status: published
 date: '2026-11-05'
 reviewed: '2026-11-05'
 approved_by: Publisher authorised three verified daily company-analysis articles on 2 November 2026.
-summary: Uber is serving more customers and completing more trips. The investment test is whether platform scale is producing durable profit and cash after autonomy spending, stock compensation and capital deployment.
-meta_description: Uber bookings rose 20% and adjusted EBITDA 31%. We examine segment margins, cash generation, autonomy spending, debt and the per-share test.
+summary: Uber is serving more customers and completing more trips. The investment test is whether platform scale is producing
+  durable profit and cash after autonomy spending, stock compensation and capital deployment.
+meta_description: Uber bookings rose 20% and adjusted EBITDA 31%. We examine segment margins, cash generation, autonomy spending,
+  debt and the per-share test.
 tags:
 - wealth
 - stocks
@@ -18,13 +20,14 @@ tags:
 - uber
 image: /static/images/evergreen/uber-audience-growth-operating-leverage.jpg
 social_image: /static/images/evergreen/uber-audience-growth-operating-leverage.jpg
-image_alt: Uber Eats storefront at Frankfurt Hauptwache in September 2023; archival photograph, not a current operating image.
-image_credit: conceptphoto.info / Wikimedia Commons, CC BY 2.0. Archival photograph taken 22 September 2023; cropped for publication.
-image_source: https://commons.wikimedia.org/wiki/File:Uber_Eats.jpg
-hero_image_url: https://upload.wikimedia.org/wikipedia/commons/8/8e/Uber_Eats.jpg
-hero_image_alt: Uber Eats storefront at Frankfurt Hauptwache in September 2023; archival photograph, not a current operating image.
-hero_image_credit: conceptphoto.info / Wikimedia Commons, CC BY 2.0. Archival photograph taken 22 September 2023; cropped for publication.
-hero_image_source: https://commons.wikimedia.org/wiki/File:Uber_Eats.jpg
+image_alt: Uber Eats courier cycling through snow in Sapporo, Japan, on 19 December 2020. Archival photograph.
+image_credit: MIKI Yoshihito, via Wikimedia Commons and Flickr. CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/).
+  Archival photograph taken 19 December 2020; resized and cropped.
+image_source: https://commons.wikimedia.org/wiki/File:Uber_Eats._(50736040396).jpg
+hero_image_alt: Uber Eats courier cycling through snow in Sapporo, Japan, on 19 December 2020. Archival photograph.
+hero_image_credit: MIKI Yoshihito, via Wikimedia Commons and Flickr. CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/).
+  Archival photograph taken 19 December 2020; resized and cropped.
+hero_image_source: https://commons.wikimedia.org/wiki/File:Uber_Eats._(50736040396).jpg
 require_pinned_hero: true
 sources:
 - title: Uber Q3 2026 results release, 4 November 2026
@@ -94,4 +97,4 @@ Explore [Compound’s earnings hub](/wealth/earnings/) and our [guide to investm
 
 *Reported figures are in US dollars and relate to Q3 2026 unless stated otherwise. Facts come from Uber’s results release and Form 10-Q; calculations and interpretation are Compound’s. General information, not personal investment advice.*
 
-*Cover: conceptphoto.info, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Uber_Eats.jpg), under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Archival photograph taken 22 September 2023; cropped for publication and not presented as a current operating image.*
+*Cover: MIKI Yoshihito, [Wikimedia Commons and Flickr](https://commons.wikimedia.org/wiki/File:Uber_Eats._(50736040396).jpg), under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Archival photograph of an Uber Eats courier in Sapporo, Japan, taken 19 December 2020; resized and cropped, not presented as a current operating image.*

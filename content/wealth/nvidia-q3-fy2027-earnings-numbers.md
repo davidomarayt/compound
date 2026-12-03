@@ -5,7 +5,8 @@ slug: nvidia-q3-fy2027-earnings-numbers
 canonical_path: /news/nvidia-q3-fy2027-earnings-numbers/
 pillar: wealth
 date: '2026-11-17'
-research_checked: '2026-11-18'
+research_checked: '2026-12-03'
+author: Compound Research
 publication_status: published
 editorial_review_status: pending
 human_reviewed_by: null
@@ -21,6 +22,8 @@ hero_image_credit: "Gavin Phillips / Unsplash; published 20 October 2025; Unspla
 hero_image_source: https://unsplash.com/photos/nvidia-geforce-rtx-graphics-card-with-gold-accents-mEQUQqVk-MU
 require_pinned_hero: true
 sources:
+  - title: "NVIDIA Q3 FY2027 supplemental financial information, SEC Form 8-K Exhibit 99.3, 17 November 2026"
+    url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm
   - title: "NVIDIA Q3 FY2027 SEC Form 8-K Exhibit 99.1, 17 November 2026"
     url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm
   - title: "NVIDIA — Third-quarter fiscal 2027 earnings release and unaudited financial statements, 17 November 2026"
@@ -90,9 +93,35 @@ Nvidia also guided approximately **$11.0 billion of Q4 GAAP operating expenses**
 
 ## Nvidia's $43.78bn free cash flow is powerful — with important caveats
 
+*Cash-flow analysis expanded on 3 December 2026 using the 17 November financial disclosures. The reporting period and original publication date are unchanged.*
+
 The quarter generated **$48.253 billion of cash from operations**. Nvidia defines its non-GAAP free cash flow as operating cash flow less purchases of property, equipment and intangible assets, and less principal payments on those assets. With **$4.422 billion** of purchases and **$54 million** of principal payments, this equals approximately **$43.777 billion in free cash flow**, as reported by the company.
 
-That is a substantial cash generation figure, not just an accounting profit number. But the reported cash flow should be read alongside growing receivables, inventories and supply-chain commitments. The quarter's cash-flow statement shows accounts receivable absorbing **$18.052 billion** and inventories absorbing **$8.148 billion** of cash. Rapid sales growth can increase those working-capital requirements.
+That is substantial cash generation. It is also less than the **$65.287 billion of net income**. The [supplemental cash-flow statement furnished with Nvidia’s Form 8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm) shows how the two connect. This is an unaudited earnings supplement, not a quarterly Form 10-Q.
+
+| Bridge from net income to operating cash, US$bn | Q3 FY2027 |
+|---|---:|
+| Net income | 65.287 |
+| Non-cash and other profit adjustments, net | +2.560 |
+| Accounts-receivable cash-flow movement | −18.052 |
+| Inventory cash-flow movement | −8.148 |
+| Prepayments and other operating assets | −1.366 |
+| Accounts payable and other operating liabilities | +7.972 |
+| Cash from operations | **48.253** |
+
+Compound has grouped the statement’s disclosed rows without changing the total. The $2.560 billion includes equity compensation, depreciation and amortisation, deferred taxes, derivative losses, the reversal of investment gains and the other reconciliation item. The $7.972 billion combines accounts payable, accrued and other current liabilities, and other long-term liabilities. Operating asset and liability movements are reported net of acquisitions.
+
+The two largest cash demands were receivables and inventory, together **$26.200 billion**, compared with $10.406 billion a year earlier. Receivables represent sales for which payment has not yet been collected; inventory represents resources committed before the associated goods are sold. Rapid expansion can increase both requirements. These movements alone do not establish that customers are defaulting or that inventory is obsolete.
+
+It would also be misleading to subtract $26.2 billion from earnings and call the result operating cash. Suppliers and other operating liabilities provided a partial offset, and the non-cash adjustments matter. The complete bridge avoids turning one large outflow into a description of the entire cash position.
+
+### Did cash conversion deteriorate sharply?
+
+Dividing operating cash by net income gives approximately **73.9%**, compared with **74.4%** in the same quarter a year earlier ($23.750 billion divided by $31.910 billion). Operating cash more than doubled, broadly keeping pace with net profit. The larger dollar commitment to receivables and inventory therefore coexists with a relatively stable quarterly conversion ratio.
+
+That is a more balanced reading than either ignoring the working-capital demands or treating them as proof of a cash crisis. The ratio is a snapshot affected by billing, collections, payments and non-cash earnings items. It is not a permanent conversion rate that can safely be applied to every future dollar of profit.
+
+The practical monitoring question is whether receivables convert to cash and inventory supports profitable deliveries as the business expands. Future cash-flow statements can show whether those demands keep growing faster than the cash engine. A quarter-end receivables balance, without suitable average balances and timing information, should not be turned into a precise claim about collection delays.
 
 Nvidia said it returned **$28.1 billion through buybacks and cash dividends** during the quarter and had **$227.3 billion** of share-repurchase authorisation remaining at quarter-end. An authorisation is permission, not a legally required future cash distribution.
 
@@ -109,6 +138,8 @@ Export controls and Nvidia's decision to exclude China Data Center compute sales
 For the continuous fiscal-quarter history and live chart, use the [Nvidia (NVDA) earnings and stock page](/stocks/nvda/). See also [Compound's earnings archive](/wealth/earnings/) and [Nvidia stock research: software, margins and valuation](/wealth/nvidia-ai-gpu-margins-2026/).
 
 ## Sources and method
+
+- [SEC supplemental financial information, Exhibit 99.3](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm), 17 November 2026, cash-flow table directly checked on 3 December. Grouped bridge and cash-conversion ratios are Compound calculations.
 
 - [SEC Form 8-K and earnings exhibits](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm), 17 November 2026, rechecked 18 November.
 

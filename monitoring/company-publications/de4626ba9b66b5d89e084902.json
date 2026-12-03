@@ -1,0 +1,71 @@
+{
+  "story_fingerprint": "de4626ba9b66b5d89e084902",
+  "story_key": "HRL-2026-12-03-Brakebush-organic-growth-EPS-financing",
+  "date": "2026-12-03",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "Hormel Foods Corporation",
+  "ticker": "HRL",
+  "thesis": "Hormel’s larger sales outlook includes the Brakebush acquisition, while financing and other costs weigh on earnings. We examine the difference between expansion and returns.",
+  "article_path": "content/wealth/hormel-brakebush-growth-earnings.md",
+  "canonical_url": "https://compound.ie/wealth/hormel-brakebush-growth-earnings/",
+  "source_urls": [
+    "https://s204.q4cdn.com/636391999/files/doc_earnings/2026/q4/earnings-result/hormel-earnings-release-q4-2026.pdf",
+    "https://www.hormelfoods.com/newsroom/press-releases/hormel-foods-completes-acquisition-of-brakebush-brothers-llc/",
+    "https://investor.hormelfoods.com/news-and-events/news/news-details/2026/Hormel-Foods-Announces-Definitive-Agreement-To-Acquire-Brakebush-A-Leading-Value-Added-Chicken-Company/default.aspx"
+  ],
+  "claim_checks": [
+    "FY2027guidance reported13.0-13.3bn,7-10%;organic0-3%,adjustedbase11.8bn vsorganicoutlook11.8-12.1bn. PDFp17 removes1.2bn acquisition/divestitureeffects and0.3bn priorbase.53rdweek not claimed removed.",
+    "FY2026actualGAAPEPS.92 adjusted1.44;FY2027forecastGAAP1.28-1.38 adjusted1.32-1.42;mid1.37/1.44-1=-4.8611%.9centinterest/taxheadwind company-wide.",
+    "Brakebush completed16Nov1.055bn;700mtermloans≈66.3507%financing.3DecPDFp2 saysFY27netdilutiveGAAPandadjusted;30SepannouncementexpectedFY28adjustedEPSaccretion. Expectations not represented as achieved."
+  ],
+  "deduplication": "Checked AGENTS, topic index, content inventory, actual related files, recent ledgers and open PRs. No earlier3Dec publication or same-company thesis. Salesforce separated from concurrent OpenAI partnership story; all three firms distinct from prior batch and Mag8.",
+  "candidate_review": [
+    "Salesforce: selected capital-allocation and EPS denominator thesis",
+    "Dollar General: selected tariff contribution versus operating economics",
+    "Hormel: selected acquisition, organic growth and EPS divergence",
+    "Snowflake: screened, not selected",
+    "Kroger: screened, not selected"
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Spam_canned_meat_on_shelves_in_Naha_2015.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/88/Spam_canned_meat_on_shelves_in_Naha_2015.jpg",
+    "license": "CC BY-SA 4.0",
+    "credit": "Dquai, via Wikimedia Commons. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Archival photograph taken 8 September 2015; resized and cropped, derivative under the same licence.",
+    "capture_date": "2015-09-08",
+    "asset_path": "compound/site/static/images/evergreen/hormel-brakebush-growth-earnings.jpg",
+    "sha256": "c3f4c1b086ba50b8078bc5cb676e671705c9d5d9e2d7be597a55597cb312fe66",
+    "dimensions": [
+      1600,
+      900
+    ],
+    "bytes": 333598,
+    "original_visually_inspected": true,
+    "final_asset_visually_inspected": true,
+    "rendered_hero_and_social_pending": true
+  },
+  "status": "prepared_not_live",
+  "publication_state": "prepared_not_live",
+  "verified_live": false,
+  "human_reviewed": false,
+  "human_reviewed_by": null,
+  "editorial_review_status": "pending",
+  "new_articles_published": 0,
+  "independent_editorial_qa": {
+    "status": "passed",
+    "type": "Independent automated review of primary sources, arithmetic, duplication, wording, photograph provenance and internal routes",
+    "reviewer": "separate editorial QA agent",
+    "date": "2026-12-03",
+    "human_reviewed": false,
+    "notes": "Dollar General Q2 tariff effect labelled approximate; store-facilities spending described as primarily new stores. No unresolved factual blocker. Rendered and live asset checks remain separate."
+  },
+  "release_gates_pending": [
+    "integrated build and images",
+    "exact-head test and performance CI",
+    "merge and production deployment",
+    "live canonical, images, ads, sitemap, discovery, backlinks"
+  ],
+  "checks": {
+    "body_word_count": 885
+  }
+}

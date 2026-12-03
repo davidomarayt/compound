@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Europe/Dublin",
+  "trigger": "Publisher requested immediate execution of the five publishing workflows",
+  "status": "prepared_pending_final_ci_and_live_verification",
+  "production_branch": "claude/clever-babbage-uibieq",
+  "production_host": "https://compound.ie",
+  "deployment_workflow": ".github/workflows/site.yml (GitHub Pages)",
+  "planned_new_articles": 8,
+  "planned_canonical_updates": 3,
+  "confirmed_live_new_articles": 0,
+  "confirmed_live_canonical_updates": 0,
+  "workflows": {
+    "daily_company_analysis": {
+      "prepared_new": 3,
+      "ledger_paths": [
+        "monitoring/company-publications/d42eee68c63d72e57396bf03.json",
+        "monitoring/company-publications/32739735d7dd7a2ccb0fc634.json",
+        "monitoring/company-publications/de4626ba9b66b5d89e084902.json"
+      ]
+    },
+    "daily_mag8": {
+      "prepared_new": 0,
+      "prepared_updates": 1,
+      "ledger_path": "monitoring/company-publications/mag8-2026-12-03.json"
+    },
+    "private_company_daily": {
+      "prepared_new": 3,
+      "ledger_path": "monitoring/private-company-publications/2026-12-03/ledger.json"
+    },
+    "pia_content_growth": {
+      "prepared_new": 0,
+      "prepared_updates": 1,
+      "ledger_path": "monitoring/pia-content-growth/2026-12-03.json"
+    },
+    "irish_money_news": {
+      "prepared_new": 2,
+      "prepared_updates": 1,
+      "held": 1,
+      "ledger_path": "monitoring/irish-finance-publications/2026-12-03.json"
+    }
+  },
+  "articles": [
+    {
+      "path": "content/wealth/anthropic-risk-review-disclosure-governance.md",
+      "url": "https://compound.ie/wealth/anthropic-risk-review-disclosure-governance/",
+      "title": "Anthropic Opens Its Internal Risk Review: How Investors Can Assess the Disclosure",
+      "date": "2026-12-03",
+      "action": "new_article"
+    },
+    {
+      "path": "content/wealth/databricks-coding-agent-retries-cost-per-task.md",
+      "url": "https://compound.ie/wealth/databricks-coding-agent-retries-cost-per-task/",
+      "title": "Databricks Finds Coding Agents Improve With Retries. Do the Extra Attempts Pay?",
+      "date": "2026-12-03",
+      "action": "new_article"
+    },
+    {
+      "path": "content/wealth/dollar-general-tariff-margin-recovery.md",
+      "url": "https://compound.ie/wealth/dollar-general-tariff-margin-recovery/",
+      "title": "Dollar General’s tariff boost faded. Why did operating profit still rise 12%?",
+      "date": "2026-12-03",
+      "action": "new_article"
+    },
+    {
+      "path": "content/wealth/hormel-brakebush-growth-earnings.md",
+      "url": "https://compound.ie/wealth/hormel-brakebush-growth-earnings/",
+      "title": "Hormel expects higher sales but lower adjusted EPS. What is Brakebush adding?",
+      "date": "2026-12-03",
+      "action": "new_article"
+    },
+    {
+      "path": "content/wealth/ireland-november-unemployment-2026.md",
+      "url": "https://compound.ie/news/ireland-november-unemployment-2026/",
+      "title": "Irish Unemployment Holds at 4.7% as the Jobless Count Falls by 2,600",
+      "date": "2026-12-03",
+      "action": "new_article"
+    },
+    {
+      "path": "content/wealth/irish-gift-voucher-rights-ccpc-2026.md",
+      "url": "https://compound.ie/news/irish-gift-voucher-rights-ccpc-2026/",
+      "title": "Gift Voucher Problems: The Rights Irish Shoppers Can Actually Enforce",
+      "date": "2026-11-22",
+      "action": "canonical_update"
+    },
+    {
+      "path": "content/wealth/irish-social-protection-2025-cash-services.md",
+      "url": "https://compound.ie/news/irish-social-protection-2025-cash-services/",
+      "title": "Ireland's €73.1bn Social-Protection Total: Cash, Care and Housing Explained",
+      "date": "2026-12-03",
+      "action": "new_article"
+    },
+    {
+      "path": "content/wealth/nvidia-q3-fy2027-earnings-numbers.md",
+      "url": "https://compound.ie/news/nvidia-q3-fy2027-earnings-numbers/",
+      "title": "Nvidia Q3 Earnings: $115.8bn Sales, but Lower Q4 Margins Ahead",
+      "date": "2026-11-17",
+      "action": "canonical_update"
+    },
+    {
+      "path": "content/wealth/openai-salesforce-workflow-approval-economics.md",
+      "url": "https://compound.ie/wealth/openai-salesforce-workflow-approval-economics/",
+      "title": "OpenAI's Salesforce Expansion: The Business Case Depends on Approved Work",
+      "date": "2026-12-03",
+      "action": "new_article"
+    },
+    {
+      "path": "content/wealth/personal-investment-account-ireland.md",
+      "url": "https://compound.ie/wealth/personal-investment-account-ireland/",
+      "title": "Personal Investment Account Ireland (PIA): Complete 2027 Guide",
+      "date": "2026-09-25",
+      "action": "canonical_update"
+    },
+    {
+      "path": "content/wealth/salesforce-buyback-eps-debt.md",
+      "url": "https://compound.ie/wealth/salesforce-buyback-eps-debt/",
+      "title": "Salesforce’s EPS rose while net profit fell. What did the $25bn buyback change?",
+      "date": "2026-12-03",
+      "action": "new_article"
+    }
+  ],
+  "independent_editorial_qa": {
+    "status": "passed",
+    "human_reviewed": false,
+    "scope": "Every new article and canonical update independently reviewed against primary documents, arithmetic, duplication, source/date distinctions and photograph provenance."
+  },
+  "local_validation": {
+    "pytest_initial": {
+      "passed": 476,
+      "failed": 1,
+      "subtests_passed": 2,
+      "reason": "One rejection-path test could not construct its HTTP client because the scratch environment lacked socksio."
+    },
+    "pytest_after_environment_repair": {
+      "suite": "tests/test_mag7_failure_recovery.py",
+      "passed": 4,
+      "failed": 0,
+      "elapsed_seconds": 1.13
+    },
+    "additional_gates": "Five Python compilations, nine JavaScript syntax checks and four Node regression scripts passed. No tests or publishing requirements weakened.",
+    "full_build": {
+      "final_production_build": "passed",
+      "articles": 527,
+      "tags": 1034,
+      "pages": 40,
+      "tools": 62,
+      "article_cache_hits": 516,
+      "article_cache_misses": 7,
+      "log_sha256": "8d433a382b8064835de6a5bf51a2abafb8735cedd1406745cb4741ced9a271e6"
+    },
+    "render_and_live": "Twelve routes captured at desktop 1440x1000 and mobile390x844. No failed local resources, image decode errors, JavaScript page errors or document overflow. Seven affected desktop covers now use the existing full-frame layout and visually preserve the real subjects. All12 actual1200x675 OG/Twitter images visually inspected. Consent Decline persisted denied and hid banner. Final PIA introduction recheck and public deployment verification pending.",
+    "profile_backlinks": "Verified after adding the bare ticker tags used by the stock-profile index: Salesforce, OpenAI/Salesforce, Dollar General and Hormel now appear on the appropriate profiles.",
+    "post_build_editorial_correction": "PIA current-facing introduction aligned with the verified Dáil-passed No98b, section31 and incomplete Seanad Second Stage scheduled for8December. Historical references retained; no publication date or human approval invented.",
+    "visual_qa": {
+      "status": "passed",
+      "routes": 12,
+      "viewports": [
+        [
+          1440,
+          1000
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "tables_inspected": 17,
+      "social_images_inspected": 12,
+      "issues_fixed": "Seven desktop cover crops, four article ticker-tag backlink omissions, current-facing PIA bill-version reference.",
+      "privacy_decline": "passed",
+      "human_reviewed": false
+    },
+    "pia_continuity_tests": {
+      "passed": 20,
+      "failed": 0,
+      "seconds": 1.73,
+      "test_assertions_changed": false
+    }
+  },
+  "concurrency_reconciliation": "Rebased onto 03903227416c2e8a4f8d329eaadbabd47c440cd6. The concurrent change was a SEC-driven DG stock-profile update only; no competing article or overlapping source edit.",
+  "ads": "Production rendering verifies the configured automatic-ad loader exactly once per article and zero fixed units, as configured. Existing consent and advertising files are unchanged. Public HTML and profile-slot verification remain required; no ad-fill claim.",
+  "held_story": "Christmas welfare payment calendar held because a complete current primary calendar could not be reliably verified.",
+  "schedules_changed": false,
+  "social_posts_sent": false,
+  "human_reviewed": false,
+  "release_gates_pending": [
+    "Complete final PIA text/render recheck",
+    "Exact final PR-head test and performance jobs",
+    "Merge and GitHub Pages deployment",
+    "Live HTML, updated prose, photos and social assets, ads, sitemap, discovery and company backlinks"
+  ],
+  "maintenance": [
+    {
+      "action": "media_repair",
+      "article_path": "content/wealth/uber-audience-growth-operating-leverage.md",
+      "canonical_url": "https://compound.ie/wealth/uber-audience-growth-operating-leverage/",
+      "reason": "Existing pinned Commons image and file-description page both returned HTTP404 during the full image preparation pass. Source is unavailable; replaced with verified topic-specific licensed photography rather than weakening the pinned-photo gate.",
+      "old_source": "https://commons.wikimedia.org/wiki/File:Uber_Eats.jpg",
+      "new_source": "https://commons.wikimedia.org/wiki/File:Uber_Eats._(50736040396).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/92/Uber_Eats._%2850736040396%29.jpg",
+      "credit": "MIKI Yoshihito, via Wikimedia Commons and Flickr. CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Archival photograph taken 19 December 2020; resized and cropped.",
+      "capture_date": "2020-12-19",
+      "license": "CC BY 2.0",
+      "sha256": "88f8ea2df741ab4a4f6f0bb81fb54e46478a11a8f6f32d1f2d07d11dfbcb0bf2",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "article_publication_and_research_dates_preserved": true,
+      "original_visually_inspected": true,
+      "new_article_count": 0,
+      "substantive_update_count": 0,
+      "independent_qa": "Passed: separate reviewer checked original Commons/Flickr provenance, capture date, CC BY2.0 licence, actual courier subject and original photograph. No same-source reuse.",
+      "render_and_live": "Local actual hero and social assets verified; corrected full-frame courier cover visually inspected. Public HTTP verification pending.",
+      "final_asset_visually_inspected": true
+    }
+  ],
+  "preliminary_ci": {
+    "head_sha": "c819fef9516e6db802d750487c9ff6fb5f9d99f7",
+    "pr_run_id": 47173624980,
+    "push_run_id": 47173561378,
+    "test": "success",
+    "performance": "success",
+    "pytest_passed": 477,
+    "subtests_passed": 2,
+    "lighthouse": "Fresh6URLx3run audits completed successfully. Final revision still requires its own test and performance jobs."
+  }
+}

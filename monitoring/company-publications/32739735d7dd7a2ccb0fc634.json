@@ -1,0 +1,70 @@
+{
+  "story_fingerprint": "32739735d7dd7a2ccb0fc634",
+  "story_key": "DG-2026-10-30-tariff-refund-margin-bridge-existing-stores",
+  "date": "2026-12-03",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "Dollar General Corporation",
+  "ticker": "DG",
+  "thesis": "Dollar General’s smaller tariff-refund benefit makes the margin comparison more revealing. We examine what improved and how much higher operating costs absorbed.",
+  "article_path": "content/wealth/dollar-general-tariff-margin-recovery.md",
+  "canonical_url": "https://compound.ie/wealth/dollar-general-tariff-margin-recovery/",
+  "source_urls": [
+    "https://investor.dollargeneral.com/news-detail/dollar-general-corporation-reports-third-quarter-2026-results/7c1a8c7e-01ff-48d3-ad86-95c0b7c1198c",
+    "https://www.sec.gov/Archives/edgar/data/29534/000110465926101932/dg-20260731x10q.htm"
+  ],
+  "claim_checks": [
+    "Q3FY2026 ended30Oct: operatingprofit476.5m,+11.9%;gross-marginimprovement65bp,refundbenefitafterreinvestmentabout9bp,SG&A+37bp,refundoperatingprofitimpactessentiallyneutral.",
+    "Q2 July31 10Q: grossmarginimprovement127bp,tariffnetbenefit81bp. Arithmeticonly:127-81=46;65-9=56. Notcompanyadjustedmargin,notseasonalabsolutecomparison.",
+    "65-37=28bp;37/65=56.923%. Same-store3.1%.39weekcapexcategories657.6+241.6+174.1+51.9=1125.2m;existingstores58.443%,new15.473%. No projectROI inferred."
+  ],
+  "deduplication": "Checked AGENTS, topic index, content inventory, actual related files, recent ledgers and open PRs. No earlier3Dec publication or same-company thesis. Salesforce separated from concurrent OpenAI partnership story; all three firms distinct from prior batch and Mag8.",
+  "candidate_review": [
+    "Salesforce: selected capital-allocation and EPS denominator thesis",
+    "Dollar General: selected tariff contribution versus operating economics",
+    "Hormel: selected acquisition, organic growth and EPS divergence",
+    "Snowflake: screened, not selected",
+    "Kroger: screened, not selected"
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Dollar_General_Sapulpa_OIK_2026-09-15_09-51-53.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Dollar_General_Sapulpa_OIK_2026-09-15_09-51-53.jpg",
+    "license": "CC BY 4.0",
+    "credit": "G. Edward Johnson, via Wikimedia Commons. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Photograph taken 15 September 2026; resized and cropped.",
+    "capture_date": "2026-09-15",
+    "asset_path": "compound/site/static/images/evergreen/dollar-general-tariff-margin-recovery.jpg",
+    "sha256": "007f09824356e52e84909a5354d7da392be9891fa7ed85995a0d5cfc039be0df",
+    "dimensions": [
+      1600,
+      900
+    ],
+    "bytes": 236493,
+    "original_visually_inspected": true,
+    "final_asset_visually_inspected": true,
+    "rendered_hero_and_social_pending": true
+  },
+  "status": "prepared_not_live",
+  "publication_state": "prepared_not_live",
+  "verified_live": false,
+  "human_reviewed": false,
+  "human_reviewed_by": null,
+  "editorial_review_status": "pending",
+  "new_articles_published": 0,
+  "independent_editorial_qa": {
+    "status": "passed",
+    "type": "Independent automated review of primary sources, arithmetic, duplication, wording, photograph provenance and internal routes",
+    "reviewer": "separate editorial QA agent",
+    "date": "2026-12-03",
+    "human_reviewed": false,
+    "notes": "Dollar General Q2 tariff effect labelled approximate; store-facilities spending described as primarily new stores. No unresolved factual blocker. Rendered and live asset checks remain separate."
+  },
+  "release_gates_pending": [
+    "integrated build and images",
+    "exact-head test and performance CI",
+    "merge and production deployment",
+    "live canonical, images, ads, sitemap, discovery, backlinks"
+  ],
+  "checks": {
+    "body_word_count": 907
+  }
+}
