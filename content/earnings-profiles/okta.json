@@ -1,0 +1,125 @@
+{
+  "cik": 1660134,
+  "company": "Okta, Inc.",
+  "latest": {
+    "accession": "0001660134-26-000087",
+    "filed": "2026-12-02",
+    "form": "10-Q",
+    "fp": "Q3",
+    "fy": 2027,
+    "metrics": {
+      "diluted_eps": {
+        "current": 0.67,
+        "prior_year": 0.24,
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares"
+      },
+      "net_income": {
+        "current": 121000000,
+        "prior_year": 43000000,
+        "tag": "NetIncomeLoss",
+        "unit": "USD"
+      },
+      "revenue": {
+        "current": 834000000,
+        "prior_year": 742000000,
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD"
+      }
+    },
+    "period_end": "2026-10-31",
+    "source": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000087/okta-20261031.htm"
+  },
+  "periods": [
+    {
+      "accession": "0001660134-26-000051",
+      "filed": "2026-05-29",
+      "form": "10-Q",
+      "fp": "Q1",
+      "fy": 2027,
+      "metrics": {
+        "diluted_eps": {
+          "current": 0.42,
+          "prior_year": 0.35,
+          "tag": "EarningsPerShareDiluted",
+          "unit": "USD/shares"
+        },
+        "net_income": {
+          "current": 74000000,
+          "prior_year": 62000000,
+          "tag": "NetIncomeLoss",
+          "unit": "USD"
+        },
+        "revenue": {
+          "current": 765000000,
+          "prior_year": 688000000,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD"
+        }
+      },
+      "period_end": "2026-04-30",
+      "source": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000051/okta-20260430.htm"
+    },
+    {
+      "accession": "0001660134-26-000069",
+      "filed": "2026-08-27",
+      "form": "10-Q",
+      "fp": "Q2",
+      "fy": 2027,
+      "metrics": {
+        "diluted_eps": {
+          "current": 0.65,
+          "prior_year": 0.37,
+          "tag": "EarningsPerShareDiluted",
+          "unit": "USD/shares"
+        },
+        "net_income": {
+          "current": 116000000,
+          "prior_year": 67000000,
+          "tag": "NetIncomeLoss",
+          "unit": "USD"
+        },
+        "revenue": {
+          "current": 805000000,
+          "prior_year": 728000000,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD"
+        }
+      },
+      "period_end": "2026-07-31",
+      "source": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000069/okta-20260731.htm"
+    },
+    {
+      "accession": "0001660134-26-000087",
+      "filed": "2026-12-02",
+      "form": "10-Q",
+      "fp": "Q3",
+      "fy": 2027,
+      "metrics": {
+        "diluted_eps": {
+          "current": 0.67,
+          "prior_year": 0.24,
+          "tag": "EarningsPerShareDiluted",
+          "unit": "USD/shares"
+        },
+        "net_income": {
+          "current": 121000000,
+          "prior_year": 43000000,
+          "tag": "NetIncomeLoss",
+          "unit": "USD"
+        },
+        "revenue": {
+          "current": 834000000,
+          "prior_year": 742000000,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD"
+        }
+      },
+      "period_end": "2026-10-31",
+      "source": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000087/okta-20261031.htm"
+    }
+  ],
+  "source_type": "US SEC XBRL; no analyst estimates",
+  "ticker": "OKTA",
+  "updated": "2026-12-04"
+}

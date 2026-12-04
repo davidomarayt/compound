@@ -2,33 +2,33 @@
   "cik": 48465,
   "company": "Hormel Foods",
   "latest": {
-    "accession": "0000048465-26-000055",
-    "filed": "2026-08-27",
-    "form": "10-Q",
-    "fp": "Q3",
+    "accession": "0000048465-26-000071",
+    "filed": "2026-12-03",
+    "form": "10-K",
+    "fp": "FY",
     "fy": 2026,
     "metrics": {
       "diluted_eps": {
-        "current": 0.11,
-        "prior_year": 0.33,
+        "current": 0.92,
+        "prior_year": 0.87,
         "tag": "EarningsPerShareDiluted",
         "unit": "USD/shares"
       },
       "net_income": {
-        "current": 59573000,
-        "prior_year": 183742000,
+        "current": 505699000,
+        "prior_year": 478197000,
         "tag": "NetIncomeLoss",
         "unit": "USD"
       },
       "revenue": {
-        "current": 2961333000,
-        "prior_year": 3032876000,
+        "current": 12063194000,
+        "prior_year": 12106160000,
         "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
         "unit": "USD"
       }
     },
-    "period_end": "2026-07-26",
-    "source": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000055/hrl-20260726.htm"
+    "period_end": "2026-10-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000071/hrl-20261025.htm"
   },
   "periods": [
     {
@@ -117,9 +117,38 @@
       },
       "period_end": "2026-07-26",
       "source": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000055/hrl-20260726.htm"
+    },
+    {
+      "accession": "0000048465-26-000071",
+      "filed": "2026-12-03",
+      "form": "10-K",
+      "fp": "FY",
+      "fy": 2026,
+      "metrics": {
+        "diluted_eps": {
+          "current": 0.92,
+          "prior_year": 0.87,
+          "tag": "EarningsPerShareDiluted",
+          "unit": "USD/shares"
+        },
+        "net_income": {
+          "current": 505699000,
+          "prior_year": 478197000,
+          "tag": "NetIncomeLoss",
+          "unit": "USD"
+        },
+        "revenue": {
+          "current": 12063194000,
+          "prior_year": 12106160000,
+          "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
+          "unit": "USD"
+        }
+      },
+      "period_end": "2026-10-25",
+      "source": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000071/hrl-20261025.htm"
     }
   ],
   "source_type": "US SEC XBRL; no analyst estimates",
   "ticker": "HRL",
-  "updated": "2026-10-15"
+  "updated": "2026-12-04"
 }
