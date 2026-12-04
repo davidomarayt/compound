@@ -63,33 +63,91 @@
     "crop_y": 0.52,
     "original_visually_inspected": true,
     "final_asset_visually_inspected": true,
-    "rendered_hero_and_social_pending": true
+    "rendered_hero_and_social_pending": false,
+    "published_asset_verification": {
+      "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+      "hero_sha256": "74ff6e172dbe7e6d16fe9317a895df0ff97b40b5e8f7264d726743e3fcde598c",
+      "published_credit": "OLCF at ORNL, via Wikimedia Commons. CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Archival photograph taken 1 June 2022; resized and cropped."
+    }
   },
   "checks": {
     "body_word_count": 856,
     "local_photo_metadata": "complete",
     "arithmetic": "recomputed in a separate preparation pass",
     "live_stock_profile": "HTTP 200 and exact canonical checked 4 December 2026",
-    "standard_ads": "required via existing templates; rendered check pending",
+    "standard_ads": "Configured loader, fixed slots, clients and consent assets verified in the local build and over live HTTP; no ad-fill or external CMP-runtime claim.",
     "social_posting": "disabled"
   },
-  "status": "prepared_pending_independent_qa",
-  "publication_state": "prepared",
-  "verified_live": false,
+  "status": "published_verified_live",
+  "publication_state": "published",
+  "verified_live": true,
   "human_reviewed": false,
   "editorial_review_status": "pending",
-  "new_articles_published": 0,
+  "new_articles_published": 1,
   "independent_editorial_qa": {
     "status": "passed",
     "reviewer": "Root integration reviewer",
     "human_reviewed": false,
     "scope": "Primary-source claim checks, dates, units, calculations, interpretation, originality, duplication, image subject and licensing."
   },
-  "release_gates_pending": [
-    "independent editorial/source/duplication QA",
-    "integrated build and images",
-    "exact-head test and performance CI",
-    "merge and production deployment",
-    "live canonical, images, ads, sitemap, discovery, backlinks"
-  ]
+  "release_gates_pending": [],
+  "live_verified_at": "2026-12-04T09:35:42.312308+00:00",
+  "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json",
+  "preparation_history_reference": {
+    "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+    "json_pointer": "/preparation_history/1"
+  },
+  "release_gates_completed": [
+    {
+      "gate": "independent editorial/source/duplication QA",
+      "proof_category": "independent_editorial_qa",
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+    },
+    {
+      "gate": "integrated build and images",
+      "proof_category": "local_build_and_visual_qa",
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+    },
+    {
+      "gate": "exact-head test and performance CI",
+      "proof_category": "ci",
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+    },
+    {
+      "gate": "merge and production deployment",
+      "proof_category": "merge_and_deployment",
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+    },
+    {
+      "gate": "live canonical, images, ads, sitemap, discovery, backlinks",
+      "proof_category": "live_verification",
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+    }
+  ],
+  "live_http_verified": true,
+  "cover_image_verified": true,
+  "social_image_verified": true,
+  "ads_presence_verified": true,
+  "source_sha256_at_publication": "53aabe13efd1be46481512beb383e8434316b61f43459923b35c8aab1a707e5e",
+  "live_html_sha256": "5822573b99c5204ca0714485d334b563371971cf6f7b25362ef8948d68f0a431",
+  "publication_verification": {
+    "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+    "json_pointer": "/reports/live/articles/hpe-free-cash-flow-asset-sales",
+    "checked_at": "2026-12-04T09:35:42.312308+00:00",
+    "scope": "Exact live route, current source prose and links, photographs, social images, configured ads, discovery and applicable profile backlinks."
+  },
+  "live_check": {
+    "status": "passed",
+    "http_status": 200,
+    "checked_at": "2026-12-04T09:35:42.312308+00:00",
+    "canonical_url": "https://compound.ie/wealth/hpe-free-cash-flow-asset-sales/",
+    "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+  },
+  "company_profile_backlink_verified": true,
+  "verified_profile_paths": [
+    "/stocks/hpe/"
+  ],
+  "confirmed_live_new_articles": 1,
+  "confirmed_live_canonical_updates": 0,
+  "canonical_updates_published": 0
 }

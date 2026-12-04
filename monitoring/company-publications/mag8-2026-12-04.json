@@ -6,11 +6,11 @@
   "series": "mag8",
   "ticker": "TSLA",
   "company": "Tesla, Inc.",
-  "status": "prepared_pending_independent_qa_ci_and_publication",
-  "publication_state": "prepared",
+  "status": "published_verified_live",
+  "publication_state": "published",
   "action": "new_article",
   "new_articles_prepared": 1,
-  "new_articles_published": 0,
+  "new_articles_published": 1,
   "canonical_updates_published": 0,
   "article_path": "content/wealth/tesla-warranty-reserve-adjustments.md",
   "canonical_url": "https://compound.ie/wealth/tesla-warranty-reserve-adjustments/",
@@ -46,25 +46,82 @@
     "sha256": "9181097c8202978226be7f34d652af4962cb74a6ff0bfd79c6e96da63c55699f",
     "unique_source_checked_against_repository": true,
     "downloaded_and_visually_inspected": true,
-    "rendered_cover_and_social_qa": "pending_integration_build"
+    "rendered_cover_and_social_qa": "passed; local browser visual review and live asset verification recorded in monitoring/compound-workflows/2026-12-04-verification.json",
+    "published_asset_verification": {
+      "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+      "hero_sha256": "9181097c8202978226be7f34d652af4962cb74a6ff0bfd79c6e96da63c55699f",
+      "published_credit": "cdorobek via Wikimedia Commons and Flickr, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Archival photograph taken 25 February 2013; resized; social previews may be cropped."
+    }
   },
   "human_reviewed": false,
   "human_reviewed_by": null,
   "editorial_review_status": "pending",
-  "verified_live": false,
+  "verified_live": true,
   "independent_editorial_qa": {
     "status": "passed",
     "reviewer": "Root integration reviewer",
     "human_reviewed": false,
     "scope": "Primary-source claim checks, dates, units, calculations, interpretation, originality, duplication, image subject and licensing."
   },
-  "article_sha256": "9484a8c4ad71f3fd6ce90ac3538d13ced1e19049cbe817a792615992e91d1ff1",
-  "quality_release_pending": [
-    "Independent root editorial/source review",
-    "Exact-head test and performance jobs",
-    "Reconcile any changed production base",
-    "Static article/cover/OG/Twitter/ad/backlink checks",
-    "Production deployment and exact live URL/content/assets verification"
+  "article_sha256": "7e27bdd2f8fdec95742d86e879a47b7806877fd0ba908f1c7f4737afc3c8f97d",
+  "quality_release_pending": [],
+  "communication": "No paid model API and no social posting. social.enabled false.",
+  "live_verified_at": "2026-12-04T09:35:42.312308+00:00",
+  "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json",
+  "preparation_history_reference": {
+    "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+    "json_pointer": "/preparation_history/3"
+  },
+  "release_gates_completed": [
+    {
+      "gate": "Independent root editorial/source review",
+      "proof_category": "independent_editorial_qa",
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+    },
+    {
+      "gate": "Exact-head test and performance jobs",
+      "proof_category": "ci",
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+    },
+    {
+      "gate": "Reconcile any changed production base",
+      "proof_category": "git_ancestry_and_approved_inputs",
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+    },
+    {
+      "gate": "Static article/cover/OG/Twitter/ad/backlink checks",
+      "proof_category": "local_build_and_visual_qa",
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+    },
+    {
+      "gate": "Production deployment and exact live URL/content/assets verification",
+      "proof_category": "live_verification",
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+    }
   ],
-  "communication": "No paid model API and no social posting. social.enabled false."
+  "live_http_verified": true,
+  "cover_image_verified": true,
+  "social_image_verified": true,
+  "ads_presence_verified": true,
+  "source_sha256_at_publication": "7e27bdd2f8fdec95742d86e879a47b7806877fd0ba908f1c7f4737afc3c8f97d",
+  "live_html_sha256": "f527ee1663b7f2a95d5ea2d349e3bebcd782372fd699fe8a05a4618569408c9a",
+  "publication_verification": {
+    "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+    "json_pointer": "/reports/live/articles/tesla-warranty-reserve-adjustments",
+    "checked_at": "2026-12-04T09:35:42.312308+00:00",
+    "scope": "Exact live route, current source prose and links, photographs, social images, configured ads, discovery and applicable profile backlinks."
+  },
+  "live_check": {
+    "status": "passed",
+    "http_status": 200,
+    "checked_at": "2026-12-04T09:35:42.312308+00:00",
+    "canonical_url": "https://compound.ie/wealth/tesla-warranty-reserve-adjustments/",
+    "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+  },
+  "company_profile_backlink_verified": true,
+  "verified_profile_paths": [
+    "/stocks/tsla/"
+  ],
+  "confirmed_live_new_articles": 1,
+  "confirmed_live_canonical_updates": 0
 }

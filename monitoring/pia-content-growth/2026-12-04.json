@@ -4,9 +4,9 @@
   "trigger": "Publisher requested immediate execution of the Compound publishing workflows",
   "run_type": "pia_content_growth",
   "action": "substantive_existing_canonical_tax_administration_update",
-  "status": "prepared_pending_independent_qa_ci_and_live_verification",
-  "publication_state": "prepared",
-  "verified_live": false,
+  "status": "published_verified_live",
+  "publication_state": "published",
+  "verified_live": true,
   "article_path": "content/wealth/personal-investment-account-ireland.md",
   "canonical_url": "https://compound.ie/wealth/personal-investment-account-ireland/",
   "updated_section_url": "https://compound.ie/wealth/personal-investment-account-ireland/#tax-paperwork",
@@ -15,7 +15,7 @@
   "canonical_updates_prepared": 1,
   "new_articles_published": 0,
   "confirmed_live_new_articles": 0,
-  "confirmed_live_canonical_updates": 0,
+  "confirmed_live_canonical_updates": 1,
   "deduplication": {
     "inputs": [
       "AGENTS.md",
@@ -168,23 +168,57 @@
     "licence": "CC BY4.0",
     "photographer": "DavidKernan",
     "capture_date": "2025-10-18",
-    "rendered_and_live_recheck": "pending integrated root verification"
+    "rendered_and_live_recheck": "passed; local browser visual review and live asset verification recorded in monitoring/compound-workflows/2026-12-04-verification.json",
+    "published_asset_verification": {
+      "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+      "hero_sha256": "324992117f064a1d02285adb0fd6d72d51afca7c1c1f66d17ec29c23a73eba23",
+      "published_credit": "David Kernan via Wikimedia Commons, CC BY 4.0. Archival photograph taken 18 October 2025; resized and cropped. No endorsement implied."
+    }
   },
   "human_reviewed": false,
   "editorial_review_status": "pending",
-  "ads": "Standard advertising retained; no human-review ad gate; actual live loader verification pending",
+  "ads": "Standard configured advertising and consent assets verified in local and live output; no ad-fill or external CMP-runtime claim.",
   "social_posting_authorized": false,
   "validation": {
-    "independent_editorial_qa": "pending",
-    "static_build": "pending",
-    "exact_head_ci": "pending",
-    "deployment": "pending",
-    "live_canonical_and_images": "pending"
+    "independent_editorial_qa": "passed",
+    "static_build": "passed",
+    "exact_head_ci": "passed",
+    "deployment": "passed",
+    "live_canonical_and_images": "passed",
+    "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json",
+    "human_reviewed": false
   },
   "independent_editorial_qa": {
     "status": "passed",
     "reviewer": "Separate publishing-audit agent",
     "human_reviewed": false,
     "scope": "Primary-source claim checks, dates, units, calculations, interpretation, originality, duplication, image subject and licensing."
-  }
+  },
+  "live_verified_at": "2026-12-04T09:35:42.312308+00:00",
+  "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json",
+  "preparation_history_reference": {
+    "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+    "json_pointer": "/preparation_history/5"
+  },
+  "release_gates_completed": [],
+  "live_http_verified": true,
+  "cover_image_verified": true,
+  "social_image_verified": true,
+  "ads_presence_verified": true,
+  "source_sha256_at_publication": "8330b32be72a214192d904a6319e068013ea8bda6abf1690804a08041780c837",
+  "live_html_sha256": "69c0669a571b31b68b2a34d0c83e39c9484cbfec07fc3213c61e024da9dcec13",
+  "publication_verification": {
+    "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+    "json_pointer": "/reports/live/articles/personal-investment-account-ireland",
+    "checked_at": "2026-12-04T09:35:42.312308+00:00",
+    "scope": "Exact live route, current source prose and links, photographs, social images, configured ads, discovery and applicable profile backlinks."
+  },
+  "live_check": {
+    "status": "passed",
+    "http_status": 200,
+    "checked_at": "2026-12-04T09:35:42.312308+00:00",
+    "canonical_url": "https://compound.ie/wealth/personal-investment-account-ireland/",
+    "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+  },
+  "canonical_updates_published": 1
 }
