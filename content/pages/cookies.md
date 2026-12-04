@@ -2,7 +2,7 @@
 title: Cookie policy
 meta_description: Learn which analytics and advertising cookies Compound uses and how to change your consent choices on the site or in your browser.
 ---
-*Last updated: 14 September 2026*
+*Last updated: 4 December 2026*
 
 Cookies are small files a website stores in your browser. This page explains which ones are used on Compound (compound.ie).
 
@@ -11,6 +11,10 @@ Cookies are small files a website stores in your browser. This page explains whi
 Compound uses Google Analytics 4 only with your permission. Analytics helps us understand which pages are read, how readers found the site and whether articles are read to different depths. Analytics storage is denied by default. If you allow it, Google Analytics may store identifiers in your browser for measurement. We do not send names, email addresses, calculator entries or form values to Analytics.
 
 Your analytics choice is saved in your browser's local storage so the site can remember it. This preference is necessary to respect the choice you made. Use **Analytics settings** in the footer to allow, decline or change your choice. Declining does not stop you reading anything.
+
+## Newsletter signup
+
+The Compound Club uses a Beehiiv embedded form, which loads only when you choose to open the form. Beehiiv may process technical information or use storage necessary to operate and protect the signup form. We do not load its optional website attribution tracking script. See the [privacy policy](/privacy/) and [Beehiiv privacy policy](https://www.beehiiv.com/privacy).
 
 ## Advertising cookies
 

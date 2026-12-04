@@ -2,7 +2,7 @@
 title: Privacy policy
 meta_description: Find out what personal data Compound collects, why it is used, how long it is kept and how to request access, correction or deletion.
 ---
-*Last updated: 13 October 2026*
+*Last updated: 4 December 2026*
 
 This policy explains what personal data Compound (compound.ie) collects, why, and your rights over it. The site is operated from Ireland by its owner, who is the data controller for the purposes of the General Data Protection Regulation (GDPR) and the Data Protection Act 2018. Contact: [david@compound.ie](mailto:david@compound.ie).
 
@@ -12,7 +12,7 @@ This policy explains what personal data Compound (compound.ie) collects, why, an
 
 Our hosting provider, GitHub Pages, records standard server logs (such as IP address, browser type and pages requested) to operate and secure the service; GitHub's handling of that data is described in [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Google's handling of analytics information is described in [Google's privacy policy](https://policies.google.com/privacy).
 
-**Email subscription.** If you subscribe to Compound emails, we store your email address and the date and source of your consent with our email service provider, and use it only to send you Compound emails. You can unsubscribe with one click in any email, after which your address is removed from the active list. We do not sell, rent or share subscriber lists.
+**Email subscription (The Compound Club).** Compound Life Ltd uses Beehiiv to provide the newsletter signup form, record subscriptions and consent, deliver emails (which may contain clearly identified sponsored content), manage unsubscribes and measure newsletter performance. Beehiiv may process your email address, subscription and consent records, technical information such as IP address and browser details, and email delivery or engagement information. Beehiiv processes newsletter information on our behalf and may process data outside the EEA; see [Beehiiv’s privacy policy](https://www.beehiiv.com/privacy) for information on its processing and international transfers. We rely on your consent to send the newsletter. You can withdraw it using the unsubscribe link in any email or by contacting us. We do not sell or rent subscriber lists or provide them to sponsors. Optional Beehiiv website attribution tracking is not enabled. The signup form is loaded only when you choose to open it. Newsletter subscription is not required to use Compound.
 
 **Contacting us.** If you email us, we keep the correspondence for as long as needed to deal with it.
 
@@ -40,7 +40,7 @@ You have the right to access the personal data we hold about you, to have it cor
 
 ## Retention
 
-Subscriber data is kept until you unsubscribe. Correspondence is kept for up to two years. Google Analytics event-level data is retained according to the retention period selected in the Compound Analytics property and is reported mainly in aggregate.
+Active subscriber data is kept until you unsubscribe or request deletion. Limited unsubscribe and consent records may be retained as necessary to respect your opt-out and demonstrate compliance. Correspondence is kept for up to two years. Google Analytics event-level data is retained according to the retention period selected in the Compound Analytics property and is reported mainly in aggregate.
 
 ## Children
 

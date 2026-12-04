@@ -105,7 +105,11 @@
 {% endif %}
 {% endblock %}
 {% block content %}
-{% if page.is_claims_page %}{% include 'claims_directory.html' %}
+{% if page.slug == "club" %}
+<article class="club-landing"><header class="club-landing-intro"><p class="eyebrow">THE FREE WEEKLY NEWSLETTER</p><h1>The Compound Club</h1><p>Build your wealth. One week at a time.</p></header>
+{% with variant="club" %}{% include "_signup.html" %}{% endwith %}
+<div class="club-landing-copy article-prose">{{ page.body_html|safe }}</div></article>
+{% elif page.is_claims_page %}{% include 'claims_directory.html' %}
 {% elif page.slug in ['rent-commute-map','sun-path-explorer'] %}{% include 'irish_explorer.html' %}
 {% elif page.slug == 'ireland-rent-map' %}{% include 'rent_map.html' %}
 {% elif page.slug == 'caffeine-calculator' %}
