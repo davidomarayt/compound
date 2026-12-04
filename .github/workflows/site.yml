@@ -78,6 +78,8 @@ jobs:
           SITE_BASE_URL: https://compound.ie
           PREVIEW_BASE_URL: https://compound.ie
           COMPOUND_ARTICLE_CACHE_DIR: .cache/compound-article-html
+      - name: Verify site-wide advertising switch and retained ads.txt
+        run: python scripts/verify_advertising_switch.py
       - name: Verify private-company launch, ads, documentary photos and social metadata
         run: python scripts/verify_private_company_publications.py
       - name: Validate finance discovery and crawler access
@@ -463,6 +465,15 @@ jobs:
             curl --fail --silent --show-error --location               --retry 12 --retry-delay 5 --retry-all-errors               --connect-timeout 10 --max-time 30               "$1" -o "$2"
           }
 
+          # Read the same explicit master setting used by the static generator.
+          if grep -Eq '^  enabled: false([[:space:]]|$)' content/site.yml; then ads_enabled=false; else ads_enabled=true; fi
+          verify_ads() {
+            if [ "$ads_enabled" = true ]; then
+              grep -Fq 'pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' "$1"
+            else
+              ! grep -Eq 'pagead2\.googlesyndication\.com|adsbygoogle|data-wmm-ad-slot' "$1" || { echo "Unexpected advertising on $1"; return 1; }
+            fi
+          }
           fetch https://compound.ie/ /tmp/home.html
           fetch https://compound.ie/news/tesla-roadster-reveal-2026-investor-economics/ /tmp/mag7-tesla.html
           grep -Fq 'Tesla' /tmp/mag7-tesla.html
@@ -510,7 +521,7 @@ jobs:
           grep -Fq '/solar-payback-calculator/' /tmp/winter-electricity.html
           fetch https://compound.ie/news/social-democrats-400-energy-credit-budget-2027/ /tmp/energy-credit-proposal.html
           grep -Fq 'was NOT included in Budget 2027' /tmp/energy-credit-proposal.html
-          grep -Fq 'pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785' /tmp/home.html
+          verify_ads /tmp/home.html
 
           # Verify refreshed homepage and its four new specialist hubs.
           fetch https://compound.ie/ /tmp/compound-home-hubs.html
@@ -555,7 +566,7 @@ jobs:
 
           fetch https://compound.ie/static/solar-research.js /tmp/solar-research.js
           grep -Fq 'data-solar-battery' /tmp/solar-research.js
-          grep -Fq 'pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785' /tmp/solar-solar.html
+          verify_ads /tmp/solar-solar.html
           fetch https://compound.ie/static/solar-hub.js /tmp/solar-hub.js
           grep -Fq 'data-solar-quotes' /tmp/solar-hub.js
 
@@ -605,13 +616,13 @@ jobs:
           fetch https://compound.ie/budget-2027-calculator/ /tmp/budget-calculator.html
           grep -Fq 'Budget 2027 Calculator Ireland' /tmp/budget-calculator.html
           grep -Fq 'data-tool-name="budget-2027-calculator"' /tmp/budget-calculator.html
-          grep -Fq 'pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785' /tmp/budget-calculator.html
+          verify_ads /tmp/budget-calculator.html
           grep -Fq 'id="tool-interaction-zone"' /tmp/budget-calculator.html
 
           fetch https://compound.ie/employer-cost-calculator/ /tmp/employer-cost.html
           grep -Fq 'Employer Cost Calculator Ireland 2027' /tmp/employer-cost.html
           grep -Fq 'data-tool-name="employer-cost-calculator"' /tmp/employer-cost.html
-          grep -Fq 'pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785' /tmp/employer-cost.html
+          verify_ads /tmp/employer-cost.html
           grep -Fq 'id="tool-interaction-zone"' /tmp/employer-cost.html
 
           fetch https://compound.ie/take-home-pay-calculator/ /tmp/take-home-2027.html
@@ -639,10 +650,10 @@ jobs:
           grep -Fq '€1,150' /tmp/rent-credit-2027.html
 
           fetch https://compound.ie/compound-interest-calculator/ /tmp/compound-interest.html
-          grep -Fq 'pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785' /tmp/compound-interest.html
+          verify_ads /tmp/compound-interest.html
 
           fetch https://compound.ie/bmi-calculator/ /tmp/bmi.html
-          grep -Fq 'pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6115783809711785' /tmp/bmi.html
+          verify_ads /tmp/bmi.html
 
           fetch https://compound.ie/mortgage-calculator/ /tmp/mortgage.html
           grep -Fq 'Mortgage Calculator Ireland' /tmp/mortgage.html
@@ -846,7 +857,7 @@ jobs:
           grep -Fq '<link rel="canonical" href="https://compound.ie/pia-calculator/">' /tmp/pia-cgt-calculator.html
           grep -Fq 'proposed 1% annual PIA account-value charge versus 31% standard CGT' /tmp/pia-cgt-calculator.html
           grep -Fq 'href="/wealth/capital-gains-tax-ireland/"' /tmp/pia-cgt-calculator.html
-          grep -Fq 'pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' /tmp/pia-cgt-calculator.html
+          verify_ads /tmp/pia-cgt-calculator.html
 
           fetch https://compound.ie/wealth/earnings/ /tmp/earnings-hub.html
           grep -Fq 'Company earnings. One report per business.' /tmp/earnings-hub.html
@@ -947,7 +958,7 @@ jobs:
           grep -Fq 'Sponsorship would never change calculator arithmetic' /tmp/insurance-hub.html
           grep -Fq '/static/insurance-hub.css?v=3' /tmp/insurance-hub.html
           grep -Fq '/static/insurance-hub.js?v=2' /tmp/insurance-hub.html
-          grep -Fq 'pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' /tmp/insurance-hub.html
+          verify_ads /tmp/insurance-hub.html
           fetch https://compound.ie/static/insurance-hub.css /tmp/insurance-hub.css
           grep -Fq '.ins-calc-inner' /tmp/insurance-hub.css
           fetch https://compound.ie/static/insurance-hub.js /tmp/insurance-hub.js
@@ -982,7 +993,7 @@ jobs:
             grep -Fq 'WebApplication' "/tmp/${slug}.html"
             grep -Fq '/static/insurance-tools-2026.js?v=1' "/tmp/${slug}.html"
             grep -Fq '/static/insurance-tools-2026.css?v=1' "/tmp/${slug}.html"
-            grep -Fq 'pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' "/tmp/${slug}.html"
+            verify_ads "/tmp/${slug}.html"
             grep -Fq 'https://compound.ie/' /tmp/sitemap.xml
             grep -Fq "<loc>https://compound.ie/${slug}/</loc>" /tmp/sitemap.xml
             grep -Fq "\"/${slug}/\"" /tmp/compound-search.json

@@ -6,7 +6,7 @@ import os
 from pathlib import Path
 from urllib.parse import urlparse
 from PIL import Image
-from verify_private_company_live import company_profile_paths
+from verify_private_company_live import company_profile_paths, ads_expected, check_ads
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "public"
 LEDGER_DIR = ROOT / "monitoring/private-company-publications"
@@ -29,8 +29,7 @@ def check() -> None:
         assert "<h1>" in html, url
         assert 'Compound Research</a>' in html, f"Missing truthful neutral attribution: {url}"
         assert "Every article is reviewed and approved before publication" not in html, url
-        if not audit:
-            assert "pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" in html, f"Missing standard ad loader: {url}"
+        check_ads(html, ads_expected() and not audit, url)
         photo_rel = "/static/images/evergreen/" + Path(item["article_path"]).stem + ".jpg"
         cover = PUBLIC / photo_rel.lstrip("/")
         assert cover.is_file() and cover.stat().st_size > 50000, f"Missing real licensed cover: {cover}"
@@ -54,8 +53,7 @@ def check() -> None:
         assert f'href="{loc.path}"' in hub_html, f"Missing profile backlink: {url}"
         assert f'href="{profile_path}"' in html, f"Missing article backlink: {url}"
         assert f'<time datetime="{item["event_date"]}">' in hub_html or "Latest verified development" in hub_html
-        if not audit:
-            assert "pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" in hub_html, f"Missing profile ad loader: {url}"
+        check_ads(hub_html, ads_expected() and not audit, str(hub))
         assert f"<loc>https://compound.ie{profile_path}</loc>" in sitemap
         print(f"PASS: {item['company']} canonical, research, licence, cover, social and reciprocal profile links")
 if __name__ == "__main__":

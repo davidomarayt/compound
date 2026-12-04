@@ -133,6 +133,9 @@ from Claude Code's environment, because Claude Code would otherwise prefer the k
 
 ## Ads
 
+To pause every AdSense placement without losing configuration, set `adsense.enabled: false` (the nested `enabled` key under `adsense:` in `content/site.yml`) and publish. Set it to `true` to restore the saved manual placements and loader; Auto ads in the AdSense dashboard are controlled separately. The publisher ID and ads.txt are retained in both modes. Publishing automation must never change this setting without publisher approval.
+
+
 Ad slots are built in but render nothing until `content/site.yml` has your AdSense publisher id and slot
 ids (three display units: under the standfirst, after the article body, after each pillar list). Commit the
 file and push; the site rebuilds with the AdSense script, the slots, and an `ads.txt`. Preview pages never

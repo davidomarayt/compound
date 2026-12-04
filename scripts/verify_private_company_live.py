@@ -19,6 +19,19 @@ SITE = "https://compound.ie"
 AD_LOADER = "pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client="
 
 
+def ads_expected() -> bool:
+    from compound.site.build import load_site_config
+    cfg = load_site_config(ROOT / "content")["adsense"]
+    return cfg["enabled"] and bool(cfg["client"])
+
+
+def check_ads(html: str, expected: bool, url: str) -> None:
+    if expected:
+        assert AD_LOADER in html, f"Ad loader missing: {url}"
+    else:
+        assert not any(token in html for token in (AD_LOADER, 'class="adsbygoogle"', 'data-wmm-ad-slot=')), f"Unexpected ads: {url}"
+
+
 def company_profile_paths() -> dict[str, str]:
     watchlist = json.loads((ROOT / "content/company-watchlist.json").read_text(encoding="utf-8"))
     return {
@@ -62,7 +75,7 @@ def verify() -> None:
         html = fetch(url).decode("utf-8")
         assert f'<link rel="canonical" href="{url}">' in html, url
         assert 'Compound Research</a>' in html, url
-        assert AD_LOADER in html, f"Ad loader not configured on public article: {url}"
+        check_ads(html, ads_expected(), url)
         if story.get("action") == "substantive_canonical_update":
             fingerprint = story.get("live_required_fingerprint")
             assert fingerprint, f"Missing distinct update fingerprint in ledger: {url}"
@@ -84,7 +97,7 @@ def verify() -> None:
         profile = SITE + profile_path
         hub = fetch(profile).decode("utf-8")
         assert f'href="{urlparse(url).path}"' in hub, f"Exact canonical article link missing from profile: {profile}"
-        assert AD_LOADER in hub, f"Profile ad loader missing: {profile}"
+        check_ads(hub, ads_expected(), profile)
         print(f"PASS: production HTML, ad loader, company hub, cover and OG/Twitter WebP: {url}")
         count += 1
     print(f"PASS: {count} independent private-company live publication(s), {ledger_date}")

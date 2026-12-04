@@ -43,6 +43,11 @@ def _responses():
     }
 
 
+@pytest.fixture(autouse=True)
+def configured_ads(monkeypatch):
+    monkeypatch.setattr(verifier, "ads_expected", lambda: True)
+
+
 def test_checks_public_html_and_social_and_cover(tmp_path, monkeypatch, capsys):
     monkeypatch.setattr(verifier, "LEDGER_DIR", tmp_path)
     ledger = tmp_path / f"{date.today().isoformat()}.json"
@@ -77,3 +82,11 @@ def test_old_ledger_does_not_block_unrelated_future_deployments(tmp_path, monkey
     (tmp_path / f"{old.isoformat()}.json").write_text(json.dumps(_data()))
     monkeypatch.setattr(verifier, "fetch", lambda *args, **kw: pytest.fail("stale ledger was fetched"))
     verifier.verify()
+
+
+def test_live_verifier_respects_disabled_ads():
+    verifier.check_ads("<html>Ad-free</html>", False, "test")
+    with pytest.raises(AssertionError):
+        verifier.check_ads(verifier.AD_LOADER, False, "test")
+    with pytest.raises(AssertionError):
+        verifier.check_ads('<ins class="adsbygoogle"></ins>', False, "test")

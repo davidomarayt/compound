@@ -1053,6 +1053,7 @@ def load_site_config(content_dir: Path) -> dict:
     slots = ads.get("slots") or {}
     return {
         "adsense": {
+            "enabled": ads.get("enabled", True) is True,
             "client": str(ads.get("client") or "").strip(),
             "slots": {k: str(slots.get(k) or "").strip() for k in ("article_top", "article_bottom", "earnings_mid", "feed", "stock_mid", "stock_lower", "wmm_receipt", "wmm_spending", "wmm_budget")},
         },
@@ -1067,10 +1068,10 @@ def _env(settings: Settings) -> Environment:
     site_cfg = load_site_config(settings.content_dir)
     audit_mode = os.environ.get("COMPOUND_AUDIT_MODE", "").lower() in {"1", "true", "yes"}
     adsense_cfg = site_cfg["adsense"]
-    if audit_mode:
-        # Lighthouse should measure Compound's own frontend, not third-party ad cookies/issues.
-        # Production builds do not set COMPOUND_AUDIT_MODE, so live AdSense is unchanged.
-        adsense_cfg = {"client": "", "slots": {"article_top": "", "article_bottom": "", "earnings_mid": "", "feed": "", "stock_mid": "", "stock_lower": "", "wmm_receipt": "", "wmm_spending": "", "wmm_budget": ""}}
+    if audit_mode or not adsense_cfg["enabled"]:
+        # Suppress the loader and every manual slot in rendering only. The saved
+        # publisher ID remains available to the ads.txt generator.
+        adsense_cfg = {"enabled": False, "client": "", "slots": {k: "" for k in adsense_cfg["slots"]}}
     env.globals.update(adsense=adsense_cfg)
     env.globals.update(analytics=site_cfg["analytics"])
     env.globals.update(
@@ -1891,7 +1892,7 @@ def build_site(settings: Settings) -> dict:
         _write(out / pg.url.strip("/") / "index.html", env.get_template("page.html").render(
             page=pg, title=pg.title,
             ads_allowed=(pg.slug not in {"solar-for-installers", "solar-get-quotes", "solar-installer-portal"}),  # No ads on sponsor registration or homeowner contact-entry form.
-            ads_configured=bool(load_site_config(settings.content_dir)["adsense"]["client"]) if pg.slug == "solar" or pg.slug.startswith("solar-") else False))
+            ads_configured=bool(env.globals["adsense"]["client"]) if pg.slug == "solar" or pg.slug.startswith("solar-") else False))
 
     if tools:
         hub_tools = list(tools)

@@ -1,5 +1,10 @@
 # Compound.ie editorial duplication check
 
+## Site-wide advertising master switch (publisher instruction, 4 December 2026)
+
+- `content/site.yml` → `adsense.enabled` is the authoritative site-wide switch. It is currently `false` for the newsletter experiment. Do not change it unless the publisher explicitly requests advertising to be restored.
+- When false, suppress all AdSense scripts and ad slots while preserving publisher/slot IDs and ads.txt. All publishing and verification workflows must respect this setting. The requirements below apply only when the master switch is enabled.
+
 ## Advertising from publication (publisher instruction, 11 November 2026)
 
 - Enable standard site advertising immediately on every published article, including automated articles, and covered company profiles. Human editorial review status must not disable or delay advertising.
