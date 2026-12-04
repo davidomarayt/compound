@@ -770,7 +770,7 @@ A heat pump does not automatically make a battery worthwhile.
 
 ## BER and heat-pump suitability
 
-A BER is useful, but the letter alone is not the full heat-pump decision.
+A BER is useful, but the letter alone is not the full heat-pump decision. See [BER ratings explained](/wealth/ber-ratings-explained-ireland/) for the new A0–G scale and what a heating upgrade can and cannot tell you about the final grade.
 
 A BER measures the dwelling under standardised assumptions.
 
