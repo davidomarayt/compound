@@ -16,7 +16,7 @@ Improving insulation and airtightness can reduce heat demand before a heat pump 
 
 ## Irish context
 
-SEAI offers individual grants and a One Stop Shop route for complete home upgrades. One Stop Shop projects generally target a minimum B BER and can include project management, assessment and multiple grant-supported measures. Grant values and eligibility differ by property type.
+SEAI offers individual grants and a One Stop Shop route for complete home upgrades. One Stop Shop projects generally target a minimum B BER and can include project management, assessment and multiple grant-supported measures. Our [BER ratings guide](/wealth/ber-ratings-explained-ireland/) explains the new grades, older B2 certificates and why the letter alone doesn’t identify your best first upgrade. Grant values and eligibility differ by property type.
 
 ## What can change the answer
 

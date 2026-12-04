@@ -423,7 +423,7 @@ It also opens access to measures such as floor insulation, airtightness, ventila
 
 The trade-off is that it is a much bigger project.
 
-SEAI's current One Stop Shop route requires the completed home to meet the scheme's post-works BER and energy-uplift conditions.
+SEAI's current One Stop Shop route requires the completed home to meet the scheme's post-works BER and energy-uplift conditions. Our [BER ratings guide](/wealth/ber-ratings-explained-ireland/) explains how to read your starting certificate and why to model the proposed upgrades together.
 
 ## Which insulation should you do first?
 

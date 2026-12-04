@@ -58,7 +58,7 @@ Ask your designer to check the proposed array against the house's planning permi
 
 Treat this as a whole-house compliance question. SEAI describes domestic nearly zero energy building requirements through energy performance, carbon performance and a renewable energy ratio. That does not establish one universal panel count for every dwelling.
 
-Ask the designer or BER assessor to explain the proposed Part L compliance calculation, including what the heat pump and solar contribute. If PV is part of the design used to demonstrate compliance, removing it or postponing installation needs a reassessment before you commit.
+Ask the designer or BER assessor to explain the proposed Part L compliance calculation, including what the heat pump and solar contribute. If PV is part of the design used to demonstrate compliance, removing it or postponing installation needs a reassessment before you commit. Our [BER ratings guide](/wealth/ber-ratings-explained-ireland/) explains why adding panels by itself does not guarantee A0.
 
 A minimum compliance specification and the best long-term household specification may differ. Request two clearly priced designs: the proposed compliant baseline and an optional larger array. Compare the extra cost with the extra useful generation, rather than assuming a larger system is always better.
 
