@@ -14,7 +14,7 @@ Your analytics choice is saved in your browser's local storage so the site can r
 
 ## Newsletter signup
 
-The Compound Club uses a Beehiiv embedded form, which loads only when you choose to open the form. Beehiiv may process technical information or use storage necessary to operate and protect the signup form. We do not load its optional website attribution tracking script. See the [privacy policy](/privacy/) and [Beehiiv privacy policy](https://www.beehiiv.com/privacy).
+The Compound Club uses a Beehiiv embedded form, which loads automatically on pages displaying it. Beehiiv may process technical information or use storage necessary to operate and protect the signup form. We do not load its optional website attribution tracking script. See the [privacy policy](/privacy/) and [Beehiiv privacy policy](https://www.beehiiv.com/privacy).
 
 ## Advertising cookies
 

@@ -467,14 +467,16 @@ def test_beehiiv_signup_on_home_and_articles(pipeline, settings):
     assert home.count('class="club-signup club-signup--home"') == 1
     assert home.index('class="home-hero') < home.index('class="club-signup club-signup--home"')
     assert home.index('class="club-signup club-signup--home"') < home.index('class="site-footer"')
-    assert 'data-club-open' in home
-    assert '/static/compound-club.js?v=1' in home
+    assert 'data-club-open' not in home
+    assert 'https://subscribe-forms.beehiiv.com/v3/loader.js' in home
+    assert 'data-beehiiv-form="e8b24e2b-3340-4961-b648-19642c89c157"' in home
     assert 'subscribe-forms.beehiiv.com/attribution.js' not in home
     assert 'href="/privacy/"' in home
     root = Path(__file__).resolve().parents[1] / "compound/site"
-    js = (root / "static/compound-club.js").read_text()
-    assert "e8b24e2b-3340-4961-b648-19642c89c157" in js
-    assert "subscribe-forms.beehiiv.com/v3/loader.js" in js
+    signup = (root / "templates/_signup.html").read_text()
+    assert "data-club-open" not in signup
+    assert "subscribe-forms.beehiiv.com/v3/loader.js" in signup
+    assert "attribution.js" not in signup
     for template in ("article.html", "series_article.html", "health_condition.html"):
         source = (root / "templates" / template).read_text()
         assert source.count('{% include "_signup.html" %}') == 1

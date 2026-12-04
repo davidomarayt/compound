@@ -20,4 +20,6 @@
 .club-signup--article .club-button{padding:9px 16px;font-size:.88rem}
 .club-signup--article .club-note{font-size:.72rem;margin:7px 0 0}
 .club-signup--home{margin:20px auto 30px}
-@media(min-width:650px){.club-signup--article{display:grid;grid-template-columns:1fr auto;column-gap:20px;align-items:center}.club-signup--article .club-kicker,.club-signup--article h2,.club-signup--article .club-pitch{grid-column:1}.club-signup--article .club-embed{grid-column:2;grid-row:1 / 4}.club-signup--article>.club-note{grid-column:1 / -1}.club-signup--article:has([data-loading]){display:block}.club-signup--article:has([data-loading]) .club-embed{margin-top:12px;max-width:620px}}
+/* Give the inline form its full width on all devices. */
+.club-signup--article .club-embed{max-width:620px;margin:12px auto 0}
+.club-signup--article .club-embed iframe{width:100%;max-width:100%}
