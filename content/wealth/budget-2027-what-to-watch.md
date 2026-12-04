@@ -51,7 +51,7 @@ charts: []
 <li><strong>Rent Tax Credit:</strong> rises to <strong>€1,150</strong> for a single renter and <strong>€2,300</strong> for a couple.</li>
 <li><strong>Help to Buy:</strong> maximum support rises immediately from €30,000 to <strong>€35,000</strong>.</li>
 <li><strong>State Pension and core welfare:</strong> weekly rates rise by <strong>€10</strong>.</li>
-<li><strong>Childcare:</strong> from September 2027, a 45-hour place at the Core Funding fee cap would cost <strong>€550 over four weeks</strong> after 45 hours of universal subsidy for a child through Senior Infants. That figure is an example, not a universal cap.</li>
+<li><strong>Childcare:</strong> from September 2027, lower Core Funding fee caps and a higher universal subsidy for younger children could reduce bills. What you pay depends on booked hours and your subsidy. <a href="/childcare-cost-calculator/#scenario=eyJ2YWx1ZXMiOnsiZmVlXzEiOjI1MCwicmF0ZV8xIjoyLjUsImJvb2tlZF8xIjo0NSwiZnVuZGVkXzEiOjQ1fX0">Try the childcare cost calculator</a>.</li>
 <li><strong>Minimum wage:</strong> set to rise by 79 cent to <strong>€14.94 per hour</strong>.</li>
 <li><strong>Inheritance tax:</strong> all three CAT tax-free thresholds increase.</li>
 <li><strong>Investing:</strong> CGT falls to <strong>31%</strong>, exit tax falls to <strong>35%</strong>, and a new personal investment account is due from July 2027.</li>
