@@ -34,8 +34,8 @@ sources:
   url: https://www.rte.ie/news/business/2026/1006/1594210-budget-2027-energy/
 - title: 'RTÉ: Irish Investment Account to open on 1 July 2027'
   url: https://www.rte.ie/news/business/2026/1006/1594235-investment-accounts-budget-2027/
-- title: 'TheJournal.ie: Budget 2027 childcare changes'
-  url: https://www.thejournal.ie/budget-2025-childcare-7183765-Oct2026/
+- title: 'Department of Children, Disability and Equality: Budget 2027 FAQs for parents'
+  url: https://assets.gov.ie/static/documents/e2ad1136/Budget_2027_FAQ_parents_updated.pdf#page=6
 charts: []
 ---
 <p><em>Published 6 October 2026. This article reflects the Budget 2027 measures announced in the Dáil today. The detailed supporting tables are still being published, so Compound will reconcile commencement dates and calculator assumptions against the final official documents as they become available.</em></p>
@@ -51,7 +51,7 @@ charts: []
 <li><strong>Rent Tax Credit:</strong> rises to <strong>€1,150</strong> for a single renter and <strong>€2,300</strong> for a couple.</li>
 <li><strong>Help to Buy:</strong> maximum support rises immediately from €30,000 to <strong>€35,000</strong>.</li>
 <li><strong>State Pension and core welfare:</strong> weekly rates rise by <strong>€10</strong>.</li>
-<li><strong>Childcare:</strong> maximum fees for eligible younger children are set to fall from €735 to <strong>€550 per month</strong> from September 2027.</li>
+<li><strong>Childcare:</strong> from September 2027, a 45-hour place at the Core Funding fee cap would cost <strong>€550 over four weeks</strong> after 45 hours of universal subsidy for a child through Senior Infants. That figure is an example, not a universal cap.</li>
 <li><strong>Minimum wage:</strong> set to rise by 79 cent to <strong>€14.94 per hour</strong>.</li>
 <li><strong>Inheritance tax:</strong> all three CAT tax-free thresholds increase.</li>
 <li><strong>Investing:</strong> CGT falls to <strong>31%</strong>, exit tax falls to <strong>35%</strong>, and a new personal investment account is due from July 2027.</li>
@@ -103,13 +103,17 @@ charts: []
 
 <p>For pensioners, a €10 weekly increase is worth <strong>€520 over a full 52-week year</strong> before considering any other supports.</p>
 
-<h2>5. Childcare: a lower monthly cap, but not until September 2027</h2>
+<h2>5. Childcare: what the €550 example means from September 2027</h2>
 
 <p>One of the biggest household measures is aimed at families with younger children.</p>
 
-<p>From <strong>September 2027</strong>, the universal National Childcare Scheme hourly subsidy for children up to senior infants is due to rise from <strong>€2.14 to €2.50</strong>. The maximum monthly fee for eligible children in full-time childcare will fall from <strong>€735 to €550</strong>.</p>
+<p>From <strong>September 2027</strong>, weekly fee caps are due to fall for providers participating in Core Funding. The universal National Childcare Scheme (NCS) subsidy is due to rise from <strong>€2.14 to €2.50 per eligible hour</strong> for children through Senior Infants. The universal rate from First Class stays at €2.14.</p>
 
-<p>The Government says the new cap can save a family around <strong>€2,220 per child per year</strong> in a full-time childcare scenario.</p>
+<p><strong>Worked example: a 45-hour booking through Senior Infants.</strong> If a Core Funding provider charges the new €250 weekly fee cap and the family qualifies for 45 hours of universal NCS, the subsidy is 45 × €2.50 = €112.50. The parent pays <strong>€137.50 per week, or €550 over four weeks</strong>, down from €183.70 per week (€734.80 over four weeks) at the current cap and subsidy rate. That's €184.80 less per four weeks. A four-week bill is not the same as a calendar-month budget.</p>
+
+<p><strong>Why €550 is not a universal maximum:</strong> at the same 45-hour booking and subsidy hours, a child in First Class or above would cost €614.80 over four weeks at the cap. A 50-hour booking for a child through Senior Infants would cost €750 at the higher fee cap with 45 subsidised hours. Your bill depends on the provider's fee and Core Funding status, the hours booked, and your eligible NCS hours and rate.</p>
+
+<p><a href="/childcare-cost-calculator/#scenario=eyJ2YWx1ZXMiOnsiZmVlXzEiOjI1MCwicmF0ZV8xIjoyLjUsImJvb2tlZF8xIjo0NSwiZnVuZGVkXzEiOjQ1fX0">Open the 45-hour example in Compound's childcare cost calculator</a> and replace the figures with your own quote and subsidy. See the <a href="https://assets.gov.ie/static/documents/e2ad1136/Budget_2027_FAQ_parents_updated.pdf#page=6">Department's childcare fee tables</a> for the booking bands and official examples.</p>
 
 <p>The income threshold for the maximum childcare subsidy is also due to rise from €34,000 to <strong>€38,500</strong>.</p>
 
