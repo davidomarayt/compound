@@ -11564,6 +11564,12 @@
         "kind": "Information / policy page"
       },
       {
+        "title": "The Compound Club",
+        "url": "/club/",
+        "source": "content/pages/club.md",
+        "kind": "Information / policy page"
+      },
+      {
         "title": "What Can I Claim? Irish Supports & Tax Reliefs",
         "url": "/what-can-i-claim/",
         "source": "content/pages/what-can-i-claim.md",
