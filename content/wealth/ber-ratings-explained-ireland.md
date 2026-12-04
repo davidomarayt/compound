@@ -17,6 +17,8 @@ hero_image_credit: "Eric Jones / Geograph via Wikimedia Commons, CC BY-SA 2.0. A
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Modern_terraced_housing_in_Cavan_Road,_Cootehill_-_geograph.org.uk_-_3095164.jpg"
 require_pinned_hero: true
 sources:
+- title: "CSO: Current and legacy domestic BER thresholds, Tables A and B"
+  url: https://www.cso.ie/en/releasesandpublications/ep/p-dber/domesticbuildingenergyratingsquarter22026/backgroundnotes/
 - title: "SEAI: New simplified BER scale"
   url: https://www.seai.ie/ber/new-simplified-scale
 - title: "SEAI: Understand a BER"
@@ -37,24 +39,35 @@ An **A0** home meets Ireland’s zero-emission building criteria under the new B
 
 Since **24 May 2026**, new Irish BER certificates have used **A0, A, B, C, D, E, F and G**. The numbered sub-bands no longer appear on new certificates. An existing certificate generally remains valid for up to 10 years from issue unless major renovation affects its validity. Check the date on the certificate rather than assuming an A1 or B2 listing is using the wrong label.
 
-On the legacy domestic scale, A1 was below 25 kWh/m²/year; A2 and A3 occupied the bands between 25 and 75, with a split at 50. B1, B2 and B3 were the bands between 75 and 150, split at 100 and 125. These are **legacy band boundaries for calculated primary energy**, not a conversion table. For a home right on a boundary, use the issued grade. A fresh assessment uses the current methodology, not a renaming exercise.
+On the legacy domestic scale, **A1** was 25 or less, **A2** was over 25 to 50, and **A3** was over 50 to 75. All values are in kWh/m²/year of calculated primary energy. These grades describe how the property was assessed at the time, not what grade a fresh assessment will issue.
+
+| Legacy grades | Upper boundaries in order (kWh/m²/year) |
+|---|---|
+| A1 / A2 / A3 | 25 / 50 / 75 |
+| B1 / B2 / B3 | 100 / 125 / 150 |
+| C1 / C2 / C3 | 175 / 200 / 225 |
+| D1 / D2 | 260 / 300 |
+| E1 / E2 | 340 / 380 |
+| F / G | F up to 450; G over 450 |
+
+The [CSO's published thresholds](https://www.cso.ie/en/releasesandpublications/ep/p-dber/domesticbuildingenergyratingsquarter22026/backgroundnotes/) show why simply dropping the old number can mislead. For instance, an old score of 290 sat in D2; the same number lies in E on the current scale. That is a comparison of the cutoffs, not a prediction: the assessment method changed too.
 
 ## What each new grade tells you
 
-| Grade | What it tells you | What to check next |
-|---|---|---|
-| A0 | Very high energy performance and the applicable zero-emission building criteria | Ask for the as-built assessment. Check energy demand, operational emissions and what heating systems were assessed. |
-| A | High assessed energy performance, but the label does not certify A0 | If A0 matters, ask the assessor which A0 criteria the property does not meet rather than counting solar panels. |
-| B | More efficient on the scale than C, but the remaining losses vary by home | Ask what drives the score and whether the next upgrade solves a comfort problem or just moves the letter. |
-| C | Between B and D; the grade doesn’t identify the weakest part of the home | Check the advisory report for heat loss, ventilation and heating-system recommendations. |
-| D | Lower assessed efficiency than C | Compare insulation and draught fixes with heating upgrades before pricing both as one package. |
-| E | Lower assessed efficiency than D | Get the fabric and heating assessed together; check what is documented and what was assumed. |
-| F | Near the bottom of the scale | Price a staged retrofit and address any moisture or ventilation concerns before committing to major fabric work. |
-| G | The lowest grade on the scale | If buying, treat retrofit costs as a separate line in your budget and ask for evidence before assuming any particular upgrade will be enough. |
+| Grade | Primary energy (kWh/m²/year) | What it tells you | What to check next |
+|---|---:|---|---|
+| A0 | 42 or less, plus zero-emission criteria | Very high energy performance and the applicable zero-emission building criteria | Ask for the as-built assessment. Check energy demand, operational emissions and what heating systems were assessed. |
+| A | 75 or less if not A0 | High assessed energy performance, but the label does not certify A0 | If A0 matters, ask the assessor which A0 criteria the property does not meet rather than counting solar panels. |
+| B | Over 75 to 150 | More efficient on the scale than C, but the remaining losses vary by home | Ask what drives the score and whether the next upgrade solves a comfort problem or just moves the letter. |
+| C | Over 150 to 225 | Between B and D; the grade doesn’t identify the weakest part of the home | Check the advisory report for heat loss, ventilation and heating-system recommendations. |
+| D | Over 225 to 275 | Lower assessed efficiency than C | Compare insulation and draught fixes with heating upgrades before pricing both as one package. |
+| E | Over 275 to 325 | Lower assessed efficiency than D | Get the fabric and heating assessed together; check what is documented and what was assumed. |
+| F | Over 325 to 375 | Near the bottom of the scale | Price a staged retrofit and address any moisture or ventilation concerns before committing to major fabric work. |
+| G | Over 375 | The lowest grade on the scale | If buying, treat retrofit costs as a separate line in your budget and ask for evidence before assuming any particular upgrade will be enough. |
 
 ## What it takes to reach A0
 
-The regulations require very low energy demand, **no on-site carbon emissions from fossil fuels**, and zero or very low operational greenhouse gas emissions within the applicable limit. There are also rules for how annual primary energy use is covered. A heat pump, good airtightness, appropriate ventilation and solar PV may help a design meet the criteria, but there is no universal package. For example, putting PV on a roof doesn’t eliminate emissions from an oil boiler still installed as the home’s heating system.
+A domestic assessment must be **42 kWh/m²/year or less** and pass the zero-emission criteria to qualify for A0. For example, a modelled score of 40 does not make an oil-heated home A0. The regulations require very low energy demand, **no on-site carbon emissions from fossil fuels**, and zero or very low operational greenhouse gas emissions within the applicable limit. There are also rules for how annual primary energy use is covered. A heat pump, good airtightness, appropriate ventilation and solar PV may help a design meet the criteria, but there is no universal package. For example, putting PV on a roof doesn’t eliminate emissions from an oil boiler still installed as the home’s heating system.
 
 For a new build, ask the designer or assessor to model the proposed home before you commit to windows, heating or PV, then collect evidence for the final assessment. For an existing home, ask for a baseline and an assessment of the proposed works together. The design-stage number is not the final rating.
 
