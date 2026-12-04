@@ -1,25 +1,133 @@
-.club-signup{box-sizing:border-box;max-width:900px;margin:48px auto 28px;padding:clamp(22px,5vw,48px);background:#f5f2e9;border:1px solid #d6d3c7;border-radius:12px;text-align:center;color:#18362b;overflow-wrap:anywhere}
-.club-signup .club-kicker,.club-landing .eyebrow{font-size:.75rem;letter-spacing:.13em;font-weight:700;color:#416456;margin:0 0 12px}
-.club-signup h2{color:#18362b;font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.13;margin:0 0 14px}
-.club-pitch{max-width:570px;margin:0 auto 22px;line-height:1.6;font-size:1rem}
-.club-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:12px 24px;border:1px solid #12372a;border-radius:8px;background:#12372a;color:white!important;font:inherit;font-weight:700;text-decoration:none!important;cursor:pointer}
-.club-button:hover{background:#214d3c}.club-button:focus-visible{outline:3px solid #b68b46;outline-offset:3px}.club-button:disabled{opacity:.7;cursor:wait}.club-button[hidden]{display:none}
-.club-note,.club-error{font-size:.82rem;line-height:1.5;color:#46534a;margin:13px auto 0}.club-note a{text-decoration:underline;color:inherit}
-.club-embed{width:100%;max-width:620px;min-width:0;margin:0 auto}.club-embed iframe{max-width:100%;display:block;margin:auto}
-.club-landing{max-width:900px;margin:48px auto}.club-landing-intro{text-align:center}.club-landing-intro h1{font-size:clamp(2.4rem,7vw,4.6rem);line-height:1.08;margin:12px 0;color:var(--ink)}.club-landing-intro>p:last-child{font-size:1.15rem}.club-landing-copy{max-width:690px;margin:40px auto}
-.pillar-nav .club-nav{font-weight:700;color:#12372a}
-@media(max-width:600px){.club-signup{margin:28px auto 20px;padding:22px 14px}.club-button{width:100%;box-sizing:border-box}.club-landing{margin:28px auto}.club-landing-copy{padding:0 8px}}
-@media print{.club-signup,.club-nav{display:none!important}}
-
-/* Compact early-article invitation: no overlay or sticky interruption. */
-.club-signup--article{max-width:760px;margin:18px auto 24px;padding:18px 22px;text-align:left}
-.club-signup--article .club-kicker{font-size:.68rem;margin:0 0 5px}
-.club-signup--article h2{font-size:clamp(1.25rem,3vw,1.7rem);margin:0 0 5px}
-.club-signup--article .club-pitch{font-size:.92rem;margin:0 0 10px;max-width:none}
-.club-signup--article .club-embed{margin:0;max-width:none}
-.club-signup--article .club-button{padding:9px 16px;font-size:.88rem}
-.club-signup--article .club-note{font-size:.72rem;margin:7px 0 0}
-.club-signup--home{margin:20px auto 30px}
-/* Give the inline form its full width on all devices. */
-.club-signup--article .club-embed{max-width:620px;margin:12px auto 0}
-.club-signup--article .club-embed iframe{width:100%;max-width:100%}
+/* The signup sits in the editorial flow, with the form retaining its own sizing. */
+.club-signup {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.3fr);
+  align-items: start;
+  gap: 20px clamp(24px, 4vw, 44px);
+  width: 100%;
+  max-width: 900px;
+  margin: 24px auto 32px;
+  padding: 0;
+  color: var(--ink);
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.club-signup-copy,
+.club-signup-form {
+  min-width: 0;
+}
+.club-signup h2 {
+  margin: 0 0 6px;
+  color: #18362b;
+  font: 400 clamp(1.375rem, 2.3vw, 1.625rem)/1.2 var(--serif);
+  letter-spacing: -.025em;
+}
+.club-pitch {
+  max-width: 32ch;
+  margin: 0;
+  color: var(--ink-2);
+  font: 400 .9375rem/1.5 var(--sans);
+}
+.club-embed {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+}
+.club-embed iframe {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  border: 0;
+}
+.club-embed noscript p {
+  margin: 0;
+  font: 400 .9375rem/1.5 var(--sans);
+}
+.club-note {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font: 400 .8125rem/1.5 var(--sans);
+}
+.club-note a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.club-note a:focus-visible,
+.club-button:focus-visible {
+  outline: 2px solid #365e4f;
+  outline-offset: 4px;
+}
+.club-button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 20px;
+  border: 0;
+  border-radius: 2px;
+  background: #12372a;
+  color: #fff !important;
+  font: 600 .9375rem/1.4 var(--sans);
+  text-decoration: none !important;
+  cursor: pointer;
+}
+.club-button:hover {
+  background: #214d3c;
+}
+.club-signup--article {
+  margin-top: 20px;
+  margin-bottom: 28px;
+}
+.club-signup--home {
+  max-width: none;
+  margin-top: 24px;
+  margin-bottom: 36px;
+}
+.club-landing {
+  max-width: 900px;
+  margin: 48px auto;
+}
+.club-landing-intro {
+  text-align: center;
+}
+.club-landing-intro h1 {
+  margin: 12px 0;
+  color: var(--ink);
+  font-size: clamp(2.4rem, 7vw, 4.6rem);
+  line-height: 1.08;
+}
+.club-landing-intro > p:last-child {
+  font-size: 1.15rem;
+}
+.club-landing-copy {
+  max-width: 690px;
+  margin: 40px auto;
+}
+.pillar-nav .club-nav {
+  color: #12372a;
+  font-weight: 700;
+}
+@media (max-width: 720px) {
+  .club-signup {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    margin-top: 20px;
+    margin-bottom: 28px;
+  }
+  .club-pitch {
+    max-width: none;
+  }
+  .club-landing {
+    margin: 28px auto;
+  }
+}
+@media print {
+  .club-signup,
+  .club-nav {
+    display: none !important;
+  }
+}
