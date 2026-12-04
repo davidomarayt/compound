@@ -2,10 +2,10 @@
 <section class="club-signup club-signup--{{ variant or 'inline' }}" aria-label="The Compound Club newsletter">
   <p class="club-kicker">FREE WEEKLY NEWSLETTER · IRELAND</p>
   {% if variant != "club" %}<h2>The Compound Club</h2>{% else %}<h2>Join the Club for free</h2>{% endif %}
-  <p class="club-pitch">Irish investing, pensions, tax, property and practical money insights. Build your wealth, one week at a time.</p>
-  {% if variant in ["home", "club"] %}
+  <p class="club-pitch">{% if variant == "article" %}Get Irish investing and personal finance insights in your inbox each week.{% else %}Irish investing, pensions, tax, property and practical money insights. Build your wealth, one week at a time.{% endif %}</p>
+  {% if variant in ["home", "club", "article"] %}
   <div class="club-embed" data-club-embed>
-    <button class="club-button" type="button" data-club-open>Open free signup form</button>
+    <button class="club-button" type="button" data-club-open>Join the Club – Free</button>
     <p class="club-note">The form is provided by Beehiiv and loads when you select this button.</p>
     <p class="club-error" role="status" hidden></p>
   </div>

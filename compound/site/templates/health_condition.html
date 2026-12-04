@@ -17,6 +17,7 @@
     <div><h1>{{ entry.name }}</h1><p>{{ entry.guide.summary }}</p><small>Sources checked <time datetime="{{ directory.checked }}">{{ directory.checked }}</time></small></div>
   </header>
   {% if entry.guide.emergency %}<p class="condition-emergency">{{ entry.guide.emergency }} <a href="tel:112">112</a> or <a href="tel:999">999</a>.</p>{% endif %}
+  {% with variant="article" %}{% include "_signup.html" %}{% endwith %}
   <nav class="condition-toc" aria-label="On this page">{% if entry.guide.reader_question %}<a href="#practical-question">{{ entry.guide.reader_question.heading }}</a>{% endif %}<a href="#irish-data">Irish data</a>{% for key, label in entry.sections %}<a href="#{{ key }}">{{ label }}</a>{% endfor %}</nav>
   {% if entry.guide.reader_question %}
   <section class="condition-copy" id="practical-question">

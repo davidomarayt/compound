@@ -15,6 +15,7 @@
   </div>
  </div>
 </section>
+{% with variant="home" %}{% include "_signup.html" %}{% endwith %}
 
 {% if home_finance_articles or home_tools %}
 <section class="home-command-grid" aria-label="Finance &amp; Investing">
@@ -118,5 +119,4 @@
 </section>
 <aside class="home-reference-links" aria-label="More from Compound"><span>Elsewhere on Compound</span><a href="/health/">Health guides ↗</a><a href="/life/">Life guides ↗</a><a href="/solar/">Home-energy costs ↗</a><a href="/tools/">All calculators ↗</a></aside>
 <section class="editorial-note"><div class="note-symbol" aria-hidden="true">✳</div><div><p class="eyebrow">LESS NOISE. MORE UNDERSTANDING.</p><h2>Better questions.<br>More informed investing.</h2><p>Follow the financial results, understand the assumptions and examine what could go wrong. Our company research and Irish money guides connect the numbers to the decisions you face.</p><a class="text-link" href="/about/">Get to know Compound <span aria-hidden="true">↗</span></a></div><span class="note-aside">INDEPENDENT THINKING.<br>PRACTICAL TOOLS.</span></section>
-{% with variant="home" %}{% include "_signup.html" %}{% endwith %}
 {% endblock %}

@@ -23,6 +23,7 @@
     <p class="standfirst">{{ article.summary }}</p>
     <div class="live100-byline"><span>{% if preview %}Prepared for{% else %}By{% endif %} <a href="/about/">David, editor of Compound</a></span><span>{{ article.reading_minutes }} min read</span>{% if article.reviewed %}<span>Evidence checked <time datetime="{{ article.reviewed.isoformat() }}">{{ article.reviewed | long_date }}</time></span>{% endif %}{% if not preview %}<span>Published <time datetime="{{ article.date.isoformat() }}">{{ article.date | long_date }}</time></span>{% endif %}</div>
   </header>
+  {% with variant="article" %}{% include "_signup.html" %}{% endwith %}
   {% with position="opening" %}{% include "_series_nav.html" %}{% endwith %}
   <figure class="live100-cover"><img src="{{ article.image }}" width="1536" height="1024" alt="{{ article.image_alt }}" fetchpriority="high"><figcaption>{{ article.image_credit }}</figcaption></figure>
   <div class="article-layout live100-layout">

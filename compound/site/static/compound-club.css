@@ -10,3 +10,14 @@
 .pillar-nav .club-nav{font-weight:700;color:#12372a}
 @media(max-width:600px){.club-signup{margin:28px auto 20px;padding:22px 14px}.club-button{width:100%;box-sizing:border-box}.club-landing{margin:28px auto}.club-landing-copy{padding:0 8px}}
 @media print{.club-signup,.club-nav{display:none!important}}
+
+/* Compact early-article invitation: no overlay or sticky interruption. */
+.club-signup--article{max-width:760px;margin:18px auto 24px;padding:18px 22px;text-align:left}
+.club-signup--article .club-kicker{font-size:.68rem;margin:0 0 5px}
+.club-signup--article h2{font-size:clamp(1.25rem,3vw,1.7rem);margin:0 0 5px}
+.club-signup--article .club-pitch{font-size:.92rem;margin:0 0 10px;max-width:none}
+.club-signup--article .club-embed{margin:0;max-width:none}
+.club-signup--article .club-button{padding:9px 16px;font-size:.88rem}
+.club-signup--article .club-note{font-size:.72rem;margin:7px 0 0}
+.club-signup--home{margin:20px auto 30px}
+@media(min-width:650px){.club-signup--article{display:grid;grid-template-columns:1fr auto;column-gap:20px;align-items:center}.club-signup--article .club-kicker,.club-signup--article h2,.club-signup--article .club-pitch{grid-column:1}.club-signup--article .club-embed{grid-column:2;grid-row:1 / 4}.club-signup--article>.club-note{grid-column:1 / -1}.club-signup--article:has([data-loading]){display:block}.club-signup--article:has([data-loading]) .club-embed{margin-top:12px;max-width:620px}}

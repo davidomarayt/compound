@@ -457,18 +457,29 @@ def test_ad_slots_render_only_when_configured(pipeline, settings):
     assert "adsbygoogle" not in (settings.public_dir / "preview" / "tok123" / "index.html").read_text(encoding="utf-8")
 
 
-def test_signup_form_hidden_until_configured(pipeline, settings):
+def test_beehiiv_signup_on_home_and_articles(pipeline, settings):
     from dataclasses import replace
     from compound.site.build import build_site
+    from pathlib import Path
 
     build_site(replace(settings, email_form_action=""))
-    home = settings.public_dir / "index.html"
-    assert "signup-form" not in home.read_text(encoding="utf-8")
-    (settings.content_dir / "site.yml").write_text("email_form_action: https://app.kit.com/forms/123/subscriptions\n")
-    build_site(settings)
-    html = home.read_text(encoding="utf-8")
-    assert 'action="https://app.kit.com/forms/123/subscriptions"' in html and 'name="email_address"' in html
-
+    home = (settings.public_dir / "index.html").read_text(encoding="utf-8")
+    assert home.count('class="club-signup club-signup--home"') == 1
+    assert home.index('class="home-hero') < home.index('class="club-signup club-signup--home"')
+    assert home.index('class="club-signup club-signup--home"') < home.index('class="site-footer"')
+    assert 'data-club-open' in home
+    assert '/static/compound-club.js?v=1' in home
+    assert 'subscribe-forms.beehiiv.com/attribution.js' not in home
+    assert 'href="/privacy/"' in home
+    root = Path(__file__).resolve().parents[1] / "compound/site"
+    js = (root / "static/compound-club.js").read_text()
+    assert "e8b24e2b-3340-4961-b648-19642c89c157" in js
+    assert "subscribe-forms.beehiiv.com/v3/loader.js" in js
+    for template in ("article.html", "series_article.html", "health_condition.html"):
+        source = (root / "templates" / template).read_text()
+        assert source.count('{% include "_signup.html" %}') == 1
+        assert source.index('{% include "_signup.html" %}') < source.index('class="article-prose' if template != "health_condition.html" else 'class="condition-toc"')
+    
 
 def test_charts_are_verified_and_rendered(pipeline, settings):
     from compound.llm import ArticleDraft, Chart, ChartItem, Figure, SourceRef
