@@ -6,11 +6,11 @@
   "production_branch": "claude/clever-babbage-uibieq",
   "base_sha": "31d4aba",
   "prepared_at": "2026-12-04T08:54:11.573477+00:00",
-  "status": "prepared_pending_independent_qa_ci_and_publication",
+  "status": "published_verified_live",
   "new_articles_prepared": 2,
   "canonical_updates_prepared": 1,
-  "confirmed_live_new_articles": 0,
-  "confirmed_updated_canonicals": 0,
+  "confirmed_live_new_articles": 2,
+  "confirmed_updated_canonicals": 1,
   "prior_recovery_audit": {
     "historical_date": "2026-11-24",
     "source_ledger": "monitoring/private-company-publications/2026-11-24/recovery.json",
@@ -74,7 +74,12 @@
         "sha256": "21a92f82613ffe69439bde5786517a0d190a108256763c6d3c86e164af744843",
         "unique_source_checked_against_repository": true,
         "downloaded_and_visually_inspected": true,
-        "rendered_cover_and_social_qa": "pending_integration_build"
+        "rendered_cover_and_social_qa": "passed; local browser visual review and live asset verification recorded in monitoring/compound-workflows/2026-12-04-verification.json",
+        "published_asset_verification": {
+          "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+          "hero_sha256": "21a92f82613ffe69439bde5786517a0d190a108256763c6d3c86e164af744843",
+          "published_credit": "Jernej Furman via Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Archival photograph taken 22 May 2023; resized; social previews may be cropped."
+        }
       },
       "profile_update": {
         "file": "content/company-watchlist.json",
@@ -84,22 +89,43 @@
           "https://openai.com/index/the-demand-for-frontier-intelligence/",
           "https://openai.com/index/gdpval/"
         ],
-        "validation": "Existing tests/test_company_watchlist.py and tests/test_private_company_daily_2026_11_12.py: 7 passed. Integrated rendered backlink check pending root build/deployment."
+        "validation": "Existing tests/test_company_watchlist.py and tests/test_private_company_daily_2026_11_12.py: 7 passed. Integrated rendered backlinks passed local and live verification; see publication_verification."
       },
       "human_reviewed": false,
       "editorial_review_status": "pending",
-      "live_http_verified": false,
-      "cover_image_verified": false,
-      "social_image_verified": false,
-      "ads_presence_verified": false,
-      "company_profile_backlink_verified": false,
-      "status": "prepared_pending_independent_qa_ci_and_publication",
-      "article_sha256": "b084a8a26f89d7ca2286990d30bffc2882f28b8b775a5bfda6478459ace07b13",
+      "live_http_verified": true,
+      "cover_image_verified": true,
+      "social_image_verified": true,
+      "ads_presence_verified": true,
+      "company_profile_backlink_verified": true,
+      "status": "published_verified_live",
+      "article_sha256": "975273d7c9ea24d09b34ca62a91c436f001ad61ab75c1ba0b224052c4dd72cf4",
       "independent_editorial_qa": {
         "status": "passed",
         "reviewer": "Root integration reviewer",
         "human_reviewed": false
-      }
+      },
+      "publication_state": "published",
+      "verified_live": true,
+      "source_sha256_at_publication": "975273d7c9ea24d09b34ca62a91c436f001ad61ab75c1ba0b224052c4dd72cf4",
+      "live_html_sha256": "f67811cf685c54f988d888b26cbe618ba4bfd84d2efdfdb6fb0c57ede23a1ab4",
+      "live_verified_at": "2026-12-04T09:35:42.312308+00:00",
+      "publication_verification": {
+        "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+        "json_pointer": "/reports/live/articles/openai-frontier-model-demand-revenue",
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "scope": "Exact live route, current source prose and links, photographs, social images, configured ads, discovery and applicable profile backlinks."
+      },
+      "live_check": {
+        "status": "passed",
+        "http_status": 200,
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "canonical_url": "https://compound.ie/wealth/openai-frontier-model-demand-revenue/",
+        "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+      },
+      "verified_profile_paths": [
+        "/companies/openai/"
+      ]
     },
     {
       "company": "Anthropic",
@@ -142,7 +168,12 @@
         "archival": true,
         "new_image": false,
         "no_dario_amodei": true,
-        "rendered_and_live_reverification": "pending_root_build_and_deploy"
+        "rendered_and_live_reverification": "passed; local browser visual review and live asset verification recorded in monitoring/compound-workflows/2026-12-04-verification.json",
+        "published_asset_verification": {
+          "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+          "hero_sha256": "025fbbe3a795eaabff681a1df3b9fdd8c3df2b300ebc88b7141e75c298d4b22d",
+          "published_credit": "IBM Research, 4 June 2021, via Wikimedia Commons and Flickr. CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Archival photograph; resized and may be cropped for display."
+        }
       },
       "profile_update": {
         "file": "content/company-watchlist.json",
@@ -152,22 +183,43 @@
           "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
           "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
         ],
-        "validation": "Existing tests/test_company_watchlist.py and tests/test_private_company_daily_2026_11_12.py: 7 passed. Integrated rendered backlink check pending root build/deployment."
+        "validation": "Existing tests/test_company_watchlist.py and tests/test_private_company_daily_2026_11_12.py: 7 passed. Integrated rendered backlinks passed local and live verification; see publication_verification."
       },
       "human_reviewed": false,
       "editorial_review_status": "pending",
-      "live_http_verified": false,
-      "cover_image_verified": false,
-      "social_image_verified": false,
-      "ads_presence_verified": false,
-      "company_profile_backlink_verified": false,
-      "status": "prepared_pending_independent_qa_ci_and_publication",
-      "article_sha256": "5cb8c99ade94594332d97fdf8192d4fdd6bbd1c4841df33e45c366b2a2a9db38",
+      "live_http_verified": true,
+      "cover_image_verified": true,
+      "social_image_verified": true,
+      "ads_presence_verified": true,
+      "company_profile_backlink_verified": true,
+      "status": "published_verified_live",
+      "article_sha256": "dbb77371ae07fe116e5de86cb1b59727321ee5dffc29180bb924e836bb437e7d",
       "independent_editorial_qa": {
         "status": "passed",
         "reviewer": "Root integration reviewer",
         "human_reviewed": false
-      }
+      },
+      "publication_state": "published",
+      "verified_live": true,
+      "source_sha256_at_publication": "dbb77371ae07fe116e5de86cb1b59727321ee5dffc29180bb924e836bb437e7d",
+      "live_html_sha256": "f5207e8a7eb7c4121652a55fb77b126f047e59a239982da67eda8c9c428e11e9",
+      "live_verified_at": "2026-12-04T09:35:42.312308+00:00",
+      "publication_verification": {
+        "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+        "json_pointer": "/reports/live/articles/anthropic-encryption-breakthrough",
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "scope": "Exact live route, current source prose and links, photographs, social images, configured ads, discovery and applicable profile backlinks."
+      },
+      "live_check": {
+        "status": "passed",
+        "http_status": 200,
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "canonical_url": "https://compound.ie/news/anthropic-encryption-breakthrough/",
+        "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+      },
+      "verified_profile_paths": [
+        "/stocks/ant/"
+      ]
     },
     {
       "company": "Blue Origin",
@@ -210,7 +262,12 @@
         "sha256": "81ed67ee1fc62bd2009390bf9c59598824cc7924ea98e1c96c6fe80ef7e53ba9",
         "unique_source_checked_against_repository": true,
         "downloaded_and_visually_inspected": true,
-        "rendered_cover_and_social_qa": "pending_integration_build"
+        "rendered_cover_and_social_qa": "passed; local browser visual review and live asset verification recorded in monitoring/compound-workflows/2026-12-04-verification.json",
+        "published_asset_verification": {
+          "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+          "hero_sha256": "81ed67ee1fc62bd2009390bf9c59598824cc7924ea98e1c96c6fe80ef7e53ba9",
+          "published_credit": "Senior Airman Samuel Becker / U.S. Space Force, via Wikimedia Commons. Public-domain U.S. government photograph, 16 January 2025; archival, resized; social previews may be cropped."
+        }
       },
       "profile_update": {
         "file": "content/company-watchlist.json",
@@ -220,39 +277,95 @@
           "https://www.blueorigin.com/news/amazon-leo-secures-120-incremental-new-glenn-launches",
           "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal"
         ],
-        "validation": "Existing tests/test_company_watchlist.py and tests/test_private_company_daily_2026_11_12.py: 7 passed. Integrated rendered backlink check pending root build/deployment.",
+        "validation": "Existing tests/test_company_watchlist.py and tests/test_private_company_daily_2026_11_12.py: 7 passed. Integrated rendered backlinks passed local and live verification; see publication_verification.",
         "additional_profile_url": "https://compound.ie/stocks/amzn/",
         "ticker_tag_fix": "Added bare amzn tag because S&P 500 company_stories uses bare ticker tags; stock-amzn alone does not provide the buyer-profile backlink."
       },
       "human_reviewed": false,
       "editorial_review_status": "pending",
-      "live_http_verified": false,
-      "cover_image_verified": false,
-      "social_image_verified": false,
-      "ads_presence_verified": false,
-      "company_profile_backlink_verified": false,
-      "status": "prepared_pending_independent_qa_ci_and_publication",
-      "article_sha256": "4518b75320572dccddfc25c0f1c88626e757caed283d2aa94adece832c0a9b9f",
+      "live_http_verified": true,
+      "cover_image_verified": true,
+      "social_image_verified": true,
+      "ads_presence_verified": true,
+      "company_profile_backlink_verified": true,
+      "status": "published_verified_live",
+      "article_sha256": "88e2153191a58ac10652b3559ada73b5e7a6ed5842bd60db77b8a2da98f8971c",
       "independent_editorial_qa": {
         "status": "passed",
         "reviewer": "Root integration reviewer",
         "human_reviewed": false
-      }
+      },
+      "publication_state": "published",
+      "verified_live": true,
+      "source_sha256_at_publication": "88e2153191a58ac10652b3559ada73b5e7a6ed5842bd60db77b8a2da98f8971c",
+      "live_html_sha256": "becfbc267e4487ee55bc6f0676d510d08e0ecf5608ec3acd83e80c1fbf9b6dd7",
+      "live_verified_at": "2026-12-04T09:35:42.312308+00:00",
+      "publication_verification": {
+        "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+        "json_pointer": "/reports/live/articles/blue-origin-amazon-leo-launch-order",
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "scope": "Exact live route, current source prose and links, photographs, social images, configured ads, discovery and applicable profile backlinks."
+      },
+      "live_check": {
+        "status": "passed",
+        "http_status": 200,
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "canonical_url": "https://compound.ie/wealth/blue-origin-amazon-leo-launch-order/",
+        "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+      },
+      "verified_profile_paths": [
+        "/companies/blue-origin/",
+        "/stocks/amzn/"
+      ]
     }
   ],
   "coordination": "Root owns PIA, integration, current PR overlap review, inventory, CI, merge and publication. Other agents own Irish news and daily listed-company analysis. This content owner also appended current context to three existing profile summaries after reading required regression tests and coordinating the exact file.",
-  "quality_release_pending": [
-    "Independent root editorial/source review",
-    "Exact-head test and performance jobs",
-    "Reconcile any changed production base",
-    "Static article/cover/OG/Twitter/ad/backlink checks",
-    "Production deployment and exact live URL/content/assets verification"
-  ],
+  "quality_release_pending": [],
   "communication": "No email or social posts. social.enabled false on all prepared and updated articles.",
   "independent_editorial_qa": {
     "status": "passed",
     "reviewer": "Root integration reviewer",
     "human_reviewed": false,
     "scope": "Primary-source claim checks, dates, units, calculations, interpretation, originality, duplication, image subject and licensing."
-  }
+  },
+  "publication_state": "published",
+  "verified_live": true,
+  "human_reviewed": false,
+  "editorial_review_status": "pending",
+  "live_verified_at": "2026-12-04T09:35:42.312308+00:00",
+  "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json",
+  "preparation_history_reference": {
+    "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+    "json_pointer": "/preparation_history/4"
+  },
+  "release_gates_completed": [
+    {
+      "gate": "Independent root editorial/source review",
+      "proof_category": "independent_editorial_qa",
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+    },
+    {
+      "gate": "Exact-head test and performance jobs",
+      "proof_category": "ci",
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+    },
+    {
+      "gate": "Reconcile any changed production base",
+      "proof_category": "git_ancestry_and_approved_inputs",
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+    },
+    {
+      "gate": "Static article/cover/OG/Twitter/ad/backlink checks",
+      "proof_category": "local_build_and_visual_qa",
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+    },
+    {
+      "gate": "Production deployment and exact live URL/content/assets verification",
+      "proof_category": "live_verification",
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+    }
+  ],
+  "confirmed_live_canonical_updates": 1,
+  "new_articles_published": 2,
+  "canonical_updates_published": 1
 }

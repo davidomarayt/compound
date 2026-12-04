@@ -2,14 +2,14 @@
   "date": "2026-12-04",
   "timezone": "Europe/Dublin",
   "trigger": "Publisher requested immediate execution of the five publishing workflows",
-  "status": "prepared_pending_integrated_validation",
+  "status": "published_verified_live",
   "production_branch": "claude/clever-babbage-uibieq",
   "production_host": "https://compound.ie",
   "deployment_workflow": ".github/workflows/site.yml (GitHub Pages)",
   "planned_new_articles": 8,
   "planned_canonical_updates": 3,
-  "confirmed_live_new_articles": 0,
-  "confirmed_live_canonical_updates": 0,
+  "confirmed_live_new_articles": 8,
+  "confirmed_live_canonical_updates": 3,
   "workflows": {
     "daily_company_analysis": {
       "prepared_new": 3,
@@ -19,9 +19,12 @@
         "monitoring/company-publications/b4982427bd01882648b12251.json",
         "monitoring/company-publications/acbf6e0a53051dcb32d41b2c.json"
       ],
-      "status": "prepared_pending_integrated_validation",
-      "confirmed_live_new_articles": 0,
-      "confirmed_live_canonical_updates": 0
+      "status": "published_verified_live",
+      "confirmed_live_new_articles": 3,
+      "confirmed_live_canonical_updates": 0,
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json",
+      "human_reviewed": false,
+      "editorial_review_status": "pending"
     },
     "daily_mag8": {
       "prepared_new": 1,
@@ -29,9 +32,12 @@
       "ledger_paths": [
         "monitoring/company-publications/mag8-2026-12-04.json"
       ],
-      "status": "prepared_pending_integrated_validation",
-      "confirmed_live_new_articles": 0,
-      "confirmed_live_canonical_updates": 0
+      "status": "published_verified_live",
+      "confirmed_live_new_articles": 1,
+      "confirmed_live_canonical_updates": 0,
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json",
+      "human_reviewed": false,
+      "editorial_review_status": "pending"
     },
     "private_company_daily": {
       "prepared_new": 2,
@@ -39,9 +45,12 @@
       "ledger_paths": [
         "monitoring/private-company-publications/2026-12-04/ledger.json"
       ],
-      "status": "prepared_pending_integrated_validation",
-      "confirmed_live_new_articles": 0,
-      "confirmed_live_canonical_updates": 0
+      "status": "published_verified_live",
+      "confirmed_live_new_articles": 2,
+      "confirmed_live_canonical_updates": 1,
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json",
+      "human_reviewed": false,
+      "editorial_review_status": "pending"
     },
     "pia_content_growth": {
       "prepared_new": 0,
@@ -49,9 +58,12 @@
       "ledger_paths": [
         "monitoring/pia-content-growth/2026-12-04.json"
       ],
-      "status": "prepared_pending_integrated_validation",
+      "status": "published_verified_live",
       "confirmed_live_new_articles": 0,
-      "confirmed_live_canonical_updates": 0
+      "confirmed_live_canonical_updates": 1,
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json",
+      "human_reviewed": false,
+      "editorial_review_status": "pending"
     },
     "irish_money_news": {
       "prepared_new": 2,
@@ -59,9 +71,12 @@
       "ledger_paths": [
         "monitoring/irish-finance-publications/2026-12-04.json"
       ],
-      "status": "prepared_pending_integrated_validation",
-      "confirmed_live_new_articles": 0,
-      "confirmed_live_canonical_updates": 0
+      "status": "published_verified_live",
+      "confirmed_live_new_articles": 2,
+      "confirmed_live_canonical_updates": 1,
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json",
+      "human_reviewed": false,
+      "editorial_review_status": "pending"
     }
   },
   "articles": [
@@ -72,10 +87,35 @@
       "date": "2026-12-04",
       "action": "new_article",
       "workflow": "daily_company_analysis",
-      "status": "prepared_pending_integrated_validation",
-      "verified_live": false,
+      "status": "published_verified_live",
+      "verified_live": true,
       "human_reviewed": false,
-      "editorial_review_status": "pending"
+      "editorial_review_status": "pending",
+      "publication_state": "published",
+      "live_http_verified": true,
+      "cover_image_verified": true,
+      "social_image_verified": true,
+      "ads_presence_verified": true,
+      "source_sha256_at_publication": "321cf92a5fe2dd38119c4fc3b2bca70980789eb69ce83020bb4b4c5f5086e75b",
+      "live_html_sha256": "a75fd2bea89e3f656fc68cd2209e6cd1a82bf0c8ec930c40fb63ba51b5200422",
+      "live_verified_at": "2026-12-04T09:35:42.312308+00:00",
+      "publication_verification": {
+        "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+        "json_pointer": "/reports/live/articles/ulta-beauty-transactions-profit-cash",
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "scope": "Exact live route, current source prose and links, photographs, social images, configured ads, discovery and applicable profile backlinks."
+      },
+      "live_check": {
+        "status": "passed",
+        "http_status": 200,
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "canonical_url": "https://compound.ie/wealth/ulta-beauty-transactions-profit-cash/",
+        "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+      },
+      "company_profile_backlink_verified": true,
+      "verified_profile_paths": [
+        "/stocks/ulta/"
+      ]
     },
     {
       "path": "content/wealth/hpe-free-cash-flow-asset-sales.md",
@@ -84,10 +124,35 @@
       "date": "2026-12-04",
       "action": "new_article",
       "workflow": "daily_company_analysis",
-      "status": "prepared_pending_integrated_validation",
-      "verified_live": false,
+      "status": "published_verified_live",
+      "verified_live": true,
       "human_reviewed": false,
-      "editorial_review_status": "pending"
+      "editorial_review_status": "pending",
+      "publication_state": "published",
+      "live_http_verified": true,
+      "cover_image_verified": true,
+      "social_image_verified": true,
+      "ads_presence_verified": true,
+      "source_sha256_at_publication": "53aabe13efd1be46481512beb383e8434316b61f43459923b35c8aab1a707e5e",
+      "live_html_sha256": "5822573b99c5204ca0714485d334b563371971cf6f7b25362ef8948d68f0a431",
+      "live_verified_at": "2026-12-04T09:35:42.312308+00:00",
+      "publication_verification": {
+        "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+        "json_pointer": "/reports/live/articles/hpe-free-cash-flow-asset-sales",
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "scope": "Exact live route, current source prose and links, photographs, social images, configured ads, discovery and applicable profile backlinks."
+      },
+      "live_check": {
+        "status": "passed",
+        "http_status": 200,
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "canonical_url": "https://compound.ie/wealth/hpe-free-cash-flow-asset-sales/",
+        "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+      },
+      "company_profile_backlink_verified": true,
+      "verified_profile_paths": [
+        "/stocks/hpe/"
+      ]
     },
     {
       "path": "content/wealth/brown-forman-cash-flow-capital-spending.md",
@@ -96,10 +161,35 @@
       "date": "2026-12-04",
       "action": "new_article",
       "workflow": "daily_company_analysis",
-      "status": "prepared_pending_integrated_validation",
-      "verified_live": false,
+      "status": "published_verified_live",
+      "verified_live": true,
       "human_reviewed": false,
-      "editorial_review_status": "pending"
+      "editorial_review_status": "pending",
+      "publication_state": "published",
+      "live_http_verified": true,
+      "cover_image_verified": true,
+      "social_image_verified": true,
+      "ads_presence_verified": true,
+      "source_sha256_at_publication": "92466b6a11b9395e191323f702969b360a4f2318c3a4f2be9ddc1799c32a755c",
+      "live_html_sha256": "7d662262cf3da339f2008ad03220e628ed95975059626f9574b9f0296f1cadf8",
+      "live_verified_at": "2026-12-04T09:35:42.312308+00:00",
+      "publication_verification": {
+        "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+        "json_pointer": "/reports/live/articles/brown-forman-cash-flow-capital-spending",
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "scope": "Exact live route, current source prose and links, photographs, social images, configured ads, discovery and applicable profile backlinks."
+      },
+      "live_check": {
+        "status": "passed",
+        "http_status": 200,
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "canonical_url": "https://compound.ie/wealth/brown-forman-cash-flow-capital-spending/",
+        "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+      },
+      "company_profile_backlink_verified": true,
+      "verified_profile_paths": [
+        "/stocks/bf-b/"
+      ]
     },
     {
       "path": "content/wealth/tesla-warranty-reserve-adjustments.md",
@@ -108,10 +198,35 @@
       "date": "2026-12-04",
       "action": "new_article",
       "workflow": "daily_mag8",
-      "status": "prepared_pending_integrated_validation",
-      "verified_live": false,
+      "status": "published_verified_live",
+      "verified_live": true,
       "human_reviewed": false,
-      "editorial_review_status": "pending"
+      "editorial_review_status": "pending",
+      "publication_state": "published",
+      "live_http_verified": true,
+      "cover_image_verified": true,
+      "social_image_verified": true,
+      "ads_presence_verified": true,
+      "source_sha256_at_publication": "7e27bdd2f8fdec95742d86e879a47b7806877fd0ba908f1c7f4737afc3c8f97d",
+      "live_html_sha256": "f527ee1663b7f2a95d5ea2d349e3bebcd782372fd699fe8a05a4618569408c9a",
+      "live_verified_at": "2026-12-04T09:35:42.312308+00:00",
+      "publication_verification": {
+        "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+        "json_pointer": "/reports/live/articles/tesla-warranty-reserve-adjustments",
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "scope": "Exact live route, current source prose and links, photographs, social images, configured ads, discovery and applicable profile backlinks."
+      },
+      "live_check": {
+        "status": "passed",
+        "http_status": 200,
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "canonical_url": "https://compound.ie/wealth/tesla-warranty-reserve-adjustments/",
+        "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+      },
+      "company_profile_backlink_verified": true,
+      "verified_profile_paths": [
+        "/stocks/tsla/"
+      ]
     },
     {
       "path": "content/wealth/openai-frontier-model-demand-revenue.md",
@@ -120,10 +235,35 @@
       "date": "2026-12-04",
       "action": "new_article",
       "workflow": "private_company_daily",
-      "status": "prepared_pending_integrated_validation",
-      "verified_live": false,
+      "status": "published_verified_live",
+      "verified_live": true,
       "human_reviewed": false,
-      "editorial_review_status": "pending"
+      "editorial_review_status": "pending",
+      "publication_state": "published",
+      "live_http_verified": true,
+      "cover_image_verified": true,
+      "social_image_verified": true,
+      "ads_presence_verified": true,
+      "source_sha256_at_publication": "975273d7c9ea24d09b34ca62a91c436f001ad61ab75c1ba0b224052c4dd72cf4",
+      "live_html_sha256": "f67811cf685c54f988d888b26cbe618ba4bfd84d2efdfdb6fb0c57ede23a1ab4",
+      "live_verified_at": "2026-12-04T09:35:42.312308+00:00",
+      "publication_verification": {
+        "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+        "json_pointer": "/reports/live/articles/openai-frontier-model-demand-revenue",
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "scope": "Exact live route, current source prose and links, photographs, social images, configured ads, discovery and applicable profile backlinks."
+      },
+      "live_check": {
+        "status": "passed",
+        "http_status": 200,
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "canonical_url": "https://compound.ie/wealth/openai-frontier-model-demand-revenue/",
+        "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+      },
+      "company_profile_backlink_verified": true,
+      "verified_profile_paths": [
+        "/companies/openai/"
+      ]
     },
     {
       "path": "content/wealth/blue-origin-amazon-leo-launch-order.md",
@@ -132,10 +272,36 @@
       "date": "2026-12-04",
       "action": "new_article",
       "workflow": "private_company_daily",
-      "status": "prepared_pending_integrated_validation",
-      "verified_live": false,
+      "status": "published_verified_live",
+      "verified_live": true,
       "human_reviewed": false,
-      "editorial_review_status": "pending"
+      "editorial_review_status": "pending",
+      "publication_state": "published",
+      "live_http_verified": true,
+      "cover_image_verified": true,
+      "social_image_verified": true,
+      "ads_presence_verified": true,
+      "source_sha256_at_publication": "88e2153191a58ac10652b3559ada73b5e7a6ed5842bd60db77b8a2da98f8971c",
+      "live_html_sha256": "becfbc267e4487ee55bc6f0676d510d08e0ecf5608ec3acd83e80c1fbf9b6dd7",
+      "live_verified_at": "2026-12-04T09:35:42.312308+00:00",
+      "publication_verification": {
+        "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+        "json_pointer": "/reports/live/articles/blue-origin-amazon-leo-launch-order",
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "scope": "Exact live route, current source prose and links, photographs, social images, configured ads, discovery and applicable profile backlinks."
+      },
+      "live_check": {
+        "status": "passed",
+        "http_status": 200,
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "canonical_url": "https://compound.ie/wealth/blue-origin-amazon-leo-launch-order/",
+        "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+      },
+      "company_profile_backlink_verified": true,
+      "verified_profile_paths": [
+        "/companies/blue-origin/",
+        "/stocks/amzn/"
+      ]
     },
     {
       "path": "content/wealth/anthropic-encryption-breakthrough.md",
@@ -144,10 +310,35 @@
       "date": "2026-12-01",
       "action": "canonical_update",
       "workflow": "private_company_daily",
-      "status": "prepared_pending_integrated_validation",
-      "verified_live": false,
+      "status": "published_verified_live",
+      "verified_live": true,
       "human_reviewed": false,
-      "editorial_review_status": "pending"
+      "editorial_review_status": "pending",
+      "publication_state": "published",
+      "live_http_verified": true,
+      "cover_image_verified": true,
+      "social_image_verified": true,
+      "ads_presence_verified": true,
+      "source_sha256_at_publication": "dbb77371ae07fe116e5de86cb1b59727321ee5dffc29180bb924e836bb437e7d",
+      "live_html_sha256": "f5207e8a7eb7c4121652a55fb77b126f047e59a239982da67eda8c9c428e11e9",
+      "live_verified_at": "2026-12-04T09:35:42.312308+00:00",
+      "publication_verification": {
+        "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+        "json_pointer": "/reports/live/articles/anthropic-encryption-breakthrough",
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "scope": "Exact live route, current source prose and links, photographs, social images, configured ads, discovery and applicable profile backlinks."
+      },
+      "live_check": {
+        "status": "passed",
+        "http_status": 200,
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "canonical_url": "https://compound.ie/news/anthropic-encryption-breakthrough/",
+        "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+      },
+      "company_profile_backlink_verified": true,
+      "verified_profile_paths": [
+        "/stocks/ant/"
+      ]
     },
     {
       "path": "content/wealth/personal-investment-account-ireland.md",
@@ -156,10 +347,31 @@
       "date": "2026-09-25",
       "action": "canonical_update",
       "workflow": "pia_content_growth",
-      "status": "prepared_pending_integrated_validation",
-      "verified_live": false,
+      "status": "published_verified_live",
+      "verified_live": true,
       "human_reviewed": false,
-      "editorial_review_status": "pending"
+      "editorial_review_status": "pending",
+      "publication_state": "published",
+      "live_http_verified": true,
+      "cover_image_verified": true,
+      "social_image_verified": true,
+      "ads_presence_verified": true,
+      "source_sha256_at_publication": "8330b32be72a214192d904a6319e068013ea8bda6abf1690804a08041780c837",
+      "live_html_sha256": "69c0669a571b31b68b2a34d0c83e39c9484cbfec07fc3213c61e024da9dcec13",
+      "live_verified_at": "2026-12-04T09:35:42.312308+00:00",
+      "publication_verification": {
+        "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+        "json_pointer": "/reports/live/articles/personal-investment-account-ireland",
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "scope": "Exact live route, current source prose and links, photographs, social images, configured ads, discovery and applicable profile backlinks."
+      },
+      "live_check": {
+        "status": "passed",
+        "http_status": 200,
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "canonical_url": "https://compound.ie/wealth/personal-investment-account-ireland/",
+        "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+      }
     },
     {
       "path": "content/wealth/ireland-septic-tank-register-grant-cost.md",
@@ -168,10 +380,31 @@
       "date": "2026-12-04",
       "action": "new_article",
       "workflow": "irish_money_news",
-      "status": "prepared_pending_integrated_validation",
-      "verified_live": false,
+      "status": "published_verified_live",
+      "verified_live": true,
       "human_reviewed": false,
-      "editorial_review_status": "pending"
+      "editorial_review_status": "pending",
+      "publication_state": "published",
+      "live_http_verified": true,
+      "cover_image_verified": true,
+      "social_image_verified": true,
+      "ads_presence_verified": true,
+      "source_sha256_at_publication": "dbb0f3134812723960c748cc531adbb972b89892927f003808621030b319c00c",
+      "live_html_sha256": "2a790fb4a56c343207e07e360beb1e289fe8ee800491b61d83458b9194b49ddc",
+      "live_verified_at": "2026-12-04T09:35:42.312308+00:00",
+      "publication_verification": {
+        "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+        "json_pointer": "/reports/live/articles/ireland-septic-tank-register-grant-cost",
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "scope": "Exact live route, current source prose and links, photographs, social images, configured ads, discovery and applicable profile backlinks."
+      },
+      "live_check": {
+        "status": "passed",
+        "http_status": 200,
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "canonical_url": "https://compound.ie/news/ireland-septic-tank-register-grant-cost/",
+        "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+      }
     },
     {
       "path": "content/wealth/ireland-food-waste-grocery-savings.md",
@@ -180,10 +413,31 @@
       "date": "2026-12-04",
       "action": "new_article",
       "workflow": "irish_money_news",
-      "status": "prepared_pending_integrated_validation",
-      "verified_live": false,
+      "status": "published_verified_live",
+      "verified_live": true,
       "human_reviewed": false,
-      "editorial_review_status": "pending"
+      "editorial_review_status": "pending",
+      "publication_state": "published",
+      "live_http_verified": true,
+      "cover_image_verified": true,
+      "social_image_verified": true,
+      "ads_presence_verified": true,
+      "source_sha256_at_publication": "dcbdebb0985bdd6b7df69b627dd559c6f25c43b0744c1aacd1c07dfbf0889a74",
+      "live_html_sha256": "305662a410477f49211e84aa48d6043b7864c3983553132b1a4295cf79ca014d",
+      "live_verified_at": "2026-12-04T09:35:42.312308+00:00",
+      "publication_verification": {
+        "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+        "json_pointer": "/reports/live/articles/ireland-food-waste-grocery-savings",
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "scope": "Exact live route, current source prose and links, photographs, social images, configured ads, discovery and applicable profile backlinks."
+      },
+      "live_check": {
+        "status": "passed",
+        "http_status": 200,
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "canonical_url": "https://compound.ie/news/ireland-food-waste-grocery-savings/",
+        "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+      }
     },
     {
       "path": "content/wealth/energy-bill-arrears-ireland-cant-pay.md",
@@ -192,10 +446,31 @@
       "date": "2026-09-28",
       "action": "canonical_update",
       "workflow": "irish_money_news",
-      "status": "prepared_pending_integrated_validation",
-      "verified_live": false,
+      "status": "published_verified_live",
+      "verified_live": true,
       "human_reviewed": false,
-      "editorial_review_status": "pending"
+      "editorial_review_status": "pending",
+      "publication_state": "published",
+      "live_http_verified": true,
+      "cover_image_verified": true,
+      "social_image_verified": true,
+      "ads_presence_verified": true,
+      "source_sha256_at_publication": "a543d8485d56cc69fca6150146b9fd8c6a00db56ff04e4bafa21c5f4bc14cbf6",
+      "live_html_sha256": "d4511235e5b251c268eaec56da3a3bcbb9b8692779a01d10a84c1568b23678a1",
+      "live_verified_at": "2026-12-04T09:35:42.312308+00:00",
+      "publication_verification": {
+        "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+        "json_pointer": "/reports/live/articles/energy-bill-arrears-ireland-cant-pay",
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "scope": "Exact live route, current source prose and links, photographs, social images, configured ads, discovery and applicable profile backlinks."
+      },
+      "live_check": {
+        "status": "passed",
+        "http_status": 200,
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "canonical_url": "https://compound.ie/news/energy-bill-arrears-ireland-cant-pay/",
+        "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+      }
     }
   ],
   "independent_editorial_qa": {
@@ -204,23 +479,223 @@
     "scope": "Every new article and canonical update independently reviewed against primary documents, arithmetic, duplication, source/date distinctions and photograph provenance."
   },
   "local_validation": {
-    "status": "in_progress",
+    "status": "passed",
     "pytest": {
       "passed": 477,
       "subtests_passed": 2,
       "failed": 0,
       "seconds": 128.05
     },
-    "additional_gates": "Five Python compilations, nine JavaScript syntax checks and four Node regression scripts passed."
+    "additional_gates": "Five Python compilations, nine JavaScript syntax checks and four Node regression scripts passed.",
+    "integration_checks": 761,
+    "verified_routes": 11,
+    "verified_profiles": 8,
+    "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
   },
-  "release_gates_pending": [
-    "Production build and desktop/mobile cover/social render review",
-    "Exact final PR-head test and performance jobs",
-    "Expected-head merge and successful GitHub Pages deployment",
-    "Live full prose, canonical, photos/social assets, configured ads and consent, sitemap, discovery, profile backlinks"
-  ],
+  "release_gates_pending": [],
   "schedules_changed": false,
   "social_posts_sent": false,
   "human_reviewed": false,
-  "held_or_skipped": "Irish record-arrears claim lacked a verified underlying new CRU dataset; full Christmas welfare calendar still insufficiently verified. Relevant energy material updates the existing guide. PIA legal/provider tracker unchanged because no verified material stage or provider opening change."
+  "held_or_skipped": "Irish record-arrears claim lacked a verified underlying new CRU dataset; full Christmas welfare calendar still insufficiently verified. Relevant energy material updates the existing guide. PIA legal/provider tracker unchanged because no verified material stage or provider opening change.",
+  "publication_state": "published",
+  "verified_live": true,
+  "editorial_review_status": "pending",
+  "live_verified_at": "2026-12-04T09:35:42.312308+00:00",
+  "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json",
+  "preparation_history_reference": {
+    "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+    "json_pointer": "/preparation_history/7"
+  },
+  "release_gates_completed": [
+    {
+      "gate": "Production build and desktop/mobile cover/social render review",
+      "proof_category": "local_build_and_visual_qa",
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+    },
+    {
+      "gate": "Exact final PR-head test and performance jobs",
+      "proof_category": "ci",
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+    },
+    {
+      "gate": "Expected-head merge and successful GitHub Pages deployment",
+      "proof_category": "merge_and_deployment",
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+    },
+    {
+      "gate": "Live full prose, canonical, photos/social assets, configured ads and consent, sitemap, discovery, profile backlinks",
+      "proof_category": "live_verification",
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+    }
+  ],
+  "new_articles_published": 8,
+  "canonical_updates_published": 3,
+  "release": {
+    "release_head": "767657be606a03c20f38c5505cbae75464560d58",
+    "pull_request": {
+      "url": "https://github.com/davidomarayt/compound/pull/395",
+      "number": 395,
+      "head_sha": "767657be606a03c20f38c5505cbae75464560d58",
+      "merged": true,
+      "merged_at": "2026-12-04T09:27:26Z",
+      "merge_commit_sha": "3141c8e84245bb33dedd62c2d1b71317bf256631"
+    },
+    "deployment": {
+      "url": "https://github.com/davidomarayt/compound/actions/runs/47306934339",
+      "run_id": 47306934339,
+      "head_sha": "246a4dd73e3bb70d2cefe08bf260a9f462b5092c",
+      "status": "completed",
+      "conclusion": "success",
+      "environment_url": "https://compound.ie",
+      "completed_at": "2026-12-04T09:33:53Z",
+      "completed_at_scope": "Successful GitHub Pages deploy job; the separate workflow audit jobs completed afterward.",
+      "workflow_completed_at": "2026-12-04T09:36:23Z",
+      "observed_completed_at": "2026-12-04T09:40:53Z",
+      "jobs": [
+        {
+          "id": 144952379806,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-04T09:29:26Z",
+          "completed_at": "2026-12-04T09:33:17Z",
+          "html_url": "https://github.com/davidomarayt/compound/actions/runs/47306934339/job/144952379806"
+        },
+        {
+          "id": 144954464617,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-04T09:33:20Z",
+          "completed_at": "2026-12-04T09:33:53Z",
+          "html_url": "https://github.com/davidomarayt/compound/actions/runs/47306934339/job/144954464617"
+        },
+        {
+          "id": 144954784299,
+          "name": "verify-live",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-04T09:33:55Z",
+          "completed_at": "2026-12-04T09:34:28Z",
+          "html_url": "https://github.com/davidomarayt/compound/actions/runs/47306934339/job/144954784299"
+        },
+        {
+          "id": 144954784370,
+          "name": "mobile-audit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-04T09:33:55Z",
+          "completed_at": "2026-12-04T09:36:22Z",
+          "html_url": "https://github.com/davidomarayt/compound/actions/runs/47306934339/job/144954784370"
+        },
+        {
+          "id": 144954784462,
+          "name": "verify-finance-discovery",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-04T09:33:55Z",
+          "completed_at": "2026-12-04T09:34:05Z",
+          "html_url": "https://github.com/davidomarayt/compound/actions/runs/47306934339/job/144954784462"
+        }
+      ],
+      "approved_inputs_preserved": true,
+      "ancestry_evidence_url": "https://api.github.com/repos/davidomarayt/compound/compare/767657be606a03c20f38c5505cbae75464560d58...246a4dd73e3bb70d2cefe08bf260a9f462b5092c",
+      "intervening_changes": [
+        "content/earnings-profiles/bf-b.json",
+        "monitoring/global-earnings-review.json"
+      ],
+      "replaced_run": {
+        "run_id": 47306688244,
+        "head_sha": "3141c8e84245bb33dedd62c2d1b71317bf256631",
+        "conclusion": "cancelled",
+        "reason": "Normal deployment concurrency after the earnings automation advanced the production branch."
+      }
+    },
+    "base_reconciliation": {
+      "status": "passed",
+      "base_sha": "31d4abacfb49b295227a82a7bb3cabb24c56932a",
+      "evidence_url": "https://github.com/davidomarayt/compound/pull/395",
+      "observed_before_merge_at": "2026-12-04T09:26:58Z",
+      "release_tree": "4c013cfca5b72c46b49806078c99f2bafab3dfe6",
+      "remote_tree_matches_reviewed_local_tree": true
+    },
+    "visual_qa": {
+      "status": "passed",
+      "checked_at": "2026-12-04T09:26:16Z",
+      "reviewer": "Independent automated Chromium review with root inspection of actual images and layout contact sheets",
+      "human_reviewed": false,
+      "routes": [
+        "https://compound.ie/wealth/ulta-beauty-transactions-profit-cash/",
+        "https://compound.ie/wealth/hpe-free-cash-flow-asset-sales/",
+        "https://compound.ie/wealth/brown-forman-cash-flow-capital-spending/",
+        "https://compound.ie/wealth/tesla-warranty-reserve-adjustments/",
+        "https://compound.ie/wealth/openai-frontier-model-demand-revenue/",
+        "https://compound.ie/wealth/blue-origin-amazon-leo-launch-order/",
+        "https://compound.ie/news/anthropic-encryption-breakthrough/",
+        "https://compound.ie/wealth/personal-investment-account-ireland/",
+        "https://compound.ie/news/ireland-septic-tank-register-grant-cost/",
+        "https://compound.ie/news/ireland-food-waste-grocery-savings/",
+        "https://compound.ie/news/energy-bill-arrears-ireland-cant-pay/"
+      ],
+      "desktop": true,
+      "mobile": true,
+      "covers": true,
+      "social_previews": true,
+      "viewports": [
+        [
+          1440,
+          1000
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "renders": 22,
+      "distinct_tables": 17,
+      "consent_checks": 22,
+      "observations": [
+        "All eleven article routes rendered at desktop and mobile sizes without horizontal overflow, clipped prose, broken images or page JavaScript errors.",
+        "All eleven actual Open Graph/Twitter images were inspected at 1200×675; photographed subjects remain identifiable. Full-frame article covers preserve source framing.",
+        "All seventeen distinct tables fit their reading columns. The PIA tax-paperwork text and table were reviewed at both sizes.",
+        "All twenty-two consent checks passed initial display, Decline saving denied and hiding the banner, and settings reopening it.",
+        "The long PIA mobile page required a full-page screenshot for stable table capture. The temporary focused skip link disappeared after a normal heading click; no persistent overlay or source correction was required."
+      ],
+      "limitations": [
+        "Local Chromium; external requests blocked for deterministic rendering.",
+        "No claim of live ad fill, external service availability or other browser engines."
+      ]
+    },
+    "irish_live_verification": {
+      "run_id": 47306688273,
+      "url": "https://github.com/davidomarayt/compound/actions/runs/47306688273",
+      "head_sha": "3141c8e84245bb33dedd62c2d1b71317bf256631",
+      "run_attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "completed_at": "2026-12-04T09:35:58Z",
+      "jobs": [
+        {
+          "id": 144955781406,
+          "name": "verify",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-04T09:35:47Z",
+          "completed_at": "2026-12-04T09:35:57Z"
+        }
+      ],
+      "earlier_attempt": {
+        "conclusion": "failure",
+        "cause": "The merge-triggered checker ran before deployment and received HTTP 404 for the first new septic-grant URL. The failed jobs were rerun after successful deployment and passed."
+      }
+    }
+  },
+  "live_verification": {
+    "status": "passed",
+    "checked_at": "2026-12-04T09:35:42.312308+00:00",
+    "checks": 845,
+    "routes": 11,
+    "profiles": 8,
+    "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+  }
 }

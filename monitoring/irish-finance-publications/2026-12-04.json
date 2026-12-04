@@ -7,9 +7,9 @@
   "maximum_new_articles": 3,
   "selected_new_articles": 2,
   "selected_substantive_updates": 1,
-  "confirmed_live_new_articles": 0,
-  "confirmed_live_substantive_updates": 0,
-  "status": "prepared_pending_release",
+  "confirmed_live_new_articles": 2,
+  "confirmed_live_substantive_updates": 1,
+  "status": "published_verified_live",
   "base_commit": "31d4abacfb49b295227a82a7bb3cabb24c56932a",
   "duplication_check": {
     "sources_checked": [
@@ -23,7 +23,7 @@
       "Root coordination of open pull requests and concurrent PIA and company topics"
     ],
     "result": "Wastewater registration and grant cofunding, and supply-chain food waste versus avoidable grocery spending, answer distinct reader questions absent from existing news articles and tools. CRU winter protections overlap the established energy-arrears guide, so the existing canonical is substantively updated. There is no PIA overlap.",
-    "independent_review": "The company_analysis agent is conducting a read-only review; root owns acceptance.",
+    "independent_review": "Separate company-analysis agent review passed; root accepted the integrated release. Human editorial review remains pending.",
     "prepublication_http": {
       "checked_at": "2026-12-04T08:55:54.114949+00:00",
       "results": [
@@ -58,9 +58,9 @@
   "articles": [
     {
       "edition": "morning",
-      "status": "prepared_pending_independent_review_build_and_release",
-      "verified_live": false,
-      "live_http_verified": false,
+      "status": "published_verified_live",
+      "verified_live": true,
+      "live_http_verified": true,
       "human_reviewed": false,
       "editorial_review_status": "pending",
       "topic": "Ireland Passes 500,000 Registered Wastewater Systems: What the €12,000 Grant Covers",
@@ -88,7 +88,7 @@
       ],
       "image_path": "compound/site/static/images/evergreen/ireland-septic-tank-register-grant-cost.jpg",
       "image_source": "https://commons.wikimedia.org/wiki/File:Septic_tank_image_01.jpg",
-      "image_credit": "Wikideas1 / Wikimedia Commons, CC0 1.0. Archival photograph taken 9 July 2024 in the United States; illustrative equipment, not an Irish inspected property. Wikimedia's resized version is reproduced without further alteration.",
+      "image_credit": "Wikideas1 / Wikimedia Commons, CC0 1.0. Archival photograph taken 9 July 2024 in the United States; illustrative equipment, not an Irish inspected property. Resized for display; social previews may be cropped.",
       "image_dimensions": [
         1280,
         661
@@ -113,20 +113,36 @@
         "social_enabled": false
       },
       "live_check": {
-        "status": "pending",
-        "reason": "Root owns independent editorial acceptance, the production build, CI on the final commit, deployment, and live canonical, image, social metadata, ad and sitemap verification."
+        "status": "passed",
+        "http_status": 200,
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "canonical_url": "https://compound.ie/news/ireland-septic-tank-register-grant-cost/",
+        "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
       },
       "independent_editorial_qa": {
         "status": "passed",
         "reviewer": "Separate company-analysis agent",
         "human_reviewed": false
+      },
+      "publication_state": "published",
+      "cover_image_verified": true,
+      "social_image_verified": true,
+      "ads_presence_verified": true,
+      "source_sha256_at_publication": "dbb0f3134812723960c748cc531adbb972b89892927f003808621030b319c00c",
+      "live_html_sha256": "2a790fb4a56c343207e07e360beb1e289fe8ee800491b61d83458b9194b49ddc",
+      "live_verified_at": "2026-12-04T09:35:42.312308+00:00",
+      "publication_verification": {
+        "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+        "json_pointer": "/reports/live/articles/ireland-septic-tank-register-grant-cost",
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "scope": "Exact live route, current source prose and links, photographs, social images, configured ads, discovery and applicable profile backlinks."
       }
     },
     {
       "edition": "morning",
-      "status": "prepared_pending_independent_review_build_and_release",
-      "verified_live": false,
-      "live_http_verified": false,
+      "status": "published_verified_live",
+      "verified_live": true,
+      "live_http_verified": true,
       "human_reviewed": false,
       "editorial_review_status": "pending",
       "topic": "What Ireland's 131kg Food-Waste Figure Means for Your Grocery Bill",
@@ -154,7 +170,7 @@
       ],
       "image_path": "compound/site/static/images/evergreen/ireland-food-waste-grocery-savings.jpg",
       "image_source": "https://commons.wikimedia.org/wiki/File:Food-scraps-compost.jpg",
-      "image_credit": "Philip Cohen / Wikimedia Commons via Flickr, CC BY 2.0. Archival photograph taken 7 June 2014; Wikimedia's resized version is reproduced without further alteration. Illustrative food scraps, not a photograph documenting the 2024 statistics.",
+      "image_credit": "Philip Cohen / Wikimedia Commons via Flickr, CC BY 2.0. Archival photograph taken 7 June 2014; resized for display; social previews may be cropped. Illustrative food scraps, not a photograph documenting the 2024 statistics.",
       "image_dimensions": [
         1280,
         720
@@ -179,20 +195,36 @@
         "social_enabled": false
       },
       "live_check": {
-        "status": "pending",
-        "reason": "Root owns independent editorial acceptance, the production build, CI on the final commit, deployment, and live canonical, image, social metadata, ad and sitemap verification."
+        "status": "passed",
+        "http_status": 200,
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "canonical_url": "https://compound.ie/news/ireland-food-waste-grocery-savings/",
+        "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
       },
       "independent_editorial_qa": {
         "status": "passed",
         "reviewer": "Separate company-analysis agent",
         "human_reviewed": false
+      },
+      "publication_state": "published",
+      "cover_image_verified": true,
+      "social_image_verified": true,
+      "ads_presence_verified": true,
+      "source_sha256_at_publication": "dcbdebb0985bdd6b7df69b627dd559c6f25c43b0744c1aacd1c07dfbf0889a74",
+      "live_html_sha256": "305662a410477f49211e84aa48d6043b7864c3983553132b1a4295cf79ca014d",
+      "live_verified_at": "2026-12-04T09:35:42.312308+00:00",
+      "publication_verification": {
+        "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+        "json_pointer": "/reports/live/articles/ireland-food-waste-grocery-savings",
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "scope": "Exact live route, current source prose and links, photographs, social images, configured ads, discovery and applicable profile backlinks."
       }
     },
     {
       "edition": "morning",
-      "status": "prepared_pending_independent_review_build_and_release",
-      "verified_live": false,
-      "live_http_verified": false,
+      "status": "published_verified_live",
+      "verified_live": true,
+      "live_http_verified": true,
       "human_reviewed": false,
       "editorial_review_status": "pending",
       "topic": "Can't Pay an Energy Bill? Ireland's Winter Protections and Repayment Rules",
@@ -220,7 +252,7 @@
       ],
       "image_path": "compound/site/static/images/evergreen/energy-bill-arrears-ireland-cant-pay.jpg",
       "image_source": "https://commons.wikimedia.org/wiki/File:Electricity_Meter_Closeup.jpg",
-      "image_credit": "LordShadowWing / Wikimedia Commons, CC BY-SA 4.0. Archival photograph taken 19 April 2016; reproduced without alteration. Illustrative meter, not a particular Irish customer's account or a prepayment device.",
+      "image_credit": "LordShadowWing / Wikimedia Commons, CC BY-SA 4.0. Archival photograph taken 19 April 2016; resized for social previews, which may be cropped. Illustrative meter, not a particular Irish customer's account or a prepayment device.",
       "image_dimensions": [
         3264,
         1840
@@ -245,13 +277,29 @@
         "social_enabled": false
       },
       "live_check": {
-        "status": "pending",
-        "reason": "Root owns independent editorial acceptance, the production build, CI on the final commit, deployment, and live canonical, image, social metadata, ad and sitemap verification."
+        "status": "passed",
+        "http_status": 200,
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "canonical_url": "https://compound.ie/news/energy-bill-arrears-ireland-cant-pay/",
+        "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
       },
       "independent_editorial_qa": {
         "status": "passed",
         "reviewer": "Separate company-analysis agent",
         "human_reviewed": false
+      },
+      "publication_state": "published",
+      "cover_image_verified": true,
+      "social_image_verified": true,
+      "ads_presence_verified": true,
+      "source_sha256_at_publication": "a543d8485d56cc69fca6150146b9fd8c6a00db56ff04e4bafa21c5f4bc14cbf6",
+      "live_html_sha256": "d4511235e5b251c268eaec56da3a3bcbb9b8692779a01d10a84c1568b23678a1",
+      "live_verified_at": "2026-12-04T09:35:42.312308+00:00",
+      "publication_verification": {
+        "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+        "json_pointer": "/reports/live/articles/energy-bill-arrears-ireland-cant-pay",
+        "checked_at": "2026-12-04T09:35:42.312308+00:00",
+        "scope": "Exact live route, current source prose and links, photographs, social images, configured ads, discovery and applicable profile backlinks."
       }
     }
   ],
@@ -273,31 +321,64 @@
     }
   ],
   "validation": {
-    "source_and_arithmetic_checks": "Authoring checks passed; independent review pending.",
+    "source_and_arithmetic_checks": "Authoring checks and separate independent agent review passed.",
     "frontmatter_and_required_metadata": "Passed.",
     "pinned_image_processor": "Passed for all three articles; article bytes unchanged.",
     "photography": "Three distinctive real licensed photographs were downloaded with HTTP 200. Provenance and actual pixels were inspected; cover and social-image paths are pinned. No shared image-cache manifest was changed.",
-    "standard_ads": "Frontmatter does not disable ads. Root owns verification of the rendered loader, slots and consent behaviour.",
-    "build": "Pending root integration.",
-    "independent_editorial_qa": "Pending the separate reviewing agent.",
-    "deployment": "Pending.",
-    "live_urls": "The prepared content is not yet verified live.",
-    "human_reviewed": false
+    "standard_ads": "Configured loader, slots, clients and consent assets verified locally and over live HTTP; no ad-fill or external CMP-runtime claim.",
+    "build": "Passed integrated local verification.",
+    "independent_editorial_qa": "Passed separate agent review.",
+    "deployment": "Successful Pages deployment verified.",
+    "live_urls": "All three intended canonicals and their approved content/assets verified live.",
+    "human_reviewed": false,
+    "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
   },
   "human_reviewed": false,
   "human_reviewed_by": null,
   "editorial_review_status": "pending",
-  "release_gates_pending": [
-    "Independent editorial QA and acceptance",
-    "Production build and rendered, mobile and social-metadata checks",
-    "CI on the final commit",
-    "Merge and Pages deployment",
-    "Live canonical, content, image, ads, sitemap and discovery checks"
-  ],
+  "release_gates_pending": [],
   "independent_editorial_qa": {
     "status": "passed",
     "reviewer": "Separate company-analysis agent",
     "human_reviewed": false,
     "scope": "Primary-source claim checks, dates, units, calculations, interpretation, originality, duplication, image subject and licensing."
-  }
+  },
+  "publication_state": "published",
+  "verified_live": true,
+  "live_verified_at": "2026-12-04T09:35:42.312308+00:00",
+  "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json",
+  "preparation_history_reference": {
+    "file": "monitoring/compound-workflows/2026-12-04-verification.json",
+    "json_pointer": "/preparation_history/6"
+  },
+  "release_gates_completed": [
+    {
+      "gate": "Independent editorial QA and acceptance",
+      "proof_category": "independent_editorial_qa",
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+    },
+    {
+      "gate": "Production build and rendered, mobile and social-metadata checks",
+      "proof_category": "local_build_and_visual_qa",
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+    },
+    {
+      "gate": "CI on the final commit",
+      "proof_category": "ci",
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+    },
+    {
+      "gate": "Merge and Pages deployment",
+      "proof_category": "merge_and_deployment",
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+    },
+    {
+      "gate": "Live canonical, content, image, ads, sitemap and discovery checks",
+      "proof_category": "live_verification",
+      "verification_record": "monitoring/compound-workflows/2026-12-04-verification.json"
+    }
+  ],
+  "confirmed_live_canonical_updates": 1,
+  "new_articles_published": 2,
+  "canonical_updates_published": 1
 }
