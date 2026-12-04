@@ -1,6 +1,6 @@
 # Compound.ie — Master Content and Title Register
 
-Snapshot: 2026-12-03 | Source: publishing branch
+Snapshot: 2026-12-04 | Source: publishing branch
 
 PURPOSE: Check this register before creating a new article, guide or calculator. Search by exact title, keyword, synonym and reader intent. If the topic is already answered, update its canonical page instead of publishing an SEO duplicate.
 
@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 527
+- Published editorial articles and guides: 535
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -117,7 +117,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 405
+## Wealth articles and guides — 413
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [A 2-Point Rate Shock Could Add Over €200 for One in Five Exposed Mortgage Borrowers](https://compound.ie/news/irish-mortgage-rate-stress-central-bank-2026/)
@@ -128,6 +128,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Alphabet’s $48 Billion Data-Centre Backstops Grew as Their Book Value Fell](https://compound.ie/wealth/alphabet-data-centre-credit-backstops/)
 - [Alphabet’s European AI opportunity comes with conditions](https://compound.ie/wealth/alphabet-europe-ai-sovereignty/)
 - [Amazon Earnings: AWS Accelerates, but the Cash Bill Keeps Growing](https://compound.ie/wealth/amazon-aws-profit-investment-gains/)
+- [Amazon Ordered 120 More Blue Origin Launches. The Financial Test Is Delivering Them.](https://compound.ie/wealth/blue-origin-amazon-leo-launch-order/)
 - [Amazon Stock Guide: AWS, Retail, Advertising and Cash Flow](https://compound.ie/wealth/amazon-aws-retail-economics-2026/)
 - [Amazon’s $165 Billion Lease Pipeline: What Has Yet to Reach the Balance Sheet?](https://compound.ie/wealth/amazon-uncommenced-lease-commitments/)
 - [Amazon’s $578 Billion Backlog Leaves a Customer-Funding Question](https://compound.ie/wealth/amazon-aws-backlog-customer-funding/)
@@ -174,6 +175,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Bloom Energy Earnings: Sales Surge, but Cash Flow Tells a Different Story](https://compound.ie/wealth/bloom-energy-earnings-growth-cash-flow/)
 - [Blue Origin Has Qualified a New Glenn Valve Fix. The Hard Part Is Returning to Flight.](https://compound.ie/wealth/blue-origin-new-glenn-valve-fix-launch-economics/)
 - [Boeing Is Generating Cash Again. Is the Recovery Durable?](https://compound.ie/wealth/boeing-cash-flow-commercial-airplanes-losses/)
+- [Brown-Forman’s cash flow improved as capital spending fell. Demand still needs to recover](https://compound.ie/wealth/brown-forman-cash-flow-capital-spending/)
 - [Budget 2027 Ireland: The Key Changes to Tax, Rent, Childcare, Pensions and Energy](https://compound.ie/wealth/budget-2027-what-to-watch/)
 - [Budget 2027: Up to €2bn Reportedly Set Aside for a New Public-Sector Pay Deal](https://compound.ie/news/budget-2027-public-sector-pay-deal-2bn/)
 - [Buying a Home in Ireland 101: A Complete Step-by-Step Guide](https://compound.ie/wealth/buying-a-home-in-ireland/)
@@ -181,6 +183,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [ByteDance's Reported $400 Billion Buyback Is a Liquidity Deal, Not an IPO](https://compound.ie/wealth/bytedance-400-billion-buyback-private-ipo-liquidity/)
 - [Can Embecta pay down its debt while earnings fall?](https://compound.ie/wealth/embecta-debt-paydown-earnings-guidance/)
 - [Can Xbox grow again while Microsoft sells fewer consoles?](https://compound.ie/wealth/microsoft-xbox-content-recovery/)
+- [Can't Pay an Energy Bill? Ireland's Winter Protections and Repayment Rules](https://compound.ie/news/energy-bill-arrears-ireland-cant-pay/)
 - [Canva Now Lets Users Turn Off Generative AI. Could More Choice Be Good for Its Business?](https://compound.ie/wealth/canva-ai-controls-opt-out-creator-economics/)
 - [Canva's $37.5 Million Rework Estimate: What It Means for an AI Software Budget](https://compound.ie/wealth/canva-rework-cost-ai-software-budget/)
 - [Capital Gains Tax in Ireland: How Much CGT Do You Pay?](https://compound.ie/wealth/capital-gains-tax-ireland/)
@@ -277,6 +280,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [How to Diversify an Investment Portfolio in Ireland](https://compound.ie/wealth/diversification-portfolio-ireland/)
 - [How to Maintain an Investment Portfolio in Ireland](https://compound.ie/wealth/maintain-investment-portfolio-ireland/)
 - [How to Start Investing in Ireland: A Beginner’s Guide](https://compound.ie/wealth/how-to-start-investing-in-ireland/)
+- [HPE’s flat quarterly cash flow included a larger contribution from asset sales](https://compound.ie/wealth/hpe-free-cash-flow-asset-sales/)
 - [IBM Earnings: Stronger Cash Flow, but the Recovery Is Uneven](https://compound.ie/wealth/ibm-earnings-software-growth-cash-flow/)
 - [IDEXX's Recurring Diagnostics Engine Is Expanding. How Durable Is It?](https://compound.ie/wealth/idexx-recurring-diagnostics-growth-margin/)
 - [IES’ Data-Centre Backlog Doubled. Can It Fund a $691 Million Acquisition and Bigger Buyback?](https://compound.ie/wealth/ies-data-center-growth-acquisition-cash/)
@@ -290,6 +294,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Investment Tax in Ireland: CGT, ETFs, Dividends and Deemed Disposal](https://compound.ie/wealth/investment-tax-ireland/)
 - [Ireland Collected €137bn in Tax in 2025, and USC Was the Big Tax That Fell](https://compound.ie/news/ireland-tax-statistics-2025-usc-fell/)
 - [Ireland inflation jumps to 3.9% as energy prices rise 15.3%](https://compound.ie/news/ireland-inflation-september-2026-energy-prices/)
+- [Ireland Passes 500,000 Registered Wastewater Systems: What the €12,000 Grant Covers](https://compound.ie/news/ireland-septic-tank-register-grant-cost/)
 - [Ireland Plans €682m Cut in Refugee and Asylum Accommodation Spending in Budget 2027](https://compound.ie/news/ireland-migration-accommodation-682m-budget-2027/)
 - [Ireland Reports the Most Payment Fraud Attempts in the Euro Area, and Cash Is Getting Harder to Reach](https://compound.ie/news/ecb-space-2026-ireland-cash-cards-fraud/)
 - [Ireland's 40% tax band starts at €44,000 — how that really compares with Europe](https://compound.ie/news/ireland-40-percent-tax-rate-threshold-europe/)
@@ -353,7 +358,6 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Molina Earnings: Guidance Holds as Medical Costs Squeeze Margins](https://compound.ie/wealth/molina-healthcare-earnings-medicaid-margins/)
 - [Monster Sold More Cases but Earned Less per Case. Can Volume Carry the Margin?](https://compound.ie/wealth/monster-case-volume-margin-pressure/)
 - [Moog Set Records, but Its Financial Controls Failed. How Much Should Investors Discount?](https://compound.ie/wealth/moog-record-results-control-weakness/)
-- [More than 500,000 Irish energy accounts are in arrears — what happens if you can’t pay?](https://compound.ie/news/energy-bill-arrears-ireland-cant-pay/)
 - [Mortgage Approval in Ireland: How Much Can You Borrow?](https://compound.ie/wealth/mortgage-approval-affordability-ireland/)
 - [Mortgage Approvals Hit a 10-Month Record: First-Time Buyers Borrow €330,000 on Average, and Switching Is Up 29%](https://compound.ie/news/mortgage-approvals-october-2026-first-time-buyers-switching/)
 - [Mortgage Protection and Drawdown in Ireland: Final Approval Checklist](https://compound.ie/wealth/mortgage-protection-drawdown-ireland/)
@@ -391,6 +395,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [OpenAI's Accounting Plugin: Can AI Reconcile the Books Without Creating New Errors?](https://compound.ie/wealth/openai-accounting-plugin-bookkeeping-controls-economics/)
 - [OpenAI's Astra for Law Leads a Legal AI Benchmark. Why Does It Still Miss Four in Five Tasks?](https://compound.ie/wealth/openai-astra-law-legal-benchmark-reliability-economics/)
 - [OpenAI's ChatGPT Wallet Can Complete a Purchase. Can Merchants Trust the Checkout?](https://compound.ie/wealth/openai-chatgpt-wallet-agentic-checkout-economics/)
+- [OpenAI's Frontier-Model Usage Rose 3.5 Times. What Does That Say About Demand?](https://compound.ie/wealth/openai-frontier-model-demand-revenue/)
 - [OpenAI's Hacktron Partnership Puts Agent Security at the Integration Layer](https://compound.ie/wealth/openai-hacktron-agent-security-third-party-risk/)
 - [OpenAI's LVMH Media Deal Has Two Business Models: Newsroom AI and Reader Distribution](https://compound.ie/wealth/openai-lvmh-media-chatgpt-news-distribution-economics/)
 - [OpenAI's New Model-Access Approval Rule: Which AI Businesses Need Permission?](https://compound.ie/wealth/openai-usage-policy-intermediaries-approval-ai-business-risk/)
@@ -472,6 +477,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Tesla Stock Guide: Cars, Energy, Autonomy and Valuation](https://compound.ie/wealth/tesla-q3-2026-autonomy-investment-case/)
 - [Tesla's energy business: why more battery deployments do not guarantee more profit](https://compound.ie/wealth/tesla-energy-storage-margins/)
 - [Tesla's Roadster Flew. Can It Actually Move the Business?](https://compound.ie/news/tesla-roadster-reveal-2026-investor-economics/)
+- [Tesla's Warranty Reserve Reached $10.1 Billion. What Drove the Increase?](https://compound.ie/wealth/tesla-warranty-reserve-adjustments/)
 - [Tesla’s $3.1 Billion Texas Polysilicon Plan: Can Solar Manufacturing Pay Off?](https://compound.ie/news/tesla-texas-polysilicon-plant-2026/)
 - [The Fed has raised US interest rates: what could it mean for Ireland?](https://compound.ie/news/fed-rate-hike-ireland-september-2026/)
 - [The Typical Irish Household Is Worth €438,000, Not €724,000. Renters Average €85,000](https://compound.ie/news/irish-household-wealth-median-q2-2026/)
@@ -480,6 +486,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Two Irish couples earn €100,000. Why can their take-home pay differ by €9,556?](https://compound.ie/news/one-income-vs-two-incomes-ireland-2027/)
 - [Tyson’s Chicken Earned $1.75 Billion. Can It Carry Beef’s $1.22 Billion Loss?](https://compound.ie/wealth/tyson-chicken-beef-segment-profit/)
 - [Uber’s Audience Is Growing. Is the Platform Finally Showing Operating Leverage?](https://compound.ie/wealth/uber-audience-growth-operating-leverage/)
+- [Ulta Beauty’s transaction growth lifts profit as borrowing rises](https://compound.ie/wealth/ulta-beauty-transactions-profit-cash/)
 - [UPS Is Delivering Fewer US Packages. Can Price and Automation Do the Rest?](https://compound.ie/wealth/ups-package-volume-pricing-automation/)
 - [Valve's Steam Machine Supply Problem: When Should a Gaming Platform Absorb Rising Hardware Costs?](https://compound.ie/wealth/valve-steam-machine-memory-cost-platform-economics/)
 - [Visa Earnings: Strong Payment Growth, but Watch the Incentives](https://compound.ie/wealth/visa-payments-growth-incentives/)
@@ -498,6 +505,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [What Happens to Tax When Your PIA Loses Money?](https://compound.ie/wealth/pia-losses-falling-markets-ireland/)
 - [What Happens to Your PIA If You Move Abroad?](https://compound.ie/wealth/pia-moving-abroad-ireland/)
 - [What if GTA 6 sells 100 million copies? A Take-Two stock valuation](https://compound.ie/wealth/gta-6-100-million-ttwo-valuation/)
+- [What Ireland's 131kg Food-Waste Figure Means for Your Grocery Bill](https://compound.ie/news/ireland-food-waste-grocery-savings/)
 - [What Is a REIT? How Property Investing Can Generate Income and Growth](https://compound.ie/wealth/what-is-a-reit/)
 - [What would an extra €100 a month do to your mortgage?](https://compound.ie/wealth/mortgage-overpayments-100-euro-ireland/)
 - [When Can You Access Your Pension in Ireland? Retirement Options Explained](https://compound.ie/wealth/when-can-i-access-pension-ireland/)

@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Europe/Dublin",
+  "trigger": "publisher immediate one-off workflow run",
+  "workflow": "private_company_daily",
+  "production_branch": "claude/clever-babbage-uibieq",
+  "base_sha": "31d4aba",
+  "prepared_at": "2026-12-04T08:54:11.573477+00:00",
+  "status": "prepared_pending_independent_qa_ci_and_publication",
+  "new_articles_prepared": 2,
+  "canonical_updates_prepared": 1,
+  "confirmed_live_new_articles": 0,
+  "confirmed_updated_canonicals": 0,
+  "prior_recovery_audit": {
+    "historical_date": "2026-11-24",
+    "source_ledger": "monitoring/private-company-publications/2026-11-24/recovery.json",
+    "source_status": "verified_live",
+    "current_fetch_date": "2026-12-04",
+    "observed_canonicals": [
+      {
+        "url": "https://compound.ie/wealth/openai-cisco-shirudo-runtime-patch-cost/",
+        "http_status": 200,
+        "expected_title": true
+      },
+      {
+        "url": "https://compound.ie/wealth/anthropic-claude-ship-code-review-cost-economics/",
+        "http_status": 200,
+        "expected_title": true
+      },
+      {
+        "url": "https://compound.ie/wealth/valve-steam-machine-memory-cost-platform-economics/",
+        "http_status": 200,
+        "expected_title": true
+      }
+    ],
+    "conclusion": "Prior held drafts recovered and currently return correct article HTML. No duplicate recovery publications prepared. Later 26 Nov–3 Dec source ledgers all record verified live publications."
+  },
+  "articles": [
+    {
+      "company": "OpenAI",
+      "slug": "openai",
+      "action": "new_article",
+      "event_date": "2026-12-02",
+      "publication_date": "2026-12-04",
+      "story_fingerprint": "2026-12-02-openai-frontier-requests-3.5x-all-1.4x-usage-mix-2.5x-not-revenue",
+      "article_path": "content/wealth/openai-frontier-model-demand-revenue.md",
+      "canonical_url": "https://compound.ie/wealth/openai-frontier-model-demand-revenue/",
+      "profile_url": "https://compound.ie/companies/openai/",
+      "primary_source_urls": [
+        "https://openai.com/index/the-demand-for-frontier-intelligence/",
+        "https://openai.com/index/gdpval/"
+      ],
+      "claim_checks": [
+        "2 December OpenAI research: 20 April–22 November 2026, weekly frontier requests per active business user 3.5x; all requests per active user 1.4x. Sample ChatGPT Business and Enterprise; frontier definition large reasoning incl Sol/Astra, excludes Instant/Luna. Company data, not independent all-business sample.",
+        "19 departments: reported correlation between GPT-5.6 GDPval capability growth and frontier usage-share growth 0.34. Association not causal effect; no company revenue or profit bridge given.",
+        "Own calculation 3.5/1.4=2.5 relative frontier-share change. Explicitly hypothetical baseline 100 total, 20 frontier ->140 total,70 frontier; 20%->50%. Baselines not observed sample values; no claim of absolute actual adoption rate.",
+        "Original GDPval methodology (25 Sep 2025) covers 44 occupations and describes one-shot/task-definition limitations. Historical methodology, not a new December release.",
+        "Subscription vs metering section uses explicitly conditional economic examples; does not assert details of unknown sample contracts or actual OpenAI delivery cost."
+      ],
+      "deduplication": "Checked topic index, inventory, current OpenAI files and latest ledgers: yesterday Salesforce beta, 2 Dec AWS update, earlier metering/privacy/healthcare different thesis. No existing frontier-demand economic-data article found.",
+      "image": {
+        "path": "compound/site/static/images/evergreen/openai-frontier-model-demand-revenue.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:ChatGPT_with_magnifying_glass_(52917074604).jpg",
+        "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/ChatGPT_with_magnifying_glass_%2852917074604%29.jpg/1280px-ChatGPT_with_magnifying_glass_%2852917074604%29.jpg",
+        "author": "Jernej Furman",
+        "licence": "CC BY 2.0 https://creativecommons.org/licenses/by/2.0/",
+        "capture_date": "2023-05-22",
+        "archival": true,
+        "description": "Real photo of ChatGPT displayed behind a physical magnifying glass; archival, not a 2026 report screenshot.",
+        "dimensions": [
+          1280,
+          834
+        ],
+        "sha256": "21a92f82613ffe69439bde5786517a0d190a108256763c6d3c86e164af744843",
+        "unique_source_checked_against_repository": true,
+        "downloaded_and_visually_inspected": true,
+        "rendered_cover_and_social_qa": "pending_integration_build"
+      },
+      "profile_update": {
+        "file": "content/company-watchlist.json",
+        "profile_slug": "openai",
+        "action": "Appended source-backed current summary context; preserved historical latest_development facts, listing status and global checked date.",
+        "source_urls": [
+          "https://openai.com/index/the-demand-for-frontier-intelligence/",
+          "https://openai.com/index/gdpval/"
+        ],
+        "validation": "Existing tests/test_company_watchlist.py and tests/test_private_company_daily_2026_11_12.py: 7 passed. Integrated rendered backlink check pending root build/deployment."
+      },
+      "human_reviewed": false,
+      "editorial_review_status": "pending",
+      "live_http_verified": false,
+      "cover_image_verified": false,
+      "social_image_verified": false,
+      "ads_presence_verified": false,
+      "company_profile_backlink_verified": false,
+      "status": "prepared_pending_independent_qa_ci_and_publication",
+      "article_sha256": "b084a8a26f89d7ca2286990d30bffc2882f28b8b775a5bfda6478459ace07b13",
+      "independent_editorial_qa": {
+        "status": "passed",
+        "reviewer": "Root integration reviewer",
+        "human_reviewed": false
+      }
+    },
+    {
+      "company": "Anthropic",
+      "slug": "anthropic",
+      "action": "substantive_canonical_update",
+      "event_date": "2026-12-03",
+      "original_publication_date": "2026-12-01",
+      "update_date": "2026-12-04",
+      "story_fingerprint": "2026-12-03-nist-confident-pqc-anthropic-research-accelerated-migration-timeline-pending",
+      "article_path": "content/wealth/anthropic-encryption-breakthrough.md",
+      "canonical_url": "https://compound.ie/news/anthropic-encryption-breakthrough/",
+      "profile_url": "https://compound.ie/stocks/ant/",
+      "primary_source_urls": [
+        "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+        "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+        "https://cirg.org/statements/1/",
+        "https://www.anthropic.com/news/ipo-close"
+      ],
+      "claim_checks": [
+        "Official 3 December NIST statement: assessed Anthropic research, remains confident in PQC standards, urges accelerated migration with priority for high-risk and critical systems, and will soon revise the deprecation timeline for quantum-vulnerable standards. No new universal deadline announced and no withdrawal of ML-KEM/ML-DSA.",
+        "2 December ONCD/NSA/CISA joint statement: current assessment in consultation with companies finds no immediate, widespread threat, while calling for faster upgrades. Not a guarantee that every system is permanently safe.",
+        "2 December statement from nine companies (Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle) supports accelerated migration to NIST PQC algorithms; does not certify completed migration.",
+        "30 November CIRG assessment reread: new quantum algorithm impractical at standard parameters; asymptotic result does not imply current NIST cryptography broken; recommends continuing migration.",
+        "Anthropic 20 November IPO-close primary release rechecked today confirms Nasdaq-listed ANT since 19 November. Keep stock-ant, company-anthropic and /stocks/ant/.",
+        "Original 1 December publication date and canonical retained. Visible 4 December update; summary, description, research_checked and sources updated. Existing 2021 IBM Quantum archival hero metadata preserved."
+      ],
+      "deduplication": "Existing 1 December canonical answers the same encryption research question; add new NIST and government statements there instead of creating a competing article.",
+      "existing_live_before_update": {
+        "http_status": 200,
+        "observed_date": "2026-12-04",
+        "title": "Anthropic’s Encryption Breakthrough: What Claude Discovered and Why It Matters · Compound"
+      },
+      "live_required_fingerprint": "Update: NIST remains confident in its standards",
+      "image": {
+        "retained_existing_source": "https://commons.wikimedia.org/wiki/File:IBM_Q_system_(Fraunhofer_2).jpg",
+        "capture_date": "2021-06-04",
+        "author": "IBM Research",
+        "licence": "CC BY 2.0",
+        "archival": true,
+        "new_image": false,
+        "no_dario_amodei": true,
+        "rendered_and_live_reverification": "pending_root_build_and_deploy"
+      },
+      "profile_update": {
+        "file": "content/company-watchlist.json",
+        "profile_slug": "ant",
+        "action": "Appended source-backed current summary context; preserved historical latest_development facts, listing status and global checked date.",
+        "source_urls": [
+          "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+          "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+        ],
+        "validation": "Existing tests/test_company_watchlist.py and tests/test_private_company_daily_2026_11_12.py: 7 passed. Integrated rendered backlink check pending root build/deployment."
+      },
+      "human_reviewed": false,
+      "editorial_review_status": "pending",
+      "live_http_verified": false,
+      "cover_image_verified": false,
+      "social_image_verified": false,
+      "ads_presence_verified": false,
+      "company_profile_backlink_verified": false,
+      "status": "prepared_pending_independent_qa_ci_and_publication",
+      "article_sha256": "5cb8c99ade94594332d97fdf8192d4fdd6bbd1c4841df33e45c366b2a2a9db38",
+      "independent_editorial_qa": {
+        "status": "passed",
+        "reviewer": "Root integration reviewer",
+        "human_reviewed": false
+      }
+    },
+    {
+      "company": "Blue Origin",
+      "slug": "blue-origin",
+      "action": "new_article",
+      "event_date": "2026-12-03",
+      "publication_date": "2026-12-04",
+      "story_fingerprint": "2026-12-03-blue-origin-amazon-leo-120-firm-launch-orders-50-7x2-70-9x4-2029-delivery-cash",
+      "article_path": "content/wealth/blue-origin-amazon-leo-launch-order.md",
+      "canonical_url": "https://compound.ie/wealth/blue-origin-amazon-leo-launch-order/",
+      "profile_url": "https://compound.ie/companies/blue-origin/",
+      "primary_source_urls": [
+        "https://www.blueorigin.com/news/amazon-leo-secures-120-incremental-new-glenn-launches",
+        "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal",
+        "https://www.blueorigin.com/news/endurosat-signs-multi-launch-agreement"
+      ],
+      "claim_checks": [
+        "Both buyer and supplier 3 Dec releases confirm 120 incremental missions starting 2029. Blue Origin calls orders firm. No total/per-mission contract price, payment schedule or programme margin published in releases.",
+        "Amazon explicitly splits new missions 50 7x2 +70 9x4. 24 New Glenn launches already contracted. 24+120=144 announced contracted bookings, explicitly not a statement of 144 remaining undelivered missions. Do not misstate all 120 as larger 9x4.",
+        "Amazon: new order capacity for >5000 Gen2 and D2D satellites; end year not given. No payload ratio inferred across different satellite generations.",
+        "Blue Origin: upper-stage facility up to 150 second stages/year, two additional sea landing platforms, vertical integration facility. Future planned production capability not achieved launch cadence.",
+        "Explicitly hypothetical periods of 5/8/10 years ->120/5=24, 120/8=15, 120/10=12 average Amazon missions annually. Not actual schedule, company forecast or promised cadence.",
+        "25 Nov EnduroSat primary announcement says two dedicated New Glenn missions; evidence of other customer work, not quantified revenue diversification.",
+        "Financing, payment timing, fixed-cost absorption and customer dependence discussion is labelled analysis/unknown contract questions, with no invented valuations, launch-price estimates or returns."
+      ],
+      "deduplication": "Existing Blue Origin valve return-to-flight and Google Suncatcher customer articles checked. No prior 120-launch Amazon contract article in topic index, inventory or latest private-company ledgers. Link prior relevant canonical.",
+      "image": {
+        "path": "compound/site/static/images/evergreen/blue-origin-amazon-leo-launch-order.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:New_Glenn_launch_signals_new_era_for_Space_Launch_Complex_36_(8832112).jpg",
+        "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/New_Glenn_launch_signals_new_era_for_Space_Launch_Complex_36_%288832112%29.jpg/1280px-New_Glenn_launch_signals_new_era_for_Space_Launch_Complex_36_%288832112%29.jpg",
+        "author": "Senior Airman Samuel Becker / U.S. Space Force",
+        "licence": "Public-domain U.S. federal government photograph",
+        "capture_date": "2025-01-16",
+        "archival": true,
+        "description": "Real long-exposure New Glenn launch photograph VIRIN 250116-X-NY190-1052. Different from 8832113 used 13 Nov and 9387521 used 20 Nov. No 2026 event depiction claimed.",
+        "dimensions": [
+          1280,
+          852
+        ],
+        "sha256": "81ed67ee1fc62bd2009390bf9c59598824cc7924ea98e1c96c6fe80ef7e53ba9",
+        "unique_source_checked_against_repository": true,
+        "downloaded_and_visually_inspected": true,
+        "rendered_cover_and_social_qa": "pending_integration_build"
+      },
+      "profile_update": {
+        "file": "content/company-watchlist.json",
+        "profile_slug": "blue-origin",
+        "action": "Appended source-backed current summary context; preserved historical latest_development facts, listing status and global checked date.",
+        "source_urls": [
+          "https://www.blueorigin.com/news/amazon-leo-secures-120-incremental-new-glenn-launches",
+          "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal"
+        ],
+        "validation": "Existing tests/test_company_watchlist.py and tests/test_private_company_daily_2026_11_12.py: 7 passed. Integrated rendered backlink check pending root build/deployment.",
+        "additional_profile_url": "https://compound.ie/stocks/amzn/",
+        "ticker_tag_fix": "Added bare amzn tag because S&P 500 company_stories uses bare ticker tags; stock-amzn alone does not provide the buyer-profile backlink."
+      },
+      "human_reviewed": false,
+      "editorial_review_status": "pending",
+      "live_http_verified": false,
+      "cover_image_verified": false,
+      "social_image_verified": false,
+      "ads_presence_verified": false,
+      "company_profile_backlink_verified": false,
+      "status": "prepared_pending_independent_qa_ci_and_publication",
+      "article_sha256": "4518b75320572dccddfc25c0f1c88626e757caed283d2aa94adece832c0a9b9f",
+      "independent_editorial_qa": {
+        "status": "passed",
+        "reviewer": "Root integration reviewer",
+        "human_reviewed": false
+      }
+    }
+  ],
+  "coordination": "Root owns PIA, integration, current PR overlap review, inventory, CI, merge and publication. Other agents own Irish news and daily listed-company analysis. This content owner also appended current context to three existing profile summaries after reading required regression tests and coordinating the exact file.",
+  "quality_release_pending": [
+    "Independent root editorial/source review",
+    "Exact-head test and performance jobs",
+    "Reconcile any changed production base",
+    "Static article/cover/OG/Twitter/ad/backlink checks",
+    "Production deployment and exact live URL/content/assets verification"
+  ],
+  "communication": "No email or social posts. social.enabled false on all prepared and updated articles.",
+  "independent_editorial_qa": {
+    "status": "passed",
+    "reviewer": "Root integration reviewer",
+    "human_reviewed": false,
+    "scope": "Primary-source claim checks, dates, units, calculations, interpretation, originality, duplication, image subject and licensing."
+  }
+}

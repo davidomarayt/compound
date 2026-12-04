@@ -1,0 +1,92 @@
+{
+  "story_fingerprint": "033812df8df94ab18f2c4a33",
+  "story_key": "ULTA-2026-10-31-transactions-expense-leverage-seasonal-financing",
+  "date": "2026-12-04",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "Ulta Beauty, Inc.",
+  "ticker": "ULTA",
+  "thesis": "Ulta’s stronger comparable transaction growth improves operating leverage, while its nine-month buyback pace exceeds operating cash less capital spending and leaves higher seasonal debt.",
+  "article_path": "content/wealth/ulta-beauty-transactions-profit-cash.md",
+  "canonical_url": "https://compound.ie/wealth/ulta-beauty-transactions-profit-cash/",
+  "profile_url": "https://compound.ie/stocks/ulta/",
+  "source_urls": [
+    "https://www.ulta.com/investor/news-events/press-releases/detail/239/ulta-beauty-announces-third-quarter-fiscal-2026-results-and",
+    "https://www.ulta.com/investor/sec-filings/all-sec-filings/content/0001104659-26-134326/ulta-20261031x10q.htm"
+  ],
+  "claim_checks": [
+    "Fiscal Q3 2026 is the 13 weeks ended 31 October 2026; comparison is the 13 weeks ended 1 November 2025. Revenue $3,081.492m versus $2,857.623m, up 7.8%; comparable sales 5.8%, comprising transactions 4.0% and average ticket 1.7%. Verified release table and 10-Q MD&A. Comparable definition includes stores, salon and e-commerce; transactions are not physical footfall.",
+    "Gross margin 40.5% versus 40.4%; SG&A/revenue 29.1% versus 29.4%; operating profit $345.641m versus $309.419m; margin 11.2% versus 10.8%. Verified release and 10-Q income statement/MD&A. Pre-opening costs separately included; rounded bridge caveated.",
+    "Incremental operating profit $36.222m / incremental sales $223.869m = 16.18%. Compound arithmetic: firm-wide incremental ratio, not a new-store margin or project return.",
+    "39-week CFO $510.073m versus $322.184m; capex $234.121m versus $243.262m; repurchase cash $1,160.748m versus $703.960m. Verified 10-Q condensed consolidated statements of cash flows; thousands converted to millions.",
+    "CFO minus capex $275.952m versus $78.922m; repurchases exceed current $275.952m by $884.796m. Compound arithmetic, explicitly before other cash uses and not direct tracing of particular loans.",
+    "Short-term debt $700.427m at 31 October 2026, $62.287m at 31 January 2026, $551.721m at 1 November 2025. Verified 10-Q balance sheet and results-release balance-sheet discussion. Both seasonal and prior-year comparisons disclosed.",
+    "Higher operating cash attributed to earnings, smaller inventory build and working-capital timing. Full-year outlook raised. Verified 10-Q liquidity MD&A and release guidance table; future outcomes described as guidance."
+  ],
+  "deduplication": {
+    "status": "checked",
+    "checked_sources": [
+      "EDITORIAL_TOPIC_INDEX.md",
+      "CONTENT_INVENTORY.md",
+      "data/content-inventory.json",
+      "content/wealth actual files",
+      "monitoring/company-publications recent records",
+      "monitoring/compound-workflows/2026-12-03.json",
+      "current open PR listing supplied by publication coordinator"
+    ],
+    "finding": "No existing analysis of this company or same thesis found. Prior 3 December batch DG, HRL, CRM avoided. Concurrent Mag8 Tesla and private-company assignments separate."
+  },
+  "candidate_review": [
+    "Ulta selected: comparable transactions, operating leverage and seasonal financing",
+    "HPE selected: PP&E cash proceeds bridge, annual versus quarterly context",
+    "Brown-Forman selected: lower capex contribution, remaining spend and dividend coverage",
+    "Kroger screened: verified fresh release and investor update; not selected after stronger distinct cross-sector candidates identified",
+    "DocuSign screened: verified fresh release; not selected after primary filings/photo candidates for other companies cleared"
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Ulta_Beauty_stores_-_October_2023_-_Sarah_Stierch.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/3/38/Ulta_Beauty_stores_-_October_2023_-_Sarah_Stierch.jpg",
+    "license": "CC BY 4.0",
+    "credit": "Sarah Stierch, via Wikimedia Commons. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Archival photograph taken 19 October 2023; resized and cropped.",
+    "capture_date": "2023-10-19",
+    "asset_path": "compound/site/static/images/evergreen/ulta-beauty-transactions-profit-cash.jpg",
+    "sha256": "efd50853594159a162fe7e9af58f56d5f21cef01e9b13acfb32554c29a776d4f",
+    "original_sha256": "bbf6daefe99880f8c80ecba44df7c7a1de5a75862c84d4c04029e0c781289bc7",
+    "dimensions": [
+      1600,
+      900
+    ],
+    "bytes": 278021,
+    "crop_y": 0.48,
+    "original_visually_inspected": true,
+    "final_asset_visually_inspected": true,
+    "rendered_hero_and_social_pending": true
+  },
+  "checks": {
+    "body_word_count": 870,
+    "local_photo_metadata": "complete",
+    "arithmetic": "recomputed in a separate preparation pass",
+    "live_stock_profile": "HTTP 200 and exact canonical checked 4 December 2026",
+    "standard_ads": "required via existing templates; rendered check pending",
+    "social_posting": "disabled"
+  },
+  "status": "prepared_pending_independent_qa",
+  "publication_state": "prepared",
+  "verified_live": false,
+  "human_reviewed": false,
+  "editorial_review_status": "pending",
+  "new_articles_published": 0,
+  "independent_editorial_qa": {
+    "status": "passed",
+    "reviewer": "Root integration reviewer",
+    "human_reviewed": false,
+    "scope": "Primary-source claim checks, dates, units, calculations, interpretation, originality, duplication, image subject and licensing."
+  },
+  "release_gates_pending": [
+    "independent editorial/source/duplication QA",
+    "integrated build and images",
+    "exact-head test and performance CI",
+    "merge and production deployment",
+    "live canonical, images, ads, sitemap, discovery, backlinks"
+  ]
+}
