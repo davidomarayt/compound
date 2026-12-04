@@ -7,7 +7,7 @@ draft: false
 publication_status: published
 date: 2026-09-25
 reviewed: 2026-11-07
-research_checked: 2026-12-03
+research_checked: 2026-12-04
 editorial_review_status: pending
 approved_by: "Explicit evergreen upgrade instruction — 6 October 2026"
 summary: "Ireland's new Personal Investment Account (PIA) is planned for 1 July 2027. This complete guide explains the €50,000 threshold, 1% annual tax, €12,000 contribution limit, ETFs, shares, withdrawals, providers and the rules still awaiting legislation."
@@ -30,6 +30,8 @@ related_tools:
   - investment-fee-calculator
   - regular-savings-calculator
 sources:
+  - title: "Houses of the Oireachtas: Dáil-passed Finance (No. 2) Bill 2026, section 31, proposed sections 747Q(6)–(9), 747S and 747T. Provider tax collection, reporting dates and account-holder statements; checked 4 December 2026. Proposed rules, not enacted law."
+    url: https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf#page=87
   - title: "Houses of the Oireachtas: Bill 98/2026 official legislative API, checked 3 December 2026. Seanad Second Stage listed for 8 December, stageCompleted false; no Act recorded."
     url: https://api.oireachtas.ie/v1/legislation?bill_year=2026&bill_no=98
   - title: "Revenue eBrief 142/26: standard CGT rate reduced to 31% for disposals on or after 7 October 2026. Checked 3 December 2026."
@@ -751,15 +753,43 @@ The accounts remain separate legal accounts. One person's unused contribution ca
 
 <h2 id="tax-paperwork">Will you have to file PIA tax with Revenue yourself?</h2>
 
-The scheme is specifically designed to reduce that burden.
+**Normally, the provider would handle the account tax. That does not mean the provider would fund it for you.** The Department of Finance's design puts calculation, reporting and payment with the provider. [Revenue's implementation notice](https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx) also identifies account opening, eligibility and pay-and-file systems as work providers need to prepare before launch.
 
-The Department of Finance roadmap says the **provider will calculate, report and pay the tax to Revenue**, without requiring the investor to engage with Revenue for the normal tax administration of the PIA.
+The [Dáil-passed Bill, proposed sections 747Q, 747S and 747T](https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf#page=87), gives the proposed process. These are **draft rules checked on 4 December 2026**, not a live service or a promise about any provider's collection method.
 
-Budget Day messaging repeated that principle.
+<div class="cs-table-wrap" tabindex="0" role="region" aria-label="Proposed PIA provider tax reporting timetable">
+<table>
+<thead><tr><th scope="col">Step</th><th scope="col">Proposed timing or information</th></tr></thead>
+<tbody>
+<tr><th scope="row">Account-level notification to Revenue</th><td>Provider submits it by 31 March following the tax year.</td></tr>
+<tr><th scope="row">Provider return and tax payment</th><td>Due by 14 April following the tax year.</td></tr>
+<tr><th scope="row">Your account statement</th><td>Shows average account value, tax charged and when it was collected. Detailed statement timing would be set by regulations.</td></tr>
+</tbody>
+</table>
+</div>
 
-That administrative simplification could be almost as important as the tax rate for some investors.
+Those are provider reporting deadlines, **not confirmation that money will leave your account on 14 April**. Ask for the actual collection policy before opening an account.
 
-Today, an investor may need to understand different tax regimes and self-assessment obligations depending on what they buy and where it is domiciled. The PIA aims to create one account-level tax framework for qualifying holdings.
+### Could the provider sell investments to pay the tax?
+
+Yes, under the draft. It could use account cash or sell enough investments to meet the liability. Collection by another means is also permitted with the holder's consent; a particular provider offering external payment is not yet confirmed.
+
+Consider a **hypothetical mature account**, several years after opening, assuming the proposed rules stay unchanged:
+
+- Relevant average value for the completed tax year: **€80,000**.
+- Proposed tax: **(€80,000 − €50,000) × 1% = €300**.
+- Cash available when the provider collects: **€70**.
+- Remaining amount to fund: **€230**.
+
+At an assumed sale price of €10 per fund unit, 23 units would raise €230 before dealing costs. This is an illustration of the funding gap, not a forecast of returns, a provider's sale policy or a first-year PIA balance. Prices, costs and trading arrangements would affect an actual sale. The tax uses the year's relevant average; the cash available on collection day answers a different question.
+
+When comparing providers, ask which holdings they would sell, whether you receive advance notice, what dealing costs apply and whether a separate payment method is available. If you plan to add cash, check your remaining [annual contribution capacity](/wealth/pia-over-12000-limit/) first. Money already in the account should not be confused with a fresh contribution.
+
+### Does this remove every obligation to deal with Revenue?
+
+The draft says account tax alone would not make you a self-assessed chargeable person. Other income and disposals can still create separate obligations. It also permits Revenue to recover unpaid account tax from the holder if the provider has not paid, subject to regulations, with excess payments credited or refunded.
+
+Keep the provider's statement and check that its valuation, tax amount and collection date make sense. A tax deduction is separate from the provider's fees. Our [daily-valuation explanation](/pia/daily-valuation/) helps check the tax basis; the [fee comparison guide](/pia/compare-fee-quotes/) helps assess the other costs. Final legislation, regulations and provider terms should settle the operational details before accounts open.
 
 <h2 id="why-government-created-pia">Why is Ireland introducing the PIA?</h2>
 

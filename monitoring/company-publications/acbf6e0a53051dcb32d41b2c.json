@@ -1,0 +1,92 @@
+{
+  "story_fingerprint": "acbf6e0a53051dcb32d41b2c",
+  "story_key": "BF-B-2026-10-31-half-year-free-cash-flow-capex-dividend-cover",
+  "date": "2026-12-04",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "Brown-Forman Corporation",
+  "ticker": "BF-B",
+  "thesis": "Brown-Forman’s stronger first-half free cash flow partly comes from lower capital spending; remaining investment guidance and soft underlying demand constrain extrapolation of dividend capacity.",
+  "article_path": "content/wealth/brown-forman-cash-flow-capital-spending.md",
+  "canonical_url": "https://compound.ie/wealth/brown-forman-cash-flow-capital-spending/",
+  "profile_url": "https://compound.ie/stocks/bf-b/",
+  "source_urls": [
+    "https://investors.brown-forman.com/investors/news-releases/press-release/2026/Brown-Forman-Reports-First-Half-Fiscal-2027-Results-Reaffirms-Full-Year-Outlook/default.aspx",
+    "https://www.sec.gov/Archives/edgar/data/14693/000001469326000059/bfb-20261031.htm"
+  ],
+  "claim_checks": [
+    "First half FY2027 ended 31 October 2026: reported sales -2%; reported operating income -1%. Verified 3 December results and 10-Q MD&A. Fiscal year clarified.",
+    "Operating cash 335m versus 292m; capex 24m versus 56m; FCF 311m versus 236m. Verified 10-Q cash-flow statement and release Schedule E, all USD millions. FCF definition operating cash less PP&E.",
+    "43m CFO improvement +32m lower capex =75m FCF improvement; 32/75 =42.67%; 75/236 =31.78%; 43/292 =14.73%. Compound arithmetic, rounded to 43%, 32%, 15%.",
+    "Full-year capex guidance 60–70m implies 36–46m after 24m; 50%–91.67% above first half. Verified company outlook and Compound arithmetic; timing not forecast.",
+    "Dividends 212m versus 214m; FCF less dividends 99m versus 22m; cover 311/212 =1.467 and 236/214 =1.103. Verified 10-Q financing cash flow. Period coverage, no future guarantee or yield claim.",
+    "Treasury-stock purchases zero versus 99m; long-term debt issuance 500m, repayment 343m; prior cooperage asset-sale proceeds 33m. Verified 10-Q cash-flow statement and Liquidity and Financial Condition. Prior asset proceeds not included in FCF.",
+    "US organic -3%; Developed International organic -6%; Emerging organic +6%; RTD reported +15%, organic +5%; outlook organic flat net sales and 3–5% operating-income decline. Verified 3 December results market, brand and outlook sections. Business-model/currency effects distinguished from like-for-like demand."
+  ],
+  "deduplication": {
+    "status": "checked",
+    "checked_sources": [
+      "EDITORIAL_TOPIC_INDEX.md",
+      "CONTENT_INVENTORY.md",
+      "data/content-inventory.json",
+      "content/wealth actual files",
+      "monitoring/company-publications recent records",
+      "monitoring/compound-workflows/2026-12-03.json",
+      "current open PR listing supplied by publication coordinator"
+    ],
+    "finding": "No existing analysis of this company or same thesis found. Prior 3 December batch DG, HRL, CRM avoided. Concurrent Mag8 Tesla and private-company assignments separate."
+  },
+  "candidate_review": [
+    "Ulta selected: comparable transactions, operating leverage and seasonal financing",
+    "HPE selected: PP&E cash proceeds bridge, annual versus quarterly context",
+    "Brown-Forman selected: lower capex contribution, remaining spend and dividend coverage",
+    "Kroger screened: verified fresh release and investor update; not selected after stronger distinct cross-sector candidates identified",
+    "DocuSign screened: verified fresh release; not selected after primary filings/photo candidates for other companies cleared"
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Jack_daniels_bottle.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/46/Jack_daniels_bottle.jpg",
+    "license": "CC0 1.0",
+    "credit": "safaritravelplus, via Wikimedia Commons. CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Archival photograph taken 25 February 2022; resized and cropped.",
+    "capture_date": "2022-02-25",
+    "asset_path": "compound/site/static/images/evergreen/brown-forman-cash-flow-capital-spending.jpg",
+    "sha256": "2801edf06788636dc0e19c60f32417c1f02f8cb3f3cbb5c4874f9aad4bbcb689",
+    "original_sha256": "765c64e9ad418a22500fe7ad380b648500f04304121e4c097f0d63fd51b1dc46",
+    "dimensions": [
+      1600,
+      900
+    ],
+    "bytes": 386373,
+    "crop_y": 0.2,
+    "original_visually_inspected": true,
+    "final_asset_visually_inspected": true,
+    "rendered_hero_and_social_pending": true
+  },
+  "checks": {
+    "body_word_count": 852,
+    "local_photo_metadata": "complete",
+    "arithmetic": "recomputed in a separate preparation pass",
+    "live_stock_profile": "HTTP 200 and exact canonical checked 4 December 2026",
+    "standard_ads": "required via existing templates; rendered check pending",
+    "social_posting": "disabled"
+  },
+  "status": "prepared_pending_independent_qa",
+  "publication_state": "prepared",
+  "verified_live": false,
+  "human_reviewed": false,
+  "editorial_review_status": "pending",
+  "new_articles_published": 0,
+  "independent_editorial_qa": {
+    "status": "passed",
+    "reviewer": "Root integration reviewer",
+    "human_reviewed": false,
+    "scope": "Primary-source claim checks, dates, units, calculations, interpretation, originality, duplication, image subject and licensing."
+  },
+  "release_gates_pending": [
+    "independent editorial/source/duplication QA",
+    "integrated build and images",
+    "exact-head test and performance CI",
+    "merge and production deployment",
+    "live canonical, images, ads, sitemap, discovery, backlinks"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Europe/Dublin",
+  "trigger": "publisher immediate one-off workflow run",
+  "workflow": "daily_mag8",
+  "series": "mag8",
+  "ticker": "TSLA",
+  "company": "Tesla, Inc.",
+  "status": "prepared_pending_independent_qa_ci_and_publication",
+  "publication_state": "prepared",
+  "action": "new_article",
+  "new_articles_prepared": 1,
+  "new_articles_published": 0,
+  "canonical_updates_published": 0,
+  "article_path": "content/wealth/tesla-warranty-reserve-adjustments.md",
+  "canonical_url": "https://compound.ie/wealth/tesla-warranty-reserve-adjustments/",
+  "story_fingerprint": "TSLA-2026Q3-warranty-reserve-10138m-preexisting-adjustment1220m-cash-timing",
+  "selection": "Tesla is least recently featured of the eight-company rotation (26 Nov; Meta27Nov,LLY28Nov,AAPL29Nov,GOOGL30Nov,AMZN1Dec,MSFT2Dec,NVDA3Dec). Existing Tesla articles cover margin, services, energy and bank facilities, not this warranty-liability bridge. Daily-company agent selected unrelated tickers.",
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1318605/000162828026049270/tsla-20260630.htm",
+    "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm"
+  ],
+  "claim_checks": [
+    "Q3 10-Q warranty rollforward in $m: 8963-642+1220+597=10138. Quarter increase1175; new provision597 minus costs incurred642=-45; net pre-existing change1220 accounts for increase after45 offset.",
+    "Q2 10-Q independently fetched: quarter costs504, net pre-existing change380, provision615, end8963. Compare stated quarter columns directly; do not infer quarter-category figures by subtracting YTD lines between filings.",
+    "1220/380=3.210526 -> about3.2x;642/504-1=0.2738095 ->27.4%. Not forecasts or a claim that all adjustments are immediate cash expense.",
+    "Q3 current warranty2724 + long-term7414 = total10138. Current classification is not exact promised payment timing; no separate cash fund asserted.",
+    "2025 10-K risk disclosure separately confirms vehicle and energy warranties, including estimation from actual and expected claims. No allocation of consolidated reserve to one vehicle, no reserve-per-new-vehicle inference, no product defect or recall allegation.",
+    "Net pre-existing row includes expirations and FX; not labelled entirely adverse cash claims or an independently identified defect. Article distinguishes liability changes, expense recognition and settlement.",
+    "Hypothetical $100 recognition/settlement example is general accounting explanation, not a reconstruction of Tesla entries; no stock price target or personalised buy/sell recommendation."
+  ],
+  "image": {
+    "path": "compound/site/static/images/evergreen/tesla-warranty-reserve-adjustments.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tesla_Motors_Service_and_Model_S.jpg",
+    "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Tesla_Motors_Service_and_Model_S.jpg/1280px-Tesla_Motors_Service_and_Model_S.jpg",
+    "author": "cdorobek",
+    "licence": "CC BY 2.0 https://creativecommons.org/licenses/by/2.0/",
+    "capture_date": "2013-02-25",
+    "archival": true,
+    "description": "Real Model S at Tesla Motors Service facility; explicitly archival and not evidence of present defect.",
+    "dimensions": [
+      1280,
+      960
+    ],
+    "sha256": "9181097c8202978226be7f34d652af4962cb74a6ff0bfd79c6e96da63c55699f",
+    "unique_source_checked_against_repository": true,
+    "downloaded_and_visually_inspected": true,
+    "rendered_cover_and_social_qa": "pending_integration_build"
+  },
+  "human_reviewed": false,
+  "human_reviewed_by": null,
+  "editorial_review_status": "pending",
+  "verified_live": false,
+  "independent_editorial_qa": {
+    "status": "passed",
+    "reviewer": "Root integration reviewer",
+    "human_reviewed": false,
+    "scope": "Primary-source claim checks, dates, units, calculations, interpretation, originality, duplication, image subject and licensing."
+  },
+  "article_sha256": "9484a8c4ad71f3fd6ce90ac3538d13ced1e19049cbe817a792615992e91d1ff1",
+  "quality_release_pending": [
+    "Independent root editorial/source review",
+    "Exact-head test and performance jobs",
+    "Reconcile any changed production base",
+    "Static article/cover/OG/Twitter/ad/backlink checks",
+    "Production deployment and exact live URL/content/assets verification"
+  ],
+  "communication": "No paid model API and no social posting. social.enabled false."
+}

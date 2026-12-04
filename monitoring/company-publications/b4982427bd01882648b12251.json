@@ -1,0 +1,95 @@
+{
+  "story_fingerprint": "b4982427bd01882648b12251",
+  "story_key": "HPE-2026-10-31-q4-free-cash-flow-asset-sale-bridge",
+  "date": "2026-12-04",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "Hewlett Packard Enterprise Company",
+  "ticker": "HPE",
+  "thesis": "HPE’s flat fourth-quarter free cash flow includes a $274m larger contribution from PP&E sale proceeds, offsetting lower operating cash and higher investment; annual recovery and distribution guidance need separate assessment.",
+  "article_path": "content/wealth/hpe-free-cash-flow-asset-sales.md",
+  "canonical_url": "https://compound.ie/wealth/hpe-free-cash-flow-asset-sales/",
+  "profile_url": "https://compound.ie/stocks/hpe/",
+  "source_urls": [
+    "https://www.hpe.com/us/en/newsroom/press-release/2026/11/hpe-reports-fiscal-2026-fourth-quarter-results.html",
+    "https://www.hpe.com/content/dam/hpe/newsroom/2026/11/hpe-reports-fiscal-2026-fourth-quarter-results-financial-tables.pdf",
+    "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm",
+    "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-and-amd-accelerate-open-at-scale-ai-infrastructure-solutions.html"
+  ],
+  "claim_checks": [
+    "Q4 FY2026 quarter ended 31 October 2026 revenue growth 50%. Verified HPE results 23 November 2026; rounded as company reported.",
+    "Quarter CFO 2337 versus 2465; gross PP&E/software investment 807 versus 641; PP&E proceeds 400 versus 126; FX effect -15 versus -30; FCF 1915 versus 1920 (all $m). Verified financial tables page 6: directly disclosed quarterly reconciliation, not inferred Q4 subtraction.",
+    "Bridge -128 -166 +274 +15 = -5m. Compound arithmetic. No claim disposals are invalid, distressed, nonrecurring or exclusively leasing assets.",
+    "FY2026 CFO 6566 versus 2919; FCF 4496 versus 986. Annual inventory outflow 8308 and accounts-payable inflow 9413, net of acquisitions. Verified financial tables pages 6 and 8. Annual scope explicitly distinguished from Q4.",
+    "HPE has a financing and leasing business. Verified Q3 Form 10-Q Note 6 Financing Receivables/Equipment under Operating Leases. Used only for context, not attribution of Q4 proceeds.",
+    "2 December AMD collaboration includes validated Helios rack design; various associated capabilities scheduled 2027. Verified official release and availability list; no revenue/conversion claims.",
+    "FY2027 FCF guidance at least $5,500m; return target at least 75%; additional repurchase authorisation $5,000m brings capacity $7,300m. Verified official 23 November outlook and repurchase sections.",
+    "75% of $5,500m = $4,125m: illustrative distributions at thresholds, not guaranteed payment or an approved buyback budget. Compound arithmetic, limits explicit."
+  ],
+  "deduplication": {
+    "status": "checked",
+    "checked_sources": [
+      "EDITORIAL_TOPIC_INDEX.md",
+      "CONTENT_INVENTORY.md",
+      "data/content-inventory.json",
+      "content/wealth actual files",
+      "monitoring/company-publications recent records",
+      "monitoring/compound-workflows/2026-12-03.json",
+      "current open PR listing supplied by publication coordinator"
+    ],
+    "finding": "No existing analysis of this company or same thesis found. Prior 3 December batch DG, HRL, CRM avoided. Concurrent Mag8 Tesla and private-company assignments separate."
+  },
+  "candidate_review": [
+    "Ulta selected: comparable transactions, operating leverage and seasonal financing",
+    "HPE selected: PP&E cash proceeds bridge, annual versus quarterly context",
+    "Brown-Forman selected: lower capex contribution, remaining spend and dividend coverage",
+    "Kroger screened: verified fresh release and investor update; not selected after stronger distinct cross-sector candidates identified",
+    "DocuSign screened: verified fresh release; not selected after primary filings/photo candidates for other companies cleared"
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Frontier_Supercomputer_(1).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/29/Frontier_Supercomputer_%281%29.jpg",
+    "license": "CC BY 2.0",
+    "credit": "OLCF at ORNL, via Wikimedia Commons. CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Archival photograph taken 1 June 2022; resized and cropped.",
+    "capture_date": "2022-06-01",
+    "asset_path": "compound/site/static/images/evergreen/hpe-free-cash-flow-asset-sales.jpg",
+    "sha256": "74ff6e172dbe7e6d16fe9317a895df0ff97b40b5e8f7264d726743e3fcde598c",
+    "original_sha256": "e00934bb8941b0e0fc31a32a6b58f3498a38c176614355f9fcdd52ce75aca2dc",
+    "dimensions": [
+      1600,
+      900
+    ],
+    "bytes": 374891,
+    "crop_y": 0.52,
+    "original_visually_inspected": true,
+    "final_asset_visually_inspected": true,
+    "rendered_hero_and_social_pending": true
+  },
+  "checks": {
+    "body_word_count": 856,
+    "local_photo_metadata": "complete",
+    "arithmetic": "recomputed in a separate preparation pass",
+    "live_stock_profile": "HTTP 200 and exact canonical checked 4 December 2026",
+    "standard_ads": "required via existing templates; rendered check pending",
+    "social_posting": "disabled"
+  },
+  "status": "prepared_pending_independent_qa",
+  "publication_state": "prepared",
+  "verified_live": false,
+  "human_reviewed": false,
+  "editorial_review_status": "pending",
+  "new_articles_published": 0,
+  "independent_editorial_qa": {
+    "status": "passed",
+    "reviewer": "Root integration reviewer",
+    "human_reviewed": false,
+    "scope": "Primary-source claim checks, dates, units, calculations, interpretation, originality, duplication, image subject and licensing."
+  },
+  "release_gates_pending": [
+    "independent editorial/source/duplication QA",
+    "integrated build and images",
+    "exact-head test and performance CI",
+    "merge and production deployment",
+    "live canonical, images, ads, sitemap, discovery, backlinks"
+  ]
+}

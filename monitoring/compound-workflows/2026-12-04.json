@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Europe/Dublin",
+  "trigger": "Publisher requested immediate execution of the five publishing workflows",
+  "status": "prepared_pending_integrated_validation",
+  "production_branch": "claude/clever-babbage-uibieq",
+  "production_host": "https://compound.ie",
+  "deployment_workflow": ".github/workflows/site.yml (GitHub Pages)",
+  "planned_new_articles": 8,
+  "planned_canonical_updates": 3,
+  "confirmed_live_new_articles": 0,
+  "confirmed_live_canonical_updates": 0,
+  "workflows": {
+    "daily_company_analysis": {
+      "prepared_new": 3,
+      "prepared_updates": 0,
+      "ledger_paths": [
+        "monitoring/company-publications/033812df8df94ab18f2c4a33.json",
+        "monitoring/company-publications/b4982427bd01882648b12251.json",
+        "monitoring/company-publications/acbf6e0a53051dcb32d41b2c.json"
+      ],
+      "status": "prepared_pending_integrated_validation",
+      "confirmed_live_new_articles": 0,
+      "confirmed_live_canonical_updates": 0
+    },
+    "daily_mag8": {
+      "prepared_new": 1,
+      "prepared_updates": 0,
+      "ledger_paths": [
+        "monitoring/company-publications/mag8-2026-12-04.json"
+      ],
+      "status": "prepared_pending_integrated_validation",
+      "confirmed_live_new_articles": 0,
+      "confirmed_live_canonical_updates": 0
+    },
+    "private_company_daily": {
+      "prepared_new": 2,
+      "prepared_updates": 1,
+      "ledger_paths": [
+        "monitoring/private-company-publications/2026-12-04/ledger.json"
+      ],
+      "status": "prepared_pending_integrated_validation",
+      "confirmed_live_new_articles": 0,
+      "confirmed_live_canonical_updates": 0
+    },
+    "pia_content_growth": {
+      "prepared_new": 0,
+      "prepared_updates": 1,
+      "ledger_paths": [
+        "monitoring/pia-content-growth/2026-12-04.json"
+      ],
+      "status": "prepared_pending_integrated_validation",
+      "confirmed_live_new_articles": 0,
+      "confirmed_live_canonical_updates": 0
+    },
+    "irish_money_news": {
+      "prepared_new": 2,
+      "prepared_updates": 1,
+      "ledger_paths": [
+        "monitoring/irish-finance-publications/2026-12-04.json"
+      ],
+      "status": "prepared_pending_integrated_validation",
+      "confirmed_live_new_articles": 0,
+      "confirmed_live_canonical_updates": 0
+    }
+  },
+  "articles": [
+    {
+      "path": "content/wealth/ulta-beauty-transactions-profit-cash.md",
+      "url": "https://compound.ie/wealth/ulta-beauty-transactions-profit-cash/",
+      "title": "Ulta Beauty’s transaction growth lifts profit as borrowing rises",
+      "date": "2026-12-04",
+      "action": "new_article",
+      "workflow": "daily_company_analysis",
+      "status": "prepared_pending_integrated_validation",
+      "verified_live": false,
+      "human_reviewed": false,
+      "editorial_review_status": "pending"
+    },
+    {
+      "path": "content/wealth/hpe-free-cash-flow-asset-sales.md",
+      "url": "https://compound.ie/wealth/hpe-free-cash-flow-asset-sales/",
+      "title": "HPE’s flat quarterly cash flow included a larger contribution from asset sales",
+      "date": "2026-12-04",
+      "action": "new_article",
+      "workflow": "daily_company_analysis",
+      "status": "prepared_pending_integrated_validation",
+      "verified_live": false,
+      "human_reviewed": false,
+      "editorial_review_status": "pending"
+    },
+    {
+      "path": "content/wealth/brown-forman-cash-flow-capital-spending.md",
+      "url": "https://compound.ie/wealth/brown-forman-cash-flow-capital-spending/",
+      "title": "Brown-Forman’s cash flow improved as capital spending fell. Demand still needs to recover",
+      "date": "2026-12-04",
+      "action": "new_article",
+      "workflow": "daily_company_analysis",
+      "status": "prepared_pending_integrated_validation",
+      "verified_live": false,
+      "human_reviewed": false,
+      "editorial_review_status": "pending"
+    },
+    {
+      "path": "content/wealth/tesla-warranty-reserve-adjustments.md",
+      "url": "https://compound.ie/wealth/tesla-warranty-reserve-adjustments/",
+      "title": "Tesla's Warranty Reserve Reached $10.1 Billion. What Drove the Increase?",
+      "date": "2026-12-04",
+      "action": "new_article",
+      "workflow": "daily_mag8",
+      "status": "prepared_pending_integrated_validation",
+      "verified_live": false,
+      "human_reviewed": false,
+      "editorial_review_status": "pending"
+    },
+    {
+      "path": "content/wealth/openai-frontier-model-demand-revenue.md",
+      "url": "https://compound.ie/wealth/openai-frontier-model-demand-revenue/",
+      "title": "OpenAI's Frontier-Model Usage Rose 3.5 Times. What Does That Say About Demand?",
+      "date": "2026-12-04",
+      "action": "new_article",
+      "workflow": "private_company_daily",
+      "status": "prepared_pending_integrated_validation",
+      "verified_live": false,
+      "human_reviewed": false,
+      "editorial_review_status": "pending"
+    },
+    {
+      "path": "content/wealth/blue-origin-amazon-leo-launch-order.md",
+      "url": "https://compound.ie/wealth/blue-origin-amazon-leo-launch-order/",
+      "title": "Amazon Ordered 120 More Blue Origin Launches. The Financial Test Is Delivering Them.",
+      "date": "2026-12-04",
+      "action": "new_article",
+      "workflow": "private_company_daily",
+      "status": "prepared_pending_integrated_validation",
+      "verified_live": false,
+      "human_reviewed": false,
+      "editorial_review_status": "pending"
+    },
+    {
+      "path": "content/wealth/anthropic-encryption-breakthrough.md",
+      "url": "https://compound.ie/news/anthropic-encryption-breakthrough/",
+      "title": "Anthropic’s Encryption Breakthrough: What Claude Discovered and Why It Matters",
+      "date": "2026-12-01",
+      "action": "canonical_update",
+      "workflow": "private_company_daily",
+      "status": "prepared_pending_integrated_validation",
+      "verified_live": false,
+      "human_reviewed": false,
+      "editorial_review_status": "pending"
+    },
+    {
+      "path": "content/wealth/personal-investment-account-ireland.md",
+      "url": "https://compound.ie/wealth/personal-investment-account-ireland/",
+      "title": "Personal Investment Account Ireland (PIA): Complete 2027 Guide",
+      "date": "2026-09-25",
+      "action": "canonical_update",
+      "workflow": "pia_content_growth",
+      "status": "prepared_pending_integrated_validation",
+      "verified_live": false,
+      "human_reviewed": false,
+      "editorial_review_status": "pending"
+    },
+    {
+      "path": "content/wealth/ireland-septic-tank-register-grant-cost.md",
+      "url": "https://compound.ie/news/ireland-septic-tank-register-grant-cost/",
+      "title": "Ireland Passes 500,000 Registered Wastewater Systems: What the €12,000 Grant Covers",
+      "date": "2026-12-04",
+      "action": "new_article",
+      "workflow": "irish_money_news",
+      "status": "prepared_pending_integrated_validation",
+      "verified_live": false,
+      "human_reviewed": false,
+      "editorial_review_status": "pending"
+    },
+    {
+      "path": "content/wealth/ireland-food-waste-grocery-savings.md",
+      "url": "https://compound.ie/news/ireland-food-waste-grocery-savings/",
+      "title": "What Ireland's 131kg Food-Waste Figure Means for Your Grocery Bill",
+      "date": "2026-12-04",
+      "action": "new_article",
+      "workflow": "irish_money_news",
+      "status": "prepared_pending_integrated_validation",
+      "verified_live": false,
+      "human_reviewed": false,
+      "editorial_review_status": "pending"
+    },
+    {
+      "path": "content/wealth/energy-bill-arrears-ireland-cant-pay.md",
+      "url": "https://compound.ie/news/energy-bill-arrears-ireland-cant-pay/",
+      "title": "Can't Pay an Energy Bill? Ireland's Winter Protections and Repayment Rules",
+      "date": "2026-09-28",
+      "action": "canonical_update",
+      "workflow": "irish_money_news",
+      "status": "prepared_pending_integrated_validation",
+      "verified_live": false,
+      "human_reviewed": false,
+      "editorial_review_status": "pending"
+    }
+  ],
+  "independent_editorial_qa": {
+    "status": "passed",
+    "human_reviewed": false,
+    "scope": "Every new article and canonical update independently reviewed against primary documents, arithmetic, duplication, source/date distinctions and photograph provenance."
+  },
+  "local_validation": {
+    "status": "in_progress",
+    "pytest": {
+      "passed": 477,
+      "subtests_passed": 2,
+      "failed": 0,
+      "seconds": 128.05
+    },
+    "additional_gates": "Five Python compilations, nine JavaScript syntax checks and four Node regression scripts passed."
+  },
+  "release_gates_pending": [
+    "Production build and desktop/mobile cover/social render review",
+    "Exact final PR-head test and performance jobs",
+    "Expected-head merge and successful GitHub Pages deployment",
+    "Live full prose, canonical, photos/social assets, configured ads and consent, sitemap, discovery, profile backlinks"
+  ],
+  "schedules_changed": false,
+  "social_posts_sent": false,
+  "human_reviewed": false,
+  "held_or_skipped": "Irish record-arrears claim lacked a verified underlying new CRU dataset; full Christmas welfare calendar still insufficiently verified. Relevant energy material updates the existing guide. PIA legal/provider tracker unchanged because no verified material stage or provider opening change."
+}

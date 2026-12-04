@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Europe/Dublin",
+  "trigger": "Publisher requested immediate execution of the Compound publishing workflows",
+  "run_type": "pia_content_growth",
+  "action": "substantive_existing_canonical_tax_administration_update",
+  "status": "prepared_pending_independent_qa_ci_and_live_verification",
+  "publication_state": "prepared",
+  "verified_live": false,
+  "article_path": "content/wealth/personal-investment-account-ireland.md",
+  "canonical_url": "https://compound.ie/wealth/personal-investment-account-ireland/",
+  "updated_section_url": "https://compound.ie/wealth/personal-investment-account-ireland/#tax-paperwork",
+  "topic_fingerprint": "2026-12-04-pia-747Q-747S-747T-provider-notification-return-payment-cash-shortfall-holder-responsibility",
+  "new_articles_prepared": 0,
+  "canonical_updates_prepared": 1,
+  "new_articles_published": 0,
+  "confirmed_live_new_articles": 0,
+  "confirmed_live_canonical_updates": 0,
+  "deduplication": {
+    "inputs": [
+      "AGENTS.md",
+      "EDITORIAL_TOPIC_INDEX.md",
+      "CONTENT_INVENTORY.md",
+      "data/content-inventory.json",
+      "all existing PIA article/page headings and relevant source sections",
+      "monitoring/pia-content-growth/2026-11-21.json through 2026-12-03.json",
+      "current open repository pull requests"
+    ],
+    "decision": "Tax-administration question already has a short section on the canonical complete guide; expand it with collection timetable, worked funding-gap example and qualified holder responsibilities instead of a competing new URL. Existing excess-contribution guide mentions liquidation only in that narrow context."
+  },
+  "prior_publication_recovery": {
+    "latest_aggregate_ledger": "monitoring/compound-workflows/2026-12-03-verification.json",
+    "live_canonical_http": 200,
+    "live_calculator_http": 200,
+    "baseline_canonical_html_sha256": "e0e1f913ac0e83afe2b64b182846dcf0c2fbd4643b21f2adb66141309ec27cc6",
+    "result": "Yesterday canonical and calculator are publicly accessible; preceding source-backed updates remain in the established guide. New tax-paperwork prose not yet published."
+  },
+  "source_urls": [
+    "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf",
+    "https://api.oireachtas.ie/v1/legislation?bill_year=2026&bill_no=98",
+    "https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx",
+    "https://www.aib.ie/make-a-plan/investments/personal-investment-account",
+    "https://personalbanking.bankofireland.com/save-and-invest/investments/personal-investment-account/",
+    "https://www.irishlife.ie/investments/pia/",
+    "https://www.ptsb.ie/saving-and-investing/investments/state-investment-account/",
+    "https://www.zurich.ie/blog/a-guide-to-irelands-new-investment-account/",
+    "https://www.newireland.ie/investments/individual-investment-account-faqs/"
+  ],
+  "claim_checks": [
+    {
+      "claim": "Provider calculates, collects, pays and reports; alternative collection needs holder consent; account tax alone does not make holder self-assessed chargeable person",
+      "source": "Dail-passed Bill section31 proposed747Q(6)-(9), printed85-86"
+    },
+    {
+      "claim": "Provider may use cash and liquidate assets; unpaid tax recovery from holder subject to regulations; excess payments credited or refunded",
+      "source": "Proposed747S(1)-(5), printed90-91"
+    },
+    {
+      "claim": "31 March notification and 14 April provider return/payment in following year, distinct from actual debit date",
+      "source": "Proposed747T(1)-(3),(6), printed91-93"
+    },
+    {
+      "claim": "Statement records average value, tax and collection date; statement timing subject to regulations",
+      "source": "Proposed747T(9),747AA(1)(u), printed93,105"
+    },
+    {
+      "claim": "Revenue implementation includes account opening/eligibility/pay-and-file infrastructure; target1July2027 subject to enactment",
+      "source": "Revenue7October2026 technical forum notice, directly read4December"
+    }
+  ],
+  "arithmetic_checks": {
+    "scenario": "Hypothetical mature account several years after opening, rules unchanged; not a first-year80k balance",
+    "average_account_value_eur": 80000,
+    "threshold_eur": 50000,
+    "rate": 0.01,
+    "tax_eur": 300,
+    "collection_day_cash_eur": 70,
+    "funding_gap_eur": 230,
+    "assumed_unit_price_eur": 10,
+    "units_before_costs": 23,
+    "assumptions": "No transaction costs or price changes included; provider sale policy and external-payment availability are not promised."
+  },
+  "launch_tracker_review": {
+    "action": "unchanged",
+    "checked_on": "2026-12-04",
+    "api_http": 200,
+    "api_sha256": "49d4f962ac0a56745098c0e312dac02b0aa8f3f07756d56a1de20cc56d34f9ce",
+    "last_updated": "2026-12-03T10:10:58.730000+00:00",
+    "act": null,
+    "stage": {
+      "event": {
+        "chamber": {
+          "chamberCode": "seanad",
+          "showAs": "Seanad Éireann",
+          "uri": "https://data.oireachtas.ie/ie/oireachtas/def/house/seanad"
+        },
+        "dates": [
+          {
+            "date": "2026-12-08"
+          }
+        ],
+        "house": {
+          "chamberCode": "seanad",
+          "chamberType": "house",
+          "houseCode": "seanad",
+          "houseNo": "27",
+          "showAs": "27th Seanad",
+          "uri": "https://data.oireachtas.ie/ie/oireachtas/house/seanad/27"
+        },
+        "progressStage": "6",
+        "showAs": "Second Stage",
+        "stageCompleted": false,
+        "stageOutcome": "Current",
+        "stageURI": "https://data.oireachtas.ie/ie/oireachtas/def/bill-stage/2",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/stage/seanad/2"
+      }
+    },
+    "reason": "No new completed legislative stage, Act, commencement or verified account opening. Preserve global and item-level tracker dates; no cosmetic freshness change. API lists a2December debate but direct official debate HTML returned405 human-verification wall; do not infer a new stage outcome from it."
+  },
+  "provider_checks": [
+    {
+      "url": "https://www.aib.ie/make-a-plan/investments/personal-investment-account",
+      "http_status": 200,
+      "sha256": "1cb632762b15f748265fb707348e39a972ccacef72a34aac3dc49ad872543a79",
+      "title": "Personal Investment Account (PIA) Ireland | How It Works | AIB",
+      "result": "First-party statement remains pre-launch; no new complete fee schedule or opening process verified."
+    },
+    {
+      "url": "https://personalbanking.bankofireland.com/save-and-invest/investments/personal-investment-account/",
+      "http_status": 200,
+      "sha256": "971ffabfc28882c4f8fbfcaa507e000283b6231a7a9c6bfdec616b5dc10b5f6c",
+      "title": "Personal Investment Account (PIA) - Bank of Ireland",
+      "result": "First-party statement remains pre-launch; no new complete fee schedule or opening process verified."
+    },
+    {
+      "url": "https://www.irishlife.ie/investments/pia/",
+      "http_status": 200,
+      "sha256": "33261f0b22947c3618dd15828c3b8e101c6040a2410bf0809855abeb74488638",
+      "title": "Investment Accounts in Ireland | Irish Life",
+      "result": "First-party statement remains pre-launch; no new complete fee schedule or opening process verified."
+    },
+    {
+      "url": "https://www.ptsb.ie/saving-and-investing/investments/state-investment-account/",
+      "http_status": 200,
+      "sha256": "fabbefeb2f40d17240829256d33f62b36055d5ad8897119d3cb2998a8ed073bb",
+      "title": "Individual Investment Account (IIA)",
+      "result": "First-party statement remains pre-launch; no new complete fee schedule or opening process verified."
+    },
+    {
+      "url": "https://www.zurich.ie/blog/a-guide-to-irelands-new-investment-account/",
+      "http_status": 200,
+      "sha256": "a441c7eb1a5d1e56cacadbb0438fbff3fc101ec878cb38c92e4a1ffa46241acb",
+      "title": "A guide to Ireland's new Investment Account | Zurich Ireland",
+      "result": "First-party statement remains pre-launch; no new complete fee schedule or opening process verified."
+    },
+    {
+      "url": "https://www.newireland.ie/investments/individual-investment-account-faqs/",
+      "http_status": 200,
+      "sha256": "5ae0244c5c8ef8c7d1714b871b2641f7acf8c6d9d318d688697dcacd327e6d9c",
+      "title": "Individual Investment Account FAQs",
+      "result": "First-party statement remains pre-launch; no new complete fee schedule or opening process verified."
+    }
+  ],
+  "provider_data_action": "unchanged; no CSV or public/private dataset settings changed",
+  "image": {
+    "action": "Preserve licensed archival LeinsterHouse hero/OG metadata from verified3December release",
+    "source": "https://commons.wikimedia.org/wiki/File:Leinster_House_in_Dublin,_seat_of_the_Oireachtas.jpg",
+    "licence": "CC BY4.0",
+    "photographer": "DavidKernan",
+    "capture_date": "2025-10-18",
+    "rendered_and_live_recheck": "pending integrated root verification"
+  },
+  "human_reviewed": false,
+  "editorial_review_status": "pending",
+  "ads": "Standard advertising retained; no human-review ad gate; actual live loader verification pending",
+  "social_posting_authorized": false,
+  "validation": {
+    "independent_editorial_qa": "pending",
+    "static_build": "pending",
+    "exact_head_ci": "pending",
+    "deployment": "pending",
+    "live_canonical_and_images": "pending"
+  },
+  "independent_editorial_qa": {
+    "status": "passed",
+    "reviewer": "Separate publishing-audit agent",
+    "human_reviewed": false,
+    "scope": "Primary-source claim checks, dates, units, calculations, interpretation, originality, duplication, image subject and licensing."
+  }
+}

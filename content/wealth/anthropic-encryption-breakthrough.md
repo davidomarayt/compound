@@ -1,26 +1,71 @@
 ---
-slug: "anthropic-encryption-breakthrough"
-pillar: "wealth"
-canonical_path: "/news/anthropic-encryption-breakthrough/"
-date: "2026-12-01"
-publication_status: "published"
-research_checked: "2026-12-01"
-editorial_review_status: "pending"
-author: "Compound Research"
-social: {"enabled": false}
+slug: anthropic-encryption-breakthrough
+pillar: wealth
+canonical_path: /news/anthropic-encryption-breakthrough/
+date: '2026-12-01'
+publication_status: published
+research_checked: '2026-12-04'
+editorial_review_status: pending
+author: Compound Research
+social:
+  enabled: false
 require_pinned_hero: true
-hero_image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/IBM_Q_system_%28Fraunhofer_2%29.jpg/1280px-IBM_Q_system_%28Fraunhofer_2%29.jpg"
-hero_image_alt: "Archival photograph of IBM Quantum System One in Ehningen, Germany, June 2021."
-hero_image_credit: "IBM Research, 4 June 2021, via Wikimedia Commons and Flickr. CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Archival photograph; resized and may be cropped for display."
-hero_image_source: "https://commons.wikimedia.org/wiki/File:IBM_Q_system_(Fraunhofer_2).jpg"
-title: "Anthropic’s Encryption Breakthrough: What Claude Discovered and Why It Matters"
-summary: "Anthropic's AI-assisted research raises questions about the long-term security of quantum-resistant cryptography. It is not evidence that banking or Bitcoin encryption has been broken."
-meta_description: "What Anthropic's Claude encryption breakthrough means for post-quantum security, online banking, Bitcoin and businesses."
-tags: ["wealth", "news", "company-anthropic", "stock-ant", "artificial-intelligence", "cybersecurity"]
-sources: [{"title":"Cryptography Incident Review Group, Initial Assessment of Anthropic’s Findings on Lattice Cryptography, 30 November 2026","url":"https://cirg.org/statements/1/"},{"title":"IBM Think, Claude helps probe the math behind quantum-safe security, 30 November 2026","url":"https://www.ibm.com/think/news/anthropic-claude-math-behind-quantum-safe-security"},{"title":"NIST FIPS 203, ML-KEM standard","url":"https://www.nist.gov/publications/module-lattice-based-key-encapsulation-mechanism-standard"},{"title":"NIST FIPS 204, ML-DSA standard","url":"https://csrc.nist.gov/pubs/fips/204/final"},{"title":"CoinDesk, cryptocurrency implications","url":"https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe"}]
+hero_image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/IBM_Q_system_%28Fraunhofer_2%29.jpg/1280px-IBM_Q_system_%28Fraunhofer_2%29.jpg
+hero_image_alt: Archival photograph of IBM Quantum System One in Ehningen, Germany, June 2021.
+hero_image_credit: IBM Research, 4 June 2021, via Wikimedia Commons and Flickr. CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Archival photograph; resized and may be cropped for display.
+hero_image_source: https://commons.wikimedia.org/wiki/File:IBM_Q_system_(Fraunhofer_2).jpg
+title: 'Anthropic’s Encryption Breakthrough: What Claude Discovered and Why It Matters'
+summary: NIST says it remains confident in its post-quantum standards after assessing Anthropic's research. Its 3 December update calls for faster migration and a revised timetable, not abandonment of the standards.
+meta_description: 'NIST responds to Anthropic''s encryption research: confidence in post-quantum standards, faster migration and what the December 2026 statements mean for businesses.'
+tags:
+- wealth
+- news
+- company-anthropic
+- stock-ant
+- artificial-intelligence
+- cybersecurity
+sources:
+- title: NIST — Implications of recent research on cryptographic security, 3 December 2026
+  url: https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security
+- title: Anthropic — Joint technology-company statement on post-quantum migration, 2 December 2026
+  url: https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
+- title: ONCD, NSA and CISA — Joint statement on recent cryptographic advances, 2 December 2026
+  url: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/
+- title: Cryptography Incident Review Group, Initial Assessment of Anthropic’s Findings on Lattice Cryptography, 30 November 2026
+  url: https://cirg.org/statements/1/
+- title: IBM Think, Claude helps probe the math behind quantum-safe security, 30 November 2026
+  url: https://www.ibm.com/think/news/anthropic-claude-math-behind-quantum-safe-security
+- title: NIST FIPS 203, ML-KEM standard
+  url: https://www.nist.gov/publications/module-lattice-based-key-encapsulation-mechanism-standard
+- title: NIST FIPS 204, ML-DSA standard
+  url: https://csrc.nist.gov/pubs/fips/204/final
+- title: CoinDesk, cryptocurrency implications
+  url: https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe
+image: /static/images/evergreen/anthropic-encryption-breakthrough.jpg
+image_alt: Archival photograph of IBM Quantum System One in Ehningen, Germany, June 2021.
+image_credit: IBM Research, 4 June 2021, via Wikimedia Commons and Flickr. CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Archival photograph; resized and may be cropped for display.
+image_source: https://commons.wikimedia.org/wiki/File:IBM_Q_system_(Fraunhofer_2).jpg
+social_image: /static/images/evergreen/anthropic-encryption-breakthrough.jpg
 ---
-
 Anthropic announced AI-assisted cryptography research on 30 November that raises an important question about the mathematics intended to protect information from future quantum computers. It does not establish that anyone can read encrypted bank transactions or steal cryptocurrency today.
+
+
+## Update: NIST remains confident in its standards
+
+**Updated 4 December 2026:** [NIST's statement of 3 December](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security) says the standards body has assessed Anthropic's reported results and remains confident in the security of its post-quantum cryptography standards. It urges organisations to accelerate migration, prioritising high-risk and critical systems.
+
+NIST also says it is reassessing how long existing **quantum-vulnerable** standards should remain in use and will issue a more aggressive deprecation timetable. The statement does **not** announce that revised timetable or a new universal deadline. It does not withdraw ML-KEM or ML-DSA. Treating the announcement as an instruction to abandon post-quantum encryption would reverse its practical message.
+
+Two releases on 2 December add context:
+
+| Primary statement | What it establishes | What it does not establish |
+|---|---|---|
+| ONCD, NSA and CISA | Their current assessment, made with technology companies, finds no immediate, widespread threat from the recent advances while urging faster infrastructure upgrades. | That every system is permanently safe, or that migration can wait. |
+| Anthropic and eight other technology companies | The companies support accelerating migration to NIST's PQC algorithms. | That all of their products have already completed migration. |
+
+The [government assessment](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/) and [industry statement](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) therefore reinforce the distinction between an important research development and a demonstrated, practical attack. They also make clear that the absence of an immediate widespread threat is not a reason to postpone preparation.
+
+For a business buying software or infrastructure, the actionable question is now whether a supplier has a credible migration plan for the particular service being purchased. A useful review identifies the systems involved, who owns the upgrade, dependencies on other suppliers and how compatibility will be tested. That is a practical reading of the statements, not an assertion that NIST has imposed a new blanket deadline on Irish businesses.
 
 ## What did Claude discover?
 
@@ -54,7 +99,9 @@ The research illustrates a potential application of advanced AI beyond ordinary 
 
 For readers following [Anthropic's business](/stocks/ant/), the relevant question is whether advances of this kind translate into repeatable, independently validated research capabilities that customers will pay to use.
 
-## Bottom line
+## What to take from the research
 
 Claude's reported result is a reason to take cryptographic research and migration planning seriously, not evidence that existing internet security has collapsed. Further independent scrutiny will determine the long-term importance of the work.
 
+
+*Originally published 1 December 2026; substantively updated 4 December with the 2–3 December government, industry and NIST statements. The original article URL and archival IBM Quantum photograph are retained.*

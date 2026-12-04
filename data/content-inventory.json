@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-03",
+  "snapshot_date": "2026-12-04",
   "source": "Compound.ie GitHub publishing files",
   "sections": {
     "articles": [
@@ -265,6 +265,29 @@
           "company-research",
           "mag7-research",
           "amzn"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Amazon Ordered 120 More Blue Origin Launches. The Financial Test Is Delivering Them.",
+        "url": "/wealth/blue-origin-amazon-leo-launch-order/",
+        "source": "content/wealth/blue-origin-amazon-leo-launch-order.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "blue-origin-amazon-leo-launch-order",
+        "date": "2026-12-04",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "private-company",
+          "company-blue-origin",
+          "blue-origin",
+          "stock-amzn",
+          "amzn",
+          "amazon",
+          "space",
+          "satellite-internet"
         ],
         "status": "published"
       },
@@ -1227,6 +1250,27 @@
         "status": "published"
       },
       {
+        "title": "Brown-Forman’s cash flow improved as capital spending fell. Demand still needs to recover",
+        "url": "/wealth/brown-forman-cash-flow-capital-spending/",
+        "source": "content/wealth/brown-forman-cash-flow-capital-spending.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "brown-forman-cash-flow-capital-spending",
+        "date": "2026-12-04",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "stock-bf-b",
+          "bf-b",
+          "bfb",
+          "brown-forman",
+          "dividends"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Budget 2027 gives health €29.1bn. So why aren’t Mounjaro and Wegovy funded for obesity?",
         "url": "/news/budget-2027-obesity-mounjaro-wegovy-ireland/",
         "source": "content/health/budget-2027-obesity-mounjaro-wegovy-ireland.md",
@@ -1448,6 +1492,27 @@
           "company-research",
           "msft",
           "mag8-analysis"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Can't Pay an Energy Bill? Ireland's Winter Protections and Repayment Rules",
+        "url": "/news/energy-bill-arrears-ireland-cant-pay/",
+        "source": "content/wealth/energy-bill-arrears-ireland-cant-pay.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "energy-bill-arrears-ireland-cant-pay",
+        "date": "2026-09-28",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "energy-bills",
+          "electricity",
+          "gas",
+          "arrears",
+          "cost-of-living",
+          "household-budget",
+          "ireland"
         ],
         "status": "published"
       },
@@ -3937,6 +4002,26 @@
         "status": "published"
       },
       {
+        "title": "HPE’s flat quarterly cash flow included a larger contribution from asset sales",
+        "url": "/wealth/hpe-free-cash-flow-asset-sales/",
+        "source": "content/wealth/hpe-free-cash-flow-asset-sales.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "hpe-free-cash-flow-asset-sales",
+        "date": "2026-12-04",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "stock-hpe",
+          "hpe",
+          "artificial-intelligence",
+          "cash-flow"
+        ],
+        "status": "published"
+      },
+      {
         "title": "IBM Earnings: Stronger Cash Flow, but the Recovery Is Uneven",
         "url": "/wealth/ibm-earnings-software-growth-cash-flow/",
         "source": "content/wealth/ibm-earnings-software-growth-cash-flow.md",
@@ -4222,6 +4307,26 @@
           "savings",
           "mortgages",
           "ireland"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Ireland Passes 500,000 Registered Wastewater Systems: What the €12,000 Grant Covers",
+        "url": "/news/ireland-septic-tank-register-grant-cost/",
+        "source": "content/wealth/ireland-septic-tank-register-grant-cost.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ireland-septic-tank-register-grant-cost",
+        "date": "2026-12-04",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "housing",
+          "septic-tanks",
+          "grants",
+          "household-finances",
+          "cso"
         ],
         "status": "published"
       },
@@ -5661,27 +5766,6 @@
         "status": "published"
       },
       {
-        "title": "More than 500,000 Irish energy accounts are in arrears — what happens if you can’t pay?",
-        "url": "/news/energy-bill-arrears-ireland-cant-pay/",
-        "source": "content/wealth/energy-bill-arrears-ireland-cant-pay.md",
-        "kind": "Editorial article / guide",
-        "category": "Wealth",
-        "slug": "energy-bill-arrears-ireland-cant-pay",
-        "date": "2026-09-28",
-        "reviewed": "2026-09-28",
-        "tags": [
-          "news",
-          "energy-bills",
-          "electricity",
-          "gas",
-          "arrears",
-          "cost-of-living",
-          "household-budget",
-          "ireland"
-        ],
-        "status": "published"
-      },
-      {
         "title": "Mortgage Approval in Ireland: How Much Can You Borrow?",
         "url": "/wealth/mortgage-approval-affordability-ireland/",
         "source": "content/wealth/mortgage-approval-affordability-ireland.md",
@@ -6468,6 +6552,26 @@
           "agentic-payments",
           "commerce",
           "fintech"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "OpenAI's Frontier-Model Usage Rose 3.5 Times. What Does That Say About Demand?",
+        "url": "/wealth/openai-frontier-model-demand-revenue/",
+        "source": "content/wealth/openai-frontier-model-demand-revenue.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "openai-frontier-model-demand-revenue",
+        "date": "2026-12-04",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "private-company",
+          "company-openai",
+          "openai",
+          "artificial-intelligence",
+          "enterprise-software"
         ],
         "status": "published"
       },
@@ -8405,6 +8509,28 @@
         "status": "published"
       },
       {
+        "title": "Tesla's Warranty Reserve Reached $10.1 Billion. What Drove the Increase?",
+        "url": "/wealth/tesla-warranty-reserve-adjustments/",
+        "source": "content/wealth/tesla-warranty-reserve-adjustments.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "tesla-warranty-reserve-adjustments",
+        "date": "2026-12-04",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "mag7-research",
+          "mag8-research",
+          "stock-tsla",
+          "tsla",
+          "tesla",
+          "accounting",
+          "electric-vehicles"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Tesla’s $3.1 Billion Texas Polysilicon Plan: Can Solar Manufacturing Pay Off?",
         "url": "/news/tesla-texas-polysilicon-plant-2026/",
         "source": "content/wealth/tesla-texas-polysilicon-plant-2026.md",
@@ -8609,6 +8735,26 @@
           "stocks",
           "company-research",
           "uber"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Ulta Beauty’s transaction growth lifts profit as borrowing rises",
+        "url": "/wealth/ulta-beauty-transactions-profit-cash/",
+        "source": "content/wealth/ulta-beauty-transactions-profit-cash.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ulta-beauty-transactions-profit-cash",
+        "date": "2026-12-04",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "stock-ulta",
+          "ulta",
+          "beauty",
+          "retail"
         ],
         "status": "published"
       },
@@ -9060,6 +9206,26 @@
           "inhalers",
           "salbutamol",
           "asthma"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "What Ireland's 131kg Food-Waste Figure Means for Your Grocery Bill",
+        "url": "/news/ireland-food-waste-grocery-savings/",
+        "source": "content/wealth/ireland-food-waste-grocery-savings.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ireland-food-waste-grocery-savings",
+        "date": "2026-12-04",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "food-waste",
+          "groceries",
+          "household-budget",
+          "cost-of-living",
+          "cso"
         ],
         "status": "published"
       },
