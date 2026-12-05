@@ -1,0 +1,113 @@
+{
+  "story_fingerprint": "4434eeba5ab6c1f4dedae7da",
+  "story_key": "DOCU-2026-10-31-IAM-mix-incremental-growth-retention",
+  "date": "2026-12-05",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "Docusign, Inc.",
+  "ticker": "DOCU",
+  "thesis": "IAM adoption is increasing its share of recurring revenue, but share changes do not quantify new spending; direct-customer retention and total ARR growth provide separate tests of economic expansion.",
+  "article_path": "content/wealth/docusign-iam-arr-incremental-growth.md",
+  "canonical_url": "https://compound.ie/wealth/docusign-iam-arr-incremental-growth/",
+  "profile_url": null,
+  "source_urls": [
+    "https://investor.docusign.com/news-and-events/press-releases/news-details/2026/Docusign-Announces-Third-Quarter-Fiscal-2027-Financial-Results-Company-Increases-Fiscal-Year-2027-Guidance-for-Revenue-ARR-and-IAMs-Percentage-of-Total-ARR/default.aspx",
+    "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000112/docu-20261031.htm",
+    "https://s21.q4cdn.com/706790701/files/doc_earnings/2027/q3/generic/3Q27-Prepared-Remarks.pdf"
+  ],
+  "claim_checks": [
+    "Fiscal Q3 FY2027 ended 31 October 2026; release 3 December and Form 10-Q filed 4 December. IAM share of total ARR 17.4% at October end versus 15.1% at July end (release), 10.8% at January end (10-Q). Difference 17.4-15.1=2.3 percentage points; not IAM ARR dollar growth or share of GAAP quarterly revenue.",
+    "Release ARR definition: annualised active contract values, assumes expiring contracts renew unchanged, excludes nonrecurring components; total ARR reported annually. Article does not extrapolate undisclosed quarterly ARR dollars or identify migration/new-spending split.",
+    "Prepared earnings remarks p7: direct-customer dollar net retention over 103%, improved sequentially and year over year; retention gains majority of improvement with expansion playing larger role. Article applies metric only to direct customers and distinguishes management attribution from inference.",
+    "Prepared remarks: over 1,300 customers with ACV above $300,000, nearly 15% year-over-year increase; more than one third IAM customers. Article does not ascribe all large-account growth to IAM.",
+    "Release revenue $896.906m versus $818.350m, +9.6% rounded; free cash flow $330.7m. Compound calculation 330.7/896.906=36.8712%, reported approximately 37%; not IAM margin or GAAP profit.",
+    "10-Q: one operating/reportable segment; subscription costs include third-party AI infrastructure. Subscriptions generally invoiced annually in advance and revenue recognised over time. No claim AI costs by themselves make IAM uneconomic.",
+    "Release FY2027 exit IAM share guidance 19-20%; total ARR growth guidance 9-9.25%. Clearly management forecasts, not realised growth."
+  ],
+  "direct_source_inspection": {
+    "status": "completed",
+    "date": "2026-12-05",
+    "method": "Primary pages opened and read directly; earnings PDFs read directly; downloaded HTML independently examined for values and context.",
+    "downloaded_primary_document_sha256": {
+      "docu_release.html": "b2f4c07d37b861d68c6765f44b508ea8cee58093a2db1da19872c3c400b662cc",
+      "docu10q.html": "04a8fb17076e30c22b91931fa47a45efcaaaf086c2d1463b759024fb00b58e22"
+    }
+  },
+  "deduplication": {
+    "status": "checked",
+    "checked_sources": [
+      "EDITORIAL_TOPIC_INDEX.md",
+      "CONTENT_INVENTORY.md",
+      "data/content-inventory.json",
+      "content/wealth actual files",
+      "monitoring/company-publications recent records",
+      "monitoring/compound-workflows recent audit records",
+      "current open PR listing supplied by publication coordinator"
+    ],
+    "finding": "No existing article with the selected company/event/thesis. Prior 3-4 December company batches excluded; concurrent Meta and private-company assignments coordinated."
+  },
+  "candidate_review": [
+    "Selected Kroger: digital growth versus core-grocery recovery and differing sales definitions.",
+    "Selected Docusign: IAM ARR mix versus incremental growth and retention.",
+    "Selected UiPath: professional-services gross deficit versus software economics.",
+    "Brown-Forman, Dollar General, Salesforce and Ulta screened out for existing recent coverage.",
+    "SentinelOne screened; stronger distinct category-economic insights selected."
+  ],
+  "image": {
+    "original_sha256": "1e116c8a2e5a5c1d948d4d50c1133c7d24ff09a4f6bf9783baf945de4bc1f25c",
+    "sha256": "48f5fc99ab6b8a6527298d9da2edc89a2be6232363f040191610f41e39b7970d",
+    "dimensions": [
+      1600,
+      900
+    ],
+    "bytes": 290466,
+    "centering": [
+      0.5,
+      1.0
+    ],
+    "original_dimensions": [
+      2944,
+      3020
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:DocuSignHeadquarters.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/9f/DocuSignHeadquarters.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "Coolcaesar, via Wikimedia Commons. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Archival photograph taken 22 August 2017; resized and cropped.",
+    "photographer": "Coolcaesar",
+    "capture_date": "2017-08-22",
+    "asset_path": "compound/site/static/images/evergreen/docusign-iam-arr-incremental-growth.jpg",
+    "original_visually_inspected": true,
+    "final_asset_visually_inspected": true,
+    "rendered_hero_and_social_pending": true
+  },
+  "checks": {
+    "body_word_count": 846,
+    "local_photo_metadata": "complete",
+    "arithmetic": "recomputed independently using Decimal in preparation pass; rounded amounts and periods checked",
+    "standard_ads": "Master switch remains off; no ad-fill or runtime activation claimed",
+    "social_posting": "disabled",
+    "stock_profile": "Existing KR profile only; DOCU and PATH have no current profile and no invented profile link"
+  },
+  "status": "prepared_pending_build_ci_publication",
+  "publication_state": "prepared",
+  "verified_live": false,
+  "human_reviewed": false,
+  "editorial_review_status": "pending",
+  "new_articles_published": 0,
+  "release_gates_pending": [
+    "integrated build and rendered-image verification",
+    "exact-head test and performance CI",
+    "merge and production deployment",
+    "live canonical, images, sitemap, discovery and applicable profile backlinks"
+  ],
+  "independent_editorial_qa": {
+    "status": "passed",
+    "reviewer": "Separate irish_pia agent",
+    "human_reviewed": false,
+    "date": "2026-12-05",
+    "scope": "Direct inspection of all primary sources, fiscal periods, units, metric definitions, independent Decimal arithmetic and economic interpretation.",
+    "minor_correction": "Docusign wording changed from pay annually in advance to typically billed annually in advance to match 10-Q invoice language."
+  },
+  "article_sha256": "0403429eb907a21cfa86b25cf2851f86070bea658daf3f5292539224130fd826"
+}

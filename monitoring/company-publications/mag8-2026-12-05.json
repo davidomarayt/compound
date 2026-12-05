@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Europe/Dublin",
+  "series": "mag8",
+  "ticker": "META",
+  "company": "Meta Platforms, Inc.",
+  "status": "prepared_pending_build_ci_and_publication",
+  "story_fingerprint": "META-2026Q3-RD-headcount-RSU-cost-bridge",
+  "selection": "Meta last featured 27 November, followed by LLY on 28 November, AAPL on 29 November, GOOGL on 30 November, AMZN on 1 December, MSFT on 2 December, NVDA on 3 December and TSLA on 4 December. No existing 5 December Mag 8 or legacy record at start; the public-company batch (KR, DOCU, PATH) does not overlap.",
+  "article_path": "content/wealth/meta-research-costs-headcount.md",
+  "canonical_url": "https://compound.ie/wealth/meta-research-costs-headcount/",
+  "new_articles_published": 0,
+  "canonical_updates_published": 0,
+  "duplicate_check": {
+    "indexes": [
+      "EDITORIAL_TOPIC_INDEX.md",
+      "CONTENT_INVENTORY.md",
+      "data/content-inventory.json"
+    ],
+    "related_articles_read": [
+      "content/wealth/meta-advertising-growth-ai-cash-flow.md",
+      "content/wealth/meta-advertising-ai-spending-earnings.md",
+      "content/wealth/meta-class-c-pause-funding.md",
+      "content/wealth/meta-ai-advertising-returns-2026.md",
+      "content/wealth/meta-reality-labs-loss-bridge.md"
+    ],
+    "finding": "Existing pieces cover advertising/cash flow, liquidity, Reality Labs and financing. New question is technical workforce reduction versus R&D costs, with RSU bridge and separate quarter/year comparisons."
+  },
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+      "type": "Form 10-Q",
+      "issuer_cik": 1326801,
+      "period_end": "2026-09-30",
+      "inspected_sections": [
+        "R&D MD&A",
+        "Note11 RSU expense"
+      ],
+      "claims": [
+        "Q3 R&D 20054m versus15144m USD; engineering/technical headcount down16%.",
+        "R&D RSU6515m versus4814m; higher compensation mainly stockawards, offset by headcount; infrastructure and third-party AI-token costs also contribute.",
+        "Unrecognized company-wide RSU expense75.59bn atSeptember30, weighted-average recognition aboutthree years; June comparison79.79bn preserved."
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026050705/meta-20260630.htm",
+      "type": "Form 10-Q",
+      "issuer_cik": 1326801,
+      "period_end": "2026-06-30",
+      "inspected_sections": [
+        "R&D MD&A",
+        "RSU expense and unrecognizedbalance"
+      ],
+      "claims": [
+        "Q2R&D21656m and R&D RSU6760m USD; severance cited.",
+        "Unrecognized companywide RSUexpense79.79bn atJune30; weightedaverage recognition3years, not evenannual payments."
+      ]
+    },
+    {
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx",
+      "type": "Issuer earnings release",
+      "published": "2026-10-21",
+      "claims": [
+        "Revenuegrowth26%, groupheadcount66775 down15% YoY; distinguish group fromtechnical denominator."
+      ]
+    }
+  ],
+  "arithmetic": {
+    "q3_rd_growth_pct": 32.42208135235076,
+    "rsu_share_of_rd_increase_pct": 34.64358452138493,
+    "non_rsu_residual_2025_musd": 10330,
+    "non_rsu_residual_2026_musd": 13539,
+    "rd_sequential_change_pct": -7.397487994089403,
+    "rd_rsu_sequential_change_pct": -3.624260355029585
+  },
+  "editorial_checks": [
+    "Reported inputs distinguished from Compound calculations and interpretation.",
+    "No invented cost per employee or claim that all R&D funds a single AI product.",
+    "RSU remainder is not called cash payroll; headcount populations remain distinct.",
+    "Analysis dated 5 December, without implying a new redundancy announcement.",
+    "No Q4 figures inferred by annual subtraction; separately reported three-month columns used."
+  ],
+  "image": {
+    "path": "compound/site/static/images/evergreen/meta-research-costs-headcount.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Facebook_Headquarters_Menlo_Park.jpg",
+    "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Facebook_Headquarters_Menlo_Park.jpg/1280px-Facebook_Headquarters_Menlo_Park.jpg",
+    "creator": "LPS.1",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "capture_date": "2013-03-23",
+    "archival": true,
+    "commons_crop_credit": "Soerfm",
+    "visual_inspection": "Original pixels show the campus entrance and historic Facebook sign. The archival label is accurate. Independently inspected by the public-company reviewer; rendered social crop check remains pending.",
+    "unique_source_in_repository": true,
+    "sha256": "d56d3e9753cecede4621fe3cc003b92ec9a7c141f2d81ef08a18bd3e5ac4977a",
+    "dimensions": [
+      1280,
+      623
+    ],
+    "bytes": 219920
+  },
+  "ads": "Site master remains false; no advertising configuration changed.",
+  "human_reviewed": false,
+  "independent_editorial_qa": {
+    "status": "passed",
+    "reviewer": "independent automated public-company research agent",
+    "checks": [
+      "Q3 and Q2 primary SEC filings and earnings release inspected",
+      "All cost-bridge, year-over-year and sequential arithmetic independently recomputed",
+      "Five related Meta articles checked for duplicate intent",
+      "Actual licensed archival photograph and Commons provenance verified"
+    ],
+    "human_reviewed": false
+  },
+  "release_gates_pending": [
+    "Production build and rendered image checks",
+    "Exact-head test and performance CI",
+    "Expected-head merge and Pages deployment",
+    "Live canonical, social asset, sitemap and discovery verification"
+  ],
+  "article_sha256": "9f70a2a0feb3a6746063549057bb714e1458e7dc1639740a86568c55045bb14f"
+}

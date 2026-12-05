@@ -20,7 +20,7 @@
       "sector": "Artificial intelligence",
       "market": "United States",
       "tv_symbol": "NASDAQ:ANT",
-      "summary": "Claude AI models and enterprise APIs; Nasdaq-listed as ANT since 19 November 2026. The 20 November IPO close confirmed a $93.5bn gross Class A share sale and separate $26bn Class N strategic placement; sale proceeds are not revenue. Smartsheet added support for Claude auto-connect on 1 December, simplifying approved access for Team and Enterprise organisations; financial effects were not quantified. On 2 December it published selected internal-review excerpts about its August risk report, whose evidence coverage ends on 15 July; the release is not a new assessment of every current deployment. On 3 December NIST said it remained confident in its post-quantum cryptography standards after assessing Anthropic research and urged faster migration; a revised deprecation timetable for quantum-vulnerable standards was still pending.",
+      "summary": "Claude AI models and enterprise APIs; Nasdaq-listed as ANT since 19 November 2026. The 20 November IPO close confirmed a $93.5bn gross Class A share sale and separate $26bn Class N strategic placement; sale proceeds are not revenue. Smartsheet added support for Claude auto-connect on 1 December, simplifying approved access for Team and Enterprise organisations; financial effects were not quantified. On 2 December it published selected internal-review excerpts about its August risk report, whose evidence coverage ends on 15 July; the release is not a new assessment of every current deployment. On 3 December NIST said it remained confident in its post-quantum cryptography standards after assessing Anthropic research and urged faster migration; a revised deprecation timetable for quantum-vulnerable standards was still pending. Its 4 December file-check beta can refuse covered Enterprise uploads before storage; documented product exclusions and customer-operated enforcement limit its coverage.",
       "source": "https://www.nasdaq.com/newsroom/anthropic-marks-ipo-at-nasdaq",
       "website": "https://www.anthropic.com/",
       "historical_private_slug": "anthropic",
@@ -140,7 +140,7 @@
       "slug": "openai",
       "name": "OpenAI",
       "sector": "Artificial intelligence",
-      "summary": "Privately held AI model and enterprise platform provider; on 22 November its chief scientist proposed shared cross-lab pretraining-loss measurements to inform future safety thresholds, without an agreed development cap. Its voice API offers active and standby prices of $0.05 and $0.02 per minute for qualifying WebRTC sessions. It shut Agent Builder, the Evals API and stored prompts on 30 November 2026; new self-serve fine-tuning jobs end on 15 December 2026. Its 1 December AWS expansion adds a targeted Daybreak credit programme and joint engineering support; the programme does not establish recurring revenue. Its 2 December Salesforce expansion adds beta sales, marketing and revenue workflows in ChatGPT while retaining Salesforce permissions and approvals; contract value and realised returns were not disclosed. Its 2 December study reported frontier-model requests per active business user rising 3.5 times from April to November, versus 1.4 times for all requests; those usage measures do not establish revenue or profit growth.",
+      "summary": "Privately held AI model and enterprise platform provider; on 22 November its chief scientist proposed shared cross-lab pretraining-loss measurements to inform future safety thresholds, without an agreed development cap. Its voice API offers active and standby prices of $0.05 and $0.02 per minute for qualifying WebRTC sessions. It shut Agent Builder, the Evals API and stored prompts on 30 November 2026; new self-serve fine-tuning jobs end on 15 December 2026. Its 1 December AWS expansion adds a targeted Daybreak credit programme and joint engineering support; the programme does not establish recurring revenue. Its 2 December Salesforce expansion adds beta sales, marketing and revenue workflows in ChatGPT while retaining Salesforce permissions and approvals; contract value and realised returns were not disclosed. Its 2 December study reported frontier-model requests per active business user rising 3.5 times from April to November, versus 1.4 times for all requests; those usage measures do not establish revenue or profit growth. On 2 December dots expanded to Plus and the EEA, UK and Switzerland; the launch did not quantify incremental retention, revenue or margins.",
       "website": "https://openai.com/",
       "latest_development": {
         "date": "2026-11-22",
@@ -176,7 +176,7 @@
       "slug": "stripe",
       "name": "Stripe",
       "sector": "Payments infrastructure",
-      "summary": "Payments infrastructure, bank-embedded merchant acceptance, financial services and software tooling.",
+      "summary": "Payments infrastructure, bank-embedded merchant acceptance, financial services and software tooling. Its 2 December managed stablecoin card programme adds operations and support for platforms; collected interchange must be assessed against the full programme costs.",
       "website": "https://stripe.com/",
       "latest_development": {
         "date": "2026-11-24",
