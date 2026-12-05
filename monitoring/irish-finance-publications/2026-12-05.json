@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Europe/Dublin",
+  "edition": "morning",
+  "trigger": "Publisher requested immediate execution and publication of existing workflows",
+  "news_search_cutoff": "2026-12-05T15:19:02.467610+00:00",
+  "maximum_new_articles": 3,
+  "selected_new_articles": 2,
+  "selected_canonical_updates": 1,
+  "confirmed_live_new_articles": 0,
+  "confirmed_live_substantive_updates": 0,
+  "status": "prepared_pending_release",
+  "base_commit": "b4ea3fb85bc17198ab5681c438cb79ac007fbe11",
+  "deduplication": {
+    "inputs": [
+      "AGENTS.md",
+      "EDITORIAL_TOPIC_INDEX.md",
+      "CONTENT_INVENTORY.md",
+      "data/content-inventory.json",
+      "Current wealth articles",
+      "Irish publication ledgers: 21 November through 4 December",
+      "Root open-PR review"
+    ],
+    "decision": "The APP-fraud provider-response question is distinct from the ECB consumer payments survey and deposit-clone warning. The national-accounts period and household interpretation is distinct from retail volumes and unemployment coverage. The Census recruitment extension belongs in the existing canonical.",
+    "prior_publications": "The 4 December Irish ledger and root aggregate verification record two new articles and one update as verified live. No duplicate recovery article was created."
+  },
+  "articles": [
+    {
+      "topic": "Central Bank 4 December APP fraud review: recovery, conditional compensation and complaint routes",
+      "fingerprint": "20261205-irish-bank-transfer-scam-refund-review",
+      "source_path": "content/wealth/irish-bank-transfer-scam-refund-review.md",
+      "canonical_url": "https://compound.ie/news/irish-bank-transfer-scam-refund-review/",
+      "edition": "morning",
+      "action": "new_article",
+      "status": "prepared_pending_independent_qa_ci_and_live_verification",
+      "primary_sources": [
+        "https://www.centralbank.ie/news/article/press-release-firms-must-do-more-to-protect-customers-as-payment-fraud-continues-to-rise-4-december-2026",
+        "https://www.centralbank.ie/consumer-hub/explainers/how-can-i-avoid-a-financial-services-scam",
+        "https://www.centralbank.ie/consumer-hub/consumer-protection-code/consumer-protection-code-scams-fraud",
+        "https://www.fspo.ie/make-a-complaint/how-to-make-a-complaint-to-your-provider/financial-services-provider/",
+        "https://www.centralbank.ie/contact-us/complaints-against-a-financial-service-provider"
+      ],
+      "claim_checks": [
+        "The 4 December review concerns customer-authorised transfers induced by fraud. Expectations include prompt investigation without waiting for a complaint, assessment of control failures and individual vulnerability, clear decisions and progress updates. No automatic universal reimbursement is claimed.",
+        "Recovery of transferred funds and compensation for a provider failure are distinguished. The illustrative calculation €3,000 − €500 = €2,500 is not a forecast or compensation entitlement.",
+        "FSPO guidance: complain to the provider first, obtain a final response, and contact FSPO after difficulty obtaining the response for 40 working days or non-engagement. This is not a waiting period for reporting active fraud.",
+        "The Central Bank generally does not decide individual customer complaints. The article distinguishes a complaint about a regulated payment provider from a claim against an unregulated scammer.",
+        "Aggregate APP value/share was deliberately not reused: the December release reports €74.8m / 45%, while the September overall total of €179.04m does not arithmetically produce 45%. This consumer-process story does not need the unresolved denominator."
+      ],
+      "word_count": 861,
+      "image": {
+        "local_path": "compound/site/static/images/evergreen/irish-bank-transfer-scam-refund-review.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:North_Wall,_Dublin_in_2019.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/North_Wall%2C_Dublin_in_2019.jpg",
+        "photographer": "Metro Centric",
+        "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+        "capture_date": "2019-06-08",
+        "archival_label_visible": true,
+        "licence_evidence": "Commons file page and EXIF metadata checked; NorthWall photo Flickr licence reviewed20December2019; HenryStreet is photographer ownwork. Different source URLs from all existing repository cover metadata.",
+        "dimensions": [
+          1600,
+          1067
+        ],
+        "sha256": "b782694fd268ec6667df3258cc1ad0cd3eb235f307fd06a9f6588ff9eb8a19f1",
+        "original_sha256": "e1d2a8b1038066c6978cc40b403ee8b1947bcccf76d89e45ddade449d9656ac5",
+        "actual_photo_visually_inspected": true,
+        "rendered_hero_and_social_pending": true,
+        "processing": "EXIF transpose, RGB conversion and LANCZOS downsize without synthetic alteration; JPEG quality91. Full composition retained."
+      },
+      "human_reviewed": false,
+      "verified_live": false
+    },
+    {
+      "topic": "CSO Q3 national accounts: headline GDP vs underlying spending and household interpretation",
+      "fingerprint": "20261205-ireland-gdp-household-spending-q3-2026",
+      "source_path": "content/wealth/ireland-gdp-household-spending-q3-2026.md",
+      "canonical_url": "https://compound.ie/news/ireland-gdp-household-spending-q3-2026/",
+      "edition": "morning",
+      "action": "new_article",
+      "status": "prepared_pending_independent_qa_ci_and_live_verification",
+      "primary_sources": [
+        "https://www.cso.ie/en/csolatestnews/pressreleases/2026pressreleases/pressstatementquarterlynationalaccountsandinternationalaccountsq32026/",
+        "https://www.cso.ie/en/releasesandpublications/ep/p-na/quarterlynationalaccountsquarter32026/keyfindings/",
+        "https://www.cso.ie/en/releasesandpublications/ep/p-na/quarterlynationalaccountsquarter32026/domesticdemand/",
+        "https://www.cso.ie/en/releasesandpublications/ep/p-na/quarterlynationalaccountsquarter32026/backgroundnotes/",
+        "https://www.cso.ie/en/releasesandpublications/ep/p-na/quarterlynationalaccountsquarter32026/compensationofemployees/"
+      ],
+      "claim_checks": [
+        "4 December, 11am release. Q3 July–September versus Q2 quarterly growth: GDP 5.9%, modified domestic demand 0.5%, personal consumption 0.8%.",
+        "First nine months compared with the same 2025 period: GDP −2.9%; MDD +3.3%; personal spending +2.9%. These are not single-quarter year-on-year rates or annualised forecasts.",
+        "Table 5.1: personal consumption +0.8%, government consumption −0.1%, modified fixed capital formation +0.1%; constant-price chain-linked measures referenced to 2024 and seasonally adjusted. No unweighted averaging or nominal household-receipt interpretation.",
+        "MDD excludes specified intellectual-property and aircraft globalisation effects and includes personal, government and investment spending. It is not typical family income. The GDP definition was checked in the background notes.",
+        "The compensation-of-employees chapter describes a 3.4% real seasonally adjusted increase in terms of labour quantity and workforce composition. It is not represented as an individual take-home pay rise.",
+        "The preliminary GDP estimate of 5.5% published on 29 October was revised to 5.9%. The hypothetical index: 100 falls to 90, then 90 × 1.059 = 95.31. Explicitly not an actual Irish GDP series."
+      ],
+      "word_count": 881,
+      "image": {
+        "local_path": "compound/site/static/images/evergreen/ireland-gdp-household-spending-q3-2026.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Henry_Street_2,_Dublin.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Henry_Street_2%2C_Dublin.jpg",
+        "photographer": "Tahir mq",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "capture_date": "2018-06-28",
+        "archival_label_visible": true,
+        "licence_evidence": "Commons file page and EXIF metadata checked; NorthWall photo Flickr licence reviewed20December2019; HenryStreet is photographer ownwork. Different source URLs from all existing repository cover metadata.",
+        "dimensions": [
+          1600,
+          900
+        ],
+        "sha256": "8086d85cab32b7f6dea33036505570a77a6c88fd4e01f2c76cf9317535a9b31d",
+        "original_sha256": "ab6365df6141249ec376a19ea58c75052e6f2efd9faa3e0d11f15dbf766eac7b",
+        "actual_photo_visually_inspected": true,
+        "rendered_hero_and_social_pending": true,
+        "processing": "EXIF transpose, RGB conversion and LANCZOS downsize without synthetic alteration; JPEG quality91. Full composition retained."
+      },
+      "human_reviewed": false,
+      "verified_live": false
+    },
+    {
+      "topic": "CSO regional recruitment extension announced 4 December: closing 11 December at 2pm",
+      "fingerprint": "20261205-census2027-regional-extension-11dec-2pm",
+      "source_path": "content/wealth/census-2027-field-support-officer-jobs.md",
+      "canonical_url": "https://compound.ie/news/census-2027-field-support-officer-jobs/",
+      "edition": "morning",
+      "action": "substantive_canonical_update",
+      "status": "prepared_pending_independent_qa_ci_and_live_verification",
+      "primary_sources": [
+        "https://www.cso.ie/en/csolatestnews/pressreleases/2026pressreleases/pressstatement-census2027extendsrecruitmentcampaignforpartsofireland/",
+        "https://www.census.ie/roles/the-census-field-support-officer/index.html"
+      ],
+      "claim_checks": [
+        "The CSO 4 December announcement says the national window closed; the extension covers Donegal, Mayo, West Galway, Clare, Limerick, Kerry, West Cork, Tipperary and all Gaeltacht communities.",
+        "The official role HTML returned HTTP 200 and confirms Friday 11 December at 2PM; eight weeks from 5 April to 28 May; 18 hours, mainly evenings and weekends; over €3,000 plus an allowance; 450–850 households; a mobile app; and the wording over 18.",
+        "The original 23 November publication date is retained. The regional window replaces the stale 4 December deadline and cap-derived applicant-to-job discussion. The total 3,850 is not a remaining-vacancy count.",
+        "Arithmetic retained: 18 × 8 = 144; €3,000 ÷ 144 = €20.8333. A floor comparison, not the contractual hourly rate or net pay."
+      ],
+      "existing_image_preserved": true,
+      "human_reviewed": false,
+      "verified_live": false,
+      "direct_source_evidence": {
+        "url": "https://www.census.ie/roles/the-census-field-support-officer/index.html",
+        "http_status": 200,
+        "sha256": "73984f65c483d17e9df8729723dbef337d59b4ab6952b03b7670ed9b85aa7c2a",
+        "retrieval": "Public official role-page HTML; exact phrases inspected. Web search opener failed, direct HTTP succeeded.",
+        "deadline_text": "The closing date is Friday 11 December at 2PM.",
+        "pay_text": "The rate of pay for the full duration will be over €3,000 plus an allowance."
+      },
+      "word_count": 810
+    }
+  ],
+  "skipped": [
+    {
+      "topic": "Third new article",
+      "reason": "The fresh Census recruitment change belongs in the existing canonical. Two distinct new articles and one substantive update were selected without quota padding."
+    },
+    {
+      "topic": "Christmas welfare collection calendar",
+      "reason": "The 30 November SI No. 627 is older than 48 hours and does not establish the full Christmas/New Year collection calendar. The prior run held this lead. No newly verified material calendar update was found."
+    },
+    {
+      "topic": "November Live Register",
+      "reason": "Current unemployment and jobseeker coverage already exists; the selected new stories answer different household questions."
+    }
+  ],
+  "advertising": {
+    "master_switch": "adsense.enabled=false",
+    "unchanged": true
+  },
+  "independent_editorial_qa": "pending_root_assigned_review",
+  "release_gates_pending": [
+    "Independent editorial QA",
+    "Production build and rendered image/link checks",
+    "Exact-head test and performance CI",
+    "Expected-head merge",
+    "GitHub Pages deployment",
+    "Public canonical, social image and sitemap verification"
+  ],
+  "human_reviewed": false,
+  "independent_automated_review": {
+    "reviewer": "private_company agent",
+    "human_review": false,
+    "status": "passed",
+    "scope": [
+      "Bank-transfer fraud article: Central Bank 4 December review, scam/recovery and complaints guidance; FSPO provider-complaint process.",
+      "GDP article: CSO press statement, key findings, domestic-demand, compensation, background and preliminary estimate pages.",
+      "Census canonical update: CSO regional extension and saved official role HTML, including 2pm 11 December deadline, 5 April to 28 May contract, 18 hours weekly, 450–850 homes and age requirement."
+    ],
+    "arithmetic": "Independently checked; passed.",
+    "correction_resolved": "Census pay paragraph now consistently says more than €3,000, plus an allowance.",
+    "publication_gate": "Editorial automated source review passed; release and live verification remain owned by the parent run."
+  }
+}

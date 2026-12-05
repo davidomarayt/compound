@@ -1659,7 +1659,7 @@
         "status": "published"
       },
       {
-        "title": "Census 2027 Jobs Open: What the €3,000 Eight-Week Role Involves",
+        "title": "Census 2027 Jobs: Deadline Extended to 11 December in Selected Areas",
         "url": "/news/census-2027-field-support-officer-jobs/",
         "source": "content/wealth/census-2027-field-support-officer-jobs.md",
         "kind": "Editorial article / guide",
@@ -1921,6 +1921,26 @@
           "anthropic",
           "enterprise-software",
           "artificial-intelligence"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Claude's New File Checks Put Enterprise AI's Limits in Plain Sight",
+        "url": "/wealth/anthropic-file-checks-enterprise-security-economics/",
+        "source": "content/wealth/anthropic-file-checks-enterprise-security-economics.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "anthropic-file-checks-enterprise-security-economics",
+        "date": "2026-12-05",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "company-anthropic",
+          "stock-ant",
+          "anthropic",
+          "artificial-intelligence",
+          "enterprise-software"
         ],
         "status": "published"
       },
@@ -2354,6 +2374,26 @@
           "ev",
           "home-energy",
           "ireland"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Docusign’s IAM shift is accelerating. How much is new growth?",
+        "url": "/wealth/docusign-iam-arr-incremental-growth/",
+        "source": "content/wealth/docusign-iam-arr-incremental-growth.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "docusign-iam-arr-incremental-growth",
+        "date": "2026-12-05",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "stock-docu",
+          "docu",
+          "software",
+          "ai"
         ],
         "status": "published"
       },
@@ -4518,6 +4558,26 @@
         "status": "published"
       },
       {
+        "title": "Ireland’s GDP Jumped 5.9%. Household Spending Tells a Quieter Story.",
+        "url": "/news/ireland-gdp-household-spending-q3-2026/",
+        "source": "content/wealth/ireland-gdp-household-spending-q3-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ireland-gdp-household-spending-q3-2026",
+        "date": "2026-12-05",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "economy",
+          "gdp",
+          "household-finances",
+          "cso",
+          "cost-of-living"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Ireland’s Poultry Housing Order Is Now in Force: What Backyard Hen Owners Must Do",
         "url": "/news/ireland-poultry-housing-order-bird-flu-2026/",
         "source": "content/wealth/ireland-poultry-housing-order-bird-flu-2026.md",
@@ -4996,6 +5056,26 @@
           "stocks",
           "company-research",
           "keys"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Kroger’s digital business is growing. The grocery recovery is still the test.",
+        "url": "/wealth/kroger-digital-growth-grocery-recovery/",
+        "source": "content/wealth/kroger-digital-growth-grocery-recovery.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "kroger-digital-growth-grocery-recovery",
+        "date": "2026-12-05",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "stock-kr",
+          "kr",
+          "grocery",
+          "retail"
         ],
         "status": "published"
       },
@@ -5558,6 +5638,27 @@
           "company-research",
           "meta",
           "mag8-analysis"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Meta's Research Bill Rose 32% as Technical Headcount Fell. What Explains the Gap?",
+        "url": "/wealth/meta-research-costs-headcount/",
+        "source": "content/wealth/meta-research-costs-headcount.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "meta-research-costs-headcount",
+        "date": "2026-12-05",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "mag7-research",
+          "mag8-research",
+          "stock-meta",
+          "meta",
+          "accounting",
+          "artificial-intelligence"
         ],
         "status": "published"
       },
@@ -6397,6 +6498,25 @@
           "company-openai",
           "openai",
           "cybersecurity"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "OpenAI Brings Dots to Plus. The Commercial Test Is Paid Retention",
+        "url": "/wealth/openai-dots-plus-retention-compute-economics/",
+        "source": "content/wealth/openai-dots-plus-retention-compute-economics.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "openai-dots-plus-retention-compute-economics",
+        "date": "2026-12-05",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "company-openai",
+          "openai",
+          "artificial-intelligence",
+          "subscriptions"
         ],
         "status": "published"
       },
@@ -7867,6 +7987,25 @@
         "status": "published"
       },
       {
+        "title": "Scammed by Bank Transfer? What Irish Banks Must Investigate Before Refusing a Refund",
+        "url": "/news/irish-bank-transfer-scam-refund-review/",
+        "source": "content/wealth/irish-bank-transfer-scam-refund-review.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "irish-bank-transfer-scam-refund-review",
+        "date": "2026-12-05",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "banking",
+          "fraud",
+          "consumer-rights",
+          "household-finances"
+        ],
+        "status": "published"
+      },
+      {
         "title": "School Transport Fees 2027: Government Reviews €350 School Bus Charge",
         "url": "/news/ireland-school-transport-fees-2027/",
         "source": "content/wealth/ireland-school-transport-fees-2027.md",
@@ -8365,6 +8504,25 @@
         "status": "published"
       },
       {
+        "title": "Stripe's Managed Stablecoin Cards Put the Costs Behind Interchange in Focus",
+        "url": "/wealth/stripe-managed-stablecoin-card-interchange-economics/",
+        "source": "content/wealth/stripe-managed-stablecoin-card-interchange-economics.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "stripe-managed-stablecoin-card-interchange-economics",
+        "date": "2026-12-05",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "company-stripe",
+          "stripe",
+          "payments",
+          "stablecoins"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Taking clopidogrel: what should I tell my dentist or surgical team?",
         "url": "/health/medicines/clopidogrel/",
         "source": "content/health/clopidogrel.md",
@@ -8774,6 +8932,27 @@
           "stocks",
           "company-research",
           "uber"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "UiPath’s software margins are strong. Implementation work still costs more than it earns.",
+        "url": "/wealth/uipath-professional-services-software-margins/",
+        "source": "content/wealth/uipath-professional-services-software-margins.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "uipath-professional-services-software-margins",
+        "date": "2026-12-05",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "stock-path",
+          "path",
+          "software",
+          "automation",
+          "ai"
         ],
         "status": "published"
       },

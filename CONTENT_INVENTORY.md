@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 537
+- Published editorial articles and guides: 546
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -117,7 +117,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 415
+## Wealth articles and guides — 424
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [A 2-Point Rate Shock Could Add Over €200 for One in Five Exposed Mortgage Borrowers](https://compound.ie/news/irish-mortgage-rate-stress-central-bank-2026/)
@@ -191,7 +191,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Capital Gains Tax in Ireland: How Much CGT Do You Pay?](https://compound.ie/wealth/capital-gains-tax-ireland/)
 - [Caterpillar Earnings: Why the Margin Matters More Than the Sales Headline](https://compound.ie/wealth/caterpillar-margin-growth/)
 - [CEG vs SRESS in Ireland: which solar export route fits your project?](https://compound.ie/wealth/ceg-vs-sress-ireland/)
-- [Census 2027 Jobs Open: What the €3,000 Eight-Week Role Involves](https://compound.ie/news/census-2027-field-support-officer-jobs/)
+- [Census 2027 Jobs: Deadline Extended to 11 December in Selected Areas](https://compound.ie/news/census-2027-field-support-officer-jobs/)
 - [Chagee’s company-owned tea shops supplied 88% of its extra revenue. Is the change worth the cost?](https://compound.ie/wealth/chagee-company-owned-store-growth/)
 - [Changing Jobs and Pension Transfers in Ireland](https://compound.ie/wealth/changing-jobs-transfer-pension-ireland/)
 - [ChatGPT Space Comes to Plus: Can Collaboration Turn OpenAI's Consumer Users Into Teams?](https://compound.ie/wealth/openai-chatgpt-space-plus-rollout-collaboration-economics/)
@@ -204,6 +204,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Cisco’s AI Growth Comes With a $21.9 Billion Supply Commitment. Is the Risk Worth It?](https://compound.ie/wealth/cisco-ai-network-supply-commitments/)
 - [Claude Apps: How to Install Claude Artifacts on Mac and Windows](https://compound.ie/wealth/claude-apps-install-artifacts-mac-windows/)
 - [Claude Auto-Connect Removes a Login Barrier. Can It Turn Paid Seats Into Useful Work?](https://compound.ie/wealth/anthropic-claude-auto-connect-enterprise-adoption/)
+- [Claude's New File Checks Put Enterprise AI's Limits in Plain Sight](https://compound.ie/wealth/anthropic-file-checks-enterprise-security-economics/)
 - [Claude's November Outages Exposed a Hidden Cost of AI Agents: Missed Work](https://compound.ie/wealth/anthropic-claude-outage-enterprise-agent-reliability-november-2026/)
 - [Clonmel Credit Union’s 20% rebate: what members should expect on 4 December](https://compound.ie/news/clonmel-credit-union-rebate/)
 - [Closing on a House in Ireland: Keys, First Payments and What Comes Next](https://compound.ie/wealth/closing-buying-home-ireland/)
@@ -224,6 +225,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Do I pay tax on solar export payments in Ireland?](https://compound.ie/wealth/tax-on-solar-export-payments-ireland/)
 - [Do Solar Panels Work in Winter in Ireland? Monthly Output and Savings](https://compound.ie/wealth/solar-panels-winter-ireland/)
 - [Do you actually need a battery with solar panels in Ireland?](https://compound.ie/wealth/solar-panels-vs-battery-ireland/)
+- [Docusign’s IAM shift is accelerating. How much is new growth?](https://compound.ie/wealth/docusign-iam-arr-incremental-growth/)
 - [Dollar General’s tariff boost faded. Why did operating profit still rise 12%?](https://compound.ie/wealth/dollar-general-tariff-margin-recovery/)
 - [Duke Energy Is Spending $12.6 Billion Before the New Load Arrives. Who Funds the Gap?](https://compound.ie/wealth/duke-energy-capital-spending-load-growth/)
 - [Dycom’s record backlog is not yet turning into cash](https://compound.ie/wealth/dycom-receivables-cash-conversion/)
@@ -303,6 +305,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Ireland's Typical First-Time Buyer Now Has €82,600 Income and Is 36](https://compound.ie/news/first-time-buyers-ireland-income-age-help-to-buy-2024/)
 - [Ireland's Wage Bill Reached €165.2bn — but That Is Not a 4.4% Pay Rise](https://compound.ie/news/ireland-wage-bill-2025-pay-rise-meaning/)
 - [Ireland's €73.1bn Social-Protection Total: Cash, Care and Housing Explained](https://compound.ie/news/irish-social-protection-2025-cash-services/)
+- [Ireland’s GDP Jumped 5.9%. Household Spending Tells a Quieter Story.](https://compound.ie/news/ireland-gdp-household-spending-q3-2026/)
 - [Ireland’s Poultry Housing Order Is Now in Force: What Backyard Hen Owners Must Do](https://compound.ie/news/ireland-poultry-housing-order-bird-flu-2026/)
 - [Ireland’s short-term letting register is open: fees and deadlines for hosts](https://compound.ie/news/irish-short-term-let-register-december-2026/)
 - [Irish deposit savers warned about a clone using BNP Paribas’s Dublin details](https://compound.ie/news/irish-deposit-clone-warning/)
@@ -326,6 +329,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Jensen Huang Returns as Nvidia CEO as NVDA Shares Surge](https://compound.ie/news/jensen-huang-willing-return-nvidia-ceo-nvda-2026/)
 - [Jobseeker penalty would rise from €90 to €100 under Social Welfare Bill](https://compound.ie/news/jobseeker-penalty-social-welfare-bill-2026/)
 - [Keysight’s AI Orders Are Surging. How Much Growth Is Truly Organic?](https://compound.ie/wealth/keysight-ai-orders-capacity/)
+- [Kroger’s digital business is growing. The grocery recovery is still the test.](https://compound.ie/wealth/kroger-digital-growth-grocery-recovery/)
 - [Lam Research Earnings: Strong Growth Meets an Even Higher Bar](https://compound.ie/wealth/lam-research-earnings-growth-expectations/)
 - [LEGO has the cash for a €1 billion factory. What will Portugal have to deliver?](https://compound.ie/wealth/lego-portugal-capacity/)
 - [LEGO's Las Vegas F1 Race Was a Marketing Spectacle. Can the 2027 Sets Convert It Into Sales?](https://compound.ie/wealth/lego-formula-one-las-vegas-race-2027-product-licensing-economics/)
@@ -349,6 +353,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Meta Stock Guide: Advertising, AI, Reality Labs and Valuation](https://compound.ie/wealth/meta-ai-advertising-returns-2026/)
 - [Meta's advertising engine is growing. Is enough cash reaching shareholders?](https://compound.ie/wealth/meta-advertising-growth-ai-cash-flow/)
 - [Meta's Reality Labs lost less. What did the Quest business contribute?](https://compound.ie/wealth/meta-reality-labs-loss-bridge/)
+- [Meta's Research Bill Rose 32% as Technical Headcount Fell. What Explains the Gap?](https://compound.ie/wealth/meta-research-costs-headcount/)
 - [Michael Carrick Sacked? Manchester United Exit Reports and the Financial Risk for $MANU](https://compound.ie/news/michael-carrick-sacked-manchester-united-manu-stock/)
 - [Microsoft 365 outage: Outlook and Teams disruption continues into Friday](https://compound.ie/news/microsoft-365-outage-outlook-teams-november-13-2026/)
 - [Microsoft Stock Guide: Azure, Software, AI and Cash Flow](https://compound.ie/wealth/microsoft-azure-ai-returns-2026/)
@@ -388,6 +393,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [onsemi's Margins Are Recovering. How Much Is AI Doing?](https://compound.ie/wealth/onsemi-margin-recovery-ai-data-centre/)
 - [OpenAI and AWS: From Easier Buying to Subsidised AI Deployment](https://compound.ie/wealth/openai-aws-marketplace-enterprise-procurement-economics/)
 - [OpenAI and Cisco's Shirudo: Can Live Security Protection Reduce the Cost of Waiting for a Patch?](https://compound.ie/wealth/openai-cisco-shirudo-runtime-patch-cost/)
+- [OpenAI Brings Dots to Plus. The Commercial Test Is Paid Retention](https://compound.ie/wealth/openai-dots-plus-retention-compute-economics/)
 - [OpenAI Is Building a Business Channel Inside ChatGPT. Who Captures the Value?](https://compound.ie/wealth/openai-business-agents-chatgpt-merchant-economics-2026/)
 - [OpenAI Launches GPT-6.2 Astra and Sol: The Cost of the New AI Race](https://compound.ie/news/openai-gpt-6-2-astra-sol-pricing-performance-2026/)
 - [OpenAI Says NATO Used Up to 300 Billion Tokens a Month. What Does That Prove?](https://compound.ie/wealth/openai-nato-cybersecurity-300-billion-tokens-economics/)
@@ -452,6 +458,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Sandisk Earnings: AI Storage Surges as an Eight-for-One Split Approaches](https://compound.ie/wealth/sandisk-earnings-ai-storage-stock-split/)
 - [Sanmina’s Revenue Jumped 79% After ZT. How Much of the Cash Conversion Is Durable?](https://compound.ie/wealth/sanmina-zt-cash-conversion/)
 - [Saving for your child in Ireland: tax, ownership and what happens at 18](https://compound.ie/wealth/saving-for-your-child-ireland/)
+- [Scammed by Bank Transfer? What Irish Banks Must Investigate Before Refusing a Refund](https://compound.ie/news/irish-bank-transfer-scam-refund-review/)
 - [School Transport Fees 2027: Government Reviews €350 School Bus Charge](https://compound.ie/news/ireland-school-transport-fees-2027/)
 - [Section 5 Declaration Ireland: How to Confirm If Planning Permission Is Needed](https://compound.ie/wealth/section-5-declaration-ireland/)
 - [Self-Employed Tax in Ireland 2026: Income Tax, USC, PRSI and What to Set Aside](https://compound.ie/wealth/self-employed-tax-ireland-2026-guide/)
@@ -471,6 +478,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [State Pension set for at least €7.50 Budget 2027 rise: what it would mean](https://compound.ie/news/state-pension-increase-budget-2027-ireland/)
 - [Stripe and Deel's Stablecoin Card: Can Keeping Contractor Pay in One App Create More Payment Revenue?](https://compound.ie/wealth/stripe-deel-card-stablecoin-contractor-spending-economics/)
 - [Stripe Is Going Through HSBC's Banking App. Can That Change Small-Business Payments?](https://compound.ie/wealth/stripe-hsbc-tap-to-pay-bank-distribution-small-business/)
+- [Stripe's Managed Stablecoin Cards Put the Costs Behind Interchange in Focus](https://compound.ie/wealth/stripe-managed-stablecoin-card-interchange-economics/)
 - [Tapestry Is Returning $2 Billion While Kate Spade Loses Money. Can Coach Carry Both?](https://compound.ie/wealth/tapestry-coach-kate-spade-capital-returns/)
 - [Tax credits in Ireland explained: what they are and how they work](https://compound.ie/wealth/tax-credits-ireland-explained/)
 - [Temu's EU Promises: What Changes for Irish Shoppers, and What Was Already the Law](https://compound.ie/news/temu-eu-consumer-commitments-ireland-2026/)
@@ -488,6 +496,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Two Irish couples earn €100,000. Why can their take-home pay differ by €9,556?](https://compound.ie/news/one-income-vs-two-incomes-ireland-2027/)
 - [Tyson’s Chicken Earned $1.75 Billion. Can It Carry Beef’s $1.22 Billion Loss?](https://compound.ie/wealth/tyson-chicken-beef-segment-profit/)
 - [Uber’s Audience Is Growing. Is the Platform Finally Showing Operating Leverage?](https://compound.ie/wealth/uber-audience-growth-operating-leverage/)
+- [UiPath’s software margins are strong. Implementation work still costs more than it earns.](https://compound.ie/wealth/uipath-professional-services-software-margins/)
 - [Ulta Beauty’s transaction growth lifts profit as borrowing rises](https://compound.ie/wealth/ulta-beauty-transactions-profit-cash/)
 - [UPS Is Delivering Fewer US Packages. Can Price and Automation Do the Rest?](https://compound.ie/wealth/ups-package-volume-pricing-automation/)
 - [Valve's Steam Machine Supply Problem: When Should a Gaming Platform Absorb Rising Hardware Costs?](https://compound.ie/wealth/valve-steam-machine-memory-cost-platform-economics/)

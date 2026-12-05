@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Europe/Dublin",
+  "run_type": "pia_content_growth",
+  "trigger": "Publisher requested immediate execution of existing publishing workflows",
+  "status": "completed_no_material_change",
+  "action": "source_review_no_public_change",
+  "new_articles_prepared": 0,
+  "canonical_updates_prepared": 0,
+  "confirmed_live_new_articles": 0,
+  "confirmed_live_canonical_updates": 0,
+  "topic_fingerprint": "2026-12-05-pia-legislative-provider-recheck-no-material-change",
+  "checked_at": "2026-12-05T15:19:02.467610+00:00",
+  "deduplication": {
+    "inputs": [
+      "AGENTS.md",
+      "EDITORIAL_TOPIC_INDEX.md",
+      "CONTENT_INVENTORY.md",
+      "data/content-inventory.json",
+      "PIA article/page headings and relevant sections",
+      "PIA ledgers: 16 November through 4 December",
+      "content/pia-launch-tracker.yml",
+      "docs/pia-launch-tracker.md",
+      "content/pia-providers.yml",
+      "compound/site/pia.py"
+    ],
+    "result": "Recent canonical updates already cover contribution limits, losses, withdrawals, provider transfers, existing investments and tax collection. No duplicate PIA article was prepared."
+  },
+  "legislative_check": {
+    "url": "https://api.oireachtas.ie/v1/legislation?bill_year=2026&bill_no=98",
+    "http": 200,
+    "sha256": "49d4f962ac0a56745098c0e312dac02b0aa8f3f07756d56a1de20cc56d34f9ce",
+    "last_updated": "2026-12-03T10:10:58.730000+00:00",
+    "act": null,
+    "most_recent_stage": {
+      "event": {
+        "chamber": {
+          "chamberCode": "seanad",
+          "showAs": "Seanad Éireann",
+          "uri": "https://data.oireachtas.ie/ie/oireachtas/def/house/seanad"
+        },
+        "dates": [
+          {
+            "date": "2026-12-08"
+          }
+        ],
+        "house": {
+          "chamberCode": "seanad",
+          "chamberType": "house",
+          "houseCode": "seanad",
+          "houseNo": "27",
+          "showAs": "27th Seanad",
+          "uri": "https://data.oireachtas.ie/ie/oireachtas/house/seanad/27"
+        },
+        "progressStage": "6",
+        "showAs": "Second Stage",
+        "stageCompleted": false,
+        "stageOutcome": "Current",
+        "stageURI": "https://data.oireachtas.ie/ie/oireachtas/def/bill-stage/2",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/stage/seanad/2"
+      }
+    },
+    "conclusion": "Unchanged: Seanad Second Stage is listed for 8 December 2026 and not completed. No Act is recorded. The API also lists a 2 December debate; completion was not inferred from that listing."
+  },
+  "revenue_check": {
+    "url": "https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx",
+    "http": 200,
+    "sha256": "38978be3b3a289bb4bffae6d10c782a8bbc0154ed21c09cf95b816d5bfb3ea09",
+    "conclusion": "The original technical-forum notice still conditions the 1 July 2027 target on enactment."
+  },
+  "provider_check": {
+    "urls": [
+      "https://www.aib.ie/make-a-plan/investments/personal-investment-account",
+      "https://personalbanking.bankofireland.com/save-and-invest/investments/personal-investment-account/",
+      "https://www.irishlife.ie/investments/pia/",
+      "https://www.ptsb.ie/saving-and-investing/investments/state-investment-account/",
+      "https://www.zurich.ie/blog/a-guide-to-irelands-new-investment-account/",
+      "https://www.newireland.ie/investments/individual-investment-account-faqs/"
+    ],
+    "method": "Direct public HTML for Bank of Ireland, Irish Life, Zurich and New Ireland; web retrieval for AIB and PTSB after direct HTTP 403 responses. Pages inspected for opening, fees and product terms.",
+    "result": "Providers still describe July 2027 plans. No verified open product or complete product-specific fee schedule was established. Expressions of interest are not account opening.",
+    "provider_data_changed": false,
+    "csv_regenerated": false,
+    "reason": "No verified material change requiring provider data or CSV update."
+  },
+  "prior_publication_recovery": {
+    "latest_ledger": "monitoring/pia-content-growth/2026-12-04.json",
+    "live_checks": [
+      {
+        "page": "pia",
+        "url": "https://compound.ie/pia/",
+        "http": 200,
+        "sha256": "e44e617fd355ce710a6b4a337add628161ed599b6f78cb6ea66bf1b0e7ef8a99",
+        "8_december": true,
+        "tax_paperwork": false,
+        "31_march": false,
+        "14_april": false
+      },
+      {
+        "page": "pia-guide",
+        "url": "https://compound.ie/wealth/personal-investment-account-ireland/",
+        "http": 200,
+        "sha256": "cae01c024ecf1bf3916ee4f63b6850d32a387ff94114eb55dddb915104bcc7a3",
+        "8_december": true,
+        "tax_paperwork": true,
+        "31_march": true,
+        "14_april": true
+      },
+      {
+        "page": "pia-calculator",
+        "url": "https://compound.ie/pia-calculator/",
+        "http": 200,
+        "sha256": "fdcc8d7ef2a1284cf879dcaae6c9c7302ea88b7484b010f525092b4654872712",
+        "8_december": false,
+        "tax_paperwork": false,
+        "31_march": false,
+        "14_april": false
+      }
+    ],
+    "result": "The existing canonical guide contains the latest tax-paperwork section and 31 March/14 April dates. No duplicate release is required."
+  },
+  "tracker": {
+    "changed": false,
+    "global_checked_date_preserved": "2026-11-26",
+    "item_checked_date_preserved": "2026-12-03",
+    "reason": "No new legislative outcome, commencement, verified provider opening or pricing. No cosmetic freshness change."
+  },
+  "human_reviewed": false,
+  "public_content_changed": false,
+  "ads_master_switch_unchanged": true
+}

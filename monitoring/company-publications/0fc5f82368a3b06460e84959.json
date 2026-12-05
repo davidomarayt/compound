@@ -1,0 +1,115 @@
+{
+  "story_fingerprint": "0fc5f82368a3b06460e84959",
+  "story_key": "PATH-2026-10-31-services-gross-deficit-software-economics",
+  "date": "2026-12-05",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "UiPath, Inc.",
+  "ticker": "PATH",
+  "thesis": "Professional-services growth widens a gross deficit while high-margin software supports company profit; the missing economic bridge is the incremental durable software profit enabled by deployment work.",
+  "article_path": "content/wealth/uipath-professional-services-software-margins.md",
+  "canonical_url": "https://compound.ie/wealth/uipath-professional-services-software-margins/",
+  "profile_url": null,
+  "source_urls": [
+    "https://ir.uipath.com/news/detail/485/uipath-reports-third-quarter-fiscal-2027-financial-results",
+    "https://d1io3yog0oux5.cloudfront.net/_9d9254c07ff302faec2c8e5d69a2088a/uipath/db/1195/27364/supplemental/UiPath_3Q-2027_Supplemental.pdf",
+    "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000050/path-20260731.htm",
+    "https://d1io3yog0oux5.cloudfront.net/_9d9254c07ff302faec2c8e5d69a2088a/uipath/db/1195/27364/webcast_transcript/UiPath_-_3Q_2027_-_Earnings_Transcript.pdf"
+  ],
+  "claim_checks": [
+    "Fiscal Q3 FY2027 ended 31 October 2026, release 3 December. Professional services and other revenue $20.311m versus $13.497m; corresponding cost $38.673m versus $27.380m. Verified release condensed statements of operations and separate supplemental financial statements; thousands converted to millions.",
+    "Compound arithmetic: current gross deficit 20.311-38.673=-18.362m; prior 13.497-27.380=-13.883m; widening 4.479m; revenue growth 20.311/13.497-1=50.4853%; cost/revenue38.673/20.311=1.9040. Category gross economics, not individual-project losses or standalone operating results.",
+    "Nine months professional-services revenue $56.827m and cost $109.395m -> gross deficit $52.568m. Verified release/supplemental; nine-month period explicitly distinguished from quarter.",
+    "PRECEDING Form 10-Q quarter ended 31 July 2026, filed 8 September: category includes deployment of agentic automation, customer education and training; costs include personnel, subcontractors and allocated overhead. Article explicitly labels this prior-period filing.",
+    "Prior July-quarter 10-Q MD&A: $12.0m subcontractor-cost increase accounts for majority of $14.495m services-cost increase. Article does not misattribute this driver to October quarter.",
+    "Current quarter licence revenue170.640m/cost1.494m -> gross margin99.1245%; subscription services270.495m/cost39.580m ->85.3676%. Gross margins before operating expenses, not final margins or returns on capital.",
+    "Current quarter GAAP operating profit $79.914m, rounded79.9m. Company profitability explicitly disclosed to avoid implying the services deficit makes the overall business loss-making.",
+    "Q3 earnings-call transcript: dollar-based net retention108%; interpreted as company-wide recurring-spend metric, explicitly not ROI for professional-services cohorts. Illustrative deployment return scenarios clearly conditional."
+  ],
+  "direct_source_inspection": {
+    "status": "completed",
+    "date": "2026-12-05",
+    "method": "Primary pages opened and read directly; earnings PDFs read directly; downloaded HTML independently examined for values and context.",
+    "downloaded_primary_document_sha256": {
+      "path_release.html": "f28439085f0e4ca4421216f09bc707cb0d25367c7f03df4ba25006611b8d5957",
+      "path10q.html": "8c89aa94037a2cbe76a9e858d604d8f8490ffe0e50b2bb5c643dd1dca598dfc5"
+    }
+  },
+  "deduplication": {
+    "status": "checked",
+    "checked_sources": [
+      "EDITORIAL_TOPIC_INDEX.md",
+      "CONTENT_INVENTORY.md",
+      "data/content-inventory.json",
+      "content/wealth actual files",
+      "monitoring/company-publications recent records",
+      "monitoring/compound-workflows recent audit records",
+      "current open PR listing supplied by publication coordinator"
+    ],
+    "finding": "No existing article with the selected company/event/thesis. Prior 3-4 December company batches excluded; concurrent Meta and private-company assignments coordinated."
+  },
+  "candidate_review": [
+    "Selected Kroger: digital growth versus core-grocery recovery and differing sales definitions.",
+    "Selected Docusign: IAM ARR mix versus incremental growth and retention.",
+    "Selected UiPath: professional-services gross deficit versus software economics.",
+    "Brown-Forman, Dollar General, Salesforce and Ulta screened out for existing recent coverage.",
+    "SentinelOne screened; stronger distinct category-economic insights selected."
+  ],
+  "image": {
+    "original_sha256": "d6d6a091645eef673805ed488b0b6d728c0cc409798c74fdca5d2536d0979ad8",
+    "sha256": "b19bfb560f87e72b279020aa98e6581e07822fdb735c5f345f768d2c2e02b2f5",
+    "dimensions": [
+      1600,
+      900
+    ],
+    "bytes": 199553,
+    "centering": [
+      0.5,
+      0.2
+    ],
+    "original_dimensions": [
+      4264,
+      2843
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:2021_-_Centre_Stage_EN6_5556_(51652155358).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/68/2021_-_Centre_Stage_EN6_5556_%2851652155358%29.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "credit": "Eóin Noonan / Web Summit / Sportsfile, via Wikimedia Commons. CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Archival photograph taken 3 November 2021; resized and cropped.",
+    "photographer": "Eóin Noonan / Web Summit / Sportsfile",
+    "capture_date": "2021-11-03",
+    "asset_path": "compound/site/static/images/evergreen/uipath-professional-services-software-margins.jpg",
+    "original_visually_inspected": true,
+    "final_asset_visually_inspected": true,
+    "rendered_hero_and_social_pending": true
+  },
+  "checks": {
+    "body_word_count": 805,
+    "local_photo_metadata": "complete",
+    "arithmetic": "recomputed independently using Decimal in preparation pass; rounded amounts and periods checked",
+    "standard_ads": "Master switch remains off; no ad-fill or runtime activation claimed",
+    "social_posting": "disabled",
+    "stock_profile": "Existing KR profile only; DOCU and PATH have no current profile and no invented profile link"
+  },
+  "status": "prepared_pending_build_ci_publication",
+  "publication_state": "prepared",
+  "verified_live": false,
+  "human_reviewed": false,
+  "editorial_review_status": "pending",
+  "new_articles_published": 0,
+  "release_gates_pending": [
+    "integrated build and rendered-image verification",
+    "exact-head test and performance CI",
+    "merge and production deployment",
+    "live canonical, images, sitemap, discovery and applicable profile backlinks"
+  ],
+  "independent_editorial_qa": {
+    "status": "passed",
+    "reviewer": "Separate irish_pia agent",
+    "human_reviewed": false,
+    "date": "2026-12-05",
+    "scope": "Direct inspection of all primary sources, fiscal periods, units, metric definitions, independent Decimal arithmetic and economic interpretation.",
+    "minor_correction": "None required."
+  },
+  "article_sha256": "3b601eab4beddafc4e50a87384881caa2b153c9649f8f91e657c0d7237d05e74"
+}

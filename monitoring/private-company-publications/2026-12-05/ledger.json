@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Europe/Dublin",
+  "run_type": "private_company_daily_manual_authorized",
+  "production_branch": "claude/clever-babbage-uibieq",
+  "base_sha": "b4ea3fb85bc17198ab5681c438cb79ac007fbe11",
+  "prepared_at": "2026-12-05T15:18:34.107200+00:00",
+  "target_new_articles": 3,
+  "new_article_count_prepared": 3,
+  "confirmed_live_new_articles": 0,
+  "confirmed_live_canonical_updates": 0,
+  "status": "prepared_independent_qa_passed",
+  "human_reviewed": false,
+  "ads_policy": "Preserve Dec4 publisher master switch adsense.enabled=false. Suppress loaders/slots. No ad-fill claim.",
+  "prior_publication_recovery": {
+    "preexisting_recovery_needed": false,
+    "evidence": "Nov24 recovery.json records PR269 replacements275-277 verified live in run45502640038. Dec1-Dec3 ledgers record verified live batches. No Dec5 private ledger or current pending matching article found at start."
+  },
+  "duplication_checks": {
+    "sources_checked": [
+      "EDITORIAL_TOPIC_INDEX.md",
+      "CONTENT_INVENTORY.md",
+      "data/content-inventory.json",
+      "content/wealth",
+      "monitoring/private-company-publications",
+      "openPRs by root"
+    ],
+    "openai": "Dots title/intent absent from index/inventory. Salesforce article mentions dots but covers CRM approvals, while new article covers Plus/EEA expansion, retention/plan mix/capacity/enterprise billing. Shared-meter article linked.",
+    "anthropic": "File-check/inference-hook intent absent from index/inventory. Existing EFS story covers safety-record storage; new story covers before-storage uploads/coverage exclusions. EFS linked.",
+    "stripe": "Existing Deel article covers contractor earnings retention; new Dec2 programme examines managed operating scope and gross interchange versus contribution. Linked canonical Deel context."
+  },
+  "articles": [
+    {
+      "company": "OpenAI",
+      "slug": "openai",
+      "story_fingerprint": "OpenAI-2026-12-02-dots-plus-eea-retention-capacity-enterprise-billing",
+      "action": "new_article",
+      "event_date": "2026-12-02",
+      "article_path": "content/wealth/openai-dots-plus-retention-compute-economics.md",
+      "canonical_url": "https://compound.ie/wealth/openai-dots-plus-retention-compute-economics/",
+      "profile_url": "https://compound.ie/companies/openai/",
+      "primary_source_urls": [
+        "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+        "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+        "https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus",
+        "https://help.openai.com/en/articles/20001554-managing-dots-in-chatgpt-workspaces"
+      ],
+      "claim_checks": [
+        "Dated Dec2 official Plus/EEA/UK/Switzerland expansion; 18+ eligibility in support page, no revenue/retention claim.",
+        "Plus daily allowance is temporarily raised and can decrease; delegated Work/Codex tasks use their limits.",
+        "Enterprise dot fee waived through 2027-01-13, billing begins 2027-01-14 for enabled dots; delegated Work/Codex priced separately.",
+        "System card workplace 0.41% high-severity improper actions is adversarial internal rollout rate, expressly not production forecast.",
+        "Workspace DAU requires user message, background work alone excluded."
+      ],
+      "image_source": "https://commons.wikimedia.org/wiki/File:Smartphone_with_ChatGPT_app_(52917381673).jpg",
+      "image_license": "CC BY 2.0",
+      "image_capture_date": "2023-05-18",
+      "image_subject": "ChatGPT displayed on phone, explicitly archival interface",
+      "image_visual_review": "Downloaded source pixels inspected; relevant documentary photograph, labelled archival, distinct source URL not present elsewhere in content. Generated rendered/social check pending.",
+      "image_asset": "compound/site/static/images/evergreen/openai-dots-plus-retention-compute-economics.jpg",
+      "source_image_sha256": "7263d92051ba7d326af530f82de71c96e7b23ebacc8d817d1b6417c944668a65",
+      "word_count": 880,
+      "status": "prepared_independent_qa_passed",
+      "human_reviewed": false,
+      "editorial_review_status": "pending",
+      "live_http_verified": false,
+      "cover_image_verified": false,
+      "social_image_verified": false,
+      "company_profile_backlink_verified": false
+    },
+    {
+      "company": "Anthropic",
+      "slug": "anthropic",
+      "story_fingerprint": "Anthropic-2026-12-04-file-check-beta-coverage-operating-economics",
+      "action": "new_article",
+      "event_date": "2026-12-04",
+      "article_path": "content/wealth/anthropic-file-checks-enterprise-security-economics.md",
+      "canonical_url": "https://compound.ie/wealth/anthropic-file-checks-enterprise-security-economics/",
+      "profile_url": "https://compound.ie/stocks/ant/",
+      "primary_source_urls": [
+        "https://claude.com/changelog/inference-hooks-check-uploaded-files",
+        "https://platform.claude.com/docs/en/manage-claude/inference-hooks-file-checks",
+        "https://platform.claude.com/docs/en/manage-claude/inference-hooks",
+        "https://www.nasdaq.com/newsroom/anthropic-marks-ipo-at-nasdaq"
+      ],
+      "claim_checks": [
+        "Dec4 file-check beta, off by default, Owner enables; company Nasdaq ANT trading independently confirmed by Nasdaq Nov19 announcement.",
+        "File-check documentation specifically says limited covered uploads, not hard boundary; API/Chrome/new-project exclusions; HIPAA-ready ineligible.",
+        "deny prevents storage/model access for covered upload; full-content forwarding conditional; failure handling/shadow mode/rollout/role effects disclosed.",
+        "Hypothetical 500*5/60=41.6667 staff-hours, not product performance.",
+        "Photograph contains buildings only; no Dario Amodei; date explicitly before Anthropic occupancy.",
+        "Official state corporation record corroborates the 500 Howard Street later Anthropic location; source added after independent reviewer requested stronger occupancy evidence."
+      ],
+      "image_source": "https://commons.wikimedia.org/wiki/File:Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
+      "image_license": "CC BY-SA 4.0",
+      "image_capture_date": "2020-01-03",
+      "image_subject": "500 Howard Street exterior before Anthropic occupancy",
+      "image_visual_review": "Downloaded source pixels inspected; relevant documentary photograph, labelled archival, distinct source URL not present elsewhere in content. Generated rendered/social check pending.",
+      "image_asset": "compound/site/static/images/evergreen/anthropic-file-checks-enterprise-security-economics.jpg",
+      "source_image_sha256": "3e950e96aeded7a7fc8f42d58deba6f8818a2a6002992f9b007da52600dbcd63",
+      "word_count": 911,
+      "status": "prepared_independent_qa_passed",
+      "human_reviewed": false,
+      "editorial_review_status": "pending",
+      "live_http_verified": false,
+      "cover_image_verified": false,
+      "social_image_verified": false,
+      "company_profile_backlink_verified": false,
+      "image_location_evidence": {
+        "url": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=forp-f24000001568-aa469358-d133-43d9-9fc6-3c7c00c42c1d&directionType=Initial&inquirytype=EntityName&listNameOrder=ANTHROED+L200000257930&searchNameOrder=ANTHROPICPBC+F240000015680&searchTerm=ANTHRO-ED+LLC",
+        "source": "Florida Division of Corporations, ANTHROPIC, PBC, INC., document F24000001568",
+        "checked": "2026-12-05",
+        "finding": "Principal address is 500 Howard Street, San Francisco CA 94105; updated 23 March 2026. This independently supports the caption identifying the older Slack-site photograph as a later Anthropic location. Mailing address is separately listed as 548 Market Street."
+      }
+    },
+    {
+      "company": "Stripe",
+      "slug": "stripe",
+      "story_fingerprint": "Stripe-2026-12-02-managed-stablecoin-cards-interchange-contribution",
+      "action": "new_article",
+      "event_date": "2026-12-02",
+      "article_path": "content/wealth/stripe-managed-stablecoin-card-interchange-economics.md",
+      "canonical_url": "https://compound.ie/wealth/stripe-managed-stablecoin-card-interchange-economics/",
+      "profile_url": "https://compound.ie/companies/stripe/",
+      "primary_source_urls": [
+        "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",
+        "https://docs.stripe.com/issuing/stablecoin-cards",
+        "https://docs.stripe.com/issuing/stablecoin-cards/onboarding"
+      ],
+      "claim_checks": [
+        "Dec2 managed virtual-card release says more than30 markets and100% collected interchange on eligible purchases; no inference of complete availability/fee waiver.",
+        "Broader public-preview wallet-backed and private-preview financial-account programme scope differentiated; no Irish availability claimed.",
+        "Onboarding typical managed4weeks vs bespoke8-12weeks aftercontract; approvals fromStripe/bank/network and customer-support/complaint duties.",
+        "All table inputs explicitly hypothetical, not Stripe fees or legal interchange rate. 10000*400=4000000; *0.006=24000; *0.0035=14000; 10000-12000=-2000; 12000/0.0025=4800000 and /10000=480."
+      ],
+      "image_source": "https://commons.wikimedia.org/wiki/File:TNW_USA_2014_(16083597180).jpg",
+      "image_license": "CC BY-SA 2.0",
+      "image_capture_date": "2014-12-10",
+      "image_subject": "John Collison speaking at TNW USA",
+      "image_visual_review": "Downloaded source pixels inspected; relevant documentary photograph, labelled archival, distinct source URL not present elsewhere in content. Generated rendered/social check pending.",
+      "image_asset": "compound/site/static/images/evergreen/stripe-managed-stablecoin-card-interchange-economics.jpg",
+      "source_image_sha256": "1a17a8b943f5024ad6dc0c912097cba43f8fef0459eed118e08dc83a781cd0b7",
+      "word_count": 912,
+      "status": "prepared_independent_qa_passed",
+      "human_reviewed": false,
+      "editorial_review_status": "pending",
+      "live_http_verified": false,
+      "cover_image_verified": false,
+      "social_image_verified": false,
+      "company_profile_backlink_verified": false
+    }
+  ],
+  "independent_editorial_qa": {
+    "status": "pass",
+    "reviewer": "separate public_company agent; automated, not human",
+    "scope": "All three complete drafts, direct primary documents, numerical claims, illustrative arithmetic, canonical duplication comparisons, photo pixels, dates and licensing. Official Florida corporation address added to corroborate later Anthropic occupancy after reviewer query. No substantive article corrections required.",
+    "reviewed_on": "2026-12-05",
+    "human_reviewed": false
+  },
+  "remaining_release_checks": [
+    "Rendered reciprocal company-profile links",
+    "Exact-head CI test/performance",
+    "Production build and rendered hero/social inspection",
+    "Authorized PR merge and Pages deployment",
+    "Live canonical/image/social/sitemap/discovery HTTP checks"
+  ],
+  "profile_summary_updates": {
+    "status": "complete",
+    "file": "content/company-watchlist.json",
+    "companies": [
+      "openai",
+      "ant",
+      "stripe"
+    ],
+    "scope": "Only the three summary strings were amended; prior verified milestones retained. Rendered reciprocal-link check remains pending."
+  }
+}

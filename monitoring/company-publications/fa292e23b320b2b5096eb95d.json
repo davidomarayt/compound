@@ -1,0 +1,112 @@
+{
+  "story_fingerprint": "fa292e23b320b2b5096eb95d",
+  "story_key": "KR-2026-11-07-digital-growth-core-grocery-comparability",
+  "date": "2026-12-05",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "The Kroger Co.",
+  "ticker": "KR",
+  "thesis": "Digital and retail-media growth create opportunities while the core grocery recovery remains unproven; current identical sales and the 2029 comparable-sales target exclude different businesses.",
+  "article_path": "content/wealth/kroger-digital-growth-grocery-recovery.md",
+  "canonical_url": "https://compound.ie/wealth/kroger-digital-growth-grocery-recovery/",
+  "profile_url": "https://compound.ie/stocks/kr/",
+  "source_urls": [
+    "https://ir.kroger.com/news/news-details/2026/Kroger-Reports-Third-Quarter-2026-Results-and-Updates-Guidance-for-2026/default.aspx",
+    "https://ir.kroger.com/news/news-details/2026/Kroger-Outlines-Plan-to-Build-Americas-Favorite-Grocer-and-Introduces-New-Long-Term-Financial-Targets/default.aspx"
+  ],
+  "claim_checks": [
+    "Fiscal Q3 ended 7 November 2026; release dated 3 December. Adjusted e-commerce +16%, retail-media revenue +27%, identical sales excluding fuel +0.1%; release highlights and identical-sales table. Distinct scopes and denominators explicitly preserved.",
+    "Adjusted e-commerce excludes fulfilment-centre exits in markets without Kroger stores, sale of Vitacost and discontinuation of Ship Marketplace; release footnote. Article describes exclusions without implying like-for-like whole-company sales.",
+    "Inflation Reduction Act adverse impact on identical sales 143 basis points for Q3, not full-year 130-basis-point estimate; release identical-sales footnote. Article does not compute a hypothetical pharmacy-excluded sales result.",
+    "Adjusted FIFO gross-margin rate +30 basis points and adjusted OG&A rate +32 basis points; release financial-results discussion, with stated fuel/other exclusions. Wage investment and sales deleverage identified among expense pressures.",
+    "Full-year identical sales excluding fuel and adjusted FIFO operating profit expected at low end of unchanged ranges. Adjusted EPS outlook raised primarily due to lower LIFO expense; release CFO commentary/guidance. No inference that higher EPS guide means stronger sales demand.",
+    "20 October investor update targets approximately 3% comparable sales growth in 2029 excluding BOTH fuel and pharmacy. Current identical-sales metric excludes fuel only. Article explicitly warns these are not directly comparable.",
+    "Investor update plan combines value, fresh food, own brands, digital growth and cost savings. Benefits described as management plan and conditional economic reasoning, not achieved results."
+  ],
+  "direct_source_inspection": {
+    "status": "completed",
+    "date": "2026-12-05",
+    "method": "Primary pages opened and read directly; earnings PDFs read directly; downloaded HTML independently examined for values and context.",
+    "downloaded_primary_document_sha256": {
+      "kr_release.html": "586f1489217ea1a1cba389d0aac646c51e4b6b6fc41a4da356a3efa22a76c53d",
+      "kr_update.html": "293d3cccd3026876321ffa0a923bf04b9278457f07034f5297905052548cbe0a"
+    }
+  },
+  "deduplication": {
+    "status": "checked",
+    "checked_sources": [
+      "EDITORIAL_TOPIC_INDEX.md",
+      "CONTENT_INVENTORY.md",
+      "data/content-inventory.json",
+      "content/wealth actual files",
+      "monitoring/company-publications recent records",
+      "monitoring/compound-workflows recent audit records",
+      "current open PR listing supplied by publication coordinator"
+    ],
+    "finding": "No existing article with the selected company/event/thesis. Prior 3-4 December company batches excluded; concurrent Meta and private-company assignments coordinated."
+  },
+  "candidate_review": [
+    "Selected Kroger: digital growth versus core-grocery recovery and differing sales definitions.",
+    "Selected Docusign: IAM ARR mix versus incremental growth and retention.",
+    "Selected UiPath: professional-services gross deficit versus software economics.",
+    "Brown-Forman, Dollar General, Salesforce and Ulta screened out for existing recent coverage.",
+    "SentinelOne screened; stronger distinct category-economic insights selected."
+  ],
+  "image": {
+    "original_sha256": "99e77cff006b40732da2fe92a34d0191c504a400e6df9d21df7e1904830ab1b3",
+    "sha256": "409a641f86cbf52c364a2925f886986ab7ae7862031159b38fec8aafd49977d5",
+    "dimensions": [
+      1600,
+      900
+    ],
+    "bytes": 239795,
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "original_dimensions": [
+      4080,
+      2296
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Kroger_Marketplace_Ross_Park.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Kroger_Marketplace_Ross_Park.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "deathpallie325, via Wikimedia Commons. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Archival photograph taken 7 April 2023; resized and cropped.",
+    "photographer": "deathpallie325",
+    "capture_date": "2023-04-07",
+    "asset_path": "compound/site/static/images/evergreen/kroger-digital-growth-grocery-recovery.jpg",
+    "original_visually_inspected": true,
+    "final_asset_visually_inspected": true,
+    "rendered_hero_and_social_pending": true
+  },
+  "checks": {
+    "body_word_count": 785,
+    "local_photo_metadata": "complete",
+    "arithmetic": "recomputed independently using Decimal in preparation pass; rounded amounts and periods checked",
+    "standard_ads": "Master switch remains off; no ad-fill or runtime activation claimed",
+    "social_posting": "disabled",
+    "stock_profile": "Existing KR profile only; DOCU and PATH have no current profile and no invented profile link"
+  },
+  "status": "prepared_pending_build_ci_publication",
+  "publication_state": "prepared",
+  "verified_live": false,
+  "human_reviewed": false,
+  "editorial_review_status": "pending",
+  "new_articles_published": 0,
+  "release_gates_pending": [
+    "integrated build and rendered-image verification",
+    "exact-head test and performance CI",
+    "merge and production deployment",
+    "live canonical, images, sitemap, discovery and applicable profile backlinks"
+  ],
+  "independent_editorial_qa": {
+    "status": "passed",
+    "reviewer": "Separate irish_pia agent",
+    "human_reviewed": false,
+    "date": "2026-12-05",
+    "scope": "Direct inspection of all primary sources, fiscal periods, units, metric definitions, independent Decimal arithmetic and economic interpretation.",
+    "minor_correction": "None required."
+  },
+  "article_sha256": "ad2df9ddf75d7e2a806841bbd554867fe6fae4f1a672f508d7acb79f932cc487"
+}
