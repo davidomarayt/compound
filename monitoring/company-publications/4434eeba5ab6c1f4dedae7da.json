@@ -79,7 +79,10 @@
     "asset_path": "compound/site/static/images/evergreen/docusign-iam-arr-incremental-growth.jpg",
     "original_visually_inspected": true,
     "final_asset_visually_inspected": true,
-    "rendered_hero_and_social_pending": true
+    "rendered_hero_and_social_pending": true,
+    "rendered_cover_verified": true,
+    "rendered_social_verified": true,
+    "live_social_sha256": "0acb53f993e1ca3dae99ff5da3e997237b77c037c23362c3192add4bec8bf398"
   },
   "checks": {
     "body_word_count": 846,
@@ -89,18 +92,13 @@
     "social_posting": "disabled",
     "stock_profile": "Existing KR profile only; DOCU and PATH have no current profile and no invented profile link"
   },
-  "status": "prepared_pending_build_ci_publication",
-  "publication_state": "prepared",
-  "verified_live": false,
+  "status": "published_verified_live",
+  "publication_state": "published",
+  "verified_live": true,
   "human_reviewed": false,
   "editorial_review_status": "pending",
-  "new_articles_published": 0,
-  "release_gates_pending": [
-    "integrated build and rendered-image verification",
-    "exact-head test and performance CI",
-    "merge and production deployment",
-    "live canonical, images, sitemap, discovery and applicable profile backlinks"
-  ],
+  "new_articles_published": 1,
+  "release_gates_pending": [],
   "independent_editorial_qa": {
     "status": "passed",
     "reviewer": "Separate irish_pia agent",
@@ -109,5 +107,62 @@
     "scope": "Direct inspection of all primary sources, fiscal periods, units, metric definitions, independent Decimal arithmetic and economic interpretation.",
     "minor_correction": "Docusign wording changed from pay annually in advance to typically billed annually in advance to match 10-Q invoice language."
   },
-  "article_sha256": "0403429eb907a21cfa86b25cf2851f86070bea658daf3f5292539224130fd826"
+  "article_sha256": "0403429eb907a21cfa86b25cf2851f86070bea658daf3f5292539224130fd826",
+  "canonical_updates_published": 0,
+  "publication_evidence": {
+    "pull_request": "https://github.com/davidomarayt/compound/pull/398",
+    "reviewed_head_sha": "e101ed36bd6f35e4c8f3f6d077a08aca40f5fa14",
+    "production_merge_sha": "e51911ff74fbcc1e0e07dd1f5093d1d7311392e3",
+    "exact_head_ci_run": 47536303144,
+    "exact_head_ci_jobs": {
+      "test": 145724414412,
+      "performance": 145725113742
+    },
+    "exact_head_ci_result": "success",
+    "lighthouse": "Existing daily gate reused successful run 47528183671; no fresh Lighthouse audit is claimed.",
+    "production_ci_run": 47536900053,
+    "production_ci_result": "success",
+    "site_run": 47536900065,
+    "site_result": "success",
+    "site_jobs": {
+      "build": 145726245162,
+      "deploy": 145727290104,
+      "verify_live": 145727421243,
+      "verify_finance_discovery": 145727421241,
+      "mobile_audit": 145727421271
+    },
+    "deployed_at": "2026-12-05T15:37:31+00:00",
+    "irish_live_verification_run": 47536900063,
+    "irish_live_verification_job": 145727799089,
+    "irish_live_verification_result": "success_after_retry",
+    "initial_irish_failure": "The initial verification started before Pages deployed and received 404 responses. The failed job alone was retried after deployment and passed.",
+    "inventory_run": 47536899992,
+    "inventory_result": "success_already_current",
+    "live_checked_at": "2026-12-05T15:39:50.902163+00:00",
+    "evidence_record": "monitoring/compound-workflows/2026-12-05-publishing-release.json"
+  },
+  "live_verification": {
+    "url": "https://compound.ie/wealth/docusign-iam-arr-incremental-growth/",
+    "title": "Docusign’s IAM shift is accelerating. How much is new growth?",
+    "status": "passed",
+    "full_body_matches_approved_source": true,
+    "canonical": true,
+    "published": "2026-12-05",
+    "modified": "2026-12-05",
+    "source_sha256": "0403429eb907a21cfa86b25cf2851f86070bea658daf3f5292539224130fd826",
+    "social_image": "https://compound.ie/static/discover/docusign-iam-arr-incremental-growth-16x9.webp",
+    "social_sha256": "0acb53f993e1ca3dae99ff5da3e997237b77c037c23362c3192add4bec8bf398",
+    "social_bytes": 128462,
+    "social_dimensions": [
+      1200,
+      675
+    ],
+    "cover_dimensions": [
+      1600,
+      900
+    ],
+    "ads_present": false,
+    "profile_reciprocal": null,
+    "human_reviewed": false
+  }
 }

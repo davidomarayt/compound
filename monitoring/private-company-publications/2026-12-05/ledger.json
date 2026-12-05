@@ -7,9 +7,9 @@
   "prepared_at": "2026-12-05T15:18:34.107200+00:00",
   "target_new_articles": 3,
   "new_article_count_prepared": 3,
-  "confirmed_live_new_articles": 0,
+  "confirmed_live_new_articles": 3,
   "confirmed_live_canonical_updates": 0,
-  "status": "prepared_independent_qa_passed",
+  "status": "published_verified_live",
   "human_reviewed": false,
   "ads_policy": "Preserve Dec4 publisher master switch adsense.enabled=false. Suppress loaders/slots. No ad-fill claim.",
   "prior_publication_recovery": {
@@ -60,13 +60,38 @@
       "image_asset": "compound/site/static/images/evergreen/openai-dots-plus-retention-compute-economics.jpg",
       "source_image_sha256": "7263d92051ba7d326af530f82de71c96e7b23ebacc8d817d1b6417c944668a65",
       "word_count": 880,
-      "status": "prepared_independent_qa_passed",
+      "status": "published_verified_live",
       "human_reviewed": false,
       "editorial_review_status": "pending",
-      "live_http_verified": false,
-      "cover_image_verified": false,
-      "social_image_verified": false,
-      "company_profile_backlink_verified": false
+      "live_http_verified": true,
+      "cover_image_verified": true,
+      "social_image_verified": true,
+      "company_profile_backlink_verified": true,
+      "live_verification": {
+        "url": "https://compound.ie/wealth/openai-dots-plus-retention-compute-economics/",
+        "title": "OpenAI Brings Dots to Plus. The Commercial Test Is Paid Retention",
+        "status": "passed",
+        "full_body_matches_approved_source": true,
+        "canonical": true,
+        "published": "2026-12-05",
+        "modified": "2026-12-05",
+        "source_sha256": "7164c87f511c0da7209dc560614f796e0c875f3af2f92bf89146b6e2f2a818cf",
+        "social_image": "https://compound.ie/static/discover/openai-dots-plus-retention-compute-economics-16x9.webp",
+        "social_sha256": "f744ab27e87e08d9e92e845387b7eea50e31ae12598df20984e95a40ed3c1b7e",
+        "social_bytes": 53392,
+        "social_dimensions": [
+          1200,
+          675
+        ],
+        "cover_dimensions": [
+          1280,
+          796
+        ],
+        "ads_present": false,
+        "profile_reciprocal": "/companies/openai/",
+        "human_reviewed": false
+      },
+      "article_sha256": "7164c87f511c0da7209dc560614f796e0c875f3af2f92bf89146b6e2f2a818cf"
     },
     {
       "company": "Anthropic",
@@ -99,19 +124,44 @@
       "image_asset": "compound/site/static/images/evergreen/anthropic-file-checks-enterprise-security-economics.jpg",
       "source_image_sha256": "3e950e96aeded7a7fc8f42d58deba6f8818a2a6002992f9b007da52600dbcd63",
       "word_count": 911,
-      "status": "prepared_independent_qa_passed",
+      "status": "published_verified_live",
       "human_reviewed": false,
       "editorial_review_status": "pending",
-      "live_http_verified": false,
-      "cover_image_verified": false,
-      "social_image_verified": false,
-      "company_profile_backlink_verified": false,
+      "live_http_verified": true,
+      "cover_image_verified": true,
+      "social_image_verified": true,
+      "company_profile_backlink_verified": true,
       "image_location_evidence": {
         "url": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=forp-f24000001568-aa469358-d133-43d9-9fc6-3c7c00c42c1d&directionType=Initial&inquirytype=EntityName&listNameOrder=ANTHROED+L200000257930&searchNameOrder=ANTHROPICPBC+F240000015680&searchTerm=ANTHRO-ED+LLC",
         "source": "Florida Division of Corporations, ANTHROPIC, PBC, INC., document F24000001568",
         "checked": "2026-12-05",
         "finding": "Principal address is 500 Howard Street, San Francisco CA 94105; updated 23 March 2026. This independently supports the caption identifying the older Slack-site photograph as a later Anthropic location. Mailing address is separately listed as 548 Market Street."
-      }
+      },
+      "live_verification": {
+        "url": "https://compound.ie/wealth/anthropic-file-checks-enterprise-security-economics/",
+        "title": "Claude's New File Checks Put Enterprise AI's Limits in Plain Sight",
+        "status": "passed",
+        "full_body_matches_approved_source": true,
+        "canonical": true,
+        "published": "2026-12-05",
+        "modified": "2026-12-05",
+        "source_sha256": "ebf36d68ac8eb64decd35725cacb168a7e9a11e7fe6b0ad8315a18c730ae4160",
+        "social_image": "https://compound.ie/static/discover/anthropic-file-checks-enterprise-security-economics-16x9.webp",
+        "social_sha256": "5b0941d4d8183db1c96ba494651091b37d9db9f76a72be5d50814084ed39af30",
+        "social_bytes": 263412,
+        "social_dimensions": [
+          1200,
+          675
+        ],
+        "cover_dimensions": [
+          1280,
+          1319
+        ],
+        "ads_present": false,
+        "profile_reciprocal": "/stocks/ant/",
+        "human_reviewed": false
+      },
+      "article_sha256": "ebf36d68ac8eb64decd35725cacb168a7e9a11e7fe6b0ad8315a18c730ae4160"
     },
     {
       "company": "Stripe",
@@ -141,13 +191,38 @@
       "image_asset": "compound/site/static/images/evergreen/stripe-managed-stablecoin-card-interchange-economics.jpg",
       "source_image_sha256": "1a17a8b943f5024ad6dc0c912097cba43f8fef0459eed118e08dc83a781cd0b7",
       "word_count": 912,
-      "status": "prepared_independent_qa_passed",
+      "status": "published_verified_live",
       "human_reviewed": false,
       "editorial_review_status": "pending",
-      "live_http_verified": false,
-      "cover_image_verified": false,
-      "social_image_verified": false,
-      "company_profile_backlink_verified": false
+      "live_http_verified": true,
+      "cover_image_verified": true,
+      "social_image_verified": true,
+      "company_profile_backlink_verified": true,
+      "live_verification": {
+        "url": "https://compound.ie/wealth/stripe-managed-stablecoin-card-interchange-economics/",
+        "title": "Stripe's Managed Stablecoin Cards Put the Costs Behind Interchange in Focus",
+        "status": "passed",
+        "full_body_matches_approved_source": true,
+        "canonical": true,
+        "published": "2026-12-05",
+        "modified": "2026-12-05",
+        "source_sha256": "37a08b36d66c6f70303e42d1cc6ed040d70d1d08e3608195c49f69854bbcff8f",
+        "social_image": "https://compound.ie/static/discover/stripe-managed-stablecoin-card-interchange-economics-16x9.webp",
+        "social_sha256": "42af14da0d9f033e20adfdb3dcb3e2010df0813f99573c9d2a70eaaa6644c072",
+        "social_bytes": 94936,
+        "social_dimensions": [
+          1200,
+          675
+        ],
+        "cover_dimensions": [
+          1280,
+          853
+        ],
+        "ads_present": false,
+        "profile_reciprocal": "/companies/stripe/",
+        "human_reviewed": false
+      },
+      "article_sha256": "37a08b36d66c6f70303e42d1cc6ed040d70d1d08e3608195c49f69854bbcff8f"
     }
   ],
   "independent_editorial_qa": {
@@ -157,13 +232,7 @@
     "reviewed_on": "2026-12-05",
     "human_reviewed": false
   },
-  "remaining_release_checks": [
-    "Rendered reciprocal company-profile links",
-    "Exact-head CI test/performance",
-    "Production build and rendered hero/social inspection",
-    "Authorized PR merge and Pages deployment",
-    "Live canonical/image/social/sitemap/discovery HTTP checks"
-  ],
+  "remaining_release_checks": [],
   "profile_summary_updates": {
     "status": "complete",
     "file": "content/company-watchlist.json",
@@ -173,5 +242,37 @@
       "stripe"
     ],
     "scope": "Only the three summary strings were amended; prior verified milestones retained. Rendered reciprocal-link check remains pending."
+  },
+  "publication_evidence": {
+    "pull_request": "https://github.com/davidomarayt/compound/pull/398",
+    "reviewed_head_sha": "e101ed36bd6f35e4c8f3f6d077a08aca40f5fa14",
+    "production_merge_sha": "e51911ff74fbcc1e0e07dd1f5093d1d7311392e3",
+    "exact_head_ci_run": 47536303144,
+    "exact_head_ci_jobs": {
+      "test": 145724414412,
+      "performance": 145725113742
+    },
+    "exact_head_ci_result": "success",
+    "lighthouse": "Existing daily gate reused successful run 47528183671; no fresh Lighthouse audit is claimed.",
+    "production_ci_run": 47536900053,
+    "production_ci_result": "success",
+    "site_run": 47536900065,
+    "site_result": "success",
+    "site_jobs": {
+      "build": 145726245162,
+      "deploy": 145727290104,
+      "verify_live": 145727421243,
+      "verify_finance_discovery": 145727421241,
+      "mobile_audit": 145727421271
+    },
+    "deployed_at": "2026-12-05T15:37:31+00:00",
+    "irish_live_verification_run": 47536900063,
+    "irish_live_verification_job": 145727799089,
+    "irish_live_verification_result": "success_after_retry",
+    "initial_irish_failure": "The initial verification started before Pages deployed and received 404 responses. The failed job alone was retried after deployment and passed.",
+    "inventory_run": 47536899992,
+    "inventory_result": "success_already_current",
+    "live_checked_at": "2026-12-05T15:39:50.902163+00:00",
+    "evidence_record": "monitoring/compound-workflows/2026-12-05-publishing-release.json"
   }
 }

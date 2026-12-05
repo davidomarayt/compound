@@ -7,9 +7,9 @@
   "maximum_new_articles": 3,
   "selected_new_articles": 2,
   "selected_canonical_updates": 1,
-  "confirmed_live_new_articles": 0,
-  "confirmed_live_substantive_updates": 0,
-  "status": "prepared_pending_release",
+  "confirmed_live_new_articles": 2,
+  "confirmed_live_substantive_updates": 1,
+  "status": "published_verified_live",
   "base_commit": "b4ea3fb85bc17198ab5681c438cb79ac007fbe11",
   "deduplication": {
     "inputs": [
@@ -32,7 +32,7 @@
       "canonical_url": "https://compound.ie/news/irish-bank-transfer-scam-refund-review/",
       "edition": "morning",
       "action": "new_article",
-      "status": "prepared_pending_independent_qa_ci_and_live_verification",
+      "status": "published_verified_live",
       "primary_sources": [
         "https://www.centralbank.ie/news/article/press-release-firms-must-do-more-to-protect-customers-as-payment-fraud-continues-to-rise-4-december-2026",
         "https://www.centralbank.ie/consumer-hub/explainers/how-can-i-avoid-a-financial-services-scam",
@@ -65,10 +65,36 @@
         "original_sha256": "e1d2a8b1038066c6978cc40b403ee8b1947bcccf76d89e45ddade449d9656ac5",
         "actual_photo_visually_inspected": true,
         "rendered_hero_and_social_pending": true,
-        "processing": "EXIF transpose, RGB conversion and LANCZOS downsize without synthetic alteration; JPEG quality91. Full composition retained."
+        "processing": "EXIF transpose, RGB conversion and LANCZOS downsize without synthetic alteration; JPEG quality91. Full composition retained.",
+        "rendered_cover_verified": true,
+        "rendered_social_verified": true
       },
       "human_reviewed": false,
-      "verified_live": false
+      "verified_live": true,
+      "live_verification": {
+        "url": "https://compound.ie/news/irish-bank-transfer-scam-refund-review/",
+        "title": "Scammed by Bank Transfer? What Irish Banks Must Investigate Before Refusing a Refund",
+        "status": "passed",
+        "full_body_matches_approved_source": true,
+        "canonical": true,
+        "published": "2026-12-05",
+        "modified": "2026-12-05",
+        "source_sha256": "91cccca25354759cdaa52f633896648446da7e1c61534f04bcd8c7bc11697824",
+        "social_image": "https://compound.ie/static/discover/irish-bank-transfer-scam-refund-review-16x9.webp",
+        "social_sha256": "e2b7f62170770ca07fafe896109b582c579756c4bb4e35daa66b72c6e0121eb8",
+        "social_bytes": 150526,
+        "social_dimensions": [
+          1200,
+          675
+        ],
+        "cover_dimensions": [
+          5184,
+          3456
+        ],
+        "ads_present": false,
+        "profile_reciprocal": null,
+        "human_reviewed": false
+      }
     },
     {
       "topic": "CSO Q3 national accounts: headline GDP vs underlying spending and household interpretation",
@@ -77,7 +103,7 @@
       "canonical_url": "https://compound.ie/news/ireland-gdp-household-spending-q3-2026/",
       "edition": "morning",
       "action": "new_article",
-      "status": "prepared_pending_independent_qa_ci_and_live_verification",
+      "status": "published_verified_live",
       "primary_sources": [
         "https://www.cso.ie/en/csolatestnews/pressreleases/2026pressreleases/pressstatementquarterlynationalaccountsandinternationalaccountsq32026/",
         "https://www.cso.ie/en/releasesandpublications/ep/p-na/quarterlynationalaccountsquarter32026/keyfindings/",
@@ -111,10 +137,36 @@
         "original_sha256": "ab6365df6141249ec376a19ea58c75052e6f2efd9faa3e0d11f15dbf766eac7b",
         "actual_photo_visually_inspected": true,
         "rendered_hero_and_social_pending": true,
-        "processing": "EXIF transpose, RGB conversion and LANCZOS downsize without synthetic alteration; JPEG quality91. Full composition retained."
+        "processing": "EXIF transpose, RGB conversion and LANCZOS downsize without synthetic alteration; JPEG quality91. Full composition retained.",
+        "rendered_cover_verified": true,
+        "rendered_social_verified": true
       },
       "human_reviewed": false,
-      "verified_live": false
+      "verified_live": true,
+      "live_verification": {
+        "url": "https://compound.ie/news/ireland-gdp-household-spending-q3-2026/",
+        "title": "Ireland’s GDP Jumped 5.9%. Household Spending Tells a Quieter Story.",
+        "status": "passed",
+        "full_body_matches_approved_source": true,
+        "canonical": true,
+        "published": "2026-12-05",
+        "modified": "2026-12-05",
+        "source_sha256": "795e902f50f6851a3a90699376fcb718e226ce2bba6c13c9e7dd6728d9e93550",
+        "social_image": "https://compound.ie/static/discover/ireland-gdp-household-spending-q3-2026-16x9.webp",
+        "social_sha256": "f34ea5de1476b591e469027ca1c4a1f94a8a59aafef87f88e598ec26e4b721a5",
+        "social_bytes": 223646,
+        "social_dimensions": [
+          1200,
+          675
+        ],
+        "cover_dimensions": [
+          4160,
+          2340
+        ],
+        "ads_present": false,
+        "profile_reciprocal": null,
+        "human_reviewed": false
+      }
     },
     {
       "topic": "CSO regional recruitment extension announced 4 December: closing 11 December at 2pm",
@@ -123,7 +175,7 @@
       "canonical_url": "https://compound.ie/news/census-2027-field-support-officer-jobs/",
       "edition": "morning",
       "action": "substantive_canonical_update",
-      "status": "prepared_pending_independent_qa_ci_and_live_verification",
+      "status": "published_verified_live",
       "primary_sources": [
         "https://www.cso.ie/en/csolatestnews/pressreleases/2026pressreleases/pressstatement-census2027extendsrecruitmentcampaignforpartsofireland/",
         "https://www.census.ie/roles/the-census-field-support-officer/index.html"
@@ -136,7 +188,7 @@
       ],
       "existing_image_preserved": true,
       "human_reviewed": false,
-      "verified_live": false,
+      "verified_live": true,
       "direct_source_evidence": {
         "url": "https://www.census.ie/roles/the-census-field-support-officer/index.html",
         "http_status": 200,
@@ -145,7 +197,35 @@
         "deadline_text": "The closing date is Friday 11 December at 2PM.",
         "pay_text": "The rate of pay for the full duration will be over €3,000 plus an allowance."
       },
-      "word_count": 810
+      "word_count": 810,
+      "live_verification": {
+        "url": "https://compound.ie/news/census-2027-field-support-officer-jobs/",
+        "title": "Census 2027 Jobs: Deadline Extended to 11 December in Selected Areas",
+        "status": "passed",
+        "full_body_matches_approved_source": true,
+        "canonical": true,
+        "published": "2026-11-23",
+        "modified": "2026-12-05",
+        "source_sha256": "a6176047aba4e0eb97ceb579ff310a27ad5ff0a00dc642f601dd8f63c44e75db",
+        "social_image": "https://compound.ie/static/discover/census-2027-field-support-officer-jobs-16x9.webp",
+        "social_sha256": "2755a7f1e7efa81119f3429e8ba809471a4816d964be3a01a7b6ea478f85c545",
+        "social_bytes": 127134,
+        "social_dimensions": [
+          1200,
+          675
+        ],
+        "cover_dimensions": [
+          1600,
+          900
+        ],
+        "ads_present": false,
+        "profile_reciprocal": null,
+        "human_reviewed": false
+      },
+      "image": {
+        "rendered_cover_verified": true,
+        "rendered_social_verified": true
+      }
     }
   ],
   "skipped": [
@@ -167,14 +247,7 @@
     "unchanged": true
   },
   "independent_editorial_qa": "pending_root_assigned_review",
-  "release_gates_pending": [
-    "Independent editorial QA",
-    "Production build and rendered image/link checks",
-    "Exact-head test and performance CI",
-    "Expected-head merge",
-    "GitHub Pages deployment",
-    "Public canonical, social image and sitemap verification"
-  ],
+  "release_gates_pending": [],
   "human_reviewed": false,
   "independent_automated_review": {
     "reviewer": "private_company agent",
@@ -188,5 +261,37 @@
     "arithmetic": "Independently checked; passed.",
     "correction_resolved": "Census pay paragraph now consistently says more than €3,000, plus an allowance.",
     "publication_gate": "Editorial automated source review passed; release and live verification remain owned by the parent run."
+  },
+  "publication_evidence": {
+    "pull_request": "https://github.com/davidomarayt/compound/pull/398",
+    "reviewed_head_sha": "e101ed36bd6f35e4c8f3f6d077a08aca40f5fa14",
+    "production_merge_sha": "e51911ff74fbcc1e0e07dd1f5093d1d7311392e3",
+    "exact_head_ci_run": 47536303144,
+    "exact_head_ci_jobs": {
+      "test": 145724414412,
+      "performance": 145725113742
+    },
+    "exact_head_ci_result": "success",
+    "lighthouse": "Existing daily gate reused successful run 47528183671; no fresh Lighthouse audit is claimed.",
+    "production_ci_run": 47536900053,
+    "production_ci_result": "success",
+    "site_run": 47536900065,
+    "site_result": "success",
+    "site_jobs": {
+      "build": 145726245162,
+      "deploy": 145727290104,
+      "verify_live": 145727421243,
+      "verify_finance_discovery": 145727421241,
+      "mobile_audit": 145727421271
+    },
+    "deployed_at": "2026-12-05T15:37:31+00:00",
+    "irish_live_verification_run": 47536900063,
+    "irish_live_verification_job": 145727799089,
+    "irish_live_verification_result": "success_after_retry",
+    "initial_irish_failure": "The initial verification started before Pages deployed and received 404 responses. The failed job alone was retried after deployment and passed.",
+    "inventory_run": 47536899992,
+    "inventory_result": "success_already_current",
+    "live_checked_at": "2026-12-05T15:39:50.902163+00:00",
+    "evidence_record": "monitoring/compound-workflows/2026-12-05-publishing-release.json"
   }
 }

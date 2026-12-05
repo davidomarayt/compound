@@ -127,5 +127,7 @@
   },
   "human_reviewed": false,
   "public_content_changed": false,
-  "ads_master_switch_unchanged": true
+  "ads_master_switch_unchanged": true,
+  "review_record_included_in_release": "https://github.com/davidomarayt/compound/pull/398",
+  "review_record_production_merge_sha": "e51911ff74fbcc1e0e07dd1f5093d1d7311392e3"
 }

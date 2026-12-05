@@ -1,0 +1,646 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Europe/Dublin",
+  "recorded_at": "2026-12-05T15:43:19.561278+00:00",
+  "status": "completed_published_verified_live",
+  "authorization": "Publisher explicitly requested the existing Compound publishing workflows run and the completed articles publish.",
+  "counts": {
+    "new_articles": 9,
+    "substantive_canonical_updates": 1,
+    "pia_review_no_material_change": 1
+  },
+  "workflow_results": {
+    "mag8": {
+      "new_articles": 1,
+      "status": "published_verified_live"
+    },
+    "public_company_analysis": {
+      "new_articles": 3,
+      "status": "published_verified_live"
+    },
+    "private_company_programme": {
+      "new_articles": 3,
+      "status": "published_verified_live"
+    },
+    "irish_money_news": {
+      "new_articles": 2,
+      "canonical_updates": 1,
+      "status": "published_verified_live"
+    },
+    "pia_content_growth": {
+      "new_articles": 0,
+      "canonical_updates": 0,
+      "status": "completed_no_material_change"
+    }
+  },
+  "release": {
+    "pull_request": "https://github.com/davidomarayt/compound/pull/398",
+    "reviewed_head_sha": "e101ed36bd6f35e4c8f3f6d077a08aca40f5fa14",
+    "production_merge_sha": "e51911ff74fbcc1e0e07dd1f5093d1d7311392e3",
+    "exact_head_ci_run": 47536303144,
+    "exact_head_ci_jobs": {
+      "test": 145724414412,
+      "performance": 145725113742
+    },
+    "exact_head_ci_result": "success",
+    "lighthouse": "Existing daily gate reused successful run 47528183671; no fresh Lighthouse audit is claimed.",
+    "production_ci_run": 47536900053,
+    "production_ci_result": "success",
+    "site_run": 47536900065,
+    "site_result": "success",
+    "site_jobs": {
+      "build": 145726245162,
+      "deploy": 145727290104,
+      "verify_live": 145727421243,
+      "verify_finance_discovery": 145727421241,
+      "mobile_audit": 145727421271
+    },
+    "deployed_at": "2026-12-05T15:37:31+00:00",
+    "irish_live_verification_run": 47536900063,
+    "irish_live_verification_job": 145727799089,
+    "irish_live_verification_result": "success_after_retry",
+    "initial_irish_failure": "The initial verification started before Pages deployed and received 404 responses. The failed job alone was retried after deployment and passed.",
+    "inventory_run": 47536899992,
+    "inventory_result": "success_already_current",
+    "live_checked_at": "2026-12-05T15:39:50.902163+00:00",
+    "evidence_record": "monitoring/compound-workflows/2026-12-05-publishing-release.json"
+  },
+  "local_production_verification": {
+    "date": "2026-12-05",
+    "checked_at": "2026-12-05T15:35:16.781975+00:00",
+    "mode": "local_production_build",
+    "status": "passed",
+    "new_articles": 9,
+    "canonical_updates": 1,
+    "articles": [
+      {
+        "url": "https://compound.ie/news/census-2027-field-support-officer-jobs/",
+        "title": "Census 2027 Jobs: Deadline Extended to 11 December in Selected Areas",
+        "status": "passed",
+        "full_body_matches_approved_source": true,
+        "canonical": true,
+        "published": "2026-11-23",
+        "modified": "2026-12-05",
+        "source_sha256": "a6176047aba4e0eb97ceb579ff310a27ad5ff0a00dc642f601dd8f63c44e75db",
+        "social_image": "https://compound.ie/static/discover/census-2027-field-support-officer-jobs-16x9.webp",
+        "social_sha256": "2755a7f1e7efa81119f3429e8ba809471a4816d964be3a01a7b6ea478f85c545",
+        "social_bytes": 127134,
+        "social_dimensions": [
+          1200,
+          675
+        ],
+        "cover_dimensions": [
+          1600,
+          900
+        ],
+        "ads_present": false,
+        "profile_reciprocal": null,
+        "human_reviewed": false
+      },
+      {
+        "url": "https://compound.ie/wealth/anthropic-file-checks-enterprise-security-economics/",
+        "title": "Claude's New File Checks Put Enterprise AI's Limits in Plain Sight",
+        "status": "passed",
+        "full_body_matches_approved_source": true,
+        "canonical": true,
+        "published": "2026-12-05",
+        "modified": "2026-12-05",
+        "source_sha256": "ebf36d68ac8eb64decd35725cacb168a7e9a11e7fe6b0ad8315a18c730ae4160",
+        "social_image": "https://compound.ie/static/discover/anthropic-file-checks-enterprise-security-economics-16x9.webp",
+        "social_sha256": "5b0941d4d8183db1c96ba494651091b37d9db9f76a72be5d50814084ed39af30",
+        "social_bytes": 263412,
+        "social_dimensions": [
+          1200,
+          675
+        ],
+        "cover_dimensions": [
+          1280,
+          1319
+        ],
+        "ads_present": false,
+        "profile_reciprocal": "/stocks/ant/",
+        "human_reviewed": false
+      },
+      {
+        "url": "https://compound.ie/wealth/docusign-iam-arr-incremental-growth/",
+        "title": "Docusign’s IAM shift is accelerating. How much is new growth?",
+        "status": "passed",
+        "full_body_matches_approved_source": true,
+        "canonical": true,
+        "published": "2026-12-05",
+        "modified": "2026-12-05",
+        "source_sha256": "0403429eb907a21cfa86b25cf2851f86070bea658daf3f5292539224130fd826",
+        "social_image": "https://compound.ie/static/discover/docusign-iam-arr-incremental-growth-16x9.webp",
+        "social_sha256": "0acb53f993e1ca3dae99ff5da3e997237b77c037c23362c3192add4bec8bf398",
+        "social_bytes": 128462,
+        "social_dimensions": [
+          1200,
+          675
+        ],
+        "cover_dimensions": [
+          1600,
+          900
+        ],
+        "ads_present": false,
+        "profile_reciprocal": null,
+        "human_reviewed": false
+      },
+      {
+        "url": "https://compound.ie/news/ireland-gdp-household-spending-q3-2026/",
+        "title": "Ireland’s GDP Jumped 5.9%. Household Spending Tells a Quieter Story.",
+        "status": "passed",
+        "full_body_matches_approved_source": true,
+        "canonical": true,
+        "published": "2026-12-05",
+        "modified": "2026-12-05",
+        "source_sha256": "795e902f50f6851a3a90699376fcb718e226ce2bba6c13c9e7dd6728d9e93550",
+        "social_image": "https://compound.ie/static/discover/ireland-gdp-household-spending-q3-2026-16x9.webp",
+        "social_sha256": "f34ea5de1476b591e469027ca1c4a1f94a8a59aafef87f88e598ec26e4b721a5",
+        "social_bytes": 223646,
+        "social_dimensions": [
+          1200,
+          675
+        ],
+        "cover_dimensions": [
+          4160,
+          2340
+        ],
+        "ads_present": false,
+        "profile_reciprocal": null,
+        "human_reviewed": false
+      },
+      {
+        "url": "https://compound.ie/news/irish-bank-transfer-scam-refund-review/",
+        "title": "Scammed by Bank Transfer? What Irish Banks Must Investigate Before Refusing a Refund",
+        "status": "passed",
+        "full_body_matches_approved_source": true,
+        "canonical": true,
+        "published": "2026-12-05",
+        "modified": "2026-12-05",
+        "source_sha256": "91cccca25354759cdaa52f633896648446da7e1c61534f04bcd8c7bc11697824",
+        "social_image": "https://compound.ie/static/discover/irish-bank-transfer-scam-refund-review-16x9.webp",
+        "social_sha256": "e2b7f62170770ca07fafe896109b582c579756c4bb4e35daa66b72c6e0121eb8",
+        "social_bytes": 150526,
+        "social_dimensions": [
+          1200,
+          675
+        ],
+        "cover_dimensions": [
+          5184,
+          3456
+        ],
+        "ads_present": false,
+        "profile_reciprocal": null,
+        "human_reviewed": false
+      },
+      {
+        "url": "https://compound.ie/wealth/kroger-digital-growth-grocery-recovery/",
+        "title": "Kroger’s digital business is growing. The grocery recovery is still the test.",
+        "status": "passed",
+        "full_body_matches_approved_source": true,
+        "canonical": true,
+        "published": "2026-12-05",
+        "modified": "2026-12-05",
+        "source_sha256": "ad2df9ddf75d7e2a806841bbd554867fe6fae4f1a672f508d7acb79f932cc487",
+        "social_image": "https://compound.ie/static/discover/kroger-digital-growth-grocery-recovery-16x9.webp",
+        "social_sha256": "fd5d2e5d4996d23e1a50dcd5220ba4011979865132fa409b1615a9142072ab8e",
+        "social_bytes": 101758,
+        "social_dimensions": [
+          1200,
+          675
+        ],
+        "cover_dimensions": [
+          1600,
+          900
+        ],
+        "ads_present": false,
+        "profile_reciprocal": "/stocks/kr/",
+        "human_reviewed": false
+      },
+      {
+        "url": "https://compound.ie/wealth/meta-research-costs-headcount/",
+        "title": "Meta's Research Bill Rose 32% as Technical Headcount Fell. What Explains the Gap?",
+        "status": "passed",
+        "full_body_matches_approved_source": true,
+        "canonical": true,
+        "published": "2026-12-05",
+        "modified": "2026-12-05",
+        "source_sha256": "9f70a2a0feb3a6746063549057bb714e1458e7dc1639740a86568c55045bb14f",
+        "social_image": "https://compound.ie/static/discover/meta-research-costs-headcount-16x9.webp",
+        "social_sha256": "ff3a095b9bc6a0d44f3a001ff79a828480862ef60c3cd2d94a7da9243f46013d",
+        "social_bytes": 202298,
+        "social_dimensions": [
+          1200,
+          675
+        ],
+        "cover_dimensions": [
+          1280,
+          623
+        ],
+        "ads_present": false,
+        "profile_reciprocal": "/stocks/meta/",
+        "human_reviewed": false
+      },
+      {
+        "url": "https://compound.ie/wealth/openai-dots-plus-retention-compute-economics/",
+        "title": "OpenAI Brings Dots to Plus. The Commercial Test Is Paid Retention",
+        "status": "passed",
+        "full_body_matches_approved_source": true,
+        "canonical": true,
+        "published": "2026-12-05",
+        "modified": "2026-12-05",
+        "source_sha256": "7164c87f511c0da7209dc560614f796e0c875f3af2f92bf89146b6e2f2a818cf",
+        "social_image": "https://compound.ie/static/discover/openai-dots-plus-retention-compute-economics-16x9.webp",
+        "social_sha256": "f744ab27e87e08d9e92e845387b7eea50e31ae12598df20984e95a40ed3c1b7e",
+        "social_bytes": 53392,
+        "social_dimensions": [
+          1200,
+          675
+        ],
+        "cover_dimensions": [
+          1280,
+          796
+        ],
+        "ads_present": false,
+        "profile_reciprocal": "/companies/openai/",
+        "human_reviewed": false
+      },
+      {
+        "url": "https://compound.ie/wealth/stripe-managed-stablecoin-card-interchange-economics/",
+        "title": "Stripe's Managed Stablecoin Cards Put the Costs Behind Interchange in Focus",
+        "status": "passed",
+        "full_body_matches_approved_source": true,
+        "canonical": true,
+        "published": "2026-12-05",
+        "modified": "2026-12-05",
+        "source_sha256": "37a08b36d66c6f70303e42d1cc6ed040d70d1d08e3608195c49f69854bbcff8f",
+        "social_image": "https://compound.ie/static/discover/stripe-managed-stablecoin-card-interchange-economics-16x9.webp",
+        "social_sha256": "42af14da0d9f033e20adfdb3dcb3e2010df0813f99573c9d2a70eaaa6644c072",
+        "social_bytes": 94936,
+        "social_dimensions": [
+          1200,
+          675
+        ],
+        "cover_dimensions": [
+          1280,
+          853
+        ],
+        "ads_present": false,
+        "profile_reciprocal": "/companies/stripe/",
+        "human_reviewed": false
+      },
+      {
+        "url": "https://compound.ie/wealth/uipath-professional-services-software-margins/",
+        "title": "UiPath’s software margins are strong. Implementation work still costs more than it earns.",
+        "status": "passed",
+        "full_body_matches_approved_source": true,
+        "canonical": true,
+        "published": "2026-12-05",
+        "modified": "2026-12-05",
+        "source_sha256": "3b601eab4beddafc4e50a87384881caa2b153c9649f8f91e657c0d7237d05e74",
+        "social_image": "https://compound.ie/static/discover/uipath-professional-services-software-margins-16x9.webp",
+        "social_sha256": "0ac9843894dfd720dfa57294375a3010aa41c620be1362ab1de9c21e45bd5a19",
+        "social_bytes": 71428,
+        "social_dimensions": [
+          1200,
+          675
+        ],
+        "cover_dimensions": [
+          1600,
+          900
+        ],
+        "ads_present": false,
+        "profile_reciprocal": null,
+        "human_reviewed": false
+      }
+    ],
+    "discovery": [
+      "sitemap.xml",
+      "search.json",
+      "news or wealth hub",
+      "finance/index.json for company research"
+    ],
+    "independent_editorial_qa": "passed",
+    "all_nine_source_photos_and_social_crops_visually_reviewed": true,
+    "human_reviewed": false
+  },
+  "live_verification": {
+    "date": "2026-12-05",
+    "checked_at": "2026-12-05T15:39:50.902163+00:00",
+    "mode": "live",
+    "status": "passed",
+    "new_articles": 9,
+    "canonical_updates": 1,
+    "articles": [
+      {
+        "url": "https://compound.ie/news/census-2027-field-support-officer-jobs/",
+        "title": "Census 2027 Jobs: Deadline Extended to 11 December in Selected Areas",
+        "status": "passed",
+        "full_body_matches_approved_source": true,
+        "canonical": true,
+        "published": "2026-11-23",
+        "modified": "2026-12-05",
+        "source_sha256": "a6176047aba4e0eb97ceb579ff310a27ad5ff0a00dc642f601dd8f63c44e75db",
+        "social_image": "https://compound.ie/static/discover/census-2027-field-support-officer-jobs-16x9.webp",
+        "social_sha256": "2755a7f1e7efa81119f3429e8ba809471a4816d964be3a01a7b6ea478f85c545",
+        "social_bytes": 127134,
+        "social_dimensions": [
+          1200,
+          675
+        ],
+        "cover_dimensions": [
+          1600,
+          900
+        ],
+        "ads_present": false,
+        "profile_reciprocal": null,
+        "human_reviewed": false
+      },
+      {
+        "url": "https://compound.ie/wealth/anthropic-file-checks-enterprise-security-economics/",
+        "title": "Claude's New File Checks Put Enterprise AI's Limits in Plain Sight",
+        "status": "passed",
+        "full_body_matches_approved_source": true,
+        "canonical": true,
+        "published": "2026-12-05",
+        "modified": "2026-12-05",
+        "source_sha256": "ebf36d68ac8eb64decd35725cacb168a7e9a11e7fe6b0ad8315a18c730ae4160",
+        "social_image": "https://compound.ie/static/discover/anthropic-file-checks-enterprise-security-economics-16x9.webp",
+        "social_sha256": "5b0941d4d8183db1c96ba494651091b37d9db9f76a72be5d50814084ed39af30",
+        "social_bytes": 263412,
+        "social_dimensions": [
+          1200,
+          675
+        ],
+        "cover_dimensions": [
+          1280,
+          1319
+        ],
+        "ads_present": false,
+        "profile_reciprocal": "/stocks/ant/",
+        "human_reviewed": false
+      },
+      {
+        "url": "https://compound.ie/wealth/docusign-iam-arr-incremental-growth/",
+        "title": "Docusign’s IAM shift is accelerating. How much is new growth?",
+        "status": "passed",
+        "full_body_matches_approved_source": true,
+        "canonical": true,
+        "published": "2026-12-05",
+        "modified": "2026-12-05",
+        "source_sha256": "0403429eb907a21cfa86b25cf2851f86070bea658daf3f5292539224130fd826",
+        "social_image": "https://compound.ie/static/discover/docusign-iam-arr-incremental-growth-16x9.webp",
+        "social_sha256": "0acb53f993e1ca3dae99ff5da3e997237b77c037c23362c3192add4bec8bf398",
+        "social_bytes": 128462,
+        "social_dimensions": [
+          1200,
+          675
+        ],
+        "cover_dimensions": [
+          1600,
+          900
+        ],
+        "ads_present": false,
+        "profile_reciprocal": null,
+        "human_reviewed": false
+      },
+      {
+        "url": "https://compound.ie/news/ireland-gdp-household-spending-q3-2026/",
+        "title": "Ireland’s GDP Jumped 5.9%. Household Spending Tells a Quieter Story.",
+        "status": "passed",
+        "full_body_matches_approved_source": true,
+        "canonical": true,
+        "published": "2026-12-05",
+        "modified": "2026-12-05",
+        "source_sha256": "795e902f50f6851a3a90699376fcb718e226ce2bba6c13c9e7dd6728d9e93550",
+        "social_image": "https://compound.ie/static/discover/ireland-gdp-household-spending-q3-2026-16x9.webp",
+        "social_sha256": "f34ea5de1476b591e469027ca1c4a1f94a8a59aafef87f88e598ec26e4b721a5",
+        "social_bytes": 223646,
+        "social_dimensions": [
+          1200,
+          675
+        ],
+        "cover_dimensions": [
+          4160,
+          2340
+        ],
+        "ads_present": false,
+        "profile_reciprocal": null,
+        "human_reviewed": false
+      },
+      {
+        "url": "https://compound.ie/news/irish-bank-transfer-scam-refund-review/",
+        "title": "Scammed by Bank Transfer? What Irish Banks Must Investigate Before Refusing a Refund",
+        "status": "passed",
+        "full_body_matches_approved_source": true,
+        "canonical": true,
+        "published": "2026-12-05",
+        "modified": "2026-12-05",
+        "source_sha256": "91cccca25354759cdaa52f633896648446da7e1c61534f04bcd8c7bc11697824",
+        "social_image": "https://compound.ie/static/discover/irish-bank-transfer-scam-refund-review-16x9.webp",
+        "social_sha256": "e2b7f62170770ca07fafe896109b582c579756c4bb4e35daa66b72c6e0121eb8",
+        "social_bytes": 150526,
+        "social_dimensions": [
+          1200,
+          675
+        ],
+        "cover_dimensions": [
+          5184,
+          3456
+        ],
+        "ads_present": false,
+        "profile_reciprocal": null,
+        "human_reviewed": false
+      },
+      {
+        "url": "https://compound.ie/wealth/kroger-digital-growth-grocery-recovery/",
+        "title": "Kroger’s digital business is growing. The grocery recovery is still the test.",
+        "status": "passed",
+        "full_body_matches_approved_source": true,
+        "canonical": true,
+        "published": "2026-12-05",
+        "modified": "2026-12-05",
+        "source_sha256": "ad2df9ddf75d7e2a806841bbd554867fe6fae4f1a672f508d7acb79f932cc487",
+        "social_image": "https://compound.ie/static/discover/kroger-digital-growth-grocery-recovery-16x9.webp",
+        "social_sha256": "fd5d2e5d4996d23e1a50dcd5220ba4011979865132fa409b1615a9142072ab8e",
+        "social_bytes": 101758,
+        "social_dimensions": [
+          1200,
+          675
+        ],
+        "cover_dimensions": [
+          1600,
+          900
+        ],
+        "ads_present": false,
+        "profile_reciprocal": "/stocks/kr/",
+        "human_reviewed": false
+      },
+      {
+        "url": "https://compound.ie/wealth/meta-research-costs-headcount/",
+        "title": "Meta's Research Bill Rose 32% as Technical Headcount Fell. What Explains the Gap?",
+        "status": "passed",
+        "full_body_matches_approved_source": true,
+        "canonical": true,
+        "published": "2026-12-05",
+        "modified": "2026-12-05",
+        "source_sha256": "9f70a2a0feb3a6746063549057bb714e1458e7dc1639740a86568c55045bb14f",
+        "social_image": "https://compound.ie/static/discover/meta-research-costs-headcount-16x9.webp",
+        "social_sha256": "ff3a095b9bc6a0d44f3a001ff79a828480862ef60c3cd2d94a7da9243f46013d",
+        "social_bytes": 202298,
+        "social_dimensions": [
+          1200,
+          675
+        ],
+        "cover_dimensions": [
+          1280,
+          623
+        ],
+        "ads_present": false,
+        "profile_reciprocal": "/stocks/meta/",
+        "human_reviewed": false
+      },
+      {
+        "url": "https://compound.ie/wealth/openai-dots-plus-retention-compute-economics/",
+        "title": "OpenAI Brings Dots to Plus. The Commercial Test Is Paid Retention",
+        "status": "passed",
+        "full_body_matches_approved_source": true,
+        "canonical": true,
+        "published": "2026-12-05",
+        "modified": "2026-12-05",
+        "source_sha256": "7164c87f511c0da7209dc560614f796e0c875f3af2f92bf89146b6e2f2a818cf",
+        "social_image": "https://compound.ie/static/discover/openai-dots-plus-retention-compute-economics-16x9.webp",
+        "social_sha256": "f744ab27e87e08d9e92e845387b7eea50e31ae12598df20984e95a40ed3c1b7e",
+        "social_bytes": 53392,
+        "social_dimensions": [
+          1200,
+          675
+        ],
+        "cover_dimensions": [
+          1280,
+          796
+        ],
+        "ads_present": false,
+        "profile_reciprocal": "/companies/openai/",
+        "human_reviewed": false
+      },
+      {
+        "url": "https://compound.ie/wealth/stripe-managed-stablecoin-card-interchange-economics/",
+        "title": "Stripe's Managed Stablecoin Cards Put the Costs Behind Interchange in Focus",
+        "status": "passed",
+        "full_body_matches_approved_source": true,
+        "canonical": true,
+        "published": "2026-12-05",
+        "modified": "2026-12-05",
+        "source_sha256": "37a08b36d66c6f70303e42d1cc6ed040d70d1d08e3608195c49f69854bbcff8f",
+        "social_image": "https://compound.ie/static/discover/stripe-managed-stablecoin-card-interchange-economics-16x9.webp",
+        "social_sha256": "42af14da0d9f033e20adfdb3dcb3e2010df0813f99573c9d2a70eaaa6644c072",
+        "social_bytes": 94936,
+        "social_dimensions": [
+          1200,
+          675
+        ],
+        "cover_dimensions": [
+          1280,
+          853
+        ],
+        "ads_present": false,
+        "profile_reciprocal": "/companies/stripe/",
+        "human_reviewed": false
+      },
+      {
+        "url": "https://compound.ie/wealth/uipath-professional-services-software-margins/",
+        "title": "UiPath’s software margins are strong. Implementation work still costs more than it earns.",
+        "status": "passed",
+        "full_body_matches_approved_source": true,
+        "canonical": true,
+        "published": "2026-12-05",
+        "modified": "2026-12-05",
+        "source_sha256": "3b601eab4beddafc4e50a87384881caa2b153c9649f8f91e657c0d7237d05e74",
+        "social_image": "https://compound.ie/static/discover/uipath-professional-services-software-margins-16x9.webp",
+        "social_sha256": "0ac9843894dfd720dfa57294375a3010aa41c620be1362ab1de9c21e45bd5a19",
+        "social_bytes": 71428,
+        "social_dimensions": [
+          1200,
+          675
+        ],
+        "cover_dimensions": [
+          1600,
+          900
+        ],
+        "ads_present": false,
+        "profile_reciprocal": null,
+        "human_reviewed": false
+      }
+    ],
+    "discovery": [
+      "sitemap.xml",
+      "search.json",
+      "news or wealth hub",
+      "finance/index.json for company research"
+    ],
+    "independent_editorial_qa": "passed",
+    "all_nine_source_photos_and_social_crops_visually_reviewed": true,
+    "human_reviewed": false
+  },
+  "previous_quantum_article_verified_after_new_deployment": {
+    "url": "https://compound.ie/news/bitcoin-quantum-computing-crypto-security-2026/",
+    "title": "Bitcoin Falls Below $50,000: Could Quantum Computing Break Cryptocurrency?",
+    "http_status": 200,
+    "canonical_verified": true,
+    "social_image": "https://compound.ie/static/discover/bitcoin-quantum-computing-crypto-security-2026-16x9.webp",
+    "social_image_sha256": "5439edb953f6dd0c22f35011541555a3110d4880fb08c1efbb71a926b42b283d",
+    "social_dimensions": [
+      1200,
+      675
+    ]
+  },
+  "independent_review": {
+    "primary_sources_and_arithmetic": "passed",
+    "remote_30_file_release_scope": "passed",
+    "all_nine_photographic_sources_and_social_crops": "passed",
+    "human_reviewed": false
+  },
+  "advertising": {
+    "enabled": false,
+    "rendered_html_pages_checked_locally": 3385,
+    "ads_txt_retained": true,
+    "live_changed_articles_without_ads": 10
+  },
+  "recurring_automations": {
+    "verified_date": "2026-12-05",
+    "enabled": 5,
+    "schedule_status": "active",
+    "timezone": "Europe/Dublin",
+    "schedules": [
+      {
+        "name": "Compound private company daily",
+        "time": "07:00",
+        "timing": "exact"
+      },
+      {
+        "name": "Daily Company Analysis",
+        "time": "08:00",
+        "timing": "flexible"
+      },
+      {
+        "name": "Compound Irish money news",
+        "time": "09:00",
+        "timing": "flexible"
+      },
+      {
+        "name": "Compound PIA Content & Growth",
+        "time": "09:00",
+        "timing": "exact"
+      },
+      {
+        "name": "Compound daily Mag 8 article",
+        "time": "18:00",
+        "timing": "exact"
+      }
+    ],
+    "changes_in_this_release": false
+  },
+  "social_posts_sent": false,
+  "email_sent": false
+}
