@@ -1,10 +1,10 @@
 # Compound company review queue
 
-Checked: 2026-12-04
+Checked: 2026-12-05
 
 - 500 saved profiles checked against structural and issuer rules.
-- 209 existing company articles; 149 mapped to monitored issuers.
-- 202 pending review items; 14 recorded decisions.
+- 216 existing company articles; 152 mapped to monitored issuers.
+- 209 pending review items; 14 recorded decisions.
 
 This is a review queue, not a claim that every figure or source has been independently verified.
 The existing SEC monitor updates company datasets. This job never edits or publishes articles.
@@ -42,6 +42,14 @@ ID: `10cea481f00d3edcd24c5ecc`
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
 
 Files: `content/wealth/databricks-coding-agent-retries-cost-per-task.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `119e38934499936ebf58f536`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/docusign-iam-arr-incremental-growth.md`
 
 ### UNMAPPED · article_mapping · medium
 
@@ -181,6 +189,14 @@ Files: `content/wealth/anduril-hd-hyundai-asv-alpha-navy-procurement-economics.m
 
 ### UNMAPPED · article_mapping · medium
 
+ID: `626de0fea6d130269990b2b9`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/uipath-professional-services-software-margins.md`
+
+### UNMAPPED · article_mapping · medium
+
 ID: `6297a4b29943e4ca09c095d8`
 
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
@@ -266,6 +282,14 @@ ID: `83169172dac4b9f71196d900`
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
 
 Files: `content/wealth/openai-private-inference-confidential-computing-enterprise-economics.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `86f591b7d64f5978774c93ff`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/openai-dots-plus-retention-compute-economics.md`
 
 ### UNMAPPED · article_mapping · medium
 
@@ -442,6 +466,14 @@ ID: `ec72c94ba3486cfae5f94f39`
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
 
 Files: `content/wealth/rlx-acquisition-revenue-margin-cash.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `ed88064879e26a7162bac12c`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/stripe-managed-stablecoin-card-interchange-economics.md`
 
 ### UNMAPPED · article_mapping · medium
 
@@ -1009,6 +1041,14 @@ Files: `content/wealth/anthropic-always-on-agents-business-case-permissions-cost
 
 ### ANT · article_review · low
 
+ID: `10b0296b2cc479e3ca3f0eca`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/anthropic-file-checks-enterprise-security-economics.md`, `content/earnings-profiles/ant.json`
+
+### ANT · article_review · low
+
 ID: `1e34150922976ed4b6e40552`
 
 Baseline consistency review of this article against the saved company results and its original sources.
@@ -1461,6 +1501,16 @@ Files: `content/wealth/keysight-ai-orders-capacity.md`, `content/earnings-profil
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1601046/000160104626000040/exhibit991-q426pressrelease.htm · FY FY2026 · period end 2026-10-31 · filed 2026-11-19
 
+### KR · article_review · low
+
+ID: `d8ed22a9be24b52e09f32570`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/kroger-digital-growth-grocery-recovery.md`, `content/earnings-profiles/kr.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/56873/000110465926108926/kr-20260815x10q.htm · Q2 FY2026 · period end 2026-08-15 · filed 2026-09-18
+
 ### LLY · article_review · low
 
 ID: `306f9b35925fbd690d75a5f9`
@@ -1538,6 +1588,16 @@ ID: `8f6f7c647f548a9d5f30d542`
 Baseline consistency review of this article against the saved company results and its original sources.
 
 Files: `content/wealth/meta-class-c-pause-funding.md`, `content/earnings-profiles/meta.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-22
+
+### META · article_review · low
+
+ID: `d5b52a2f1b304f6116d51d77`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/meta-research-costs-headcount.md`, `content/earnings-profiles/meta.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-22
 
