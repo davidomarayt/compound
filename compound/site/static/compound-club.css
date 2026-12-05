@@ -145,3 +145,11 @@
 .club-fallback summary{cursor:pointer;text-decoration:underline;text-underline-offset:2px}
 .club-fallback:not([open]){margin-top:5px}
 @media(max-width:350px){.club-fields{flex-direction:column}.club-fields .club-button{width:100%}}
+
+/* Editorial newsletter wordmark, distinct from article headings. */
+.club-signup h2:has(.club-wordmark-main){margin:0 0 8px;line-height:1.04;letter-spacing:0}
+.club-wordmark-the{display:block;margin-bottom:5px;font:700 .65rem/1.2 var(--sans);letter-spacing:.19em;text-transform:uppercase;color:#466b58}
+.club-wordmark-main{display:inline-block;font:500 clamp(1.7rem,3vw,2.25rem)/1.08 var(--serif);letter-spacing:-.045em;color:#18362b;overflow-wrap:normal}
+.club-wordmark-main em{font-weight:400;font-style:italic;color:#365e4f}
+.club-wordmark-dot{color:#a67d3e;font-style:normal}
+@media(max-width:720px){.club-wordmark-main{font-size:clamp(1.7rem,6.6vw,2rem)}}

@@ -1,7 +1,7 @@
 {% if not preview and not is_private_installer_portal %}
 <section class="club-signup club-signup--{{ variant or 'inline' }}" aria-label="The Compound Club newsletter">
   <div class="club-signup-copy">
-    <h2>{% if variant == "club" %}Join for free{% else %}The Compound Club{% endif %}</h2>
+    <h2>{% if variant == "club" %}Join for free{% else %}<span class="club-wordmark-the">The</span> <span class="club-wordmark-main">Compound <em>Club</em><span class="club-wordmark-dot" aria-hidden="true">.</span></span>{% endif %}</h2>
     <p class="club-pitch">Irish investing and money insights, free each week.</p>
   </div>
   <div class="club-signup-form">
