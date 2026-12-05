@@ -174,5 +174,25 @@
     "ads_present": false,
     "profile_reciprocal": "/stocks/meta/",
     "human_reviewed": false
-  }
+  },
+  "retry_checks": [
+    {
+      "checked_at": "2026-12-05T18:02:49.096072+00:00",
+      "outcome": "skipped_duplicate_already_published",
+      "new_articles_this_attempt": 0,
+      "daily_total_new_articles": 1,
+      "http_status": 200,
+      "canonical_verified": true,
+      "social_http_status": 200,
+      "social_sha256": "ff3a095b9bc6a0d44f3a001ff79a828480862ef60c3cd2d94a7da9243f46013d",
+      "sitemap_verified": true,
+      "finance_discovery_verified": true,
+      "profile_backlink_verified": true,
+      "exact_head_ci": "success",
+      "site_run": "success",
+      "legacy_mag7_record_found": false,
+      "ads_present": false,
+      "ads_note": "Existing publication respects recorded 4 December site-wide newsletter experiment; no publication or configuration changed in this duplicate check."
+    }
+  ]
 }
