@@ -2,33 +2,33 @@
   "cik": 1393052,
   "company": "Veeva Systems",
   "latest": {
-    "accession": "0001393052-26-000036",
-    "filed": "2026-08-27",
+    "accession": "0001393052-26-000050",
+    "filed": "2026-12-04",
     "form": "10-Q",
-    "fp": "Q2",
+    "fp": "Q3",
     "fy": 2027,
     "metrics": {
       "diluted_eps": {
-        "current": 1.66,
-        "prior_year": 1.19,
+        "current": 1.82,
+        "prior_year": 1.4,
         "tag": "EarningsPerShareDiluted",
         "unit": "USD/shares"
       },
       "net_income": {
-        "current": 273429000,
-        "prior_year": 200309000,
+        "current": 304509000,
+        "prior_year": 236203000,
         "tag": "NetIncomeLoss",
         "unit": "USD"
       },
       "revenue": {
-        "current": 927963000,
-        "prior_year": 789081000,
+        "current": 953436000,
+        "prior_year": 811236000,
         "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
         "unit": "USD"
       }
     },
-    "period_end": "2026-07-31",
-    "source": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000036/veev-20260731.htm"
+    "period_end": "2026-10-31",
+    "source": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000050/veev-20261031.htm"
   },
   "periods": [
     {
@@ -88,9 +88,38 @@
       },
       "period_end": "2026-07-31",
       "source": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000036/veev-20260731.htm"
+    },
+    {
+      "accession": "0001393052-26-000050",
+      "filed": "2026-12-04",
+      "form": "10-Q",
+      "fp": "Q3",
+      "fy": 2027,
+      "metrics": {
+        "diluted_eps": {
+          "current": 1.82,
+          "prior_year": 1.4,
+          "tag": "EarningsPerShareDiluted",
+          "unit": "USD/shares"
+        },
+        "net_income": {
+          "current": 304509000,
+          "prior_year": 236203000,
+          "tag": "NetIncomeLoss",
+          "unit": "USD"
+        },
+        "revenue": {
+          "current": 953436000,
+          "prior_year": 811236000,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD"
+        }
+      },
+      "period_end": "2026-10-31",
+      "source": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000050/veev-20261031.htm"
     }
   ],
   "source_type": "US SEC XBRL; no analyst estimates",
   "ticker": "VEEV",
-  "updated": "2026-10-15"
+  "updated": "2026-12-05"
 }
