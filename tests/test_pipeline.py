@@ -468,8 +468,10 @@ def test_beehiiv_signup_on_home_and_articles(pipeline, settings):
     assert home.index('class="home-hero') < home.index('class="club-signup club-signup--home"')
     assert home.index('class="club-signup club-signup--home"') < home.index('class="site-footer"')
     assert 'data-club-open' not in home
-    assert 'https://subscribe-forms.beehiiv.com/v3/loader.js' in home
-    assert 'data-beehiiv-form="e8b24e2b-3340-4961-b648-19642c89c157"' in home
+    assert 'https://compound-newsletter-api.vercel.app/api/subscribe' in home
+    assert 'data-club-native' in home
+    assert 'name="consent" required' in home
+    assert 'data-club-fallback' in home
     assert 'subscribe-forms.beehiiv.com/attribution.js' not in home
     assert 'href="/privacy/"' in home
     root = Path(__file__).resolve().parents[1] / "compound/site"

@@ -6,11 +6,16 @@
   </div>
   <div class="club-signup-form">
     {% if variant in ["home", "club", "article"] %}
-    <div class="club-embed" data-club-embed>
-      <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="e8b24e2b-3340-4961-b648-19642c89c157"></script>
-      <noscript><p>Enable JavaScript to enter your email and join the newsletter.</p></noscript>
-    </div>
-    {% else %}<a class="club-button" href="/club/">Join the Club – Free</a>{% endif %}
+    <form class="club-native" data-club-native action="https://compound-newsletter-api.vercel.app/api/subscribe" method="post">
+      <div class="club-fields"><input class="club-email" type="email" name="email" aria-label="Email address" placeholder="Your email address" autocomplete="email" maxlength="254" required><button class="club-button" type="submit">Join for free <span aria-hidden="true">→</span></button></div>
+      <label class="club-consent"><input type="checkbox" name="consent" required><span>I agree to receive the newsletter, including occasional sponsored content.</span></label>
+      <div hidden><input name="website" tabindex="-1" autocomplete="off"></div>
+      <p class="club-status" role="status" hidden></p>
+    </form>
+    <details class="club-fallback" data-club-fallback><summary>Having trouble signing up?</summary><div data-club-embed></div></details>
+    <noscript><div class="club-embed"><script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="e8b24e2b-3340-4961-b648-19642c89c157"></script><p>Please enable JavaScript to subscribe.</p></div></noscript>
+    <script defer src="/static/compound-club.js?v=5"></script>
+    {% else %}<a class="club-button" href="/club/">Join for free →</a>{% endif %}
     <p class="club-note">Unsubscribe anytime. <a href="/privacy/">Privacy policy</a>.</p>
   </div>
 </section>
