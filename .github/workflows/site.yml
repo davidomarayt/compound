@@ -349,7 +349,7 @@ jobs:
           node --check compound/site/static/home-hubs.js
           grep -Fq 'id="explore-compound"' public/index.html
           grep -Fq '/static/home-hubs.css?v=1' public/index.html
-          grep -Fq '/static/home-hubs.js?v=1' public/index.html
+          grep -Fq '/static/home-hubs.js?v=2' public/index.html
           test "$(grep -o 'class="home-hub-card"' public/index.html | wc -l)" -eq 4
           test "$(grep -o 'data-home-hub="' public/index.html | wc -l)" -eq 8
           grep -Fq 'Finance &amp; Investing' public/index.html
@@ -533,7 +533,7 @@ jobs:
           grep -Fq '/wealth/earnings/' /tmp/compound-home-hubs.html
           fetch https://compound.ie/static/home-hubs.css?v=1 /tmp/home-hubs-styles.css
           grep -Fq '.home-hub-grid' /tmp/home-hubs-styles.css
-          fetch https://compound.ie/static/home-hubs.js?v=1 /tmp/home-hubs-events.js
+          fetch https://compound.ie/static/home-hubs.js?v=2 /tmp/home-hubs-events.js
           grep -Fq 'homepage_hub_click' /tmp/home-hubs-events.js
           # Verify solar hub canonical URLs, on-page tools and AdSense script on the public domain.
           for slug in solar solar/compare-quotes solar/grants solar/costs solar/installers solar/get-quotes solar/for-installers solar/batteries solar/export-rates solar/equipment; do
