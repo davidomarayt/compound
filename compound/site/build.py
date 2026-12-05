@@ -17,6 +17,7 @@ import shutil
 from dataclasses import dataclass, field
 from datetime import date, datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import markdown
 import yaml
@@ -1083,6 +1084,7 @@ def _env(settings: Settings) -> Environment:
         pillar_public_slugs=PILLAR_PUBLIC_SLUGS,
         pillar_blurbs=PILLAR_BLURBS,
         year=date.today().year,
+        today_ireland=datetime.now(ZoneInfo("Europe/Dublin")).date().isoformat(),
     )
     return env
 

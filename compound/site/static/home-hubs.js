@@ -20,3 +20,17 @@
     } catch (_) { /* Analytics unavailable; navigation still works. */ }
   });
 })();
+
+/* Expire seasonal homepage links even when an older static build is cached. */
+(function () {
+  'use strict';
+  var section = document.querySelector('[data-home-expires]');
+  if (!section) return;
+  var parts = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Europe/Dublin', year: 'numeric', month: '2-digit', day: '2-digit'
+  }).formatToParts(new Date());
+  var values = {};
+  parts.forEach(function (part) { values[part.type] = part.value; });
+  var today = values.year + '-' + values.month + '-' + values.day;
+  if (today > section.getAttribute('data-home-expires')) section.remove();
+})();

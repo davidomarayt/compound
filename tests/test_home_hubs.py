@@ -25,7 +25,7 @@ def test_homepage_preserves_editorial_identity_and_promotes_four_hubs():
     assert 'pillar-tile' not in page
     assert 'journal-column-happiness' not in page
     assert all(title in page for title in ('Stock research','Investing in Ireland','Personal finance'))
-    assert 'home-hubs.css?v=1' in page and 'home-hubs.js?v=1' in page
+    assert 'home-hubs.css?v=1' in page and 'home-hubs.js?v=2' in page
     assert 'rel="canonical" href="{{ site_url }}/"' in page
 
 

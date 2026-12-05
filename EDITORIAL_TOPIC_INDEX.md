@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 546 published articles and guides, 69 tools,
+**Included:** 547 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -108,6 +108,7 @@ For the complete register (including 510+ company profiles), open
 - [ChatGPT, Claude or Gemini: Which AI subscription is worth paying for in Ireland?](https://compound.ie/ai/ai-subscriptions-ireland/) — **Wealth**
 - [Cheniere’s $30-per-share cash-flow target needs more than a new LNG train](https://compound.ie/wealth/cheniere-sabine-pass-expansion-cash-flow-per-share/) — **Wealth**
 - [Children’s paracetamol: which strength and measuring syringe do I have?](https://compound.ie/health/medicines/paracetamol-for-children/) — **Health**
+- [Christmas Bonus 2026: Who Qualifies, When It Is Paid and How Much You Get](https://compound.ie/news/christmas-bonus-ireland-2026/) — **Wealth**
 - [Christmas borrowing in Ireland: what a €691 balance means for January](https://compound.ie/news/christmas-spending-ireland-2026/) — **Wealth**
 - [Christmas late trains start on 3 December. Night Luas starts on 11 December.](https://compound.ie/news/christmas-late-night-transport-dublin-2026/) — **Wealth**
 - [Cigna’s Pharmacy Revenue Rose 9% While Profit Fell 22%. Can $3 Billion Fix the Margin?](https://compound.ie/wealth/cigna-pharmacy-margin-modernization/) — **Wealth**

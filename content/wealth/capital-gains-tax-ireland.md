@@ -9,6 +9,7 @@ publication_status: published
 date: '2026-09-30'
 approved_by: 'Explicit build instruction — 30 September 2026'
 reviewed: '2026-09-30'
+research_checked: '2026-12-05'
 summary: "A practical guide to Capital Gains Tax in Ireland: the 31% standard rate from 7 October 2026, €1,270 annual exemption, allowable costs and losses, shares, property, crypto, gifts, reliefs and payment deadlines."
 meta_description: "Capital Gains Tax Ireland guide: 31% standard CGT from 7 October 2026, €1,270 exemption, allowable costs and losses, shares, property, crypto, payment deadlines and examples."
 tags: [capital-gains-tax, cgt, tax, shares, property, crypto, investing, ireland]
@@ -25,8 +26,12 @@ sources:
   url: https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/what-do-you-pay-cgt-on.aspx
 - title: 'Revenue: What is exempt from CGT? Checked 30 September 2026.'
   url: https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/what-is-exempt-from-cgt.aspx
-- title: 'Revenue: When and how do you pay and file CGT? Checked 30 September 2026.'
+- title: 'Revenue: CGT deadlines and registration guidance rechecked 5 December 2026.'
   url: https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/when-and-how-do-you-pay-and-file-cgt.aspx
+- title: 'Revenue: Making payments on myAccount. Checked 5 December 2026.'
+  url: https://www.revenue.ie/en/online-services/services/myaccount/help-guides/payments.aspx
+- title: 'Revenue: Online payment methods and ROS payment steps. Checked 5 December 2026.'
+  url: https://www.revenue.ie/en/online-services/services/myaccount/ways-to-make-online-payment.aspx
 - title: 'Revenue: If you make a loss. Checked 30 September 2026.'
   url: https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/if-you-make-a-loss.aspx
 - title: 'Revenue: Selling or disposing of shares. Checked 30 September 2026.'
@@ -42,6 +47,12 @@ sources:
 ---
 
 If you sell shares, an investment property, cryptocurrency, land or another asset for more than it cost you, **Capital Gains Tax (CGT)** may apply to the profit.
+
+> **December 2026 payment reminder**
+>
+> CGT due on disposals made from **1 January to 30 November 2026** must be paid by **15 December 2026**. For December 2026 disposals, payment is due by **31 January 2027**. The ordinary return deadline for a 2026 disposal is **31 October 2027**: paying and filing are separate tasks. [Revenue's payment and filing timetable](https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/when-and-how-do-you-pay-and-file-cgt.aspx)
+
+*Deadline and online payment guidance checked 5 December 2026. This is a focused update; the calculation examples and other sections retain their existing source-check dates.*
 
 For most gains, the standard CGT rate is **31% for disposals made on or after 7 October 2026**. It was **33% for standard disposals up to and including 6 October 2026**. Development land continues to have a separate 33% rate.
 
@@ -444,7 +455,7 @@ Development land has additional restrictions.
 
 CGT has an unusual payment timetable.
 
-Revenue currently divides disposals into two periods.
+[Revenue divides disposals into two payment periods](https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/when-and-how-do-you-pay-and-file-cgt.aspx). For a disposal under a written contract, the relevant disposal date is usually the contract date.
 
 ### Disposal between 1 January and 30 November
 
@@ -480,14 +491,29 @@ Late payment can create interest, and late filing can create penalties.
 
 ## How do you pay CGT?
 
-Revenue says individuals can register and pay CGT through:
+### Register before attempting payment
 
-- **myAccount**;
-- or **ROS**, depending on registration circumstances.
+In **myAccount**, open **Manage My Record**, choose **Tax Registrations**, then select **Register** beside **CGT**. Revenue says an existing CGT registration remains in place for later disposals; you do not need to register again each time. [Revenue's CGT registration guidance](https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/when-and-how-do-you-pay-and-file-cgt.aspx)
 
-The important practical habit is to calculate the liability soon after the disposal rather than leaving it until the following year's return.
+### Pay through myAccount
 
-For a disposal late in the year, waiting can mean missing the payment date.
+Once registered, follow [Revenue's online payment steps](https://www.revenue.ie/en/online-services/services/myaccount/help-guides/payments.aspx):
+
+1. Open **Payments/Repayments** and choose **Make a payment**.
+2. Select **Tax**, continue, and use **Add Payment** to select Capital Gains Tax.
+3. Choose the relevant tax year. For the 2026 disposals discussed here, select **2026**, enter the amount and add the payment.
+4. Continue to the payment options, enter your email address and the requested payment details, then review the details before selecting **Pay now**.
+5. Keep the confirmation and check your payment history.
+
+A **Single Debit Instruction** allows a one-off payment from a bank account that accepts direct debits. Revenue also accepts eligible Visa and Mastercard debit or credit cards from customers managed by its Personal and Business Divisions; commercial cards are excluded. [Revenue's payment methods](https://www.revenue.ie/en/online-services/services/myaccount/ways-to-make-online-payment.aspx)
+
+### If you use ROS
+
+For registration, open **My Services**, then **Other Services → Manage Tax Registrations**, and select CGT. To pay, use **My Services → Payments & Refunds**, select the payment and tax types, choose **Make Payment**, then **Pay** for the relevant period. [Revenue's ROS payment instructions](https://www.revenue.ie/en/online-services/services/myaccount/ways-to-make-online-payment.aspx)
+
+**Before submitting:** reconcile the disposal dates, acquisition costs, allowable expenses, losses and applicable rates. A liability covering January–November 2026 may involve disposals on both sides of the 7 October rate change; do not apply 31% automatically to every gain. Confirm the year and amount, and save the calculation with your payment confirmation.
+
+**Payment does not submit your CGT return.** The separate filing obligation remains even where reliefs or allowable losses mean no tax is due.
 
 ## What records should you keep?
 
@@ -624,3 +650,5 @@ For most gains, that rate is currently **31%**, and an individual has a **€1,2
 But the most expensive mistakes often happen outside that simple formula: using the wrong tax regime for an ETF, missing an allowable loss, misunderstanding PPR Relief, gifting an asset without considering market value, or waiting until the following October to think about a tax payment that was actually due months earlier.
 
 Start with the [Capital Gains Tax Calculator](/capital-gains-tax-calculator/), then verify any substantial disposal or relief claim against Revenue's current guidance before acting.
+
+For other year-end tasks, use our [PAYE refund checklist](/news/paye-tax-refunds-2025-unclaimed-november-2026/). [Join the Compound Club](/club/) for weekly Irish financial news and practical money guidance.

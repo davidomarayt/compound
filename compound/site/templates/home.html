@@ -2,7 +2,7 @@
 {% block head_title %}Compound · Investing, Finance & Company Research in Ireland{% endblock %}
 {% block head %}
 <meta name="msvalidate.01" content="210E82A0666CFD72D13460398A09DAE6" />
-<link rel="canonical" href="{{ site_url }}/"><meta property="og:title" content="Compound · Understand investing. Build wealth."><meta property="og:description" content="Irish investing guides, company research, earnings analysis and free financial calculators."><meta property="og:image" content="{{ site_url }}/static/images/landscape.jpg"><meta property="og:type" content="website"><meta property="og:url" content="{{ site_url }}/"><link rel="stylesheet" href="/static/home-hubs.css?v=1"><script src="/static/home-hubs.js?v=1" defer></script><link rel="stylesheet" href="/static/home-finance.css?v=1">{% endblock %}
+<link rel="canonical" href="{{ site_url }}/"><meta property="og:title" content="Compound · Understand investing. Build wealth."><meta property="og:description" content="Irish investing guides, company research, earnings analysis and free financial calculators."><meta property="og:image" content="{{ site_url }}/static/images/landscape.jpg"><meta property="og:type" content="website"><meta property="og:url" content="{{ site_url }}/"><link rel="stylesheet" href="/static/home-hubs.css?v=1"><script src="/static/home-hubs.js?v=2" defer></script><link rel="stylesheet" href="/static/home-finance.css?v=2">{% endblock %}
 {% block content %}
 <section class="home-hero home-hero-v2 home-hero-text-only">
  <div class="hero-copy hero-copy-v2">
@@ -16,6 +16,26 @@
  </div>
 </section>
 {% with variant="home" %}{% include "_signup.html" %}{% endwith %}
+
+{% if today_ireland is defined and '2026-12-05' <= today_ireland <= '2026-12-31' %}
+<section class="home-money-dates" data-home-expires="2026-12-31" aria-labelledby="money-dates-heading">
+ <div class="home-money-heading"><div><p class="eyebrow">YOUR DECEMBER MONEY CHECKLIST</p><h2 id="money-dates-heading">Three dates worth knowing.</h2></div><p>Check what you may receive, what is due and what you can claim.</p></div>
+ <div class="home-money-links">
+  <a class="home-money-link" href="/news/christmas-bonus-ireland-2026/">
+   <span class="home-money-date"><small>WEEK OF</small><time datetime="2026-12-07">7 <span>DEC</span></time></span>
+   <span class="home-money-copy"><strong>Christmas Bonus</strong><span>Eligibility, amounts and payment timing.</span></span><span class="home-money-arrow" aria-hidden="true">↗</span>
+  </a>
+  <a class="home-money-link" href="/wealth/capital-gains-tax-ireland/">
+   <span class="home-money-date"><small>PAY BY</small><time datetime="2026-12-15">15 <span>DEC</span></time></span>
+   <span class="home-money-copy"><strong>Capital Gains Tax</strong><span>Check your January–November liability and how to pay.</span></span><span class="home-money-arrow" aria-hidden="true">↗</span>
+  </a>
+  <a class="home-money-link" href="/news/paye-tax-refunds-2025-unclaimed-november-2026/">
+   <span class="home-money-date"><small>CLAIM BY</small><time datetime="2026-12-31">31 <span>DEC</span></time></span>
+   <span class="home-money-copy"><strong>2022 tax refunds</strong><span>Submit eligible claims before the four-year window closes.</span></span><span class="home-money-arrow" aria-hidden="true">↗</span>
+  </a>
+ </div>
+</section>
+{% endif %}
 
 {% if home_finance_articles or home_tools %}
 <section class="home-command-grid" aria-label="Finance &amp; Investing">
