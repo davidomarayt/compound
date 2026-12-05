@@ -71,7 +71,7 @@ Revenue states that the standard Deposit Interest Retention Tax rate is 33%. For
 | Advantage 12-month fixed term | 2.40% fixed | Existing lump sums |
 | Instant Access Demand | 0.10% variable | General cash access |
 
-Rates checked on 25 November 2026. SuperSaver permits monthly contributions up to €2,500 and has different rates after the introductory year. The fixed-term account has a €5,000 minimum deposit and limited early access. These products are not directly interchangeable.
+Rates checked on 25 November 2026. SuperSaver permits monthly contributions up to €2,500 and has different rates after the introductory year. The fixed-term account has a €5,000 minimum deposit and limited early access. These products are not directly interchangeable. For wider context, Central Bank figures show most of the recent growth in Irish household deposits went into overnight accounts, which averaged 0.23% in September 2026: see [where Irish households' €178.7bn in deposits sits and what it earns](/news/irish-household-deposits-october-2026/).
 
 For someone saving a small portion of every payday, KickstartSaver offers a higher initial rate than the bank's other listed regular savings products. For someone already holding substantial cash, deposit restrictions and the lower rate applicable above the threshold make a separate savings account worth comparing. Check the bank's terms for the precise treatment of balances over €5,000 before relying on a return estimate.
 
