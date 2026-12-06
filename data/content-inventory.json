@@ -12749,19 +12749,19 @@
     ],
     "hubs": [
       {
-        "title": "American football finance",
+        "title": "American Football",
         "url": "/sport/american-football/",
         "source": "compound/site/build.py",
         "kind": "Hub / landing page"
       },
       {
-        "title": "Basketball finance",
+        "title": "Basketball",
         "url": "/sport/basketball/",
         "source": "compound/site/build.py",
         "kind": "Hub / landing page"
       },
       {
-        "title": "Boxing finance",
+        "title": "Boxing",
         "url": "/sport/boxing/",
         "source": "compound/site/build.py",
         "kind": "Hub / landing page"
@@ -12773,31 +12773,31 @@
         "kind": "Hub / landing page"
       },
       {
-        "title": "Darts finance",
+        "title": "Darts",
         "url": "/sport/darts/",
         "source": "compound/site/build.py",
         "kind": "Hub / landing page"
       },
       {
-        "title": "Football finance",
+        "title": "Football",
         "url": "/sport/football/",
         "source": "compound/site/build.py",
         "kind": "Hub / landing page"
       },
       {
-        "title": "Formula 1 finance",
+        "title": "Formula 1",
         "url": "/sport/formula-1/",
         "source": "compound/site/build.py",
         "kind": "Hub / landing page"
       },
       {
-        "title": "GAA finance",
+        "title": "GAA",
         "url": "/sport/gaa/",
         "source": "compound/site/build.py",
         "kind": "Hub / landing page"
       },
       {
-        "title": "Golf finance",
+        "title": "Golf",
         "url": "/sport/golf/",
         "source": "compound/site/build.py",
         "kind": "Hub / landing page"
@@ -12815,7 +12815,7 @@
         "kind": "Hub / landing page"
       },
       {
-        "title": "MMA finance",
+        "title": "MMA",
         "url": "/sport/mma/",
         "source": "compound/site/build.py",
         "kind": "Hub / landing page"
@@ -12845,7 +12845,7 @@
         "kind": "Hub / landing page"
       },
       {
-        "title": "Rugby finance",
+        "title": "Rugby",
         "url": "/sport/rugby/",
         "source": "compound/site/build.py",
         "kind": "Hub / landing page"
@@ -12863,7 +12863,7 @@
         "kind": "Hub / landing page"
       },
       {
-        "title": "Sports business and investing",
+        "title": "Sports Business",
         "url": "/sport/business/",
         "source": "compound/site/build.py",
         "kind": "Hub / landing page"
@@ -12875,7 +12875,7 @@
         "kind": "Hub / landing page"
       },
       {
-        "title": "Tennis finance",
+        "title": "Tennis",
         "url": "/sport/tennis/",
         "source": "compound/site/build.py",
         "kind": "Hub / landing page"
