@@ -1,8 +1,11 @@
 {% extends "base.html" %}
+{% set specific_condition_titles = {"/health/conditions/vitamins-and-minerals/": "Vitamins and Minerals: Food, Supplements & Deficiencies", "/health/conditions/copd/": "COPD (Chronic Obstructive Pulmonary Disease): Symptoms & Care", "/health/conditions/bcg-vaccine/": "BCG Vaccine Ireland: Baby Eligibility & TB Protection"} %}
+{% set condition_seo_title = specific_condition_titles.get(entry.url, title) %}
+{% block head_title %}{{ condition_seo_title }} · Compound{% endblock %}
 {% block meta %}
 <meta name="description" content="{{ entry.guide.summary }}">
 <link rel="canonical" href="{{ site_url }}{{ entry.url }}">
-<meta property="og:title" content="{{ title }} · Compound">
+<meta property="og:title" content="{{ condition_seo_title }} · Compound">
 <meta property="og:description" content="{{ entry.guide.summary }}">
 <meta property="og:url" content="{{ site_url }}{{ entry.url }}">
 {% endblock %}

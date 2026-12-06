@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% block head_title %}{{ sector.name }} Spending in Ireland: 2026–2027 Figures & Charts | Compound{% endblock %}
+{% block head_title %}{% if sector.id == 'health' %}Ireland Health Budget 2026–2027: HSE &amp; Public Health Spending{% else %}{{ sector.name }} Spending in Ireland: 2026–2027 Figures &amp; Charts{% endif %} | Compound{% endblock %}
 {% block meta %}<meta name="description" content="Ireland's {{ sector.name|lower }} spending: €{{ "%.1f"|format(sector.billion) }}bn in 2026, €{{ "%.1f"|format(sector.next_billion) }}bn in Budget 2027. Charts, service areas, official sources and comparisons.">{% endblock %}
 {% block head %}
 <link rel="canonical" href="{{ site_url }}{{ sector.url }}">
@@ -14,7 +14,7 @@
     <nav class="wmex-breadcrumb" aria-label="Breadcrumb"><a href="/">Compound</a><span>/</span><a href="/wheres-my-money/">Where's My Money?</a><span>/</span><a href="/wheres-my-money/spending/">Government spending</a><span>/</span><span aria-current="page">{{ sector.name }}</span></nav>
     <p class="wmex-eyebrow">WHERE'S MY MONEY? · SECTOR {{ "%02d"|format(sector_index) }} OF 08</p>
     <h1>{{ sector.name }} spending in Ireland</h1>
-    <p class="wmex-lead">{{ sector.short }}. Compare the 2026 estimate with the published Budget 2027 allocation, and see what this sector covers.</p>
+    <p class="wmex-lead">{{ sector.short }}. Compare the 2026 estimate with the published Budget 2027 allocation, and see what this sector covers.{% if sector.id == "health" %} These figures describe the public health spending sector, not necessarily the HSE alone or final annual expenditure.{% endif %}</p>
     <div class="wmex-hero-metrics">
       <div><span>2026 estimated expenditure</span><strong>€{{ "%.1f"|format(sector.billion) }}bn</strong></div>
       <div><span>Budget 2027 estimate</span><strong>€{{ "%.1f"|format(sector.next_billion) }}bn</strong></div>

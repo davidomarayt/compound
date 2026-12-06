@@ -1,6 +1,6 @@
 ---
 title: Thousands may be due PAYE refunds — but 2022 claims expire this December
-seo_title: 'PAYE Tax Refunds Ireland 2026: How to Check and 2022 Deadline'
+seo_title: "PAYE Tax Refund Ireland: 31 December 2026 Deadline for 2022"
 slug: paye-tax-refunds-2025-unclaimed-november-2026
 pillar: wealth
 canonical_path: /news/paye-tax-refunds-2025-unclaimed-november-2026/

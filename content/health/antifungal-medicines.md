@@ -5,7 +5,7 @@ pillar: health
 canonical_path: /health/medicines/antifungal-medicines/
 date: '2026-11-19'
 summary: "The affected site changes what a pharmacist needs to know. Start with the relevant guide and bring the name of any treatment you have tried."
-meta_description: "The affected site changes what a pharmacist needs to know. Start with the relevant guide and bring the name of any treatment you have tried."
+meta_description: "Understand antifungal medicines for skin, nail and mouth infections in Ireland, why treatment routes differ and when to seek pharmacist or medical advice."
 tags:
 - medicines
 - medicines-a-z
@@ -28,6 +28,7 @@ medicine_index_name: Antifungal medicines
 medicine_search_aliases: []
 medicine_use: "Skin and fungal infections"
 medicine_conditions: ["athletes-foot", "fungal-nail-infection", "oral-thrush"]
+seo_title: "Antifungal Medicines: Creams, Tablets, Uses & Safety"
 ---
 
 ## At a glance
