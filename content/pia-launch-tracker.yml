@@ -62,7 +62,7 @@ milestones:
     date_label: 'Committee Stage listed for 8 December; stage outcome unverified'
     summary: 'Item checked 6 December 2026: the official Seanad Order Paper dated 3 December lists this certified Money Bill for Committee Stage on 8 December. The legislative API checked on 3 December instead listed Second Stage for that date. The direct API and 2 December debate record could not be retrieved on 6 December, so the exact Second Stage outcome remains unverified here. The Order Paper verifies scheduled business, not enactment, commencement or provider opening.'
     source_label: 'Oireachtas Bill 98/2026: Seanad Order Paper, 3 December (p. 1341)'
-    source_url: 'https://data.oireachtas.ie/ie/oireachtas/parliamentaryBusiness/orderPaper/seanad/2026/2026-12-03_seanad-order-paper-thur_en.pdf#page=13'
+    source_url: 'https://data.oireachtas.ie/ie/oireachtas/parliamentaryBusiness/orderPaper/seanad/2026/2026-12-03_seanad-order-paper-thur_en.pdf'
   - id: provider-terms
     title: 'Provider fees and account opening'
     state: unverified
