@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 552 published articles and guides, 69 tools,
+**Included:** 556 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -169,6 +169,7 @@ For the complete register (including 510+ company profiles), open
 - [FirstEnergy Lifted Its Capital Plan to $38 Billion. Who Funds the Extra Growth?](https://compound.ie/wealth/firstenergy-capex-equity-funding/) — **Wealth**
 - [Fixed vs Variable Mortgage in Ireland: How to Choose](https://compound.ie/wealth/fixed-vs-variable-mortgage-ireland/) — **Wealth**
 - [Foot Locker’s sales turned positive. How far is Dick’s from breaking even on the business?](https://compound.ie/wealth/dicks-foot-locker-breakeven/) — **Wealth**
+- [Foster Care in Ireland: Weekly Allowances, Eligibility and Support](https://compound.ie/news/foster-care-allowance-ireland-2026/) — **Wealth**
 - [Free AI courses in Ireland: which one should you start with?](https://compound.ie/ai/free-ai-courses-ireland/) — **Wealth**
 - [Frontline’s Tanker Rates Surged, but How Much of the Windfall Is Durable?](https://compound.ie/wealth/frontline-tanker-rates-dividends-fleet/) — **Wealth**
 - [Fuel protests return ahead of Budget 2027 — and the next price shock could be bigger](https://compound.ie/news/fuel-protests-budget-2027-ireland/) — **Wealth**
@@ -246,6 +247,7 @@ For the complete register (including 510+ company profiles), open
 - [Investment Fees in Ireland: The Cost That Compounds Against You](https://compound.ie/wealth/investment-fees-ireland/) — **Wealth**
 - [Investment Tax in Ireland: CGT, ETFs, Dividends and Deemed Disposal](https://compound.ie/wealth/investment-tax-ireland/) — **Wealth**
 - [Ireland Collected €137bn in Tax in 2025, and USC Was the Big Tax That Fell](https://compound.ie/news/ireland-tax-statistics-2025-usc-fell/) — **Wealth**
+- [Ireland Has 401,000 Millionaire Households. How Much Wealth Can They Actually Use?](https://compound.ie/news/irish-millionaire-households-davy-wealth-report-2026/) — **Wealth**
 - [Ireland has a new five-year sepsis strategy — here are the warning signs the HSE wants people to know](https://compound.ie/news/ireland-sepsis-strategy-warning-signs-2026/) — **Health**
 - [Ireland inflation jumps to 3.9% as energy prices rise 15.3%](https://compound.ie/news/ireland-inflation-september-2026-energy-prices/) — **Wealth**
 - [Ireland Passes 500,000 Registered Wastewater Systems: What the €12,000 Grant Covers](https://compound.ie/news/ireland-septic-tank-register-grant-cost/) — **Wealth**
@@ -330,6 +332,7 @@ For the complete register (including 510+ company profiles), open
 - [Moog Set Records, but Its Financial Controls Failed. How Much Should Investors Discount?](https://compound.ie/wealth/moog-record-results-control-weakness/) — **Wealth**
 - [Mortgage Approval in Ireland: How Much Can You Borrow?](https://compound.ie/wealth/mortgage-approval-affordability-ireland/) — **Wealth**
 - [Mortgage Approvals Hit a 10-Month Record: First-Time Buyers Borrow €330,000 on Average, and Switching Is Up 29%](https://compound.ie/news/mortgage-approvals-october-2026-first-time-buyers-switching/) — **Wealth**
+- [Mortgage Cashback in Ireland: Is €5,000 Worth a Higher Interest Rate?](https://compound.ie/news/irish-mortgage-cashback-switching-december-2026/) — **Wealth**
 - [Mortgage Protection and Drawdown in Ireland: Final Approval Checklist](https://compound.ie/wealth/mortgage-protection-drawdown-ireland/) — **Wealth**
 - [Mortgage Protection Insurance in Ireland: The Complete 2026 Guide](https://compound.ie/wealth/mortgage-protection-insurance-ireland/) — **Wealth**
 - [Mounjaro in Ireland: what should I ask before starting tirzepatide?](https://compound.ie/health/medicines/tirzepatide/) — **Health**
@@ -338,6 +341,7 @@ For the complete register (including 510+ company profiles), open
 - [Neuralink's LINK Pivotal Trial: FDA Approval Opens the Road to Market, Not the Market Itself](https://compound.ie/wealth/neuralink-link-pivotal-trial-fda-approval-commercial-path/) — **Wealth**
 - [New Irish Credit Rules Start 20 November: What Changes for BNPL and Loans](https://compound.ie/news/ireland-consumer-credit-bnpl-rules-november-2026/) — **Wealth**
 - [New Irish Family-Law Forms Apply Today: What Changes for Financial Disclosure](https://compound.ie/news/ireland-family-law-forms-affidavit-means-2026/) — **Wealth**
+- [New Tenants in Ireland Are Paying €4,860 More a Year Than Existing Tenants](https://compound.ie/news/ireland-rent-index-q2-2026-new-existing-tenancies/) — **Wealth**
 - [New €14,500 Heat-Pump Grant: Is Switching From Oil Worth It?](https://compound.ie/news/heat-pump-grant-14500-oil-vs-heat-pump-ireland/) — **Wealth**
 - [New €2 EU parcel handling fee confirmed: what Irish shoppers will pay on non-EU orders](https://compound.ie/news/new-eu-parcel-fee-ireland-2026/) — **Wealth**
 - [Nike's Margin Is Improving. The Demand Turnaround Hasn't Arrived](https://compound.ie/wealth/nike-margin-demand-turnaround/) — **Wealth**
