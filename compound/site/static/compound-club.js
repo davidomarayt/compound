@@ -1,13 +1,54 @@
-(function(){'use strict';
-document.querySelectorAll('[data-club-native]').forEach(function(form){
- if(form.dataset.bound)return;form.dataset.bound='1';
- const status=form.querySelector('.club-status'),button=form.querySelector('button'),fallback=form.parentElement.querySelector('[data-club-fallback]');
- function show(message){status.hidden=false;status.textContent=message;}
- fallback.addEventListener('toggle',function(){if(!fallback.open||fallback.dataset.loaded)return;fallback.dataset.loaded='1';const s=document.createElement('script');s.async=true;s.src='https://subscribe-forms.beehiiv.com/v3/loader.js';s.setAttribute('data-beehiiv-form','e8b24e2b-3340-4961-b648-19642c89c157');fallback.querySelector('[data-club-embed]').appendChild(s);});
- form.addEventListener('submit',async function(e){e.preventDefault();if(button.disabled||!form.reportValidity())return;button.disabled=true;show('Joining…');try{
- const response=await fetch(form.action,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:form.elements.email.value.trim(),consent:form.elements.consent.checked,website:form.elements.website.value}),signal:AbortSignal.timeout(15000)});
- const result=await response.json();if(!response.ok||!result.ok)throw new Error('Signup failed');form.reset();show('Thank you! Check your inbox to confirm your subscription.');
- }catch{show('Unable to sign up right now. Please try again or use the alternative signup below.');fallback.open=true;}finally{button.disabled=false;}
- });
-});
+(function () {
+  'use strict';
+  document.querySelectorAll('[data-club-native]').forEach(function (form) {
+    if (form.dataset.bound) return;
+    form.dataset.bound = '1';
+    const button = form.querySelector('button[type="submit"]');
+    const status = form.querySelector('[data-club-status]');
+    const email = form.elements.namedItem('email');
+    const consent = form.elements.namedItem('consent');
+    const honeypot = form.elements.namedItem('website');
+    if (!button || !status || !email || !consent || !honeypot) return;
+
+    function show(message, state) {
+      status.hidden = false;
+      status.dataset.state = state;
+      status.textContent = message;
+    }
+
+    form.addEventListener('submit', async function (event) {
+      event.preventDefault();
+      if (button.disabled || !form.reportValidity()) return;
+      button.disabled = true;
+      form.setAttribute('aria-busy', 'true');
+      show('Adding you to the list…', 'pending');
+
+      try {
+        const response = await fetch(form.action, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            email: email.value.trim(),
+            consent: consent.checked,
+            website: honeypot.value
+          }),
+          signal: typeof AbortSignal !== 'undefined' && AbortSignal.timeout
+            ? AbortSignal.timeout(15000)
+            : undefined
+        });
+        let result;
+        try { result = await response.json(); } catch (_) { result = null; }
+        if (!response.ok || !result || result.ok !== true) throw new Error('Newsletter signup failed');
+        form.reset();
+        form.classList.add('club-native--complete');
+        show('Almost there — check your inbox to confirm your subscription.', 'success');
+        button.textContent = 'Email sent';
+      } catch (_) {
+        show('We could not complete your signup. Please try again.', 'error');
+      } finally {
+        form.removeAttribute('aria-busy');
+        if (!form.classList.contains('club-native--complete')) button.disabled = false;
+      }
+    });
+  });
 })();
