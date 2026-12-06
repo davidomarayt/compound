@@ -1,10 +1,10 @@
 # Compound company review queue
 
-Checked: 2026-12-05
+Checked: 2026-12-06
 
-- 500 saved profiles checked against structural and issuer rules.
-- 216 existing company articles; 152 mapped to monitored issuers.
-- 209 pending review items; 14 recorded decisions.
+- 502 saved profiles checked against structural and issuer rules.
+- 219 existing company articles; 153 mapped to monitored issuers.
+- 210 pending review items; 14 recorded decisions.
 
 This is a review queue, not a claim that every figure or source has been independently verified.
 The existing SEC monitor updates company datasets. This job never edits or publishes articles.
@@ -229,6 +229,14 @@ Files: `content/wealth/bj-membership-margin-capex.md`
 
 ### UNMAPPED · article_mapping · medium
 
+ID: `6dceeb09ebf5943a375765d0`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/chargepoint-adjusted-ebitda-cash-conversion.md`
+
+### UNMAPPED · article_mapping · medium
+
 ID: `6f2d2888bf902298066ee2f3`
 
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
@@ -338,6 +346,14 @@ ID: `950255ec5b246c132e70b5dc`
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
 
 Files: `content/wealth/openai-usage-policy-intermediaries-approval-ai-business-risk.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `97b2e1be6ce5ff5a18773f98`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/guidewire-hyperexponential-acquisition-economics.md`
 
 ### UNMAPPED · article_mapping · medium
 
@@ -582,6 +598,16 @@ Newer filing than the article review date; assess whether claims or outlook need
 Files: `content/wealth/caterpillar-margin-growth.md`, `content/earnings-profiles/cat.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-04
+
+### HPQ · article_review · medium
+
+ID: `ead2ae152370a2862dd59744`
+
+Newer filing than the article review date; assess whether claims or outlook need updating.
+
+Files: `content/wealth/hp-printing-pc-profit-mix.md`, `content/earnings-profiles/hpq.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm · FY FY2026 · period end 2026-10-31 · filed 2026-12-04
 
 ### IBM · article_review · medium
 
@@ -852,22 +878,6 @@ Newer filing than the article review date; assess whether claims or outlook need
 Files: `content/wealth/walmart-profit-mix-capex-cash.md`, `content/earnings-profiles/wmt.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm · Q3 FY2027 · period end 2026-10-31 · filed 2026-11-30
-
-### BRK-B · coverage_check · medium
-
-ID: `c8b4e15d74e5225f9ca641f5`
-
-No saved profile for an active issuer. Check ingestion and official filings; never fill gaps with estimates.
-
-Files: `content/earnings-profiles/brk-b.json`
-
-### VMRK · coverage_check · medium
-
-ID: `edeb84677b362b4bb3678657`
-
-No saved profile for an active issuer. Check ingestion and official filings; never fill gaps with estimates.
-
-Files: `content/earnings-profiles/vmrk.json`
 
 ### A · article_review · low
 
@@ -1221,6 +1231,16 @@ Files: `content/wealth/cigna-pharmacy-margin-modernization.md`, `content/earning
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1739940/000173994026000071/ci-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-05
 
+### COO · article_review · low
+
+ID: `e41e8041405818bd5621c0d2`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/coopercompanies-eps-tax-benefit-operating-profit.md`, `content/earnings-profiles/coo.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/711404/000162828026061160/coo-20260731.htm · Q3 FY2026 · period end 2026-07-31 · filed 2026-09-09
+
 ### COP · article_review · low
 
 ID: `ef5977aad3e283ad663557e1`
@@ -1410,16 +1430,6 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/hpe-free-cash-flow-asset-sales.md`, `content/earnings-profiles/hpe.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm · FY FY2026 · period end 2026-10-31 · filed 2026-11-23
-
-### HPQ · article_review · low
-
-ID: `46d5f6e20c63d798cd8b4e43`
-
-Baseline consistency review of this article against the saved company results and its original sources.
-
-Files: `content/wealth/hp-printing-pc-profit-mix.md`, `content/earnings-profiles/hpq.json`
-
-Saved evidence: https://www.sec.gov/Archives/edgar/data/47217/000004721726000054/hp103126exhibit991q426.htm · FY FY2026 · period end 2026-10-31 · filed 2026-11-24
 
 ### HRL · article_review · low
 
