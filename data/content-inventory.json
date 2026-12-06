@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-05",
+  "snapshot_date": "2026-12-06",
   "source": "Compound.ie GitHub publishing files",
   "sections": {
     "articles": [
@@ -9181,6 +9181,28 @@
           "pensions",
           "financial-planning",
           "retirement"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Wegovy tablets coming to Ireland on 1 January 2027: price, eligibility and HSE funding",
+        "url": "/news/wegovy-tablet-ireland-january-2027-launch/",
+        "source": "content/health/wegovy-tablet-ireland-january-2027-launch.md",
+        "kind": "Editorial article / guide",
+        "category": "Health",
+        "slug": "wegovy-tablet-ireland-january-2027-launch",
+        "date": "2026-12-06",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "wegovy",
+          "glp-1",
+          "semaglutide",
+          "obesity",
+          "weight-management",
+          "prescription-medicines",
+          "healthcare-costs"
         ],
         "status": "published"
       },

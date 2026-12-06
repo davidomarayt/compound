@@ -1,6 +1,6 @@
 # Compound.ie — Master Content and Title Register
 
-Snapshot: 2026-12-05 | Source: publishing branch
+Snapshot: 2026-12-06 | Source: publishing branch
 
 PURPOSE: Check this register before creating a new article, guide or calculator. Search by exact title, keyword, synonym and reader intent. If the topic is already answered, update its canonical page instead of publishing an SEO duplicate.
 
@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 547
+- Published editorial articles and guides: 548
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -18,7 +18,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - Private-company directory profiles: 12
 - Draft or unpublished editorial files: 0
 
-## Health articles and guides — 96
+## Health articles and guides — 97
 
 - [After a steroid injection, what should I record about my joint?](https://compound.ie/health/medicines/steroid-injections/)
 - [Am I taking two NSAID painkillers without realising it?](https://compound.ie/health/medicines/nsaids/)
@@ -91,6 +91,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Venlafaxine: why does my pack say prolonged release?](https://compound.ie/health/medicines/venlafaxine/)
 - [Vitamin D in winter: who in Ireland should take a supplement](https://compound.ie/health/vitamin-d-ireland-winter-who-should-take-it/)
 - [Warfarin: what should I bring to my next INR check?](https://compound.ie/health/medicines/warfarin/)
+- [Wegovy tablets coming to Ireland on 1 January 2027: price, eligibility and HSE funding](https://compound.ie/news/wegovy-tablet-ireland-january-2027-launch/)
 - [What happens when you stop taking a GLP-1 medicine?](https://compound.ie/health/stopping-glp1-weight-regain/)
 - [What if antidepressant side effects appear before I feel better?](https://compound.ie/health/medicines/antidepressants/)
 - [What if I need my salbutamol reliever more often?](https://compound.ie/health/medicines/salbutamol/)
