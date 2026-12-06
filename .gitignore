@@ -10,3 +10,8 @@ public/
 review/
 
 monitoring/*.lock
+
+# Private analytics must stay outside the repository; ignore accidental local intake directories.
+/seo-private/
+/seo_private/
+/private-analytics/

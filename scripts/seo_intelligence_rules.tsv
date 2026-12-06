@@ -1,0 +1,92 @@
+pattern	cluster	path	intent
+\bpia\b|personal investment account	PIA	/pia/	Guide / comparison
+budget 2027.*calculator|2027 budget calculator	Budget 2027	/budget-2027-calculator/	Calculator
+^budget calculator(?: ireland)?$|household budget planner|monthly budget calculator	Household budgeting	/household-budget-planner/	Gap candidate; distinct from annual State Budget tax calculator
+local property tax calculator|property tax calculator|\blpt calculator	Property tax	/local-property-tax-calculator/	Calculator
+local property tax|\blpt ireland	Property tax	/wealth/local-property-tax-ireland/	Guide
+bmi calculator	BMI	/bmi-calculator/	Calculator
+self[ -]employed.*(?:tax calculator|calculate tax)	Tax & payroll	/self-employed-tax-calculator-ireland/	Calculator
+ex.gratia payment|ex gratia redundancy	Redundancy	/wealth/redundancy-ireland-statutory-ex-gratia-tax/	Guide
+first home scheme.*calculator	Home buying	/first-home-scheme-calculator/	Calculator
+first home scheme|first.time buyer supports	Home buying	/wealth/first-time-buyer-supports-ireland/	Guide
+mortgage protection	Mortgage protection	/wealth/mortgage-protection-insurance-ireland/	Guide
+stamp duty	Home buying	/stamp-duty-calculator/	Calculator
+saxenda|liraglutide	GLP-1 medicine	/health/medicines/liraglutide/	Medicine information
+how to lower blood pressure	Health conditions	/health/lower-blood-pressure-naturally-what-works/	Guide
+gms opioid|prescription opioid	Irish money news	/news/prescription-opioid-use-ireland-gms-2026/	Update news
+^caterpillar(?: stock)?$	Company research	/stocks/cat/	Company profile; check financial intent
+loan repayment calculator|^loan calculator(?: ireland)?$|personal loan calculator	Personal loans	/loan-repayment-calculator/	Calculator
+mortgage (?:overpayment|extra payment)	Mortgages	/mortgage-overpayment-calculator/	Calculator
+mortgage.*(?:borrow|afford|approval)|how much.*mortgage	Mortgages	/mortgage-borrowing-calculator/	Calculator
+mortgage calculator|mortgage repayment	Mortgages	/mortgage-calculator/	Calculator
+mortgage (?:switch|rate change|cashback)	Mortgages	/mortgage-switch-calculator/	Calculator
+\bpcp\b|hire purchase|car finance|car loan calculator	Car finance	/car-finance-calculator/	Calculator / comparison
+health insurance.*(?:compare|comparison|cheapest|calculator|quote|cost|price|average)|(?:compare|comparison|cost|average|cheapest|how much).*health insurance|medical insurance comparison|compare medical insurance|hia comparison	Health insurance	/health-insurance-cost-comparison-calculator/	Calculator / comparison
+health insurance|medical insurance	Health insurance	/wealth/health-insurance-ireland/	Guide
+rebuild|reinstatement|sum insured|how much.*insure my house|home insurance calculator|house insurance calculator	Home rebuild insurance	/home-insurance-rebuild-cost-calculator/	Calculator
+(?:life insurance|life assurance|life cover).*calculator|calculator.*(?:life insurance|life assurance)	Life insurance	/life-insurance-calculator/	Calculator
+life insurance|life assurance|life cover	Life insurance	/wealth/life-insurance-ireland/	Guide
+income protection	Income protection	/wealth/income-protection-insurance-ireland/	Guide
+\borforglipron\b|\bfoundayo\b	Oral GLP-1	/health/medicines/orforglipron/	Medicine information
+\bretatrutide\b|\breta weight loss\b	Retatrutide	/health/retatrutide-ireland/	Approval / evidence
+(?:ozempic|mounjaro|wegovy|glp.?1|weight loss injection).*(?:medical card|hse|reimburs|cover)|(?:medical card|hse).*(?:ozempic|mounjaro|wegovy|glp)	GLP-1 access	/health/glp1-hse-medical-card-ireland/	Coverage
+(?:ozempic|mounjaro|wegovy|glp.?1|weight loss injection|weight loss drug).*(?:cost|price|per month|how much)|(?:cost|price|how much).*(?:ozempic|mounjaro|wegovy|glp.?1|weight loss injection|weight loss drug)	GLP-1 cost	/health/wegovy-mounjaro-ozempic-cost-ireland/	Costs / comparison
+how to get ozempic|ozempic prescription	GLP-1 access	/health/how-to-get-ozempic-ireland/	Access
+\bozempic\b|\bsemaglutide\b	GLP-1 medicine	/health/medicines/semaglutide/	Medicine information
+\bmounjaro\b|\btirzepatide\b	GLP-1 medicine	/health/medicines/tirzepatide/	Medicine information
+\bwegovy\b|\bglp.?1\b	GLP-1 medicine	/health/wegovy-mounjaro-ozempic-cost-ireland/	Review specific intent
+vitamin d\b	Vitamins & minerals	/health/vitamin-d-ireland-winter-who-should-take-it/	Guide
+vitamins?|minerals?|vitamins and supplements	Vitamins & minerals	/health/conditions/vitamins-and-minerals/	Guide
+\bibs\b|irritable bowel syndrome	Health conditions	/health/conditions/irritable-bowel-syndrome/	Condition information
+psoriasis	Health conditions	/health/conditions/psoriasis/	Condition information
+eczema	Health conditions	/health/conditions/eczema/	Condition information
+creatine	Nutrition & supplements	/health/creatine-benefits-dosage-safety-ireland/	Guide
+protein.*(?:need|calculator|intake)|how much protein	Nutrition & supplements	/health/how-much-protein-do-you-need-ireland/	Guide
+pregnancy.*(?:calculator|due date)|due date calculator|pregnancy calculator	Pregnancy	/pregnancy-due-date-calculator/	Calculator
+pregnancy.*(?:week|scan|appointment)	Pregnancy	/health/pregnancy-week-by-week-ireland-appointments/	Guide
+\bsolar\b.*(?:battery|batteries)|battery storage	Solar	/solar-batteries/	Calculator
+solar.*(?:cost|price|how many|size)|(?:cost|how much|how many).*solar	Solar	/solar-costs/	Costs / sizing
+\bsolar\b.*export|export rate	Solar	/solar-export-rates/	Compare tariffs
+\bsolar\b|solar panels	Solar	/solar/	Guide
+(?:electricity|kwh|kw|power).*(?:usage|use|consume).*(?:house|home|day|ireland)|(?:house|home|household|average).*(?:electricity|kwh|kw|power).*(?:use|usage|day)|how many (?:kwh|kw).*house|average (?:home )?electricity|average kwh usage	Home electricity	/wealth/average-home-electricity-use-ireland/	Guide
+electricity.*(?:tariff|price per|unit cost)|(?:unit cost|unit price|rate).*electricity|cost of electricity	Electricity tariffs	/wealth/electricity-tariffs-ireland/	Compare tariffs
+electricity cost|electricity calculator|cost per kwh|kwh calculator	Electricity calculator	/electricity-cost-calculator/	Calculator
+charging.*(?:ev|electric car)|(?:ev|electric car).*charg	EV charging	/ev-charging-cost-calculator/	Calculator
+fuel cost|petrol cost|diesel cost|fuel calculator|journey cost|fuel consumption	Fuel cost	/fuel-cost-calculator/	Calculator
+\bpension\b.*lump sum|lump sum.*pension	Pensions	/pension-lump-sum-calculator-ireland/	Calculator
+pension.*(?:tax relief|contribution calculator)|(?:tax relief|contribution calculator).*pension	Pensions	/pension-tax-relief-calculator/	Calculator
+state pension|contributory pension|non contributory pension|prsi contributions.*pension	State pension	/wealth/state-pension-ireland/	Guide
+pension.*(?:calculator|projection)|retirement calculator|retirement income calculator	Pensions	/pension-projection-calculator/	Calculator
+pension.*(?:transfer|previous employer)|transfer.*pension	Pensions	/wealth/changing-jobs-transfer-pension-ireland/	Guide
+pension.*contribut|how much.*pension	Pensions	/wealth/how-much-pension-contribute-ireland/	Guide
+\bpension\b|\bpensions\b|retirement pension	Pensions	/wealth/pensions-in-ireland/	Guide
+redundancy.*(?:calculator|calculate)|calculate.*redundancy	Redundancy	/redundancy-calculator-ireland/	Calculator
+redundancy	Redundancy	/wealth/redundancy-ireland-statutory-ex-gratia-tax/	Guide
+salary.*hourly|hourly.*salary|hourly rate calculator|hourly pay calculator	Salary & pay	/salary-hourly-rate-calculator/	Calculator
+prsi	Tax & payroll	/prsi-calculator/	Calculator
+public sector pay	Salary & pay	/news/budget-2027-public-sector-pay-deal-2bn/	Update news
+living wage	Salary & pay	/news/living-wage-16-ireland-2026/	Check current rate
+capital gains tax|\bcgt\b	Capital gains tax	/capital-gains-tax-calculator/	Calculator / guide
+inheritance|gift tax|\bcat calculator\b	Inheritance & gift tax	/inheritance-tax-calculator/	Calculator / guide
+probate.*(?:cost|fee)|(?:cost|fee).*probate	Probate	/wealth/probate-costs-fees-ireland/	Guide
+\bprobate\b	Probate	/wealth/probate-ireland/	Guide
+planning.*(?:appeal|objection|submission|retention)|retention planning	Planning permission	/wealth/planning-permission-ireland/	Route to specialist guide
+dormer|attic conversion	Planning permission	/wealth/attic-conversion-dormer-planning-permission-ireland/	Guide
+garage conversion	Planning permission	/wealth/garage-conversion-change-of-use-planning-ireland/	Guide
+shed|garden room|home office planning	Planning permission	/wealth/sheds-garden-rooms-home-offices-planning-ireland/	Guide
+house extension|extend without planning|extension planning	Planning permission	/wealth/house-extension-planning-permission-ireland/	Guide
+planning permission|planning application	Planning permission	/wealth/planning-permission-ireland/	Guide
+compound interest calculator|investment calculator|compound growth calculator	Compound investing	/compound-interest-calculator/	Calculator
+how to (?:start )?invest|investing in ireland|investing ireland|invest money|shares.*etf	Investing basics	/wealth/how-to-start-investing-in-ireland/	Guide
+savings (?:goal )?calculator	Savings	/savings-goal-calculator/	Calculator
+bank of ireland.*(?:5|saver|savings)|kickstart\s*saver	Savings	/news/bank-of-ireland-5-percent-savings-account/	Update news
+inflation calculator|cpi calculator|consumer price index.*calculator	Inflation	/inflation-calculator/	Calculator
+net worth	Net worth	/net-worth-calculator/	Calculator
+standard drinks|(?:ml|mls).*pint|pint.*(?:ml|mls)|how much is in a pint	Standard drinks	/health/standard-drinks-ireland-pints-wine-spirits/	Quick answer / guide
+palmer.*(?:slab|luckey|lucky)|slab.*(?:palmer|floating city)	Company news	/news/palmer-luckey-slab-project-cost-valuation-floating-city/	Update news
+bytedance.*(?:ipo|stock|valuation)|ipo.*bytedance	Company news	/wealth/bytedance-400-billion-buyback-private-ipo-liquidity/	Update research
+cybertruck.*(?:profit|loss|lose|success|failure)	Company news	/news/tesla-cybertruck-success-failure-numbers/	Update research
+census.*jobs	Irish money news	/news/census-2027-field-support-officer-jobs/	Update news
+home care|home nurse|private care	Care costs	/home-care-cost-calculator/	Calculator
+nursing home	Care costs	/nursing-home-cost-calculator/	Calculator
+^compound(?:\.ie)?$|compound\.ie alternatives	Brand	/	Review branded intent

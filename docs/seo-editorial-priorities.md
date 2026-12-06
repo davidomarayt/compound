@@ -1,44 +1,32 @@
-# SEO editorial priorities
+# Editorial SEO worklist
 
-Initial public-safe work queue, 6 December 2026. This is an editorial plan, not a public analytics report. Check the current page and content inventory before any change, preserve canonical URLs, and use current sources. The private report contains the prioritisation evidence and full queue.
+Review date: 6 December 2026. This is a public-safe list of reader-focused improvement hypotheses, not a traffic report, keyword-volume estimate, ranking claim or instruction to change every page. Check current content and canonical URLs, then apply only meaningful improvements. Keep all private search evidence off-repository.
 
-## Optimise and strengthen existing canonical pages
+## Existing pages to inspect first
 
-| Existing destination | Intended work |
-| --- | --- |
-| [Salary to hourly calculator](/salary-hourly-rate-calculator/) | Check annual-to-hourly and hourly-to-annual intent, hours per week, gross pay examples, metadata and tool-first answer. |
-| [Fuel cost calculator](/fuel-cost-calculator/) | Prioritise journey cost, distance, fuel consumption, units and clear examples. |
-| [Irish standard drinks](/health/standard-drinks-ireland-pints-wine-spirits/) | Concise accurate Irish standard-drink answer, pint examples and relevant alcohol calculation link; preserve safety information. |
-| [Electricity cost calculator](/electricity-cost-calculator/) | Improve appliance cost and kWh examples, cent/euro inputs and tariff assumptions. |
-| [Inflation calculator](/inflation-calculator/) | Verify official CPI data coverage and explain historical conversion vs today's inflation rate. |
-| [Average home electricity use](/wealth/average-home-electricity-use-ireland/) | Verify the latest sourced household kWh figures and distinguish consumption from tariff-dependent cost. |
-| [GLP-1 costs](/health/wegovy-mounjaro-ozempic-cost-ireland/) | Check Irish product availability, pricing, evidence and reimbursement; link existing calculator. |
-| [Compound interest calculator](/compound-interest-calculator/) | Clarify contributions, compounding frequency and illustrative rates rather than guaranteed returns. |
-| [Loan repayment calculator](/loan-repayment-calculator/) | Strengthen existing personal-loan calculation intent and repayment examples; no duplicate loan calculator. |
-| [Mortgage calculator](/mortgage-calculator/) | Improve repayment answer and link the distinct borrowing, affordability, switching and overpayment tools. |
-| [Health insurance guide](/wealth/health-insurance-ireland/) | Sourced adult/family cost examples, cover differences and official HIA links. |
-| [Health insurance comparison calculator](/health-insurance-cost-comparison-calculator/) | Explain illustrative comparison inputs, limitations and the official HIA service. |
-| [Home insurance rebuild calculator](/home-insurance-rebuild-cost-calculator/) | Clarify rebuilding/reinstatement, sum insured, location, floor area and replacement cost versus market value. |
-| [Life insurance guide](/wealth/life-insurance-ireland/) | Separate cover needs from quotations and inspect the death-in-service tool. |
-| [Pension projection calculator](/pension-projection-calculator/) | Connect to contribution, relief, lump sum and retirement-income tools; preserve distinct calculation intent. |
-| [Redundancy calculator](/redundancy-calculator-ireland/) | Verify current statutory and ex-gratia tax rules and worked examples. |
-| [Solar costs](/solar/costs/) | Verify actual canonical/redirect versus inventory route /solar-costs/ before updating source; link existing payback/grants guides. |
-| [Orforglipron medicine guide](/health/medicines/orforglipron/) | Answer verified generic and brand-name questions; distinguish clinical evidence, approval, launch, indication and price. |
-| [Retatrutide guide](/health/retatrutide-ireland/) | Update only verified trial, regulatory and availability developments; do not imply unapproved access. |
-| [Vitamins and minerals](/health/conditions/vitamins-and-minerals/) | Clear evidence-based overview and relevant nutrient links; observe medical safety/review requirements. |
-| [Local property tax guide](/wealth/local-property-tax-ireland/) | Current official bands, liability and year-specific dates; link existing calculator. |
-| [Investing in Ireland](/wealth/how-to-start-investing-in-ireland/) | Keep beginner intent on the existing guide; connect tax, funds, wrappers and investing calculators. |
+| Canonical candidate | Reader-first improvement |
+|---|---|
+| /salary-hourly-rate-calculator/ | Clear Irish salary-to-hourly and hourly-to-annual examples with verified weekly hours and gross-pay assumptions. |
+| /fuel-cost-calculator/ | Clear trip cost, fuel consumption, and cost per kilometre examples and accurate calculator inputs. |
+| /health/standard-drinks-ireland-pints-wine-spirits/ | Direct source-backed standard drink and container-size explanations; no safe-driving guarantees. |
+| /electricity-cost-calculator/ | Clarify cost per appliance/day/month, tariffs, VAT and standing-charge assumptions. |
+| /inflation-calculator/ | Direct CPI example, data dates, purchasing-power assumptions. |
+| /wealth/average-home-electricity-use-ireland/ | Verified daily/annual kWh benchmarks; link to calculator, distinguish electricity from total energy. |
+| /health/wegovy-mounjaro-ozempic-cost-ireland/ | Check medicine approvals, dose-specific Irish costs, dates and coverage with trustworthy sources; no fabricated prices. |
+| /loan-repayment-calculator/ | Inspect discoverability and repayment/total interest examples, avoid a second loan calculator. |
+| /health/medicines/orforglipron/ | Verify brand-name, regulatory and availability answers in existing page. |
+| /compound-interest-calculator/ | Verify formula and examples, explain assumptions and contributions. |
+| /wealth/health-insurance-ireland/ | Clearly separate guide and comparison calculator intent. |
+| /home-insurance-rebuild-cost-calculator/ | Distinguish market value from reinstatement/rebuild cost; verify methodology and limitations. |
 
-## Distinct-intent candidates requiring validation
+## Cluster improvement themes
 
-- **Home contents valuation:** inspect the insurance guide and embedded tools; a room-by-room household contents inventory/value estimator may meet a different purpose from building reinstatement. Use reader-entered figures, no fabricated replacement values.
-- **Life cover needs:** inspect the death-in-service comparison calculator and life insurance guide; a separate needs estimate is justified only if existing tools do not meet that intent. Clearly state assumptions, debts, dependants and existing cover.
-- **Car insurance budgeting:** check existing insurance savings and car-finance tools. A comparison of user-entered premiums/excesses/fees can be useful; do not present invented insurer quotes.
-- **Mortgage drawdown checklist:** check the existing buying-a-home and mortgage approval guidance; publish only if a separate end-stage checklist is genuinely missing and lender-specific requirements can be sourced.
-- **Annuity scenarios:** inspect retirement-income and pension tools; consider a distinct calculator based on user-entered annuity rates only if unmet. It is not a live quote.
+Mortgage repayment vs borrowing vs overpayment; pensions (projection vs lump sum vs contribution tax relief); solar cost, sizing, grants and payback; insurance guide vs calculator; GLP-1 medicine information vs cost vs eligibility; vitamins/nutrition with authoritative medical sources; existing company research and news when verified developments materially change the answer.
 
-## Other desks
+## Candidate gaps — research only
 
-Continue useful time-sensitive and seasonal work (including sports prize money, salaries, business analysis and PIA updates) using fresh verified research. Do not use the initial pre-Sport snapshot as evidence of Sport search performance. Company and health pages should be refreshed when facts change, not simply because an old URL exists.
+A general life-insurance needs calculator distinct from the existing death-in-service comparison, and a household income/expense budget planner distinct from the existing annual State Budget tax calculator. Audit the current tool inventory, user intent and calculation methodology before proposing new pages. Never publish merely to target an ambiguous query.
 
-This queue is shared with publishing agents; it does not authorise unverified fact changes, blanket title rewrites, mass new content, or any change to the advertising master switch.
+## Sport, PIA, and current news
+
+Sport continues the existing category-specific financial editorial brief and euro conversion rules; do not infer sports ranking performance from an older data snapshot. Maintain existing PIA canonicals and provider tracker. Refresh dated company or money-news articles only on real developments; preserve historical archive dates. Use live research plus authorised private evidence where available.
