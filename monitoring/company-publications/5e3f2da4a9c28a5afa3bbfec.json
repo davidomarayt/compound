@@ -65,7 +65,8 @@
     "rendered_cover_verified": true,
     "rendered_social_verified": true,
     "rendered_social_dimensions": [1200, 675],
-    "rendered_social_bytes": 65974
+    "rendered_social_bytes": 65974,
+    "live_social_sha256": "2b1f06fd6c538f988ebb5ac0827f0ef9ad2761611b5663cf69fbbadde5f4ae7c"
   },
   "checks": {
     "body_word_count": 865,
@@ -75,13 +76,13 @@
     "social_posting": "disabled",
     "stock_profile": "No current CHPT profile exists; no profile URL invented."
   },
-  "status": "prepared_pending_ci",
-  "publication_state": "prepared",
-  "verified_live": false,
+  "status": "published_verified_live",
+  "publication_state": "published",
+  "verified_live": true,
   "human_reviewed": false,
   "editorial_review_status": "pending",
-  "new_articles_published": 0,
-  "release_gates_pending": ["exact-head CI production build", "merge and deployment", "live article, sitemap and discovery verification"],
+  "new_articles_published": 1,
+  "release_gates_pending": [],
   "independent_editorial_qa": {
     "status": "passed_prepublication",
     "reviewer": "Separate claim-by-claim publication QA pass",
@@ -90,5 +91,46 @@
     "scope": "Primary-source identity, dates, units, GAAP/non-GAAP definitions, Decimal arithmetic, liquidity wording, duplication, image licence, readability and internal-link review.",
     "minor_correction": "Cash-flow interpretation was narrowed to state that inventory materially aided the nine-month result without presenting a counterfactual cash-flow figure as reported fact."
   },
-  "article_sha256": "40ee122caee808f4b9a603aa89d90bc87e45412b969dd8a7b941ba2b21223ffb"
+  "article_sha256": "40ee122caee808f4b9a603aa89d90bc87e45412b969dd8a7b941ba2b21223ffb",
+  "publication_evidence": {
+    "pull_request": "https://github.com/davidomarayt/compound/pull/402",
+    "reviewed_head_sha": "e95634f41559aef1d40099d63b88dcd4bea57e81",
+    "production_merge_sha": "9513aa8b928429bf5ca69b6c330c33d441f40f6c",
+    "exact_head_ci_run": 47630687025,
+    "exact_head_ci_jobs": {"test": 146022312301, "performance": 146023177705},
+    "exact_head_ci_result": "success",
+    "production_ci_run": 47631269084,
+    "production_ci_result": "success",
+    "site_run": 47631269090,
+    "site_result": "success",
+    "site_jobs": {"build": 146024122644, "deploy": 146025345084, "verify_live": 146025497394, "verify_finance_discovery": 146025497433, "mobile_audit": 146025497461},
+    "site_completed_at": "2026-12-06T09:13:27+00:00",
+    "inventory_run": 47631269082,
+    "inventory_result": "success",
+    "live_checked_at": "2026-12-06T09:14:30+00:00"
+  },
+  "live_verification": {
+    "url": "https://compound.ie/wealth/chargepoint-adjusted-ebitda-cash-conversion/",
+    "title": "ChargePoint reached positive adjusted EBITDA. Has it solved cash conversion?",
+    "status": "passed",
+    "full_body_matches_approved_source": true,
+    "canonical": true,
+    "indexable": true,
+    "published": "2026-12-06",
+    "modified": "2026-12-06",
+    "source_sha256": "40ee122caee808f4b9a603aa89d90bc87e45412b969dd8a7b941ba2b21223ffb",
+    "cover_url": "https://compound.ie/static/images/evergreen/chargepoint-adjusted-ebitda-cash-conversion.jpg",
+    "cover_sha256": "5b3683acc5b85381182d0bf60169e251929348fea6abc7f712226dd6f4d7e3c0",
+    "cover_dimensions": [1600, 900],
+    "social_image": "https://compound.ie/static/discover/chargepoint-adjusted-ebitda-cash-conversion-16x9.webp",
+    "social_sha256": "2b1f06fd6c538f988ebb5ac0827f0ef9ad2761611b5663cf69fbbadde5f4ae7c",
+    "social_bytes": 65974,
+    "social_dimensions": [1200, 675],
+    "sitemap": true,
+    "finance_discovery": true,
+    "ads_present": false,
+    "ads_note": "Current site-wide master switch is intentionally off under the 4 December 2026 repository policy; no article-specific review gate is present.",
+    "profile_reciprocal": null,
+    "human_reviewed": false
+  }
 }
