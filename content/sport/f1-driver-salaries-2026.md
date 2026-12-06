@@ -24,42 +24,46 @@ sources:
   url: "https://www.fia.com/regulation/category/110"
 - title: "Cover photograph and licence"
   url: "https://www.pexels.com/photo/f1-pit-stop-crew-working-on-race-car-29327972/"
+- title: "ECB euro foreign exchange reference rates, 4 December 2026"
+  url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
 
-Max Verstappen is estimated to have the largest base salary in Formula 1 in 2026, at around $70 million, ahead of Lewis Hamilton at $60 million. Those figures come from RacingNews365's February 2026 paddock-source estimates, rather than audited contracts or confirmation from the drivers.
+Max Verstappen is estimated to have the largest base salary in Formula 1 in 2026, at around $70 million (≈ €64.81m), ahead of Lewis Hamilton at $60 million (≈ €55.55m). Those figures come from RacingNews365's February 2026 paddock-source estimates, rather than audited contracts or confirmation from the drivers.
+
+**Euro equivalents:** Approximate conversions use the [ECB reference rates on 4 December 2026](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf) (€1 = USD 1.0801). Original figures remain in the reported currency; the euro amounts are rounded for comparison, not historical settlement rates or actual take-home pay.
 
 ## Estimated 2026 F1 base salaries
 
-| Driver | Estimated annual base pay (USD millions) |
-|---|---:|
-| Max Verstappen | 70 |
-| Lewis Hamilton | 60 |
-| Charles Leclerc | 34 |
-| George Russell | 34 |
-| Lando Norris | 30 |
-| Fernando Alonso | 20 |
-| Carlos Sainz | 13 |
-| Oscar Piastri | 13 |
-| Pierre Gasly | 12 |
-| Alex Albon | 12 |
-| Lance Stroll | 12 |
-| Sergio Pérez | 8 |
-| Nico Hülkenberg | 7 |
-| Esteban Ocon | 7 |
-| Isack Hadjar | 5 |
-| Valtteri Bottas | 5 |
-| Gabriel Bortoleto | 2 |
-| Kimi Antonelli | 2 |
-| Oliver Bearman | 1 |
-| Liam Lawson | 1 |
-| Franco Colapinto | 0.5–1 |
-| Arvid Lindblad | 0.5–1 |
+| Driver | Estimated annual base pay (USD millions) | Approx. EUR millions |
+|---|---:|---:|
+| Max Verstappen | 70 | 64.81 |
+| Lewis Hamilton | 60 | 55.55 |
+| Charles Leclerc | 34 | 31.48 |
+| George Russell | 34 | 31.48 |
+| Lando Norris | 30 | 27.78 |
+| Fernando Alonso | 20 | 18.52 |
+| Carlos Sainz | 13 | 12.04 |
+| Oscar Piastri | 13 | 12.04 |
+| Pierre Gasly | 12 | 11.11 |
+| Alex Albon | 12 | 11.11 |
+| Lance Stroll | 12 | 11.11 |
+| Sergio Pérez | 8 | 7.41 |
+| Nico Hülkenberg | 7 | 6.48 |
+| Esteban Ocon | 7 | 6.48 |
+| Isack Hadjar | 5 | 4.63 |
+| Valtteri Bottas | 5 | 4.63 |
+| Gabriel Bortoleto | 2 | 1.85 |
+| Kimi Antonelli | 2 | 1.85 |
+| Oliver Bearman | 1 | 0.93 |
+| Liam Lawson | 1 | 0.93 |
+| Franco Colapinto | 0.5–1 | 0.46–0.93 |
+| Arvid Lindblad | 0.5–1 | 0.46–0.93 |
 
 Source: RacingNews365, 4 February 2026. Figures are approximate estimates of base salaries, not verified earnings or guaranteed contract payments. They may have changed during the season.
 
 ## What the estimates reveal
 
-The two largest estimates total $130m. Verstappen's reported base salary is about 35 times the $2m figure estimated for Antonelli, illustrating the wide differences in bargaining power and contract structure. Experience, previous results, the number of teams competing for a driver's signature and commercial appeal can all affect negotiations.
+The two largest estimates total $130m (≈ €120.36m). Verstappen's reported base salary is about 35 times the $2m (≈ €1.85m) figure estimated for Antonelli, illustrating the wide differences in bargaining power and contract structure. Experience, previous results, the number of teams competing for a driver's signature and commercial appeal can all affect negotiations.
 
 These numbers do not account for tax, management costs or the fact that contracts may contain performance bonuses, signing payments and other conditions. A driver could earn considerably more or less in a particular calendar year. Advertising contracts and personal endorsements are separate sources of income, often confidential.
 
@@ -71,7 +75,7 @@ Our [2026 F1 cost-cap guide](/sport/formula-1/f1-cost-cap-2026-explained/) expla
 
 ## How to read an F1 earnings headline
 
-Check whether the figure refers to one season's base pay, a multi-year contract, expected performance bonuses, endorsements or total income. A reported $150m contract spread over three seasons is not necessarily a $150m salary in one season. A large contract valuation also does not establish a driver's net worth.
+Check whether the figure refers to one season's base pay, a multi-year contract, expected performance bonuses, endorsements or total income. A reported $150m (≈ €138.88m) contract spread over three seasons is not necessarily a $150m (≈ €138.88m) salary in one season. A large contract valuation also does not establish a driver's net worth.
 
 These 2026 estimates are useful for comparing the broad scale of remuneration. They should not be treated as confirmed personal financial records. No 2027 salary assumptions are presented as facts.
 

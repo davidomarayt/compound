@@ -9,7 +9,7 @@ publication_status: "published"
 date: "2026-12-06"
 research_checked: "2026-12-06"
 editorial_review_status: "pending"
-summary: "Luke Littler leads the PDC two-year ranking at £2,947,500 ahead of the 2026/27 World Championship. Learn what that figure includes, and why it is not net worth or annual income."
+summary: "Luke Littler leads the PDC two-year ranking at £2,947,500 (≈ €3,533,622) ahead of the 2026/27 World Championship. Learn what that figure includes, and why it is not net worth or annual income."
 meta_description: "Luke Littler leads the PDC two-year ranking at £2,947,500 ahead of the 2026/27 World Championship. Learn what that figure includes, and why it is not net worth or annual income."
 tags: ["Darts","Luke Littler","Prize money","PDC"]
 hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/0/06/Luke_Littler.png"
@@ -28,29 +28,33 @@ sources:
   url: "https://tickets.pdc.tv/rankings/pdc-rankings-rules"
 - title: "Cover photograph and licence"
   url: "https://commons.wikimedia.org/wiki/File:Luke_Littler.png"
+- title: "ECB euro foreign exchange reference rates, 4 December 2026"
+  url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
 
-Luke Littler is entering the 2026/27 World Darts Championship as the reigning champion and the world number one. His reported PDC two-year ranking prize money is **£2,947,500**, according to the rankings snapshot following the Players Championship Finals on 29 November 2026.
+Luke Littler is entering the 2026/27 World Darts Championship as the reigning champion and the world number one. His reported PDC two-year ranking prize money is **£2,947,500 (≈ €3,533,622)**, according to the rankings snapshot following the Players Championship Finals on 29 November 2026.
 
-This does not mean he has earned £2.95m in calendar 2026, nor does it mean he has that amount in cash or investments. The Order of Merit is a rolling measure of qualifying tournament winnings.
+**Euro equivalents:** Approximate conversions use the [ECB reference rates on 4 December 2026](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf) (€1 = GBP 0.83413). Original figures remain in the reported currency; the euro amounts are rounded for comparison, not historical settlement rates or actual take-home pay.
+
+This does not mean he has earned £2.95m (≈ €3.54m) in calendar 2026, nor does it mean he has that amount in cash or investments. The Order of Merit is a rolling measure of qualifying tournament winnings.
 
 ## How Littler compares with the other leading players
 
 | Rank | Player | Two-year ranking money |
 |---:|---|---:|
-| 1 | Luke Littler | £2,947,500 |
-| 2 | Gian van Veen | £1,131,250 |
-| 3 | Gerwyn Price | £1,034,500 |
-| 4 | Luke Humphries | £969,500 |
-| 5 | Jonny Clayton | £746,750 |
+| 1 | Luke Littler | £2,947,500 (≈ €3,533,622) |
+| 2 | Gian van Veen | £1,131,250 (≈ €1,356,203) |
+| 3 | Gerwyn Price | £1,034,500 (≈ €1,240,214) |
+| 4 | Luke Humphries | £969,500 (≈ €1,162,289) |
+| 5 | Jonny Clayton | £746,750 (≈ €895,244) |
 
 Source: Darts Rankings, 29 November 2026, independently compared with the published 1 December snapshot. Littler's lead over Van Veen is £1,816,250, and his ranking total is roughly 2.61 times Van Veen's.
 
 ## How much could the next World Championship add?
 
-The PDC confirmed a £5m prize fund for the tournament running from 11 December 2026 to 3 January 2027, with £1m for the winner. Littler is seeking a third consecutive world title. If he wins the tournament, the scheduled winner's prize would be £1m before relevant deductions and expenses.
+The PDC confirmed a £5m (≈ €5.99m) prize fund for the tournament running from 11 December 2026 to 3 January 2027, with £1m (≈ €1.2m) for the winner. Littler is seeking a third consecutive world title. If he wins the tournament, the scheduled winner's prize would be £1m (≈ €1.2m) before relevant deductions and expenses.
 
-However, simply adding £1m to his current ranking does not establish his future position. Ranking results expire under the rolling rules, so the new total depends on the money falling out as well as the new qualifying earnings. He must also actually win to receive the winner's amount.
+However, simply adding £1m (≈ €1.2m) to his current ranking does not establish his future position. Ranking results expire under the rolling rules, so the new total depends on the money falling out as well as the new qualifying earnings. He must also actually win to receive the winner's amount.
 
 ## Ranking money versus career earnings
 

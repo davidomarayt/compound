@@ -30,9 +30,13 @@ sources:
   url: "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-26-000088/nke-20260531.htm"
 - title: "Cover photograph and licence"
   url: "https://www.pexels.com/photo/shelf-with-sports-footwear-in-store-26891191/"
+- title: "ECB euro foreign exchange reference rates, 4 December 2026"
+  url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
 
 Sport is a substantial business, but buying shares in a listed sports-related company is not equivalent to owning a season ticket or investing directly in a particular athlete. The economics differ across clubs, sporting rights owners, event promoters and manufacturers.
+
+**Euro equivalents:** Approximate conversions use the [ECB reference rates on 4 December 2026](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf) (€1 = USD 1.0801). Original figures remain in the reported currency; the euro amounts are rounded for comparison, not historical settlement rates or actual take-home pay.
 
 ## Examples of publicly traded sports businesses
 
@@ -53,11 +57,11 @@ Liberty Media's Formula One shares give exposure to the economic performance of 
 
 TKO operates multiple sporting and entertainment properties, including UFC, WWE and PBR. Its consolidated results cannot be interpreted as the earnings of one competition or fighter. An investor analysing UFC should distinguish the relevant segment from parent-company financials.
 
-Nike is a product business. Its fiscal 2026 revenue was $46.398bn and its reported gross margin was 42.9%, according to the annual report for the year ended 31 May. Sponsorship helps sell products, but inventory, distribution and consumer demand are central to profitability.
+Nike is a product business. Its fiscal 2026 revenue was $46.398bn (≈ €42.96bn) and its reported gross margin was 42.9%, according to the annual report for the year ended 31 May. Sponsorship helps sell products, but inventory, distribution and consumer demand are central to profitability.
 
 ## How to analyse a sports stock
 
-Read annual and quarterly reports rather than extrapolating from popularity. Identify recurring revenue, major contract renewal dates, margins, cash flow, debt, capital expenditure and any material controlling shareholder rights. If a rights owner earns $1bn in revenue and retains $100m of operating profit, its 10% operating margin means that revenue growth alone is not enough to judge the business.
+Read annual and quarterly reports rather than extrapolating from popularity. Identify recurring revenue, major contract renewal dates, margins, cash flow, debt, capital expenditure and any material controlling shareholder rights. If a rights owner earns $1bn (≈ €925.84m) in revenue and retains $100m (≈ €92.58m) of operating profit, its 10% operating margin means that revenue growth alone is not enough to judge the business.
 
 For an Irish investor, a US listing also creates possible currency exposure, and tax consequences depend on investment structure and personal circumstances. Stock prices and valuations fluctuate, and corporate structures can change. This is general educational information, not personalised investment guidance.
 

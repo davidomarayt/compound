@@ -65,6 +65,9 @@ def test_sport_hub_build_navigation_sitemap_and_search(settings):
         assert f'href="{route}"' in hub
         assert f'<link rel="canonical" href="https://example.test{route}">' in page
         assert category["headline"] in page
+        assert f'<h1>{category["title"]}</h1>' in page
+        assert not category["title"].lower().endswith(" finance")
+        assert f'<strong>{category["title"]}</strong>' in hub
         assert f'href="{route}" aria-current="page"' in page
         assert "CollectionPage" in page and "BreadcrumbList" in page
         assert page.count("<h1>") == 1

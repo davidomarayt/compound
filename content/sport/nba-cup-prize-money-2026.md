@@ -26,9 +26,13 @@ sources:
   url: "https://www.nba.com/news/nba-cup-frequently-asked-questions"
 - title: "Cover photograph and licence"
   url: "https://commons.wikimedia.org/wiki/File:Hinkle_panorama_inside.JPG"
+- title: "ECB euro foreign exchange reference rates, 4 December 2026"
+  url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
 
 The NBA Cup championship game is scheduled for 11 December 2026 at Hinkle Fieldhouse in Indianapolis. Alongside the trophy, players on teams progressing through the knockout rounds are eligible for significant financial awards.
+
+**Euro equivalents:** Approximate conversions use the [ECB reference rates on 4 December 2026](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf) (€1 = USD 1.0801). Original figures remain in the reported currency; the euro amounts are rounded for comparison, not historical settlement rates or actual take-home pay.
 
 The Dallas Mavericks' official team website reported the following 2026 player payout amounts ahead of the quarter-finals.
 
@@ -36,14 +40,14 @@ The Dallas Mavericks' official team website reported the following 2026 player p
 
 | Finishing stage | Reported award per eligible player |
 |---|---:|
-| Champion | $604,985 |
-| Runner-up | $241,994 |
-| Semi-final exit | $120,997 |
-| Quarter-final exit | $60,499 |
+| Champion | $604,985 (≈ €560,119) |
+| Runner-up | $241,994 (≈ €224,048) |
+| Semi-final exit | $120,997 (≈ €112,024) |
+| Quarter-final exit | $60,499 (≈ €56,012) |
 
 The amounts describe the prize pool allocations associated with finishing stages; roster status and eligibility under the collective agreement matter. Do not assume that every individual affiliated with a team receives the same amount.
 
-The difference between winning the final and losing it is $362,991 per fully eligible player on these published figures. A winner's allocation is 2.5 times the runner-up allocation.
+The difference between winning the final and losing it is $362,991 (≈ €336,072) per fully eligible player on these published figures. A winner's allocation is 2.5 times the runner-up allocation.
 
 ## Why a $605,000 bonus matters differently across the roster
 
@@ -51,15 +55,15 @@ The financial impact depends on a player's ordinary salary. Compare the reported
 
 | Example annual salary | Champion award as % of salary |
 |---:|---:|
-| $750,000 | 80.7% |
-| $5,000,000 | 12.1% |
-| $40,000,000 | 1.5% |
+| $750,000 (≈ €694,380) | 80.7% |
+| $5,000,000 (≈ €4,629,201) | 12.1% |
+| $40,000,000 (≈ €37,033,608) | 1.5% |
 
 These salaries are examples, not claims about individual players or a league-minimum salary. They demonstrate that the same nominal tournament incentive can represent a very different share of personal income.
 
 ## How much might the winning roster receive?
 
-If 15 players were all eligible for the full winning amount, the arithmetic would produce $9,074,775. With 15 fully eligible runner-up players, the comparable figure would be $3,629,910. The actual collective payout depends on the roster and eligibility rules, so these are scenarios rather than final team awards.
+If 15 players were all eligible for the full winning amount, the arithmetic would produce $9,074,775 (≈ €8,401,792). With 15 fully eligible runner-up players, the comparable figure would be $3,629,910 (≈ €3,360,717). The actual collective payout depends on the roster and eligibility rules, so these are scenarios rather than final team awards.
 
 The prize money is distinct from ordinary team salaries, broadcast fees and sponsorship. The team does not automatically earn the sum as its commercial revenue.
 

@@ -9,7 +9,7 @@ publication_status: "published"
 date: "2026-12-06"
 research_checked: "2026-12-06"
 editorial_review_status: "pending"
-summary: "Formula 1's 2026 financial regulations set a $215m base cap for relevant team costs, with adjustments and important exclusions. Learn what the limit does and does not cover."
+summary: "Formula 1's 2026 financial regulations set a $215m (≈ €199.06m) base cap for relevant team costs, with adjustments and important exclusions. Learn what the limit does and does not cover."
 meta_description: "Formula 1's 2026 financial regulations set a $215m base cap for relevant team costs, with adjustments and important exclusions. Learn what the limit does and does not cover."
 tags: ["f1-finance","formula-1","cost-cap","explainer"]
 hero_image_url: "https://images.pexels.com/photos/29255756/pexels-photo-29255756.jpeg?auto=compress&cs=tinysrgb&w=1600"
@@ -22,20 +22,24 @@ sources:
   url: "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_d_financial_-_f1_teams_-_iss_06_-_2026-04-28.pdf"
 - title: "Cover photograph and licence"
   url: "https://www.pexels.com/photo/formula-1-pit-crew-working-on-racing-car-29255756/"
+- title: "ECB euro foreign exchange reference rates, 4 December 2026"
+  url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
 
-Formula 1 teams do not have a simple spending limit on everything they do. The FIA's 2026 team financial regulations, issue 06 dated 28 April, establish a base ceiling of $215m for defined relevant costs in a season with 24 or fewer competitions, before applicable indexation. Specific adjustments and exclusions determine a team's actual compliance calculation.
+Formula 1 teams do not have a simple spending limit on everything they do. The FIA's 2026 team financial regulations, issue 06 dated 28 April, establish a base ceiling of $215m (≈ €199.06m) for defined relevant costs in a season with 24 or fewer competitions, before applicable indexation. Specific adjustments and exclusions determine a team's actual compliance calculation.
+
+**Euro equivalents:** Approximate conversions use the [ECB reference rates on 4 December 2026](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf) (€1 = USD 1.0801). Original figures remain in the reported currency; the euro amounts are rounded for comparison, not historical settlement rates or actual take-home pay.
 
 ## How the cap changes with the number of competitions
 
-For a year with more than 24 competitions, the published formula adds $1.8m per additional competition before any applicable indexation. The following table illustrates the formula rather than claiming that each calendar has been approved.
+For a year with more than 24 competitions, the published formula adds $1.8m (≈ €1.67m) per additional competition before any applicable indexation. The following table illustrates the formula rather than claiming that each calendar has been approved.
 
 | Competitions (hypothetical where applicable) | Base before indexation |
 |---:|---:|
-| 23 | $215.0m |
-| 24 | $215.0m |
-| 25 | $216.8m |
-| 26 | $218.6m |
+| 23 | $215.0m (≈ €199.06m) |
+| 24 | $215.0m (≈ €199.06m) |
+| 25 | $216.8m (≈ €200.72m) |
+| 26 | $218.6m (≈ €202.39m) |
 
 The regulations also illustrate base figures in presentation currencies at the FIA's initial applicable rates, including £170.090m and €198.663m for 24 or fewer competitions. These are regulatory examples, not current foreign-exchange quotations.
 
@@ -45,7 +49,7 @@ The rules focus on costs associated with F1 operations, such as developing, manu
 
 Each exclusion has definitions and conditions. It would be wrong to assume that every expense associated with a driver, executive or promotional event automatically falls outside the cap, regardless of the detailed rule.
 
-Imagine a simplified team with $260m of total expenses and $50m qualifying as excluded costs. Ignoring any additional adjustments, relevant costs would be $210m, below the base cap. A second team with $240m of total expenses but just $20m excluded would have $220m of relevant costs and could exceed the base cap. This demonstrates why published corporate expenses cannot establish regulatory compliance.
+Imagine a simplified team with $260m (≈ €240.72m) of total expenses and $50m (≈ €46.29m) qualifying as excluded costs. Ignoring any additional adjustments, relevant costs would be $210m (≈ €194.43m), below the base cap. A second team with $240m (≈ €222.2m) of total expenses but just $20m (≈ €18.52m) excluded would have $220m (≈ €203.68m) of relevant costs and could exceed the base cap. This demonstrates why published corporate expenses cannot establish regulatory compliance.
 
 ## Why the 2026 figure cannot be compared directly with earlier headlines
 

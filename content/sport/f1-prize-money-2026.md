@@ -24,22 +24,26 @@ sources:
   url: "https://www.libertymedia.com/investors/financial-information/sec-filings/content/0001104659-26-123344/lmca-20260930x10q.htm"
 - title: "Cover photograph and licence"
   url: "https://commons.wikimedia.org/wiki/File:2025_Singapore_GP_-_McLaren_-_Lando_Norris_-_FP2.jpg"
+- title: "ECB euro foreign exchange reference rates, 4 December 2026"
+  url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
 
 **The 2026 Formula 1 constructors’ championship determines more than a trophy. A team’s finishing position can influence its commercial distributions — but the exact cash award for each team is not publicly established in the championship results.**
+
+**Euro equivalents:** Approximate conversions use the [ECB reference rates on 4 December 2026](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf) (€1 = USD 1.0801). Original figures remain in the reported currency; the euro amounts are rounded for comparison, not historical settlement rates or actual take-home pay.
 
 On 6 December, Formula 1 reported that a post-race five-second penalty for Lando Norris moved McLaren from third to fourth in the constructors’ standings, behind Red Bull. That is a financial story as well as a sporting one: the same decision can affect the revenue expectations of two competing organisations.
 
 ## How much prize money did F1 teams receive in 2026?
 
-The clearest available figure is in Liberty Media’s third-quarter filing. Formula 1 recognised $922 million in team payments for the nine months ending 30 September 2026, excluding Concorde incentive payments. That is an accounting expense across the teams, not the final prize pot payable following Abu Dhabi.
+The clearest available figure is in Liberty Media’s third-quarter filing. Formula 1 recognised $922 million (≈ €853.62m) in team payments for the nine months ending 30 September 2026, excluding Concorde incentive payments. That is an accounting expense across the teams, not the final prize pot payable following Abu Dhabi.
 
 | Reported team payments (US dollars) | 2025 | 2026 |
 |---|---:|---:|
-| Three months to 30 September | $341m | $422m |
-| Nine months to 30 September | $968m | $922m |
+| Three months to 30 September | $341m (≈ €315.71m) | $422m (≈ €390.7m) |
+| Nine months to 30 September | $968m (≈ €896.21m) | $922m (≈ €853.62m) |
 
-The quarterly total increased by $81m, or approximately 23.8%. The year-to-date total fell by $46m, or about 4.8%. Calendar timing is a major reason: the filing states that 15 of an expected 23 events were reflected in recognition of the 2026 payments by September, compared with 17 of 24 in the prior year.
+The quarterly total increased by $81m (≈ €74.99m), or approximately 23.8%. The year-to-date total fell by $46m (≈ €42.59m), or about 4.8%. Calendar timing is a major reason: the filing states that 15 of an expected 23 events were reflected in recognition of the 2026 payments by September, compared with 17 of 24 in the prior year.
 
 These differences are **not a measure of a particular team’s annual award**. Full-year results and contractual distributions are separate from year-to-date recognition.
 
@@ -51,11 +55,11 @@ A useful way to understand the potential scale is a sensitivity calculation, not
 
 | Hypothetical difference in team distributions | Revenue effect of dropping one place |
 |---:|---:|
-| $5m | −$5m |
-| $10m | −$10m |
-| $15m | −$15m |
+| $5m (≈ €4.63m) | −$5m (≈ −€4.63m) |
+| $10m (≈ €9.26m) | −$10m (≈ −€9.26m) |
+| $15m (≈ €13.89m) | −$15m (≈ −€13.89m) |
 
-These are deliberately illustrative scenarios. They do not establish that the penalty cost McLaren $10 million, nor imply that every adjacent championship position is worth the same amount.
+These are deliberately illustrative scenarios. They do not establish that the penalty cost McLaren $10 million (≈ €9.26m), nor imply that every adjacent championship position is worth the same amount.
 
 ## Why this matters to a team’s budget
 

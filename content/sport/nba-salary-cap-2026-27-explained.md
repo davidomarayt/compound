@@ -9,7 +9,7 @@ publication_status: "published"
 date: "2026-12-06"
 research_checked: "2026-12-06"
 editorial_review_status: "pending"
-summary: "The NBA's official 2026/27 cap is $164.961m, with a $200.428m tax threshold. Learn why teams can exceed the cap and how spending thresholds affect roster flexibility."
+summary: "The NBA's official 2026/27 cap is $164.961m (≈ €152.73m), with a $200.428m tax threshold. Learn why teams can exceed the cap and how spending thresholds affect roster flexibility."
 meta_description: "The NBA's official 2026/27 cap is $164.961m, with a $200.428m tax threshold. Learn why teams can exceed the cap and how spending thresholds affect roster flexibility."
 tags: ["nba-finance","basketball","salary-cap","explainer"]
 hero_image_url: "https://images.pexels.com/photos/1752757/pexels-photo-1752757.jpeg?auto=compress&cs=tinysrgb&w=1600"
@@ -24,35 +24,39 @@ sources:
   url: "https://nbpa.com/cba"
 - title: "Cover photograph and licence"
   url: "https://www.pexels.com/photo/basketball-hoop-in-basketball-court-1752757/"
+- title: "ECB euro foreign exchange reference rates, 4 December 2026"
+  url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
 
-The NBA's 2026/27 salary cap is $164.961m. But a team can have a payroll above that amount without automatically breaking the rules. Unlike a simple hard maximum, the NBA framework includes permitted exceptions, a luxury-tax threshold and two higher spending levels that can restrict transactions.
+The NBA's 2026/27 salary cap is $164.961m (≈ €152.73m). But a team can have a payroll above that amount without automatically breaking the rules. Unlike a simple hard maximum, the NBA framework includes permitted exceptions, a luxury-tax threshold and two higher spending levels that can restrict transactions.
+
+**Euro equivalents:** Approximate conversions use the [ECB reference rates on 4 December 2026](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf) (€1 = USD 1.0801). Original figures remain in the reported currency; the euro amounts are rounded for comparison, not historical settlement rates or actual take-home pay.
 
 ## Official NBA thresholds for 2026/27
 
 | Threshold | Amount |
 |---|---:|
-| Minimum team salary | $148.465m |
-| Salary cap | $164.961m |
-| Luxury-tax level | $200.428m |
-| First apron | $209.015m |
-| Second apron | $221.686m |
+| Minimum team salary | $148.465m (≈ €137.45m) |
+| Salary cap | $164.961m (≈ €152.73m) |
+| Luxury-tax level | $200.428m (≈ €185.56m) |
+| First apron | $209.015m (≈ €193.51m) |
+| Second apron | $221.686m (≈ €205.25m) |
 
 Source: NBA official announcement effective 1 July 2026. The minimum is approximately 90% of the cap.
 
 ## Why the cap is not the same as the luxury-tax line
 
-The salary cap helps determine how a team can sign or acquire players. Exceptions may allow teams to operate above it. The luxury-tax threshold is higher: approximately $35.467m above the cap. A team with $180m of applicable team salary would be $15.039m above the cap but $20.428m below the tax line, subject to the detailed salary and tax calculations.
+The salary cap helps determine how a team can sign or acquire players. Exceptions may allow teams to operate above it. The luxury-tax threshold is higher: approximately $35.467m (≈ €32.84m) above the cap. A team with $180m (≈ €166.65m) of applicable team salary would be $15.039m (≈ €13.92m) above the cap but $20.428m (≈ €18.91m) below the tax line, subject to the detailed salary and tax calculations.
 
 The apron levels are not additional taxes of fixed amounts. They are thresholds that affect transaction flexibility under the collective bargaining agreement. Specific restrictions depend on the transaction, applicable exceptions and the season.
 
-For example, an illustrative $215m payroll sits $14.572m above the tax level and $5.985m above the first apron, while remaining $6.686m below the second. Its luxury-tax bill is not simply $14.572m: the league's applicable rates and repeater status affect the calculation.
+For example, an illustrative $215m (≈ €199.06m) payroll sits $14.572m (≈ €13.49m) above the tax level and $5.985m (≈ €5.54m) above the first apron, while remaining $6.686m (≈ €6.19m) below the second. Its luxury-tax bill is not simply $14.572m (≈ €13.49m): the league's applicable rates and repeater status affect the calculation.
 
 ## What are the mid-level exceptions?
 
-For 2026/27, the NBA announced a non-taxpayer mid-level exception of $15.044m, a taxpayer mid-level of $6.064m, and an exception for teams with cap room of $9.366m. These are separate tools with eligibility conditions, not three entitlements that can automatically be added together.
+For 2026/27, the NBA announced a non-taxpayer mid-level exception of $15.044m (≈ €13.93m), a taxpayer mid-level of $6.064m (≈ €5.61m), and an exception for teams with cap room of $9.366m (≈ €8.67m). These are separate tools with eligibility conditions, not three entitlements that can automatically be added together.
 
-The gap between the non-taxpayer and taxpayer amounts is $8.98m. That can influence roster decisions when a club is trying to retain expensive players while filling out the rest of the team.
+The gap between the non-taxpayer and taxpayer amounts is $8.98m (≈ €8.31m). That can influence roster decisions when a club is trying to retain expensive players while filling out the rest of the team.
 
 ## Why owners care
 

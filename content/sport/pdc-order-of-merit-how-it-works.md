@@ -22,22 +22,26 @@ sources:
   url: "https://tickets.pdc.tv/rankings/pdc-rankings-rules"
 - title: "Cover photograph and licence"
   url: "https://www.pexels.com/photo/darts-on-a-dartboard-8763241/"
+- title: "ECB euro foreign exchange reference rates, 4 December 2026"
+  url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
 
 Professional darts has an unusual financial ranking system. The PDC World Ranking, also known by its sponsored title Werner Rankings Ladder, is based on eligible prize money from ranking events over a rolling 104-week period. A player can therefore win a tournament, increase career earnings and still see ranking money fall if an older result expires.
+
+**Euro equivalents:** Approximate conversions use the [ECB reference rates on 4 December 2026](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf) (€1 = GBP 0.83413). Original figures remain in the reported currency; the euro amounts are rounded for comparison, not historical settlement rates or actual take-home pay.
 
 ## How the rolling calculation works
 
 Under the PDC's 2026 rules, eligible prize money is credited when the tournament concludes and normally drops out 104 weeks after it was won. The rules also ensure a Premier Event cannot count three times. This makes the ranking sensitive to the prize funds a player is defending, not only to current form.
 
-Suppose a hypothetical player starts with £500,000 of ranking money, including an old £100,000 tournament result due to expire.
+Suppose a hypothetical player starts with £500,000 (≈ €599,427) of ranking money, including an old £100,000 (≈ €119,885) tournament result due to expire.
 
 | New eligible result | Old result expires | New illustrative ranking total |
 |---|---:|---:|
-| £15,000 | £100,000 | £415,000 |
-| £50,000 | £100,000 | £450,000 |
-| £100,000 | £100,000 | £500,000 |
-| £200,000 | £100,000 | £600,000 |
+| £15,000 (≈ €17,983) | £100,000 (≈ €119,885) | £415,000 (≈ €497,524) |
+| £50,000 (≈ €59,943) | £100,000 (≈ €119,885) | £450,000 (≈ €539,484) |
+| £100,000 (≈ €119,885) | £100,000 (≈ €119,885) | £500,000 (≈ €599,427) |
+| £200,000 (≈ €239,771) | £100,000 (≈ €119,885) | £600,000 (≈ €719,312) |
 
 This explains why a successful run does not always improve a player's place immediately. Other players' gains and expiries also affect the ranking position.
 
@@ -49,7 +53,7 @@ There are also other ranking lists with their own eligibility and qualification 
 
 ## Does ranking money equal the player's bank balance?
 
-No. Rankings record eligible prize-money totals under the rules. They exclude other possible commercial income and are not a net-worth estimate. The PDC rules also specify a 2% levy on prize money in its events, excluding sanctioned affiliate tours, paid to the PDPA through deductions. A hypothetical £100,000 applicable prize is therefore subject to a £2,000 levy before considering taxes and other costs.
+No. Rankings record eligible prize-money totals under the rules. They exclude other possible commercial income and are not a net-worth estimate. The PDC rules also specify a 2% levy on prize money in its events, excluding sanctioned affiliate tours, paid to the PDPA through deductions. A hypothetical £100,000 (≈ €119,885) applicable prize is therefore subject to a £2,000 (≈ €2,398) levy before considering taxes and other costs.
 
 Travel, accommodation, management arrangements, sponsorship and personal finances are separate. A player's published ranking figure should not be represented as career earnings or take-home pay.
 

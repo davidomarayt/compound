@@ -48,6 +48,8 @@ sources:
 
 <p><em>News analysis · 25 September 2026</em></p>
 
+**Euro equivalents:** Approximate conversions use the [ECB reference rates on 4 December 2026](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf) (€1 = GBP 0.83413). Original figures remain in sterling; euro amounts are rounded comparison values, not historical settlement rates.
+
 Manchester City have reportedly been **found guilty on 114 of the 115 charges** in the Premier League’s long-running financial case, according to reporting by David Ornstein of <em>The Athletic</em> on 25 September 2026.
 
 The sanctions have **not yet been decided**, the process remains ongoing, and Manchester City are expected to appeal.
@@ -178,7 +180,7 @@ Manchester City were also charged with breaches of the Premier League’s own **
 - 2016/17;
 - 2017/18.
 
-PSR is often reduced to the phrase “the £105 million rule”, but that is an oversimplification.
+PSR is often reduced to the phrase “the £105 million (≈ €125.88m) rule”, but that is an oversimplification.
 
 The system works from adjusted accounting losses over a multi-year period, with various permitted deductions and adjustments.
 
@@ -216,25 +218,25 @@ Imagine two clubs.
 
 Club A earns:
 
-- £120m broadcasting;
-- £80m matchday;
-- £100m genuine commercial sponsorship.
+- £120m (≈ €143.86m) broadcasting;
+- £80m (≈ €95.91m) matchday;
+- £100m (≈ €119.89m) genuine commercial sponsorship.
 
-Total revenue: **£300m**.
+Total revenue: **£300m (≈ €359.66m)**.
 
 ### Club B
 
-Club B earns the same £200m from broadcasting and matchday revenue, but its owner wants the club to spend far more.
+Club B earns the same £200m (≈ €239.77m) from broadcasting and matchday revenue, but its owner wants the club to spend far more.
 
-If an owner simply contributes another £100m of equity, regulators can identify that as owner funding.
+If an owner simply contributes another £100m (≈ €119.89m) of equity, regulators can identify that as owner funding.
 
-But suppose an associated company signs a £100m sponsorship contract.
+But suppose an associated company signs a £100m (≈ €119.89m) sponsorship contract.
 
-Now the club appears to have £300m of operating revenue too.
+Now the club appears to have £300m (≈ €359.66m) of operating revenue too.
 
 The accounting and regulatory question becomes:
 
-> Is that genuinely a £100m commercial sponsorship entered into on normal economic terms, or is some of the money effectively owner support travelling through a different route?
+> Is that genuinely a £100m (≈ €119.89m) commercial sponsorship entered into on normal economic terms, or is some of the money effectively owner support travelling through a different route?
 
 That distinction can determine whether financial controls have any practical meaning.
 

@@ -26,9 +26,13 @@ sources:
   url: "https://www.ticketmaster.ie/anthony-cacace-tickets/artist/5541489"
 - title: "Cover photograph and licence"
   url: "https://commons.wikimedia.org/wiki/File:Belfast_waterfront.jpg"
+- title: "ECB euro foreign exchange reference rates, 4 December 2026"
+  url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
 
 Anthony Cacace is scheduled to defend his WBA super-featherweight title against Nick Ball at The O2 Belfast on **Saturday, 19 December 2026**, with coverage on DAZN. It is a commercially attractive home-city title defence for Cacace, but the fighters' individual purses have not been independently confirmed in the event documents reviewed.
+
+**Euro equivalents:** Approximate conversions use the [ECB reference rates on 4 December 2026](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf) (€1 = GBP 0.83413). Original figures remain in the reported currency; the euro amounts are rounded for comparison, not historical settlement rates or actual take-home pay.
 
 ## How much will Cacace and Ball earn?
 
@@ -38,7 +42,7 @@ RTÉ reported in September that the WBA had authorised the voluntary defence aga
 
 ## What the ticket prices tell us
 
-The venue advertises private suites at £1,800 for 12 seats and £2,400 for 16 seats. Both prices work out at £150 per seat, with premium facilities included. The suites were marked sold out when checked; general admission pricing is supplied via the linked ticketing service, with applicable service and facility fees.
+The venue advertises private suites at £1,800 (≈ €2,158) for 12 seats and £2,400 (≈ €2,877) for 16 seats. Both prices work out at £150 (≈ €180) per seat, with premium facilities included. The suites were marked sold out when checked; general admission pricing is supplied via the linked ticketing service, with applicable service and facility fees.
 
 That is a real advertised revenue example, not a proxy for the average ticket sold across the arena. Premium hospitality inventory is limited and its cost structure is different.
 
@@ -46,13 +50,13 @@ That is a real advertised revenue example, not a proxy for the average ticket so
 
 | Hypothetical paid attendance | Average ticket receipts | Gross gate |
 |---:|---:|---:|
-| 5,000 | £40 | £200,000 |
-| 7,500 | £65 | £487,500 |
-| 9,000 | £80 | £720,000 |
+| 5,000 | £40 (≈ €48) | £200,000 (≈ €239,771) |
+| 7,500 | £65 (≈ €78) | £487,500 (≈ €584,441) |
+| 9,000 | £80 (≈ €96) | £720,000 (≈ €863,175) |
 
 These are arithmetic scenarios, not confirmed attendance, ticket prices or revenue forecasts. They exclude hospitality, broadcaster payments, sponsorship, taxes and ticketing costs. They also do not establish the promoter's profit.
 
-A hypothetical £487,500 gross gate with £200,000 in venue, production, security and other event costs would leave £287,500 before fighter compensation and further expenses. A rights agreement could change that calculation substantially.
+A hypothetical £487,500 (≈ €584,441) gross gate with £200,000 (≈ €239,771) in venue, production, security and other event costs would leave £287,500 (≈ €344,670) before fighter compensation and further expenses. A rights agreement could change that calculation substantially.
 
 ## Why the purse cannot be inferred from a sold-out event
 

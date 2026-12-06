@@ -26,9 +26,13 @@ sources:
   url: "https://www.premierleague.com/en/news/4468470/premier-league-statement-new-financial-system"
 - title: "Cover photograph and licence"
   url: "https://www.pexels.com/photo/field-grass-sport-ground-104675/"
+- title: "ECB euro foreign exchange reference rates, 4 December 2026"
+  url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
 
 Premier League clubs can register winter transfers between 1 January and 1 February 2027, with the window closing at 23:00 GMT on the final day. This will be the first January window under the new 2026/27 financial framework, rather than the old Profitability and Sustainability Rules.
+
+**Euro equivalents:** Approximate conversions use the [ECB reference rates on 4 December 2026](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf) (€1 = GBP 0.83413). Original figures remain in the reported currency; the euro amounts are rounded for comparison, not historical settlement rates or actual take-home pay.
 
 **There is no single transfer budget that applies to all clubs.** The rules link spending to club-specific financial circumstances.
 
@@ -40,22 +44,22 @@ A club’s financial compliance is not determined solely by cash paid for transf
 
 ## An example of squad-cost headroom
 
-The following example is illustrative, not the actual budget of any club. Suppose a team has £300m of qualifying revenue and £20m of net player-sale profit, before other relevant rule adjustments.
+The following example is illustrative, not the actual budget of any club. Suppose a team has £300m (≈ €359.66m) of qualifying revenue and £20m (≈ €23.98m) of net player-sale profit, before other relevant rule adjustments.
 
 | Illustrative calculation | Amount |
 |---|---:|
-| Relevant income plus net player-sale profit | £320m |
-| Base 85% threshold | £272m |
-| Existing relevant squad costs | £250m |
-| Illustrative room below base threshold | £22m |
+| Relevant income plus net player-sale profit | £320m (≈ €383.63m) |
+| Base 85% threshold | £272m (≈ €326.09m) |
+| Existing relevant squad costs | £250m (≈ €299.71m) |
+| Illustrative room below base threshold | £22m (≈ €26.37m) |
 
-A £50m transfer paid over several years is not automatically a £50m charge to the annual squad-cost calculation. If a £50m registration asset were amortised straight-line over five years, the illustrative annual amortisation would be £10m. Add £6m of annual wages and the annual cost would be £16m before bonuses, fees, timing differences and rule-specific treatment.
+A £50m (≈ €59.94m) transfer paid over several years is not automatically a £50m (≈ €59.94m) charge to the annual squad-cost calculation. If a £50m (≈ €59.94m) registration asset were amortised straight-line over five years, the illustrative annual amortisation would be £10m (≈ €11.99m). Add £6m (≈ €7.19m) of annual wages and the annual cost would be £16m (≈ €19.18m) before bonuses, fees, timing differences and rule-specific treatment.
 
-The remaining room might be £6m on these assumptions, but cash payments and liquidity tests are separate constraints.
+The remaining room might be £6m (≈ €7.19m) on these assumptions, but cash payments and liquidity tests are separate constraints.
 
 ## Why a player sale can change the picture
 
-If a club disposes of a registration with a £12m accounting carrying value for £30m, the simplified disposal gain is £18m before selling costs. That is different from £30m of incoming cash, which may arrive in instalments. Nor does a sale guarantee the full gain is available for spending under all applicable rules.
+If a club disposes of a registration with a £12m (≈ €14.39m) accounting carrying value for £30m (≈ €35.97m), the simplified disposal gain is £18m (≈ €21.58m) before selling costs. That is different from £30m (≈ €35.97m) of incoming cash, which may arrive in instalments. Nor does a sale guarantee the full gain is available for spending under all applicable rules.
 
 It is easy to overstate spending capacity by using headline fees and ignoring current obligations.
 

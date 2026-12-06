@@ -26,56 +26,60 @@ sources:
   url: "https://en.wikipedia.org/wiki/2026_ATP_Tour"
 - title: "Cover photograph and licence"
   url: "https://www.pexels.com/photo/a-tennis-player-on-a-tennis-court-12611655/"
+- title: "ECB euro foreign exchange reference rates, 4 December 2026"
+  url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
 
-Alexander Zverev led the ATP's late-November 2026 prize-money table with approximately $18.16m, while Elena Rybakina headed the WTA table dated 16 November at $11.13m. The figures below refer to tournament prize money reported in US dollars. They are not estimates of total income from commercial endorsements.
+Alexander Zverev led the ATP's late-November 2026 prize-money table with approximately $18.16m (≈ €16.81m), while Elena Rybakina headed the WTA table dated 16 November at $11.13m (≈ €10.3m). The figures below refer to tournament prize money reported in US dollars. They are not estimates of total income from commercial endorsements.
+
+**Euro equivalents:** Approximate conversions use the [ECB reference rates on 4 December 2026](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf) (€1 = USD 1.0801). Original figures remain in the reported currency; the euro amounts are rounded for comparison, not historical settlement rates or actual take-home pay.
 
 ## ATP prize-money leaders
 
-| Rank | Player | 2026 total (USD millions, rounded) |
-|---:|---|---:|
-| 1 | Alexander Zverev | 18.16 |
-| 2 | Carlos Alcaraz | 12.49 |
-| 3 | Jannik Sinner | 11.61 |
-| 4 | Ben Shelton | 8.29 |
-| 5 | Daniil Medvedev | 5.66 |
-| 6 | Frances Tiafoe | 5.21 |
-| 7 | Flavio Cobolli | 5.06 |
-| 8 | Arthur Fils | 4.65 |
-| 9 | Alex de Minaur | 4.20 |
-| 10 | Novak Djokovic | 4.07 |
+| Rank | Player | 2026 total (USD millions, rounded) | Approx. EUR millions |
+|---:|---|---:|---:|
+| 1 | Alexander Zverev | 18.16 | 16.81 |
+| 2 | Carlos Alcaraz | 12.49 | 11.56 |
+| 3 | Jannik Sinner | 11.61 | 10.75 |
+| 4 | Ben Shelton | 8.29 | 7.68 |
+| 5 | Daniil Medvedev | 5.66 | 5.24 |
+| 6 | Frances Tiafoe | 5.21 | 4.82 |
+| 7 | Flavio Cobolli | 5.06 | 4.68 |
+| 8 | Arthur Fils | 4.65 | 4.31 |
+| 9 | Alex de Minaur | 4.20 | 3.89 |
+| 10 | Novak Djokovic | 4.07 | 3.77 |
 
 Source: ATP Tour 30 November 2026 text table; cross-checked against the 23 November season table. The current-report link is rolling and can display a different edition.
 
 ## WTA prize-money leaders
 
-| Rank | Player | 2026 total (USD millions, rounded) |
-|---:|---|---:|
-| 1 | Elena Rybakina | 11.13 |
-| 2 | Mirra Andreeva | 10.52 |
-| 3 | Aryna Sabalenka | 8.59 |
-| 4 | Linda Noskova | 8.29 |
-| 5 | Coco Gauff | 7.76 |
-| 6 | Jessica Pegula | 6.45 |
-| 7 | Elina Svitolina | 6.02 |
-| 8 | Karolina Muchova | 5.17 |
-| 9 | Marta Kostyuk | 4.58 |
-| 10 | Iga Swiatek | 4.50 |
+| Rank | Player | 2026 total (USD millions, rounded) | Approx. EUR millions |
+|---:|---|---:|---:|
+| 1 | Elena Rybakina | 11.13 | 10.30 |
+| 2 | Mirra Andreeva | 10.52 | 9.74 |
+| 3 | Aryna Sabalenka | 8.59 | 7.95 |
+| 4 | Linda Noskova | 8.29 | 7.68 |
+| 5 | Coco Gauff | 7.76 | 7.18 |
+| 6 | Jessica Pegula | 6.45 | 5.97 |
+| 7 | Elina Svitolina | 6.02 | 5.57 |
+| 8 | Karolina Muchova | 5.17 | 4.79 |
+| 9 | Marta Kostyuk | 4.58 | 4.24 |
+| 10 | Iga Swiatek | 4.50 | 4.17 |
 
 Source: WTA Media Information Team, 16 November 2026. The published totals include the reported doubles and mixed components where applicable. These are dated snapshots, not a certified final year-end ranking.
 
 ## What the figures mean
 
-Zverev's reported total was about $5.67m above Alcaraz's, while Rybakina's lead over Andreeva was approximately $612,000. These differences are influenced by prize pools and tournament results, rather than simply the number of matches played.
+Zverev's reported total was about $5.67m (≈ €5.25m) above Alcaraz's, while Rybakina's lead over Andreeva was approximately $612,000 (≈ €566,614). These differences are influenced by prize pools and tournament results, rather than simply the number of matches played.
 
 The tables do not establish the overall earnings gap between men's and women's tennis. Comparing only the leading player on each tour ignores event mix, total player populations, singles versus doubles, ranking bonuses and reporting conventions. At some individual tournaments, men's and women's players receive the same scheduled singles prize.
 
 ## Why prize money is not take-home pay
 
-Professional players typically fund coaching, training, travel, accommodation, medical support and management costs. Taxes can depend on where prize money is earned and the player's residence. A player with $500,000 in tournament income and $200,000 of costs would retain $300,000 before tax under that illustrative budget, not the full advertised winnings.
+Professional players typically fund coaching, training, travel, accommodation, medical support and management costs. Taxes can depend on where prize money is earned and the player's residence. A player with $500,000 (≈ €462,920) in tournament income and $200,000 (≈ €185,168) of costs would retain $300,000 (≈ €277,752) before tax under that illustrative budget, not the full advertised winnings.
 
 Our [cost of being a professional tennis player](/sport/tennis/cost-of-being-professional-tennis-player/) guide models those expenses. The [Australian Open 2027 prize-money guide](/sport/tennis/australian-open-prize-money-2027/) explains the next Grand Slam's economics separately.
 
-**Method:** we retain the dates of the published tour tables, round figures to the nearest $10,000 and exclude external endorsement estimates. The ATP rolling report's rendered archive may show a different date from its indexed text, so its November snapshot is also compared with the separate season table. Later corrections may change these rankings.
+**Method:** we retain the dates of the published tour tables, round figures to the nearest $10,000 (≈ €9,258) and exclude external endorsement estimates. The ATP rolling report's rendered archive may show a different date from its indexed text, so its November snapshot is also compared with the separate season table. Later corrections may change these rankings.
 
 *Cover: A tennis player on a court; illustrative sports photograph, May 2022. Duren Williams / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/a-tennis-player-on-a-tennis-court-12611655/).*

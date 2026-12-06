@@ -9,7 +9,7 @@ publication_status: "published"
 date: "2026-12-06"
 research_checked: "2026-12-06"
 editorial_review_status: "pending"
-summary: "Deloitte projects at least $3 billion in global elite women's sports revenue in 2026. Examine the commercial, matchday and broadcast components and their financial implications."
+summary: "Deloitte projects at least $3 billion (≈ €2.78bn) in global elite women's sports revenue in 2026. Examine the commercial, matchday and broadcast components and their financial implications."
 meta_description: "Deloitte projects at least $3 billion in global elite women's sports revenue in 2026. Examine the commercial, matchday and broadcast components and their financial implications."
 tags: ["sport-business","sports-business","womens-sport","revenue","sponsorship"]
 hero_image_url: "https://images.pexels.com/photos/3886271/pexels-photo-3886271.jpeg?auto=compress&cs=tinysrgb&w=1600"
@@ -24,30 +24,34 @@ sources:
   url: "https://www.deloitte.com/us/en/about/press-room/deloitte-announces-womens-sports-revenue-report.html"
 - title: "Cover photograph and licence"
   url: "https://www.pexels.com/photo/women-playing-in-soccer-on-stadium-3886271/"
+- title: "ECB euro foreign exchange reference rates, 4 December 2026"
+  url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
 
-Deloitte expects global elite women's sports revenue to reach at least **US$3 billion in 2026**, compared with approximately $2.4 billion in 2025. The projection was released in April 2026. It is a forecast, not an audited total for a completed financial year.
+Deloitte expects global elite women's sports revenue to reach at least **US$3 billion (≈ €2.78bn) in 2026**, compared with approximately $2.4 billion (≈ €2.22bn) in 2025. The projection was released in April 2026. It is a forecast, not an audited total for a completed financial year.
+
+**Euro equivalents:** Approximate conversions use the [ECB reference rates on 4 December 2026](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf) (€1 = USD 1.0801). Original figures remain in the reported currency; the euro amounts are rounded for comparison, not historical settlement rates or actual take-home pay.
 
 The relevant question is not only the size of the market but the source and reliability of its revenue growth.
 
 ## How the industry makes money
 
-Deloitte's model uses commercial income, matchday revenue and broadcasting. It expects commercial revenue to account for approximately 45% of the 2026 total and projects $911 million in matchday income.
+Deloitte's model uses commercial income, matchday revenue and broadcasting. It expects commercial revenue to account for approximately 45% of the 2026 total and projects $911 million (≈ €843.44m) in matchday income.
 
 | Revenue component | 2026 estimate or derived illustration |
 |---|---:|
-| Total forecast | At least $3.0bn |
-| Commercial at 45% of $3.0bn | Approximately $1.35bn |
-| Matchday | $911m |
-| Remaining amount at $3.0bn (primarily broadcast) | Approximately $739m |
+| Total forecast | At least $3.0bn (≈ €2.78bn) |
+| Commercial at 45% of $3.0bn (≈ €2.78bn) | Approximately $1.35bn (≈ €1.25bn) |
+| Matchday | $911m (≈ €843.44m) |
+| Remaining amount at $3.0bn (≈ €2.78bn) (primarily broadcast) | Approximately $739m (≈ €684.2m) |
 
-The commercial and remainder calculations are Compound illustrations using the rounded headline forecast. They are not separately reported precise Deloitte totals. Because the estimate is expressed as at least $3bn and shares are rounded, readers should not treat the remainder as an exact audited broadcasting figure.
+The commercial and remainder calculations are Compound illustrations using the rounded headline forecast. They are not separately reported precise Deloitte totals. Because the estimate is expressed as at least $3bn (≈ €2.78bn) and shares are rounded, readers should not treat the remainder as an exact audited broadcasting figure.
 
 ## What does 25% growth mean?
 
-The difference between $2.4bn and $3bn is $600m. That is a 25% increase relative to the 2025 benchmark. Deloitte estimates strong growth over the four-year period from 2022, but the same rate should not be mechanically extrapolated into future years.
+The difference between $2.4bn (≈ €2.22bn) and $3bn (≈ €2.78bn) is $600m (≈ €555.5m). That is a 25% increase relative to the 2025 benchmark. Deloitte estimates strong growth over the four-year period from 2022, but the same rate should not be mechanically extrapolated into future years.
 
-If the industry did grow by 10% from a $3bn base in a hypothetical subsequent year, revenue would be $3.3bn. If growth were 25%, it would be $3.75bn. Those are mathematical illustrations, not Compound or Deloitte forecasts.
+If the industry did grow by 10% from a $3bn (≈ €2.78bn) base in a hypothetical subsequent year, revenue would be $3.3bn (≈ €3.06bn). If growth were 25%, it would be $3.75bn (≈ €3.47bn). Those are mathematical illustrations, not Compound or Deloitte forecasts.
 
 ## How should investors assess a sports business?
 

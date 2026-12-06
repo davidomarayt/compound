@@ -26,9 +26,13 @@ sources:
   url: "https://www.law.cornell.edu/uscode/text/15/6307g"
 - title: "Cover photograph and licence"
   url: "https://www.pexels.com/photo/an-athlete-training-in-boxing-4401812/"
+- title: "ECB euro foreign exchange reference rates, 4 December 2026"
+  url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
 
 Professional boxers are usually paid for individual fights under a bout agreement, rather than receiving a predictable monthly salary like an employee in a conventional job. The contract can include a guaranteed purse, revenue participation, bonuses and obligations that affect the final payment.
+
+**Euro equivalents:** Approximate conversions use the [ECB reference rates on 4 December 2026](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf) (€1 = GBP 0.83413). Original figures remain in the reported currency; the euro amounts are rounded for comparison, not historical settlement rates or actual take-home pay.
 
 ## Where a fighter's income comes from
 
@@ -40,20 +44,20 @@ Professional boxers are usually paid for individual fights under a bout agreemen
 | Sponsorship | Separate commercial payments, subject to contractual rights |
 | Appearances | Income from media, events or other engagements |
 
-A fighter who receives a guaranteed £100,000 purse does not automatically receive any percentage of broadcasting revenue. That entitlement must come from the contract. Likewise, a pay-per-view price multiplied by reported purchases is not a fighter's personal revenue.
+A fighter who receives a guaranteed £100,000 (≈ €119,885) purse does not automatically receive any percentage of broadcasting revenue. That entitlement must come from the contract. Likewise, a pay-per-view price multiplied by reported purchases is not a fighter's personal revenue.
 
 ## What does a £100,000 purse leave?
 
-Imagine a boxer receiving £100,000 for a fight, with the following entirely illustrative costs:
+Imagine a boxer receiving £100,000 (≈ €119,885) for a fight, with the following entirely illustrative costs:
 
 | Item | Amount |
 |---|---:|
-| Gross purse | £100,000 |
-| Management and representation | £15,000 |
-| Coaching and camp | £12,000 |
-| Travel and medical expenses | £4,000 |
-| Other fees and costs | £4,000 |
-| Remaining before personal tax | £65,000 |
+| Gross purse | £100,000 (≈ €119,885) |
+| Management and representation | £15,000 (≈ €17,983) |
+| Coaching and camp | £12,000 (≈ €14,386) |
+| Travel and medical expenses | £4,000 (≈ €4,795) |
+| Other fees and costs | £4,000 (≈ €4,795) |
+| Remaining before personal tax | £65,000 (≈ €77,926) |
 
 These deductions are assumptions, not standard percentages or recommended contract terms. Actual fees can be lower or higher and not every expense will be tax deductible. If the boxer fights twice in a year, annual income depends on both contracts and the cost of preparing for each bout, not just a single headline purse.
 
@@ -67,7 +71,7 @@ Other jurisdictions have different rules. These US requirements should not be in
 
 A guaranteed purse, promoter's event budget, total gate, broadcaster fee and reported lifetime net worth are different measures. Good financial coverage identifies which one has actually been disclosed. It also distinguishes a fighter's income from a team's or promoter's revenue.
 
-A hypothetical £50,000 purse every three months would amount to £200,000 in annual gross fight income only if all four bouts took place and were paid. Injuries, cancellations and gaps between bookings can disrupt this plan.
+A hypothetical £50,000 (≈ €59,943) purse every three months would amount to £200,000 (≈ €239,771) in annual gross fight income only if all four bouts took place and were paid. Injuries, cancellations and gaps between bookings can disrupt this plan.
 
 For current examples, see the [Cacace vs Ball fight economics](/sport/boxing/anthony-cacace-nick-ball-fight-purse/) and [Fury vs Joshua purse analysis](/sport/boxing/tyson-fury-anthony-joshua-fight-purse/). The illustrations in this guide are educational and do not predict anyone's earnings.
 

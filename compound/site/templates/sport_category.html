@@ -16,12 +16,12 @@
 <nav class="breadcrumbs sport-breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/sport/">Sport</a><span aria-hidden="true">/</span><span>{{ section.label }}</span></nav>
 <section class="news-hero sport-category-hero">
   <p class="eyebrow">COMPOUND SPORT / {{ section.label|upper }}</p>
-  <h1>{{ section.title }}.</h1>
+  <h1>{{ section.title }}</h1>
   <p class="sport-headline">{{ section.headline }}</p><p>{{ section.description }}</p>
 </section>
 {% include "_sport_nav.html" %}
 {% if section.news %}
-<div class="section-heading news-list-heading"><div><p class="eyebrow">LATEST ANALYSIS</p><h2>{{ section.label }} finance news.</h2></div><span>{{ section.news|length }} {% if section.news|length == 1 %}story{% else %}stories{% endif %}</span></div>
+<div class="section-heading news-list-heading"><div><p class="eyebrow">LATEST ANALYSIS</p><h2>Latest news.</h2></div><span>{{ section.news|length }} {% if section.news|length == 1 %}story{% else %}stories{% endif %}</span></div>
 <div class="story-grid news-story-grid">{% for a in section.news %}{% include "_card.html" %}{% endfor %}</div>
 {% endif %}
 <section class="sport-essentials" aria-labelledby="sport-essentials-title">
@@ -31,10 +31,10 @@
 <div class="sport-sources"><h3>Where to verify the numbers</h3><p>{{ section.sources }} Check reporting periods, currencies and definitions before comparing figures.</p></div>
 </section>
 {% if section.guides %}
-<div class="section-heading collection-heading"><div><p class="eyebrow">THE BIGGER PICTURE</p><h2>{{ section.label }} finance guides.</h2></div><span>{{ section.guides|length }} {% if section.guides|length == 1 %}guide{% else %}guides{% endif %}</span></div>
+<div class="section-heading collection-heading"><div><p class="eyebrow">THE BIGGER PICTURE</p><h2>Guides &amp; analysis.</h2></div><span>{{ section.guides|length }} {% if section.guides|length == 1 %}guide{% else %}guides{% endif %}</span></div>
 <div class="story-grid">{% for a in section.guides %}{% include "_card.html" %}{% endfor %}</div>
 {% endif %}
-{% if not section.count %}<p class="sport-sources">Dedicated {{ section.label }} finance articles will appear here as they are published. Explore the <a href="/sport/">full sport finance desk</a> in the meantime.</p>{% endif %}
+{% if not section.count %}<p class="sport-sources">Dedicated {{ section.title }} articles will appear here as they are published. Explore the <a href="/sport/">full sport finance desk</a> in the meantime.</p>{% endif %}
 {% with slot=adsense.slots.feed, name="feed" %}{% include "_ad.html" %}{% endwith %}
 {% with variant="home" %}{% include "_signup.html" %}{% endwith %}
 {% endblock %}

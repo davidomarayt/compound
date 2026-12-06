@@ -24,9 +24,13 @@ sources:
   url: "https://www.atptour.com/en/news/roland-garros-2026-prize-money"
 - title: "Cover photograph and licence"
   url: "https://www.pexels.com/photo/close-up-of-person-with-tennis-racket-13464779/"
+- title: "ECB euro foreign exchange reference rates, 4 December 2026"
+  url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
 
 Professional tennis players are not usually paid a uniform league salary. Tournament results generate prize money, while players must arrange much of their own coaching, travel and support. A headline payout is therefore a poor measure of the financial security of an ordinary touring professional.
+
+**Euro equivalents:** Approximate conversions use the [ECB reference rates on 4 December 2026](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf) (€1 = USD 1.0801). Original figures remain in the reported currency; the euro amounts are rounded for comparison, not historical settlement rates or actual take-home pay.
 
 ## Three illustrative annual budgets
 
@@ -44,7 +48,7 @@ At €80,000 of gross prize money, the lean model has €30,000 remaining before
 
 ## Grand Slam qualification changes the economics
 
-Roland Garros announced €24,000 for a first-round qualifying singles exit and €87,000 for a first-round main-draw singles exit in 2026. That €63,000 difference is greater than the entire annual lean-budget assumption above. At the 2026 US Open, the corresponding announced amounts were $32,000 and $140,000. Each tournament has its own currency and payout structure.
+Roland Garros announced €24,000 for a first-round qualifying singles exit and €87,000 for a first-round main-draw singles exit in 2026. That €63,000 difference is greater than the entire annual lean-budget assumption above. At the 2026 US Open, the corresponding announced amounts were $32,000 (≈ €29,627) and $140,000 (≈ €129,618). Each tournament has its own currency and payout structure.
 
 These high-profile prizes are not representative of the smaller events where many players spend most of their season. Players who cannot reliably qualify for major tournaments face considerable uncertainty.
 

@@ -8,7 +8,7 @@ SPORT_CATEGORIES = json.loads(r'''[
   {
     "slug": "football",
     "label": "Football",
-    "title": "Football finance",
+    "title": "Football",
     "headline": "How clubs, leagues and players make and spend money.",
     "description": "Club revenues, wages, transfer accounting and broadcasting rights in Ireland and across international football.",
     "aliases": [
@@ -43,7 +43,7 @@ SPORT_CATEGORIES = json.loads(r'''[
   {
     "slug": "gaa",
     "label": "GAA",
-    "title": "GAA finance",
+    "title": "GAA",
     "headline": "Follow the money through Gaelic games.",
     "description": "County accounts, club funding, ticket revenue, commercial sponsorship and participation costs across Gaelic games.",
     "aliases": [
@@ -74,7 +74,7 @@ SPORT_CATEGORIES = json.loads(r'''[
   {
     "slug": "rugby",
     "label": "Rugby",
-    "title": "Rugby finance",
+    "title": "Rugby",
     "headline": "The economics of Irish and international rugby.",
     "description": "IRFU and provincial finances, matchday receipts, broadcasting, player contracts, sponsorship and the costs of playing rugby.",
     "aliases": [
@@ -109,7 +109,7 @@ SPORT_CATEGORIES = json.loads(r'''[
   {
     "slug": "golf",
     "label": "Golf",
-    "title": "Golf finance",
+    "title": "Golf",
     "headline": "Prize money, sponsorship and the cost of the game.",
     "description": "Professional tournament economics, golfer earnings, commercial rights, Irish golf club finances and the real cost of membership.",
     "aliases": [
@@ -141,7 +141,7 @@ SPORT_CATEGORIES = json.loads(r'''[
   {
     "slug": "formula-1",
     "label": "F1",
-    "title": "Formula 1 finance",
+    "title": "Formula 1",
     "headline": "The business behind the fastest teams.",
     "description": "Formula 1 team finances, commercial distributions, sponsorship, constructor economics and financial regulations.",
     "aliases": [
@@ -172,7 +172,7 @@ SPORT_CATEGORIES = json.loads(r'''[
   {
     "slug": "tennis",
     "label": "Tennis",
-    "title": "Tennis finance",
+    "title": "Tennis",
     "headline": "Understand the money behind the tour.",
     "description": "ATP and WTA tournament economics, Grand Slam prize money, sponsorship, athlete costs and tennis participation.",
     "aliases": [
@@ -203,7 +203,7 @@ SPORT_CATEGORIES = json.loads(r'''[
   {
     "slug": "boxing",
     "label": "Boxing",
-    "title": "Boxing finance",
+    "title": "Boxing",
     "headline": "Fight purses, promotion and pay-per-view economics.",
     "description": "Boxer compensation, event promotion, sponsorship, media rights and the finances of major fights.",
     "aliases": [
@@ -232,7 +232,7 @@ SPORT_CATEGORIES = json.loads(r'''[
   {
     "slug": "mma",
     "label": "MMA",
-    "title": "MMA finance",
+    "title": "MMA",
     "headline": "The economics of mixed martial arts.",
     "description": "UFC and promotion finances, fighter compensation, events, sponsorship and combat-sports media rights.",
     "aliases": [
@@ -262,7 +262,7 @@ SPORT_CATEGORIES = json.loads(r'''[
   {
     "slug": "basketball",
     "label": "Basketball",
-    "title": "Basketball finance",
+    "title": "Basketball",
     "headline": "Franchise economics and player compensation.",
     "description": "NBA and international basketball finances, salary rules, franchise ownership, broadcasting and the economics of Irish basketball.",
     "aliases": [
@@ -293,7 +293,7 @@ SPORT_CATEGORIES = json.loads(r'''[
   {
     "slug": "american-football",
     "label": "NFL",
-    "title": "American football finance",
+    "title": "American Football",
     "headline": "The economics of the NFL and American football.",
     "description": "NFL media rights, franchise revenues, salary caps, contracts, stadium funding and the business of American football.",
     "aliases": [
@@ -323,7 +323,7 @@ SPORT_CATEGORIES = json.loads(r'''[
   {
     "slug": "business",
     "label": "Business",
-    "title": "Sports business and investing",
+    "title": "Sports Business",
     "headline": "The companies, owners and capital behind sport.",
     "description": "Sports media, equipment companies, sponsorship, venue investment, club ownership and cross-sport financial analysis.",
     "aliases": [
@@ -355,7 +355,7 @@ SPORT_CATEGORIES = json.loads(r'''[
 ,{
   "slug": "darts",
   "label": "Darts",
-  "title": "Darts finance",
+  "title": "Darts",
   "headline": "The money behind the oche.",
   "description": "World Darts Championship prize money, player earnings, professional rankings, sponsorship and the economics of the PDC tour.",
   "aliases": [

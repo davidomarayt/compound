@@ -26,9 +26,13 @@ sources:
   url: "https://investor.tkogrp.com/news/news-details/2026/TKO-Reports-Third-Quarter-2026-Results/default.aspx"
 - title: "Cover photograph and licence"
   url: "https://www.pexels.com/photo/two-men-fighting-in-a-cage-5485446/"
+- title: "ECB euro foreign exchange reference rates, 4 December 2026"
+  url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
 
 UFC 335 takes place on 12 December 2026 in Las Vegas, with Charles Oliveira and Diego Lopes scheduled to headline. The UFC lists the event on Paramount+ in the United States.
+
+**Euro equivalents:** Approximate conversions use the [ECB reference rates on 4 December 2026](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf) (€1 = USD 1.0801). Original figures remain in the reported currency; the euro amounts are rounded for comparison, not historical settlement rates or actual take-home pay.
 
 **The official event listing does not publish either headliner's contracted purse.** Before the event, any total compensation estimate should be clearly attributed and treated as unconfirmed.
 
@@ -38,25 +42,25 @@ Depending on their agreement, fighter earnings can include guaranteed show pay, 
 
 | Hypothetical agreement | Guaranteed pay | Possible additional contractual pay | Gross if earned |
 |---|---:|---:|---:|
-| A | $50,000 | $50,000 | $100,000 |
-| B | $150,000 | $50,000 | $200,000 |
-| C | $500,000 | $0 | $500,000 |
+| A | $50,000 (≈ €46,292) | $50,000 (≈ €46,292) | $100,000 (≈ €92,584) |
+| B | $150,000 (≈ €138,876) | $50,000 (≈ €46,292) | $200,000 (≈ €185,168) |
+| C | $500,000 (≈ €462,920) | $0 (€0) | $500,000 (≈ €462,920) |
 
 None of these scenarios is an estimate of pay for Oliveira, Lopes or any named fighter on the card. They show how contract structure changes reported totals.
 
 ## UFC’s changing media-rights economics
 
-UFC’s parent company TKO reported $519.2m of UFC revenue for the third quarter of 2026, compared with $325.2m one year earlier.
+UFC’s parent company TKO reported $519.2m (≈ €480.7m) of UFC revenue for the third quarter of 2026, compared with $325.2m (≈ €301.08m) one year earlier.
 
-| UFC revenue category (USD millions) | Q3 2025 | Q3 2026 |
+| UFC revenue category (USD millions; approx. EUR in brackets) | Q3 2025 | Q3 2026 |
 |---|---:|---:|
-| Media rights, production and content | 200.5 | 332.8 |
-| Events and hospitality | 43.6 | 79.6 |
-| Partnerships and marketing | 70.8 | 91.3 |
-| Licensing and other consumer products | 10.3 | 15.5 |
-| Total | 325.2 | 519.2 |
+| Media rights, production and content | 200.5 (≈ €185.63m) | 332.8 (≈ €308.12m) |
+| Events and hospitality | 43.6 (≈ €40.37m) | 79.6 (≈ €73.7m) |
+| Partnerships and marketing | 70.8 (≈ €65.55m) | 91.3 (≈ €84.53m) |
+| Licensing and other consumer products | 10.3 (≈ €9.54m) | 15.5 (≈ €14.35m) |
+| Total | 325.2 (≈ €301.08m) | 519.2 (≈ €480.7m) |
 
-The increase in media revenue was $132.3m, equivalent to approximately 68% of the increase in total quarterly revenue. TKO attributes growth partly to the new distribution agreement beginning in January 2026 and changes in event volume.
+The increase in media revenue was $132.3m (≈ €122.49m), equivalent to approximately 68% of the increase in total quarterly revenue. TKO attributes growth partly to the new distribution agreement beginning in January 2026 and changes in event volume.
 
 These are business-level disclosures. They do not tell us how much any UFC 335 participant will receive. Revenue is not profit or payroll, and the company’s total across multiple events cannot be attributed to one bout.
 

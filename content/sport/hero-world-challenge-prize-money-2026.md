@@ -9,7 +9,7 @@ publication_status: "published"
 date: "2026-12-06"
 research_checked: "2026-12-06"
 editorial_review_status: "pending"
-summary: "The PGA Tour published a $5m prize fund and $1m first prize for the 3–6 December invitational. See every scheduled payout and how ties affect earnings."
+summary: "The PGA Tour published a $5m (≈ €4.63m) prize fund and $1m first prize for the 3–6 December invitational. See every scheduled payout and how ties affect earnings."
 meta_description: "The PGA Tour published a $5m prize fund and $1m first prize for the 3–6 December invitational. See every scheduled payout and how ties affect earnings."
 tags: ["news","golf","golf-finance","hero-world-challenge","prize-money"]
 hero_image_url: "https://images.pexels.com/photos/32031151/pexels-photo-32031151.jpeg?auto=compress&cs=tinysrgb&w=1600"
@@ -26,9 +26,13 @@ sources:
   url: "https://www.golfchannel.com/pga-tour/news/hero-world-challenge-2026-prize-money-how-the-5-million-purse-will-be-paid-out"
 - title: "Cover photograph and licence"
   url: "https://www.pexels.com/photo/close-up-of-golfer-placing-ball-on-putting-green-32031151/"
+- title: "ECB euro foreign exchange reference rates, 4 December 2026"
+  url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
 
-The 2026 Hero World Challenge, held at Albany Golf Club in the Bahamas from 3 to 6 December, has a **$5 million prize fund and a scheduled $1 million winner’s prize**. The event is a limited-field invitational, so its payout profile differs from larger tournaments.
+The 2026 Hero World Challenge, held at Albany Golf Club in the Bahamas from 3 to 6 December, has a **$5 million (≈ €4.63m) prize fund and a scheduled $1 million (≈ €925,800) winner’s prize**. The event is a limited-field invitational, so its payout profile differs from larger tournaments.
+
+**Euro equivalents:** Approximate conversions use the [ECB reference rates on 4 December 2026](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf) (€1 = USD 1.0801). Original figures remain in the reported currency; the euro amounts are rounded for comparison, not historical settlement rates or actual take-home pay.
 
 ## Full published payout schedule
 
@@ -36,22 +40,22 @@ The PGA Tour announced these scheduled payouts before the final round. The figur
 
 | Position | Prize (USD) | Position | Prize (USD) |
 |---:|---:|---:|---:|
-| 1 | $1,000,000 | 11 | $195,000 |
-| 2 | $450,000 | 12 | $190,000 |
-| 3 | $300,000 | 13 | $185,000 |
-| 4 | $250,000 | 14 | $180,000 |
-| 5 | $225,000 | 15 | $175,000 |
-| 6 | $220,000 | 16 | $170,000 |
-| 7 | $215,000 | 17 | $165,000 |
-| 8 | $210,000 | 18 | $160,000 |
-| 9 | $205,000 | 19 | $155,000 |
-| 10 | $200,000 | 20 | $150,000 |
+| 1 | $1,000,000 (≈ €925,840) | 11 | $195,000 (≈ €180,539) |
+| 2 | $450,000 (≈ €416,628) | 12 | $190,000 (≈ €175,910) |
+| 3 | $300,000 (≈ €277,752) | 13 | $185,000 (≈ €171,280) |
+| 4 | $250,000 (≈ €231,460) | 14 | $180,000 (≈ €166,651) |
+| 5 | $225,000 (≈ €208,314) | 15 | $175,000 (≈ €162,022) |
+| 6 | $220,000 (≈ €203,685) | 16 | $170,000 (≈ €157,393) |
+| 7 | $215,000 (≈ €199,056) | 17 | $165,000 (≈ €152,764) |
+| 8 | $210,000 (≈ €194,426) | 18 | $160,000 (≈ €148,134) |
+| 9 | $205,000 (≈ €189,797) | 19 | $155,000 (≈ €143,505) |
+| 10 | $200,000 (≈ €185,168) | 20 | $150,000 (≈ €138,876) |
 
-The champion’s share is 20% of the advertised purse. First place pays $550,000 more than second. The top three positions receive $1.75m in total, or 35% of the fund.
+The champion’s share is 20% of the advertised purse. First place pays $550,000 (≈ €509,212) more than second. The top three positions receive $1.75m (≈ €1.62m) in total, or 35% of the fund.
 
 ## What happens if two golfers tie?
 
-For ordinary ties, the published table averages the prize amounts allocated to the tied places. If two golfers tie for second place and the two underlying positions are worth $450,000 and $300,000, the combined $750,000 becomes $375,000 for each player. Both get less than an outright second-place finisher, but more than the third-place schedule.
+For ordinary ties, the published table averages the prize amounts allocated to the tied places. If two golfers tie for second place and the two underlying positions are worth $450,000 (≈ €416,628) and $300,000, (≈ €277,752) the combined $750,000 (≈ €694,380) becomes $375,000 (≈ €347,190) for each player. Both get less than an outright second-place finisher, but more than the third-place schedule.
 
 The winner is resolved according to tournament rules. Final disbursements may also be affected by eligibility, withdrawal or other event-specific conditions. Golf Channel reported that Justin Thomas withdrew after two rounds; this is why the scheduled 20 positions should not be confused with a list of 20 finishing golfers.
 
@@ -65,6 +69,6 @@ Equally, an individual golfer's prize earnings do not include every source of in
 
 An invitational offers a relatively small field with concentrated attention on familiar players. Its prize fund can be supported by commercial partners and event economics, but the advertised purse is not the organiser's profit. Ticketing, broadcasting, sponsorship and hospitality revenue must be distinguished from expenses.
 
-The $5m schedule is published by the PGA Tour; final player-by-player payments should be verified against the result and official payout information once available. See [Golf finance](/sport/golf/) for more prize-money analysis.
+The $5m (≈ €4.63m) schedule is published by the PGA Tour; final player-by-player payments should be verified against the result and official payout information once available. See [Golf finance](/sport/golf/) for more prize-money analysis.
 
 *Cover: Illustrative golf photograph: a golfer placing a ball on a putting green on 10 May 2025, not the Hero World Challenge. Ahmet Can Avcı / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/close-up-of-golfer-placing-ball-on-putting-green-32031151/).*

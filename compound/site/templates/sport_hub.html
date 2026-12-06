@@ -19,13 +19,13 @@
   <div class="news-principles"><span>Business of sport</span><span>Money &amp; investment</span><span>Irish context</span></div>
 </section>
 {% include "_sport_nav.html" %}
-<section class="sport-directory" aria-labelledby="sport-directory-title"><div class="section-heading"><div><p class="eyebrow">EXPLORE BY SPORT</p><h2 id="sport-directory-title">Find your sport.</h2></div></div><div class="sport-category-grid">{% for category in sport_sections %}<a class="sport-category-card" href="{{ category.url }}"><span class="sport-category-label">{{ category.label }}</span><strong>{{ category.title }}</strong><span>{{ category.description }}</span><small>{% if category.count %}{{ category.count }} {% if category.count == 1 %}article{% else %}articles{% endif %}{% else %}Explore the financial essentials{% endif %} <span aria-hidden="true">↗</span></small></a>{% endfor %}</div></section>
+<section class="sport-directory" aria-labelledby="sport-directory-title"><div class="section-heading"><div><p class="eyebrow">EXPLORE BY SPORT</p><h2 id="sport-directory-title">Find your sport.</h2></div></div><div class="sport-category-grid">{% for category in sport_sections %}<a class="sport-category-card" href="{{ category.url }}"><strong>{{ category.title }}</strong><span>{{ category.description }}</span><small>{% if category.count %}{{ category.count }} {% if category.count == 1 %}article{% else %}articles{% endif %}{% else %}Explore the financial essentials{% endif %} <span aria-hidden="true">↗</span></small></a>{% endfor %}</div></section>
 {% if sport_news %}
-<div class="section-heading news-list-heading"><div><p class="eyebrow">LATEST ANALYSIS</p><h2>Sport finance news.</h2></div><span>{{ sport_news|length }} {% if sport_news|length == 1 %}story{% else %}stories{% endif %}</span></div>
+<div class="section-heading news-list-heading"><div><p class="eyebrow">LATEST ANALYSIS</p><h2>Latest sport news.</h2></div><span>{{ sport_news|length }} {% if sport_news|length == 1 %}story{% else %}stories{% endif %}</span></div>
 <div class="story-grid news-story-grid">{% for a in sport_news %}{% include "_card.html" %}{% endfor %}</div>
 {% endif %}
 {% if sport_guides %}
-<div class="section-heading collection-heading"><div><p class="eyebrow">THE BIGGER PICTURE</p><h2>Sport finance guides.</h2></div><span>{{ sport_guides|length }} {% if sport_guides|length == 1 %}guide{% else %}guides{% endif %}</span></div>
+<div class="section-heading collection-heading"><div><p class="eyebrow">THE BIGGER PICTURE</p><h2>Guides &amp; analysis.</h2></div><span>{{ sport_guides|length }} {% if sport_guides|length == 1 %}guide{% else %}guides{% endif %}</span></div>
 <div class="story-grid">{% for a in sport_guides %}{% include "_card.html" %}{% endfor %}</div>
 {% endif %}
 <section class="editorial-note">
