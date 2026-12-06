@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 574 published articles and guides, 69 tools,
+**Included:** 586 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -141,6 +141,7 @@ For the complete register (including 510+ company profiles), open
 - [Did Claude Solve the Riemann Hypothesis? What the Proof Claim Says](https://compound.ie/news/claude-riemann-hypothesis-proof/) — **Wealth**
 - [Disney Is Spending $9 Billion on Experiences. Can Parks and Cruises Earn the Return?](https://compound.ie/wealth/disney-experiences-capital-spending-returns/) — **Wealth**
 - [Dividend Investing in Ireland: How Dividend Stocks Work](https://compound.ie/wealth/dividend-investing-ireland/) — **Wealth**
+- [Do GAA Players Get Paid? Amateur Status, Expenses and Player Grants](https://compound.ie/sport/gaa/do-gaa-players-get-paid/) — **Sport**
 - [Do I get public holiday pay if I don’t normally work that day?](https://compound.ie/wealth/public-holiday-pay-ireland-part-time/) — **Wealth**
 - [Do I pay tax on solar export payments in Ireland?](https://compound.ie/wealth/tax-on-solar-export-payments-ireland/) — **Wealth**
 - [Do Solar Panels Work in Winter in Ireland? Monthly Output and Savings](https://compound.ie/wealth/solar-panels-winter-ireland/) — **Wealth**
@@ -167,6 +168,7 @@ For the complete register (including 510+ company profiles), open
 - [Executor of a Will in Ireland: Duties & Responsibilities](https://compound.ie/wealth/executor-of-a-will-ireland/) — **Wealth**
 - [Extension of farmer fuel supports being considered ahead of Budget 2027](https://compound.ie/news/farmer-fuel-supports-budget-2027/) — **Wealth**
 - [F1 Constructors’ Championship 2026 Prize Money: What Each Position Means](https://compound.ie/sport/formula-1/f1-prize-money-2026/) — **Sport**
+- [F1 Cost Cap 2026 Explained: The $215 Million Team Limit](https://compound.ie/sport/formula-1/f1-cost-cap-2026-explained/) — **Sport**
 - [Ferrous fumarate: which iron blood test am I looking at?](https://compound.ie/health/medicines/ferrous-fumarate/) — **Health**
 - [Finance Bill: The Redundancy Lump-Sum Fix Was Paused, and Big Pensions Got a New Valuation](https://compound.ie/news/finance-bill-2026-redundancy-lump-sum-sft-pension-changes/) — **Wealth**
 - [First-Time Buyer Supports in Ireland: Help to Buy and First Home Scheme](https://compound.ie/wealth/first-time-buyer-supports-ireland/) — **Wealth**
@@ -208,16 +210,22 @@ For the complete register (including 510+ company profiles), open
 - [How accurate is a pregnancy due date? LMP vs dating scan explained](https://compound.ie/health/pregnancy-due-date-accuracy-lmp-vs-scan-ireland/) — **Health**
 - [How can I tell whether duloxetine is helping me?](https://compound.ie/health/medicines/duloxetine/) — **Health**
 - [How can I tell whether zopiclone is helping my sleep?](https://compound.ie/health/medicines/zopiclone/) — **Health**
+- [How Do Football Transfers Work Financially? Fees, Wages and Amortisation](https://compound.ie/sport/football/how-football-transfers-work-financially/) — **Sport**
 - [How do I find the Irish leaflet for my exact medicine?](https://compound.ie/health/medicines/how-to-find-your-patient-information-leaflet-online/) — **Health**
+- [How Does the IRFU Make Money? Irish Rugby's Revenue and Costs](https://compound.ie/sport/rugby/how-irfu-makes-money/) — **Sport**
 - [How does Utrogestan fit into my HRT schedule?](https://compound.ie/health/medicines/utrogestan/) — **Health**
 - [How Ireland exercises: walking dominates, gyms are second and work gets in the way](https://compound.ie/news/how-ireland-exercises-most-popular-sports-2025/) — **Life**
 - [How long do you stay on Mounjaro or Wegovy?](https://compound.ie/health/how-long-stay-on-mounjaro-wegovy-ireland/) — **Health**
 - [How long does omeprazole take to help heartburn?](https://compound.ie/health/medicines/omeprazole/) — **Health**
 - [How Many Solar Panels Do You Need in Ireland? 4kW vs 6kW vs 8kW](https://compound.ie/wealth/how-many-solar-panels-do-i-need-ireland/) — **Wealth**
+- [How Much Do Irish Rugby Players Earn? Central Contracts Explained](https://compound.ie/sport/rugby/irish-rugby-player-salaries-central-contracts/) — **Sport**
 - [How much do Wegovy, Mounjaro and Ozempic cost in Ireland?](https://compound.ie/health/wegovy-mounjaro-ozempic-cost-ireland/) — **Health**
+- [How Much Does It Cost to Be a Professional Tennis Player?](https://compound.ie/sport/tennis/cost-of-being-professional-tennis-player/) — **Sport**
+- [How Much Does It Cost to Run a GAA County Team?](https://compound.ie/sport/gaa/cost-of-running-gaa-county-team/) — **Sport**
 - [How much does your lifestyle actually cost over a lifetime?](https://compound.ie/wealth/lifetime-cost-of-lifestyle-ireland/) — **Wealth**
 - [How much electricity does an Irish home use? A practical 2026 guide](https://compound.ie/wealth/average-home-electricity-use-ireland/) — **Wealth**
 - [How much extra should I get for working a Sunday in Ireland?](https://compound.ie/wealth/sunday-premium-pay-ireland/) — **Wealth**
+- [How Much Money Does the UFC Make? 2026 Revenue and Margins](https://compound.ie/sport/mma/how-much-money-ufc-makes/) — **Sport**
 - [How Much Money Does Women’s Sport Generate? The $3 Billion 2026 Forecast](https://compound.ie/sport/business/womens-sport-revenue-2026/) — **Sport**
 - [How much of Apple’s next year of sales is already on the books?](https://compound.ie/wealth/apple-deferred-revenue/) — **Wealth**
 - [How much of Dollar Tree’s profit jump came from tariff refunds?](https://compound.ie/wealth/dollar-tree-tariff-refunds-underlying-profit/) — **Wealth**
@@ -347,6 +355,7 @@ For the complete register (including 510+ company profiles), open
 - [Mounjaro in Ireland: what should I ask before starting tirzepatide?](https://compound.ie/health/medicines/tirzepatide/) — **Health**
 - [MyFutureFund vs a private pension in Ireland: how auto-enrolment compares](https://compound.ie/wealth/myfuturefund-vs-private-pension-ireland/) — **Wealth**
 - [NBA Cup 2026 Prize Money: How Much Each Player Can Earn](https://compound.ie/sport/basketball/nba-cup-prize-money-2026/) — **Sport**
+- [NBA Salary Cap 2026/27 Explained: Luxury Tax and the Two Aprons](https://compound.ie/sport/basketball/nba-salary-cap-2026-27-explained/) — **Sport**
 - [Netflix Earnings: Profit Rises, but the Growth Story Gets Harder](https://compound.ie/wealth/netflix-earnings-growth-advertising-outlook/) — **Wealth**
 - [Neuralink's LINK Pivotal Trial: FDA Approval Opens the Road to Market, Not the Market Itself](https://compound.ie/wealth/neuralink-link-pivotal-trial-fda-approval-commercial-path/) — **Wealth**
 - [New Irish Credit Rules Start 20 November: What Changes for BNPL and Loans](https://compound.ie/news/ireland-consumer-credit-bnpl-rules-november-2026/) — **Wealth**
@@ -354,6 +363,7 @@ For the complete register (including 510+ company profiles), open
 - [New Tenants in Ireland Are Paying €4,860 More a Year Than Existing Tenants](https://compound.ie/news/ireland-rent-index-q2-2026-new-existing-tenancies/) — **Wealth**
 - [New €14,500 Heat-Pump Grant: Is Switching From Oil Worth It?](https://compound.ie/news/heat-pump-grant-14500-oil-vs-heat-pump-ireland/) — **Wealth**
 - [New €2 EU parcel handling fee confirmed: what Irish shoppers will pay on non-EU orders](https://compound.ie/news/new-eu-parcel-fee-ireland-2026/) — **Wealth**
+- [NFL Salary Cap 2026 Explained: $301.2 Million and How Contracts Work](https://compound.ie/sport/american-football/nfl-salary-cap-2026-explained/) — **Sport**
 - [Nike's Margin Is Improving. The Demand Turnaround Hasn't Arrived](https://compound.ie/wealth/nike-margin-demand-turnaround/) — **Wealth**
 - [No Energy Credit in Budget 2027: What Will Electricity Cost This Winter?](https://compound.ie/news/no-energy-credit-budget-2027-electricity-bills-winter/) — **Wealth**
 - [Nokia’s AI Sales Jump 123%—But Turning Growth Into Cash Is the Next Test](https://compound.ie/news/nokia-ai-growth-cash-flow/) — **Wealth**
@@ -398,6 +408,7 @@ For the complete register (including 510+ company profiles), open
 - [Palo Alto Networks Grew 39%, but Gross Margin Fell 6.2 Points. What Changed?](https://compound.ie/wealth/palo-alto-growth-margin-acquisitions/) — **Wealth**
 - [Pay-related jobseeker claims rose by 5,077. What would the payment cover?](https://compound.ie/news/october-live-register-jobseekers-pay-related-benefit/) — **Wealth**
 - [PCP vs Hire Purchase vs Car Loan in Ireland: the real cost of each](https://compound.ie/wealth/pcp-vs-hp-vs-car-loan-ireland/) — **Wealth**
+- [PDC Order of Merit Explained: Prize Money, Rankings and the 104-Week Rule](https://compound.ie/sport/darts/pdc-order-of-merit-how-it-works/) — **Sport**
 - [Pension Funds and Fees in Ireland: What to Check](https://compound.ie/wealth/pension-funds-fees-ireland/) — **Wealth**
 - [Pension Lump Sum Tax in Ireland: The €200,000 Lifetime Limit Explained](https://compound.ie/wealth/pension-lump-sum-tax-ireland/) — **Wealth**
 - [Pension Options in Ireland: Workplace Pension, PRSA or MyFutureFund?](https://compound.ie/wealth/pension-options-ireland/) — **Wealth**
@@ -405,6 +416,7 @@ For the complete register (including 510+ company profiles), open
 - [Pension vs Investing in Ireland: Which Wrapper Fits the Goal?](https://compound.ie/wealth/pension-vs-investing-ireland/) — **Wealth**
 - [Pensions in Ireland 101: A Complete Beginner’s Guide](https://compound.ie/wealth/pensions-in-ireland/) — **Wealth**
 - [Personal Investment Account Ireland (PIA): Complete 2027 Guide](https://compound.ie/wealth/personal-investment-account-ireland/) — **Wealth**
+- [PGA Tour Prize Money Rankings 2026: The Top 15 Earners](https://compound.ie/sport/golf/pga-tour-prize-money-rankings-2026/) — **Sport**
 - [PIA Dividend vs Growth Portfolio: Which Builds More Wealth?](https://compound.ie/wealth/pia-dividend-vs-growth-portfolio/) — **Wealth**
 - [PIAs for Couples in Ireland: Joint Accounts, €24,000 Limits and Tax Examples](https://compound.ie/wealth/pia-for-couples-ireland/) — **Wealth**
 - [Pickleball in Ireland: How to Play, Rules, Clubs & Where to Start](https://compound.ie/life/pickleball-ireland/) — **Life**
