@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Europe/Dublin",
+  "edition": "morning",
+  "trigger": "User requested immediate Compound publishing workflow run",
+  "news_search_cutoff": "2026-12-06T03:00:00+00:00",
+  "maximum_new_articles": 3,
+  "selected_new_articles": 1,
+  "confirmed_live_new_articles": 0,
+  "status": "prepared_pending_ci_and_deploy",
+  "source_review": {
+    "duplicate_check": [
+      "EDITORIAL_TOPIC_INDEX.md",
+      "CONTENT_INVENTORY.md",
+      "data/content-inventory.json",
+      "published 5 December Irish finance ledger",
+      "related consumer-rights site articles"
+    ],
+    "no_duplicate_found": "CCPC 3 December 2026 specific squishy import enforcement and faulty-goods remedy distinct from existing Christmas spending and gift-voucher topics",
+    "excluded": [
+      "4 December Q3 GDP stats already covered in 5 December article",
+      "Christmas Bonus 2026 existing canonical guide",
+      "PIA legislative checkpoint unchanged pending Seanad 8 December"
+    ]
+  },
+  "articles": [
+    {
+      "fingerprint": "20261206-ccpc-squishies-import-stop-refund-rights",
+      "action": "new_article",
+      "source_path": "content/wealth/ireland-squishy-toys-ccpc-warning-refund-rights-2026.md",
+      "canonical_url": "https://compound.ie/news/ireland-squishy-toys-ccpc-warning-refund-rights-2026/",
+      "status": "prepared_pending_ci_and_deploy",
+      "human_reviewed": false,
+      "verified_live": false,
+      "claims": [
+        "3 December 2026 CCPC: over 40,000 squishy products stopped from Irish market, not a recall of toys already sold",
+        "Over 220,000 broader category products recalled, withdrawn or stopped during 2026 to date",
+        "Faulty goods legal remedies: short-term right to reject in 30 days, serious fault remedies after 30 days, seller responsibility"
+      ],
+      "evidence": [
+        "https://www.ccpc.ie/news-and-media/news/article/2026/12/03/over-40-000-squishy-toys-that-failed-to-meet-safety-requirements-stopped-from-entering-ireland",
+        "https://www.ccpc.ie/consumer-advice/product-safety/product-safety-guidance",
+        "https://www.ccpc.ie/consumer-advice/faulty-products-and-goods",
+        "https://www.ccpc.ie/consumer-advice/consumer-rights/buying-goods/refunds"
+      ],
+      "cover": {
+        "source": "https://commons.wikimedia.org/wiki/File:Balles_sensorielles_anti-stress.jpg",
+        "creator": ".Anja.",
+        "licence": "CC BY-SA 4.0",
+        "capture_date": "2026-08-01",
+        "verified_actual_photo_subject": "Three sensory stress balls, illustrative, not identified as intercepted goods",
+        "attribution_in_article": true
+      },
+      "unresolved": [
+        "exact-head CI",
+        "image-fetch and rendered cover checks",
+        "GitHub Pages deploy",
+        "direct canonical live verification"
+      ]
+    }
+  ],
+  "ads_master_switch_unchanged": true
+}
