@@ -13,7 +13,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
 - Information and policy pages: 36
-- Main hubs: 11
+- Main hubs: 12
 - Public-company directory profiles: 512
 - Private-company directory profiles: 12
 - Draft or unpublished editorial files: 0
@@ -589,6 +589,9 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Workplace stress in Ireland: new study finds job design matters for wellbeing](https://compound.ie/news/workplace-stress-ireland-job-design-wellbeing-2026/)
 - [Your Commute Could Be Costing You 10 Days a Year](https://compound.ie/life/commute-time-ireland-hidden-cost/)
 
+## Sport articles and guides — 0
+
+
 ## Automated / legacy earnings source files — 11
 
 Some old quarterly article routes are now redirects to continuous company profiles. Do not create quarterly article spam; consolidate company results into the single company page.
@@ -809,7 +812,7 @@ Each entry lives within its corresponding calculator page; it is not a second st
 - [What Can I Claim? Irish Supports & Tax Reliefs](https://compound.ie/what-can-i-claim/)
 - [What Can You Claim After Having a Baby in Ireland?](https://compound.ie/claim-having-a-baby/)
 
-## Site hubs and directories — 11
+## Site hubs and directories — 12
 
 - [Company Earnings and Financial Results](https://compound.ie/wealth/earnings/)
 - [Health](https://compound.ie/health/)
@@ -819,6 +822,7 @@ Each entry lives within its corresponding calculator page; it is not a second st
 - [PIA Providers](https://compound.ie/pia/providers/)
 - [Private Company Research Directory](https://compound.ie/companies/)
 - [Search](https://compound.ie/search/)
+- [Sport Finance](https://compound.ie/sport/)
 - [Stocks Directory](https://compound.ie/stocks/)
 - [Tools and Calculators](https://compound.ie/tools/)
 - [Wealth](https://compound.ie/wealth/)

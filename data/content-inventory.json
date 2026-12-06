@@ -12172,6 +12172,12 @@
         "kind": "Hub / landing page"
       },
       {
+        "title": "Sport Finance",
+        "url": "/sport/",
+        "source": "compound/site/build.py",
+        "kind": "Hub / landing page"
+      },
+      {
         "title": "Stocks Directory",
         "url": "/stocks/",
         "source": "compound/site/build.py",
