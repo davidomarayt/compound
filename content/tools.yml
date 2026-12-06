@@ -1184,7 +1184,7 @@ tools:
     category: Pensions & Investing
     formula: inflation
     summary: See how inflation compounds future prices, erodes a fixed amount of cash and changes the real return on savings or investments.
-    meta_description: "Ireland: Calculate future prices and today's buying power in euro using your own annual inflation assumption. Compare real returns and find the official CSO…"
+    meta_description: "Calculate future prices and purchasing power in Ireland using your own annual inflation assumption. Compare real returns and find official CSO data."
     quick_answer: "Future cost = amount today × (1 + yearly inflation rate)^years. At 3% assumed inflation, €1,000 becomes about €1,344 in 10 years, while €1,000 then buys about €744 in today's terms. For actual past inflation, see the CSO link in the guide."
     quick_link_label: "Model savings and investment growth"
     quick_link_url: /compound-interest-calculator/
@@ -1426,7 +1426,7 @@ tools:
     category: Home Energy
     formula: electricity
     summary: Estimate an appliance's incremental electricity use and running cost, with Advanced controls for cycling/duty cycle and off-peak usage.
-    meta_description: "Calculate electricity running costs per hour, day and month using appliance watts, hours and your Ireland's tariff in €/kWh. Compare main and off-peak rates."
+    meta_description: "Calculate electricity running costs in Ireland per hour, day and month using appliance watts, usage hours and your tariff in €/kWh. Compare rates."
     quick_answer: "Appliance cost = (watts ÷ 1,000) × hours × unit rate (€/kWh). A 2,000 W heater at 30c/kWh (€0.30) costs €0.60 per hour, or €18 for one hour a day over 30 days. Standing charges excluded."
     quick_link_label: "Understand Irish electricity tariffs"
     quick_link_url: /wealth/electricity-tariffs-ireland/
@@ -3770,7 +3770,7 @@ tools:
     category: Family & Life Planning
     formula: pregnancy_timeline
     summary: Estimate a pregnancy due date, gestational age, trimester and key timeline dates from the last menstrual period or a clinician-assigned due date.
-    meta_description: "Ireland: Estimate your pregnancy due date, weeks pregnant and trimester using your last period or clinician-assigned due date. Calendar estimate, not a clinical…"
+    meta_description: "Estimate your pregnancy due date, weeks and trimester in Ireland from your last period or clinician-assigned due date. A calendar estimate, not a diagnosis."
     updated: 2026-09-22
     basic_note: "Basic mode uses the conventional 280-day estimate from the first day of the last menstrual period."
     advanced_note: "Advanced mode can adjust an LMP estimate for cycle length or use the due date already assigned by your maternity team. A clinician-assigned due date takes priority."
