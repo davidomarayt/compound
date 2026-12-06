@@ -171,10 +171,29 @@ def run(watchlist: Path, snapshot: Path, *, today: date, client=None,
     if len(slugs) == 11 and unique_slugs != expected_eleven:
         raise ValueError("Expected the exact eleven-company listed roster including ANT")
     previous = json.loads(snapshot.read_text(encoding="utf-8")) if snapshot.exists() else {}
+    # Only independently source-checked, documented decisions can suppress a
+    # discovery. 6-K can be a buyback notice, monthly revenue bulletin, drug
+    # approval or the actual results: do not equate every SEC filing with a
+    # new quarter. Keep the decision file separate from the generated snapshot.
+    decision_path = snapshot.parent / "global-earnings-decisions.json"
+    decision_data = json.loads(decision_path.read_text(encoding="utf-8")) if decision_path.is_file() else {}
+    decisions = decision_data.get("decisions", {})
+    if not isinstance(decisions, dict):
+        raise ValueError("Invalid global earnings review decisions mapping")
+    for ident, decision in decisions.items():
+        if (not isinstance(ident, str) or not isinstance(decision, dict)
+                or decision.get("status") not in {"already_current", "non_earnings_disclosure"}
+                or not isinstance(decision.get("reason"), str) or len(decision["reason"].strip()) < 15
+                or not isinstance(decision.get("source_url"), str)
+                or not decision["source_url"].startswith("https://")):
+            raise ValueError(f"Unverified or invalid global earnings review decision: {ident}")
     old_links = previous.get("observed_links", {})
     observed = dict(old_links)
-    pending = list(previous.get("pending_review", []))
-    pending_ids = {item["id"] for item in pending}
+    old_pending = list(previous.get("pending_review", []))
+    pending = [item for item in old_pending if item.get("id") not in decisions]
+    # Do not recreate resolved discoveries when SEC/issuer pages are scanned
+    # again. Keep still-unreviewed results on the existing durable queue.
+    pending_ids = {item["id"] for item in pending} | set(decisions)
     checks = {}
     sec, sec_status = sec_candidates(client, listed, today) if client else ({}, {})
     added = []
@@ -211,6 +230,8 @@ def run(watchlist: Path, snapshot: Path, *, today: date, client=None,
     state = {"checked": today.isoformat(), "companies_checked": len(listed),
              "companies": checks, "observed_links": observed,
              "new_review_candidates": len(added), "pending_review": pending,
+             "source_reviewed_decisions": len(decisions),
+             "resolved_since_prior_snapshot": sum(item.get("id") in decisions for item in old_pending),
              "note": ("A discovery queue, not published financial analysis. Source pages can be blocked "
                       "or JavaScript-rendered; a successful HTTP request does not guarantee full coverage.")}
     if not dry_run:
