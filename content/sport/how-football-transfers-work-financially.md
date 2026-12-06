@@ -12,10 +12,10 @@ editorial_review_status: "pending"
 summary: "A €100 million transfer is not necessarily a €100 million expense in year one. Understand instalments, player registration assets, profit on sales and UEFA's five-year limit."
 meta_description: "A €100 million transfer is not necessarily a €100 million expense in year one. Understand instalments, player registration assets, profit on sales and UEFA's five-year limit."
 tags: ["football-finance","football-transfers","explainer"]
-hero_image_url: "https://images.pexels.com/photos/46792/pexels-photo-46792.jpeg?auto=compress&cs=tinysrgb&w=1600"
-hero_image_alt: "Illustrative football on a grass pitch."
-hero_image_credit: "Pixabay / Pexels License (https://www.pexels.com/license/); resized editorial photograph."
-hero_image_source: "https://www.pexels.com/photo/soccerball-on-wide-green-grass-field-46792/"
+hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/d/d7/Football_pitch.jpg"
+hero_image_alt: "An outdoor football pitch and running track, photographed in September 2019; illustrative archival photograph."
+hero_image_credit: "LensEye Media / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); resized/cropped under the same licence."
+hero_image_source: "https://commons.wikimedia.org/wiki/File:Football_pitch.jpg"
 require_pinned_hero: true
 sources:
 - title: "UEFA 2026 financial sustainability regulations, Annex G.3"
@@ -25,7 +25,7 @@ sources:
 - title: "Premier League financial system explained"
   url: "https://www.premierleague.com/en/news/4467022/new-premier-league-financial-system-explained"
 - title: "Cover photograph and licence"
-  url: "https://www.pexels.com/photo/soccerball-on-wide-green-grass-field-46792/"
+  url: "https://commons.wikimedia.org/wiki/File:Football_pitch.jpg"
 ---
 
 A football club can agree a transfer fee today, pay the selling club over several years and recognise the cost over a different period in its accounts. Those three events are related but are not interchangeable. This distinction matters especially in the January transfer window, when clubs are trying to build squads without breaching financial rules.
@@ -58,4 +58,4 @@ Loan fees and wage sharing depend on the agreement. An obligation to buy can cha
 
 Follow [January 2027 transfer-window spending rules](/sport/football/january-transfer-window-2027-spending-rules/) for the domestic framework and [football finance](/sport/football/) for more analysis. Financial room under a league rule is not the same as cash available to spend.
 
-*Cover: Illustrative football on a grass pitch. Pixabay / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/soccerball-on-wide-green-grass-field-46792/).*
+*Cover: An outdoor football pitch and running track, photographed in September 2019; illustrative archival photograph. LensEye Media / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); resized/cropped under the same licence. [Original photo](https://commons.wikimedia.org/wiki/File:Football_pitch.jpg).*
