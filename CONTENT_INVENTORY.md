@@ -8,12 +8,12 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 562
+- Published editorial articles and guides: 574
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
 - Information and policy pages: 36
-- Main hubs: 23
+- Main hubs: 24
 - Public-company directory profiles: 512
 - Private-company directory profiles: 12
 - Draft or unpublished editorial files: 0
@@ -589,8 +589,20 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Workplace stress in Ireland: new study finds job design matters for wellbeing](https://compound.ie/news/workplace-stress-ireland-job-design-wellbeing-2026/)
 - [Your Commute Could Be Costing You 10 Days a Year](https://compound.ie/life/commute-time-ireland-hidden-cost/)
 
-## Sport articles and guides — 0
+## Sport articles and guides — 12
 
+- [Australian Open Prize Money 2027: What Is Confirmed and the 2026 Benchmark](https://compound.ie/sport/tennis/australian-open-prize-money-2027/)
+- [F1 Constructors’ Championship 2026 Prize Money: What Each Position Means](https://compound.ie/sport/formula-1/f1-prize-money-2026/)
+- [GAA County Finances 2026: Cork’s €16.9m Revenue and Donegal’s Surplus](https://compound.ie/sport/gaa/gaa-county-finances-2026/)
+- [Hero World Challenge 2026 Prize Money: Full $5 Million Payout Table](https://compound.ie/sport/golf/hero-world-challenge-prize-money-2026/)
+- [How Much Money Does Women’s Sport Generate? The $3 Billion 2026 Forecast](https://compound.ie/sport/business/womens-sport-revenue-2026/)
+- [January Transfer Window 2027: How Much Can Premier League Clubs Spend?](https://compound.ie/sport/football/january-transfer-window-2027-spending-rules/)
+- [NBA Cup 2026 Prize Money: How Much Each Player Can Earn](https://compound.ie/sport/basketball/nba-cup-prize-money-2026/)
+- [Six Nations Ticket Prices 2027: The Cost of Watching Ireland at the Aviva](https://compound.ie/sport/rugby/six-nations-ticket-prices-ireland-2027/)
+- [Super Bowl 2027 Prize Money: How Much Will Winning and Losing Players Get?](https://compound.ie/sport/american-football/super-bowl-2027-player-prize-money/)
+- [Tyson Fury vs Anthony Joshua Prize Money: What Is Confirmed About the Fight Purse?](https://compound.ie/sport/boxing/tyson-fury-anthony-joshua-fight-purse/)
+- [UFC 335 Fighter Payouts: What We Know About Oliveira vs Lopes Earnings](https://compound.ie/sport/mma/ufc-335-fighter-payouts-oliveira-lopes/)
+- [World Darts Championship Prize Money 2027: £5 Million Payout Breakdown](https://compound.ie/sport/darts/world-darts-championship-prize-money-2027/)
 
 ## Automated / legacy earnings source files — 11
 
@@ -812,12 +824,13 @@ Each entry lives within its corresponding calculator page; it is not a second st
 - [What Can I Claim? Irish Supports & Tax Reliefs](https://compound.ie/what-can-i-claim/)
 - [What Can You Claim After Having a Baby in Ireland?](https://compound.ie/claim-having-a-baby/)
 
-## Site hubs and directories — 23
+## Site hubs and directories — 24
 
 - [American football finance](https://compound.ie/sport/american-football/)
 - [Basketball finance](https://compound.ie/sport/basketball/)
 - [Boxing finance](https://compound.ie/sport/boxing/)
 - [Company Earnings and Financial Results](https://compound.ie/wealth/earnings/)
+- [Darts finance](https://compound.ie/sport/darts/)
 - [Football finance](https://compound.ie/sport/football/)
 - [Formula 1 finance](https://compound.ie/sport/formula-1/)
 - [GAA finance](https://compound.ie/sport/gaa/)

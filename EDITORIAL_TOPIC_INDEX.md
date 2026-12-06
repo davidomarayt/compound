@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 562 published articles and guides, 69 tools,
+**Included:** 574 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -68,6 +68,7 @@ For the complete register (including 510+ company profiles), open
 - [Aptiv Spun Off Its Wiring Business. Did the Remaining Company Get Better?](https://compound.ie/wealth/aptiv-post-spin-segment-quality/) — **Wealth**
 - [AT&T Earnings: Fibre Growth Strengthens the Case, but Cash Still Matters](https://compound.ie/wealth/att-earnings-fiber-growth-dividend-cash-flow/) — **Wealth**
 - [Attic Conversion & Dormer Planning Permission Ireland](https://compound.ie/wealth/attic-conversion-dormer-planning-permission-ireland/) — **Wealth**
+- [Australian Open Prize Money 2027: What Is Confirmed and the 2026 Benchmark](https://compound.ie/sport/tennis/australian-open-prize-money-2027/) — **Sport**
 - [Autodesk paid $3.66 billion for MaintainX. What does the $3.12 billion of goodwill buy?](https://compound.ie/wealth/autodesk-maintainx-goodwill-financing/) — **Wealth**
 - [Axon’s Software Is Accelerating. Is Hardware and Drone Investment Changing the Risk?](https://compound.ie/wealth/axon-software-growth-skydio-capital-risk/) — **Wealth**
 - [Bank of Ireland Launches 5% Savings Account: Is KickstartSaver Worth It?](https://compound.ie/news/bank-of-ireland-5-percent-savings-account/) — **Wealth**
@@ -165,6 +166,7 @@ For the complete register (including 510+ company profiles), open
 - [EV vs Petrol vs Diesel in Ireland: Which Is Cheapest to Own?](https://compound.ie/wealth/ev-vs-petrol-vs-diesel-ireland/) — **Wealth**
 - [Executor of a Will in Ireland: Duties & Responsibilities](https://compound.ie/wealth/executor-of-a-will-ireland/) — **Wealth**
 - [Extension of farmer fuel supports being considered ahead of Budget 2027](https://compound.ie/news/farmer-fuel-supports-budget-2027/) — **Wealth**
+- [F1 Constructors’ Championship 2026 Prize Money: What Each Position Means](https://compound.ie/sport/formula-1/f1-prize-money-2026/) — **Sport**
 - [Ferrous fumarate: which iron blood test am I looking at?](https://compound.ie/health/medicines/ferrous-fumarate/) — **Health**
 - [Finance Bill: The Redundancy Lump-Sum Fix Was Paused, and Big Pensions Got a New Valuation](https://compound.ie/news/finance-bill-2026-redundancy-lump-sum-sft-pension-changes/) — **Wealth**
 - [First-Time Buyer Supports in Ireland: Help to Buy and First Home Scheme](https://compound.ie/wealth/first-time-buyer-supports-ireland/) — **Wealth**
@@ -177,6 +179,7 @@ For the complete register (including 510+ company profiles), open
 - [Fuel protests return ahead of Budget 2027 — and the next price shock could be bigger](https://compound.ie/news/fuel-protests-budget-2027-ireland/) — **Wealth**
 - [Funeral Costs in Ireland: How to Prepare for an Unexpected Bill](https://compound.ie/news/funeral-cost-financial-stress-ireland-2026/) — **Wealth**
 - [Furosemide: what should I track besides passing more urine?](https://compound.ie/health/medicines/furosemide/) — **Health**
+- [GAA County Finances 2026: Cork’s €16.9m Revenue and Donegal’s Surplus](https://compound.ie/sport/gaa/gaa-county-finances-2026/) — **Sport**
 - [Garage Conversion & Change of Use Planning Permission Ireland](https://compound.ie/wealth/garage-conversion-change-of-use-planning-ireland/) — **Wealth**
 - [Gartner’s Contract Value Is Growing Slowly. Are Buybacks Doing Too Much Work?](https://compound.ie/wealth/gartner-contract-value-buybacks/) — **Wealth**
 - [GE Vernova: The $197 Billion Backlog Still Has to Become Profit](https://compound.ie/wealth/ge-vernova-backlog-cash-flow/) — **Wealth**
@@ -195,6 +198,7 @@ For the complete register (including 510+ company profiles), open
 - [Health Insurance in Ireland: Costs, Cover & How to Choose a Plan](https://compound.ie/wealth/health-insurance-ireland/) — **Wealth**
 - [Health insurance prices are rising — but some plan benefits are being cut](https://compound.ie/news/health-insurance-price-rises-benefit-cuts-ireland/) — **Wealth**
 - [Heat Pumps in Ireland: Costs, Grants, Running Costs & Suitability](https://compound.ie/wealth/heat-pumps-ireland/) — **Wealth**
+- [Hero World Challenge 2026 Prize Money: Full $5 Million Payout Table](https://compound.ie/sport/golf/hero-world-challenge-prize-money-2026/) — **Sport**
 - [Hershey Raised Prices 11% and Volume Fell 10%. How Durable Is the Margin Recovery?](https://compound.ie/wealth/hershey-pricing-volume-margin/) — **Wealth**
 - [Hollister supplied half of Abercrombie & Fitch’s extra sales. Did the profit follow?](https://compound.ie/wealth/abercrombie-hollister-comparable-sales-inventory/) — **Wealth**
 - [Honeywell Raises Guidance: What the Headline Growth Number Misses](https://compound.ie/wealth/honeywell-earnings-organic-growth-guidance/) — **Wealth**
@@ -214,6 +218,7 @@ For the complete register (including 510+ company profiles), open
 - [How much does your lifestyle actually cost over a lifetime?](https://compound.ie/wealth/lifetime-cost-of-lifestyle-ireland/) — **Wealth**
 - [How much electricity does an Irish home use? A practical 2026 guide](https://compound.ie/wealth/average-home-electricity-use-ireland/) — **Wealth**
 - [How much extra should I get for working a Sunday in Ireland?](https://compound.ie/wealth/sunday-premium-pay-ireland/) — **Wealth**
+- [How Much Money Does Women’s Sport Generate? The $3 Billion 2026 Forecast](https://compound.ie/sport/business/womens-sport-revenue-2026/) — **Sport**
 - [How much of Apple’s next year of sales is already on the books?](https://compound.ie/wealth/apple-deferred-revenue/) — **Wealth**
 - [How much of Dollar Tree’s profit jump came from tariff refunds?](https://compound.ie/wealth/dollar-tree-tariff-refunds-underlying-profit/) — **Wealth**
 - [How much protein do you actually need? An Irish evidence-based guide](https://compound.ie/health/how-much-protein-do-you-need-ireland/) — **Health**
@@ -282,6 +287,7 @@ For the complete register (including 510+ company profiles), open
 - [Is orforglipron (Foundayo) available in Ireland?](https://compound.ie/health/medicines/orforglipron/) — **Health**
 - [Is switching your mortgage worth it in Ireland? A worked €250,000 example](https://compound.ie/wealth/is-switching-your-mortgage-worth-it-ireland/) — **Wealth**
 - [Jacobs Has a Record Backlog. Is Cash Keeping Up With It?](https://compound.ie/wealth/jacobs-backlog-cash-conversion-debt/) — **Wealth**
+- [January Transfer Window 2027: How Much Can Premier League Clubs Spend?](https://compound.ie/sport/football/january-transfer-window-2027-spending-rules/) — **Sport**
 - [Jensen Huang Resigns as Nvidia CEO: Who Replaces Him and What It Means for NVDA Stock](https://compound.ie/news/jensen-huang-resigns-nvidia-ceo/) — **Wealth**
 - [Jensen Huang Returns as Nvidia CEO as NVDA Shares Surge](https://compound.ie/news/jensen-huang-willing-return-nvidia-ceo-nvda-2026/) — **Wealth**
 - [Jobseeker penalty would rise from €90 to €100 under Social Welfare Bill](https://compound.ie/news/jobseeker-penalty-social-welfare-bill-2026/) — **Wealth**
@@ -340,6 +346,7 @@ For the complete register (including 510+ company profiles), open
 - [Mortgage Protection Insurance in Ireland: The Complete 2026 Guide](https://compound.ie/wealth/mortgage-protection-insurance-ireland/) — **Wealth**
 - [Mounjaro in Ireland: what should I ask before starting tirzepatide?](https://compound.ie/health/medicines/tirzepatide/) — **Health**
 - [MyFutureFund vs a private pension in Ireland: how auto-enrolment compares](https://compound.ie/wealth/myfuturefund-vs-private-pension-ireland/) — **Wealth**
+- [NBA Cup 2026 Prize Money: How Much Each Player Can Earn](https://compound.ie/sport/basketball/nba-cup-prize-money-2026/) — **Sport**
 - [Netflix Earnings: Profit Rises, but the Growth Story Gets Harder](https://compound.ie/wealth/netflix-earnings-growth-advertising-outlook/) — **Wealth**
 - [Neuralink's LINK Pivotal Trial: FDA Approval Opens the Road to Market, Not the Market Itself](https://compound.ie/wealth/neuralink-link-pivotal-trial-fda-approval-commercial-path/) — **Wealth**
 - [New Irish Credit Rules Start 20 November: What Changes for BNPL and Loans](https://compound.ie/news/ireland-consumer-credit-bnpl-rules-november-2026/) — **Wealth**
@@ -448,6 +455,7 @@ For the complete register (including 510+ company profiles), open
 - [Shares, ETFs and Funds in Ireland: What Is the Difference?](https://compound.ie/wealth/shares-etfs-funds-ireland/) — **Wealth**
 - [Sheds, Garden Rooms & Home Offices: Planning Permission in Ireland](https://compound.ie/wealth/sheds-garden-rooms-home-offices-planning-ireland/) — **Wealth**
 - [Shopify merchants sold $119 billion. How much cash reached Shopify?](https://compound.ie/wealth/shopify-merchant-sales-cash-flow/) — **Wealth**
+- [Six Nations Ticket Prices 2027: The Cost of Watching Ireland at the Aviva](https://compound.ie/sport/rugby/six-nations-ticket-prices-ireland-2027/) — **Sport**
 - [Smucker's Coffee Profit Doubled. How Much of It Will Last?](https://compound.ie/wealth/smucker-coffee-profit-tariff-refunds/) — **Wealth**
 - [Solar export payments are not being scrapped: what ESB's clarification means](https://compound.ie/news/solar-export-payments-ireland-clean-export-guarantee/) — **Wealth**
 - [Solar panel 'dawn raids' in Ireland: what the CCPC investigation means for homeowners](https://compound.ie/news/solar-panel-ccpc-dawn-raids-bid-rigging-ireland/) — **Wealth**
@@ -471,6 +479,7 @@ For the complete register (including 510+ company profiles), open
 - [Stripe Now Lets AI Agents Move Money: The Economics of Automated Treasury](https://compound.ie/wealth/stripe-treasury-ai-agents/) — **Wealth**
 - [Stripe's $200 Billion Valuation Talks: What Would They Mean for an IPO?](https://compound.ie/wealth/stripe-valuation-ipo/) — **Wealth**
 - [Stripe's Managed Stablecoin Cards Put the Costs Behind Interchange in Focus](https://compound.ie/wealth/stripe-managed-stablecoin-card-interchange-economics/) — **Wealth**
+- [Super Bowl 2027 Prize Money: How Much Will Winning and Losing Players Get?](https://compound.ie/sport/american-football/super-bowl-2027-player-prize-money/) — **Sport**
 - [Taking clopidogrel: what should I tell my dentist or surgical team?](https://compound.ie/health/medicines/clopidogrel/) — **Health**
 - [Taking levothyroxine: what should I mention before a thyroid test?](https://compound.ie/health/medicines/levothyroxine/) — **Health**
 - [Tapestry Is Returning $2 Billion While Kate Spade Loses Money. Can Coach Carry Both?](https://compound.ie/wealth/tapestry-coach-kate-spade-capital-returns/) — **Wealth**
@@ -491,8 +500,10 @@ For the complete register (including 510+ company profiles), open
 - [Thousands may be due PAYE refunds — but 2022 claims expire this December](https://compound.ie/news/paye-tax-refunds-2025-unclaimed-november-2026/) — **Wealth**
 - [Tibolone: what should I discuss at my menopause review?](https://compound.ie/health/medicines/tibolone/) — **Health**
 - [Two Irish couples earn €100,000. Why can their take-home pay differ by €9,556?](https://compound.ie/news/one-income-vs-two-incomes-ireland-2027/) — **Wealth**
+- [Tyson Fury vs Anthony Joshua Prize Money: What Is Confirmed About the Fight Purse?](https://compound.ie/sport/boxing/tyson-fury-anthony-joshua-fight-purse/) — **Sport**
 - [Tyson’s Chicken Earned $1.75 Billion. Can It Carry Beef’s $1.22 Billion Loss?](https://compound.ie/wealth/tyson-chicken-beef-segment-profit/) — **Wealth**
 - [Uber’s Audience Is Growing. Is the Platform Finally Showing Operating Leverage?](https://compound.ie/wealth/uber-audience-growth-operating-leverage/) — **Wealth**
+- [UFC 335 Fighter Payouts: What We Know About Oliveira vs Lopes Earnings](https://compound.ie/sport/mma/ufc-335-fighter-payouts-oliveira-lopes/) — **Sport**
 - [UiPath’s software margins are strong. Implementation work still costs more than it earns.](https://compound.ie/wealth/uipath-professional-services-software-margins/) — **Wealth**
 - [Ulta Beauty’s transaction growth lifts profit as borrowing rises](https://compound.ie/wealth/ulta-beauty-transactions-profit-cash/) — **Wealth**
 - [UPS Is Delivering Fewer US Packages. Can Price and Automation Do the Rest?](https://compound.ie/wealth/ups-package-volume-pricing-automation/) — **Wealth**
@@ -564,6 +575,7 @@ For the complete register (including 510+ company profiles), open
 - [Will Tesla and SpaceX Merge in 2027? The Financial Case, Risks and Shareholder Impact](https://compound.ie/wealth/tesla-spacex-merger-2027/) — **Wealth**
 - [Workday Is Borrowing to Shrink Its Share Count. Is the Business Keeping Up?](https://compound.ie/wealth/workday-buybacks-debt-subscription-growth/) — **Wealth**
 - [Workplace stress in Ireland: new study finds job design matters for wellbeing](https://compound.ie/news/workplace-stress-ireland-job-design-wellbeing-2026/) — **Life**
+- [World Darts Championship Prize Money 2027: £5 Million Payout Breakdown](https://compound.ie/sport/darts/world-darts-championship-prize-money-2027/) — **Sport**
 - [Young Irish Adults Are Saving More — but the Investment-Knowledge Gap Is Wide](https://compound.ie/news/irish-young-savers-investing-survey-2026/) — **Wealth**
 - [Your Commute Could Be Costing You 10 Days a Year](https://compound.ie/life/commute-time-ireland-hidden-cost/) — **Life**
 - [Your inflation rate may be higher than 3.4% — who is being hit hardest in Ireland?](https://compound.ie/news/personal-inflation-rate-ireland-households-2026/) — **Wealth**
