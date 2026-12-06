@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "checked": "2026-12-06",
+  "purpose": "Source-reviewed dispositions only; do not suppress a filing because it is old or inconvenient. Decisions are not human editorial reviews.",
+  "decisions": {
+    "sec:1181412:0001628280-26-066880": {
+      "status": "already_current",
+      "reason": "SpaceX 22 October 2026 Form 10-Q for Q3 FY2026 is already in content/earnings-profiles/spcx.json at the identical accession and period. No duplicate profile row.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/0001628280-26-066880-index.htm",
+      "checked": "2026-12-06",
+      "review": "primary SEC filing-index or full-document inspection; original quarterly results remain tracked separately"
+    },
+    "sec:1094517:0001193125-26-485908": {
+      "status": "non_earnings_disclosure",
+      "reason": "Toyota 3 December 2026 6-K exhibit is a share-repurchase status notice, not a financial-results statement.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526485908/0001193125-26-485908-index.htm",
+      "checked": "2026-12-06",
+      "review": "primary SEC filing-index or full-document inspection; original quarterly results remain tracked separately"
+    },
+    "sec:1094517:0001193125-26-446018": {
+      "status": "non_earnings_disclosure",
+      "reason": "Toyota 4 November 2026 6-K exhibit is a share-repurchase status notice, not a quarterly earnings release.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526446018/0001193125-26-446018-index.htm",
+      "checked": "2026-12-06",
+      "review": "primary SEC filing-index or full-document inspection; original quarterly results remain tracked separately"
+    },
+    "sec:1094517:0001193125-26-413029": {
+      "status": "non_earnings_disclosure",
+      "reason": "Toyota 5 October 2026 6-K exhibit is a share-repurchase status notice, not a quarterly earnings release.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526413029/0001193125-26-413029-index.htm",
+      "checked": "2026-12-06",
+      "review": "primary SEC filing-index or full-document inspection; original quarterly results remain tracked separately"
+    },
+    "sec:1046179:0001046179-26-000807": {
+      "status": "non_earnings_disclosure",
+      "reason": "TSMC 25 November 2026 6-K describes dividend adjustment, not quarterly consolidated income statements.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000807/0001046179-26-000807-index.htm",
+      "checked": "2026-12-06",
+      "review": "primary SEC filing-index or full-document inspection; original quarterly results remain tracked separately"
+    },
+    "sec:1046179:0001046179-26-000805": {
+      "status": "non_earnings_disclosure",
+      "reason": "TSMC 25 November 2026 6-K is month-end October operational disclosure, not a full quarterly GAAP earnings filing.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000805/0001046179-26-000805-index.htm",
+      "checked": "2026-12-06",
+      "review": "primary SEC filing-index or full-document inspection; original quarterly results remain tracked separately"
+    },
+    "sec:1046179:0001046179-26-000796": {
+      "status": "non_earnings_disclosure",
+      "reason": "TSMC 10 November 2026 6-K is October monthly revenue disclosure, not quarterly earnings with profit and EPS. Monthly revenue may merit separate original analysis.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000796/0001046179-26-000796-index.htm",
+      "checked": "2026-12-06",
+      "review": "primary SEC filing-index or full-document inspection; original quarterly results remain tracked separately"
+    },
+    "sec:353278:0001171843-26-007864": {
+      "status": "non_earnings_disclosure",
+      "reason": "Novo Nordisk 3 December 2026 6-K announces FDA approval for oral semaglutide 25 mg; it does not report company quarterly results.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326007864/0001171843-26-007864-index.htm",
+      "checked": "2026-12-06",
+      "review": "primary SEC filing-index or full-document inspection; original quarterly results remain tracked separately"
+    },
+    "sec:353278:0001171843-26-007766": {
+      "status": "non_earnings_disclosure",
+      "reason": "Novo Nordisk 30 November 2026 6-K reports share buyback programme transactions, not earnings.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326007766/0001171843-26-007766-index.htm",
+      "checked": "2026-12-06",
+      "review": "primary SEC filing-index or full-document inspection; original quarterly results remain tracked separately"
+    },
+    "sec:353278:0001171843-26-007637": {
+      "status": "non_earnings_disclosure",
+      "reason": "Novo Nordisk 23 November 2026 6-K reports share buyback programme transactions, not earnings.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326007637/0001171843-26-007637-index.htm",
+      "checked": "2026-12-06",
+      "review": "primary SEC filing-index or full-document inspection; original quarterly results remain tracked separately"
+    }
+  }
+}
