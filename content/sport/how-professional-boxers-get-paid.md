@@ -1,0 +1,74 @@
+---
+title: "How do professional boxers get paid? Fight purses, revenue shares and costs"
+seo_title: "How do professional boxers get paid? Fight purses, revenue shares and costs"
+slug: "how-professional-boxers-get-paid"
+pillar: "sport"
+sport_category: "boxing"
+canonical_path: "/sport/boxing/how-professional-boxers-get-paid/"
+publication_status: "published"
+date: "2026-12-06"
+research_checked: "2026-12-06"
+editorial_review_status: "pending"
+summary: "Understand the difference between a boxing purse, pay-per-view income, sponsorship and take-home pay, with worked examples and the US promoter disclosure rules."
+meta_description: "Understand the difference between a boxing purse, pay-per-view income, sponsorship and take-home pay, with worked examples and the US promoter disclosure rules."
+tags: ["Boxing","Fight purse","Athlete earnings","Sports finance"]
+hero_image_url: "https://images.pexels.com/photos/4401812/pexels-photo-4401812.jpeg?auto=compress&cs=tinysrgb&w=1600"
+hero_image_alt: "Athlete training in a boxing gym, June 2019; illustrative photograph."
+hero_image_credit: "Antoni Shkraba / Pexels License (https://www.pexels.com/license/); resized editorial photograph."
+hero_image_source: "https://www.pexels.com/photo/an-athlete-training-in-boxing-4401812/"
+require_pinned_hero: true
+sources:
+- title: "15 USC §6307e, required promoter disclosures"
+  url: "https://www.law.cornell.edu/uscode/text/15/6307e"
+- title: "15 USC §6307d, sanctioning organisation disclosures"
+  url: "https://www.law.cornell.edu/uscode/text/15/6307d"
+- title: "15 USC §6307g, confidentiality provisions"
+  url: "https://www.law.cornell.edu/uscode/text/15/6307g"
+- title: "Cover photograph and licence"
+  url: "https://www.pexels.com/photo/an-athlete-training-in-boxing-4401812/"
+---
+
+Professional boxers are usually paid for individual fights under a bout agreement, rather than receiving a predictable monthly salary like an employee in a conventional job. The contract can include a guaranteed purse, revenue participation, bonuses and obligations that affect the final payment.
+
+## Where a fighter's income comes from
+
+| Payment | What it represents |
+|---|---|
+| Guaranteed purse | Contractual compensation for participating, subject to the agreement |
+| Revenue share | An agreed portion of defined event receipts, where applicable |
+| Performance or other bonus | Additional payment conditional on specified terms |
+| Sponsorship | Separate commercial payments, subject to contractual rights |
+| Appearances | Income from media, events or other engagements |
+
+A fighter who receives a guaranteed £100,000 purse does not automatically receive any percentage of broadcasting revenue. That entitlement must come from the contract. Likewise, a pay-per-view price multiplied by reported purchases is not a fighter's personal revenue.
+
+## What does a £100,000 purse leave?
+
+Imagine a boxer receiving £100,000 for a fight, with the following entirely illustrative costs:
+
+| Item | Amount |
+|---|---:|
+| Gross purse | £100,000 |
+| Management and representation | £15,000 |
+| Coaching and camp | £12,000 |
+| Travel and medical expenses | £4,000 |
+| Other fees and costs | £4,000 |
+| Remaining before personal tax | £65,000 |
+
+These deductions are assumptions, not standard percentages or recommended contract terms. Actual fees can be lower or higher and not every expense will be tax deductible. If the boxer fights twice in a year, annual income depends on both contracts and the cost of preparing for each bout, not just a single headline purse.
+
+## Why some amounts become public
+
+In the United States, federal boxing law requires certain disclosures by promoters to the responsible boxing commission and to the fighter. Section 6307e covers relevant agreements, charges, promoter-related deductions and other compensation information. Sanctioning organisations have separate disclosure obligations under section 6307d. Confidentiality rules also matter; disclosure to a commission is not equivalent to public disclosure of every contract.
+
+Other jurisdictions have different rules. These US requirements should not be interpreted as Irish or UK law.
+
+## Read the numbers carefully
+
+A guaranteed purse, promoter's event budget, total gate, broadcaster fee and reported lifetime net worth are different measures. Good financial coverage identifies which one has actually been disclosed. It also distinguishes a fighter's income from a team's or promoter's revenue.
+
+A hypothetical £50,000 purse every three months would amount to £200,000 in annual gross fight income only if all four bouts took place and were paid. Injuries, cancellations and gaps between bookings can disrupt this plan.
+
+For current examples, see the [Cacace vs Ball fight economics](/sport/boxing/anthony-cacace-nick-ball-fight-purse/) and [Fury vs Joshua purse analysis](/sport/boxing/tyson-fury-anthony-joshua-fight-purse/). The illustrations in this guide are educational and do not predict anyone's earnings.
+
+*Cover: Athlete training in a boxing gym, June 2019; illustrative photograph. Antoni Shkraba / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/an-athlete-training-in-boxing-4401812/).*
