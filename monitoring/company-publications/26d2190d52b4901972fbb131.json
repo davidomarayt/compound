@@ -69,7 +69,8 @@
     "rendered_cover_verified": true,
     "rendered_social_verified": true,
     "rendered_social_dimensions": [1200, 675],
-    "rendered_social_bytes": 203932
+    "rendered_social_bytes": 203932,
+    "live_social_sha256": "f02e3ac05d3b41befce46209a6868ba6a1a05b0c74193fdbccf91183963fa800"
   },
   "checks": {
     "body_word_count": 860,
@@ -79,13 +80,13 @@
     "social_posting": "disabled",
     "stock_profile": "No current GWRE profile exists; no profile URL invented."
   },
-  "status": "prepared_pending_ci",
-  "publication_state": "prepared",
-  "verified_live": false,
+  "status": "published_verified_live",
+  "publication_state": "published",
+  "verified_live": true,
   "human_reviewed": false,
   "editorial_review_status": "pending",
-  "new_articles_published": 0,
-  "release_gates_pending": ["exact-head CI production build", "merge and deployment", "live article, sitemap and discovery verification"],
+  "new_articles_published": 1,
+  "release_gates_pending": [],
   "independent_editorial_qa": {
     "status": "passed_prepublication",
     "reviewer": "Separate claim-by-claim publication QA pass",
@@ -94,5 +95,46 @@
     "scope": "Primary-source identity, dates, units, acquisition terms, forecast labels, Decimal arithmetic, duplication, image relevance/licence, readability and internal-link review.",
     "minor_correction": "The price-to-ARR comparison was explicitly constrained as a scale test rather than presented as a standard trailing-revenue valuation multiple."
   },
-  "article_sha256": "745e82ad15915d3ba5938d5b792b88633d019a64c730b5a6e13ac0638f239344"
+  "article_sha256": "745e82ad15915d3ba5938d5b792b88633d019a64c730b5a6e13ac0638f239344",
+  "publication_evidence": {
+    "pull_request": "https://github.com/davidomarayt/compound/pull/402",
+    "reviewed_head_sha": "e95634f41559aef1d40099d63b88dcd4bea57e81",
+    "production_merge_sha": "9513aa8b928429bf5ca69b6c330c33d441f40f6c",
+    "exact_head_ci_run": 47630687025,
+    "exact_head_ci_jobs": {"test": 146022312301, "performance": 146023177705},
+    "exact_head_ci_result": "success",
+    "production_ci_run": 47631269084,
+    "production_ci_result": "success",
+    "site_run": 47631269090,
+    "site_result": "success",
+    "site_jobs": {"build": 146024122644, "deploy": 146025345084, "verify_live": 146025497394, "verify_finance_discovery": 146025497433, "mobile_audit": 146025497461},
+    "site_completed_at": "2026-12-06T09:13:27+00:00",
+    "inventory_run": 47631269082,
+    "inventory_result": "success",
+    "live_checked_at": "2026-12-06T09:14:30+00:00"
+  },
+  "live_verification": {
+    "url": "https://compound.ie/wealth/guidewire-hyperexponential-acquisition-economics/",
+    "title": "Guidewire’s $1.7bn deal points to $85m of expected ARR. What must it deliver?",
+    "status": "passed",
+    "full_body_matches_approved_source": true,
+    "canonical": true,
+    "indexable": true,
+    "published": "2026-12-06",
+    "modified": "2026-12-06",
+    "source_sha256": "745e82ad15915d3ba5938d5b792b88633d019a64c730b5a6e13ac0638f239344",
+    "cover_url": "https://compound.ie/static/images/evergreen/guidewire-hyperexponential-acquisition-economics.jpg",
+    "cover_sha256": "ff432c716acf64ce9ff919b68359bf3516138f203a1fe8d1aa662b9027fe150e",
+    "cover_dimensions": [1600, 900],
+    "social_image": "https://compound.ie/static/discover/guidewire-hyperexponential-acquisition-economics-16x9.webp",
+    "social_sha256": "f02e3ac05d3b41befce46209a6868ba6a1a05b0c74193fdbccf91183963fa800",
+    "social_bytes": 203932,
+    "social_dimensions": [1200, 675],
+    "sitemap": true,
+    "finance_discovery": true,
+    "ads_present": false,
+    "ads_note": "Current site-wide master switch is intentionally off under the 4 December 2026 repository policy; no article-specific review gate is present.",
+    "profile_reciprocal": null,
+    "human_reviewed": false
+  }
 }
