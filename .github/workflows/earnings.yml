@@ -2,7 +2,8 @@ name: Compound Earnings Monitor
 
 on:
   schedule:
-    # Four rotating shards: the entire S&P 500 is checked approximately every 2 hours.
+    # Best-effort incremental checks; GitHub Actions may delay or drop cron runs.
+    # The daily 08:09 UTC catch-up scans all four shards to prevent coverage gaps.
     - cron: '17,47 * * * *'
     # Refresh membership reference weekly. The official index may change between refreshes.
     - cron: '6 7 * * 1'
@@ -26,6 +27,10 @@ on:
         description: 'Refresh S&P 500 membership from public reference'
         type: boolean
         default: false
+      full_scan:
+        description: 'Inspect all four S&P 500 filing shards in this run'
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -68,19 +73,33 @@ jobs:
           assert 490 <= data['security_count'] <= 520
           print(f"Validated membership: {data['company_count']} companies, {data['security_count']} share classes")
           PY
-      - name: Check one shard of SEC company filings
+      - name: Check SEC filings, with a complete daily catch-up sweep
         env:
           SEC_USER_AGENT: 'Compound.ie Earnings Research david@compound.ie'
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+          CRON: ${{ github.event.schedule }}
+          EVENT_NAME: ${{ github.event_name }}
+          FULL_SCAN_REQUESTED: ${{ inputs.full_scan }}
         run: |
           set -euo pipefail
-          SHARD="$(python -c 'from datetime import datetime, timezone; print(int(datetime.now(timezone.utc).timestamp()//1800)%4)')"
-          echo "Checking SEC shard $SHARD of 4"
-          if [ "$DRY_RUN" = 'true' ]; then
-            python scripts/earnings.py --registry content/earnings-sp500.json --lookback-days 10 --max-new 8 --extra-watchlist content/company-watchlist.json --shard-count 4 --shard-index "$SHARD" --dry-run
+          # Actual runner start times drift. Picking the shard from wall-clock time
+          # alone can repeatedly miss some issuers when scheduled runs are delayed.
+          # The global-watch cron, workflow changes and manual full-scan requests
+          # therefore cover all four shards; ordinary incremental checks stay cheap.
+          if [ "$CRON" = '9 8 * * *' ] || [ "$EVENT_NAME" = 'push' ] || { [ "$EVENT_NAME" = 'workflow_dispatch' ] && [ "$FULL_SCAN_REQUESTED" = 'true' ]; }; then
+            SHARDS=(0 1 2 3)
+            echo "Full SEC filing sweep: all four shards"
           else
-            python scripts/earnings.py --registry content/earnings-sp500.json --lookback-days 10 --max-new 8 --extra-watchlist content/company-watchlist.json --shard-count 4 --shard-index "$SHARD"
+            SHARDS=("$((GITHUB_RUN_NUMBER % 4))")
+            echo "Incremental SEC filing sweep: rotating shard ${SHARDS[0]}"
           fi
+          for SHARD in "${SHARDS[@]}"; do
+            echo "Checking SEC shard $SHARD of 4"
+            args=(--registry content/earnings-sp500.json --lookback-days 10 --max-new 8 --extra-watchlist content/company-watchlist.json --shard-count 4 --shard-index "$SHARD")
+            if [ "$DRY_RUN" = 'true' ]; then args+=(--dry-run); fi
+            python scripts/earnings.py "${args[@]}"
+            echo "SEC shard $SHARD completed" >> "$GITHUB_STEP_SUMMARY"
+          done
       - name: Check all eleven additional company investor disclosures
         if: github.event.schedule == '9 8 * * *' || github.event_name == 'push' || github.event_name == 'workflow_dispatch'
         env:
