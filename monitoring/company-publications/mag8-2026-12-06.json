@@ -3,8 +3,8 @@
   "timezone": "Europe/Dublin",
   "series": "mag8",
   "ticker": "LLY",
-  "status": "held-for-review",
-  "new_articles_published": 0,
+  "status": "published_verified_live",
+  "new_articles_published": 1,
   "canonical_updates_published": 0,
   "article_path": "content/wealth/lilly-prepaid-taxes-liquidity.md",
   "canonical_url": "https://compound.ie/wealth/lilly-prepaid-taxes-liquidity/",
@@ -41,11 +41,58 @@
     "human_reviewed": false,
     "second_pass": "Source periods, units, balance classifications and arithmetic checked separately from drafting; originality, readability, source/internallinks, metadata and disclosure reviewed. No human or separate-agent approval claimed.",
     "tests": "10 focused tests passed; article template and Discover image generation passed.",
-    "pending": [
-      "exact-head CI",
-      "live canonical/social/sitemap/discovery/render verification"
-    ]
+    "pending": [],
+    "ci": {
+      "pull_request": 412,
+      "reviewed_head": "e6101436c8f617b6439dda5e43da7e96e978491f",
+      "checks": "Test and performance jobs passed on exact PR head before merge.",
+      "successful_premerge_runs": [
+        47683241751,
+        47683239334
+      ],
+      "merge_sha": "2f52cddd1ff7eec2d0ece8a802935340717edaf5",
+      "production_run": 47683975827,
+      "production_jobs": {
+        "build": "success",
+        "deploy": "success",
+        "verify-finance-discovery": "success",
+        "verify-live": "success",
+        "mobile-audit": "cancelled"
+      },
+      "production_ci": 47683975863,
+      "production_ci_jobs": {
+        "test": "success",
+        "performance": "cancelled"
+      },
+      "concurrency_note": "A subsequent newsletter feature merge c434c552dc0e286aa4152957e94ef54a5b9dccb7 superseded the remaining post-deploy mobile audit and post-merge performance job. Both are recorded as cancelled, not passed. Production build, deployment, verify-live and finance-discovery succeeded; pre-merge CI passed."
+    }
   },
-  "ads": "No configuration change; current repository records4December sitewide newsletter experiment with adsense.enabled=false, not a review-based gate.",
-  "outcome_notes": "No paid LLM API; no social posting; zero counted until fetchedlive."
+  "ads": "Rendered article has no AdSense loader, consistent with the newer 4 December site-wide newsletter experiment (adsense.enabled=false); consent controls remain. No review-based ad gate or configuration change was introduced.",
+  "outcome_notes": "One new Mag8 article counted for 6 December only after HTTP 200 canonical, content, image and discovery verification. No paid LLM API; no social posting. Schedule unchanged.",
+  "publication_state": "published",
+  "verified_live": true,
+  "live_verification": {
+    "verified_at": "2026-12-06T18:18:39.363568+00:00",
+    "http_status": 200,
+    "canonical": "https://compound.ie/wealth/lilly-prepaid-taxes-liquidity/",
+    "social_url": "https://compound.ie/static/discover/lilly-prepaid-taxes-liquidity-16x9.webp",
+    "social_sha256": "7be409b7446b2befe0c023e51a55eed4d08c6644e9c3b5fe9cdf69ef2892ef4c",
+    "social_dimensions": [
+      1200,
+      675
+    ],
+    "cover_matches_source": true,
+    "social_matches_reviewed_crop": true,
+    "discovery": {
+      "/sitemap.xml": true,
+      "/finance/index.json": true,
+      "/finance/": true,
+      "/stocks/lly/": true
+    },
+    "ads_loader_present": false,
+    "consent_controls_present": true,
+    "human_reviewed": false,
+    "browser_review": "Live canonical page opened in browser: headline, date, Compound Research attribution, documentary cover and credit, body table, source links, related coverage and disclosure rendered correctly."
+  },
+  "pull_request_url": "https://github.com/davidomarayt/compound/pull/412"
 }
