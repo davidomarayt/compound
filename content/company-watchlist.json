@@ -176,12 +176,12 @@
       "slug": "stripe",
       "name": "Stripe",
       "sector": "Payments infrastructure",
-      "summary": "Payments infrastructure, bank-embedded merchant acceptance, financial services and software tooling. Its 2 December managed stablecoin card programme adds operations and support for platforms; collected interchange must be assessed against the full programme costs.",
+      "summary": "Private financial infrastructure company covering payments, billing, treasury, AI and stablecoins. Its February 2026 announced tender valued it at $159bn; November talks reportedly point above $200bn, not a confirmed valuation or IPO.",
       "website": "https://stripe.com/",
       "latest_development": {
-        "date": "2026-11-24",
-        "text": "Stripe said on 24 November that Stripe Issuing powers Deel's new stablecoin-funded prepaid Visa card for contractors in 26 markets across Latin America, the Caribbean and Africa, with Bridge issuing the DLUSD stablecoin and Privy powering the wallet. No partnership revenue, fee split, card adoption or Irish availability was disclosed.",
-        "source": "https://stripe.com/newsroom/news/stripe-powers-new-deel-card-that-lets-contractors-spend-their-earnings-in-stablecoins-globally"
+        "date": "2026-12-03",
+        "text": "Stripe announced an accelerated post-quantum cryptography migration, targeting support for compatible dashboard and API clients by 31 December 2026. It reported no indication of impact on its systems or user data. The target is not a claim that migration is complete.",
+        "source": "https://stripe.com/blog/pqc"
       }
     },
     {
