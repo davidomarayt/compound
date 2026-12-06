@@ -1,0 +1,81 @@
+{
+  "cik": 906107,
+  "company": "Vivmark Residential",
+  "ticker": "VMRK",
+  "latest": {
+    "accession": "0001193125-26-453735",
+    "filed": "2026-11-09",
+    "form": "10-Q",
+    "fp": "Q3",
+    "fy": 2026,
+    "period_end": "2026-09-30",
+    "source": "https://www.sec.gov/Archives/edgar/data/906107/000119312526453735/vmrk-20260930.htm",
+    "notes": [
+      "Vivmark Residential is the combined entity created 17 August 2026 from AvalonBay Communities and Equity Residential. SEC 10-Q was filed 9 November 2026 and relates to the three months ended September 30.",
+      "The 2026 quarter includes AvalonBay before 17 August and the combined group after 17 August. Historical 2025 columns are AvalonBay only, not a like-for-like Vivmark year: deliberately omit prior-year values from the stock dashboard's automated percentage comparisons.",
+      "Q3 2026 total GAAP revenue was $1,195.484 million; 2025 AvalonBay-only comparator was $766.796 million. This is not a comparable organic growth rate.",
+      "Q3 2026 loss available to common shareholders was $735.503 million; 2025 predecessor comparison was income of $381.306 million. Consolidated net loss including noncontrolling interests was $747.141 million; distinguish the bases.",
+      "Diluted GAAP loss per common share was $1.27, compared with $0.96 per share profit for predecessor AvalonBay in Q3 2025. Merger accounting included substantial acquired in-place lease amortization and transaction costs. REIT FFO and Core FFO are separate non-GAAP metrics, not substituted in this GAAP table."
+    ],
+    "metrics": {
+      "revenue": {
+        "current": 1195484000,
+        "prior_year": null,
+        "unit": "USD",
+        "tag": "10-Q total revenues; 2025 predecessor not like-for-like"
+      },
+      "net_income": {
+        "current": -735503000,
+        "prior_year": null,
+        "unit": "USD",
+        "tag": "10-Q net loss available to common shares; merger-distorted"
+      },
+      "diluted_eps": {
+        "current": -1.27,
+        "prior_year": null,
+        "unit": "USD/shares",
+        "tag": "10-Q diluted loss available to common shares; merger-distorted"
+      }
+    }
+  },
+  "periods": [
+    {
+      "accession": "0001193125-26-453735",
+      "filed": "2026-11-09",
+      "form": "10-Q",
+      "fp": "Q3",
+      "fy": 2026,
+      "period_end": "2026-09-30",
+      "source": "https://www.sec.gov/Archives/edgar/data/906107/000119312526453735/vmrk-20260930.htm",
+      "notes": [
+        "Vivmark Residential is the combined entity created 17 August 2026 from AvalonBay Communities and Equity Residential. SEC 10-Q was filed 9 November 2026 and relates to the three months ended September 30.",
+        "The 2026 quarter includes AvalonBay before 17 August and the combined group after 17 August. Historical 2025 columns are AvalonBay only, not a like-for-like Vivmark year: deliberately omit prior-year values from the stock dashboard's automated percentage comparisons.",
+        "Q3 2026 total GAAP revenue was $1,195.484 million; 2025 AvalonBay-only comparator was $766.796 million. This is not a comparable organic growth rate.",
+        "Q3 2026 loss available to common shareholders was $735.503 million; 2025 predecessor comparison was income of $381.306 million. Consolidated net loss including noncontrolling interests was $747.141 million; distinguish the bases.",
+        "Diluted GAAP loss per common share was $1.27, compared with $0.96 per share profit for predecessor AvalonBay in Q3 2025. Merger accounting included substantial acquired in-place lease amortization and transaction costs. REIT FFO and Core FFO are separate non-GAAP metrics, not substituted in this GAAP table."
+      ],
+      "metrics": {
+        "revenue": {
+          "current": 1195484000,
+          "prior_year": null,
+          "unit": "USD",
+          "tag": "10-Q total revenues; 2025 predecessor not like-for-like"
+        },
+        "net_income": {
+          "current": -735503000,
+          "prior_year": null,
+          "unit": "USD",
+          "tag": "10-Q net loss available to common shares; merger-distorted"
+        },
+        "diluted_eps": {
+          "current": -1.27,
+          "prior_year": null,
+          "unit": "USD/shares",
+          "tag": "10-Q diluted loss available to common shares; merger-distorted"
+        }
+      }
+    }
+  ],
+  "source_type": "Issuer SEC Form 10-Q (unaudited); post-merger GAAP financials; predecessor comparatives deliberately excluded from dashboard YoY",
+  "updated": "2026-12-06"
+}
