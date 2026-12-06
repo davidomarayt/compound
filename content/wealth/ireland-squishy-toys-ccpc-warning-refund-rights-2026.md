@@ -30,7 +30,7 @@ sources:
 - title: 'CCPC — Refunds and returns explained'
   url: https://www.ccpc.ie/consumer-advice/consumer-rights/buying-goods/refunds
 - title: 'CCPC — How to report unsafe products'
-  url: https://www.ccpc.ie/consumer-advice/product-safety/report-a-product-safety-issue
+  url: https://www.ccpc.ie/consumer-advice/product-safety/report-an-unsafe-product
 - title: 'Wikimedia Commons — Three sensory stress balls, by .Anja., CC BY-SA 4.0'
   url: https://commons.wikimedia.org/wiki/File:Balles_sensorielles_anti-stress.jpg
 ---
@@ -69,7 +69,7 @@ A practical check at home or in the shop is to:
 2. Check whether the package names an identifiable manufacturer or responsible business. Be cautious if important product or safety information is missing.
 3. Examine the product for damage, liquid or gel escaping, unusual stickiness and strong chemical odours. **Do not let a child keep handling a toy that you believe is unsafe.**
 4. Check the [CCPC product-safety alerts and recalls](https://www.ccpc.ie/consumer-advice/product-safety/product-safety-guidance) for an exact match, rather than relying on a viral photo or an unrelated product name.
-5. Keep the receipt or transaction record. If you have concerns, contact the seller and, where appropriate, [report a product-safety issue to the CCPC](https://www.ccpc.ie/consumer-advice/product-safety/report-a-product-safety-issue).
+5. Keep the receipt or transaction record. If you have concerns, contact the seller and, where appropriate, [report a product-safety issue to the CCPC](https://www.ccpc.ie/consumer-advice/product-safety/report-an-unsafe-product).
 
 If a child may have swallowed part of a toy or been exposed to leaking contents and is unwell, seek appropriate medical help. This consumer article cannot determine the safety of a specific material or provide poisoning advice.
 
