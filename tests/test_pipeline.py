@@ -457,7 +457,7 @@ def test_ad_slots_render_only_when_configured(pipeline, settings):
     assert "adsbygoogle" not in (settings.public_dir / "preview" / "tok123" / "index.html").read_text(encoding="utf-8")
 
 
-def test_beehiiv_signup_on_home_and_articles(pipeline, settings):
+def test_native_newsletter_signup_on_home_and_articles(pipeline, settings):
     from dataclasses import replace
     from compound.site.build import build_site
     from pathlib import Path
@@ -471,13 +471,17 @@ def test_beehiiv_signup_on_home_and_articles(pipeline, settings):
     assert 'https://compound-newsletter-api.vercel.app/api/subscribe' in home
     assert 'data-club-native' in home
     assert 'name="consent" required' in home
-    assert 'data-club-fallback' in home
+    assert 'data-club-fallback' not in home
+    assert '/static/compound-club.js?v=6' in home
+    assert 'data-club-status' in home
     assert 'subscribe-forms.beehiiv.com/attribution.js' not in home
     assert 'href="/privacy/"' in home
     root = Path(__file__).resolve().parents[1] / "compound/site"
     signup = (root / "templates/_signup.html").read_text()
     assert "data-club-open" not in signup
-    assert "subscribe-forms.beehiiv.com/v3/loader.js" in signup
+    assert "subscribe-forms.beehiiv.com/v3/loader.js" not in signup
+    assert "data-club-fallback" not in signup
+    assert "club-native" in signup
     assert "attribution.js" not in signup
     for template in ("article.html", "series_article.html", "health_condition.html"):
         source = (root / "templates" / template).read_text()
