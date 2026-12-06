@@ -352,6 +352,36 @@ SPORT_CATEGORIES = json.loads(r'''[
     "example": "If a hypothetical sports business has an enterprise value of €120m and €30m of net debt, implied equity value is €90m, before transaction-specific adjustments.",
     "sources": "Audited annual reports; exchange and securities filings; official transaction announcements; published sports funding records."
   }
+,{
+  "slug": "darts",
+  "label": "Darts",
+  "title": "Darts finance",
+  "headline": "The money behind the oche.",
+  "description": "World Darts Championship prize money, player earnings, professional rankings, sponsorship and the economics of the PDC tour.",
+  "aliases": [
+    "darts",
+    "darts-finance",
+    "pdc",
+    "world-darts-championship",
+    "order-of-merit"
+  ],
+  "metrics": [
+    {
+      "label": "Tournament prizes",
+      "body": "Compare the entire tournament purse with the individual prize at each finishing position. A player's gross prize money is not the same as income after expenses."
+    },
+    {
+      "label": "Money-based rankings",
+      "body": "Eligible prize money can determine ranking positions. Check which events count and the rolling period in the current PDC ranking rules."
+    },
+    {
+      "label": "Professional expenses",
+      "body": "Travel, hotels, entry fees where applicable, equipment, coaching, management and tax may reduce the income available to a touring player."
+    }
+  ],
+  "example": "If a hypothetical player wins £80,000 of gross prize money and spends £25,000 on touring and other professional costs, £55,000 remains before taxes and other income or expenses.",
+  "sources": "Official PDC prize fund schedules, ranking rules, tournament results and player profiles."
+}
 ]''')
 SPORT_CATEGORY_BY_SLUG = {category["slug"]: category for category in SPORT_CATEGORIES}
 SPORT_FINANCE_TAGS = frozenset({"sport-finance", "sports-finance", "football-finance",
@@ -359,7 +389,7 @@ SPORT_FINANCE_TAGS = frozenset({"sport-finance", "sports-finance", "football-fin
                                 "sports-economics", "gaa-finance", "rugby-finance",
                                 "golf-finance", "f1-finance", "tennis-finance",
                                 "boxing-finance", "mma-finance", "basketball-finance",
-                                "american-football-finance", "nfl-finance"})
+                                "american-football-finance", "nfl-finance", "darts-finance"})
 
 
 def sport_category_for(pillar, tags, explicit=""):

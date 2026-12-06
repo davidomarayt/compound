@@ -1,0 +1,71 @@
+---
+title: "UFC 335 Fighter Payouts: What We Know About Oliveira vs Lopes Earnings"
+seo_title: "UFC 335 Fighter Payouts: What We Know About Oliveira vs Lopes Earnings"
+slug: "ufc-335-fighter-payouts-oliveira-lopes"
+pillar: "sport"
+sport_category: "mma"
+canonical_path: "/sport/mma/ufc-335-fighter-payouts-oliveira-lopes/"
+publication_status: "published"
+date: "2026-12-06"
+research_checked: "2026-12-06"
+editorial_review_status: "pending"
+summary: "UFC 335 is scheduled for 12 December. The fighters’ contractual pay remains private; TKO’s reported financial results explain the business backdrop to the event."
+meta_description: "UFC 335 is scheduled for 12 December. The fighters’ contractual pay remains private; TKO’s reported financial results explain the business backdrop to the event."
+tags: ["news","mma","mma-finance","ufc","ufc-335","fighter-pay"]
+hero_image_url: "https://images.pexels.com/photos/5485446/pexels-photo-5485446.jpeg?auto=compress&cs=tinysrgb&w=1600"
+hero_image_alt: "Illustrative photograph of two athletes training in an MMA cage; not UFC 335 or either named fighter."
+hero_image_credit: "Bruno Bueno / Pexels License (https://www.pexels.com/license/); resized editorial photograph."
+hero_image_source: "https://www.pexels.com/photo/two-men-fighting-in-a-cage-5485446/"
+require_pinned_hero: true
+sources:
+- title: "UFC — UFC 335 official event listing"
+  url: "https://www.ufc.com/event/ufc-335"
+- title: "UFC — fight week guide"
+  url: "https://www.ufc.com/ufc-335-fight-week-guide"
+- title: "TKO — third-quarter 2026 results"
+  url: "https://investor.tkogrp.com/news/news-details/2026/TKO-Reports-Third-Quarter-2026-Results/default.aspx"
+- title: "Cover photograph and licence"
+  url: "https://www.pexels.com/photo/two-men-fighting-in-a-cage-5485446/"
+---
+
+UFC 335 takes place on 12 December 2026 in Las Vegas, with Charles Oliveira and Diego Lopes scheduled to headline. The UFC lists the event on Paramount+ in the United States.
+
+**The official event listing does not publish either headliner's contracted purse.** Before the event, any total compensation estimate should be clearly attributed and treated as unconfirmed.
+
+## What does a UFC fighter's pay consist of?
+
+Depending on their agreement, fighter earnings can include guaranteed show pay, a win payment, event bonuses, personal sponsorship and other contractual compensation. Some arrangements may be fixed while others are contingent. It is not safe to infer that all athletes use the same structure or receive a share of subscription revenue.
+
+| Hypothetical agreement | Guaranteed pay | Possible additional contractual pay | Gross if earned |
+|---|---:|---:|---:|
+| A | $50,000 | $50,000 | $100,000 |
+| B | $150,000 | $50,000 | $200,000 |
+| C | $500,000 | $0 | $500,000 |
+
+None of these scenarios is an estimate of pay for Oliveira, Lopes or any named fighter on the card. They show how contract structure changes reported totals.
+
+## UFC’s changing media-rights economics
+
+UFC’s parent company TKO reported $519.2m of UFC revenue for the third quarter of 2026, compared with $325.2m one year earlier.
+
+| UFC revenue category (USD millions) | Q3 2025 | Q3 2026 |
+|---|---:|---:|
+| Media rights, production and content | 200.5 | 332.8 |
+| Events and hospitality | 43.6 | 79.6 |
+| Partnerships and marketing | 70.8 | 91.3 |
+| Licensing and other consumer products | 10.3 | 15.5 |
+| Total | 325.2 | 519.2 |
+
+The increase in media revenue was $132.3m, equivalent to approximately 68% of the increase in total quarterly revenue. TKO attributes growth partly to the new distribution agreement beginning in January 2026 and changes in event volume.
+
+These are business-level disclosures. They do not tell us how much any UFC 335 participant will receive. Revenue is not profit or payroll, and the company’s total across multiple events cannot be attributed to one bout.
+
+## Why gross earnings are not the same as take-home pay
+
+A professional fighter may pay for a training camp, travel, coaching, management and other business expenses. Compensation may be taxed in more than one jurisdiction subject to the applicable rules. Private contract terms can also change the timing of payment.
+
+A publicised performance bonus, if confirmed after the event, would only establish that specific additional amount. It would not by itself establish the fighter's complete remuneration.
+
+We will update this article if reliable primary-source compensation information becomes available. The [MMA finance section](/sport/mma/) covers the business economics behind the fights.
+
+*Cover: Illustrative photograph of two athletes training in an MMA cage; not UFC 335 or either named fighter. Bruno Bueno / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/two-men-fighting-in-a-cage-5485446/).*

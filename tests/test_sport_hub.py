@@ -35,7 +35,7 @@ def test_sport_hub_build_navigation_sitemap_and_search(settings):
     (wealth / "club-accounts.md").write_text(
         "---\ntitle: Club Accounts Report\npillar: wealth\ndate: 2026-12-02\n"
         "canonical_path: /news/club-accounts/\nsummary: Example report.\n"
-        "tags: [news, football-finance]\nimage: /static/images/home-wealth.webp\n"
+        "tags: [news, football-finance]\nimage: /static/images/home-wealth.webp\nimage_alt: Example football finance test cover.\n"
         "---\nExample accounts.\n", encoding="utf-8")
     assert len(select_sport_articles(load_articles(settings.content_dir))) == 2
 

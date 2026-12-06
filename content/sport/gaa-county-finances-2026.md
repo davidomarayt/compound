@@ -1,0 +1,81 @@
+---
+title: "GAA County Finances 2026: Cork’s €16.9m Revenue and Donegal’s Surplus"
+seo_title: "GAA County Finances 2026: Cork’s €16.9m Revenue and Donegal’s Surplus"
+slug: "gaa-county-finances-2026"
+pillar: "sport"
+sport_category: "gaa"
+canonical_path: "/sport/gaa/gaa-county-finances-2026/"
+publication_status: "published"
+date: "2026-12-06"
+research_checked: "2026-12-06"
+editorial_review_status: "pending"
+summary: "Cork’s convention report and Donegal’s treasurer figures provide a first look at 2026 county finances, including revenue, profitability, cash and stadium debt."
+meta_description: "Cork’s convention report and Donegal’s treasurer figures provide a first look at 2026 county finances, including revenue, profitability, cash and stadium debt."
+tags: ["news","gaa","gaa-finance","county-accounts","ireland"]
+hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/0/0e/P%C3%A1irc_U%C3%AD_Chaoimh.jpg"
+hero_image_alt: "Páirc Uí Chaoimh in Cork, photographed on 28 July 2017, an archival view of the stadium."
+hero_image_credit: "Charlesolivercork / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); resized archival photograph, 28 July 2017."
+hero_image_source: "https://commons.wikimedia.org/wiki/File:P%C3%A1irc_U%C3%AD_Chaoimh.jpg"
+require_pinned_hero: true
+sources:
+- title: "Cork GAA — convention booklet announcement, 3 December 2026"
+  url: "https://gaacork.ie/2026/12/03/comhdhail-bhliantuil-2026-convention-booklet-and-arrangements/"
+- title: "Cork GAA — Convention Report 2026, PDF pages 87–88"
+  url: "https://gaacork.ie/wp-content/uploads/2026/12/gaa1016_2026.pdf"
+- title: "DonegalLive — treasurer report, 4 December 2026"
+  url: "https://www.donegallive.ie/sport/gaa/donegal-treasurer-report-to-convention-reveals-turnover-of-eur467m-9462218"
+- title: "Cover photograph and licence"
+  url: "https://commons.wikimedia.org/wiki/File:P%C3%A1irc_U%C3%AD_Chaoimh.jpg"
+---
+
+The December county convention season is giving a clearer picture of the economics of Gaelic games. Cork has published its 2026 convention booklet ahead of its 8 December meeting, while Donegal’s treasurer figures were reported on 4 December. This is the first instalment of Compound's county-finance comparison, **not a complete ranking of Ireland’s counties**.
+
+## Cork GAA: combined county board and stadium finances
+
+Cork’s combined financial summary covers the year ending 30 September 2026 and eliminates transactions between Cork County Board and Páirc Uí Chaoimh.
+
+| Combined figures (€000) | 2025 | 2026 |
+|---|---:|---:|
+| Revenue | 14,376 | 16,883 |
+| Costs excluding depreciation | 12,723 | 13,715 |
+| EBITDA | 1,653 | 3,168 |
+| Profit/(loss) before tax | −459 | 847 |
+| Cash and bank | 2,056 | 3,230 |
+| Total debt | 30,868 | 30,441 |
+| Net assets | 7,187 | 8,131 |
+
+Source: Cork GAA Convention Report 2026, financial summary. Amounts in thousands of euro.
+
+Revenue rose by €2.507m, or 17.4%, while costs excluding depreciation rose by €992,000, or 7.8%. EBITDA (earnings before interest, tax, depreciation and amortisation) increased by €1.515m, about 91.7%. The pre-tax result swung by €1.306m from loss to profit.
+
+The EBITDA margin increased from approximately 11.5% to 18.8%. That is a material improvement, but it does not mean the stadium's debt has disappeared. Interest, maintenance and scheduled repayments still affect cash available for other purposes.
+
+## County board versus stadium: why the scope matters
+
+The same report discloses county-board revenue of €8.436m and stadium revenue of €8.743m in the financial summary. Eliminating €296,000 of inter-company revenue produces the €16.883m combined figure. The report's narrative also gives a different stadium turnover figure; use the financial summary's consistent reporting scope for this comparison.
+
+The county board’s pre-tax result was €1.355m; the stadium result was a loss of €508,000. Combined profit was €847,000. The difference matters when comparing Cork with counties that have different stadium structures and reporting entities.
+
+Total reported debt was €30.441m, down €427,000 year on year. Cash increased by €1.174m. Cash at bank should not be treated as freely distributable surplus without examining restrictions and short-term liabilities.
+
+## Donegal: reported income exceeds €4.8 million
+
+DonegalLive reported total income of €4,865,703, expenditure of €4,354,938 and a surplus of €510,765, ahead of the county's 10 December convention. Turnover was separately reported as €4,671,019.
+
+| Metric | 2025 | 2026 |
+|---|---:|---:|
+| Total income | €3,997,937 | €4,865,703 |
+| Expenditure | €3,781,912 | €4,354,938 |
+| Surplus (income less expenditure) | €216,025 | €510,765 |
+
+Income increased by approximately 21.7%, expenditure by 15.1%. The implied surplus margin improved from 5.4% to 10.5%. These figures come from reporting on the treasurer's report, not a directly inspected full set of Donegal accounts.
+
+## What can we compare between counties?
+
+For future entries we will record year-end date, reporting entity, ordinary income, operating expenditure, surplus, stadium treatment, debt, and any relevant grants separately. We will not treat missing values as zero or publish a richest-counties ranking based on two differently scoped reports.
+
+A county can generate high income yet have large financing obligations; another can report modest turnover and a stronger surplus. The best comparisons use a consistent definition of income and expenditure.
+
+See [Compound’s GAA finance desk](/sport/gaa/) for further county and club financial analysis.
+
+*Cover: Páirc Uí Chaoimh in Cork, photographed on 28 July 2017, an archival view of the stadium. Charlesolivercork / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); resized archival photograph, 28 July 2017. [Original photo](https://commons.wikimedia.org/wiki/File:P%C3%A1irc_U%C3%AD_Chaoimh.jpg).*
