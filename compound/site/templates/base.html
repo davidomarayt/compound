@@ -28,7 +28,7 @@ if(choice==='granted')window.compoundStartAnalytics();})();
 </script>{% endif %}
 {% if ads_configured and not preview and not is_private_installer_portal and (ads_allowed is not defined or ads_allowed) %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ adsense.client }}" crossorigin="anonymous"></script>{% endif %}
 <link rel="stylesheet" href="/static/style.css?v=20261113-wmm">
-<link rel="stylesheet" href="/static/compound-club.css?v=9">
+<link rel="stylesheet" href="/static/compound-club.css?v=10">
 {% block post_styles %}{% endblock %}
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Compound" href="/feed.xml">
@@ -53,6 +53,10 @@ if(choice==='granted')window.compoundStartAnalytics();})();
   <a class="search-link" href="/search/" aria-label="Search Compound"><span>Explore the journal</span><span aria-hidden="true">⌕</span></a>
 </header>
 <main id="main" class="site-main">
+{# Keep the separate newsletter form outside calculator-specific DOM roots. #}
+{% if not preview and not is_private_installer_portal and (tools_page or wmm_page or (page is defined and (page.slug.endswith('-calculator') or page.slug in ['ireland-rent-map', 'rent-commute-map', 'sun-path-explorer', 'solar-roof-direction', 'solar-compare-quotes', 'pia-compare-fee-quotes', 'pia-daily-valuation', 'pia-invest-now-or-wait', 'pia-investment-eligibility', 'pia-vs-ordinary-investing', 'pia-vs-pension']))) %}
+  {% with variant="tool" %}{% include "_signup.html" %}{% endwith %}
+{% endif %}
 {% block content %}{% endblock %}
 </main>
 <footer class="site-footer">

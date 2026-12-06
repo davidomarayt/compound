@@ -8,7 +8,7 @@
   </div>
   {% endif %}
   <div class="club-signup-form">
-    {% if variant in ["home", "club", "article", "popup"] %}
+    {% if variant in ["home", "club", "article", "popup", "tool"] %}
     <form class="club-native" data-club-native data-club-placement="{{ variant }}" action="https://compound-newsletter-api.vercel.app/api/subscribe" method="post">
       <div class="club-fields">
         <label class="sr-only" for="club-email-{{ variant }}">Email address</label>

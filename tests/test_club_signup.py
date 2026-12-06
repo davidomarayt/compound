@@ -15,7 +15,7 @@ def render(variant):
 
 
 def test_native_signup_on_home_article_and_club():
-    for variant in ("home", "article", "club", "popup"):
+    for variant in ("home", "article", "club", "popup", "tool"):
         html = render(variant)
         assert html.count('data-club-native') == 1
         assert html.count('type="email"') == 1
@@ -62,7 +62,7 @@ def test_popup_reuses_native_signup_and_shared_layout():
     assert 'aria-label="The Compound Club newsletter" hidden' in base
     assert 'variant="popup"' in base
     assert '/static/compound-club-popup.js?v=1' in base
-    assert '/static/compound-club.css?v=9' in base
+    assert '/static/compound-club.css?v=10' in base
 
 
 def test_popup_is_nonmodal_and_tracks_only_accepted_requests():
@@ -73,3 +73,35 @@ def test_popup_is_nonmodal_and_tracks_only_accepted_requests():
     assert 'club_signup_accepted' in js
     assert "compound_analytics_consent') === 'granted'" in js
     assert js.index('result.ok !== true') < js.index("'club_signup_accepted'")
+
+
+def test_tool_signup_shared_layout_and_placement():
+    env = Environment(loader=FileSystemLoader(str(TEMPLATE_DIR)))
+    template = env.get_template("base.html")
+
+    def render_base(**kwargs):
+        return template.render(adsense={}, analytics={}, preview=False,
+                               site_identity_jsonld="{}", **kwargs)
+
+    tool_marker = 'data-club-placement="tool"'
+    for kwargs in (
+        {"tools_page": True}, {"wmm_page": True},
+        {"page": {"slug": "caffeine-calculator"}},
+        {"page": {"slug": "health-insurance-cost-comparison-calculator"}},
+        {"page": {"slug": "ireland-rent-map"}},
+        {"page": {"slug": "solar-roof-direction"}},
+        {"page": {"slug": "pia-vs-pension"}},
+    ):
+        html = render_base(**kwargs)
+        assert html.count(tool_marker) == 1
+        assert html.index('<main id="main"') < html.index(tool_marker) < html.index('</main>')
+        assert html.index(tool_marker) < html.index('data-club-placement="popup"')
+        assert html.count('id="club-email-tool"') == 1
+
+    assert tool_marker not in render_base()
+    for slug in ("club", "privacy", "solar-installer-portal", "solar-get-quotes", "solar-for-installers"):
+        assert tool_marker not in render_base(page={"slug": slug})
+    assert tool_marker not in template.render(adsense={}, analytics={}, preview=True,
+                                             tools_page=True, site_identity_jsonld="{}")
+
+    assert '.club-signup--tool' in (STATIC_DIR / "compound-club.css").read_text()
