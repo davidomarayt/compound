@@ -62,7 +62,7 @@ def test_built_discovery_and_crawler_access(settings):
     assert data['url'] in (out / 'sitemap.xml').read_text()
     assert '/finance/index.json' in (out / 'llms.txt').read_text()
     # The reader-facing landing page is a curated hub, not a long ungrouped list.
-    assert 'Make the numbers' in page and 'make sense.' in page
+    assert '<h1 id="finance-hero-title">Finance &amp; investing <em>in Ireland.</em></h1>' in page
     assert 'id="finance-pathways"' in page
     assert 'id="finance-tools"' in page
     assert 'id="finance-research"' in page
