@@ -41,3 +41,9 @@ This is a content *title and URL* catalogue, not evidence that all pages rank or
 - Before publishing a new manual article, assign a unique, topic-specific cover and social image. Prefer an original illustration or an approved attributed photograph. For a custom local cover, set `image`, `social_image`, `image_alt`, `image_credit`, `image_source` and `require_pinned_hero: true`; ensure the asset actually exists before the news-image processor runs. Stock photos use the separately supported `hero_image_url` and approved credit fields.
 - The pipeline must fail the build, rather than show a generic placeholder, if a required pinned image is absent or invalid.
 - Verify the rendered article cover AND actual Open Graph/Twitter image after building, not just the markdown image description. These checks are part of publication, not optional polish.
+
+## Sport finance desk
+
+- `/sport/` covers the business, economics and personal-finance aspects of sport, with an Irish audience in mind. Cover club and league finances, athlete compensation, transfers and salary rules, broadcasting and sponsorship, sports companies, public funding, venue economics and the cost of participation. Do not publish general match reports, results or transfer rumours without a substantive financial angle.
+- New dedicated coverage belongs in `content/sport/` with `pillar: sport`. Its default canonical route is `/sport/<slug>/`; use `tags: [news, ...]` for timely news. Use the existing editorial photo and duplication rules, including a verified topic-specific pinned photo for manual news. Do not use generic sports or finance images as substitutes.
+- Existing finance-related articles remain at their canonical routes and appear on the hub through explicit sports-finance tags such as `football-finance` or `sport-finance`. Do not duplicate or move existing coverage merely to populate the new hub.

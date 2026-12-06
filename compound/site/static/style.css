@@ -2287,3 +2287,10 @@ input,select,textarea,button{max-width:100%}
   .pillar-nav{justify-content:flex-start;gap:23px;overflow-x:auto;scrollbar-width:thin;white-space:nowrap;padding-bottom:5px}
   .pillar-nav a{flex-shrink:0}
 }
+
+/* Sport is a finance desk; keep the existing Wealth colour and mobile scroll navigation. */
+:root { --sport: var(--wealth); }
+.category-sport { color: var(--sport); }
+@media (min-width:761px) {
+  .pillar-nav { gap: clamp(14px, 1.7vw, 26px); flex-wrap: wrap; }
+}

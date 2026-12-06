@@ -38,9 +38,10 @@ from compound.site.incremental import ArticleRenderCache, render_key
 from compound.site.earnings_archive import prepare_recent_earnings
 from compound.site.earnings_seo import PRIORITY as EARNINGS_SEO_PRIORITY, ORDER as EARNINGS_SEO_ORDER, build_earnings_seo, fiscal_period_display
 
-PILLARS = ["health", "wealth", "happiness"]
-PILLAR_LABELS = {"wealth": "Wealth", "health": "Health", "happiness": "Life"}
-PILLAR_PUBLIC_SLUGS = {"wealth": "wealth", "health": "health", "happiness": "life"}
+PILLARS = ["health", "wealth", "happiness", "sport"]
+PILLAR_LABELS = {"wealth": "Wealth", "health": "Health", "happiness": "Life", "sport": "Sport"}
+PILLAR_PUBLIC_SLUGS = {"wealth": "wealth", "health": "health", "happiness": "life", "sport": "sport"}
+SPORT_FINANCE_TAGS = frozenset({"sport-finance", "sports-finance", "football-finance", "sport-business", "sports-business", "sport-economics", "sports-economics"})
 
 MEDICINES_HUB_URL = "/health/medicines/"
 
@@ -286,6 +287,7 @@ PILLAR_BLURBS = {
     "wealth": "Irish tax credits, grants, pensions and money, explained for the person paying.",
     "health": "What the evidence actually says, without the hype.",
     "happiness": "Slower pieces on living well: relationships, habits, attention, and what the research says.",
+    "sport": "The money behind sport: club finances, athlete earnings, sponsorship, investment and the cost of taking part.",
 }
 HERE = Path(__file__).parent
 FRONT_MATTER = re.compile(r"^---\s*\n(.*?)\n---\s*\n?", re.DOTALL)
@@ -629,6 +631,17 @@ def load_articles(content_dir: Path) -> list[Article]:
                 arts.append(a)
     arts.sort(key=lambda a: (a.date, a.slug), reverse=True)
     return arts
+
+
+def select_sport_articles(articles: list[Article]) -> list[Article]:
+    """Collect sports-finance coverage without moving established canonical URLs.
+
+    General sports or exercise tags alone are deliberately not sufficient.
+    """
+    return sorted(
+        (a for a in articles if a.pillar == "sport" or SPORT_FINANCE_TAGS.intersection(a.tags)),
+        key=lambda a: (a.date, a.slug), reverse=True,
+    )
 
 
 def load_pages(content_dir: Path) -> list[Page]:
@@ -1116,7 +1129,7 @@ def _redirect_html(target: str, site_base_url: str = "") -> str:
 
 def related(article: Article, all_articles: list[Article], n: int = 3) -> list[Article]:
     """Choose related stories using specific topic tags and shared calculator intent."""
-    generic_tags = {"news", "ireland", "wealth", "health", "happiness"}
+    generic_tags = {"news", "ireland", "wealth", "health", "happiness", "sport"}
     tags = set(article.tags) - generic_tags
     tools = set(article.related_tools)
     scored = []
@@ -1801,7 +1814,15 @@ def build_site(settings: Settings) -> dict:
                        entry=entry, directory=conditions, conditions_url=conditions_url,
                        related_medicines=medicines_by_condition.get(entry["url"], [])))
 
+    sport_articles = select_sport_articles(articles)
+    sport_news = [a for a in sport_articles if a in news_articles]
+    sport_guides = [a for a in sport_articles if a not in news_articles]
     for p in PILLARS:
+        if p == "sport":
+            _write(out / "sport" / "index.html", env.get_template("sport_hub.html").render(
+                title="Sport Finance", pillar="sport", sport_page=True,
+                sport_news=sport_news, sport_guides=sport_guides))
+            continue
         if p == "happiness":
             # Public branding moved from /happiness/ to /life/. GitHub Pages
             # cannot emit per-path HTTP 301 responses, so keep the legacy route
@@ -2016,6 +2037,15 @@ def build_site(settings: Settings) -> dict:
          "image": a.image, "reading_minutes": a.reading_minutes, "date_label": long_date(a.date)}
         for a in articles
     ]
+    index.insert(0, {
+        "title": "Sport Finance — The Business of Sport",
+        "url": "/sport/", "pillar": "Sport",
+        "date": max((a.date.isoformat() for a in sport_articles), default=""),
+        "summary": PILLAR_BLURBS["sport"],
+        "tags": ["sport", "sports finance", "football finance", "GAA", "rugby", "sponsorship", "athlete earnings"],
+        "description": PILLAR_BLURBS["sport"],
+        "image": "", "reading_minutes": 2, "date_label": "Sport finance hub",
+    })
     for pg in pages:
         if pg.slug == "solar" or pg.slug.startswith("solar-"):
             index.insert(0, {

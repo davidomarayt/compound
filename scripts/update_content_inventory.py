@@ -9,10 +9,10 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 HOST = "https://compound.ie"
-PILLARS = (("health", "Health"), ("wealth", "Wealth"), ("happiness", "Life"))
+PILLARS = (("health", "Health"), ("wealth", "Wealth"), ("happiness", "Life"), ("sport", "Sport"))
 HUBS = (
     ("Home", "/"), ("Health", "/health/"), ("Wealth", "/wealth/"), ("Life", "/life/"),
-    ("News", "/news/"), ("Tools and Calculators", "/tools/"), ("Stocks Directory", "/stocks/"),
+    ("News", "/news/"), ("Sport Finance", "/sport/"), ("Tools and Calculators", "/tools/"), ("Stocks Directory", "/stocks/"),
     ("Company Earnings and Financial Results", "/wealth/earnings/"),
     ("Private Company Research Directory", "/companies/"), ("PIA Centre", "/pia/"),
     ("PIA Providers", "/pia/providers/"), ("Search", "/search/"),
@@ -149,7 +149,7 @@ def build():
         f"- Private-company directory profiles: {len(private)}",
         f"- Draft or unpublished editorial files: {len(drafts)}", "",
     ]
-    for pillar in ("Health", "Wealth", "Life"):
+    for pillar in ("Health", "Wealth", "Life", "Sport"):
         subset = ordered(x for x in articles if x["category"] == pillar)
         lines += [f"## {pillar} articles and guides — {len(subset)}", ""]
         lines += ["- " + link(x) for x in subset] + [""]

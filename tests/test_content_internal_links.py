@@ -18,7 +18,7 @@ LINK = re.compile(r"\]\((/[^)\s#?]*)|href=[\"'](/[^\"'\s#?]*)")
 # Hubs and directories built from data rather than from a Markdown file.
 GENERATED_HUBS = {
     "/", "/finance/", "/search/", "/tools/", "/news/", "/pia/", "/pia/providers/",
-    "/wealth/earnings/", "/stocks/", "/companies/", "/life/", "/health/",
+    "/wealth/earnings/", "/stocks/", "/companies/", "/life/", "/health/", "/sport/",
     "/health/medicines/", "/wheres-my-money/", "/wealth/",
     "/compound-interest-calculator/", "/bmi-calculator/",
 }

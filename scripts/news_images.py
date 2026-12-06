@@ -164,6 +164,7 @@ def default_query(meta: dict[str, Any]) -> str:
         "wealth": "finance economy money",
         "health": "healthcare research medicine",
         "happiness": "community lifestyle wellbeing",
+        "sport": "sports stadium business",
     }.get(pillar, "Ireland news")
     useful = " ".join(tags[:3]).strip()
     return useful or generic
@@ -772,7 +773,7 @@ def main() -> int:
 
     api_key = os.getenv("PEXELS_API_KEY", "").strip()
     changed = 0
-    for pillar in ("health", "wealth", "happiness"):
+    for pillar in ("health", "wealth", "happiness", "sport"):
         directory = CONTENT / pillar
         if not directory.exists():
             continue

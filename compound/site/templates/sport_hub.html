@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block head_title %}Sport Finance &amp; the Business of Sport | Compound Ireland{% endblock %}
+{% block meta %}<meta name="description" content="Explore the money behind sport: club finances, football economics, GAA and rugby funding, athlete earnings, sponsorship and the cost of taking part in Ireland.">{% endblock %}
+{% block head %}
+<link rel="canonical" href="{{ site_url }}/sport/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Compound Sport — The money behind sport">
+<meta property="og:description" content="Independent reporting and practical guides on the business, economics and personal finances of sport.">
+<meta property="og:url" content="{{ site_url }}/sport/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"Compound Sport Finance","url":{{ (site_url ~ '/sport/')|tojson }},"description":"The money behind sport: club finances, athlete earnings, sponsorship, investment and the cost of taking part.","inLanguage":"en-IE","isPartOf":{"@type":"WebSite","name":"Compound","url":{{ (site_url ~ '/')|tojson }}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":{{ (site_url ~ '/')|tojson }}},{"@type":"ListItem","position":2,"name":"Sport","item":{{ (site_url ~ '/sport/')|tojson }}}]}]}</script>
+{% endblock %}
+{% block content %}
+<section class="news-hero">
+  <p class="eyebrow">COMPOUND SPORT / BUSINESS &amp; ECONOMICS</p>
+  <h1>The money<br>behind <em>sport.</em></h1>
+  <p>Follow the finances of the games we love. From Irish clubs and the cost of playing to global teams, athlete earnings, sponsorship and the companies that power sport.</p>
+  <div class="news-principles"><span>Business of sport</span><span>Money &amp; investment</span><span>Irish context</span></div>
+</section>
+{% if sport_news %}
+<div class="section-heading news-list-heading"><div><p class="eyebrow">LATEST ANALYSIS</p><h2>Sport finance news.</h2></div><span>{{ sport_news|length }} {% if sport_news|length == 1 %}story{% else %}stories{% endif %}</span></div>
+<div class="story-grid news-story-grid">{% for a in sport_news %}{% include "_card.html" %}{% endfor %}</div>
+{% endif %}
+{% if sport_guides %}
+<div class="section-heading collection-heading"><div><p class="eyebrow">THE BIGGER PICTURE</p><h2>Sport finance guides.</h2></div><span>{{ sport_guides|length }} {% if sport_guides|length == 1 %}guide{% else %}guides{% endif %}</span></div>
+<div class="story-grid">{% for a in sport_guides %}{% include "_card.html" %}{% endfor %}</div>
+{% endif %}
+<section class="editorial-note">
+  <div><p class="eyebrow">FOLLOW THE MONEY</p><h2>How to read the finances of sport.</h2>
+  <p><strong>Clubs and leagues:</strong> Revenue from media rights, matchdays and commercial deals is not the same as profit. Compare wages, player costs, debt and cash flow before judging how sustainable a club is.</p>
+  <p><strong>Athletes and investment:</strong> Separate guaranteed pay from bonuses, reported sponsorship and estimated net worth. For listed sports businesses, distinguish operating results from changes in share price. Explore our <a href="/stocks/">stock research directory</a> for company-specific financial context.</p>
+  <p><strong>Irish sport and household costs:</strong> Look beyond the headline membership fee. Equipment, travel, insurance and coaching can all change the cost of a season. When assessing public funding, distinguish a one-off capital grant from recurring support.</p>
+  <p>Our focus is financial reporting and analysis, not scores, match previews or betting tips.</p></div>
+</section>
+{% with slot=adsense.slots.feed, name="feed" %}{% include "_ad.html" %}{% endwith %}
+{% with variant="home" %}{% include "_signup.html" %}{% endwith %}
+{% endblock %}
