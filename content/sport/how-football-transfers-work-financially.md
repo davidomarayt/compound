@@ -1,0 +1,61 @@
+---
+title: "How Do Football Transfers Work Financially? Fees, Wages and Amortisation"
+seo_title: "How Do Football Transfers Work Financially? Fees, Wages and Amortisation"
+slug: "how-football-transfers-work-financially"
+pillar: "sport"
+sport_category: "football"
+canonical_path: "/sport/football/how-football-transfers-work-financially/"
+publication_status: "published"
+date: "2026-12-06"
+research_checked: "2026-12-06"
+editorial_review_status: "pending"
+summary: "A €100 million transfer is not necessarily a €100 million expense in year one. Understand instalments, player registration assets, profit on sales and UEFA's five-year limit."
+meta_description: "A €100 million transfer is not necessarily a €100 million expense in year one. Understand instalments, player registration assets, profit on sales and UEFA's five-year limit."
+tags: ["football-finance","football-transfers","explainer"]
+hero_image_url: "https://images.pexels.com/photos/46792/pexels-photo-46792.jpeg?auto=compress&cs=tinysrgb&w=1600"
+hero_image_alt: "Illustrative football on a grass pitch."
+hero_image_credit: "Pixabay / Pexels License (https://www.pexels.com/license/); resized editorial photograph."
+hero_image_source: "https://www.pexels.com/photo/soccerball-on-wide-green-grass-field-46792/"
+require_pinned_hero: true
+sources:
+- title: "UEFA 2026 financial sustainability regulations, Annex G.3"
+  url: "https://documents.uefa.com/r/UEFA-Club-Licensing-and-Financial-Sustainability-Regulations-2026/G.3-Accounting-requirements-for-the-permanent-transfer-of-a-player-s-registration-Online"
+- title: "UEFA 2026 financial sustainability regulations, Annex G.4"
+  url: "https://documents.uefa.com/r/UEFA-Club-Licensing-and-Financial-Sustainability-Regulations-2026/G.4-Accounting-requirements-for-the-temporary-transfer-of-a-player-s-registration-Online"
+- title: "Premier League financial system explained"
+  url: "https://www.premierleague.com/en/news/4467022/new-premier-league-financial-system-explained"
+- title: "Cover photograph and licence"
+  url: "https://www.pexels.com/photo/soccerball-on-wide-green-grass-field-46792/"
+---
+
+A football club can agree a transfer fee today, pay the selling club over several years and recognise the cost over a different period in its accounts. Those three events are related but are not interchangeable. This distinction matters especially in the January transfer window, when clubs are trying to build squads without breaching financial rules.
+
+## What happens when a club buys a player?
+
+Under UEFA's 2026 financial sustainability regulations, clubs that capitalise a player's registration treat eligible directly attributable acquisition costs as an intangible asset. The registration is then amortised from acquisition over the original contract, subject to UEFA's maximum five-year period. The player is not an asset owned by the club; it is the contractual registration right that is recognised.
+
+Consider an illustrative £100 million registration on a five-year contract. Assume £40 million is payable immediately and £20 million in each of the next three years.
+
+| Year | Transfer cash paid | Amortisation | Registration carrying value at year end |
+|---|---:|---:|---:|
+| 1 | £40m | £20m | £80m |
+| 2 | £20m | £20m | £60m |
+| 3 | £20m | £20m | £40m |
+| 4 | £20m | £20m | £20m |
+| 5 | £0 | £20m | £0 |
+
+The cash payments total £100m, as does the amortisation. They simply follow different schedules. This simplified example excludes contingent fees, financing, impairment and agent charges.
+
+## Why selling a player can produce an accounting profit
+
+If the player is sold at the end of year two for £75m, the registration has an illustrative carrying value of £60m. The disposal produces £15m of accounting profit before transaction costs, even though the club originally paid £100m. A homegrown player may have little or no capitalised registration value, so a sale can create a much larger accounting gain relative to proceeds. That is one reason the academy is financially valuable.
+
+Salary is different again. A £200,000 weekly wage represents approximately £10.4m gross per 52-week year before bonuses and employer costs. The annual squad cost in the simplified example therefore includes £20m amortisation plus £10.4m wages, rather than only the original transfer headline.
+
+## Loans, add-ons and contract extensions
+
+Loan fees and wage sharing depend on the agreement. An obligation to buy can change accounting treatment compared with an ordinary temporary loan. UEFA also requires impairment review where a registration may no longer be recoverable at its carrying value. Contract extensions are subject to specific amortisation requirements; a club cannot assume that a longer contract automatically creates unlimited extra room.
+
+Follow [January 2027 transfer-window spending rules](/sport/football/january-transfer-window-2027-spending-rules/) for the domestic framework and [football finance](/sport/football/) for more analysis. Financial room under a league rule is not the same as cash available to spend.
+
+*Cover: Illustrative football on a grass pitch. Pixabay / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/soccerball-on-wide-green-grass-field-46792/).*

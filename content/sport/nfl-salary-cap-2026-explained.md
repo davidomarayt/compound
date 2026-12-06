@@ -1,0 +1,67 @@
+---
+title: "NFL Salary Cap 2026 Explained: $301.2 Million and How Contracts Work"
+seo_title: "NFL Salary Cap 2026 Explained: $301.2 Million and How Contracts Work"
+slug: "nfl-salary-cap-2026-explained"
+pillar: "sport"
+sport_category: "american-football"
+canonical_path: "/sport/american-football/nfl-salary-cap-2026-explained/"
+publication_status: "published"
+date: "2026-12-06"
+research_checked: "2026-12-06"
+editorial_review_status: "pending"
+summary: "The NFL cap has crossed $300m per club for the first time. Explore the history, contract accounting, signing bonuses and the difference between cash paid and cap charges."
+meta_description: "The NFL cap has crossed $300m per club for the first time. Explore the history, contract accounting, signing bonuses and the difference between cash paid and cap charges."
+tags: ["nfl-finance","american-football","salary-cap","explainer"]
+hero_image_url: "https://images.pexels.com/photos/28239821/pexels-photo-28239821.jpeg?auto=compress&cs=tinysrgb&w=1600"
+hero_image_alt: "Illustrative American football helmet on a floodlit field."
+hero_image_credit: "K / Pexels License (https://www.pexels.com/license/); resized editorial photograph."
+hero_image_source: "https://www.pexels.com/photo/a-football-helmet-on-a-field-at-night-28239821/"
+require_pinned_hero: true
+sources:
+- title: "NFL official salary-cap history"
+  url: "https://www.nfl.com/news/nfl-salary-cap"
+- title: "NFL 2026 free agency questions and answers"
+  url: "https://media.nfl.com/football-information/2026/news/franchise-and-transition-players-named/2026-nfl-free-agency-questions---answers-"
+- title: "NFL Football Operations contract language"
+  url: "https://operations.nfl.com/calendar-events/nfl-free-agency/contract-language"
+- title: "Cover photograph and licence"
+  url: "https://www.pexels.com/photo/a-football-helmet-on-a-field-at-night-28239821/"
+---
+
+The NFL's 2026 salary cap is $301.2m per club, up $22m from 2025. This marks the first time the league's base cap has exceeded $300m. The headline number governs team contract accounting, rather than representing an identical annual cash payroll for every club.
+
+## How the cap has grown
+
+| Season | Base cap per club |
+|---|---:|
+| 2020 | $198.2m |
+| 2021 | $182.5m |
+| 2022 | $208.2m |
+| 2023 | $224.8m |
+| 2024 | $255.4m |
+| 2025 | $279.2m |
+| 2026 | $301.2m |
+
+Source: NFL official salary-cap history. The 2026 increase is approximately 7.9% year-on-year. Relative to 2020, the base cap is about 52% higher, despite the intervening pandemic-era decline in 2021.
+
+## Cash salary and cap charge are different
+
+A contract can combine base salary, signing bonuses, performance incentives and other compensation. Signing-bonus accounting can spread the cap recognition over eligible contract years even if the cash is paid earlier.
+
+Consider an illustrative four-year deal with a $20m signing bonus and $5m base salary in each year. Under a simplified four-year proration with no other adjustments, the signing bonus contributes $5m annually to the cap. The annual cap charge is then $10m, whereas first-year cash paid could be $25m if the bonus is paid immediately. Total four-year cash is $40m and total illustrative cap charges also equal $40m.
+
+If the player leaves early, unrecognised bonus amounts can produce a future cap charge even if the player is no longer on the roster. The timing depends on the actual transaction and contractual rules.
+
+## Why teams have different available room
+
+The NFL's 2026 free agency guidance confirms that clubs can carry forward unused cap room from the prior year under the applicable procedure. Thus a team's adjusted cap can differ from the published base amount. Existing contracts, restructures, roster changes and dead-money charges determine remaining space.
+
+A large contract's announced total value is not necessarily fully guaranteed, and an extension that reduces the current cap charge may push charges into future seasons. Analyse the guarantee terms and the year-by-year figures rather than assuming the advertised average is payable immediately.
+
+## Why it matters for fans and the business
+
+As the cap grows, a larger nominal player contract does not automatically represent a larger share of the team's permitted salary budget. A $30m annual charge equals roughly 10% of the 2026 base cap. Compare contract size as a share of the cap across seasons for a more meaningful perspective.
+
+See [Super Bowl 2027 player prize money](/sport/american-football/super-bowl-2027-player-prize-money/) for postseason payments and [American football finance](/sport/american-football/) for related analysis.
+
+*Cover: Illustrative American football helmet on a floodlit field. K / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/a-football-helmet-on-a-field-at-night-28239821/).*

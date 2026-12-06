@@ -1,0 +1,60 @@
+---
+title: "PDC Order of Merit Explained: Prize Money, Rankings and the 104-Week Rule"
+seo_title: "PDC Order of Merit Explained: Prize Money, Rankings and the 104-Week Rule"
+slug: "pdc-order-of-merit-how-it-works"
+pillar: "sport"
+sport_category: "darts"
+canonical_path: "/sport/darts/pdc-order-of-merit-how-it-works/"
+publication_status: "published"
+date: "2026-12-06"
+research_checked: "2026-12-06"
+editorial_review_status: "pending"
+summary: "Professional darts rankings use eligible prize money, not simply tournament points. Understand the rolling 104-week world ranking, prize expiry, unranked events and the PDPA levy."
+meta_description: "Professional darts rankings use eligible prize money, not simply tournament points. Understand the rolling 104-week world ranking, prize expiry, unranked events and the PDPA levy."
+tags: ["darts-finance","pdc","order-of-merit","explainer"]
+hero_image_url: "https://images.pexels.com/photos/8763241/pexels-photo-8763241.jpeg?auto=compress&cs=tinysrgb&w=1600"
+hero_image_alt: "Illustrative close-up of darts embedded in a dartboard."
+hero_image_credit: "Kevin Malik / Pexels License (https://www.pexels.com/license/); resized editorial photograph."
+hero_image_source: "https://www.pexels.com/photo/darts-on-a-dartboard-8763241/"
+require_pinned_hero: true
+sources:
+- title: "Official PDC 2026 rankings rules, sections 2 and 3"
+  url: "https://tickets.pdc.tv/rankings/pdc-rankings-rules"
+- title: "Cover photograph and licence"
+  url: "https://www.pexels.com/photo/darts-on-a-dartboard-8763241/"
+---
+
+Professional darts has an unusual financial ranking system. The PDC World Ranking, also known by its sponsored title Werner Rankings Ladder, is based on eligible prize money from ranking events over a rolling 104-week period. A player can therefore win a tournament, increase career earnings and still see ranking money fall if an older result expires.
+
+## How the rolling calculation works
+
+Under the PDC's 2026 rules, eligible prize money is credited when the tournament concludes and normally drops out 104 weeks after it was won. The rules also ensure a Premier Event cannot count three times. This makes the ranking sensitive to the prize funds a player is defending, not only to current form.
+
+Suppose a hypothetical player starts with £500,000 of ranking money, including an old £100,000 tournament result due to expire.
+
+| New eligible result | Old result expires | New illustrative ranking total |
+|---|---:|---:|
+| £15,000 | £100,000 | £415,000 |
+| £50,000 | £100,000 | £450,000 |
+| £100,000 | £100,000 | £500,000 |
+| £200,000 | £100,000 | £600,000 |
+
+This explains why a successful run does not always improve a player's place immediately. Other players' gains and expiries also affect the ranking position.
+
+## Which tournaments count?
+
+The official 2026 rules separate Premier Ranked events, Premier Invitational events, ProTour events and other categories. The World Championship, World Matchplay and UK Open are examples of ranked Premier events. The Premier League, World Series Finals and World Cup are classified as invitational events. Their payments should not automatically be included in the main world-ranking total.
+
+There are also other ranking lists with their own eligibility and qualification arrangements, including those used for ProTour or specific events. The list relevant to a particular qualification cut-off is not necessarily identical to the headline world ranking.
+
+## Does ranking money equal the player's bank balance?
+
+No. Rankings record eligible prize-money totals under the rules. They exclude other possible commercial income and are not a net-worth estimate. The PDC rules also specify a 2% levy on prize money in its events, excluding sanctioned affiliate tours, paid to the PDPA through deductions. A hypothetical £100,000 applicable prize is therefore subject to a £2,000 levy before considering taxes and other costs.
+
+Travel, accommodation, management arrangements, sponsorship and personal finances are separate. A player's published ranking figure should not be represented as career earnings or take-home pay.
+
+## Why this matters at the World Championship
+
+With a large tournament purse, the World Championship can significantly affect the ranking when prizes are credited and older results roll off. Read the [2027 World Championship prize-money breakdown](/sport/darts/world-darts-championship-prize-money-2027/) for announced amounts. Follow [darts finance](/sport/darts/) for more on the financial side of the sport.
+
+*Cover: Illustrative close-up of darts embedded in a dartboard. Kevin Malik / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/darts-on-a-dartboard-8763241/).*
