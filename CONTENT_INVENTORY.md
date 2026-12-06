@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 549
+- Published editorial articles and guides: 552
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -118,7 +118,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 426
+## Wealth articles and guides — 429
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [40,000 squishy toys stopped at Irish border: what to check before Christmas](https://compound.ie/news/ireland-squishy-toys-ccpc-warning-refund-rights-2026/)
@@ -196,6 +196,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Census 2027 Jobs: Deadline Extended to 11 December in Selected Areas](https://compound.ie/news/census-2027-field-support-officer-jobs/)
 - [Chagee’s company-owned tea shops supplied 88% of its extra revenue. Is the change worth the cost?](https://compound.ie/wealth/chagee-company-owned-store-growth/)
 - [Changing Jobs and Pension Transfers in Ireland](https://compound.ie/wealth/changing-jobs-transfer-pension-ireland/)
+- [ChargePoint reached positive adjusted EBITDA. Has it solved cash conversion?](https://compound.ie/wealth/chargepoint-adjusted-ebitda-cash-conversion/)
 - [ChatGPT Space Comes to Plus: Can Collaboration Turn OpenAI's Consumer Users Into Teams?](https://compound.ie/wealth/openai-chatgpt-space-plus-rollout-collaboration-economics/)
 - [ChatGPT's Shared Usage Meter: Why OpenAI Is Turning Subscriptions Into Compute Budgets](https://compound.ie/wealth/openai-chatgpt-shared-usage-allowance-codex-metering-economics/)
 - [ChatGPT, Claude or Gemini: Which AI subscription is worth paying for in Ireland?](https://compound.ie/ai/ai-subscriptions-ireland/)
@@ -212,6 +213,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Clonmel Credit Union’s 20% rebate: what members should expect on 4 December](https://compound.ie/news/clonmel-credit-union-rebate/)
 - [Closing on a House in Ireland: Keys, First Payments and What Comes Next](https://compound.ie/wealth/closing-buying-home-ireland/)
 - [ConocoPhillips Returned 45% of Cash Flow. How Durable Is It When Price Does the Work?](https://compound.ie/wealth/conocophillips-cash-flow-shareholder-returns/)
+- [CooperCompanies’ EPS rose 65%. The operating business did not.](https://compound.ie/wealth/coopercompanies-eps-tax-benefit-operating-profit/)
 - [Could diesel prices in Ireland fall by 8c a litre? What the G7 oil release means for motorists](https://compound.ie/news/g7-oil-release-diesel-prices-ireland/)
 - [CVS Plans to Split in Two. Do the Segment Economics Support the Separation?](https://compound.ie/wealth/cvs-separation-segment-economics/)
 - [D.R. Horton Returned $4.1 Billion as Home Demand Softened. Can It Continue?](https://compound.ie/wealth/dr-horton-cash-returns-land-control/)
@@ -264,6 +266,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Government considers extending petrol and diesel excise cuts into spring](https://compound.ie/news/petrol-diesel-excise-cuts-ev-costs-ireland/)
 - [Government revises public sector pay offer ahead of 12 November strike](https://compound.ie/wealth/ireland-public-sector-strike-pay-deal-budget-2027/)
 - [GTA 6 Release: How Many Copies Could It Sell and What Does It Mean for TTWO?](https://compound.ie/wealth/ttwo-gta-6-entertainment-launch-revenue/)
+- [Guidewire’s $1.7bn deal points to $85m of expected ARR. What must it deliver?](https://compound.ie/wealth/guidewire-hyperexponential-acquisition-economics/)
 - [Health Insurance in Ireland: Costs, Cover & How to Choose a Plan](https://compound.ie/wealth/health-insurance-ireland/)
 - [Health insurance prices are rising — but some plan benefits are being cut](https://compound.ie/news/health-insurance-price-rises-benefit-cuts-ireland/)
 - [Heat Pumps in Ireland: Costs, Grants, Running Costs & Suitability](https://compound.ie/wealth/heat-pumps-ireland/)

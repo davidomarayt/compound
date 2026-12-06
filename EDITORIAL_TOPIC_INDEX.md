@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 549 published articles and guides, 69 tools,
+**Included:** 552 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -104,6 +104,7 @@ For the complete register (including 510+ company profiles), open
 - [Census 2027 Jobs: Deadline Extended to 11 December in Selected Areas](https://compound.ie/news/census-2027-field-support-officer-jobs/) — **Wealth**
 - [Chagee’s company-owned tea shops supplied 88% of its extra revenue. Is the change worth the cost?](https://compound.ie/wealth/chagee-company-owned-store-growth/) — **Wealth**
 - [Changing Jobs and Pension Transfers in Ireland](https://compound.ie/wealth/changing-jobs-transfer-pension-ireland/) — **Wealth**
+- [ChargePoint reached positive adjusted EBITDA. Has it solved cash conversion?](https://compound.ie/wealth/chargepoint-adjusted-ebitda-cash-conversion/) — **Wealth**
 - [ChatGPT Space Comes to Plus: Can Collaboration Turn OpenAI's Consumer Users Into Teams?](https://compound.ie/wealth/openai-chatgpt-space-plus-rollout-collaboration-economics/) — **Wealth**
 - [ChatGPT's Shared Usage Meter: Why OpenAI Is Turning Subscriptions Into Compute Budgets](https://compound.ie/wealth/openai-chatgpt-shared-usage-allowance-codex-metering-economics/) — **Wealth**
 - [ChatGPT, Claude or Gemini: Which AI subscription is worth paying for in Ireland?](https://compound.ie/ai/ai-subscriptions-ireland/) — **Wealth**
@@ -123,6 +124,7 @@ For the complete register (including 510+ company profiles), open
 - [Closing on a House in Ireland: Keys, First Payments and What Comes Next](https://compound.ie/wealth/closing-buying-home-ireland/) — **Wealth**
 - [ConocoPhillips Returned 45% of Cash Flow. How Durable Is It When Price Does the Work?](https://compound.ie/wealth/conocophillips-cash-flow-shareholder-returns/) — **Wealth**
 - [Continuous combined HRT: how do I keep track of both hormones?](https://compound.ie/health/medicines/continuous-combined-hrt/) — **Health**
+- [CooperCompanies’ EPS rose 65%. The operating business did not.](https://compound.ie/wealth/coopercompanies-eps-tax-benefit-operating-profit/) — **Wealth**
 - [Could diesel prices in Ireland fall by 8c a litre? What the G7 oil release means for motorists](https://compound.ie/news/g7-oil-release-diesel-prices-ireland/) — **Wealth**
 - [Creatine in Ireland: what it does, how to take it and what to watch](https://compound.ie/health/creatine-benefits-dosage-safety-ireland/) — **Health**
 - [CVS Plans to Split in Two. Do the Segment Economics Support the Separation?](https://compound.ie/wealth/cvs-separation-segment-economics/) — **Wealth**
@@ -185,6 +187,7 @@ For the complete register (including 510+ company profiles), open
 - [Government considers extending petrol and diesel excise cuts into spring](https://compound.ie/news/petrol-diesel-excise-cuts-ev-costs-ireland/) — **Wealth**
 - [Government revises public sector pay offer ahead of 12 November strike](https://compound.ie/wealth/ireland-public-sector-strike-pay-deal-budget-2027/) — **Wealth**
 - [GTA 6 Release: How Many Copies Could It Sell and What Does It Mean for TTWO?](https://compound.ie/wealth/ttwo-gta-6-entertainment-launch-revenue/) — **Wealth**
+- [Guidewire’s $1.7bn deal points to $85m of expected ARR. What must it deliver?](https://compound.ie/wealth/guidewire-hyperexponential-acquisition-economics/) — **Wealth**
 - [Health for a 100-Year Life: Staying Capable, Connected and Well](https://compound.ie/health/health-for-a-100-year-life/) — **Health**
 - [Health Insurance in Ireland: Costs, Cover & How to Choose a Plan](https://compound.ie/wealth/health-insurance-ireland/) — **Wealth**
 - [Health insurance prices are rising — but some plan benefits are being cut](https://compound.ie/news/health-insurance-price-rises-benefit-cuts-ireland/) — **Wealth**
