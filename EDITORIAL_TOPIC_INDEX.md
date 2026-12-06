@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 586 published articles and guides, 69 tools,
+**Included:** 598 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -43,6 +43,7 @@ For the complete register (including 510+ company profiles), open
 - [An Post now lets you send small tracked parcels from 2,600 postboxes](https://compound.ie/news/an-post-postbox-drop-off-small-parcels-2026/) — **Wealth**
 - [Analog Devices Plans to More Than Double Capital Spending. Can Cash Returns Keep Pace?](https://compound.ie/wealth/analog-devices-capex-cash-returns/) — **Wealth**
 - [Anduril and HD Hyundai Built a 600-Tonne Autonomous Ship. Who Will Pay for a Fleet?](https://compound.ie/wealth/anduril-hd-hyundai-asv-alpha-navy-procurement-economics/) — **Wealth**
+- [Anthony Cacace vs Nick Ball: Belfast fight purse, tickets and boxing economics](https://compound.ie/sport/boxing/anthony-cacace-nick-ball-fight-purse/) — **Sport**
 - [Anthropic IPO Economics: $83 Final Price, $93.5 Billion Public Sale and Compute Commitments](https://compound.ie/wealth/anthropic-ipo-2026-prospectus-numbers-valuation/) — **Wealth**
 - [Anthropic IPO Opens at $111.50. Here’s the ANT Lock-Up Release Schedule](https://compound.ie/news/anthropic-ipo-lockup-release-schedule/) — **Wealth**
 - [Anthropic IPO: $83 Offer, $111.50 Opening and $97.17 First Close](https://compound.ie/news/anthropic-ipo-pricing-nasdaq/) — **Wealth**
@@ -169,6 +170,7 @@ For the complete register (including 510+ company profiles), open
 - [Extension of farmer fuel supports being considered ahead of Budget 2027](https://compound.ie/news/farmer-fuel-supports-budget-2027/) — **Wealth**
 - [F1 Constructors’ Championship 2026 Prize Money: What Each Position Means](https://compound.ie/sport/formula-1/f1-prize-money-2026/) — **Sport**
 - [F1 Cost Cap 2026 Explained: The $215 Million Team Limit](https://compound.ie/sport/formula-1/f1-cost-cap-2026-explained/) — **Sport**
+- [F1 driver salaries 2026: how much are Formula 1 drivers reportedly paid?](https://compound.ie/sport/formula-1/f1-driver-salaries-2026/) — **Sport**
 - [Ferrous fumarate: which iron blood test am I looking at?](https://compound.ie/health/medicines/ferrous-fumarate/) — **Health**
 - [Finance Bill: The Redundancy Lump-Sum Fix Was Paused, and Big Pensions Got a New Valuation](https://compound.ie/news/finance-bill-2026-redundancy-lump-sum-sft-pension-changes/) — **Wealth**
 - [First-Time Buyer Supports in Ireland: Help to Buy and First Home Scheme](https://compound.ie/wealth/first-time-buyer-supports-ireland/) — **Wealth**
@@ -202,6 +204,7 @@ For the complete register (including 510+ company profiles), open
 - [Heat Pumps in Ireland: Costs, Grants, Running Costs & Suitability](https://compound.ie/wealth/heat-pumps-ireland/) — **Wealth**
 - [Hero World Challenge 2026 Prize Money: Full $5 Million Payout Table](https://compound.ie/sport/golf/hero-world-challenge-prize-money-2026/) — **Sport**
 - [Hershey Raised Prices 11% and Volume Fell 10%. How Durable Is the Margin Recovery?](https://compound.ie/wealth/hershey-pricing-volume-margin/) — **Wealth**
+- [Highest-paid NBA players 2026/27: the top ten salaries](https://compound.ie/sport/basketball/highest-paid-nba-players-2026-27/) — **Sport**
 - [Hollister supplied half of Abercrombie & Fitch’s extra sales. Did the profit follow?](https://compound.ie/wealth/abercrombie-hollister-comparable-sales-inventory/) — **Wealth**
 - [Honeywell Raises Guidance: What the Headline Growth Number Misses](https://compound.ie/wealth/honeywell-earnings-organic-growth-guidance/) — **Wealth**
 - [Hormel expects higher sales but lower adjusted EPS. What is Brakebush adding?](https://compound.ie/wealth/hormel-brakebush-growth-earnings/) — **Wealth**
@@ -212,6 +215,8 @@ For the complete register (including 510+ company profiles), open
 - [How can I tell whether zopiclone is helping my sleep?](https://compound.ie/health/medicines/zopiclone/) — **Health**
 - [How Do Football Transfers Work Financially? Fees, Wages and Amortisation](https://compound.ie/sport/football/how-football-transfers-work-financially/) — **Sport**
 - [How do I find the Irish leaflet for my exact medicine?](https://compound.ie/health/medicines/how-to-find-your-patient-information-leaflet-online/) — **Health**
+- [How do professional boxers get paid? Fight purses, revenue shares and costs](https://compound.ie/sport/boxing/how-professional-boxers-get-paid/) — **Sport**
+- [How do sports stadiums make money? The economics of a live venue](https://compound.ie/sport/business/how-sports-stadiums-make-money/) — **Sport**
 - [How Does the IRFU Make Money? Irish Rugby's Revenue and Costs](https://compound.ie/sport/rugby/how-irfu-makes-money/) — **Sport**
 - [How does Utrogestan fit into my HRT schedule?](https://compound.ie/health/medicines/utrogestan/) — **Health**
 - [How Ireland exercises: walking dominates, gyms are second and work gets in the way](https://compound.ie/news/how-ireland-exercises-most-popular-sports-2025/) — **Life**
@@ -219,8 +224,10 @@ For the complete register (including 510+ company profiles), open
 - [How long does omeprazole take to help heartburn?](https://compound.ie/health/medicines/omeprazole/) — **Health**
 - [How Many Solar Panels Do You Need in Ireland? 4kW vs 6kW vs 8kW](https://compound.ie/wealth/how-many-solar-panels-do-i-need-ireland/) — **Wealth**
 - [How Much Do Irish Rugby Players Earn? Central Contracts Explained](https://compound.ie/sport/rugby/irish-rugby-player-salaries-central-contracts/) — **Sport**
+- [How much do UFC fighters get paid in 2026? Purses, bonuses and expenses](https://compound.ie/sport/mma/how-much-ufc-fighters-get-paid/) — **Sport**
 - [How much do Wegovy, Mounjaro and Ozempic cost in Ireland?](https://compound.ie/health/wegovy-mounjaro-ozempic-cost-ireland/) — **Health**
 - [How Much Does It Cost to Be a Professional Tennis Player?](https://compound.ie/sport/tennis/cost-of-being-professional-tennis-player/) — **Sport**
+- [How much does it cost to play golf in Ireland in 2027?](https://compound.ie/sport/golf/cost-of-playing-golf-ireland-2027/) — **Sport**
 - [How Much Does It Cost to Run a GAA County Team?](https://compound.ie/sport/gaa/cost-of-running-gaa-county-team/) — **Sport**
 - [How much does your lifestyle actually cost over a lifetime?](https://compound.ie/wealth/lifetime-cost-of-lifestyle-ireland/) — **Wealth**
 - [How much electricity does an Irish home use? A practical 2026 guide](https://compound.ie/wealth/average-home-electricity-use-ireland/) — **Wealth**
@@ -318,6 +325,7 @@ For the complete register (including 510+ company profiles), open
 - [Local Property Tax Ireland 2026–2030: Bands, Rates & How Much You’ll Pay](https://compound.ie/wealth/local-property-tax-ireland/) — **Wealth**
 - [Loneliness in Ireland: how common it is and what actually helps](https://compound.ie/life/loneliness-ireland-how-common-what-helps/) — **Life**
 - [Looksmaxxing: What the Internet Promises Men — and What the Science Actually Says](https://compound.ie/health/looksmaxxing-science-male-attractiveness/) — **Health**
+- [Luke Littler earnings in 2026: what his £2.95m darts ranking money means](https://compound.ie/sport/darts/luke-littler-earnings-2026/) — **Sport**
 - [Macronutrients and micronutrients: a complete guide for Ireland](https://compound.ie/health/macronutrients-micronutrients-guide-ireland/) — **Health**
 - [Magnera Generated $115 Million of Free Cash Flow. Is That Enough for $1.85 Billion of Debt?](https://compound.ie/wealth/magnera-cash-flow-debt-volume/) — **Wealth**
 - [Making a Will in Ireland: Complete Guide & Costs](https://compound.ie/wealth/how-to-make-a-will-ireland/) — **Wealth**
@@ -364,6 +372,7 @@ For the complete register (including 510+ company profiles), open
 - [New €14,500 Heat-Pump Grant: Is Switching From Oil Worth It?](https://compound.ie/news/heat-pump-grant-14500-oil-vs-heat-pump-ireland/) — **Wealth**
 - [New €2 EU parcel handling fee confirmed: what Irish shoppers will pay on non-EU orders](https://compound.ie/news/new-eu-parcel-fee-ireland-2026/) — **Wealth**
 - [NFL Salary Cap 2026 Explained: $301.2 Million and How Contracts Work](https://compound.ie/sport/american-football/nfl-salary-cap-2026-explained/) — **Sport**
+- [NFL team valuations 2026: all 32 franchises ranked by estimated value](https://compound.ie/sport/american-football/nfl-team-valuations-2026/) — **Sport**
 - [Nike's Margin Is Improving. The Demand Turnaround Hasn't Arrived](https://compound.ie/wealth/nike-margin-demand-turnaround/) — **Wealth**
 - [No Energy Credit in Budget 2027: What Will Electricity Cost This Winter?](https://compound.ie/news/no-energy-credit-budget-2027-electricity-bills-winter/) — **Wealth**
 - [Nokia’s AI Sales Jump 123%—But Turning Growth Into Cash Is the Next Test](https://compound.ie/news/nokia-ai-growth-cash-flow/) — **Wealth**
@@ -427,6 +436,7 @@ For the complete register (including 510+ company profiles), open
 - [Plug-in solar in Ireland: when it could arrive and what it could save](https://compound.ie/news/plug-in-solar-ireland/) — **Wealth**
 - [Pregabalin: what should I record before a review?](https://compound.ie/health/medicines/pregabalin/) — **Health**
 - [Pregnancy week by week in Ireland: GP, hospital and scan schedule](https://compound.ie/health/pregnancy-week-by-week-ireland-appointments/) — **Health**
+- [Premier League club revenues in 2026: which English football clubs make the most money?](https://compound.ie/sport/football/premier-league-club-revenues-2026/) — **Sport**
 - [PrepayPower Freezes Winter Energy Prices — But Are Customers Getting a Good Deal?](https://compound.ie/news/prepaypower-price-freeze-winter-2026-2027/) — **Wealth**
 - [Prescription opioid use rises more than 10% under Ireland's medical card scheme](https://compound.ie/news/prescription-opioid-use-ireland-gms-2026/) — **Health**
 - [Probate Costs & Fees in Ireland: What Does It Actually Cost?](https://compound.ie/wealth/probate-costs-fees-ireland/) — **Wealth**
@@ -475,6 +485,7 @@ For the complete register (including 510+ company profiles), open
 - [Solar Panels in Ireland: Costs, Grants, Payback & Export Payments](https://compound.ie/wealth/solar-panels-ireland/) — **Wealth**
 - [Solicitor and Conveyancing in Ireland: Contracts, Title and Stamp Duty](https://compound.ie/wealth/solicitor-conveyancing-stamp-duty-ireland/) — **Wealth**
 - [SpaceX Earnings: AI Drives Revenue Surge, but Cash Spending Remains Huge](https://compound.ie/wealth/spacex-ai-growth-cash-spending/) — **Wealth**
+- [Sports stocks: publicly traded companies behind football, F1 and live sport](https://compound.ie/sport/business/publicly-traded-sports-stocks/) — **Sport**
 - [Standard drinks in Ireland: what a pint, glass of wine and spirit actually count as](https://compound.ie/health/standard-drinks-ireland-pints-wine-spirits/) — **Health**
 - [Starbucks Earnings: The Turnaround Looks Better Than the Revenue Headline](https://compound.ie/wealth/starbucks-earnings-turnaround-sales-china/) — **Wealth**
 - [Starlink Mini 2: Price, Battery and What It Means for SpaceX and Tesla](https://compound.ie/news/starlink-mini-2-spacex-tesla-cost-stock-2026/) — **Wealth**
@@ -497,6 +508,7 @@ For the complete register (including 510+ company profiles), open
 - [Tapestry Is Returning $2 Billion While Kate Spade Loses Money. Can Coach Carry Both?](https://compound.ie/wealth/tapestry-coach-kate-spade-capital-returns/) — **Wealth**
 - [Tax credits in Ireland explained: what they are and how they work](https://compound.ie/wealth/tax-credits-ireland-explained/) — **Wealth**
 - [Temu's EU Promises: What Changes for Irish Shoppers, and What Was Already the Law](https://compound.ie/news/temu-eu-consumer-commitments-ireland-2026/) — **Wealth**
+- [Tennis prize money rankings 2026: ATP and WTA highest earners](https://compound.ie/sport/tennis/tennis-prize-money-rankings-2026/) — **Sport**
 - [Tesla Earnings: Cash Flow Recovers, but Profit Remains Under Pressure](https://compound.ie/wealth/tesla-earnings-cash-flow-profit-investment/) — **Wealth**
 - [Tesla Has $45 Billion in Cash. Why Did It Line Up $30 Billion of Bank Credit?](https://compound.ie/wealth/tesla-30-billion-credit-facilities/) — **Wealth**
 - [Tesla Stock Guide: Cars, Energy, Autonomy and Valuation](https://compound.ie/wealth/tesla-q3-2026-autonomy-investment-case/) — **Wealth**
