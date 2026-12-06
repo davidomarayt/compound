@@ -5,8 +5,8 @@
 # State "target" = stated future objective, not a guaranteed product release.
 checked: '2026-11-26'
 target_date: '2027-07-01'
-headline: 'The Dáil passed Finance (No. 2) Bill 2026 on 25 November; the official record checked on 3 December lists Seanad Second Stage for 8 December, not yet completed. Final law and provider opening remain unverified'
-next_checkpoint: 'Check the outcome of Seanad Second Stage listed for 8 December, including any recommendation on Revenue-provider information at account opening; then later parliamentary stages, the signed Act, any commencement order and provider readiness.'
+headline: 'The Dáil passed Finance (No. 2) Bill 2026 on 25 November. The Seanad Order Paper dated 3 December lists Committee Stage for 8 December; this differs from the earlier legislative API entry. Final law and provider opening remain unverified'
+next_checkpoint: 'Reconcile the 2 December Seanad Second Stage outcome with the official debate or division record and check the Committee Stage business listed for 8 December, including any recommendation on Revenue-provider information at account opening. Then check later stages, the signed Act, any commencement order and provider readiness.'
 milestones:
   - id: budget-2027
     title: 'Investment account design announced'
@@ -59,10 +59,10 @@ milestones:
   - id: enacted-law
     title: 'Final law and commencement'
     state: unverified
-    date_label: 'Seanad Second Stage listed for 8 December; not completed'
-    summary: 'Item checked 3 December 2026: the official Oireachtas record lists Seanad Second Stage for 8 December and marks it not completed. The Dáil passed the Bill on 25 November. Scheduling a debate does not confirm its outcome, enactment or commencement; no Act is recorded. Later parliamentary stages and signing into law are still required.'
-    source_label: 'Oireachtas Bill 98/2026: official legislative record'
-    source_url: 'https://api.oireachtas.ie/v1/legislation?bill_year=2026&bill_no=98'
+    date_label: 'Committee Stage listed for 8 December; stage outcome unverified'
+    summary: 'Item checked 6 December 2026: the official Seanad Order Paper dated 3 December lists this certified Money Bill for Committee Stage on 8 December. The legislative API checked on 3 December instead listed Second Stage for that date. The direct API and 2 December debate record could not be retrieved on 6 December, so the exact Second Stage outcome remains unverified here. The Order Paper verifies scheduled business, not enactment, commencement or provider opening.'
+    source_label: 'Oireachtas Bill 98/2026: Seanad Order Paper, 3 December (p. 1341)'
+    source_url: 'https://data.oireachtas.ie/ie/oireachtas/parliamentaryBusiness/orderPaper/seanad/2026/2026-12-03_seanad-order-paper-thur_en.pdf'
   - id: provider-terms
     title: 'Provider fees and account opening'
     state: unverified
