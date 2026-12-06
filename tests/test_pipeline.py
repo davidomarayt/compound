@@ -472,7 +472,9 @@ def test_native_newsletter_signup_on_home_and_articles(pipeline, settings):
     assert 'data-club-native' in home
     assert 'name="consent" required' in home
     assert 'data-club-fallback' not in home
-    assert '/static/compound-club.js?v=6' in home
+    assert '/static/compound-club.js?v=' in home
+    assert 'data-club-placement="home"' in home
+    assert 'data-club-topic="general"' in home
     assert 'data-club-status' in home
     assert 'subscribe-forms.beehiiv.com/attribution.js' not in home
     assert 'href="/privacy/"' in home
