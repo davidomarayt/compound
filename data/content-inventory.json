@@ -12124,8 +12124,50 @@
     ],
     "hubs": [
       {
+        "title": "American football finance",
+        "url": "/sport/american-football/",
+        "source": "compound/site/build.py",
+        "kind": "Hub / landing page"
+      },
+      {
+        "title": "Basketball finance",
+        "url": "/sport/basketball/",
+        "source": "compound/site/build.py",
+        "kind": "Hub / landing page"
+      },
+      {
+        "title": "Boxing finance",
+        "url": "/sport/boxing/",
+        "source": "compound/site/build.py",
+        "kind": "Hub / landing page"
+      },
+      {
         "title": "Company Earnings and Financial Results",
         "url": "/wealth/earnings/",
+        "source": "compound/site/build.py",
+        "kind": "Hub / landing page"
+      },
+      {
+        "title": "Football finance",
+        "url": "/sport/football/",
+        "source": "compound/site/build.py",
+        "kind": "Hub / landing page"
+      },
+      {
+        "title": "Formula 1 finance",
+        "url": "/sport/formula-1/",
+        "source": "compound/site/build.py",
+        "kind": "Hub / landing page"
+      },
+      {
+        "title": "GAA finance",
+        "url": "/sport/gaa/",
+        "source": "compound/site/build.py",
+        "kind": "Hub / landing page"
+      },
+      {
+        "title": "Golf finance",
+        "url": "/sport/golf/",
         "source": "compound/site/build.py",
         "kind": "Hub / landing page"
       },
@@ -12138,6 +12180,12 @@
       {
         "title": "Home",
         "url": "/",
+        "source": "compound/site/build.py",
+        "kind": "Hub / landing page"
+      },
+      {
+        "title": "MMA finance",
+        "url": "/sport/mma/",
         "source": "compound/site/build.py",
         "kind": "Hub / landing page"
       },
@@ -12166,6 +12214,12 @@
         "kind": "Hub / landing page"
       },
       {
+        "title": "Rugby finance",
+        "url": "/sport/rugby/",
+        "source": "compound/site/build.py",
+        "kind": "Hub / landing page"
+      },
+      {
         "title": "Search",
         "url": "/search/",
         "source": "compound/site/build.py",
@@ -12178,8 +12232,20 @@
         "kind": "Hub / landing page"
       },
       {
+        "title": "Sports business and investing",
+        "url": "/sport/business/",
+        "source": "compound/site/build.py",
+        "kind": "Hub / landing page"
+      },
+      {
         "title": "Stocks Directory",
         "url": "/stocks/",
+        "source": "compound/site/build.py",
+        "kind": "Hub / landing page"
+      },
+      {
+        "title": "Tennis finance",
+        "url": "/sport/tennis/",
         "source": "compound/site/build.py",
         "kind": "Hub / landing page"
       },

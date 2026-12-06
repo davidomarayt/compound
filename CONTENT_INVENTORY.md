@@ -13,7 +13,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
 - Information and policy pages: 36
-- Main hubs: 12
+- Main hubs: 23
 - Public-company directory profiles: 512
 - Private-company directory profiles: 12
 - Draft or unpublished editorial files: 0
@@ -812,18 +812,29 @@ Each entry lives within its corresponding calculator page; it is not a second st
 - [What Can I Claim? Irish Supports & Tax Reliefs](https://compound.ie/what-can-i-claim/)
 - [What Can You Claim After Having a Baby in Ireland?](https://compound.ie/claim-having-a-baby/)
 
-## Site hubs and directories — 12
+## Site hubs and directories — 23
 
+- [American football finance](https://compound.ie/sport/american-football/)
+- [Basketball finance](https://compound.ie/sport/basketball/)
+- [Boxing finance](https://compound.ie/sport/boxing/)
 - [Company Earnings and Financial Results](https://compound.ie/wealth/earnings/)
+- [Football finance](https://compound.ie/sport/football/)
+- [Formula 1 finance](https://compound.ie/sport/formula-1/)
+- [GAA finance](https://compound.ie/sport/gaa/)
+- [Golf finance](https://compound.ie/sport/golf/)
 - [Health](https://compound.ie/health/)
 - [Home](https://compound.ie/)
+- [MMA finance](https://compound.ie/sport/mma/)
 - [News](https://compound.ie/news/)
 - [PIA Centre](https://compound.ie/pia/)
 - [PIA Providers](https://compound.ie/pia/providers/)
 - [Private Company Research Directory](https://compound.ie/companies/)
+- [Rugby finance](https://compound.ie/sport/rugby/)
 - [Search](https://compound.ie/search/)
 - [Sport Finance](https://compound.ie/sport/)
+- [Sports business and investing](https://compound.ie/sport/business/)
 - [Stocks Directory](https://compound.ie/stocks/)
+- [Tennis finance](https://compound.ie/sport/tennis/)
 - [Tools and Calculators](https://compound.ie/tools/)
 - [Wealth](https://compound.ie/wealth/)
 
