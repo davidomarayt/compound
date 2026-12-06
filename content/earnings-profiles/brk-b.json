@@ -1,0 +1,81 @@
+{
+  "cik": 1067983,
+  "company": "Berkshire Hathaway Inc.",
+  "ticker": "BRK-B",
+  "latest": {
+    "accession": "0001193125-26-452412",
+    "filed": "2026-11-09",
+    "form": "10-Q",
+    "fp": "Q3",
+    "fy": 2026,
+    "period_end": "2026-09-30",
+    "source": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+    "notes": [
+      "Issuer's consolidated 30 September 2026 Form 10-Q, unaudited, filed 9 November 2026. Amounts are for the three months ended September 30, not the nine-month column.",
+      "Revenue is total consolidated revenue of $105,647 million, distinct from $11,946 million in investment gains or losses, which are not included in the stated revenue figure.",
+      "Net income is earnings attributable to Berkshire shareholders ($22,112 million), not consolidated net earnings of $22,186 million including noncontrolling interests; the 2025 shareholder-attributable comparator is $30,796 million.",
+      "Diluted EPS is Berkshire's reported equivalent Class B per-share earnings ($10.33 versus $14.28). Class A equivalents are $15,502 versus $21,413; the report explains the 1:1,500 class relationship. Never display Class A EPS as Class B EPS.",
+      "Reported earnings include market-driven investment gains and losses; do not treat net earnings as recurring operating profit."
+    ],
+    "metrics": {
+      "revenue": {
+        "current": 105647000000,
+        "prior_year": 94972000000,
+        "unit": "USD",
+        "tag": "10-Q Consolidated Statement of Earnings: total revenues"
+      },
+      "net_income": {
+        "current": 22112000000,
+        "prior_year": 30796000000,
+        "unit": "USD",
+        "tag": "10-Q: net earnings attributable to Berkshire shareholders"
+      },
+      "diluted_eps": {
+        "current": 10.33,
+        "prior_year": 14.28,
+        "unit": "USD/shares",
+        "tag": "10-Q: per average equivalent Class B common share"
+      }
+    }
+  },
+  "periods": [
+    {
+      "accession": "0001193125-26-452412",
+      "filed": "2026-11-09",
+      "form": "10-Q",
+      "fp": "Q3",
+      "fy": 2026,
+      "period_end": "2026-09-30",
+      "source": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+      "notes": [
+        "Issuer's consolidated 30 September 2026 Form 10-Q, unaudited, filed 9 November 2026. Amounts are for the three months ended September 30, not the nine-month column.",
+        "Revenue is total consolidated revenue of $105,647 million, distinct from $11,946 million in investment gains or losses, which are not included in the stated revenue figure.",
+        "Net income is earnings attributable to Berkshire shareholders ($22,112 million), not consolidated net earnings of $22,186 million including noncontrolling interests; the 2025 shareholder-attributable comparator is $30,796 million.",
+        "Diluted EPS is Berkshire's reported equivalent Class B per-share earnings ($10.33 versus $14.28). Class A equivalents are $15,502 versus $21,413; the report explains the 1:1,500 class relationship. Never display Class A EPS as Class B EPS.",
+        "Reported earnings include market-driven investment gains and losses; do not treat net earnings as recurring operating profit."
+      ],
+      "metrics": {
+        "revenue": {
+          "current": 105647000000,
+          "prior_year": 94972000000,
+          "unit": "USD",
+          "tag": "10-Q Consolidated Statement of Earnings: total revenues"
+        },
+        "net_income": {
+          "current": 22112000000,
+          "prior_year": 30796000000,
+          "unit": "USD",
+          "tag": "10-Q: net earnings attributable to Berkshire shareholders"
+        },
+        "diluted_eps": {
+          "current": 10.33,
+          "prior_year": 14.28,
+          "unit": "USD/shares",
+          "tag": "10-Q: per average equivalent Class B common share"
+        }
+      }
+    }
+  ],
+  "source_type": "Issuer SEC Form 10-Q (unaudited); class B-specific GAAP EPS verified from consolidated statements; no estimates",
+  "updated": "2026-12-06"
+}
