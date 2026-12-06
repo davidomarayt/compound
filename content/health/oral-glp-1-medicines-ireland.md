@@ -3,7 +3,7 @@ title: 'Oral GLP-1 medicines in Ireland: Foundayo, Wegovy tablets and Rybelsus'
 slug: oral-glp-1-medicines-ireland
 pillar: health
 date: '2026-11-19'
-research_checked: '2026-11-20'
+research_checked: '2026-12-06'
 editorial_review_status: pending
 summary: 'Compare three GLP-1 tablets by active ingredient, authorised use and what is confirmed about Irish access.'
 meta_description: 'Compare Foundayo, oral Wegovy and Rybelsus. An Ireland-focused guide to how GLP-1 tablets work, what they treat and what access is confirmed.'
@@ -34,9 +34,11 @@ sources:
   url: https://www.ema.europa.eu/en/documents/product-information/rybelsus-epar-product-information_en.pdf
 - title: HPRA  |  Irish medicines database
   url: https://www.hpra.ie/find-a-medicine
+- title: 'RTÉ News — Wegovy tablet Irish launch announced 5 December 2026'
+  url: https://www.rte.ie/news/ireland/2026/1205/1601808-wegovy-tablet/
 ---
 
-**Rybelsus and Wegovy tablets both contain semaglutide. Foundayo contains orforglipron.** All three target the GLP-1 receptor, but their indications, formulation and regulatory status differ. Here is what we could verify for readers in the Republic of Ireland as of **19 November 2026**.
+**Rybelsus and Wegovy tablets both contain semaglutide. Foundayo contains orforglipron.** All three target the GLP-1 receptor, but their indications, formulation and regulatory status differ. This guide was first published on **19 November 2026** and updated on **6 December 2026** to reflect new information on Irish Wegovy tablet availability.
 
 ## Which oral GLP-1 medicines are authorised?
 
@@ -60,7 +62,7 @@ Yes. The 52-week ACHIEVE-3 trial compared orforglipron with oral semaglutide in 
 
 ## Can you get these tablets in Ireland?
 
-**Rybelsus** has Irish-authorised presentations listed by the HPRA. The example listing below gives marketing availability as unknown, so confirm the exact presentation with a pharmacist. **Wegovy tablets** have EU authorisation. We could not verify a Republic of Ireland launch or HSE reimbursement for the tablet specifically. **Foundayo** has US and UK authorisations, with different indications in those jurisdictions. We could not verify an Irish launch or HSE reimbursement for it. [HPRA Rybelsus listing](https://www.hpra.ie/find-a-medicine/for-human-use/authorised-medicines/details/41180) · [Wegovy EU product information](https://www.ema.europa.eu/en/documents/product-information/wegovy-epar-product-information_en.pdf) · [UK MHRA](https://www.gov.uk/government/news/uk-first-in-europe-to-authorise-orforglipron-for-weight-management-and-type-2-diabetes) · [US FDA](https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program)
+**Rybelsus** has Irish-authorised presentations listed by the HPRA. The example listing below gives marketing availability as unknown, so confirm the exact presentation with a pharmacist. **Wegovy tablets** have EU authorisation, and Novo Nordisk has now announced that Irish pharmacies will carry them from **1 January 2027**. The tablet's final retail price and HSE reimbursement are not yet confirmed. Read our [December 2026 news update on the Wegovy tablet launch](/news/wegovy-tablet-ireland-january-2027-launch/). **Foundayo** has US and UK authorisations, with different indications in those jurisdictions. We could not verify an Irish launch or HSE reimbursement for it. [HPRA Rybelsus listing](https://www.hpra.ie/find-a-medicine/for-human-use/authorised-medicines/details/41180) · [Wegovy EU product information](https://www.ema.europa.eu/en/documents/product-information/wegovy-epar-product-information_en.pdf) · [UK MHRA](https://www.gov.uk/government/news/uk-first-in-europe-to-authorise-orforglipron-for-weight-management-and-type-2-diabetes) · [US FDA](https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program)
 
 Nausea, vomiting and diarrhoea can occur with either active ingredient. Severe or persistent abdominal pain needs urgent medical assessment. Use the patient leaflet for the exact product you have and talk to your prescriber before switching strengths, brands or formulations. [EMA Wegovy patient leaflet](https://www.ema.europa.eu/en/documents/product-information/wegovy-epar-product-information_en.pdf) · [FDA Foundayo patient guide](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220934Orig1s000lbl.pdf)
 
