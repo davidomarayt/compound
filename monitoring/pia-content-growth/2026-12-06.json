@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Europe/Dublin",
+  "run_type": "pia_content_growth",
+  "status": "prepared_pending_validation",
+  "action": "canonical_schedule_correction",
+  "topic_fingerprint": "2026-12-06-seanad-order-paper-committee-8-dec-versus-api-second-stage",
+  "canonical_url": "https://compound.ie/wealth/personal-investment-account-ireland/",
+  "tracker_url": "https://compound.ie/pia/#pia-launch-tracker",
+  "source_urls": [
+    "https://data.oireachtas.ie/ie/oireachtas/parliamentaryBusiness/orderPaper/seanad/2026/2026-12-03_seanad-order-paper-thur_en.pdf#page=13",
+    "https://api.oireachtas.ie/v1/legislation?bill_year=2026&bill_no=98",
+    "https://www.oireachtas.ie/en/debates/debate/seanad/2026-12-02/",
+    "https://api.oireachtas.ie/v1/divisions?chamber=seanad&date_start=2026-12-02&date_end=2026-12-02",
+    "https://www.ilsontvote.org/ie/scrutin/IESEANAD-27-20789001",
+    "https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx",
+    "https://www.aib.ie/make-a-plan/investments/personal-investment-account",
+    "https://personalbanking.bankofireland.com/save-and-invest/investments/personal-investment-account/",
+    "https://www.irishlife.ie/investments/pia/",
+    "https://www.ptsb.ie/saving-and-investing/investments/state-investment-account/",
+    "https://www.zurich.ie/blog/a-guide-to-irelands-new-investment-account/",
+    "https://www.newireland.ie/investments/individual-investment-account-faqs/"
+  ],
+  "proposed_change": "Correct scheduled stage using primary Order Paper dated 3 December, printed p.1341. Explicitly record prior API discrepancy and unresolved direct division/debate verification. No claim Second Stage completed or vote count; no change to rules or launch target. Keep tracker milestone unverified and global checked date unchanged.",
+  "source_checks": {
+    "order_paper": "Retrieved and visually inspected page 13 of PDF, printed 1341. Committee listed for 8 December, certified Money Bill.",
+    "api": "Direct legislative API and official Bill/debate/division retrieval unavailable in web reader. Prior 5 Dec ledger records stageCompleted false; secondary vote tracker reports 32–12 on 2 Dec; no primary vote retrieved. Do not treat either as verified outcome.",
+    "revenue": "7 October technical forum notice retrieved; 1 July 2027 remains conditional on enactment.",
+    "providers": "All six first-party pages retrieved; July 2027 pre-launch plans remain. No verified fee schedule or operational opening. Provider data and CSV unchanged."
+  },
+  "deduplication": "Read AGENTS, topic index, inventory and JSON PIA entries; 1–5 Dec PIA ledgers, canonical guide, calculator guide, tracker, provider dataset, open PRs and recent production commits. Existing canonical guide and tracker already cover this question. No new article.",
+  "prior_publication_recovery": "4 Dec ledger records verified tax-paperwork update; 5 Dec ledger recorded no public change; latest site run 47605014969 all five jobs passed. Current canonical guide, hub, calculator and pension comparison retrieved. No new failed deployment identified.",
+  "new_articles_prepared": 0,
+  "canonical_updates_prepared": 1,
+  "confirmed_live_new_articles": 0,
+  "confirmed_live_canonical_updates": 0,
+  "verified_live": false,
+  "live_verification": "Not performed on proposed change; old public HTML still states 8 December Second Stage. Independent QA, exact-head CI, static build, merge and deployment verification pending.",
+  "human_reviewed": false,
+  "ads": "Respect AGENTS.md 4 Dec site-wide adsense.enabled=false; no settings changed.",
+  "tracker_global_checked_date_preserved": "2026-11-26",
+  "provider_data_changed": false
+}
