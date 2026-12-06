@@ -2,7 +2,7 @@
   "date": "2026-12-06",
   "timezone": "Europe/Dublin",
   "run_type": "pia_content_growth",
-  "status": "prepared_pending_validation",
+  "status": "merged_deployed_pending_exact_public_verification",
   "action": "canonical_schedule_correction",
   "topic_fingerprint": "2026-12-06-seanad-order-paper-committee-8-dec-versus-api-second-stage",
   "canonical_url": "https://compound.ie/wealth/personal-investment-account-ireland/",
@@ -35,9 +35,29 @@
   "confirmed_live_new_articles": 0,
   "confirmed_live_canonical_updates": 0,
   "verified_live": false,
-  "live_verification": "Not performed on proposed change; old public HTML still states 8 December Second Stage. Independent QA, exact-head CI, static build, merge and deployment verification pending.",
+  "live_verification": "The corrected source has merged, GitHub Pages built and deployed, and its general verify-live succeeded. Public-page reader still returned prior 3 December Second Stage wording on /pia/ and the guide after deployment; direct HTTPS fetch from the local runtime failed DNS resolution. Exact new 6 December Committee Stage passage, ad/CMP markup and social assets remain unconfirmed. Do not mark as a verified live canonical update until a fresh exact-content check succeeds.",
   "human_reviewed": false,
   "ads": "Respect AGENTS.md 4 Dec site-wide adsense.enabled=false; no settings changed.",
   "tracker_global_checked_date_preserved": "2026-11-26",
-  "provider_data_changed": false
+  "provider_data_changed": false,
+  "change_commit": "dd970f1723774a6b068fe02622b4e66529546608",
+  "release_pr": "https://github.com/davidomarayt/compound/pull/403",
+  "release_ci": {
+    "run_id": 47632236724,
+    "required_checks": {
+      "test": "success",
+      "performance": "success"
+    },
+    "exact_head_sha": "82f4ef77814c8c689f84f23bf24abb7c661285c2"
+  },
+  "production_deployment": {
+    "run_id": 47632787408,
+    "url": "https://github.com/davidomarayt/compound/actions/runs/47632787408",
+    "build": "success",
+    "deploy": "success",
+    "verify_live_general": "success",
+    "verify_finance_discovery": "success",
+    "mobile_audit": "in_progress_at_reconciliation"
+  },
+  "ledger_reconciled_utc": "2026-12-06T09:29:00Z"
 }
