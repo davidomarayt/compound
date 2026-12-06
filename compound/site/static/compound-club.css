@@ -155,7 +155,7 @@
   font: 400 clamp(.98rem, 1.8vw, 1.14rem)/1.52 var(--sans);
 }
 .club-landing-copy { max-width: 690px; margin: 34px auto 0; }
-.pillar-nav .club-nav { color: var(--club-green); font-weight: 700; }
+.pillar-nav .club-nav { color: #174b37; font-weight: 700; }
 @media (max-width: 790px) {
   .club-signup {
     grid-template-columns: minmax(0, 1fr);
