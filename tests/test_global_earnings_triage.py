@@ -40,18 +40,28 @@ def test_independent_decisions_match_historical_queue_without_hiding_other_items
     decision_data = json.loads((ROOT / "monitoring/global-earnings-decisions.json").read_text())
     audit = json.loads((ROOT / "monitoring/global-earnings-triage-2026-12-06.json").read_text())
     known = {item["id"] for item in original["pending_review"]}
+    historical = {item["id"] for item in audit["items"]}
     done = set(decision_data["decisions"])
-    assert len(known) == 42
+    assert len(known) == 32
+    assert len(historical) == 42
     assert len(done) == 10
-    assert done.issubset(known)
+    assert not (done & known)
+    assert known | done == historical
     assert audit["totals"]["discovered"] == 42
     assert audit["totals"]["closed"] == 10
     assert audit["totals"]["pending"] == 32
-    assert {item["id"] for item in audit["items"]} == known
     assert all(entry["source_url"].startswith("https://") for entry in decision_data["decisions"].values())
 
+    # Recreate the historical 42-item input, then confirm a rerun retires
+    # precisely the ten reviewed IDs without disturbing the other 32.
+    historical_queue = {**original, "pending_review": original["pending_review"] + [
+        {"id": item["id"], "slug": item["slug"], "company": item["company"],
+         "title": item["document_title"], "source": "SEC EDGAR",
+         "filed": item["source_date"], "url": item["source_url"]}
+        for item in audit["items"] if item["id"] in done
+    ]}
     snap = tmp_path / "global-earnings-review.json"
-    snap.write_text(json.dumps(original))
+    snap.write_text(json.dumps(historical_queue))
     (tmp_path / "global-earnings-decisions.json").write_text(json.dumps(decision_data))
     # No external requests in this test: IR link fetches are injected and
     # SEC is disabled, so the exact historical queue can be reconciled safely.
