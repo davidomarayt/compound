@@ -184,3 +184,83 @@
 @media print {
   .club-signup, .club-nav { display: none !important; }
 }
+
+/* Non-modal, dismissible newsletter invitation: no backdrop or page scroll lock. */
+.club-popup[hidden] { display: none !important; }
+.club-popup {
+  position: fixed;
+  z-index: 80;
+  right: max(18px, env(safe-area-inset-right));
+  bottom: max(18px, env(safe-area-inset-bottom));
+  box-sizing: border-box;
+  width: min(440px, calc(100vw - 36px));
+  max-height: min(72vh, 590px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid #c8d6ca;
+  border-radius: 17px;
+  background: #f5f8f2;
+  color: #19382c;
+  box-shadow: 0 12px 45px rgba(18, 49, 35, .22);
+}
+.club-popup .club-signup--popup {
+  display: block;
+  width: 100%;
+  max-width: none;
+  padding: 21px 20px 10px;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+}
+.club-popup .club-signup-copy { padding-right: 23px; margin-bottom: 14px; }
+.club-popup .club-signup h2 { font-size: clamp(1.38rem, 3vw, 1.85rem); }
+.club-popup-close {
+  position: absolute;
+  top: 5px;
+  right: 7px;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  color: #19382c;
+  font: 400 1.7rem/1 var(--sans);
+  cursor: pointer;
+}
+.club-popup-later {
+  display: block;
+  min-height: 36px;
+  margin: 0 auto 6px;
+  padding: 4px 10px;
+  border: 0;
+  background: transparent;
+  color: #486257;
+  font: 500 .78rem/1.3 var(--sans);
+  text-decoration: underline;
+  cursor: pointer;
+}
+.club-popup-close:focus-visible, .club-popup-later:focus-visible {
+  outline: 2px solid #235b40;
+  outline-offset: -2px;
+}
+@media (max-width: 600px) {
+  .club-popup {
+    right: max(8px, env(safe-area-inset-right));
+    bottom: max(8px, env(safe-area-inset-bottom));
+    width: calc(100% - max(16px, env(safe-area-inset-right) + 8px));
+    max-height: 45vh;
+    max-height: 45dvh;
+    border-radius: 14px;
+  }
+  .club-popup .club-signup--popup { padding: 12px 13px 5px; }
+  .club-popup .club-signup-copy { margin-bottom: 8px; }
+  .club-popup .club-kicker { margin-bottom: 4px; font-size: .59rem; }
+  .club-popup .club-signup h2 { margin-bottom: 4px; font-size: 1.35rem; }
+  .club-popup .club-pitch { font-size: .78rem; line-height: 1.35; }
+  .club-popup .club-consent { margin-top: 6px; font-size: .71rem; }
+  .club-popup .club-note { margin-top: 5px; font-size: .68rem; }
+}
+@media print { .club-popup { display: none !important; } }

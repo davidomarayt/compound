@@ -15,7 +15,7 @@ def render(variant):
 
 
 def test_native_signup_on_home_article_and_club():
-    for variant in ("home", "article", "club"):
+    for variant in ("home", "article", "club", "popup"):
         html = render(variant)
         assert html.count('data-club-native') == 1
         assert html.count('type="email"') == 1
@@ -25,7 +25,7 @@ def test_native_signup_on_home_article_and_club():
         assert 'role="status" aria-live="polite"' in html
         assert "subscribe-forms.beehiiv.com" not in html
         assert 'data-club-fallback' not in html
-        assert "/static/compound-club.js?v=6" in html
+        assert "/static/compound-club.js?v=7" in html
 
 
 def test_club_landing_uses_one_headline():
@@ -50,3 +50,26 @@ def test_signup_does_not_redirect_to_beehiiv():
     assert "subscribe-forms.beehiiv.com" not in js
     assert "data-club-fallback" not in js
     assert "response.ok" in js and "result.ok" in js
+
+
+def test_popup_reuses_native_signup_and_shared_layout():
+    html = render("popup")
+    assert 'data-club-placement="popup"' in html
+    assert 'id="club-email-popup"' in html
+    assert "name=\"consent\" required" in html
+    base = (TEMPLATE_DIR / "base.html").read_text()
+    assert '<aside class="club-popup" data-club-popup' in base
+    assert 'aria-label="The Compound Club newsletter" hidden' in base
+    assert 'variant="popup"' in base
+    assert '/static/compound-club-popup.js?v=1' in base
+    assert '/static/compound-club.css?v=9' in base
+
+
+def test_popup_is_nonmodal_and_tracks_only_accepted_requests():
+    css = (STATIC_DIR / "compound-club.css").read_text()
+    assert '.club-popup[hidden] { display: none !important; }' in css
+    assert 'max-height: 45dvh' in css
+    js = (STATIC_DIR / "compound-club.js").read_text()
+    assert 'club_signup_accepted' in js
+    assert "compound_analytics_consent') === 'granted'" in js
+    assert js.index('result.ok !== true') < js.index("'club_signup_accepted'")

@@ -28,7 +28,7 @@ if(choice==='granted')window.compoundStartAnalytics();})();
 </script>{% endif %}
 {% if ads_configured and not preview and not is_private_installer_portal and (ads_allowed is not defined or ads_allowed) %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ adsense.client }}" crossorigin="anonymous"></script>{% endif %}
 <link rel="stylesheet" href="/static/style.css?v=20261113-wmm">
-<link rel="stylesheet" href="/static/compound-club.css?v=8">
+<link rel="stylesheet" href="/static/compound-club.css?v=9">
 {% block post_styles %}{% endblock %}
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Compound" href="/feed.xml">
@@ -64,5 +64,13 @@ if(choice==='granted')window.compoundStartAnalytics();})();
  <div><p class="eyebrow">YOUR PRIVACY</p><h2 id="privacy-banner-title">Help us understand what gets read.</h2><p>With your permission, anonymous Google Analytics measurements tell us which articles are useful. We do not send calculator entries or form values. You can decline and still read everything.</p><p class="privacy-banner-links"><a href="/privacy/">Privacy policy</a> · <a href="/cookies/">Cookie policy</a></p></div>
  <div class="privacy-banner-actions"><button type="button" class="button button-dark" data-analytics-consent="granted">Allow analytics</button><button type="button" class="button button-light" data-analytics-consent="denied">Decline</button></div>
 </section>{% endif %}
+{% if not preview and not is_private_installer_portal %}
+<aside class="club-popup" data-club-popup aria-label="The Compound Club newsletter" hidden>
+  <button type="button" class="club-popup-close" data-club-dismiss aria-label="Close newsletter invitation for 14 days" title="Hide for 14 days">×</button>
+  {% with variant="popup" %}{% include "_signup.html" %}{% endwith %}
+  <button type="button" class="club-popup-later" data-club-dismiss>Not now — hide for 14 days</button>
+</aside>
+<script defer src="/static/compound-club-popup.js?v=1"></script>
+{% endif %}
 </body>
 </html>

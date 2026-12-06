@@ -8,8 +8,8 @@
   </div>
   {% endif %}
   <div class="club-signup-form">
-    {% if variant in ["home", "club", "article"] %}
-    <form class="club-native" data-club-native action="https://compound-newsletter-api.vercel.app/api/subscribe" method="post">
+    {% if variant in ["home", "club", "article", "popup"] %}
+    <form class="club-native" data-club-native data-club-placement="{{ variant }}" action="https://compound-newsletter-api.vercel.app/api/subscribe" method="post">
       <div class="club-fields">
         <label class="sr-only" for="club-email-{{ variant }}">Email address</label>
         <input id="club-email-{{ variant }}" class="club-email" type="email" name="email" placeholder="Your email address" autocomplete="email" inputmode="email" maxlength="254" required>
@@ -23,7 +23,7 @@
       <p class="club-status" data-club-status role="status" aria-live="polite" hidden></p>
     </form>
     <noscript><p class="club-noscript">Enable JavaScript to subscribe securely without leaving Compound.ie.</p></noscript>
-    <script defer src="/static/compound-club.js?v=6"></script>
+    <script defer src="/static/compound-club.js?v=7"></script>
     {% else %}
     <a class="club-button" href="/club/">Join for free <span aria-hidden="true">→</span></a>
     {% endif %}

@@ -43,6 +43,15 @@
         form.classList.add('club-native--complete');
         show('Almost there — check your inbox to confirm your subscription.', 'success');
         button.textContent = 'Email sent';
+        // This is an accepted signup request, not a confirmed double opt-in.
+        try { localStorage.setItem('compound_club_preference_v1', 'signup-requested'); } catch (_) {}
+        const placement = form.dataset.clubPlacement || 'inline';
+        try {
+          if (localStorage.getItem('compound_analytics_consent') === 'granted' && typeof window.gtag === 'function') {
+            window.gtag('event', 'club_signup_accepted', { club_placement: placement });
+          }
+        } catch (_) {}
+        document.dispatchEvent(new CustomEvent('compound:club-signup-accepted', { detail: { placement } }));
       } catch (_) {
         show('We could not complete your signup. Please try again.', 'error');
       } finally {
