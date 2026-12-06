@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Europe/Dublin",
+  "series": "mag8",
+  "ticker": "LLY",
+  "status": "held-for-review",
+  "new_articles_published": 0,
+  "canonical_updates_published": 0,
+  "article_path": "content/wealth/lilly-prepaid-taxes-liquidity.md",
+  "canonical_url": "https://compound.ie/wealth/lilly-prepaid-taxes-liquidity/",
+  "article_sha256": "7ded0ed47061931c727ce9dc290d503351009498101150452a098e1a286b8b74",
+  "story_fingerprint": "LLY-2026Q3-prepaid-tax-current-assets-liquidity",
+  "selection": "Least recently featured: Lilly28Nov; Apple29Nov, Alphabet30Nov, Amazon1Dec, Microsoft2Dec, Nvidia3Dec, Tesla4Dec, Meta5Dec. No same-day Mag8 or legacy Mag7 record. Morning batch GWRE/COO/CHPT distinct.",
+  "duplicate_checks": [
+    "Editorial topic index, content inventory and JSON inventory searched; existing six Lilly articles cover pipeline, China pricing, Jardiance milestones, deal accounting and general business, not prepaid-tax liquidity.",
+    "Current Compound PR401 cryptography update and other open PRs inspected; FairPath care-plan, privacy, historical audit and operator work does not overlap.",
+    "6 December content inspected: Irish money stories, Wegovy launch and morning company batch; no same-company investment question."
+  ],
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/59478/000005947826000081/lly-20260630.htm",
+    "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm"
+  ],
+  "claim_checks": [
+    "SEC submissions retrieved6Dec: latest10-Q29Oct covers30Sep; no later8-K in recent submissions. Three documents directly opened; Q3 balance sheet/Note6, Q2Note6, 2025Note14 inspected.",
+    "Prepaid taxes15.1bn Sep2026,13.6bn Jun2026,12.9bn Dec2025. Approximate differences2.2bn and1.5bn are balance movements, not taxpayments.",
+    "Q3 currentassets65263m/currentliabilities46996m=1.38869265; (65263-15100)/46996=1.06738871;15100/65263=23.13715%. Calculations independently recomputed with Decimal.",
+    "Cash4885m,accountsreceivable22089m,inventory18194m,prepaidexpenses16862m at30Sep2026. Taxasset included in prepaidexpenses, not additive.",
+    "Annual report says prepaidtaxes largely concern taxpaid on unrecognised intercompany profits primarilyIreland; not extrapolated to all latestbalance or a promised Irishrefund. No accusation, refund forecast or cashcoverage claim."
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Eli_Lilly_%26_Company_corporate_campus,_Feb._2011.jpg",
+    "creator": "Paul Sableman",
+    "license": "CC BY 2.0",
+    "capture_date": "2011-02-16",
+    "archival": true,
+    "unique_source_in_repository": true,
+    "qa": "Downloaded1280x960 photo and generated wide/square crops visually inspected; campus/Lilly sign retained. LocationIndianapolis explicitly distinguished fromIreland."
+  },
+  "editorial_qa": {
+    "human_reviewed": false,
+    "second_pass": "Source periods, units, balance classifications and arithmetic checked separately from drafting; originality, readability, source/internallinks, metadata and disclosure reviewed. No human or separate-agent approval claimed.",
+    "tests": "10 focused tests passed; article template and Discover image generation passed.",
+    "pending": [
+      "exact-head CI",
+      "live canonical/social/sitemap/discovery/render verification"
+    ]
+  },
+  "ads": "No configuration change; current repository records4December sitewide newsletter experiment with adsense.enabled=false, not a review-based gate.",
+  "outcome_notes": "No paid LLM API; no social posting; zero counted until fetchedlive."
+}
