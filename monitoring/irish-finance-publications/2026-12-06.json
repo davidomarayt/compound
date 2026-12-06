@@ -3,24 +3,39 @@
   "timezone": "Europe/Dublin",
   "edition": "morning",
   "trigger": "User requested immediate Compound publishing workflow run",
-  "news_search_cutoff": "2026-12-06T03:00:00+00:00",
+  "initial_news_search_cutoff": "2026-12-06T03:00:00+00:00",
+  "news_search_cutoff": "2026-12-06T09:27:15+00:00",
+  "rerun_search_window": {
+    "from": "2026-12-06T03:00:00+00:00",
+    "to": "2026-12-06T09:27:15+00:00",
+    "result": "No additional distinct, material and sufficiently fresh Irish household-money development qualified. The rerun was counted once and did not create a second edition."
+  },
   "maximum_new_articles": 3,
   "selected_new_articles": 1,
-  "confirmed_live_new_articles": 0,
-  "status": "pages_deployed_exact_article_live_fetch_unverified",
+  "confirmed_live_new_articles": 1,
+  "unused_slots": 2,
+  "status": "published_verified_live",
   "source_review": {
     "duplicate_check": [
       "EDITORIAL_TOPIC_INDEX.md",
       "CONTENT_INVENTORY.md",
       "data/content-inventory.json",
-      "published 5 December Irish finance ledger",
+      "live Compound news index and exact article URL",
+      "past 14 days of Compound posts",
+      "recent Compound pull requests and publishing-branch commits",
+      "Irish finance publication ledgers",
+      "concurrent PIA, company-analysis and private-company workflows",
       "related consumer-rights site articles"
     ],
     "no_duplicate_found": "CCPC 3 December 2026 specific squishy import enforcement and faulty-goods remedy distinct from existing Christmas spending and gift-voucher topics",
-    "excluded": [
-      "4 December Q3 GDP stats already covered in 5 December article",
-      "Christmas Bonus 2026 existing canonical guide",
-      "PIA legislative checkpoint unchanged pending Seanad 8 December"
+    "rerun_excluded": [
+      "4 December Central Bank APP fraud review already published on 5 December at the established canonical URL",
+      "4 December CSO Q3 national accounts already published on 5 December",
+      "Christmas Bonus payments beginning week of 7 December already covered by the existing 2026 canonical guide",
+      "CRU winter disconnection protection beginning 7 December already incorporated into the established energy-arrears canonical page on 4 December",
+      "PIA Seanad schedule already updated by the concurrent PIA workflow on 6 December",
+      "ILCU Christmas-spending survey dated 4 December was outside the preferred 48-hour window at the rerun cutoff, had no new material update and overlapped existing Christmas borrowing coverage",
+      "No new official Sunday release after the initial cutoff materially changed Irish household costs, income, eligibility, access to services or a practical reader action"
     ]
   },
   "articles": [
@@ -29,9 +44,9 @@
       "action": "new_article",
       "source_path": "content/wealth/ireland-squishy-toys-ccpc-warning-refund-rights-2026.md",
       "canonical_url": "https://compound.ie/news/ireland-squishy-toys-ccpc-warning-refund-rights-2026/",
-      "status": "pages_deployed_exact_article_live_fetch_unverified",
+      "status": "published_verified_live",
       "human_reviewed": false,
-      "verified_live": false,
+      "verified_live": true,
       "claims": [
         "3 December 2026 CCPC: over 40,000 squishy products stopped from Irish market, not a recall of toys already sold",
         "Over 220,000 broader category products recalled, withdrawn or stopped during 2026 to date",
@@ -51,23 +66,58 @@
         "verified_actual_photo_subject": "Three sensory stress balls, illustrative, not identified as intercepted goods",
         "attribution_in_article": true
       },
-      "unresolved": [
-        "Confirm exact canonical article HTML on https://compound.ie/news/ireland-squishy-toys-ccpc-warning-refund-rights-2026/",
-        "Confirm rendered photo and social media metadata at exact URL"
-      ],
+      "live_verification": {
+        "verified_at": "2026-12-06T09:27:15+00:00",
+        "http_render": "success",
+        "h1": "40,000 squishy toys stopped at Irish border: what to check before Christmas",
+        "canonical": "https://compound.ie/news/ireland-squishy-toys-ccpc-warning-refund-rights-2026/",
+        "published_date": "2026-12-06",
+        "modified_date": "2026-12-06",
+        "main_image": "https://compound.ie/static/images/evergreen/ireland-squishy-toys-ccpc-warning-refund-rights-2026.jpg",
+        "open_graph_image": "https://compound.ie/static/discover/ireland-squishy-toys-ccpc-warning-refund-rights-2026-16x9.webp",
+        "twitter_image": "https://compound.ie/static/discover/ireland-squishy-toys-ccpc-warning-refund-rights-2026-16x9.webp",
+        "article_body_and_source_links_present": true,
+        "photo_and_attribution_rendered": true,
+        "adsense_loader_present": false,
+        "ad_slots_present": 0,
+        "ads_note": "Consistent with the current 4 December 2026 site-wide adsense.enabled=false master switch; the rerun did not change advertising, analytics or consent configuration."
+      },
       "release_checks": {
         "pr_ci": "success",
         "licensed_image_preflight": "success",
         "production_build": "success",
         "pages_deploy": "success",
         "live_core_routes": "success",
-        "exact_article_url_direct_fetch": "unverified",
-        "production_mobile_audit": "in_progress_at_recording"
+        "exact_article_url_direct_fetch": "success",
+        "rendered_cover_and_social_metadata": "success"
       }
     }
   ],
+  "weekly_reporting": {
+    "period": {
+      "from": "2026-11-30",
+      "to": "2026-12-06"
+    },
+    "scope": "Morning Irish money-news programme ledgers only",
+    "new_articles_confirmed_live": 13,
+    "substantive_canonical_updates_confirmed_live": 3,
+    "total_publication_actions_confirmed_live": 16,
+    "search_console": {
+      "availability": "unavailable",
+      "reason": "Connected Google Search Console data source was not authenticated at the reporting cutoff.",
+      "organic_clicks": null
+    },
+    "ga4": {
+      "availability": "unavailable",
+      "reason": "Connected Google Analytics 4 data source was not authenticated at the reporting cutoff.",
+      "social_referrals": null
+    },
+    "attribution_note": "Organic clicks and social referrals cannot be compared for this week because neither authenticated dataset was available. No traffic or revenue result is inferred."
+  },
   "ads_master_switch_unchanged": true,
   "production": {
+    "publishing_branch": "claude/clever-babbage-uibieq",
+    "pages_workflow": ".github/workflows/site.yml",
     "merge_sha": "c0988d4f3ed403a870f6bdf4d6d0da74044e6e5d",
     "pr": "https://github.com/davidomarayt/compound/pull/399",
     "pr_exact_head_ci_run_id": 47602516565,
@@ -76,6 +126,7 @@
     "pages_build": "success",
     "pages_deploy": "success",
     "pages_verify_live_core_routes": "success",
-    "note": "Independent URL retrieval from model web source unavailable, so exact CCPC page HTML is unverified; generic live-site checks pass."
+    "exact_article_url_verified": true,
+    "note": "The exact canonical article HTML, cover image, social metadata, body and source links were verified live during the rerun."
   }
 }
