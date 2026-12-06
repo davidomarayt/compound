@@ -2,13 +2,15 @@
 
 Wondering **how to work out your hourly rate from your annual salary**? Select **Annual salary → hourly pay**, then enter gross salary, paid hours per week and paid weeks per year. You can also switch to **Hourly pay → annual salary** to convert a rate back into yearly, monthly and weekly earnings. These are gross figures before PAYE, USC, PRSI and pension deductions.
 
-| Annual gross salary | 37.5 paid hours/week | 40 paid hours/week |
-| --- | ---: | ---: |
-| €30,000 | €15.38/hour | €14.42/hour |
-| €40,000 | €20.51/hour | €19.23/hour |
-| €50,000 | €25.64/hour | €24.04/hour |
-| €60,000 | €30.77/hour | €28.85/hour |
-| €70,000 | €35.90/hour | €33.65/hour |
+| Annual gross salary | 37.5 hours/week | 39 hours/week | 40 hours/week |
+| --- | ---: | ---: | ---: |
+| €30,000 | €15.38/hour | €14.79/hour | €14.42/hour |
+| €40,000 | €20.51/hour | €19.72/hour | €19.23/hour |
+| €50,000 | €25.64/hour | €24.65/hour | €24.04/hour |
+| €60,000 | €30.77/hour | €29.59/hour | €28.85/hour |
+| €70,000 | €35.90/hour | €34.52/hour | €33.65/hour |
+
+Assumes 52 paid weeks. Hourly equivalents are rounded to the nearest cent.
 
 For the reverse calculation, **€16 an hour** at 39 paid hours a week across 52 paid weeks is **€32,448 gross a year**. Set the calculator to **Hourly pay → annual salary** and enter €16. If you work fewer hours or weeks, adjust those inputs rather than assuming everyone works a 40-hour week.
 

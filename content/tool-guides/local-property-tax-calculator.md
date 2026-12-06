@@ -2,6 +2,8 @@
 
 **Important:** Do not automatically use today's asking price or subtract your mortgage balance. Council adjustments can change in later LPT years. For the bands and exemptions, see [Local Property Tax Ireland 2026–2030](/wealth/local-property-tax-ireland/).
 
+**Planning for 2027?** Revenue has published the separate [2027 council adjustment factors](https://www.revenue.ie/en/property/local-property-tax/valuing-your-property/valuation-bands-rates.aspx). Use [Revenue's official year-selectable LPT calculator](https://lpt.revenue.ie/lpt-web/reckoner/lpt.html?locale=en) for a 2027 calculation. The Compound tool above remains explicitly a 2026 estimate.
+
 ## How to calculate Local Property Tax in Ireland
 
 To work out your **Irish property tax**, use the property's **value on the statutory valuation date**, find the applicable Revenue valuation band and adjust the basic charge for the relevant local authority. Enter those details above to estimate your annual and monthly LPT for **2026**.

@@ -341,11 +341,14 @@ tools:
 
   - slug: local-property-tax-calculator
     title: Local Property Tax Calculator Ireland 2026
-    seo_title: Property Tax Calculator Ireland 2026 – LPT
+    quick_link_url: "/wealth/local-property-tax-ireland/"
+    quick_link_label: "See LPT bands and 2027 council rates"
+    quick_answer: "For 2026 LPT, enter the property's value as at 1 November 2025 and choose its council. For example, a €400,000 property is in Band 3, with a €333 basic annual charge before its local adjustment. This calculator uses 2026 adjustments."
+    seo_title: "Property Tax Calculator Ireland 2026 | Local Property Tax (LPT)"
     category: Mortgages & Home Buying
     formula: lpt
     summary: Estimate 2026 Local Property Tax from the 2026–2030 valuation bands and your local authority adjustment.
-    meta_description: "Calculate Local Property Tax in Ireland for 2026. Enter your home's 1 November 2025 value and council to estimate annual and monthly LPT using Revenue bands."
+    meta_description: "Calculate 2026 Local Property Tax using Revenue's 2026–2030 bands, your 1 November 2025 property value and council. Find 2027 rates in the linked guide."
     updated: 2026-10-09
     fields:
       - {id: value, label: Property market value, type: number, prefix: "€", default: 400000, min: 1, step: 1000}
@@ -1177,12 +1180,12 @@ tools:
 
   - slug: inflation-calculator
     title: Inflation Calculator Ireland
-    seo_title: Inflation Calculator Ireland | Future Cost & Buying Power
+    seo_title: "Inflation Calculator Ireland | Future Prices & Purchasing Power"
     category: Pensions & Investing
     formula: inflation
     summary: See how inflation compounds future prices, erodes a fixed amount of cash and changes the real return on savings or investments.
-    meta_description: "See how an assumed inflation rate changes future prices and purchasing power in Ireland. Calculate euro values over time and compare nominal versus real returns."
-    quick_answer: "Future cost = amount today × (1 + yearly inflation rate)^years. At 3% assumed annual inflation, €1,000 today becomes about €1,344 after 10 years. This is not a live CPI reading."
+    meta_description: "Calculate future prices and today's buying power in euro using your own annual inflation assumption. Compare real returns and find the official CSO historical CPI tool."
+    quick_answer: "Future cost = amount today × (1 + yearly inflation rate)^years. At 3% assumed inflation, €1,000 becomes about €1,344 in 10 years, while €1,000 then buys about €744 in today's terms. For actual past inflation, see the CSO link in the guide."
     quick_link_label: "Model savings and investment growth"
     quick_link_url: /compound-interest-calculator/
     updated: 2026-11-17
@@ -1255,12 +1258,12 @@ tools:
 
   - slug: salary-hourly-rate-calculator
     title: Salary to Hourly Calculator Ireland
-    seo_title: Salary to Hourly Calculator Ireland | Gross Pay Converter
+    seo_title: "Salary to Hourly Rate Calculator Ireland | Annual & Hourly Pay"
     category: Tax & Take-Home Pay
     formula: salary_hourly
     summary: Convert annual salary to an hourly wage, or hourly pay into yearly earnings. Compare gross pay across Irish 37.5, 39 and 40-hour working weeks.
-    meta_description: "Free salary to hourly calculator Ireland. €50,000 at 39 hours/week = €24.65/hour. Convert hourly wages to annual, monthly and weekly gross pay too."
-    quick_answer: "Gross hourly pay = annual salary ÷ (paid hours per week × paid weeks per year). €50,000 over 39 hours × 52 paid weeks equals €24.65/hour. In reverse, €20/hour is €40,560/year on the same basis, before tax."
+    meta_description: "Convert annual salary to an hourly rate or hourly wage to yearly gross pay in Ireland. Compare 37.5, 39 or 40 hours a week, before tax."
+    quick_answer: "Gross hourly pay = annual salary ÷ (paid hours per week × paid weeks per year). €50,000 at 39 hours × 52 paid weeks is €24.65/hour; at 40 hours it is €24.04/hour. €20/hour for 39 hours is €40,560/year before tax."
     quick_link_label: "Calculate your take-home pay"
     quick_link_url: /take-home-pay-calculator/
     updated: 2026-11-17
@@ -1336,12 +1339,12 @@ tools:
 
   - slug: fuel-cost-calculator
     title: Fuel Cost Calculator Ireland
-    seo_title: Fuel Cost Calculator Ireland – Petrol, Diesel & Trip Costs
+    seo_title: "Fuel Cost Calculator Ireland | Petrol & Diesel Journey Cost"
     category: EV & Motoring
     formula: fuel
     summary: How much will your drive cost? Calculate petrol or diesel for a one-way trip, return journey or commute in Ireland. See total fuel cost, cost per kilometre and your share of the bill; switch to Advanced for monthly and annual budgets.
-    meta_description: "Free fuel cost calculator for Ireland. Enter distance, L/100 km and pump price to calculate petrol or diesel trip costs, shared bills and annual budgets."
-    quick_answer: "At 6.5 L/100 km and €1.75 per litre, a 100 km journey costs €11.38 in petrol or diesel. Enter your own distance, consumption and pump price below. Example price, not a live quote."
+    meta_description: "Calculate petrol or diesel cost for a trip in Ireland. Enter kilometres, L/100 km and price per litre to see fuel used, return journey cost and cost per person."
+    quick_answer: "Fuel cost = kilometres × L/100 km ÷ 100 × price per litre. At 6.5 L/100 km and €1.75/L, 100 km uses 6.5 litres and costs €11.38; a 200 km return journey costs €22.75. Example price, not a live quote."
     quick_link_label: "Compare electric-car charging costs"
     quick_link_url: /ev-charging-cost-calculator/
     updated: 2026-11-24
@@ -1419,12 +1422,12 @@ tools:
 
   - slug: electricity-cost-calculator
     title: Electricity Cost Calculator Ireland
-    seo_title: Electricity Cost Calculator Ireland | kWh & Appliance Costs
+    seo_title: "Electricity Cost Calculator Ireland | kWh & Appliance Running Cost"
     category: Home Energy
     formula: electricity
     summary: Estimate an appliance's incremental electricity use and running cost, with Advanced controls for cycling/duty cycle and off-peak usage.
-    meta_description: "Calculate electricity running costs in Ireland using appliance watts, hours and your €/kWh unit rate. Estimate monthly use and compare day and off-peak tariffs."
-    quick_answer: "Appliance cost = (watts ÷ 1,000) × hours used × electricity rate (€/kWh). A 2,000 W heater used for one hour at €0.30/kWh costs €0.60 in energy charges."
+    meta_description: "Calculate electricity running costs per hour, day and month using appliance watts, hours and your Irish tariff in €/kWh. Compare main and off-peak rates."
+    quick_answer: "Appliance cost = (watts ÷ 1,000) × hours × unit rate (€/kWh). A 2,000 W heater at 30c/kWh (€0.30) costs €0.60 per hour, or €18 for one hour a day over 30 days. Standing charges excluded."
     quick_link_label: "Understand Irish electricity tariffs"
     quick_link_url: /wealth/electricity-tariffs-ireland/
     updated: 2026-11-17
@@ -1508,11 +1511,14 @@ tools:
 
   - slug: employer-cost-calculator
     title: Employer Cost Calculator Ireland 2027
-    seo_title: Employer Cost Calculator Ireland 2027 – Wage, PRSI & Minimum Wage
+    quick_link_url: "/salary-hourly-rate-calculator/"
+    quick_link_label: "Convert annual and hourly gross pay"
+    quick_answer: "Employer cost is gross pay plus employer PRSI and applicable pension or other employment costs. Enter hourly pay, paid hours and weeks, then add optional pension and other costs in Advanced mode. This models 2027 rules, not a live payroll."
+    seo_title: "Employer Cost Calculator Ireland 2027 | Wages, PRSI & Pension"
     category: Tax & Take-Home Pay
     formula: employer_cost_2027
     summary: Calculate the 2027 cost of employing staff from hourly pay, employer PRSI, optional pension/MyFutureFund contributions and other recurring employment costs.
-    meta_description: "Employer cost calculator Ireland 2027. Estimate wages, employer PRSI and total employment cost, and compare the 2026 and 2027 minimum wage."
+    meta_description: "Estimate annual employee costs in Ireland under 2027 rules: gross pay, employer PRSI, optional pension and other costs. Compare 2026 wages."
     updated: 2026-10-06
     basic_note: "Basic mode applies the 2027 employer Class A PRSI threshold of €600 per week and the October 2027 legislated PRSI rate increase to the annualised pay entered."
     advanced_note: "Advanced mode can add an employer pension percentage, MyFutureFund's 1.5% employer contribution on modelled eligible earnings, and other annual per-employee costs."
@@ -2041,10 +2047,14 @@ tools:
 
   - slug: dirt-calculator
     title: DIRT Calculator Ireland
+    quick_link_url: "/regular-savings-calculator/"
+    quick_link_label: "Compare regular savings scenarios"
+    quick_answer: "At the standard 33% DIRT rate, €1,000 of gross deposit interest leaves €670 after €330 DIRT. A 3% gross annual deposit rate becomes 2.01% after DIRT alone, before any other applicable tax or charge."
+    seo_title: "DIRT Calculator Ireland | Deposit Interest Tax & Net Savings"
     category: Tax & Take-Home Pay
     formula: dirt
     summary: Calculate 33% Deposit Interest Retention Tax on gross interest, with an Advanced projection showing how annual DIRT can affect deposit compounding.
-    meta_description: DIRT calculator Ireland. Estimate 33% Deposit Interest Retention Tax, net interest and an after-DIRT deposit growth projection.
+    meta_description: "Calculate 33% DIRT on deposit interest in Ireland and see the net amount retained. Model savings growth after DIRT, with gross and after-tax interest rates."
     updated: 2026-09-22
     basic_note: "Basic mode applies the current 33% DIRT rate to the gross deposit interest entered."
     advanced_note: "Advanced mode separately projects a starting deposit using a gross annual rate, assuming interest is credited annually and 33% DIRT is deducted from each year's interest before the net amount compounds."
@@ -3751,10 +3761,14 @@ tools:
 
   - slug: pregnancy-due-date-calculator
     title: Pregnancy Due Date & Timeline Calculator Ireland
+    quick_link_url: "/health/pregnancy-due-date-accuracy-lmp-vs-scan-ireland/"
+    quick_link_label: "Understand pregnancy dating and scans"
+    quick_answer: "A conventional due-date estimate adds 280 days (40 weeks) to the first day of your last menstrual period, assuming a 28-day cycle. Use your maternity team's assigned due date if you have one; this tool does not replace clinical dating."
+    seo_title: "Pregnancy Calculator Ireland | Due Date, Weeks & Trimesters"
     category: Family & Life Planning
     formula: pregnancy_timeline
     summary: Estimate a pregnancy due date, gestational age, trimester and key timeline dates from the last menstrual period or a clinician-assigned due date.
-    meta_description: Pregnancy due date calculator Ireland. Estimate gestational age, trimester, conception date and pregnancy milestones, with HSE and obstetric dating guidance.
+    meta_description: "Estimate your pregnancy due date, weeks pregnant and trimester using your last period or clinician-assigned due date. Calendar estimate, not a clinical assessment."
     updated: 2026-09-22
     basic_note: "Basic mode uses the conventional 280-day estimate from the first day of the last menstrual period."
     advanced_note: "Advanced mode can adjust an LMP estimate for cycle length or use the due date already assigned by your maternity team. A clinician-assigned due date takes priority."

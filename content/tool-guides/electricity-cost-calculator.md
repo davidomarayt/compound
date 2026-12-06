@@ -8,6 +8,20 @@ For solar planning, use the **[Compound Solar Hub](/solar/)** to connect applian
 
 For whole-house tariff selection, use our **[Electricity Tariffs in Ireland guide](/wealth/electricity-tariffs-ireland/)** to compare 24-hour, day/night, smart, EV and dynamic pricing before entering the relevant unit rate here.
 
+## Electricity cost per hour: appliance examples
+
+Use the price per kWh printed on your bill. A unit price of 30 cent is entered as **€0.30/kWh**, not 30. A continuously operating 1 kW appliance uses one kWh per hour.
+
+| Actual average power | Electricity used in one hour | Cost at 30c/kWh | Cost for 1 hour/day, 30 days |
+| ---: | ---: | ---: | ---: |
+| 100 W | 0.1 kWh | €0.03 | €0.90 |
+| 500 W | 0.5 kWh | €0.15 | €4.50 |
+| 1,000 W | 1 kWh | €0.30 | €9.00 |
+| 2,000 W | 2 kWh | €0.60 | €18.00 |
+| 3,000 W | 3 kWh | €0.90 | €27.00 |
+
+Illustrative rate, not a current supplier quote. Use actual measured power or the duty-cycle adjustment for cycling appliances. Compare your whole household with our [Irish electricity usage guide](/wealth/average-home-electricity-use-ireland/).
+
 ## How to read the result
 
 The calculator focuses on **usage charges**, not the household's fixed standing charge. Reducing appliance kWh lowers the variable part of the bill, while a standing charge generally remains whether this individual appliance is used or not. On time-of-use plans, when the appliance runs can matter as much as how many kWh it uses.
@@ -38,7 +52,7 @@ Use the [EV Charging Cost Calculator](/ev-charging-cost-calculator/) for vehicle
 One kilowatt-hour is the energy used by a 1 kW appliance running for one hour.
 
 ### Does the calculator include standing charges?
-Where entered, yes.
+No. It estimates incremental energy charges for the appliance or load. Standing charges and other fixed bill components are not included.
 
 ### Do smart tariffs always save money?
 No. Savings depend on when you use electricity.

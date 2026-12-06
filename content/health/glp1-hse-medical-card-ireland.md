@@ -1,12 +1,12 @@
 ---
 title: 'Ozempic, Wegovy & Mounjaro: medical card cover in Ireland'
-seo_title: 'Ozempic Medical Card Ireland: Wegovy & Mounjaro Cover 2026'
+seo_title: "Is Mounjaro, Wegovy or Ozempic Covered by the Medical Card Ireland?"
 slug: glp1-hse-medical-card-ireland
 pillar: health
 date: '2026-09-14'
 draft: false
 summary: 'A prescription does not automatically mean public funding. Here is how the Irish schemes work, where Saxenda fits, and what to ask before paying privately.'
-meta_description: 'Are Ozempic, Wegovy or Mounjaro covered by the medical card in Ireland in 2026? See HSE funding rules, DPS/LTI limits and when private payment applies.'
+meta_description: "HSE funding for Mounjaro, Wegovy and Ozempic in Ireland: medical card, Drugs Payment Scheme and Long-Term Illness Scheme rules, checked 6 December 2026."
 tags: [glp-1, obesity, medicines, irish-healthcare]
 image: /static/images/glp1-funding-illustration.png
 image_alt: 'Paper collage illustration of an application folder, blank paperwork and a fountain pen.'
@@ -17,7 +17,7 @@ related_tools:
 - bmi-calculator
 
 sources:
-- title: 'HSE: medicines to treat obesity. Funding status checked 4 November 2026.'
+- title: 'HSE: medicines to treat obesity. Funding status rechecked 6 December 2026.'
   url: https://www2.hse.ie/conditions/obesity/medicines/
 - title: 'HSE: Drugs Payment Scheme card; approved medicines and the monthly family threshold.'
   url: https://www2.hse.ie/services/schemes-allowances/drugs-payment-scheme/card/
@@ -37,7 +37,7 @@ sources:
   url: https://www.ema.europa.eu/en/medicines/human/EPAR/ozempic
 ---
 
-<p class="glp-note">Republic of Ireland · Adult treatment · Originally checked 14 September 2026; Wegovy assessment and HSE medicines funding guidance rechecked 4 November 2026. Individual eligibility must be confirmed by your prescriber and pharmacist.</p>
+<p class="glp-note">Republic of Ireland · Adult treatment · Originally checked 14 September 2026; Wegovy assessment rechecked 4 November 2026; HSE medicines funding guidance rechecked 6 December 2026. Individual eligibility must be confirmed by your prescriber and pharmacist.</p>
 
 You can leave a consultation with a prescription and still have no clear answer to the next question: who pays for it?
 
@@ -45,10 +45,12 @@ That uncertainty is particularly common around GLP-1 medicines. Someone you know
 
 For adults seeking weight-management treatment, the current position is specific: **Wegovy and Mounjaro are not covered by the medical card, Long-Term Illness Scheme or Drugs Payment Scheme, according to the HSE. Saxenda has a restricted funding route.** A medical card by itself does not remove those restrictions. [HSE funding guidance](https://www2.hse.ie/conditions/obesity/medicines/)
 
+For a private treatment budget, compare dated Irish pharmacy price examples in our [Wegovy, Mounjaro and Ozempic cost guide](/health/wegovy-mounjaro-ozempic-cost-ireland/) and calculate your costs with the [GLP-1 cost calculator](/glp1-cost-calculator-ireland/). The HSE's medicine guidance was rechecked on 6 December 2026; it still distinguishes Ozempic coverage for type 2 diabetes from the absence of routine cover for Wegovy and tirzepatide through the listed schemes. Check your circumstances with your pharmacist or prescriber.
+
 ## The position at a glance
 
 <table class="glp-table">
-<caption>Adult funding summary; HSE medicines guidance rechecked 4 November 2026. This is a scheme guide, not a prescribing recommendation.</caption>
+<caption>Adult funding summary; HSE medicines guidance rechecked 6 December 2026. This is a scheme guide, not a prescribing recommendation.</caption>
 <thead><tr><th scope="col">Medicine</th><th scope="col">What the funding rules mean</th></tr></thead>
 <tbody>
 <tr><th scope="row">Wegovy<br><small>Semaglutide</small></th><td>The HSE lists no coverage through the medical card, Long-Term Illness Scheme or Drugs Payment Scheme.</td></tr>

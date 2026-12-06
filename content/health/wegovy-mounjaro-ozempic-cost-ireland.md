@@ -1,13 +1,13 @@
 ---
 title: 'How much do Wegovy, Mounjaro and Ozempic cost in Ireland?'
-seo_title: 'Wegovy, Mounjaro & Ozempic Prices in Ireland (2026)'
+seo_title: "Mounjaro, Wegovy & Ozempic Cost Ireland | Price per Pen 2026"
 slug: wegovy-mounjaro-ozempic-cost-ireland
 pillar: health
 date: '2026-09-14'
 reviewed: '2026-09-23'
 draft: false
 summary: 'The starting price is only part of the bill. An Irish guide to pharmacy prices, dose changes, public funding and the cost of staying on treatment.'
-meta_description: 'Compare advertised Irish Wegovy, Mounjaro and Ozempic prices, dose-related costs and HSE funding. Dated sources and practical budgeting examples.'
+meta_description: "Compare dated Irish pharmacy price examples for Mounjaro, Wegovy and Ozempic by strength, four-week costs, annual budgets and HSE reimbursement."
 tags: [glp-1, obesity, medicines, irish-healthcare]
 image: /static/images/glp1-cost-illustration.png
 image_alt: 'Editorial illustration of an unbranded capped injection pen, medicine carton, receipt and euro coins.'
@@ -42,7 +42,7 @@ sources:
 - title: 'HPRA: illegal medicines detained in 2025; safety warning, 24 March 2026.'
   url: https://www.hpra.ie/news-events/news/article/over-750-000-units-of-illegal-medicines-detained-by-the-hpra-in-2025
 ---
-<p class="glp-note">Prices and sources checked 14 September 2026. Republic of Ireland; adult treatment. Advertised prices are examples, not guaranteed quotes or a national price survey. This is general information, not a recommendation to start, switch or stop a medicine.</p>
+<p class="glp-note">Originally checked 14 September 2026; selected pharmacy listings and HSE reimbursement guidance rechecked 6 December 2026. Republic of Ireland; adult treatment. Advertised prices are examples, not guaranteed quotes or a national price survey. This is general information, not a recommendation to start, switch or stop a medicine.</p>
 
 **Calculate the longer-term budget:** Our [GLP-1 Cost Calculator for Ireland](/glp1-cost-calculator-ireland/) lets you compare ongoing medication, consultations and monitoring costs over a period you choose. Check the [GLP-1 HSE and medical card funding guide](/health/glp1-hse-medical-card-ireland/) before assuming any private price will be reimbursed. The examples below are dated observations, not guaranteed current prices.
 
@@ -50,7 +50,7 @@ A price beginning with “from” can answer the wrong question. It tells you wh
 
 For someone paying privately, those details are not small print. They are the budget.
 
-**The short answer:** we found an advertised Ozempic starter pen at €130, a Wegovy starter pen at €200, and a Mounjaro starter pen at €238. Those are specific pharmacy listings—not interchangeable treatment options or typical prices for every dose. The higher-dose examples below reach €295 for Wegovy and €585 for Mounjaro. [Laois: Ozempic/Wegovy](https://laoispharmacy.com/ozempic-ireland/), [Laois: Mounjaro](https://laoispharmacy.com/mounjaro-ireland/), [Healthwave: Wegovy](https://healthwave.ie/pages/wegovy), [Healthwave: Mounjaro](https://healthwave.ie/pages/mounjaro).
+**The short answer (selected listings rechecked 6 December 2026):** Laois Pharmacy lists an Ozempic starter pen at €130, a Wegovy 0.25 mg pen at €200–€204 across two published pages, and a Mounjaro 2.5 mg pen at €238. Healthwave lists Wegovy at €240–€295 and Mounjaro at €265–€585 depending on strength. Earlier McGorisks examples below retain their September date. These are advertised prescription medicine prices for financial comparison, not a purchase recommendation or confirmation of availability. Those are specific pharmacy listings—not interchangeable treatment options or typical prices for every dose. The higher-dose examples below reach €295 for Wegovy and €585 for Mounjaro. [Laois: Ozempic/Wegovy](https://laoispharmacy.com/ozempic-ireland/), [Laois: Mounjaro](https://laoispharmacy.com/mounjaro-ireland/), [Healthwave: Wegovy](https://healthwave.ie/pages/wegovy), [Healthwave: Mounjaro](https://healthwave.ie/pages/mounjaro).
 
 ## First, these are not three versions of the same prescription
 
@@ -68,9 +68,9 @@ Retatrutide is different again: it is still investigational and has **no legitim
 
 These examples come directly from pharmacies’ published price tables. They exclude any assumption that a consultation, delivery or future refill will be free. Contact the dispensing pharmacy for the exact product, pack and final amount.
 
-<table class="glp-table"><caption>Starting-price examples—not a ranking of treatments</caption><thead><tr><th scope="col">Medicine / listing</th><th scope="col">Advertised price and qualification</th></tr></thead><tbody><tr><th scope="row">Ozempic<br>Laois Pharmacy</th><td><strong>€130</strong> for the listing described as a “0.25mg / 0.5mg starter pen”. Confirm the exact presentation and prescribed-dose supply; this is not a verified price for every Ozempic strength.</td></tr><tr><th scope="row">Wegovy 0.25 mg</th><td><strong>€200</strong> at Laois Pharmacy; <strong>€240</strong> at Healthwave.</td></tr><tr><th scope="row">Mounjaro 2.5 mg</th><td><strong>€238</strong> at Laois Pharmacy; <strong>€265</strong> at Healthwave; <strong>€289</strong> at McGorisks.</td></tr></tbody></table>
+<table class="glp-table"><caption>Starting-price examples—not a ranking of treatments</caption><thead><tr><th scope="col">Medicine / listing</th><th scope="col">Advertised price and qualification</th></tr></thead><tbody><tr><th scope="row">Ozempic<br>Laois Pharmacy</th><td><strong>€130</strong> for the listing described as a “0.25mg / 0.5mg starter pen”. Confirm the exact presentation and prescribed-dose supply; this is not a verified price for every Ozempic strength.</td></tr><tr><th scope="row">Wegovy 0.25 mg</th><td><strong>€200–€204</strong> across Laois Pharmacy's two listings; <strong>€240</strong> at Healthwave.</td></tr><tr><th scope="row">Mounjaro 2.5 mg</th><td><strong>€238</strong> at Laois Pharmacy; <strong>€265</strong> at Healthwave; <strong>€289</strong> at McGorisks.</td></tr></tbody></table>
 
-<p class="glp-note">Sources: <a href="https://laoispharmacy.com/ozempic-ireland/">Laois starter listings</a>, <a href="https://laoispharmacy.com/mounjaro-ireland/">Laois Mounjaro</a>, <a href="https://healthwave.ie/pages/wegovy">Healthwave Wegovy</a>, <a href="https://healthwave.ie/pages/mounjaro">Healthwave Mounjaro</a> and <a href="https://mcgorisks.ie/blogs/mcgorisks-blog/mounjaro-injections-for-weight-loss">McGorisks</a>. Accessed 14 September 2026. This small sample cannot establish Ireland’s cheapest or average price.</p>
+<p class="glp-note">Sources: <a href="https://laoispharmacy.com/ozempic-ireland/">Laois starter listings</a>, <a href="https://laoispharmacy.com/mounjaro-ireland/">Laois Mounjaro</a>, <a href="https://healthwave.ie/pages/wegovy">Healthwave Wegovy</a>, <a href="https://healthwave.ie/pages/mounjaro">Healthwave Mounjaro</a> and <a href="https://mcgorisks.ie/blogs/mcgorisks-blog/mounjaro-injections-for-weight-loss">McGorisks</a>. Originally accessed 14 September 2026; Laois and Healthwave listings rechecked 6 December 2026. The McGorisks price remains a historical September example. This small sample cannot establish Ireland’s cheapest or average price.</p>
 
 There is a reason to get a written quote. Laois’s general Ozempic page groups Mounjaro 2.5 mg and 5 mg beside €238, while its dedicated Mounjaro page lists **5 mg at €315**. We have used the dedicated page for that dose, but the discrepancy needs confirmation before purchase. [General table](https://laoispharmacy.com/ozempic-ireland/), [dedicated page](https://laoispharmacy.com/mounjaro-ireland/).
 
@@ -80,7 +80,7 @@ Starting doses help introduce treatment; they are not a promise of a permanent l
 
 <table class="glp-table"><caption>Dose-specific advertised prices at Healthwave</caption><thead><tr><th scope="col">Weekly prescribed strength</th><th scope="col">Listed retail price</th></tr></thead><tbody><tr><th scope="row">Wegovy 0.25 / 0.5 / 1 mg</th><td>€240 each</td></tr><tr><th scope="row">Wegovy 1.7 mg</th><td>€260</td></tr><tr><th scope="row">Wegovy 2.4 mg</th><td>€295</td></tr><tr><th scope="row">Mounjaro 2.5 mg</th><td>€265</td></tr><tr><th scope="row">Mounjaro 5 mg</th><td>€350</td></tr><tr><th scope="row">Mounjaro 7.5 / 10 mg</th><td>€465 each</td></tr><tr><th scope="row">Mounjaro 12.5 / 15 mg</th><td>€585 each</td></tr></tbody></table>
 
-<p class="glp-note">Sources: Healthwave’s <a href="https://healthwave.ie/pages/wegovy">Wegovy</a> and <a href="https://healthwave.ie/pages/mounjaro">Mounjaro</a> price tables, checked 14 September 2026. Listed prices do not prove current stock. The pharmacy’s descriptive copy has inconsistencies about single-dose versus multi-dose pens; confirm that a quote covers the intended four weekly doses. These prices do not establish a dose-equivalent comparison.</p>
+<p class="glp-note">Sources: Healthwave’s <a href="https://healthwave.ie/pages/wegovy">Wegovy</a> and <a href="https://healthwave.ie/pages/mounjaro">Mounjaro</a> price tables, rechecked 6 December 2026. Listed prices do not prove current stock. The pharmacy’s descriptive copy has inconsistencies about single-dose versus multi-dose pens; confirm that a quote covers the intended four weekly doses. These prices do not establish a dose-equivalent comparison.</p>
 
 The table shows the cost of different prescriptions, not a schedule to follow. Do not increase, divide or space out doses to make the numbers fit. If affordability is a problem, raise it with the prescriber before committing to treatment.
 

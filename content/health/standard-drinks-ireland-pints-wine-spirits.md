@@ -1,6 +1,6 @@
 ---
 title: 'Standard drinks in Ireland: what a pint, glass of wine and spirit actually count as'
-seo_title: 'Standard Drinks Ireland: How Many in a Pint or Wine?'
+seo_title: "Standard Drinks Ireland | Pints, Wine Bottles & Spirits"
 slug: standard-drinks-ireland-pints-wine-spirits
 pillar: health
 draft: false
@@ -8,7 +8,7 @@ publication_status: published
 date: 2026-09-21
 reviewed: 2026-10-13
 summary: 'One pint is not one standard drink. Ireland defines a standard drink as 10 g of pure alcohol, so drink size and ABV matter. This guide works through pints, wine, spirits, calories, weekly guidelines and why Irish standard drinks differ from UK units.'
-meta_description: 'How many standard drinks in an Irish pint, wine or spirits? A 4.5% pint is about 2 standard drinks. See the 10g HSE rule, examples and calculator.'
+meta_description: "One Irish standard drink contains 10g of alcohol. A 4.5% pint is about 2; a 750ml bottle of 12.5% wine is about 7.4. Calculate drinks by volume and ABV."
 tags: [alcohol, standard-drinks, health, calories, alcohol-units, ireland]
 related_tools:
 - alcohol-units-calories-cost-calculator
@@ -33,7 +33,7 @@ sources:
 
 <div class="cs-intro" role="note">
 <p class="cs-kicker">Irish standard drinks — quick answer</p>
-<p><strong>One Irish standard drink is 10 grams of pure alcohol.</strong> A 568 mL pint of 4.5% beer contains about <strong>2.0 standard drinks</strong>; a 150 mL glass of 12.5% wine contains about <strong>1.48</strong>; and a 35.5 mL spirit measure at 40% contains about <strong>1.12</strong>.</p>
+<p><strong>One Irish standard drink is 10 grams of pure alcohol.</strong> A 568 mL pint of 4.5% beer contains about <strong>2.0 standard drinks</strong>; a 150 mL glass of 12.5% wine contains about <strong>1.48</strong>; and a 35.5 mL spirit measure at 40% contains about <strong>1.12</strong>. A 750 mL bottle of wine at 12.5% ABV contains about <strong>7.4 standard drinks</strong>.</p>
 <p>Serving sizes and alcohol strength change the answer. Use our <a href="/alcohol-units-calories-cost-calculator/">Irish standard drinks calculator</a> to check your actual drink. This is a quantity calculation, not advice that any level of drinking is risk-free.</p>
 </div>
 
@@ -294,6 +294,17 @@ At 14% ABV:
 **750 × 0.14 × 0.789 ≈ 82.8 g**
 
 = **~8.28 standard drinks**
+
+| 750 mL bottle ABV | Approx. Irish standard drinks in full bottle |
+| ---: | ---: |
+| 11% | 6.5 |
+| 12% | 7.1 |
+| 12.5% | 7.4 |
+| 13% | 7.7 |
+| 14% | 8.3 |
+| 15% | 8.9 |
+
+Calculated from volume × ABV (as a decimal) × 0.789 ÷ 10. The [HSE standard-drink guidance](https://www2.hse.ie/living-well/alcohol/health/improve-your-health/weekly-low-risk-alcohol-guidelines/) confirms the 10 g Irish definition and describes a 12.5% bottle as containing just over seven standard drinks (checked 6 December 2026). This table describes alcohol content, not a safe amount to drink.
 
 So "one bottle" is a container count, not a standard-drink count.
 

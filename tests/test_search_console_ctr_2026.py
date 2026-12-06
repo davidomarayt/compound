@@ -55,3 +55,31 @@ def test_pia_hub_links_company_research_without_claiming_eligibility():
     assert 'href="/stocks/"' in template
     assert "not confirmation of PIA investment eligibility" in template
     assert "The scheme is not law yet" in template
+
+
+@pytest.mark.parametrize("slug,term", [
+    ("employer-cost-calculator", "employer PRSI"),
+    ("dirt-calculator", "€670"),
+    ("pregnancy-due-date-calculator", "280 days"),
+    ("local-property-tax-calculator", "€333"),
+])
+def test_additional_calculators_have_scope_specific_answers(slug, term):
+    tool = next(t for t in yaml.safe_load(read("content/tools.yml"))["tools"] if t["slug"] == slug)
+    assert term in tool["quick_answer"]
+    assert tool["quick_link_url"].startswith("/")
+
+
+def test_electricity_benchmark_and_usage_cost_are_distinct():
+    guide = read("content/wealth/average-home-electricity-use-ireland.md")
+    assert "3,228 kWh" in guide and "4,200 kWh" in guide and "8.8 kWh" in guide
+    assert "meteredelectricityconsumption2025/residential/" in guide
+    usage = read("content/tool-guides/electricity-cost-calculator.md")
+    assert "Where entered, yes." not in usage
+    assert "Standing charges and other fixed bill components are not included" in usage
+
+
+def test_lpt_year_scope_not_silently_changed():
+    assert "2027 council adjustments" in read("content/wealth/local-property-tax-ireland.md")
+    assert "explicitly a 2026 estimate" in read("content/tool-guides/local-property-tax-calculator.md")
+    tool = next(t for t in yaml.safe_load(read("content/tools.yml"))["tools"] if t["slug"] == "local-property-tax-calculator")
+    assert "2026 adjustments" in tool["quick_answer"]

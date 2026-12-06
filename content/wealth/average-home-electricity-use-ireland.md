@@ -1,14 +1,14 @@
 ---
 title: 'How much electricity does an Irish home use? A practical 2026 guide'
-seo_title: 'Average Electricity Use Ireland: kWh per Day & Year 2026'
+seo_title: "Average Electricity Use Ireland | kWh per Day, Month & Year"
 slug: average-home-electricity-use-ireland
 pillar: wealth
 draft: false
 publication_status: published
 date: 2026-09-21
 reviewed: 2026-09-21
-summary: 'The 4,200 kWh Irish household benchmark is useful, but it can be badly wrong for an all-electric home, an EV household or a small apartment. This guide shows realistic starting points, what drives electricity use and how to read your smart-meter data.'
-meta_description: 'Average electricity use in Ireland: compare the 4,200 kWh household benchmark with apartments, larger and all-electric homes, plus daily and monthly kWh.'
+summary: "The CSO's measured median residential electricity use was 3,228 kWh in 2025. The CRU uses 4,200 kWh for tariff comparisons. See daily use, household types, running costs and why your home may differ."
+meta_description: "Typical Irish electricity use: CSO median 3,228 kWh in 2025 (8.8 kWh/day); CRU tariff benchmark 4,200 kWh. Compare costs, home types and your smart meter."
 tags: [electricity, home-energy, smart-meter, appliances, ev, solar, ireland]
 related_tools:
 - electricity-cost-calculator
@@ -16,6 +16,8 @@ related_tools:
 - solar-payback-calculator
 - solar-ev-battery-optimiser
 sources:
+- title: 'CSO: Metered Electricity Consumption 2025, residential tables 2.4 and 2.5, published 7 July 2026; checked 6 December 2026.'
+  url: https://www-cloud.cso.ie/en/releasesandpublications/ep/p-mec/meteredelectricityconsumption2025/residential/
 - title: 'CRU: Smart Meter Glossary — estimated average household consumption of 4,200 kWh electricity per year. Checked 21 September 2026.'
   url: https://www.cru.ie/about-us/news/smart-meter-glossary/
 - title: 'Electric Ireland: Energy-efficiency advice — household electricity-consumption benchmarks by property type. Checked 21 September 2026.'
@@ -38,13 +40,14 @@ sources:
   url: https://www.seai.ie/plan-your-energy-journey/for-your-home/smart-living/smart-energy-technologies
 ---
 
-How much electricity should an Irish home use?
+**How much electricity does a typical Irish home use per day?** The CSO measured a national median of **3,228 kWh per residential customer in 2025**, equivalent to approximately **8.8 kWh per day or 269 kWh per month**. The CRU uses a separate **4,200 kWh annual tariff-comparison benchmark**, equivalent to 11.5 kWh a day.
 
-A figure of **4,200 kWh a year** appears frequently in Irish electricity comparisons.
+| Measure | Annual kWh | Average monthly kWh | Average daily kWh | Monthly energy charge at 30c/kWh |
+| --- | ---: | ---: | ---: | ---: |
+| CSO 2025 residential median | 3,228 | 269 | 8.8 | €80.70 |
+| CRU tariff comparison | 4,200 | 350 | 11.5 | €105.00 |
 
-It is useful.
-
-It is also easy to misuse.
+Sources: [CSO residential metered consumption 2025](https://www-cloud.cso.ie/en/releasesandpublications/ep/p-mec/meteredelectricityconsumption2025/residential/), table 2.4, and [CRU glossary](https://www.cru.ie/en-ie/about-us/news/smart-meter-glossary/), checked 6 December 2026. A median is the midpoint of the reported distribution, not the arithmetic mean. Costs use an illustrative flat unit price, excluding fixed charges and any taxes or levies not already in that price. Daily and monthly values divide annual consumption by 365 and 12; actual winter consumption can be higher. Metered grid imports do not necessarily capture all electricity generated and consumed on site.
 
 The Commission for Regulation of Utilities uses **4,200 kWh** as the estimated average annual household electricity consumption when calculating Estimated Annual Bills for tariff comparisons.
 
@@ -90,6 +93,12 @@ Winter can look very different from summer, particularly where electricity is us
 - or EV charging.
 
 [CRU: Smart Meter Glossary](https://www.cru.ie/about-us/news/smart-meter-glossary/).
+
+## How household electricity use varies by county
+
+The same CSO release (table 2.5) gives 2025 residential median consumption of 2,630 kWh in Donegal, 3,026 kWh in Dublin postal districts, 3,253 kWh in Cork, 3,763 kWh in Meath and 3,846 kWh in Kildare. The national figure was 3,228 kWh, compared with 3,246 kWh in 2024. The comparison reflects metered consumption, not the relative efficiency of otherwise identical houses. Heating fuel, household size, meter mix and solar self-consumption can affect comparisons.
+
+To estimate a particular appliance's contribution, use the [electricity cost calculator](/electricity-cost-calculator/) rather than the national benchmark.
 
 ## Irish household electricity benchmarks by property type
 

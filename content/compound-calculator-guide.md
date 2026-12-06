@@ -14,6 +14,12 @@ Investments can compound too, when returns remain invested. However, a share por
 
 A large final balance can partly reflect a large amount saved. That is why the calculator keeps your contributions visible beside growth: both matter, but they tell different stories.
 
+<h2 id="compound-formula">Compound interest formula: starting balance and monthly deposits</h2>
+
+With no new deposits, a starting balance P at an effective annual rate r grows to P × (1 + r)^t after t years. For a constant monthly deposit M paid at the end of each month, let i = (1 + r)^(1/12) − 1 and n = 12 × t. The illustrative future value is P × (1 + i)^n + M × ((1 + i)^n − 1) ÷ i. At a zero rate, use P + M × n instead. This is the basic constant-return illustration before fees, tax and other changes to cash flows.
+
+For example, €10,000 with no additional deposits at an effective 5% annual rate for 10 years becomes approximately €16,289: €10,000 contributed and €6,289 modelled growth. An effective annual rate already reflects the year's compounding; a nominal annual rate quoted with monthly compounding is not the same input. The calculator uses an assumed annual return, not a guaranteed deposit rate or prediction of investment returns.
+
 <h2 id="worked-examples">What could €100, €300 or €500 a month become?</h2>
 
 The following examples start with **€0**, add the same amount at the **end of every month** and assume a constant **5% effective annual return**, with no fees or tax. All amounts are nominal and rounded to the nearest euro. The rate is illustrative, not a recommendation or forecast.

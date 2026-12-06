@@ -16,6 +16,8 @@ At an illustrative €1.75 per litre, these are fuel-only costs for the **total 
 | 200 km | €17.50 | €22.75 | €28.00 |
 | 300 km | €26.25 | €34.13 | €42.00 |
 
+**Fuel consumed (litres) = total distance (km) × consumption (L/100 km) ÷ 100. Fuel cost = litres consumed × price per litre.** For example, €40 at €1.75/L buys approximately 22.86 litres, equivalent to about 352 km at an assumed 6.5 L/100 km. Actual range varies; do not rely on this to drive until the tank is empty.
+
 The same formula works for petrol, diesel and conventional hybrids. Change the pump price and consumption to compare your own vehicles; a diesel is not automatically cheaper.
 
 ## Return journey and commuting fuel costs

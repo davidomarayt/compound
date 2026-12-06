@@ -23,6 +23,14 @@ It does not mean every household experiences exactly the same inflation rate.
 
 A household spending heavily on rent, childcare or energy can experience a different change in living costs from a household with a paid-off home and different spending mix.
 
+## Historic Irish inflation versus future inflation
+
+Looking for how much a sum from an earlier year would be worth today? The [CSO Consumer Price Index page](https://www.cso.ie/en/statistics/prices/consumerpriceindex/) links to its official historical CPI Inflation Calculator. That answers a different question from the forward-looking Compound calculator above.
+
+For two observed CPI index values on the same base, equivalent later purchasing cost = original amount × later index ÷ earlier index. For example, an illustrative change in the index from 100 to 120 turns €1,000 into €1,200 of equivalent later spending. Use actual CSO indices for the months or years being compared, not this hypothetical example. Do not mix series with different bases unless properly linked.
+
+The Compound calculator instead models a rate you choose. Read [personal inflation in Ireland](/news/personal-inflation-rate-ireland-households-2026/) for why households may experience different rates.
+
 ## Future cost
 
 The future-cost calculation asks:

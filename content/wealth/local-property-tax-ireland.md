@@ -1,6 +1,6 @@
 ---
 title: "Local Property Tax Ireland 2026–2030: Bands, Rates & How Much You’ll Pay"
-seo_title: "Local Property Tax Ireland 2026–2030: LPT Bands & Rates"
+seo_title: "Local Property Tax Ireland 2026–2030 | LPT Bands & 2027 Rates"
 slug: local-property-tax-ireland
 news_image_query: "Irish suburban homes residential street Ireland houses property"
 pillar: wealth
@@ -10,7 +10,7 @@ date: '2026-09-30'
 approved_by: 'Explicit publish instruction — 30 September 2026'
 reviewed: '2026-09-30'
 summary: "A complete guide to Local Property Tax in Ireland for 2026–2030, including all 19 LPT valuation bands, 2026 local authority adjustments, worked examples, exemptions, deferrals and the rules for homes worth over €2.1 million."
-meta_description: "Local Property Tax Ireland 2026–2030: see all LPT valuation bands, basic charges, 2026 local adjustments, worked examples and how to calculate your bill."
+meta_description: "Find Revenue's 19 LPT valuation bands, 2026 and published 2027 council rates, worked examples and rules for property tax in Ireland."
 tags: [local-property-tax, lpt, property-tax, housing, tax, homeowners, ireland]
 related_tools:
 - local-property-tax-calculator
@@ -192,6 +192,23 @@ It means the legal range available to councils becomes:
 The council must still make its own decision for the relevant year.
 
 This distinction matters when using a 2026 tax bill to estimate future LPT. The **valuation band can stay the same while the final bill changes because the council changes its Local Adjustment Factor**.
+
+### Published 2027 council adjustments
+
+Revenue has now published its 2027 Local Adjustment Factors. The base valuation bands do not change simply because the tax year changes. For a property in Band 3 (basic rate €333), illustrative annual charges using selected published 2027 adjustments are:
+
+| Local authority | 2027 adjustment | Band 3 annual amount before billing rounding |
+| --- | ---: | ---: |
+| Dublin City | 0% | €333.00 |
+| Meath | 0% | €333.00 |
+| Dún Laoghaire-Rathdown | −15% | €283.05 |
+| South Dublin | −7.5% | €308.03 |
+| Kildare | +10% | €366.30 |
+| Cork County | +15% | €382.95 |
+| Laois | +20% | €399.60 |
+| Cavan, Leitrim or Sligo | +25% | €416.25 |
+
+Source: [Revenue valuation bands and 2027 Local Adjustment Factors](https://www.revenue.ie/en/property/local-property-tax/valuing-your-property/valuation-bands-rates.aspx), checked 6 December 2026. These calculations are examples, not individual bills. Use [Revenue's official LPT calculator](https://lpt.revenue.ie/lpt-web/reckoner/lpt.html?locale=en) for your year and authority. Our [Compound LPT calculator](/local-property-tax-calculator/) currently models **2026** council adjustments; do not use them automatically for 2027.
 
 ## Worked example: €400,000 home in Meath
 
