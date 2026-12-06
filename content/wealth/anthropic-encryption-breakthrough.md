@@ -4,7 +4,7 @@ pillar: wealth
 canonical_path: /news/anthropic-encryption-breakthrough/
 date: '2026-12-01'
 publication_status: published
-research_checked: '2026-12-04'
+research_checked: '2026-12-06'
 editorial_review_status: pending
 author: Compound Research
 social:
@@ -15,16 +15,21 @@ hero_image_alt: Archival photograph of IBM Quantum System One in Ehningen, Germa
 hero_image_credit: IBM Research, 4 June 2021, via Wikimedia Commons and Flickr. CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Archival photograph; resized and may be cropped for display.
 hero_image_source: https://commons.wikimedia.org/wiki/File:IBM_Q_system_(Fraunhofer_2).jpg
 title: 'Anthropic’s Encryption Breakthrough: What Claude Discovered and Why It Matters'
-summary: NIST says it remains confident in its post-quantum standards after assessing Anthropic's research. Its 3 December update calls for faster migration and a revised timetable, not abandonment of the standards.
-meta_description: 'NIST responds to Anthropic''s encryption research: confidence in post-quantum standards, faster migration and what the December 2026 statements mean for businesses.'
+summary: OpenAI and Anthropic say they are bringing forward their own post-quantum migration to the first half of 2027. Their 5 December statement distinguishes separate discoveries from the recent lattice research and does not announce a practical attack.
+meta_description: 'OpenAI and Anthropic accelerate post-quantum migration: what the 5 December statement means, how it differs from lattice research and what buyers should ask.'
 tags:
 - wealth
 - news
 - company-anthropic
+- company-openai
 - stock-ant
 - artificial-intelligence
 - cybersecurity
 sources:
+- title: Anthropic — Joint statement from Anthropic and OpenAI on recent advances in cryptography, 5 December 2026
+  url: https://www.anthropic.com/news/joint-statement-cryptography
+- title: OpenAI — Joint statement on recent advances in cryptography, 5 December 2026
+  url: https://openai.com/index/joint-statement-recent-advances-cryptography/
 - title: NIST — Implications of recent research on cryptographic security, 3 December 2026
   url: https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security
 - title: Anthropic — Joint technology-company statement on post-quantum migration, 2 December 2026
@@ -49,6 +54,16 @@ social_image: /static/images/evergreen/anthropic-encryption-breakthrough.jpg
 ---
 Anthropic announced AI-assisted cryptography research on 30 November that raises an important question about the mathematics intended to protect information from future quantum computers. It does not establish that anyone can read encrypted bank transactions or steal cryptocurrency today.
 
+
+## Update: both AI labs accelerate their own migration
+
+**Updated 6 December 2026:** In matching statements dated 5 December, [Anthropic](https://www.anthropic.com/news/joint-statement-cryptography) and [OpenAI](https://openai.com/index/joint-statement-recent-advances-cryptography/) disclosed that each had separately identified previously existing mathematical weaknesses while evaluating unreleased models. The companies say those weaknesses are distinct from Anthropic's recently published lattice research and do not undermine NIST's post-quantum standards. They say the findings pose no immediate public threat and had been reported to the US government. Neither company disclosed the underlying methods or precise discovery dates.
+
+The material new commitment is operational: both companies intend to complete their own transition in the first half of 2027, with critical systems moving sooner, rather than over several years. This is a company-stated target, not proof of completed migration, a new government deadline or a commitment covering every customer's separate systems. The firms also describe restricting access to the findings and strengthening model safeguards.
+
+For businesses using [OpenAI](/companies/openai/) or [Anthropic](/stocks/ant/), distinguish a supplier's infrastructure upgrade from the customer's own cryptographic dependencies. A supplier may upgrade a hosted service without changing a customer's identity systems, certificates, integrations or archived data. Procurement teams should ask which services and interfaces are covered by the target, what evidence will demonstrate completion, and what remains the customer's responsibility. Parallel migration and compatibility testing may bring expenditure forward even if the eventual technology budget is unchanged. Neither company disclosed a migration budget, customer pricing changes or a quantified financial impact in the statement.
+
+The two announcements are versions of the same joint statement, not independent technical validation. The separate 30 November lattice assessment and NIST's 3 December statement remain relevant to the earlier research discussed below.
 
 ## Update: NIST remains confident in its standards
 
@@ -104,4 +119,4 @@ For readers following [Anthropic's business](/stocks/ant/), the relevant questio
 Claude's reported result is a reason to take cryptographic research and migration planning seriously, not evidence that existing internet security has collapsed. Further independent scrutiny will determine the long-term importance of the work.
 
 
-*Originally published 1 December 2026; substantively updated 4 December with the 2–3 December government, industry and NIST statements. The original article URL and archival IBM Quantum photograph are retained.*
+*Originally published 1 December 2026; updated 4 December with the government, industry and NIST statements, and 6 December with the 5 December joint company statement. The original article URL and archival IBM Quantum photograph are retained.*
