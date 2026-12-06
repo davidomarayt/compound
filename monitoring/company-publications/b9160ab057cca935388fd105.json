@@ -1,0 +1,104 @@
+{
+  "story_fingerprint": "b9160ab057cca935388fd105",
+  "story_key": "COO-2026-10-31-tax-benefit-operating-profit-quality",
+  "date": "2026-12-06",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "The Cooper Companies, Inc.",
+  "ticker": "COO",
+  "thesis": "Fiscal 2026 EPS growth substantially overstates operating progress because a discrete tax-reserve release lifted net income while litigation depressed operating income; the next test is whether modest revenue growth converts into recurring operating profit and ordinary cash flow.",
+  "article_path": "content/wealth/coopercompanies-eps-tax-benefit-operating-profit.md",
+  "canonical_url": "https://compound.ie/wealth/coopercompanies-eps-tax-benefit-operating-profit/",
+  "profile_url": "https://compound.ie/stocks/coo/",
+  "source_urls": [
+    "https://investor.coopercos.com/news-releases/news-release-details/coopercompanies-announces-fourth-quarter-and-full-year-2026",
+    "https://www.sec.gov/Archives/edgar/data/711404/000162828026077124/cooperq42026pressrelease.htm",
+    "https://www.sec.gov/Archives/edgar/data/711404/000162828026061160/coo-20260731.htm"
+  ],
+  "claim_checks": [
+    "Issuer identity verified as The Cooper Companies, Inc., CIK 711404. Results were furnished on 3 December 2026 in accession 0001628280-26-077124 and cover the fiscal year ended 31 October 2026.",
+    "Reported fiscal 2026/2025 amounts in US dollars: revenue $4,246.3m/$4,092.4m; operating income $587.8m/$682.9m; pretax income $514.9m/$566.5m; net income $596.6m/$374.9m; diluted EPS $3.08/$1.87. Compound Decimal calculations: +3.7606%, -13.9259%, -9.1086%, +59.1358% and +64.7059%, respectively.",
+    "Income tax changed from $191.6m expense to $81.7m benefit, a $273.3m swing. The July 10-Q and results footnote attribute a $307.2m discrete benefit to reversal of an uncertain-tax-position reserve after a favourable tax-authority examination; article treats this as non-recurring rather than operating growth.",
+    "Fiscal 2026 results reconciliation reports $277.7m of litigation expense and associated legal costs. The July 10-Q separately records a $272.0m net litigation expense comprising $325.8m accrued liability less $53.8m insurance recovery; article distinguishes the measures and periods rather than combining them.",
+    "Fiscal 2026 diluted weighted shares 193.9m versus 200.0m, down 3.05%. Repurchases were $610.5m for about 9.1m shares at an average $66.76; article limits the buyback conclusion to the per-share/net-income growth difference.",
+    "Company-defined free cash flow $709.5m equals approximately $1.036bn operating cash flow excluding $265.8m litigation settlement payments less $326.2m capex. Article carries the exclusion with the metric and labels the $2.5bn fiscal 2027-2029 objective as management guidance."
+  ],
+  "direct_source_inspection": {
+    "status": "completed",
+    "date": "2026-12-06",
+    "method": "Official investor-relations release and SEC-filed earnings exhibit were opened and read directly; the preceding Form 10-Q was downloaded and inspected for the tax reserve and litigation details.",
+    "downloaded_primary_document_sha256": {
+      "coo-release.html": "ebef64e9581cb478f3903b067f871fe4d0bc7891be2f694a59a0a4b99081de43",
+      "coo-10q.html": "db41d49637d2135c3e687fb5b6fb41085576d8757a342b5a1cd832ef4f3deda7"
+    }
+  },
+  "deduplication": {
+    "status": "checked",
+    "checked_sources": [
+      "EDITORIAL_TOPIC_INDEX.md",
+      "CONTENT_INVENTORY.md",
+      "data/content-inventory.json",
+      "live Compound site and past 14 days of posts",
+      "actual related content files",
+      "monitoring/company-publications recent records",
+      "monitoring/compound-workflows recent records",
+      "current open and recently merged pull requests",
+      "current publishing and earnings-monitor workflow runs"
+    ],
+    "finding": "The maintained COO stock profile exists, but no current article answers the tax-benefit-versus-operating-profit question. The proposed analysis is not a quarterly-table duplicate and differs from the 5 December PATH, KR and DOCU batch."
+  },
+  "candidate_review": [
+    "Selected CooperCompanies: tax-driven EPS growth versus operating performance and cash-flow definition.",
+    "Selected ChargePoint: adjusted EBITDA milestone versus working-capital-dependent cash conversion and dilution.",
+    "Selected Guidewire: acquisition price, debt funding and required recurring-revenue growth.",
+    "Veeva and Samsara screened out to avoid an overly software-heavy batch.",
+    "Build-A-Bear screened out because recent retail growth, buyback and store-recovery coverage created greater topical redundancy.",
+    "Five Below and Torrid screened; the selected stories offered stronger primary-source-backed economic questions and better sector rotation."
+  ],
+  "image": {
+    "original_sha256": "1de846b12c37820a51325075734c8f75dbe43c1cd9434f86f8685324a3b1a1c3",
+    "sha256": "3b22d1efe34c73c65d89a9f2fc7d3763af56fb15e1096c9f998740995ca633ea",
+    "dimensions": [1600, 900],
+    "bytes": 265937,
+    "original_dimensions": [1830, 1114],
+    "source": "https://commons.wikimedia.org/wiki/File:Contact_Lens.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Contact_Lens.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Peter Clarke, via Wikimedia Commons. CC BY-SA 4.0. Archival photograph taken 28 August 2007; resized and cropped.",
+    "photographer": "Peter Clarke",
+    "capture_date": "2007-08-28",
+    "asset_path": "compound/site/static/images/evergreen/coopercompanies-eps-tax-benefit-operating-profit.jpg",
+    "original_visually_inspected": true,
+    "final_asset_visually_inspected": true,
+    "rendered_hero_and_social_pending": false,
+    "rendered_cover_verified": true,
+    "rendered_social_verified": true,
+    "rendered_social_dimensions": [1200, 675],
+    "rendered_social_bytes": 102896
+  },
+  "checks": {
+    "body_word_count": 874,
+    "local_photo_metadata": "complete",
+    "arithmetic": "Recomputed independently with Decimal; units, periods and GAAP/non-GAAP labels checked.",
+    "standard_ads": "Current site-wide master switch is off under the 4 December 2026 repository policy; article does not override consent, placements or the master switch.",
+    "social_posting": "disabled",
+    "stock_profile": "Existing /stocks/coo/ profile linked; no profile invented."
+  },
+  "status": "prepared_pending_ci",
+  "publication_state": "prepared",
+  "verified_live": false,
+  "human_reviewed": false,
+  "editorial_review_status": "pending",
+  "new_articles_published": 0,
+  "release_gates_pending": ["exact-head CI production build", "merge and deployment", "live article, sitemap and discovery verification"],
+  "independent_editorial_qa": {
+    "status": "passed_prepublication",
+    "reviewer": "Separate claim-by-claim publication QA pass",
+    "human_reviewed": false,
+    "date": "2026-12-06",
+    "scope": "Primary-source identity, dates, units, GAAP/non-GAAP definitions, Decimal arithmetic, duplication, image licence, interpretation, readability and internal-link review.",
+    "minor_correction": "Free cash flow language was constrained to the company's definition and the excluded settlement payment was stated wherever the metric is interpreted."
+  },
+  "article_sha256": "f0669a4b32fe159f562928b41f92797e93dfec5ca664d73dc318743f723c7ec8"
+}

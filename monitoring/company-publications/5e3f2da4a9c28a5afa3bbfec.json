@@ -1,0 +1,94 @@
+{
+  "story_fingerprint": "5e3f2da4a9c28a5afa3bbfec",
+  "story_key": "CHPT-2026-10-31-adjusted-ebitda-cash-conversion",
+  "date": "2026-12-06",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "ChargePoint Holdings, Inc.",
+  "ticker": "CHPT",
+  "thesis": "ChargePoint's first positive adjusted-EBITDA quarter marks operating progress, but sustainable cash conversion remains unproven because the company is GAAP loss-making, used operating cash and received a large working-capital benefit from inventory reduction while also issuing equity.",
+  "article_path": "content/wealth/chargepoint-adjusted-ebitda-cash-conversion.md",
+  "canonical_url": "https://compound.ie/wealth/chargepoint-adjusted-ebitda-cash-conversion/",
+  "profile_url": null,
+  "source_urls": [
+    "https://investors.chargepoint.com/news/news-details/2026/ChargePoint-Reports-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx",
+    "https://www.sec.gov/Archives/edgar/data/1777393/000162828026077173/chpt-20261031.htm"
+  ],
+  "claim_checks": [
+    "Issuer identity verified as ChargePoint Holdings, Inc., CIK 1777393. Form 10-Q accession 0001628280-26-077173 was filed 3 December 2026 and covers fiscal Q3 ended 31 October 2026.",
+    "Quarterly release reports revenue $120.7m versus $105.7m (+14%), GAAP gross margin 37% versus 31%, GAAP operating expenses $68.6m versus $77.3m, and GAAP net loss $25.2m versus $52.5m.",
+    "Adjusted EBITDA was positive $1.347m versus negative $19.449m, equal to a calculated 1.1160% of revenue. Article states the company's exclusions and repeats its warning that recurring stock-based compensation is excluded; nine-month SBC was $29.604m.",
+    "Nine-month operating cash use was $38.605m versus $61.608m, a $23.003m or 37.3377% improvement. Inventory contributed a $59.424m inflow; deferred revenue contributed a $10.586m outflow; accounts payable, lease liabilities and accrued/other liabilities contributed a $25.221m outflow.",
+    "Cash, cash equivalents and restricted cash fell from $141.964m at 31 January to $120.677m at 31 October. Article reports the company's at-least-12-month liquidity assessment as management's forward-looking statement and does not infer a runway.",
+    "Nine-month ATM equity proceeds were $18.748m. Article labels the financing as a cash source with dilution rather than operating cash generation.",
+    "Fiscal Q4 revenue outlook of $110m-$120m is explicitly labelled guidance; the article does not present it as achieved revenue."
+  ],
+  "direct_source_inspection": {
+    "status": "completed",
+    "date": "2026-12-06",
+    "method": "Official investor-relations release and the complete Form 10-Q were opened, downloaded and read directly, including cash-flow, liquidity, debt and non-GAAP reconciliation sections.",
+    "downloaded_primary_document_sha256": {
+      "chpt-release.html": "27c3d8c6fa0a97fe5f575341cd11fc940b6975987614ef24908fb1e00a062c6f",
+      "chpt-10q.html": "66608180aba1c7b3dff3752e3355a2c2faeeb6a89b27c2df6767d30f11f682f5"
+    }
+  },
+  "deduplication": {
+    "status": "checked",
+    "checked_sources": ["EDITORIAL_TOPIC_INDEX.md", "CONTENT_INVENTORY.md", "data/content-inventory.json", "live Compound site and past 14 days of posts", "actual related content files", "recent company-publication and workflow records", "current open and recently merged pull requests", "current publishing and earnings-monitor workflow runs"],
+    "finding": "No ChargePoint company analysis or stock profile exists. Existing Irish EV-cost coverage serves a consumer question and does not answer the adjusted-profit-versus-cash-conversion thesis. No profile link was invented."
+  },
+  "candidate_review": [
+    "Selected CooperCompanies: tax-driven EPS growth versus operating performance and cash-flow definition.",
+    "Selected ChargePoint: adjusted EBITDA milestone versus working-capital-dependent cash conversion and dilution.",
+    "Selected Guidewire: acquisition price, debt funding and required recurring-revenue growth.",
+    "Veeva and Samsara screened out to avoid an overly software-heavy batch.",
+    "Build-A-Bear screened out because recent retail growth, buyback and store-recovery coverage created greater topical redundancy.",
+    "Five Below and Torrid screened; the selected stories offered stronger primary-source-backed economic questions and better sector rotation."
+  ],
+  "image": {
+    "original_sha256": "d2cf8f764c66889746bd8da5309570e9967143dfdcaddeeafb8dfc67a4aa412e",
+    "sha256": "5b3683acc5b85381182d0bf60169e251929348fea6abc7f712226dd6f4d7e3c0",
+    "dimensions": [1600, 900],
+    "bytes": 222283,
+    "original_dimensions": [5526, 3684],
+    "source": "https://commons.wikimedia.org/wiki/File:Charge_Point_charging_station_handles,_Windsor,_Ontario,_2025-07-30.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/91/Charge_Point_charging_station_handles%2C_Windsor%2C_Ontario%2C_2025-07-30.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Chris Woodrich, via Wikimedia Commons. CC BY-SA 4.0. Archival photograph taken 30 July 2025; resized and cropped.",
+    "photographer": "Chris Woodrich",
+    "capture_date": "2025-07-30",
+    "asset_path": "compound/site/static/images/evergreen/chargepoint-adjusted-ebitda-cash-conversion.jpg",
+    "original_visually_inspected": true,
+    "final_asset_visually_inspected": true,
+    "rendered_hero_and_social_pending": false,
+    "rendered_cover_verified": true,
+    "rendered_social_verified": true,
+    "rendered_social_dimensions": [1200, 675],
+    "rendered_social_bytes": 65974
+  },
+  "checks": {
+    "body_word_count": 865,
+    "local_photo_metadata": "complete",
+    "arithmetic": "Recomputed independently with Decimal; units, periods, adjusted-measure definitions and working-capital signs checked.",
+    "standard_ads": "Current site-wide master switch is off under the 4 December 2026 repository policy; article does not override consent, placements or the master switch.",
+    "social_posting": "disabled",
+    "stock_profile": "No current CHPT profile exists; no profile URL invented."
+  },
+  "status": "prepared_pending_ci",
+  "publication_state": "prepared",
+  "verified_live": false,
+  "human_reviewed": false,
+  "editorial_review_status": "pending",
+  "new_articles_published": 0,
+  "release_gates_pending": ["exact-head CI production build", "merge and deployment", "live article, sitemap and discovery verification"],
+  "independent_editorial_qa": {
+    "status": "passed_prepublication",
+    "reviewer": "Separate claim-by-claim publication QA pass",
+    "human_reviewed": false,
+    "date": "2026-12-06",
+    "scope": "Primary-source identity, dates, units, GAAP/non-GAAP definitions, Decimal arithmetic, liquidity wording, duplication, image licence, readability and internal-link review.",
+    "minor_correction": "Cash-flow interpretation was narrowed to state that inventory materially aided the nine-month result without presenting a counterfactual cash-flow figure as reported fact."
+  },
+  "article_sha256": "40ee122caee808f4b9a603aa89d90bc87e45412b969dd8a7b941ba2b21223ffb"
+}

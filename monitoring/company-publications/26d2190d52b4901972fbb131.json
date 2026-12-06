@@ -1,0 +1,98 @@
+{
+  "story_fingerprint": "26d2190d52b4901972fbb131",
+  "story_key": "GWRE-2026-10-31-hyperexponential-acquisition-economics",
+  "date": "2026-12-06",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "Guidewire Software, Inc.",
+  "ticker": "GWRE",
+  "thesis": "Guidewire's $1.7bn cash acquisition and planned $1bn term loan require hyperexponential's forecast $85m fiscal-year-end ARR contribution to compound into durable high-margin cash flow; the starting comparison alone does not justify the price.",
+  "article_path": "content/wealth/guidewire-hyperexponential-acquisition-economics.md",
+  "canonical_url": "https://compound.ie/wealth/guidewire-hyperexponential-acquisition-economics/",
+  "profile_url": null,
+  "source_urls": [
+    "https://www.guidewire.com/about/press-center/press-releases/20261203/guidewire-announces-first-quarter-fiscal-year-2027-financial-results",
+    "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000080/gwreex991earningsrelease10.htm",
+    "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000081/gwre-20261031.htm",
+    "https://www.guidewire.com/en/about/press-center/press-releases/20261027/guidewire-signs-definitive-agreement-to-acquire-hyperexponential",
+    "https://www.sec.gov/Archives/edgar/data/1528396/000119312526432656/d121813dex992.htm"
+  ],
+  "claim_checks": [
+    "Issuer identity verified as Guidewire Software, Inc., CIK 1528396. Q1 results were furnished in accession 0001528396-26-000080 on 3 December; Form 10-Q accession 0001528396-26-000081 was filed 4 December and covers the quarter ended 31 October 2026.",
+    "Acquisition terms verified in the 10-Q and announcement: $1.7bn cash base price subject to adjustments plus up to $400m contingent consideration based on specified recurring-revenue targets; expected December close is management's forecast.",
+    "Management's preliminary fiscal 2027 effects if the deal closes in December: ending ARR +approximately $85m, revenue +approximately $50m, non-GAAP operating income -approximately $15m and operating cash flow +approximately $10m. Article repeats the preliminary accounting-conversion caveat.",
+    "Compound scale calculations: $1.7bn/$85m = 20.0x; maximum $2.1bn/$85m = 24.7059x. Article explicitly says this is not a conventional trailing-revenue multiple because the denominator is forecast ending-ARR contribution and standalone historical revenue/profit were not disclosed.",
+    "Cash, cash equivalents and investments were $1,128.7m at 31 October. Base price/current balance = 1.5062x. The 10-Q confirms a $1.0bn term-loan commitment; no acquisition term loan was outstanding at quarter end, so article does not state post-close leverage as known.",
+    "Q1 revenue $381.4m (+15%), subscription/support $287.7m (+29%), ending ARR $1.262bn and constant-currency ARR growth 19% were verified in the earnings exhibit.",
+    "Fiscal 2027 reported operating-cash-flow guide $339m-$359m and adjusted guide $445m-$465m differ by $106m at each endpoint, comprising approximately $42m acquisition expenses and $64m debt-related cash outlays/foregone interest. Article states both ranges and does not treat the adjusted amount as cash retained after all transaction effects."
+  ],
+  "direct_source_inspection": {
+    "status": "completed",
+    "date": "2026-12-06",
+    "method": "Official results and acquisition releases, SEC-filed results exhibit, complete Form 10-Q and SEC-filed acquisition presentation were opened, downloaded and read directly.",
+    "downloaded_primary_document_sha256": {
+      "gwre-release.html": "5fb919cff1e121a199d1cb367b99544d69d58fd73e7c1429719f07c98b926d23",
+      "gwre-10q.html": "a8b8b8f8d4636a6c0b9985d6745bbb7af214a642368b3ff55bace080b5a594ce",
+      "gwre-acq-presentation.html": "78e1d7b572369eb7ee55ea941eb2fa728a89f1a1cbcce45bad7aba26994d69e5"
+    }
+  },
+  "deduplication": {
+    "status": "checked",
+    "checked_sources": ["EDITORIAL_TOPIC_INDEX.md", "CONTENT_INVENTORY.md", "data/content-inventory.json", "live Compound site and past 14 days of posts", "actual related content files", "recent company-publication and workflow records", "current open and recently merged pull requests", "current publishing and earnings-monitor workflow runs"],
+    "finding": "No Guidewire analysis or stock profile exists. The selected acquisition-price/debt/ARR-return question differs from recent acquisition articles and from the 5 December UiPath services-economics analysis. No profile link was invented."
+  },
+  "candidate_review": [
+    "Selected CooperCompanies: tax-driven EPS growth versus operating performance and cash-flow definition.",
+    "Selected ChargePoint: adjusted EBITDA milestone versus working-capital-dependent cash conversion and dilution.",
+    "Selected Guidewire: acquisition price, debt funding and required recurring-revenue growth.",
+    "A Guidewire professional-services margin angle was rejected because it would overlap the newly published UiPath category-economics question.",
+    "Veeva and Samsara screened out to avoid an overly software-heavy batch.",
+    "Build-A-Bear, Five Below and Torrid were screened; the selected stories offered stronger primary-source-backed questions and sector rotation."
+  ],
+  "image": {
+    "original_sha256": "933b32d44ac6affbc2709a3c1167399a12f1cc1aa776ab79f6aa248e96f92963",
+    "sha256": "ff432c716acf64ce9ff919b68359bf3516138f203a1fe8d1aa662b9027fe150e",
+    "dimensions": [1600, 900],
+    "bytes": 501760,
+    "original_dimensions": [4500, 2531],
+    "source": "https://commons.wikimedia.org/wiki/File:Lloyd%27s_Building_-_Underwriting_Room.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Lloyd%27s_Building_-_Underwriting_Room.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Colin, via Wikimedia Commons. CC BY-SA 4.0. Archival photograph taken 20 September 2014; not a Guidewire or hyperexponential office; resized and cropped.",
+    "photographer": "Colin",
+    "capture_date": "2014-09-20",
+    "asset_path": "compound/site/static/images/evergreen/guidewire-hyperexponential-acquisition-economics.jpg",
+    "original_visually_inspected": true,
+    "final_asset_visually_inspected": true,
+    "rendered_hero_and_social_pending": false,
+    "rendered_cover_verified": true,
+    "rendered_social_verified": true,
+    "rendered_social_dimensions": [1200, 675],
+    "rendered_social_bytes": 203932
+  },
+  "checks": {
+    "body_word_count": 860,
+    "local_photo_metadata": "complete",
+    "arithmetic": "Recomputed independently with Decimal; forecast versus achieved figures, funding status and adjusted/reported cash-flow definitions checked.",
+    "standard_ads": "Current site-wide master switch is off under the 4 December 2026 repository policy; article does not override consent, placements or the master switch.",
+    "social_posting": "disabled",
+    "stock_profile": "No current GWRE profile exists; no profile URL invented."
+  },
+  "status": "prepared_pending_ci",
+  "publication_state": "prepared",
+  "verified_live": false,
+  "human_reviewed": false,
+  "editorial_review_status": "pending",
+  "new_articles_published": 0,
+  "release_gates_pending": ["exact-head CI production build", "merge and deployment", "live article, sitemap and discovery verification"],
+  "independent_editorial_qa": {
+    "status": "passed_prepublication",
+    "reviewer": "Separate claim-by-claim publication QA pass",
+    "human_reviewed": false,
+    "date": "2026-12-06",
+    "scope": "Primary-source identity, dates, units, acquisition terms, forecast labels, Decimal arithmetic, duplication, image relevance/licence, readability and internal-link review.",
+    "minor_correction": "The price-to-ARR comparison was explicitly constrained as a scale test rather than presented as a standard trailing-revenue valuation multiple."
+  },
+  "article_sha256": "745e82ad15915d3ba5938d5b792b88633d019a64c730b5a6e13ac0638f239344"
+}
