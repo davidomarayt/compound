@@ -8738,6 +8738,72 @@
         "status": "published"
       },
       {
+        "title": "Stripe Is Preparing for Quantum Computing: What Its December Security Rollout Means for Payments",
+        "url": "/wealth/stripe-post-quantum-cryptography/",
+        "source": "content/wealth/stripe-post-quantum-cryptography.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "stripe-post-quantum-cryptography",
+        "date": "2026-12-06",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "private-company",
+          "company-research",
+          "company-stripe",
+          "stripe",
+          "quantum-computing",
+          "cybersecurity",
+          "payments",
+          "cryptography"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Stripe Now Lets AI Agents Move Money: The Economics of Automated Treasury",
+        "url": "/wealth/stripe-treasury-ai-agents/",
+        "source": "content/wealth/stripe-treasury-ai-agents.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "stripe-treasury-ai-agents",
+        "date": "2026-12-06",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "private-company",
+          "company-research",
+          "company-stripe",
+          "stripe",
+          "artificial-intelligence",
+          "ai-agents",
+          "treasury",
+          "financial-infrastructure"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Stripe's $200 Billion Valuation Talks: What Would They Mean for an IPO?",
+        "url": "/wealth/stripe-valuation-ipo/",
+        "source": "content/wealth/stripe-valuation-ipo.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "stripe-valuation-ipo",
+        "date": "2026-12-06",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "private-company",
+          "company-research",
+          "company-stripe",
+          "stripe",
+          "valuation",
+          "ipo",
+          "fintech",
+          "investing"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Stripe's Managed Stablecoin Cards Put the Costs Behind Interchange in Focus",
         "url": "/wealth/stripe-managed-stablecoin-card-interchange-economics/",
         "source": "content/wealth/stripe-managed-stablecoin-card-interchange-economics.md",

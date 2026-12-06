@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 559
+- Published editorial articles and guides: 562
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -118,7 +118,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 436
+## Wealth articles and guides — 439
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -491,6 +491,9 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [State Pension set for at least €7.50 Budget 2027 rise: what it would mean](https://compound.ie/news/state-pension-increase-budget-2027-ireland/)
 - [Stripe and Deel's Stablecoin Card: Can Keeping Contractor Pay in One App Create More Payment Revenue?](https://compound.ie/wealth/stripe-deel-card-stablecoin-contractor-spending-economics/)
 - [Stripe Is Going Through HSBC's Banking App. Can That Change Small-Business Payments?](https://compound.ie/wealth/stripe-hsbc-tap-to-pay-bank-distribution-small-business/)
+- [Stripe Is Preparing for Quantum Computing: What Its December Security Rollout Means for Payments](https://compound.ie/wealth/stripe-post-quantum-cryptography/)
+- [Stripe Now Lets AI Agents Move Money: The Economics of Automated Treasury](https://compound.ie/wealth/stripe-treasury-ai-agents/)
+- [Stripe's $200 Billion Valuation Talks: What Would They Mean for an IPO?](https://compound.ie/wealth/stripe-valuation-ipo/)
 - [Stripe's Managed Stablecoin Cards Put the Costs Behind Interchange in Focus](https://compound.ie/wealth/stripe-managed-stablecoin-card-interchange-economics/)
 - [Tapestry Is Returning $2 Billion While Kate Spade Loses Money. Can Coach Carry Both?](https://compound.ie/wealth/tapestry-coach-kate-spade-capital-returns/)
 - [Tax credits in Ireland explained: what they are and how they work](https://compound.ie/wealth/tax-credits-ireland-explained/)

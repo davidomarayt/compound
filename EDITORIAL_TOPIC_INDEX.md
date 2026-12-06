@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 559 published articles and guides, 69 tools,
+**Included:** 562 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -467,6 +467,9 @@ For the complete register (including 510+ company profiles), open
 - [Stress symptoms: how to recognise stress and what actually helps](https://compound.ie/life/stress-symptoms-what-helps-ireland/) — **Life**
 - [Stripe and Deel's Stablecoin Card: Can Keeping Contractor Pay in One App Create More Payment Revenue?](https://compound.ie/wealth/stripe-deel-card-stablecoin-contractor-spending-economics/) — **Wealth**
 - [Stripe Is Going Through HSBC's Banking App. Can That Change Small-Business Payments?](https://compound.ie/wealth/stripe-hsbc-tap-to-pay-bank-distribution-small-business/) — **Wealth**
+- [Stripe Is Preparing for Quantum Computing: What Its December Security Rollout Means for Payments](https://compound.ie/wealth/stripe-post-quantum-cryptography/) — **Wealth**
+- [Stripe Now Lets AI Agents Move Money: The Economics of Automated Treasury](https://compound.ie/wealth/stripe-treasury-ai-agents/) — **Wealth**
+- [Stripe's $200 Billion Valuation Talks: What Would They Mean for an IPO?](https://compound.ie/wealth/stripe-valuation-ipo/) — **Wealth**
 - [Stripe's Managed Stablecoin Cards Put the Costs Behind Interchange in Focus](https://compound.ie/wealth/stripe-managed-stablecoin-card-interchange-economics/) — **Wealth**
 - [Taking clopidogrel: what should I tell my dentist or surgical team?](https://compound.ie/health/medicines/clopidogrel/) — **Health**
 - [Taking levothyroxine: what should I mention before a thyroid test?](https://compound.ie/health/medicines/levothyroxine/) — **Health**
