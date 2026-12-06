@@ -566,7 +566,7 @@
       "source": "SEC EDGAR (requires review; not a verified earnings article)"
     }
   ],
-  "note": "A disclosure discovery queue, not proof of missing earnings: 10 source-reviewed already-current or non-earnings alerts were removed on 6 December 2026 via global-earnings-decisions.json; 32 unassessed candidates remain open. Local-currency and IFRS results must not be added as USD. No review count implies human approval.",
   "source_reviewed_decisions": 10,
-  "resolved_since_prior_snapshot": 10
+  "resolved_since_prior_snapshot": 0,
+  "note": "A discovery queue, not published financial analysis. Source pages can be blocked or JavaScript-rendered; a successful HTTP request does not guarantee full coverage."
 }
