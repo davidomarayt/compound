@@ -1,5 +1,5 @@
 ---
-title: '40,000 unsafe squishy toys stopped at Irish border: what to check before Christmas'
+title: '40,000 squishy toys stopped at Irish border: what to check before Christmas'
 seo_title: 'Ireland Squishy Toy Warning: Safety Checks and Refund Rights'
 slug: ireland-squishy-toys-ccpc-warning-refund-rights-2026
 canonical_path: /news/ireland-squishy-toys-ccpc-warning-refund-rights-2026/
