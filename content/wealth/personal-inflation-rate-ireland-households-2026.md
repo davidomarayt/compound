@@ -1,6 +1,6 @@
 ---
 title: "Your inflation rate may be higher than 3.4% — who is being hit hardest in Ireland?"
-seo_title: "Ireland Inflation 2026: Who Is Being Hit Hardest?"
+seo_title: "Ireland Inflation 2026: CPI & Household Cost of Living"
 slug: personal-inflation-rate-ireland-households-2026
 pillar: wealth
 canonical_path: /news/personal-inflation-rate-ireland-households-2026/
@@ -9,7 +9,7 @@ publication_status: published
 date: 2026-09-29
 reviewed: 2026-10-02
 summary: "Ireland's headline inflation rate was 3.4% in the year to June, but new CSO analysis shows under-35 households, renters and lower-income households experienced higher estimated inflation. Here is why your own cost-of-living experience can be very different from the national average."
-meta_description: "Irish inflation was 3.4%, but under-35 households faced 3.9% and renters 3.7%. See the CSO data, five-year price changes and what it means for your household."
+meta_description: "October 2026 headline CPI was 4.3%. Explore CSO’s separate June 2026 estimates for renters, younger households and income groups."
 tags: [news, inflation, cost-of-living, cso, renters, under-35s, household-budgets, ireland]
 news_image_query: "Irish household cost of living euro bills groceries electricity rent Ireland"
 related_tools:
@@ -47,7 +47,7 @@ sources:
 
 <p><em>News analysis · 29 September 2026. The household figures below are CSO estimates, not a personalised calculation for any individual household. The CSO classifies this work as a Frontier Series output and says care is needed when interpreting it.</em></p>
 
-<p><strong>Latest update:</strong> Ireland's September HICP flash estimate has since risen to <strong>3.9%</strong>, with energy prices up <strong>15.3%</strong> year-on-year. Read Compound's <strong>[2 October inflation update](/news/ireland-inflation-september-2026-energy-prices/)</strong>.</p>
+<p><strong>6 December 2026 update:</strong> The CSO reported annual CPI inflation of <strong>4.3%</strong> for October 2026; the separate HICP measure was 4.2%. See the <a href="https://www.cso.ie/en/statistics/prices/consumerpriceindex/">official CPI releases</a>. The household breakdown below relates specifically to June 2026. October's national figures do not establish updated inflation rates for individual household groups.</p>
 
 Ireland's headline inflation rate was **3.4%** in the year to June 2026.
 

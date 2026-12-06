@@ -1,6 +1,6 @@
 ---
 title: "Planning Application Process Ireland: Timeline, Fees and What Happens Next"
-seo_title: "Planning Application Process Ireland 2026: Timeline & Fees"
+seo_title: "Planning Application Ireland: 8-Week Decision & Timeline"
 slug: planning-application-process-ireland
 pillar: wealth
 draft: false
@@ -8,7 +8,7 @@ publication_status: published
 date: 2026-10-05
 reviewed: 2026-10-05
 summary: "A step-by-step guide to making a planning application in Ireland: public notices, documents, fees, validation, the five-week submission period, eight-week decision target, further information and final grant."
-meta_description: "Planning application process Ireland 2026: newspaper and site notices, fees, documents, 5-week submissions, 8-week decisions, appeals and final grants."
+meta_description: "Understand the standard Irish planning application process, public notices, validation, submissions, the decision target and appeal period."
 tags: [planning-permission, planning-application, property, home-building, ireland]
 news_image_query: "Irish planning application architectural drawings site notice local authority house"
 sources:
@@ -37,6 +37,8 @@ That means an application can fail before the planning authority even considers 
 </div>
 
 For the wider rules on when permission is needed, start with [Planning Permission in Ireland: The Complete Guide](/wealth/planning-permission-ireland/).
+
+**Decision versus final grant:** the usual eight-week decision target is not a guarantee of permission or a construction start date. Validation issues, further information and appeals can lengthen the process. Before setting a project timetable, confirm the applicable procedure with the planning authority and allow for the [planning appeal period](/wealth/planning-appeal-ireland/).
 
 ## Step 1: establish what you are applying for
 

@@ -1,6 +1,6 @@
 ---
 title: How much extra should I get for working a Sunday in Ireland?
-seo_title: 'Sunday premium pay in Ireland: how to check your payslip'
+seo_title: "Sunday Pay Ireland: Premium Rates, Calculation & Rights"
 slug: sunday-premium-pay-ireland
 canonical_path: /wealth/sunday-premium-pay-ireland/
 pillar: wealth
@@ -9,7 +9,7 @@ reviewed: '2026-11-08'
 draft: false
 publication_status: published
 summary: Check how your employer accounts for Sunday work, whether through a premium, an inclusive salary or paid time off. Follow a €16-an-hour payslip example.
-meta_description: Check Sunday premium pay in Ireland with a €16-an-hour example. See how allowances, inclusive salaries and paid time off affect what appears on your payslip.
+meta_description: "Is Sunday premium pay mandatory in Ireland? Learn how contractual premiums, inclusive salaries and paid time off work, with examples."
 tags:
 - pay
 - employment
@@ -56,6 +56,10 @@ Suppose you earn **€16 an hour** and your contract gives you **time and a quar
 Payroll could instead show 31 ordinary hours at €16 (€496) and eight Sunday hours at €20 (€160). Both presentations give **€656**. Adding €160 to €624 would count the basic pay for those eight hours twice. The 25% in this example comes from the contract. Section 14 sets no nationwide percentage.
 
 For your own calculation, use paid Sunday hours, excluding any unpaid break. Where a shift crosses midnight, record the start, finish and break times and check how the applicable agreement treats that shift. Use the [salary-to-hourly calculator](/salary-hourly-rate-calculator/) to convert a basic annual salary to an hourly equivalent.
+
+### Comparing example contractual rates
+
+For eight paid Sunday hours at a €16 basic hourly rate, a 25% premium would add €32, a 50% premium €64 and a 100% premium €128 to basic wages. These are arithmetic examples, not statutory rates or a statement of what any particular employee is owed. See the [WRC Sunday working code of practice](https://www.workplacerelations.ie/en/what_you_should_know/codes_practice/cop9/) and the applicable agreement.
 
 ## What if my salary already includes Sundays?
 

@@ -1,6 +1,6 @@
 ---
 title: "Retention Planning Permission Ireland: Costs, Risks and What Happens If It Is Refused"
-seo_title: "Retention Planning Permission Ireland 2026: Complete Guide"
+seo_title: "Retention Planning Permission Ireland: Fees, Refusal & Risks"
 slug: retention-planning-permission-ireland
 pillar: wealth
 draft: false
@@ -8,7 +8,7 @@ publication_status: published
 date: 2026-10-05
 reviewed: 2026-10-05
 summary: "A guide to retention planning permission in Ireland: what it is, when it may be needed, why it is not guaranteed, current fee examples, enforcement risk and what happens if retention is refused."
-meta_description: "Retention planning permission Ireland: what it is, current fee examples, how to apply, enforcement risk and what happens if retention is refused."
+meta_description: "Understand retention planning permission, application costs, exemptions, enforcement and what happens if a retention application is refused."
 tags: [planning-permission, retention, unauthorised-development, property, ireland]
 news_image_query: "Irish house extension planning drawings enforcement property documents Ireland"
 sources:
@@ -36,6 +36,8 @@ But the phrase can make the process sound safer than it is.
 </div>
 
 For the wider planning framework, see [Planning Permission in Ireland: The Complete Guide](/wealth/planning-permission-ireland/).
+
+If the planning authority refuses retention, check the decision notice and the applicable [planning appeal deadline and fees](/wealth/planning-appeal-ireland/). Do not assume the standard non-commercial appeal fee applies to a retention case.
 
 ## When might retention permission be needed?
 

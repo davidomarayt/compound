@@ -4,12 +4,12 @@ image_alt: An adult sleeping beneath a blanket.
 image_credit: Greg Pappas / Unsplash
 image_source: https://unsplash.com/photos/woman-sleeping-on-bed-under-blankets-rUc9hVE-L-E
 title: How much sleep do adults need? What the evidence says, by age
-seo_title: 'How Much Sleep Do Adults Need? 7–9 Hours Explained'
+seo_title: "How Much Sleep Do Adults Need? 7–9 Hours & Age"
 slug: how-much-sleep-do-adults-need
 pillar: health
 date: '2026-09-13'
 reviewed: '2026-09-23'
-meta_description: 'How much sleep do adults need? See evidence-based guidance on 7–9 hours, how needs change with age, insomnia, sleep quality and when to speak to a GP.'
+meta_description: "HSE guidance and sleep research explain typical adult sleep needs, age-related differences, sleep quality and when to seek medical advice."
 summary: Most adults do best on roughly 7 to 9 hours a night, but the range is wide and the "too much sleep" warning is mostly about illness showing up as sleep. How you function during the day is a better test than the number on your phone.
 tags:
 - sleep
@@ -258,7 +258,6 @@ figures:
   source_url: https://www2.hse.ie/conditions/insomnia/
   quote: you have had sleep problems for a month and changing your sleeping habits has not helped
 email_cta: Get one plain-English health, wealth and happiness piece a week, with the evidence checked and the Irish detail included. Join the free weekly digest.
-meta_description: How many hours of sleep adults need, whether age or sex changes it, what too little or too much does to your health, and how to tell if you get enough.
 item_id: 151
 draft_id: 23
 approved_by: telegram:DavieXBT
@@ -266,7 +265,7 @@ approved_by: telegram:DavieXBT
 
 Most adults do best on somewhere between 7 and 9 hours of sleep a night. That is the range set by the National Sleep Foundation, a US body whose expert panel reviewed the evidence and recommended 7 to 9 hours for adults and a slightly tighter 7 to 8 hours for older adults ([National Sleep Foundation](https://pubmed.ncbi.nlm.nih.gov/29073398/)). The American Academy of Sleep Medicine and the Sleep Research Society, the two main professional bodies for sleep doctors and researchers in the US, put it as a floor rather than a range: adults should sleep 7 or more hours a night on a regular basis ([AASM/SRS consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/)).
 
-Ireland has no official adult figure. The HSE (Health Service Executive, the public health service) publishes sleep guidance for babies and children but not an hours-per-night target for adults, so the numbers above come from American guidance. They are consensus positions from expert panels, and the evidence behind them is mostly large observational studies, which show a pattern but cannot prove that sleep itself is the cause. What follows is what those studies found, how much weight they bear, and what to do if you are outside the range.
+The [HSE's guidance on sleep problems](https://www.hse.ie/mental-health/issues/sleep-problems/) also states that most adults need 7 to 9 hours of sleep. The international expert recommendations above are informed by a wider body of research. Much of the evidence linking sleep duration to health outcomes is observational, so it cannot establish that sleep duration alone causes those outcomes. What follows examines that evidence and what to do if you are outside the typical range.
 
 Looking for younger age groups? See our [child and teenager sleep guide](/health/how-much-sleep-does-a-child-need/) for the recommended ranges from toddler years through age 18.
 

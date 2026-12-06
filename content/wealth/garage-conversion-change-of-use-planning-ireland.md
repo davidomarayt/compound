@@ -1,6 +1,6 @@
 ---
 title: "Garage Conversion & Change of Use Planning Permission Ireland"
-seo_title: "Garage Conversion Planning Permission Ireland 2026"
+seo_title: "Garage Conversion Planning Permission Ireland: When Needed?"
 slug: garage-conversion-change-of-use-planning-ireland
 pillar: wealth
 draft: false
@@ -8,7 +8,7 @@ publication_status: published
 date: 2026-10-05
 reviewed: 2026-10-05
 summary: "When a garage conversion may be exempt from planning permission in Ireland, the difference between domestic use and a material change of use, home businesses, separate accommodation and how Section 5 can resolve uncertainty."
-meta_description: "Garage conversion planning permission Ireland: domestic conversions, business use, material change of use, separate accommodation and Section 5 explained."
+meta_description: "Does converting an attached or detached garage need planning permission in Ireland? Domestic use, separate accommodation, business use and exemption checks."
 tags: [planning-permission, garage-conversion, change-of-use, home-business, exempted-development, ireland]
 news_image_query: "garage conversion architectural plans Irish house home office planning documents"
 sources:
@@ -34,6 +34,8 @@ It can also produce two completely different planning answers depending on what 
 </div>
 
 For the overall rules, start with [Planning Permission in Ireland](/wealth/planning-permission-ireland/).
+
+**Before budgeting for building work:** confirm whether the garage is attached or detached, what use you intend, whether external alterations are proposed and whether previous extensions or planning conditions affect the exemption. If exemption status is unclear, consider a [Section 5 declaration](/wealth/section-5-declaration-ireland/) before committing to the work.
 
 ## Domestic garage conversion
 

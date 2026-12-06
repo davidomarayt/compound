@@ -1,6 +1,6 @@
 ---
 title: 'Black Friday in Ireland: Your Rights on Refunds, Returns and "Was" Prices'
-seo_title: 'Black Friday 2026 Ireland: Refund, Return and Discount Rights'
+seo_title: "Black Friday Returns Ireland 2026: Refunds & Consumer Rights"
 slug: black-friday-ireland-consumer-rights-2026
 canonical_path: /news/black-friday-ireland-consumer-rights-2026/
 pillar: wealth
@@ -10,7 +10,7 @@ publication_status: published
 editorial_review_status: pending
 draft: false
 summary: Only 23% of Irish consumers trust Black Friday discounts, according to the CCPC. Here is how the 30-day "was" price rule, the 14-day online cooling-off period and faulty-goods rights actually work.
-meta_description: Black Friday is 27 November. Check Irish rules on "was" prices, 14-day online returns, faulty sale items, change-of-mind refunds and card chargebacks.
+meta_description: "Bought something in the 2026 sales? Understand Irish online returns, faulty goods, shop refund policies and the 30-day reference-price rule."
 tags:
 - news
 - ireland
@@ -44,7 +44,9 @@ sources:
 - title: CCPC — Buying from outside the EU
   url: https://www.ccpc.ie/consumer-advice/consumer-rights/buying-goods/buying-outside-the-eu
 ---
-**Black Friday falls on 27 November, and Irish shoppers are more sceptical than ever. Only 23% of consumers trust Black Friday discounts, the lowest level since the Competition and Consumer Protection Commission (CCPC) began asking in 2022. The good news is that most of the protection does not depend on trust: a sale item comes with the same legal rights as a full-price one, and "was" prices have to follow a fixed rule.**
+**After the sales — can you still return a Black Friday purchase?** For most eligible online goods, the 14-day cancellation period runs from delivery, not the date of the sale. For an in-store change of mind, check the shop's returns policy. Faulty goods have separate statutory remedies, including the short-term right to reject qualifying faulty goods within 30 days. Keep your order confirmation, delivery date and proof of purchase. See [CCPC shopping-in-the-sales guidance](https://www.ccpc.ie/consumer-advice/consumer-rights/buying-goods/shopping-in-the-sales) and [faulty-goods guidance](https://www.ccpc.ie/consumers/shopping/faulty-goods/).
+
+**Black Friday fell on 27 November 2026, following a survey showing unusually low trust among Irish shoppers. Only 23% of consumers trust Black Friday discounts, the lowest level since the Competition and Consumer Protection Commission (CCPC) began asking in 2022. The good news is that most of the protection does not depend on trust: a sale item comes with the same legal rights as a full-price one, and "was" prices have to follow a fixed rule.**
 
 The [CCPC survey](https://www.ccpc.ie/news-and-media/news/article/2026/11/17/lowest-ever-levels-of-trust-in-black-friday-discounts), published on 17 November 2026, asked 1,028 Irish consumers about their plans. Some 73% said they do not trust that discounts are accurate, up from 61% in 2022, and 80% said they would check a discount before buying. Expected spending averaged €307, the lowest since the survey began and down from €431 in 2024.
 

@@ -4,7 +4,7 @@ image_alt: 'A Tesla Roadster carrying a SpaceX-suited mannequin in orbit with Ea
 image_credit: 'SpaceX / Wikimedia Commons (CC0)'
 image_source: 'https://commons.wikimedia.org/wiki/File:Elon_Musk%27s_Tesla_Roadster_(40143096241).jpg'
 title: "Will Tesla and SpaceX Merge in 2027? The Financial Case, Risks and Shareholder Impact"
-seo_title: "Tesla–SpaceX Merger 2027: Will It Happen? Financial Analysis"
+seo_title: "Tesla–SpaceX Merger 2027: Latest Talks & Shareholder Risks"
 slug: tesla-spacex-merger-2027
 pillar: wealth
 canonical_path: /wealth/tesla-spacex-merger-2027/
@@ -13,8 +13,8 @@ publication_status: published
 date: 2026-10-10
 reviewed: 2026-10-10
 approved_by: "Commissioned in conversation: detailed 2027 merger research analysis"
-summary: "Could Tesla and SpaceX merge in 2027? An evidence-first analysis with SEC-sourced revenue, profit and segment charts, governance risks and a hypothetical shareholder ownership model."
-meta_description: "Tesla SpaceX merger 2027: evidence, confirmed collaborations, SEC-based revenue and profit charts, shareholder dilution scenarios and what to watch."
+summary: "Could Tesla and SpaceX merge in 2027? A December status update on the special committee and reported talks, plus the original SEC-sourced financial comparisons and hypothetical shareholder ownership model."
+meta_description: "Tesla’s board committee is examining a possible combination with SpaceX. Read the December 2026 status, historical financial comparisons and shareholder risks."
 tags: [tesla, tsla, spacex, stock-spcx, company-research, stocks, financial-analysis, merger-2027]
 hero_image_url: "https://www.nasa.gov/wp-content/uploads/2026/10/55563235995-2bae0fafbc-o.jpg"
 hero_image_alt: "SpaceX Falcon 9 rocket carrying NASA's Crew-13 mission lifts off from Cape Canaveral on 1 October 2026."
@@ -38,6 +38,8 @@ sources:
   - title: "Reuters, 7 October 2026 — Terafab ownership and operating responsibilities"
     url: https://www.reuters.com/business/media-telecom/intel-keep-working-musks-terafab-chipmaking-venture-bloomberg-news-reports-2026-10-07/
 ---
+**Status update — 6 December 2026:** Tesla disclosed in its [September-quarter SEC filing](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm) that a special committee of disinterested directors is examining its relationship with SpaceX, including a possible business combination. [Reporting from Tesla’s 3 December shareholder meeting](https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/) indicates that discussions are under way. This is a more concrete process than October’s speculation, but a completed merger, agreed exchange ratio, price and 2027 closing date have not been established. A possible transaction remains subject to further decisions and applicable approvals. The October research and illustrative calculations below are retained as a historical scenario, not the terms of a negotiated deal.
+
 
 <div class="mx27 mx27-cover" role="img" aria-label="Conceptual financial research cover: Tesla and SpaceX, two public companies with separate businesses and an unanswered 2027 merger question.">
 <p class="mx27-label">COMPOUND / STOCKS RESEARCH / 10 OCTOBER 2026</p>

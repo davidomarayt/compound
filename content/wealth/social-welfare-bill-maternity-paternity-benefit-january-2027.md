@@ -1,13 +1,13 @@
 ---
 title: Maternity and paternity benefits would rise to €309 a week under new Bill
-seo_title: Social Welfare Bill proposes €309 weekly maternity and paternity benefits
+seo_title: "Maternity & Paternity Benefit Ireland 2027: €309 Proposal"
 slug: social-welfare-bill-maternity-paternity-benefit-january-2027
 pillar: wealth
 canonical_path: /news/social-welfare-bill-maternity-paternity-benefit-january-2027/
 date: '2026-11-08'
 reviewed: '2026-11-08'
 summary: Four Irish family benefits would rise from €299 to €309 a week on 4 January 2027 under the published Bill. Here is what that could mean for a claim.
-meta_description: Four Irish family benefits would rise from €299 to €309 a week on 4 January 2027 under the published Bill. Here is what that could mean for a claim.
+meta_description: "The Social Welfare Bill proposes €309 weekly family benefits from 4 January 2027. See the latest legislative status, qualifying payments and budget examples."
 draft: false
 publication_status: published
 tags:
@@ -38,7 +38,7 @@ sources:
   url: https://www.gov.ie/en/department-of-social-protection/services/maternity-benefit/
 ---
 
-A parent planning leave around Christmas now has a date to use in a provisional budget. The [Social Welfare Bill published on 6 November](https://www.oireachtas.ie/en/bills/bill/2026/105/) proposes **Monday 4 January 2027** for a rise in four weekly benefits. The Oireachtas recorded the Bill at First Stage. The new rate still requires enactment.
+A parent planning leave around Christmas now has a date to use in a provisional budget. The [Social Welfare Bill published on 6 November](https://www.oireachtas.ie/en/bills/bill/2026/105/) proposes **Monday 4 January 2027** for a rise in four weekly benefits. The original article was published when the Bill was at First Stage. A [published transcript of the 2 December Dáil debate](https://voterconnect.ie/proceedings/dail/2026-12-02/dbsect_18) records Report and Final Stages, and [EmploymentWise's 6 December update](https://employmentwise.ie/updates) reports that the Bill passed the Dáil and moved to the Seanad. Enactment has not been independently confirmed here, so the proposed rate should not yet be treated as an established entitlement. Check the [official Bill record](https://www.oireachtas.ie/en/bills/bill/2026/105/) and Department guidance before relying on it.
 
 ## Which payments would change?
 

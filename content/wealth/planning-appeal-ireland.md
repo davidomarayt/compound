@@ -1,6 +1,6 @@
 ---
 title: "Planning Appeals Ireland: Deadline, Fees and How the Process Works"
-seo_title: "Planning Appeals Ireland 2026: Deadline, Fees & Process"
+seo_title: "Planning Appeals Ireland: 4-Week Deadline, Fees & Process"
 slug: planning-appeal-ireland
 pillar: wealth
 draft: false
@@ -8,7 +8,7 @@ publication_status: published
 date: 2026-10-05
 reviewed: 2026-10-05
 summary: "A practical guide to planning appeals in Ireland: who can appeal, the strict four-week deadline, first- and third-party appeals, current €220 fees, leave to appeal, observations and what An Coimisiún Pleanála does next."
-meta_description: "Planning appeals Ireland 2026: who can appeal, the strict 4-week deadline, €220 appeal fees, third-party rules, leave to appeal and the Commission process."
+meta_description: "How to appeal an Irish planning decision: the usual four-week deadline, €220 ordinary non-commercial appeal fee, eligibility and documents."
 tags: [planning-permission, planning-appeal, an-coimisiun-pleanala, property, ireland]
 news_image_query: "Irish planning appeal documents architectural drawings house local authority"
 sources:
@@ -38,6 +38,8 @@ The most important rule is the deadline.
 </div>
 
 For the full local-authority process first, see [Planning Application Process Ireland](/wealth/planning-application-process-ireland/).
+
+Before submitting, identify which fee category applies to your appeal: the fee for an ordinary non-commercial appeal is not necessarily the same as a retention appeal, an observation or an application for leave to appeal. Check the [Commission's official fee schedule](https://www.pleanala.ie/en-IE/Fees/Fees-Appeals) and its deadline and validity instructions for your case.
 
 ## Who hears planning appeals?
 

@@ -1,13 +1,13 @@
 ---
 title: "An Post now lets you send small tracked parcels from 2,600 postboxes"
-seo_title: "An Post Postbox Drop-off: How It Works, Limits and Tracking"
+seo_title: "An Post Parcel Drop-Off: Postbox Sizes, Labels & Tracking"
 slug: an-post-postbox-drop-off-small-parcels-2026
 pillar: wealth
 canonical_path: /news/an-post-postbox-drop-off-small-parcels-2026/
 date: '2026-11-10'
 reviewed: '2026-11-10'
 summary: "An Post launched Postbox Drop-off on 9 November. Learn how to send prepaid tracked parcels at participating postboxes and what happens when your item does not fit."
-meta_description: "An Post Postbox Drop-off launched in November 2026 at 2,600 postboxes. See the label requirements, An Post app steps, parcel limits and tracking rules."
+meta_description: "Send prepaid tracked small parcels at participating An Post postboxes. Compare slot sizes, eligible printed labels and app check-in steps."
 draft: false
 publication_status: published
 tags:
@@ -52,7 +52,17 @@ An Post says the app records the check-in and provides tracking updates. **Never
 
 ## Which parcels qualify?
 
-At launch, the reported maximum package dimensions for this service are **240mm by 45mm**, corresponding to its postbox-opening restrictions. That is not a promise that every object with two measurements below those numbers will fit. Check the parcel's actual shape, rigidity, thickness and label requirements before travelling. [Launch coverage](https://www.rte.ie/news/business/2026/1109/1598524-anpost-small-parcels/)
+Launch reporting referred to a 240 mm × 45 mm package restriction. An Post's [current service guidance](https://www.anpost.com/Post-Parcels/Sending/Postbox-Drop-Off) gives different opening dimensions by postbox type:
+
+| Postbox type | Published opening dimensions |
+| --- | ---: |
+| Old wall | 155 × 55 mm |
+| Pillar | 240 × 50 mm |
+| Pedestal | 240 × 45 mm |
+| Addison pedestal | 280 × 50 mm or 265 × 45 mm |
+| Lamp | 200 × 45 mm |
+
+These are opening dimensions, not universal parcel-size allowances. Check that the selected box participates in the service and that your labelled package fits without force. The item must have an eligible printed, attached prepaid An Post tracked label; third-party codes are not a substitute. An Post states there is no additional postbox drop-off surcharge.
 
 | Example | Likely route |
 | --- | --- |

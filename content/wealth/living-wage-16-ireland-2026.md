@@ -1,6 +1,6 @@
 ---
 title: "€16 an hour: what Ireland’s new Living Wage benchmark would mean for your pay"
-seo_title: "Living Wage Ireland 2026: €16 vs €14.94 Minimum Wage"
+seo_title: "Living Wage Ireland 2026/27: €16 vs Minimum Wage"
 slug: living-wage-16-ireland-2026
 pillar: wealth
 canonical_path: /news/living-wage-16-ireland-2026/
@@ -9,7 +9,7 @@ publication_status: published
 date: 2026-09-29
 reviewed: 2026-10-13
 summary: "Ireland’s voluntary €16 Living Wage benchmark compared with the €14.15 legal minimum in 2026 and the confirmed €14.94 adult minimum wage announced for January 2027. See weekly and annual examples."
-meta_description: "Ireland’s €16 Living Wage explained. Compare the 2026 €14.15 minimum wage with the announced €14.94 rate for January 2027, weekly and annual pay."
+meta_description: "Compare Ireland’s €16 voluntary Living Wage with the €14.15 minimum wage in 2026 and €14.94 from January 2027, including gross annual pay."
 tags: [news, living-wage, minimum-wage, budget-2027, pay, wages, cost-of-living, ireland]
 news_image_query: "Irish worker payslip euro calculator wages cost of living Ireland"
 related_tools:
@@ -84,6 +84,8 @@ For workers, the difference between them is not trivial.
 On a 39-hour week, moving from €14.15 to €16 would amount to roughly **€3,752 more gross pay over a 52-week year**.
 
 Compound’s **[Salary to Hourly Rate Calculator](/salary-hourly-rate-calculator/)** converts an annual gross salary into hourly, weekly and monthly pay using your paid hours and weeks, while the **[Take-Home Pay Calculator](/take-home-pay-calculator/)** shows how gross pay translates into net income after tax.
+
+For employers budgeting for the 2027 wage change, our [Employer Cost Calculator](/employer-cost-calculator/) estimates the cost of gross pay and employer PRSI separately from an employee's take-home pay.
 
 ## What would €16 an hour mean in annual pay?
 
