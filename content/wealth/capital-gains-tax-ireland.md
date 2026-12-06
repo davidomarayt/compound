@@ -9,7 +9,7 @@ publication_status: published
 date: '2026-09-30'
 approved_by: 'Explicit build instruction — 30 September 2026'
 reviewed: '2026-09-30'
-research_checked: '2026-12-05'
+research_checked: '2026-12-06'
 summary: "A practical guide to Capital Gains Tax in Ireland: the 31% standard rate from 7 October 2026, €1,270 annual exemption, allowable costs and losses, shares, property, crypto, gifts, reliefs and payment deadlines."
 meta_description: "Capital Gains Tax Ireland guide: 31% standard CGT from 7 October 2026, €1,270 exemption, allowable costs and losses, shares, property, crypto, payment deadlines and examples."
 tags: [capital-gains-tax, cgt, tax, shares, property, crypto, investing, ireland]
@@ -52,7 +52,15 @@ If you sell shares, an investment property, cryptocurrency, land or another asse
 >
 > CGT due on disposals made from **1 January to 30 November 2026** must be paid by **15 December 2026**. For December 2026 disposals, payment is due by **31 January 2027**. The ordinary return deadline for a 2026 disposal is **31 October 2027**: paying and filing are separate tasks. [Revenue's payment and filing timetable](https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/when-and-how-do-you-pay-and-file-cgt.aspx)
 
-*Deadline and online payment guidance checked 5 December 2026. This is a focused update; the calculation examples and other sections retain their existing source-check dates.*
+*Deadline guidance rechecked 6 December 2026. This is a focused update; other sections retain their existing source-check dates.*
+
+### 15 December 2026: a final payment checklist
+
+The rate change makes this year's payment especially easy to miscalculate. If two otherwise identical individuals each have a single €5,000 ordinary chargeable gain and have not used their €1,270 annual exemption, a sale on 6 October produces €1,230.90 CGT (€3,730 × 33%); a sale on 7 October produces €1,156.30 (€3,730 × 31%). The difference is €74.60. Both disposals fall in the period payable by 15 December 2026. These are separate examples, not two exemptions for one taxpayer.
+
+Before paying, collect the sale and purchase records, establish the disposal date (usually the contract date where there is a written contract), check allowable expenses and losses, and reconcile all gains for the year. If you have gains on both sides of 7 October, do not apply the new rate to earlier disposals or use the annual exemption twice. Seek tax advice if mixed rates or reliefs make the allocation uncertain.
+
+Register for CGT if necessary and pay through ROS or myAccount using the applicable CGT period. Keep the payment acknowledgement and records for the return. Revenue states that a late payment attracts interest, and a return can still be required even where no tax is due. See [Revenue's current rate guidance](https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/how-to-calculate-cgt.aspx) and [payment and filing guidance](https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/when-and-how-do-you-pay-and-file-cgt.aspx).
 
 For most gains, the standard CGT rate is **31% for disposals made on or after 7 October 2026**. It was **33% for standard disposals up to and including 6 October 2026**. Development land continues to have a separate 33% rate.
 
