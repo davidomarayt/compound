@@ -44,7 +44,7 @@ They are:
 
 > **How much cash will I pay in total, when do I legally own the car, what will still be owed at the end, and what happens if I want to exit early?**
 
-The [Car Finance Calculator](/car-finance-calculator/) is built around exactly those questions.
+The [Car Finance Calculator](/car-finance-calculator/) is built around exactly those questions. If you are shopping for a January registration, our [271 car buying guide](/wealth/buying-new-car-ireland/) covers deposits, trade-ins, delivery dates and the financial choice between new and nearly new cars.
 
 ## The short version
 

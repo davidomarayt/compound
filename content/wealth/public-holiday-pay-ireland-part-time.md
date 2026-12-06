@@ -38,6 +38,8 @@ sources:
 
 Yes. If you work Tuesdays, Wednesdays and Thursdays in the Republic of Ireland, you can qualify for a Monday public holiday even though you never work Mondays. For a qualifying employee on a fixed roster and hourly rate, the cash value on a day they do not normally work is **one-fifth of normal weekly pay**. If your employer gives you paid leave instead, check your leave record as well as your payslip. [Workplace Relations Commission guidance](https://www.workplacerelations.ie/en/what_you_should_know/public-holidays/public_hols.html)
 
+Planning your leave for next year? See our [2027 bank holiday dates and annual leave planner](/wealth/bank-holidays-ireland/) for the full calendar and worked examples.
+
 ## First, check the five weeks before the holiday
 
 Full-time employees qualify immediately. If you work part-time, count your hours **with the same employer** in the five weeks ending on the day before the public holiday. You need at least 40 hours in total. Five weeks at eight hours meets the threshold exactly. You can also qualify with uneven weeks, for example 12 + 0 + 10 + 10 + 8 = 40 hours. If you have two jobs, check each separately. Long absences can affect entitlement, so check the circumstances with payroll if you have been on extended leave. [Section 21 of the Organisation of Working Time Act](https://revisedacts.lawreform.ie/eli/1997/act/20/section/21/revised/en/html)

@@ -1,6 +1,6 @@
 ---
 title: "Capital Gains Tax in Ireland: How Much CGT Do You Pay?"
-seo_title: "Capital Gains Tax Ireland 2026: Rates, Exemption & Examples"
+seo_title: "CGT Deadline Ireland 2026: 15 December, Rates & How to Pay"
 slug: capital-gains-tax-ireland
 news_image_query: "Irish investor tax paperwork calculator share certificates house keys financial planning"
 pillar: wealth
@@ -11,7 +11,7 @@ approved_by: 'Explicit build instruction — 30 September 2026'
 reviewed: '2026-09-30'
 research_checked: '2026-12-06'
 summary: "A practical guide to Capital Gains Tax in Ireland: the 31% standard rate from 7 October 2026, €1,270 annual exemption, allowable costs and losses, shares, property, crypto, gifts, reliefs and payment deadlines."
-meta_description: "Capital Gains Tax Ireland guide: 31% standard CGT from 7 October 2026, €1,270 exemption, allowable costs and losses, shares, property, crypto, payment deadlines and examples."
+meta_description: "CGT due 15 December 2026 in Ireland? Check which sales qualify, the 31% and 33% rates, how to pay Revenue, the January deadline and your 2027 return."
 tags: [capital-gains-tax, cgt, tax, shares, property, crypto, investing, ireland]
 related_tools:
 - capital-gains-tax-calculator
@@ -53,6 +53,22 @@ If you sell shares, an investment property, cryptocurrency, land or another asse
 > CGT due on disposals made from **1 January to 30 November 2026** must be paid by **15 December 2026**. For December 2026 disposals, payment is due by **31 January 2027**. The ordinary return deadline for a 2026 disposal is **31 October 2027**: paying and filing are separate tasks. [Revenue's payment and filing timetable](https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/when-and-how-do-you-pay-and-file-cgt.aspx)
 
 *Deadline guidance rechecked 6 December 2026. This is a focused update; other sections retain their existing source-check dates.*
+
+## CGT deadline Ireland: what must be paid by 15 December 2026?
+
+| Disposal period | Payment deadline | Ordinary individual return deadline |
+| --- | --- | --- |
+| 1 January–6 October 2026 (ordinary 33% rate) | 15 December 2026 | 31 October 2027 |
+| 7 October–30 November 2026 (ordinary 31% rate) | 15 December 2026 | 31 October 2027 |
+| 1–31 December 2026 (ordinary 31% rate) | 31 January 2027 | 31 October 2027 |
+
+The table shows statutory dates for individuals and ordinary rates; separate rates and reliefs may apply. It is the disposal date, not the date cash arrives, that matters. Where a written contract governs the sale, Revenue says the contract date is usually the disposal date.
+
+**Already paid earlier in the year?** Reconcile the amount paid against your liability for the relevant period before making another payment; do not pay the same liability twice. Keep a note of each payment, its CGT period, and its reference. If the total involves mixed rates, later losses or an overpayment, check the treatment with Revenue rather than assuming that a refund or offset will be automatic.
+
+**No tax due?** The annual exemption or an allowable loss may reduce the payment to zero, but Revenue's CGT filing requirement can still apply. Keep the records for your return.
+
+For an estimate of a single straightforward disposal, use the [Capital Gains Tax Calculator](/capital-gains-tax-calculator/). For the actual annual obligation, reconcile every relevant gain and allowable loss.
 
 ### 15 December 2026: a final payment checklist
 

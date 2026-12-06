@@ -4,6 +4,10 @@ Budget 2027 reduced the **standard Capital Gains Tax rate from 33% to 31% for st
 
 The calculator now asks for the rate basis instead of silently applying one rate to every disposal. The €1,270 individual annual exemption remains part of the simplified calculation.
 
+## December CGT payment deadline
+
+The ordinary payment deadline for disposals made from January through November 2026 is 15 December 2026. December disposals are payable by 31 January 2027; the return for a 2026 disposal is ordinarily due by 31 October 2027. Read the [CGT deadline and payment guide](/wealth/capital-gains-tax-ireland/) before making a payment. This tool estimates one disposal rather than filing a return or determining the allocation of mixed-rate annual gains.
+
 ## What this calculator is for
 
 This calculator estimates Capital Gains Tax on a straightforward disposal by an individual, starting with sale proceeds, acquisition cost, allowable costs and losses, then applying the annual personal exemption and the standard CGT rate.
