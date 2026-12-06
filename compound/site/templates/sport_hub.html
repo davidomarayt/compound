@@ -10,6 +10,7 @@
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"Compound Sport Finance","url":{{ (site_url ~ '/sport/')|tojson }},"description":"The money behind sport: club finances, athlete earnings, sponsorship, investment and the cost of taking part.","inLanguage":"en-IE","isPartOf":{"@type":"WebSite","name":"Compound","url":{{ (site_url ~ '/')|tojson }}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":{{ (site_url ~ '/')|tojson }}},{"@type":"ListItem","position":2,"name":"Sport","item":{{ (site_url ~ '/sport/')|tojson }}}]}]}</script>
 {% endblock %}
+{% block post_styles %}<link rel="stylesheet" href="/static/sport.css?v=1">{% endblock %}
 {% block content %}
 <section class="news-hero">
   <p class="eyebrow">COMPOUND SPORT / BUSINESS &amp; ECONOMICS</p>
@@ -17,6 +18,8 @@
   <p>Follow the finances of the games we love. From Irish clubs and the cost of playing to global teams, athlete earnings, sponsorship and the companies that power sport.</p>
   <div class="news-principles"><span>Business of sport</span><span>Money &amp; investment</span><span>Irish context</span></div>
 </section>
+{% include "_sport_nav.html" %}
+<section class="sport-directory" aria-labelledby="sport-directory-title"><div class="section-heading"><div><p class="eyebrow">EXPLORE BY SPORT</p><h2 id="sport-directory-title">Find your sport.</h2></div></div><div class="sport-category-grid">{% for category in sport_sections %}<a class="sport-category-card" href="{{ category.url }}"><span class="sport-category-label">{{ category.label }}</span><strong>{{ category.title }}</strong><span>{{ category.description }}</span><small>{% if category.count %}{{ category.count }} {% if category.count == 1 %}article{% else %}articles{% endif %}{% else %}Explore the financial essentials{% endif %} <span aria-hidden="true">↗</span></small></a>{% endfor %}</div></section>
 {% if sport_news %}
 <div class="section-heading news-list-heading"><div><p class="eyebrow">LATEST ANALYSIS</p><h2>Sport finance news.</h2></div><span>{{ sport_news|length }} {% if sport_news|length == 1 %}story{% else %}stories{% endif %}</span></div>
 <div class="story-grid news-story-grid">{% for a in sport_news %}{% include "_card.html" %}{% endfor %}</div>

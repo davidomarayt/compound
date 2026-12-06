@@ -2,12 +2,16 @@
 from __future__ import annotations
 import json
 import re
+import sys
 from collections import Counter
 from datetime import date
 from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+from compound.site.sport import SPORT_CATEGORIES, sport_article_url
+
 HOST = "https://compound.ie"
 PILLARS = (("health", "Health"), ("wealth", "Wealth"), ("happiness", "Life"), ("sport", "Sport"))
 HUBS = (
@@ -17,7 +21,7 @@ HUBS = (
     ("Private Company Research Directory", "/companies/"), ("PIA Centre", "/pia/"),
     ("PIA Providers", "/pia/providers/"), ("Search", "/search/"),
     ("Live to 100 Series", "/live-to-100/"),
-)
+) + tuple((category["title"], f'/sport/{category["slug"]}/') for category in SPORT_CATEGORIES)
 
 def frontmatter(path):
     raw = path.read_text(encoding="utf-8-sig")
@@ -43,8 +47,9 @@ def build():
                 errors.append("Missing title: " + str(path.relative_to(ROOT)))
                 continue
             slug = str(meta.get("slug") or path.stem)
-            public_pillar = "life" if pillar == "happiness" else pillar
-            url = str(meta.get("canonical_path") or ("/" + public_pillar + "/" + slug + "/"))
+            url = sport_article_url(str(meta.get("pillar") or pillar), slug,
+                                    str(meta.get("canonical_path") or ""),
+                                    str(meta.get("sport_category") or ""))
             tags = list(meta.get("tags") or [])
             is_earnings = "automated-earnings" in tags or bool(re.search(r"earnings-fy20\d\d", slug))
             status = "draft" if meta.get("draft") or meta.get("publication_status", "published") != "published" else "published"

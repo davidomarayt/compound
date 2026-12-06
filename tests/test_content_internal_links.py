@@ -12,6 +12,7 @@ import re
 from pathlib import Path
 
 from compound.site.build import load_articles, load_pages, load_tools
+from compound.site.sport import SPORT_CATEGORIES
 
 CONTENT = Path(__file__).parents[1] / "content"
 LINK = re.compile(r"\]\((/[^)\s#?]*)|href=[\"'](/[^\"'\s#?]*)")
@@ -22,6 +23,7 @@ GENERATED_HUBS = {
     "/health/medicines/", "/wheres-my-money/", "/wealth/",
     "/compound-interest-calculator/", "/bmi-calculator/",
 }
+GENERATED_HUBS.update(f'/sport/{category["slug"]}/' for category in SPORT_CATEGORIES)
 GENERATED_PREFIXES = ("/stocks/", "/companies/", "/health/", "/pia/", "/wheres-my-money/")
 
 

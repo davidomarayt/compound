@@ -1,0 +1,23 @@
+/* Finance-first sport directory: resilient layout and accessible navigation. */
+.sport-nav{display:flex;gap:.45rem;overflow-x:auto;max-width:100%;padding:.85rem 0 1.15rem;scrollbar-width:thin;margin-bottom:1.75rem;border-bottom:1px solid var(--line)}
+.sport-nav a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;white-space:nowrap;flex-shrink:0;border:1px solid var(--line-2);border-radius:8px;padding:.45rem .8rem;font-size:.88rem;font-weight:600;text-decoration:none}
+.sport-nav a[aria-current=page]{background:#214b38;color:#fff;border-color:#214b38}
+.sport-nav a:focus-visible,.sport-category-card:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.sport-directory,.sport-essentials{margin:2rem 0 3rem}
+.sport-category-grid,.sport-metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.sport-category-card,.sport-metric{display:flex;flex-direction:column;gap:.65rem;min-width:0;border:1px solid var(--line-2);border-radius:12px;padding:1.2rem;background:var(--paper);text-decoration:none}
+.sport-category-card:hover{border-color:var(--wealth)}
+.sport-category-label{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--wealth)}
+.sport-category-card strong{font-size:1.25rem;line-height:1.25}
+.sport-category-card>span:not(.sport-category-label),.sport-metric p,.sport-sources p{line-height:1.65;font-size:.95rem}
+.sport-category-card small{margin-top:auto;padding-top:.7rem;font-size:.78rem;font-weight:600}
+.sport-breadcrumbs{margin:1rem 0}
+.sport-category-hero{margin-top:0}
+.sport-headline{font-size:1.25rem!important;font-weight:600}
+.sport-metric h3,.sport-sources h3{font-size:1.1rem;line-height:1.4;margin:0}
+.sport-example{padding:1.2rem 1.4rem;margin:1.25rem 0;border-left:3px solid var(--wealth);background:var(--paper);line-height:1.65}
+.sport-example p:last-child{margin:0}
+.sport-sources{padding:1rem 0;line-height:1.65}
+.sport-sources a{text-decoration:underline}
+@media(max-width:850px){.sport-category-grid,.sport-metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.sport-category-grid,.sport-metric-grid{grid-template-columns:minmax(0,1fr)}.sport-directory,.sport-essentials{margin:1.5rem 0 2rem}.sport-nav{margin-bottom:1rem}.sport-category-card,.sport-metric{padding:1rem}}

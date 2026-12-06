@@ -3,6 +3,7 @@ import json
 from datetime import date
 
 from compound.site.build import Article, build_site, load_articles, select_sport_articles
+from compound.site.sport import SPORT_CATEGORIES, sport_article_url
 
 
 def test_sport_selection_preserves_canonicals():
@@ -27,7 +28,7 @@ def test_sport_hub_build_navigation_sitemap_and_search(settings):
     sport.mkdir()
     (sport / "club-funding.md").write_text(
         "---\ntitle: Club Funding Guide\npillar: sport\ndate: 2026-12-01\n"
-        "summary: Example financial guide.\ntags: [sport-finance, gaa]\n---\n"
+        "summary: Example financial guide.\nsport_category: gaa\ntags: [sport-finance, gaa]\n---\n"
         "How club funding works.\n", encoding="utf-8")
     wealth = settings.content_dir / "wealth"
     wealth.mkdir(exist_ok=True)
@@ -43,17 +44,52 @@ def test_sport_hub_build_navigation_sitemap_and_search(settings):
     hub = (out / "sport/index.html").read_text(encoding="utf-8")
     assert '<link rel="canonical" href="https://example.test/sport/">' in hub
     assert 'href="/sport/" class="nav-wealth" aria-current="page"' in hub
-    assert 'href="/sport/club-funding/"' in hub
+    assert 'href="/sport/gaa/club-funding/"' in hub
     assert 'href="/news/club-accounts/"' in hub
     assert "CollectionPage" in hub and "BreadcrumbList" in hub
     assert hub.count("<h1>") == 1
-    assert (out / "sport/club-funding/index.html").is_file()
+    assert (out / "sport/gaa/club-funding/index.html").is_file()
     assert (out / "news/club-accounts/index.html").is_file()
     assert not (out / "sport/club-accounts/index.html").exists()
     assert 'href="/sport/"' in (out / "index.html").read_text(encoding="utf-8")
     sitemap = (out / "sitemap.xml").read_text(encoding="utf-8")
     assert sitemap.count("<loc>https://example.test/sport/</loc>") == 1
-    assert "<loc>https://example.test/sport/club-funding/</loc>" in sitemap
+    assert "<loc>https://example.test/sport/gaa/club-funding/</loc>" in sitemap
     search = json.loads((out / "search.json").read_text(encoding="utf-8"))
     assert any(row["url"] == "/sport/" and row["pillar"] == "Sport" for row in search)
-    assert any(row["url"] == "/sport/club-funding/" for row in search)
+    assert any(row["url"] == "/sport/gaa/club-funding/" for row in search)
+
+    for category in SPORT_CATEGORIES:
+        route = f'/sport/{category["slug"]}/'
+        page = (out / route.strip("/") / "index.html").read_text(encoding="utf-8")
+        assert f'href="{route}"' in hub
+        assert f'<link rel="canonical" href="https://example.test{route}">' in page
+        assert category["headline"] in page
+        assert f'href="{route}" aria-current="page"' in page
+        assert "CollectionPage" in page and "BreadcrumbList" in page
+        assert page.count("<h1>") == 1
+        assert any(row["url"] == route for row in search)
+        if category["slug"] in ("football", "gaa"):
+            assert f"<loc>https://example.test{route}</loc>" in sitemap
+            assert 'content="noindex,follow"' not in page
+        else:
+            assert f"<loc>https://example.test{route}</loc>" not in sitemap
+            assert 'content="noindex,follow"' in page
+    football = (out / "sport/football/index.html").read_text(encoding="utf-8")
+    gaa = (out / "sport/gaa/index.html").read_text(encoding="utf-8")
+    assert 'href="/news/club-accounts/"' in football
+    assert 'href="/sport/gaa/club-funding/"' in gaa
+    assert 'href="/news/club-accounts/"' not in gaa
+    assert 'href="/sport/gaa/club-funding/"' not in football
+    article = (out / "sport/gaa/club-funding/index.html").read_text(encoding="utf-8")
+    assert 'href="/sport/gaa/"' in article
+    assert 'https://example.test/sport/gaa/' in article
+
+
+def test_nested_routes_preserve_explicit_and_legacy_canonicals():
+    import pytest
+    assert sport_article_url("sport", "old-guide") == "/sport/old-guide/"
+    assert sport_article_url("sport", "new-guide", sport_category="football") == "/sport/football/new-guide/"
+    assert sport_article_url("wealth", "old-news", "/news/old-news/", "football") == "/news/old-news/"
+    with pytest.raises(ValueError):
+        sport_article_url("sport", "bad", sport_category="invalid")

@@ -1,0 +1,6 @@
+<nav class="sport-nav" aria-label="Sport categories">
+  <a href="/sport/" {% if section is not defined %}aria-current="page"{% endif %}>All sport</a>
+  {% for category in sport_sections %}
+  <a href="{{ category.url }}" {% if section is defined and section.slug == category.slug %}aria-current="page"{% endif %}>{{ category.label }}</a>
+  {% endfor %}
+</nav>

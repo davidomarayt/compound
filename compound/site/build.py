@@ -41,7 +41,8 @@ from compound.site.earnings_seo import PRIORITY as EARNINGS_SEO_PRIORITY, ORDER 
 PILLARS = ["health", "wealth", "happiness", "sport"]
 PILLAR_LABELS = {"wealth": "Wealth", "health": "Health", "happiness": "Life", "sport": "Sport"}
 PILLAR_PUBLIC_SLUGS = {"wealth": "wealth", "health": "health", "happiness": "life", "sport": "sport"}
-SPORT_FINANCE_TAGS = frozenset({"sport-finance", "sports-finance", "football-finance", "sport-business", "sports-business", "sport-economics", "sports-economics"})
+from compound.site.sport import (SPORT_CATEGORIES, SPORT_CATEGORY_BY_SLUG, SPORT_FINANCE_TAGS,
+                                 sport_article_url, sport_category_for)
 
 MEDICINES_HUB_URL = "/health/medicines/"
 
@@ -326,6 +327,7 @@ class Article:
     medicine_conditions: list[str] = field(default_factory=list)
     medicine_index_name: str = ""
     medicine_search_aliases: list[str] = field(default_factory=list)
+    sport_category: str = ""
 
     @property
     def body_with_charts(self) -> str:
@@ -343,7 +345,15 @@ class Article:
 
     @property
     def url(self) -> str:
-        return self.canonical_path or f"/{self.public_pillar_slug}/{self.slug}/"
+        return sport_article_url(self.pillar, self.slug, self.canonical_path, self.sport_category)
+
+    @property
+    def sport_section(self) -> str:
+        return sport_category_for(self.pillar, self.tags, self.sport_category)
+
+    @property
+    def sport_section_label(self) -> str:
+        return SPORT_CATEGORY_BY_SLUG[self.sport_section]["label"] if self.sport_section else ""
 
     @property
     def pillar_label(self) -> str:
@@ -584,6 +594,9 @@ def article_from_file(path: Path, *, include_drafts: bool = False) -> Article | 
     pillar = str(meta.get("pillar") or path.parent.name)
     if pillar not in PILLARS:
         return None
+    sport_category = str(meta.get("sport_category") or "")
+    if sport_category and sport_category not in SPORT_CATEGORY_BY_SLUG:
+        raise ValueError(f"Unknown sport_category in {path}: {sport_category}")
     return Article(
         title=str(meta["title"]),
         slug=str(meta.get("slug") or path.stem),
@@ -613,6 +626,7 @@ def article_from_file(path: Path, *, include_drafts: bool = False) -> Article | 
         medicine_index_name=str(meta.get("medicine_index_name") or ""),
         medicine_search_aliases=[str(alias) for alias in (meta.get("medicine_search_aliases") or [])],
         canonical_path=canonical_path,
+        sport_category=sport_category,
         seo_title=str(meta.get("seo_title") or ""),
         reviewed=_as_date(meta["reviewed"]) if meta.get("reviewed") else None,
         related_tools=[str(t) for t in (meta.get("related_tools") or [])],
@@ -639,7 +653,7 @@ def select_sport_articles(articles: list[Article]) -> list[Article]:
     General sports or exercise tags alone are deliberately not sufficient.
     """
     return sorted(
-        (a for a in articles if a.pillar == "sport" or SPORT_FINANCE_TAGS.intersection(a.tags)),
+        (a for a in articles if a.sport_section),
         key=lambda a: (a.date, a.slug), reverse=True,
     )
 
@@ -946,7 +960,11 @@ def article_breadcrumb_jsonld(a: Article, site_url: str) -> str:
             "@type": "BreadcrumbList",
             "itemListElement": items,
         }, ensure_ascii=False)
-    if "automated-earnings" in a.tags:
+    if a.sport_section:
+        items.append({"@type": "ListItem", "position": 2, "name": "Sport", "item": f"{base}/sport/"})
+        items.append({"@type": "ListItem", "position": 3, "name": a.sport_section_label,
+                      "item": f"{base}/sport/{a.sport_section}/"})
+    elif "automated-earnings" in a.tags:
         items.append({"@type": "ListItem", "position": 2, "name": "Earnings", "item": f"{base}/wealth/earnings/"})
     elif is_news_article(a):
         items.append({"@type": "ListItem", "position": 2, "name": "News", "item": f"{base}/news/"})
@@ -1245,6 +1263,10 @@ def build_site(settings: Settings) -> dict:
     reserved.update(programme["url"] for programme in spending["programmes"])
     reserved.update(tool["url"] for tool in tools)
     reserved.update(f"/{p}/" for p in PILLARS)
+    sport_routes = {f'/sport/{category["slug"]}/' for category in SPORT_CATEGORIES}
+    if sport_routes.intersection(reserved | {pg.url for pg in pages}):
+        raise ValueError("Sport category route conflicts with an existing page")
+    reserved.update(sport_routes)
     reserved.add(MEDICINES_HUB_URL)
     reserved.update(pg.url for pg in pages)
     if conditions:
@@ -1817,11 +1839,23 @@ def build_site(settings: Settings) -> dict:
     sport_articles = select_sport_articles(articles)
     sport_news = [a for a in sport_articles if a in news_articles]
     sport_guides = [a for a in sport_articles if a not in news_articles]
+    sport_sections = []
+    for category in SPORT_CATEGORIES:
+        stories = [a for a in sport_articles if a.sport_section == category["slug"]]
+        section = dict(category, url=f'/sport/{category["slug"]}/', count=len(stories),
+                       news=[a for a in stories if a in news_articles],
+                       guides=[a for a in stories if a not in news_articles])
+        sport_sections.append(section)
+    for section in sport_sections:
+        _write(out / "sport" / section["slug"] / "index.html",
+               env.get_template("sport_category.html").render(
+                   title=section["title"], pillar="sport", sport_page=True,
+                   section=section, sport_sections=sport_sections))
     for p in PILLARS:
         if p == "sport":
             _write(out / "sport" / "index.html", env.get_template("sport_hub.html").render(
                 title="Sport Finance", pillar="sport", sport_page=True,
-                sport_news=sport_news, sport_guides=sport_guides))
+                sport_news=sport_news, sport_guides=sport_guides, sport_sections=sport_sections))
             continue
         if p == "happiness":
             # Public branding moved from /happiness/ to /life/. GitHub Pages
@@ -2046,6 +2080,12 @@ def build_site(settings: Settings) -> dict:
         "description": PILLAR_BLURBS["sport"],
         "image": "", "reading_minutes": 2, "date_label": "Sport finance hub",
     })
+    for section in sport_sections:
+        index.append({"title": section["title"], "url": section["url"], "pillar": "Sport",
+                      "date": "", "summary": section["description"],
+                      "tags": ["sport", "finance", *section["aliases"]],
+                      "description": section["description"], "image": "",
+                      "reading_minutes": 3, "date_label": "Sport finance category"})
     for pg in pages:
         if pg.slug == "solar" or pg.slug.startswith("solar-"):
             index.insert(0, {
@@ -2289,6 +2329,9 @@ def build_site(settings: Settings) -> dict:
         (settings.site_base_url + f"/{PILLAR_PUBLIC_SLUGS[p]}/", None)
         for p in PILLARS
     )
+    # Category hubs are browsable immediately; index only once they have coverage.
+    sitemap_entries.extend((settings.site_base_url + section["url"], None)
+                           for section in sport_sections if section["count"])
     if conditions:
         sitemap_entries.append((settings.site_base_url + CONDITIONS_URL, conditions["checked"]))
         sitemap_entries.extend(
