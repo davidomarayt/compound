@@ -7,7 +7,7 @@
   "maximum_new_articles": 3,
   "selected_new_articles": 1,
   "confirmed_live_new_articles": 0,
-  "status": "prepared_pending_ci_and_deploy",
+  "status": "pages_deployed_exact_article_live_fetch_unverified",
   "source_review": {
     "duplicate_check": [
       "EDITORIAL_TOPIC_INDEX.md",
@@ -29,7 +29,7 @@
       "action": "new_article",
       "source_path": "content/wealth/ireland-squishy-toys-ccpc-warning-refund-rights-2026.md",
       "canonical_url": "https://compound.ie/news/ireland-squishy-toys-ccpc-warning-refund-rights-2026/",
-      "status": "prepared_pending_ci_and_deploy",
+      "status": "pages_deployed_exact_article_live_fetch_unverified",
       "human_reviewed": false,
       "verified_live": false,
       "claims": [
@@ -52,12 +52,30 @@
         "attribution_in_article": true
       },
       "unresolved": [
-        "exact-head CI",
-        "image-fetch and rendered cover checks",
-        "GitHub Pages deploy",
-        "direct canonical live verification"
-      ]
+        "Confirm exact canonical article HTML on https://compound.ie/news/ireland-squishy-toys-ccpc-warning-refund-rights-2026/",
+        "Confirm rendered photo and social media metadata at exact URL"
+      ],
+      "release_checks": {
+        "pr_ci": "success",
+        "licensed_image_preflight": "success",
+        "production_build": "success",
+        "pages_deploy": "success",
+        "live_core_routes": "success",
+        "exact_article_url_direct_fetch": "unverified",
+        "production_mobile_audit": "in_progress_at_recording"
+      }
     }
   ],
-  "ads_master_switch_unchanged": true
+  "ads_master_switch_unchanged": true,
+  "production": {
+    "merge_sha": "c0988d4f3ed403a870f6bdf4d6d0da74044e6e5d",
+    "pr": "https://github.com/davidomarayt/compound/pull/399",
+    "pr_exact_head_ci_run_id": 47602516565,
+    "pr_exact_head_ci_result": "success",
+    "pages_site_run_id": 47603001014,
+    "pages_build": "success",
+    "pages_deploy": "success",
+    "pages_verify_live_core_routes": "success",
+    "note": "Independent URL retrieval from model web source unavailable, so exact CCPC page HTML is unverified; generic live-site checks pass."
+  }
 }
