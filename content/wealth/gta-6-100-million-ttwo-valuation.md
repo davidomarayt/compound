@@ -1,6 +1,6 @@
 ---
 title: 'What if GTA 6 sells 100 million copies? A Take-Two stock valuation'
-seo_title: 'GTA 6 at 100 Million Copies: TTWO Stock Valuation Calculator'
+seo_title: "GTA 6: What If It Sells 100 Million Copies? TTWO Analysis"
 slug: gta-6-100-million-ttwo-valuation
 pillar: wealth
 canonical_path: /wealth/gta-6-100-million-ttwo-valuation/
@@ -10,7 +10,7 @@ date: 2026-11-18
 research_checked: 2026-11-18
 editorial_review_status: pending
 summary: 'At 100 million copies, GTA 6 could contribute about $4.16 per diluted share in its first 12 months under our assumptions. Use the calculator to see what those sales could be worth to Take-Two.'
-meta_description: 'If GTA 6 sells 100 million copies, what happens to Take-Two earnings and TTWO stock? See the SEC-based valuation model and test your own assumptions.'
+meta_description: "A hypothetical GTA 6 sales scenario: 100 million copies over three years, publisher revenue versus player spending, costs and Take-Two valuation."
 tags: [stocks, ttwo, take-two, gta-6, gaming, company-research, investing]
 image: /static/images/evergreen/gta-6-100-million-ttwo-valuation.jpg
 social_image: /static/images/evergreen/gta-6-100-million-ttwo-valuation.jpg

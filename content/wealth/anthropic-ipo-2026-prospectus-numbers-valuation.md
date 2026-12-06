@@ -1,6 +1,6 @@
 ---
 title: "Anthropic IPO Economics: $83 Final Price, $93.5 Billion Public Sale and Compute Commitments"
-seo_title: "Anthropic ANT IPO Economics: Final Offering, Revenue and Compute Risks"
+seo_title: "Anthropic IPO 2026: $83 Offer Price, ANT & $93.5bn Sale"
 slug: anthropic-ipo-2026-prospectus-numbers-valuation
 pillar: wealth
 canonical_path: /wealth/anthropic-ipo-2026-prospectus-numbers-valuation/
@@ -9,7 +9,7 @@ date: '2026-11-16'
 research_checked: '2026-11-23'
 editorial_review_status: pending
 summary: "Updated 23 November: Anthropic completed its $83-priced IPO of 1.127 billion public Class A shares, plus a separate $26bn Class N placement. The original SEC prospectus-era valuation and compute analysis remains dated and transparently labelled."
-meta_description: "Anthropic completed its $83 IPO of 1.127bn Class A shares on 20 November 2026. Review issuer versus secondary proceeds, investor risks and historical compute commitments."
+meta_description: "Understand Anthropic’s November 2026 IPO: the $83 offer price, $93.5bn gross sale, Nasdaq ticker ANT, valuation and compute commitments."
 tags: [wealth, company-research, company-anthropic, stock-ant, anthropic, ipo, ai, valuation, investing, stock-market, prospectus]
 hero_image_alt: "Official Claude AI wordmark with coral-orange starburst symbol and black Claude lettering, shown on a neutral background"
 hero_image_credit: "Claude logo by Anthropic; authentic symbol and wordmark assets distributed through Lobe Icons; PD-textlogo and trademarked. Independent editorial use; no endorsement implied."

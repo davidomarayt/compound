@@ -1,6 +1,6 @@
 ---
 title: 'GE Vernova: The $197 Billion Backlog Still Has to Become Profit'
-seo_title: 'GE Vernova Earnings: Backlog, Cash Flow and the Trench Deal'
+seo_title: "GE Vernova (GEV) Q3 2026: $197bn Backlog & Cash Flow"
 slug: ge-vernova-backlog-cash-flow
 pillar: wealth
 canonical_path: /wealth/ge-vernova-backlog-cash-flow/
@@ -10,7 +10,7 @@ date: '2026-11-01'
 reviewed: '2026-11-01'
 approved_by: Publisher requested missed earnings analysis and publication on 1 November 2026
 summary: GE Vernova's orders are growing faster than sales. The investment question is how much of that demand becomes durable cash earnings.
-meta_description: GE Vernova's Q3 results show a $197bn backlog and stronger margins. We examine delivery risk, cash flow and its proposed $9bn Trench acquisition.
+meta_description: "GE Vernova’s Q3 2026 backlog reached $197bn. Understand orders, revenue, cash conversion and the difference between backlog and earnings."
 tags:
 - wealth
 - stocks

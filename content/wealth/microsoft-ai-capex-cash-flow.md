@@ -1,6 +1,6 @@
 ---
 title: 'Microsoft''s AI spending: the cash-flow test behind Azure''s growth'
-seo_title: 'Microsoft AI Spending: Azure Growth vs Cash Flow'
+seo_title: "Microsoft FY2027 Q1: Azure Growth, AI Capex & Cash Flow"
 slug: microsoft-ai-capex-cash-flow
 pillar: wealth
 canonical_path: /wealth/microsoft-ai-capex-cash-flow/
@@ -10,7 +10,7 @@ date: '2026-10-18'
 reviewed: '2026-10-31'
 editorial_status: Source-checked manual article; publisher approved publication on 2026-10-18; updated from Microsoft FY2027 Q1 primary sources on 2026-10-31
 summary: Microsoft’s AI spending needs a cash-flow test. We examine Azure growth, lease accounting and the figures that reveal whether investment is paying off.
-meta_description: Microsoft’s AI spending needs a cash-flow test. We examine Azure growth, lease accounting and the figures that reveal whether investment is paying off.
+meta_description: "Microsoft’s quarter ended September 2026: Azure growth, AI infrastructure spending, finance leases and the implications for free cash flow."
 tags:
 - wealth
 - stocks

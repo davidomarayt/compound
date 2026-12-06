@@ -1,6 +1,6 @@
 ---
 title: "What did Lilly gain by accepting a lower Mounjaro price in China?"
-seo_title: "Lilly’s Mounjaro trade-off in China"
+seo_title: "Eli Lilly: Mounjaro in China, Reimbursement & Revenue"
 slug: lilly-mounjaro-china-reimbursement
 pillar: wealth
 canonical_path: /wealth/lilly-mounjaro-china-reimbursement/
@@ -10,7 +10,7 @@ draft: false
 publication_status: published
 approved_by: Publisher authorised daily Mag 8 analysis.
 summary: China’s reimbursement list opened a wider market for Mounjaro. Lilly’s filings show how much revenue grew and where the evidence stops on profitability.
-meta_description: Lilly’s China revenue rose 69% as Mounjaro gained reimbursement for type 2 diabetes. What do the filings reveal about the price Lilly accepted for access?
+meta_description: "Examine Mounjaro’s China reimbursement opportunity and Lilly’s reported regional revenue, pricing uncertainties and margin implications."
 tags: [wealth, stocks, company-research, lly, mag8-analysis]
 social: {enabled: false}
 image: /static/images/evergreen/lilly-mounjaro-china-reimbursement.jpg

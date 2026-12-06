@@ -1,6 +1,6 @@
 ---
 title: "Why Some of Lilly's 2026 Deals Hit Its Adjusted EPS and Bigger Ones Did Not"
-seo_title: "Eli Lilly deal charges: how acquired IPR&D hits LLY earnings"
+seo_title: "Eli Lilly Q3 2026: IPR&D Deal Charges & Adjusted EPS"
 slug: lilly-deal-charges-earnings
 pillar: wealth
 canonical_path: /wealth/lilly-deal-charges-earnings/
@@ -12,7 +12,7 @@ editorial_review_status: pending
 approved_by: Publisher authorised daily Mag 8 analysis.
 author: Compound Research
 summary: Lilly expensed $7.5 billion of pipeline deals in the first nine months of 2026, and its adjusted EPS carries the full cost. Three larger takeovers, worth $11.7 billion of research assets, went onto the balance sheet instead. The split changes how to read Lilly's earnings growth and guidance.
-meta_description: Lilly's adjusted EPS includes acquired IPR&D charges, which took $4.57 a share in Q3 2026. Other 2026 takeovers were capitalised. What the split means for LLY investors.
+meta_description: "Understand how Eli Lilly’s Q3 2026 acquired research and development charges affect reported earnings, adjusted EPS and LLY valuation."
 tags: [wealth, stocks, company-research, lly, stock-lly, mag8-analysis]
 social: {enabled: false}
 image: /static/images/evergreen/lilly-deal-charges-earnings.jpg

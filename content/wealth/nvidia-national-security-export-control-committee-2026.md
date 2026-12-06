@@ -1,6 +1,6 @@
 ---
 title: "Nvidia Creates National Security Committee: What It Means for NVDA Stock"
-seo_title: "Nvidia National Security Committee 2026: NVDA Investor Risks"
+seo_title: "Nvidia Export Controls: Security Committee & NVDA Risk"
 slug: nvidia-national-security-export-control-committee-2026
 canonical_path: /news/nvidia-national-security-export-control-committee-2026/
 pillar: wealth
@@ -10,7 +10,7 @@ publication_status: published
 editorial_review_status: pending
 draft: false
 summary: "Nvidia has formed a permanent board committee for national security, export controls and trade risk. Here is what changed and what NVDA shareholders should watch."
-meta_description: "Nvidia launched a national security and export control board committee on 17 November 2026. What it does and why it matters to NVDA investors."
+meta_description: "Nvidia’s November 2026 board oversight committee and what it means for export-control risk, governance and investors—not a change in export law."
 tags: [news, wealth, nvidia, nvda, stocks, ai-chips, export-controls, national-security, corporate-governance, semiconductors]
 social: {enabled: false}
 hero_image_url: https://upload.wikimedia.org/wikipedia/commons/0/0f/NVIDIA_Headquarters.jpg

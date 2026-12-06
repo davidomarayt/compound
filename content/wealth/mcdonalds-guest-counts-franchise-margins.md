@@ -1,6 +1,6 @@
 ---
 title: McDonald’s Profit Grew While US Guest Counts Fell. How Much Protection Does Franchising Provide?
-seo_title: 'McDonald’s Guest Counts and Franchise Margins: The Value Test'
+seo_title: "McDonald’s Q3 2026: Guest Counts, Sales & Franchise Margins"
 slug: mcdonalds-guest-counts-franchise-margins
 pillar: wealth
 canonical_path: /wealth/mcdonalds-guest-counts-franchise-margins/
@@ -10,7 +10,7 @@ date: '2026-11-05'
 reviewed: '2026-11-05'
 approved_by: Publisher authorised three verified daily company-analysis articles on 2 November 2026.
 summary: McDonald’s US guest counts declined, but franchise margins and international growth lifted profit. The investment question is how far the model can cushion soft traffic.
-meta_description: McDonald’s US guest counts fell while operating profit rose 7%. We examine franchise margins, value, expansion capex and the demand test.
+meta_description: "Explore McDonald’s Q3 2026 operating profit, US comparable sales, customer traffic, average spend and the economics of its franchise model."
 tags:
 - wealth
 - stocks

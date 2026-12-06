@@ -1,6 +1,6 @@
 ---
 title: 'Nvidia''s 75% gross margin: how much room is there for competition?'
-seo_title: 'Nvidia’s 75% Gross Margin: Growth, Pricing and Risk'
+seo_title: "Nvidia Gross Margin: AI Demand & Profit Sensitivity"
 slug: nvidia-gross-margin-ai-demand
 pillar: wealth
 canonical_path: /wealth/nvidia-gross-margin-ai-demand/
@@ -11,8 +11,7 @@ reviewed: '2026-10-18'
 editorial_status: Source-checked manual article; publisher approved publication on 2026-10-18
 summary: Nvidia’s 75% gross margin makes small changes worth billions. Explore customer concentration, AI demand and a transparent
   margin sensitivity calculation.
-meta_description: Nvidia’s 75% gross margin makes small changes worth billions. Explore customer concentration, AI demand
-  and a transparent margin sensitivity calculation.
+meta_description: "Understand Nvidia’s historical gross margin, AI demand and how changing revenue, costs and gross margins affect hypothetical earnings."
 tags:
 - wealth
 - stocks

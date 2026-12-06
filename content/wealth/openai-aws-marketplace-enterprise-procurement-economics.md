@@ -1,6 +1,6 @@
 ---
 title: "OpenAI and AWS: From Easier Buying to Subsidised AI Deployment"
-seo_title: "OpenAI and AWS: Daybreak Credits and Enterprise Economics"
+seo_title: "OpenAI AWS Daybreak Credits: $50,000 Eligibility & Deadline"
 slug: openai-aws-marketplace-enterprise-procurement-economics
 pillar: wealth
 canonical_path: /wealth/openai-aws-marketplace-enterprise-procurement-economics/
@@ -9,7 +9,7 @@ date: '2026-11-12'
 research_checked: '2026-12-02'
 editorial_review_status: pending
 summary: "OpenAI's 1 December AWS expansion adds Daybreak credits and engineering support to its Marketplace route. The commercial test is paid production use after the subsidy ends."
-meta_description: "OpenAI's AWS expansion offers eligible customers $50,000 in Daybreak credits. Understand the deadline, eligibility and the economics after credits expire."
+meta_description: "OpenAI’s AWS Daybreak programme offers eligible essential-services customers up to $50,000 in qualifying credits. Explore eligibility, timing and procurement economics."
 tags: [wealth, private-company, company-research, company-openai, openai, artificial-intelligence, enterprise-software]
 hero_image_url: https://upload.wikimedia.org/wikipedia/commons/0/06/Sam_Altman_speaking_at_TED.jpg
 hero_image_crop_y: 0.0

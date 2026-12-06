@@ -1,6 +1,6 @@
 ---
 title: 'Alphabet''s cash-flow squeeze deepens as Cloud doubles'
-seo_title: 'Alphabet Q3 2026: Cloud Growth vs Free Cash Flow'
+seo_title: "Alphabet (GOOGL) Q3 2026: AI Capex, Cloud & Cash Flow"
 slug: alphabet-ai-capex-free-cash-flow
 pillar: wealth
 canonical_path: /wealth/alphabet-ai-capex-free-cash-flow/
@@ -11,8 +11,7 @@ reviewed: '2026-11-01'
 editorial_status: Updated from Alphabet Q3 2026 primary documents; automatic existing-content publication authorised
 summary: Alphabet’s Cloud revenue doubled, yet quarterly free cash flow fell further below zero. Examine the spending bridge,
   segment economics and the return test for AI investment.
-meta_description: Alphabet’s Cloud revenue doubled, yet quarterly free cash flow fell further below zero. Examine the spending
-  bridge and the return test for AI investment.
+meta_description: "Explore Alphabet’s Q3 2026 results, Google Cloud revenue growth, AI capital spending and the implications for free cash flow."
 tags:
 - wealth
 - stocks

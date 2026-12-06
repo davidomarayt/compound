@@ -1,6 +1,6 @@
 ---
 title: Monster Sold More Cases but Earned Less per Case. Can Volume Carry the Margin?
-seo_title: Monster Beverage Case Volume vs Margin Pressure
+seo_title: "Monster Beverage (MNST) Q3 2026: Sales, Volume & Margins"
 slug: monster-case-volume-margin-pressure
 pillar: wealth
 canonical_path: /wealth/monster-case-volume-margin-pressure/
@@ -10,7 +10,7 @@ date: '2026-11-06'
 reviewed: '2026-11-06'
 approved_by: Publisher authorised three verified daily company-analysis articles on 2 November 2026.
 summary: Monster Beverage’s case volume grew faster than revenue while average sales per case and margins fell. International mix and marketing are the next test.
-meta_description: Monster case volume rose 18% while sales per case slipped and gross margin fell. We examine international mix, costs, marketing and owner returns.
+meta_description: "Monster Beverage’s Q3 2026 case volume grew faster than net sales. Examine revenue per case, gross margins and what that means for MNST."
 tags:
 - wealth
 - stocks
