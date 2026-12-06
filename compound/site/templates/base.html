@@ -54,7 +54,7 @@ if(choice==='granted')window.compoundStartAnalytics();})();
 </header>
 <main id="main" class="site-main">
 {# Keep the separate newsletter form outside calculator-specific DOM roots. #}
-{% if not preview and not is_private_installer_portal and (tools_page or wmm_page or (page is defined and (page.slug.endswith('-calculator') or page.slug in ['ireland-rent-map', 'rent-commute-map', 'sun-path-explorer', 'solar-roof-direction', 'solar-compare-quotes', 'pia-compare-fee-quotes', 'pia-daily-valuation', 'pia-invest-now-or-wait', 'pia-investment-eligibility', 'pia-vs-ordinary-investing', 'pia-vs-pension']))) %}
+{% if not preview and not is_private_installer_portal and (tools_page or wmm_page or pia_page or (page is defined and (page.slug.endswith('-calculator') or page.slug in ['ireland-rent-map', 'rent-commute-map', 'sun-path-explorer', 'solar-roof-direction', 'solar-compare-quotes', 'pia-compare-fee-quotes', 'pia-daily-valuation', 'pia-invest-now-or-wait', 'pia-investment-eligibility', 'pia-vs-ordinary-investing', 'pia-vs-pension']))) %}
   {% with variant="tool" %}{% include "_signup.html" %}{% endwith %}
 {% endif %}
 {% block content %}{% endblock %}
@@ -74,7 +74,7 @@ if(choice==='granted')window.compoundStartAnalytics();})();
   {% with variant="popup" %}{% include "_signup.html" %}{% endwith %}
   <button type="button" class="club-popup-later" data-club-dismiss>Not now — hide for 14 days</button>
 </aside>
-<script defer src="/static/compound-club-popup.js?v=1"></script>
+<script defer src="/static/compound-club-popup.js?v=2"></script>
 {% endif %}
 </body>
 </html>

@@ -25,7 +25,7 @@ def test_native_signup_on_home_article_and_club():
         assert 'role="status" aria-live="polite"' in html
         assert "subscribe-forms.beehiiv.com" not in html
         assert 'data-club-fallback' not in html
-        assert "/static/compound-club.js?v=7" in html
+        assert "/static/compound-club.js?v=8" in html
 
 
 def test_club_landing_uses_one_headline():
@@ -61,7 +61,7 @@ def test_popup_reuses_native_signup_and_shared_layout():
     assert '<aside class="club-popup" data-club-popup' in base
     assert 'aria-label="The Compound Club newsletter" hidden' in base
     assert 'variant="popup"' in base
-    assert '/static/compound-club-popup.js?v=1' in base
+    assert '/static/compound-club-popup.js?v=2' in base
     assert '/static/compound-club.css?v=10' in base
 
 
@@ -105,3 +105,30 @@ def test_tool_signup_shared_layout_and_placement():
                                              tools_page=True, site_identity_jsonld="{}")
 
     assert '.club-signup--tool' in (STATIC_DIR / "compound-club.css").read_text()
+
+
+def test_contextual_club_messages_and_safe_attribution():
+    env = Environment(loader=FileSystemLoader(str(TEMPLATE_DIR)))
+    template = env.get_template("_signup.html")
+    for context, topic, message in (
+        ({"tool": {"slug": "pia-calculator"}}, "pia", "provider announcements and fees"),
+        ({"article": {"slug": "personal-investment-account-ireland"}}, "pia", "launch updates"),
+        ({"pia_page": True}, "pia", "launch updates"),
+        ({"page": {"slug": "pia-vs-pension"}}, "pia", "launch updates"),
+        ({"tool": {"slug": "mortgage-calculator"}}, "mortgages", "mortgage rates"),
+        ({"article": {"slug": "pension-tax-relief-ireland"}}, "pensions", "retirement savings"),
+        ({"tool": {"slug": "rent-tax-credit-calculator"}}, "tax", "tax changes"),
+        ({"article": {"slug": "stock-market-news"}}, "investing", "market news"),
+        ({"article": {"slug": "health-condition", "pillar": "health"}}, "general", "Irish financial news"),
+        ({"tool": {"slug": "nutrition-needs-calculator", "category": "Health"}}, "general", "Irish financial news"),
+        ({}, "general", "Irish financial news"),
+    ):
+        for variant in ("article", "tool", "popup"):
+            html = template.render(variant=variant, preview=False, is_private_installer_portal=False, **context)
+            assert 'data-club-topic="' + topic + '"' in html
+            assert message in html
+            assert 'name="consent" required' in html
+    js = (STATIC_DIR / "compound-club.js").read_text()
+    assert "placement: placement" in js and "topic: topic" in js
+    assert "result.subscription_status === 'active'" in js
+    assert "club_topic: topic" in js

@@ -7,7 +7,7 @@ meta_description: Join The Compound Club, a free weekly Irish personal finance n
 
 A concise weekly briefing designed for people building their financial future in Ireland.
 
-- Irish investing and personal finance developments, including Personal Investment Accounts.
+- Irish investing and personal finance developments, including PIA launch updates, provider announcements and published fees as they become available.
 - Pensions, tax and property explained in plain English.
 - Useful calculators, guides and independent company research from Compound.
 

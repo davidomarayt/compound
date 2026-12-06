@@ -28,6 +28,7 @@
   if (!popup || popup.dataset.bound) return;
   popup.dataset.bound = '1';
   const delay = delayForVisit(location.pathname, document.referrer, location.origin);
+  const topic = popup.querySelector('[data-club-native]')?.dataset.clubTopic || 'general';
   if (delay === null) return;
 
   function preference() {
@@ -50,7 +51,7 @@
     hide();
     if (hadFocus && priorFocus && priorFocus !== document.body && priorFocus.isConnected &&
         priorFocus.getClientRects().length) priorFocus.focus({ preventScroll: true });
-    track('club_popup_dismiss', { club_placement: 'popup' });
+    track('club_popup_dismiss', { club_placement: 'popup', club_topic: topic });
   }
   if (suppressed(preference(), Date.now())) return;
   let elapsed = 0, priorFocus = null, stopped = false;
@@ -99,7 +100,7 @@
     clearInterval(timer);
     priorFocus = active;
     popup.hidden = false;
-    track('club_popup_view', { club_placement: 'popup', club_trigger: delay === 45 ? 'first_page_engaged' : 'internal_navigation' });
+    track('club_popup_view', { club_placement: 'popup', club_topic: topic, club_trigger: delay === 45 ? 'first_page_engaged' : 'internal_navigation' });
   }
   timer = setInterval(tick, 1000);
 })();

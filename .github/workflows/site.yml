@@ -29,6 +29,7 @@ jobs:
           node --check compound/site/static/compound-club.js
           node --check compound/site/static/compound-club-popup.js
           node tests/club_popup.cjs
+          node --test newsletter-api/tests/subscribe.test.mjs
       - name: Test image cache and metadata processing
         run: python -m pytest -q tests/test_news_images.py
       # Reuse individually fingerprinted HTML across successful deployments.

@@ -1,15 +1,39 @@
 {% if not preview and not is_private_installer_portal %}
+{# Only broad financial categories; no health or medicine interests are attached to a subscriber. #}
+{% set club_slug = (article.slug if article is defined and article.slug is defined else tool.slug if tool is defined and tool.slug is defined else page.slug if page is defined and page.slug is defined else title|default('')|replace(' ', '-'))|lower %}
+{% set club_topic = 'general' %}
+{% if pia_page or club_slug == 'pia' or club_slug.startswith('pia-') or 'personal-investment-account' in club_slug or '-pia-' in ('-' ~ club_slug ~ '-') or (article is defined and article.tags is defined and 'pia' in article.tags) %}
+  {% set club_topic = 'pia' %}
+{% elif (article is defined and article.pillar is defined and article.pillar == 'health') or (tool is defined and tool.category is defined and tool.category == 'Health') or pillar|default('') == 'health' %}
+  {% set club_topic = 'general' %}
+{% elif 'mortgage' in club_slug or 'buying-home' in club_slug or 'buying-a-home' in club_slug or 'first-time-buyer' in club_slug or 'rent-vs-buy' in club_slug %}
+  {% set club_topic = 'mortgages' %}
+{% elif 'pension' in club_slug or 'retirement' in club_slug or 'auto-enrolment' in club_slug or 'myfuturefund' in club_slug %}
+  {% set club_topic = 'pensions' %}
+{% elif wmm_page or 'tax' in club_slug or 'paye' in club_slug or 'salary' in club_slug or 'usc' in club_slug or 'prsi' in club_slug %}
+  {% set club_topic = 'tax' %}
+{% elif (article is defined and article.tags is defined and ('stocks' in article.tags or 'automated-earnings' in article.tags)) or 'stock' in club_slug or 'investing' in club_slug or 'compound-interest' in club_slug or 'dividend' in club_slug or 'earnings' in club_slug %}
+  {% set club_topic = 'investing' %}
+{% endif %}
+{% set club_pitches = {
+  'pia': "Be ready for Ireland’s Personal Investment Accounts. Get launch updates, provider announcements and fees in our free weekly financial newsletter.",
+  'mortgages': "Stay informed about Irish mortgage rates, home-buying guides and practical ways to manage your housing costs.",
+  'pensions': "Make the most of your retirement savings. Get Irish pension updates, tax relief guides and weekly money insights.",
+  'tax': "Keep up with Irish tax changes, reliefs and practical ways to make the most of your take-home pay.",
+  'investing': "Weekly investing insights, market news, company research and practical guides to building wealth in Ireland.",
+  'general': "Irish financial news, investing insights, exclusive content and selected financial offers. Delivered weekly."
+} %}
 <section class="club-signup club-signup--{{ variant or 'inline' }}" aria-label="Subscribe to The Compound Club newsletter">
   {% if variant != "club" %}
   <div class="club-signup-copy">
     <p class="club-kicker">FREE WEEKLY NEWSLETTER</p>
     <h2><span class="club-wordmark-the">Join the</span> <span class="club-wordmark-main">Compound <em>Club</em><span class="club-wordmark-dot" aria-hidden="true">.</span></span></h2>
-    <p class="club-pitch">Irish financial news, investing insights, exclusive content and selected financial offers. Delivered weekly.</p>
+    <p class="club-pitch">{{ club_pitches[club_topic] }}</p>
   </div>
   {% endif %}
   <div class="club-signup-form">
     {% if variant in ["home", "club", "article", "popup", "tool"] %}
-    <form class="club-native" data-club-native data-club-placement="{{ variant }}" action="https://compound-newsletter-api.vercel.app/api/subscribe" method="post">
+    <form class="club-native" data-club-native data-club-placement="{{ variant }}" data-club-topic="{{ club_topic }}" action="https://compound-newsletter-api.vercel.app/api/subscribe" method="post">
       <div class="club-fields">
         <label class="sr-only" for="club-email-{{ variant }}">Email address</label>
         <input id="club-email-{{ variant }}" class="club-email" type="email" name="email" placeholder="Your email address" autocomplete="email" inputmode="email" maxlength="254" required>
@@ -23,7 +47,7 @@
       <p class="club-status" data-club-status role="status" aria-live="polite" hidden></p>
     </form>
     <noscript><p class="club-noscript">Enable JavaScript to subscribe securely without leaving Compound.ie.</p></noscript>
-    <script defer src="/static/compound-club.js?v=7"></script>
+    <script defer src="/static/compound-club.js?v=8"></script>
     {% else %}
     <a class="club-button" href="/club/">Join for free <span aria-hidden="true">→</span></a>
     {% endif %}
