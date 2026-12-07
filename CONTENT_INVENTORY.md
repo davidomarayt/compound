@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 614
+- Published editorial articles and guides: 615
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -118,7 +118,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 448
+## Wealth articles and guides — 449
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -440,6 +440,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Pension vs Investing in Ireland: Which Wrapper Fits the Goal?](https://compound.ie/wealth/pension-vs-investing-ireland/)
 - [Pensions in Ireland 101: A Complete Beginner’s Guide](https://compound.ie/wealth/pensions-in-ireland/)
 - [Personal Investment Account Ireland (PIA): Complete 2027 Guide](https://compound.ie/wealth/personal-investment-account-ireland/)
+- [PIA and Inflation in Ireland: What Will €100,000 Really Be Worth?](https://compound.ie/wealth/pia-inflation-purchasing-power-ireland/)
 - [PIA Dividend vs Growth Portfolio: Which Builds More Wealth?](https://compound.ie/wealth/pia-dividend-vs-growth-portfolio/)
 - [PIAs for Couples in Ireland: Joint Accounts, €24,000 Limits and Tax Examples](https://compound.ie/wealth/pia-for-couples-ireland/)
 - [Planning Appeals Ireland: Deadline, Fees and How the Process Works](https://compound.ie/wealth/planning-appeal-ireland/)
