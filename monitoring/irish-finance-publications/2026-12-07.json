@@ -5,9 +5,9 @@
   "news_search_cutoff": "2026-12-07T09:24:21+00:00",
   "maximum_new_articles": 3,
   "selected_new_articles": 1,
-  "confirmed_live_new_articles": 0,
+  "confirmed_live_new_articles": 1,
   "unused_slots": 2,
-  "status": "prepared_pending_ci_and_deployment",
+  "status": "published_verified_live",
   "source_review": {
     "required_files_checked": [
       "AGENTS.md",
@@ -41,9 +41,9 @@
       "action": "new_article",
       "source_path": "content/wealth/tfi-local-link-contactless-payments-ireland-2026.md",
       "canonical_url": "https://compound.ie/news/tfi-local-link-contactless-payments-ireland-2026/",
-      "status": "prepared_pending_ci_and_deployment",
+      "status": "published_verified_live",
       "human_reviewed": false,
-      "verified_live": false,
+      "verified_live": true,
       "primary_sources": [
         "https://www.transportforireland.ie/news/cork-completes-nationwide-contactless-rollout-as-tap-to-pay-launches-on-tfi-local-link-services/",
         "https://www.transportforireland.ie/tfi-local-link/ways-to-pay-on-tfi-local-link/",
@@ -65,6 +65,27 @@
         "verified_subject": "Genuine TFI Local Link bus photograph",
         "archival_disclosure": true,
         "attribution_in_article": true
+      },
+      "release_checks": {
+        "pull_request": "https://github.com/davidomarayt/compound/pull/420",
+        "pr_ci_run_id": 47790092651,
+        "pr_ci_conclusion": "success",
+        "merge_sha": "2f2177cd04577a129c2bc9e458468d0687a6f2bb",
+        "pages_run_id": 47791087259,
+        "pages_build_conclusion": "success",
+        "pages_deploy_conclusion": "success",
+        "pages_verify_live_conclusion": "success",
+        "morning_url_watchdog_run_id": 47791087370,
+        "morning_url_watchdog_initial_result": "failed_before_pages_deploy_with_six_404_responses",
+        "morning_url_watchdog_rerun_result": "success",
+        "direct_live_fetch": "success",
+        "canonical_verified": true,
+        "sitemap_verified": true,
+        "rendered_cover_verified": true,
+        "rendered_cover_dimensions": "1024x768",
+        "og_and_twitter_image_verified": true,
+        "rendered_adsense_loader": false,
+        "rendered_ad_slots": 0
       }
     }
   ],
@@ -74,9 +95,9 @@
     "repository": "davidomarayt/compound",
     "publishing_branch": "claude/clever-babbage-uibieq",
     "pages_workflow": ".github/workflows/site.yml",
-    "pull_request": null,
-    "merge_sha": null,
-    "pages_run_id": null,
-    "verified_live": false
+    "pull_request": "https://github.com/davidomarayt/compound/pull/420",
+    "merge_sha": "2f2177cd04577a129c2bc9e458468d0687a6f2bb",
+    "pages_run_id": 47791087259,
+    "verified_live": true
   }
 }
