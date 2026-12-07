@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "status": "held_for_review",
+  "status": "prepared_pending_ci",
   "new_articles_verified_live": 0,
   "canonical_updates_verified_live": 0,
   "recovery": {
@@ -65,7 +65,7 @@
       "company": "revolut",
       "profile_url": "/companies/revolut/",
       "fingerprint": "2026-12-04-uk-clearbank-savings-promo-expiry",
-      "status": "held_for_review",
+      "status": "prepared_pending_ci",
       "draft": "revolut-savings-retention.md",
       "source_urls": [
         "https://www.revolut.com/legal/promo-rate-savings-26-terms-and-summary-box-clearbank/",
@@ -74,7 +74,7 @@
         "https://www.revolut.com/legal/IAS-Promotion-2026-iii/"
       ],
       "claim_check": "Specific UK ClearBank-linked promotion ends Dec 4; 5% variable on eligible first £25k; Nov 6 summary 3.15% Standard/Plus; no campaign outcome disclosed; 10k*.0185=185 illustrative annualized. Ordinary adult ClearBank-linked summary box effective Nov 6 explicitly confirms Standard/Plus 3.15%; promotional terms confirm automatic conversion on expiry. Eligible ClearBank deposits aggregate to £120,000 per person per bank, not per account. Separate Revolut Bank UK Ltd campaign from 23 November: variable 5.25% AER on up to £25,000, up to 180 days; after the initial cycle, three eligible £5+ card payments to renew.",
-      "blocker": "Licensed London office cover sourced and original visually checked; rendered cover/social QA, CI and release review still required.",
+      "blocker": "Prior office and old-rate press candidates rejected. Exact pinned archival payment card photo with verified CC BY-SA 4.0 license selected for new card-payment angle; binary render and final QA pending.",
       "profile_update": null,
       "canonical_article_url": null,
       "actual_verified_live": false
@@ -84,8 +84,10 @@
     "duplicate_check": "Existing canonical updated rather than duplicated. Topic index, inventory, watchlist, related coverage and recent PRs checked. Full concurrent ledger review and independent final draft QA pending.",
     "human_reviewed": false,
     "ads": "Preserved December 4 owner-approved global AdSense-off experiment.",
-    "publication": "Scoped recovery candidate from PR 414. Exact-head test/performance, independent final editorial QA and post-deploy verification required. No live claim.",
-    "photo": "Licensed London office cover sourced and original visually checked; rendered cover/social QA, CI and release review still required."
+    "publication": "Scoped recovery of original PR, no new URL or duplicate; current production base reconciled. Existing CI checks unchanged. No live claim.",
+    "photo": "Genuine 3642x2732 JPEG source dated 5 January 2018, source caption and original image visually inspected through public reader. No card number visible. Replaced prohibited London office photograph; previously rejected as weak for savings-only story, now directly illustrates the separately sourced card-use renewal mechanism in the revised two-campaign article. Archival date and non-current offer explicitly labelled. Original bytes and rendered crop must still pass pipeline checks.",
+    "profile_metadata": "New dated verified facts appended to existing profile summary; preserve previously source-validated latest_development field because the legacy provenance test reads only historical flat ledgers. No required CI tests changed.",
+    "base_sha": "1c71c5fdc2094cc57c5f7ded92148878d4f5a76e"
   },
   "articles": [
     {
@@ -134,16 +136,17 @@
         "Specific UK ClearBank-linked promotion ends Dec 4; 5% variable on eligible first £25k; Nov 6 summary 3.15% Standard/Plus; no campaign outcome disclosed; 10k*.0185=185 illustrative annualized. Ordinary adult ClearBank-linked summary box effective Nov 6 explicitly confirms Standard/Plus 3.15%; promotional terms confirm automatic conversion on expiry. Eligible ClearBank deposits aggregate to £120,000 per person per bank, not per account.",
         "Separate Revolut Bank UK Ltd campaign from 23 November: variable 5.25% AER on up to £25,000, up to 180 days; after the initial cycle, three eligible £5+ card payments to renew."
       ],
-      "image_source": "https://commons.wikimedia.org/wiki/File:Revolut_Banca.jpg",
-      "photo_download_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Revolut_Banca.jpg",
-      "image_license": "CC BY-SA 4.0, including cropped/resized derivatives; https://creativecommons.org/licenses/by-sa/4.0/",
-      "image_note": "Alerove, Revolut London offices, June 2026; archival. Source page date 27 June; embedded timestamp 23 June; only month stated. Original 4000×3000 JPEG visually checked. Cropped, resized, attribution and licence linked on page.",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Revolut_card.jpg",
+      "photo_download_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Revolut_card.jpg",
+      "image_license": "CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0/",
+      "image_note": "Genuine 3642x2732 JPEG source dated 5 January 2018, source caption and original image visually inspected through public reader. No card number visible. Replaced prohibited London office photograph; previously rejected as weak for savings-only story, now directly illustrates the separately sourced card-use renewal mechanism in the revised two-campaign article. Archival date and non-current offer explicitly labelled. Original bytes and rendered crop must still pass pipeline checks.",
       "profile_update": "Its specific UK ClearBank-linked 5% variable AER savings promotion ended on 4 December 2026; no campaign-level retention or deposit economics were disclosed.",
-      "status": "held_for_review",
+      "status": "prepared_not_live",
       "live_http_verified": false,
       "human_reviewed": false,
       "editorial_review_status": "pending",
-      "release_qa": "Licensed London office cover sourced and original visually checked; rendered cover/social QA, CI and release review still required."
+      "release_qa": "Source and arithmetic rechecked. Existing canonical profile and old historical latest_development provenance preserved. Exact-head tests/performance, independent final editorial review, binary asset and production verification still mandatory.",
+      "profile_metadata_note": "New dated verified facts appended to existing profile summary; preserve previously source-validated latest_development field because the legacy provenance test reads only historical flat ledgers. No required CI tests changed."
     }
   ]
 }

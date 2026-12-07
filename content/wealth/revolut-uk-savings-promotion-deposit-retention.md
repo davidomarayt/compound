@@ -1,6 +1,6 @@
 ---
-title: "Revolut’s UK 5% savings promotion has ended. The real test is deposit retention"
-seo_title: "Revolut UK Savings | What Changed After the 5% Offer Ended"
+title: "Revolut’s UK savings offers: after 5%, why the new 5.25% boost depends on card use"
+seo_title: "Revolut UK Savings: 5% Offer Ended, 5.25% Card Payment Rules"
 slug: "revolut-uk-savings-promotion-deposit-retention"
 pillar: "wealth"
 canonical_path: "/wealth/revolut-uk-savings-promotion-deposit-retention/"
@@ -13,18 +13,18 @@ social: {"enabled":false}
 summary: "Revolut’s ClearBank-linked 5% UK offer ended on 4 December, while a separate 5.25% offer ties renewal cycles to card use. What can each tell us about retention?"
 meta_description: "Revolut’s ClearBank-linked 5% UK offer ended on 4 December 2026. Compare ordinary rates and the separate 5.25% variable offer for eligible new UK customers."
 tags: ["wealth","company-research","private-company","company-revolut","revolut","savings"]
-hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Revolut_Banca.jpg"
-hero_image_crop_y: 0.08
-hero_image_alt: "Archival photograph of the Revolut sign on its London office building in June 2026."
-hero_image_credit: "Alerove / Wikimedia Commons, June 2026. Cropped and resized; the image and derivatives are licensed CC BY-SA 4.0."
-hero_image_source: "https://commons.wikimedia.org/wiki/File:Revolut_Banca.jpg"
+hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/4/46/Revolut_card.jpg"
+hero_image_crop_y: 0.5
+hero_image_alt: "Archival photograph of a Revolut prepaid payment card, 5 January 2018; illustrates the card-payment condition of the separate 2026 savings campaign, not its current card design or offer."
+hero_image_credit: "JFD~nlwiki via Wikimedia Commons, 5 January 2018. Archival photograph; resized and cropped. The image and derivatives are licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)."
+hero_image_source: "https://commons.wikimedia.org/wiki/File:Revolut_card.jpg"
 require_pinned_hero: true
 image: "/static/images/evergreen/revolut-uk-savings-promotion-deposit-retention.jpg"
 social_image: "/static/images/evergreen/revolut-uk-savings-promotion-deposit-retention.jpg"
-image_alt: "Archival photograph of the Revolut sign on its London office building in June 2026."
-image_credit: "Alerove / Wikimedia Commons, June 2026. Cropped and resized; the image and derivatives are licensed CC BY-SA 4.0."
-image_source: "https://commons.wikimedia.org/wiki/File:Revolut_Banca.jpg"
-sources: [{"title":"Revolut — specific 5% UK promotion terms","url":"https://www.revolut.com/legal/promo-rate-savings-26-terms-and-summary-box-clearbank/"},{"title":"Revolut — ordinary adult ClearBank savings summary box effective 6 November 2026","url":"https://www.revolut.com/legal/clearbank-savings-summary-box/"},{"title":"Revolut Bank UK Ltd — separate 5.25% instant-access promotion terms","url":"https://www.revolut.com/legal/IAS-Promotion-2026-iii/"},{"title":"Revolut — promotion launch, 8 June 2026","url":"https://www.revolut.com/news/revolut_launches_market_leading_5_boosted_savings_rate_for_new_uk_customers/"},{"title":"Alerove / Wikimedia Commons — archival Revolut London offices photograph","url":"https://commons.wikimedia.org/wiki/File:Revolut_Banca.jpg"},{"title":"Creative Commons Attribution-ShareAlike 4.0 — photo and derivative licence","url":"https://creativecommons.org/licenses/by-sa/4.0/"}]
+image_alt: "Archival photograph of a Revolut prepaid payment card, 5 January 2018; illustrates the card-payment condition of the separate 2026 savings campaign, not its current card design or offer."
+image_credit: "JFD~nlwiki via Wikimedia Commons, 5 January 2018. Archival photograph; resized and cropped. The image and derivatives are licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)."
+image_source: "https://commons.wikimedia.org/wiki/File:Revolut_card.jpg"
+sources: [{"title":"Revolut — specific 5% UK promotion terms","url":"https://www.revolut.com/legal/promo-rate-savings-26-terms-and-summary-box-clearbank/"},{"title":"Revolut — ordinary adult ClearBank savings summary box effective 6 November 2026","url":"https://www.revolut.com/legal/clearbank-savings-summary-box/"},{"title":"Revolut Bank UK Ltd — separate 5.25% instant-access promotion terms","url":"https://www.revolut.com/legal/IAS-Promotion-2026-iii/"},{"title":"Revolut — promotion launch, 8 June 2026","url":"https://www.revolut.com/news/revolut_launches_market_leading_5_boosted_savings_rate_for_new_uk_customers/"},{"title":"JFD~nlwiki / Wikimedia Commons — archival Revolut payment-card photograph, 5 January 2018","url":"https://commons.wikimedia.org/wiki/File:Revolut_card.jpg"},{"title":"Creative Commons Attribution-ShareAlike 4.0 — photo and derivative licence","url":"https://creativecommons.org/licenses/by-sa/4.0/"}]
 ---
 
 [Revolut’s](/companies/revolut/) ClearBank-linked UK savings promotion at 5% variable AER ended on 4 December 2026. It was not the end of all Revolut UK savings offers. Revolut Bank UK Ltd had already introduced a separate 5.25% variable AER campaign for eligible first-time customers from 23 November. The older cohort tests whether funded balances stay after a rate cut; the newer campaign explicitly ties further promotional cycles to card use.
@@ -43,7 +43,7 @@ Customers should check their own in-app account details and rate notices rather 
 
 The [Revolut Bank UK Ltd terms](https://www.revolut.com/legal/IAS-Promotion-2026-iii/) set a 5.25% variable AER on up to £25,000 in combined eligible instant-access balances for up to 180 days. The offer is for UK residents aged 18 or over who opened their first Revolut Personal account with Revolut Bank UK Ltd on or after 23 November 2026 and meet the eligibility terms, including opening the promotional savings account within 30 days of passing identity checks.
 
-The first 30-day cycle starts automatically. To earn the next cycle, a customer must make at least three eligible card payments of £5 or more during the current cycle. That requirement applies afresh to each renewal. A customer who misses it reverts to the applicable ordinary plan rate under the newer product’s own terms, not necessarily the ClearBank-linked rates above. This is a separate cohort, not a way for everyone whose 5% rate expired to renew it.
+The first 30-day cycle starts automatically without any spending condition. Up to five further cycles can be earned. To earn the next cycle, a customer must make at least three eligible card payments of £5 or more during the current cycle. That requirement applies afresh to each renewal. A customer who misses it reverts to the applicable ordinary plan rate under the newer product’s own terms, not necessarily the ClearBank-linked rates above. The terms also permit reactivation during the promotional period if the customer completes three qualifying transactions within 30 consecutive days; cash-like payments, certain merchant categories and refunded transactions do not qualify. Customers should not incur unnecessary spending just to earn interest. This is a separate cohort, not a way for everyone whose 5% rate expired to renew it.
 
 ## How much is the rate difference worth?
 
@@ -79,4 +79,4 @@ There is no disclosed evidence yet about which outcome this particular Revolut o
 
 Related: [Revolut company profile](/companies/revolut/) and [analysis of its Lithuanian credit-card promotion](/wealth/revolut-lithuania-credit-card-pricing/).
 
-Photo: [Alerove / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Revolut_Banca.jpg), Revolut’s London offices, June 2026 (archival). The photo and cropped or resized versions are licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The licence applies to the image, not the article.
+Photo: [JFD~nlwiki / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Revolut_card.jpg), Revolut prepaid payment card, 5 January 2018 (archival). The image illustrates the card-use component of the separate savings campaign; it does not depict a 2026 offer or current card design. The photograph and its cropped or resized versions are licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The licence applies to the image, not the article.
