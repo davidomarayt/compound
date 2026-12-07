@@ -1,7 +1,7 @@
 {
   "source": "https://github.com/datasets/s-and-p-500-companies/blob/main/data/constituents.csv",
   "source_type": "third-party public reference (not licensed S&P constituents)",
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "security_count": 503,
   "company_count": 500,
   "members": [
@@ -153,7 +153,7 @@
       "symbols": [
         "AES"
       ],
-      "active": true
+      "active": false
     },
     {
       "cik": 4977,
@@ -3902,6 +3902,16 @@
       "active": true
     },
     {
+      "cik": 1805284,
+      "name": "Rocket Companies",
+      "sector": "Financials",
+      "symbol": "RKT",
+      "symbols": [
+        "RKT"
+      ],
+      "active": true
+    },
+    {
       "cik": 1037038,
       "name": "Ralph Lauren Corporation",
       "sector": "Consumer Discretionary",
@@ -4069,6 +4079,16 @@
       "symbol": "SMCI",
       "symbols": [
         "SMCI"
+      ],
+      "active": true
+    },
+    {
+      "cik": 1957132,
+      "name": "SharkNinja",
+      "sector": "Consumer Discretionary",
+      "symbol": "SN",
+      "symbols": [
+        "SN"
       ],
       "active": true
     },
@@ -4300,7 +4320,7 @@
       "symbols": [
         "TECH"
       ],
-      "active": true
+      "active": false
     },
     {
       "cik": 1385157,
