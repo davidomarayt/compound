@@ -6,9 +6,9 @@
   "news_search_cutoff": "2026-12-07T10:52:48+00:00",
   "maximum_new_articles": 3,
   "selected_new_articles": 3,
-  "confirmed_live_new_articles": 1,
+  "confirmed_live_new_articles": 3,
   "unused_slots": 0,
-  "status": "two_evergreen_fallback_articles_pending_ci_and_deployment",
+  "status": "published_verified_live",
   "source_review": {
     "required_files_checked": [
       "AGENTS.md",
@@ -94,9 +94,9 @@
       "action": "new_evergreen_article",
       "source_path": "content/wealth/medical-expenses-tax-relief-ireland.md",
       "canonical_url": "https://compound.ie/wealth/medical-expenses-tax-relief-ireland/",
-      "status": "pending_ci_and_deployment",
+      "status": "published_verified_live",
       "human_reviewed": false,
-      "verified_live": false,
+      "verified_live": true,
       "primary_sources": [
         "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/health-and-age/health-expenses/index.aspx",
         "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/health-and-age/health-expenses/what-are-qualifying-expenses.aspx",
@@ -120,16 +120,31 @@
         "archival_disclosure": true,
         "attribution_in_article": true
       },
-      "release_checks": {}
+      "release_checks": {
+        "pull_request": "https://github.com/davidomarayt/compound/pull/429",
+        "pr_ci_run_id": 47805299344,
+        "pr_ci_conclusion": "success",
+        "merge_sha": "5207a9c528fb083d20445be0b1a135d354e54b4e",
+        "pages_run_id": 47806441631,
+        "pages_build_conclusion": "success",
+        "pages_deploy_conclusion": "success",
+        "direct_live_fetch": "success",
+        "canonical_verified": true,
+        "rendered_cover_verified": true,
+        "rendered_cover_dimensions": "3072x2304 source; processed local hero rendered",
+        "og_and_twitter_image_verified": true,
+        "rendered_adsense_loader": false,
+        "rendered_ad_slots": 0
+      }
     },
     {
       "fingerprint": "20261207-taxsaver-commuter-ticket-break-even",
       "action": "new_evergreen_article",
       "source_path": "content/wealth/taxsaver-commuter-ticket-ireland.md",
       "canonical_url": "https://compound.ie/wealth/taxsaver-commuter-ticket-ireland/",
-      "status": "pending_ci_and_deployment",
+      "status": "published_verified_live",
       "human_reviewed": false,
-      "verified_live": false,
+      "verified_live": true,
       "primary_sources": [
         "https://www.revenue.ie/en/employing-people/what-constitutes-pay/what-pay-includes/salary-sacrifice-arrangements.aspx",
         "https://www.revenue.ie/en/employing-people/benefit-in-kind-for-employers/travel-passes-and-air-miles/index.aspx",
@@ -156,7 +171,22 @@
         "archival_disclosure": true,
         "attribution_in_article": true
       },
-      "release_checks": {}
+      "release_checks": {
+        "pull_request": "https://github.com/davidomarayt/compound/pull/429",
+        "pr_ci_run_id": 47805299344,
+        "pr_ci_conclusion": "success",
+        "merge_sha": "5207a9c528fb083d20445be0b1a135d354e54b4e",
+        "pages_run_id": 47806441631,
+        "pages_build_conclusion": "success",
+        "pages_deploy_conclusion": "success",
+        "direct_live_fetch": "success",
+        "canonical_verified": true,
+        "rendered_cover_verified": true,
+        "rendered_cover_dimensions": "1280x855",
+        "og_and_twitter_image_verified": true,
+        "rendered_adsense_loader": false,
+        "rendered_ad_slots": 0
+      }
     }
   ],
   "reruns": [
@@ -169,6 +199,16 @@
   ],
   "ads_master_switch_unchanged": true,
   "ads_note": "The newer 4 December 2026 repository master switch remains adsense.enabled=false for the newsletter experiment. This run does not override that site-wide publisher setting.",
+  "fallback_production": {
+    "pull_request": "https://github.com/davidomarayt/compound/pull/429",
+    "merge_sha": "5207a9c528fb083d20445be0b1a135d354e54b4e",
+    "pr_ci_run_id": 47805299344,
+    "pages_run_id": 47806441631,
+    "pages_verified_live": true,
+    "initial_morning_url_watchdog_run_id": 47806441602,
+    "initial_morning_url_watchdog_result": "failed_before_pages_deployment_completed",
+    "final_watchdog_rerun": "pending_final_ledger_commit"
+  },
   "production": {
     "repository": "davidomarayt/compound",
     "publishing_branch": "claude/clever-babbage-uibieq",
