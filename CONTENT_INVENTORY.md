@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 619
+- Published editorial articles and guides: 620
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -119,7 +119,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 451
+## Wealth articles and guides — 452
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -553,6 +553,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Where Burlington Found Its Extra $226 Million in Sales](https://compound.ie/wealth/burlington-store-growth-inventory/)
 - [Where did Tesla’s gross-profit growth come from? Start with services](https://compound.ie/wealth/tesla-services-gross-profit/)
 - [Who carries the risk on Waymo’s $5 billion loan?](https://compound.ie/wealth/alphabet-waymo-term-loan/)
+- [Who is Palmer Luckey?](https://compound.ie/wealth/who-is-palmer-luckey/)
 - [Who keeps the profit on an AI rack? AMD, Arista and Supermicro report](https://compound.ie/wealth/ai-infrastructure-earnings/)
 - [Who Would Pay for Palmer Luckey’s SLAB? The First Customer Could Decide](https://compound.ie/news/palmer-luckey-slab-first-customer-financing/)
 - [Why CrossLab earns almost half of Agilent’s segment profit](https://compound.ie/wealth/agilent-crosslab-share-of-operating-profit/)

@@ -11146,6 +11146,30 @@
         "status": "published"
       },
       {
+        "title": "Who is Palmer Luckey?",
+        "url": "/wealth/who-is-palmer-luckey/",
+        "source": "content/wealth/who-is-palmer-luckey.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "who-is-palmer-luckey",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "founder-profile",
+          "technology",
+          "company-research",
+          "palmer-luckey",
+          "oculus",
+          "anduril",
+          "modretro",
+          "erebor",
+          "warhound",
+          "slab"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Who keeps the profit on an AI rack? AMD, Arista and Supermicro report",
         "url": "/wealth/ai-infrastructure-earnings/",
         "source": "content/wealth/ai-infrastructure-earnings.md",

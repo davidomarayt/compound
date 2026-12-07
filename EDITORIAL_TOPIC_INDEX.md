@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 619 published articles and guides, 69 tools,
+**Included:** 620 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -597,6 +597,7 @@ For the complete register (including 510+ company profiles), open
 - [Which of my inhalers is for relief and which is for regular use?](https://compound.ie/health/medicines/bronchodilators/) — **Health**
 - [Which steroid cream should I use on which area?](https://compound.ie/health/medicines/topical-corticosteroids/) — **Health**
 - [Who carries the risk on Waymo’s $5 billion loan?](https://compound.ie/wealth/alphabet-waymo-term-loan/) — **Wealth**
+- [Who is Palmer Luckey?](https://compound.ie/wealth/who-is-palmer-luckey/) — **Wealth**
 - [Who keeps the profit on an AI rack? AMD, Arista and Supermicro report](https://compound.ie/wealth/ai-infrastructure-earnings/) — **Wealth**
 - [Who Would Pay for Palmer Luckey’s SLAB? The First Customer Could Decide](https://compound.ie/news/palmer-luckey-slab-first-customer-financing/) — **Wealth**
 - [Why am I taking esomeprazole, and what should I review?](https://compound.ie/health/medicines/esomeprazole/) — **Health**
