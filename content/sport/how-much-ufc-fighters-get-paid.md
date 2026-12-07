@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "The UFC announced $100,000 (≈ €92,584) performance and fight bonuses in 2026. See how contracted pay differs from public bonus announcements and what expenses can mean for a fighter’s income."
 meta_description: "The UFC announced $100,000 performance and fight bonuses in 2026. See how contracted pay differs from public bonus announcements and what expenses can mean for a fighter’s income."
 tags: ["UFC","MMA","Fighter pay","Sports finance"]
-hero_image_url: "https://images.pexels.com/photos/5424728/pexels-photo-5424728.jpeg?auto=compress&cs=tinysrgb&w=1600"
-hero_image_alt: "Mixed martial arts fighters training in a cage; illustrative photograph."
-hero_image_credit: "Bruno Bueno / Pexels License (https://www.pexels.com/license/); resized editorial photograph."
-hero_image_source: "https://www.pexels.com/photo/fighters-training-mixed-martial-arts-5424728/"
+image: "/static/images/sport-covers/how-much-ufc-fighters-get-paid.jpg"
+social_image: "/static/images/sport-covers/how-much-ufc-fighters-get-paid.jpg"
+image_alt: "The UFC Octagon canvas inside an arena before an event; undated U.S. Marine Corps photograph, archival."
+image_credit: "U.S. Marine Corps / Wikimedia Commons, Public domain; resized archival photograph."
+image_source: "https://commons.wikimedia.org/wiki/File:UFC-Octagon-USMCPhoto.jpg"
 require_pinned_hero: true
 sources:
 - title: "UFC — Riyadh performance bonuses, 5 December 2026"
@@ -29,7 +30,7 @@ sources:
 - title: "TKO, third quarter 2026 financial results"
   url: "https://investor.tkogrp.com/news/news-details/2026/TKO-Reports-Third-Quarter-2026-Results/default.aspx"
 - title: "Cover photograph and licence"
-  url: "https://www.pexels.com/photo/fighters-training-mixed-martial-arts-5424728/"
+  url: "https://commons.wikimedia.org/wiki/File:UFC-Octagon-USMCPhoto.jpg"
 - title: "ECB euro foreign exchange reference rates, 4 December 2026"
   url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
@@ -78,4 +79,4 @@ The public accounts of the UFC's parent company, TKO, provide a different perspe
 
 **Checked 7 December 2026.** Bonus eligibility and amounts may vary by event. Public bonus figures and example contracts are deliberately kept separate.
 
-*Cover: Mixed martial arts fighters training in a cage; illustrative photograph. Bruno Bueno / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/fighters-training-mixed-martial-arts-5424728/).*
+*Cover: The UFC Octagon canvas inside an arena before an event; undated U.S. Marine Corps photograph, archival. U.S. Marine Corps / Wikimedia Commons, Public domain; resized archival photograph. [Original photo](https://commons.wikimedia.org/wiki/File:UFC-Octagon-USMCPhoto.jpg).*

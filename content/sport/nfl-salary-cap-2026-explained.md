@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "The NFL cap has crossed $300m (≈ €277.75m) per club for the first time. Explore the history, contract accounting, signing bonuses and the difference between cash paid and cap charges."
 meta_description: "The NFL cap has crossed $300m per club for the first time. Explore the history, contract accounting, signing bonuses and the difference between cash paid and cap charges."
 tags: ["nfl-finance","american-football","salary-cap","explainer"]
-hero_image_url: "https://images.pexels.com/photos/28239821/pexels-photo-28239821.jpeg?auto=compress&cs=tinysrgb&w=1600"
-hero_image_alt: "Illustrative American football helmet on a floodlit field."
-hero_image_credit: "K / Pexels License (https://www.pexels.com/license/); resized editorial photograph."
-hero_image_source: "https://www.pexels.com/photo/a-football-helmet-on-a-field-at-night-28239821/"
+image: "/static/images/sport-covers/nfl-salary-cap-2026-explained.jpg"
+social_image: "/static/images/sport-covers/nfl-salary-cap-2026-explained.jpg"
+image_alt: "Aerial view of SoFi Stadium in Inglewood, California, home of the Los Angeles Rams and Chargers, 8 September 2022; archival photograph."
+image_credit: "Ron Reiring from Inland Empire of Southern California, USA / Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0); resized archival photograph, 8 September 2022."
+image_source: "https://commons.wikimedia.org/wiki/File:SoFi_(52372640610).jpg"
 require_pinned_hero: true
 sources:
 - title: "NFL official salary-cap history"
@@ -25,7 +26,7 @@ sources:
 - title: "NFL Football Operations contract language"
   url: "https://operations.nfl.com/calendar-events/nfl-free-agency/contract-language"
 - title: "Cover photograph and licence"
-  url: "https://www.pexels.com/photo/a-football-helmet-on-a-field-at-night-28239821/"
+  url: "https://commons.wikimedia.org/wiki/File:SoFi_(52372640610).jpg"
 - title: "ECB euro foreign exchange reference rates, 4 December 2026"
   url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
@@ -68,4 +69,4 @@ As the cap grows, a larger nominal player contract does not automatically repres
 
 See [Super Bowl 2027 player prize money](/sport/american-football/super-bowl-2027-player-prize-money/) for postseason payments and [American football finance](/sport/american-football/) for related analysis.
 
-*Cover: Illustrative American football helmet on a floodlit field. K / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/a-football-helmet-on-a-field-at-night-28239821/).*
+*Cover: Aerial view of SoFi Stadium in Inglewood, California, home of the Los Angeles Rams and Chargers, 8 September 2022; archival photograph. Ron Reiring from Inland Empire of Southern California, USA / Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0); resized archival photograph, 8 September 2022. [Original photo](https://commons.wikimedia.org/wiki/File:SoFi_(52372640610).jpg).*

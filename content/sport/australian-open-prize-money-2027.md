@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "The Melbourne Grand Slam runs from 10–31 January 2027. The latest verified published prize schedule is the record A$111.5m (≈ €67.81m) 2026 pool; the 2027 figure is not assumed."
 meta_description: "The Melbourne Grand Slam runs from 10–31 January 2027. The latest verified published prize schedule is the record A$111.5m 2026 pool; the 2027 figure is not assumed."
 tags: ["tennis","tennis-finance","australian-open","prize-money","2027"]
-hero_image_url: "https://images.pexels.com/photos/5067817/pexels-photo-5067817.jpeg?auto=compress&cs=tinysrgb&w=1600"
-hero_image_alt: "Illustrative photograph of a tennis player preparing to serve, not the Australian Open."
-hero_image_credit: "Anna Shvets / Pexels License (https://www.pexels.com/license/); resized editorial photograph."
-hero_image_source: "https://www.pexels.com/photo/tennis-player-standing-with-racket-and-ball-5067817/"
+image: "/static/images/sport-covers/australian-open-prize-money-2027.jpg"
+social_image: "/static/images/sport-covers/australian-open-prize-money-2027.jpg"
+image_alt: "Rod Laver Arena at Melbourne Park during an Australian Open 2023 quarter-final at dusk, 25 January 2023; archival photograph."
+image_credit: "Gracchus250 / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 25 January 2023."
+image_source: "https://commons.wikimedia.org/wiki/File:Rod_Laver_Arena_Melbourne_Park_Australian_Open_2023_quarter_final_dusk.jpg"
 require_pinned_hero: true
 sources:
 - title: "Australian Open — 2027 dates announcement"
@@ -25,7 +26,7 @@ sources:
 - title: "Australian Open — 2027 Australian summer calendar, 3 December"
   url: "https://ausopen.com/articles/news/australian-summer-tennis-calendar-locked-2027"
 - title: "Cover photograph and licence"
-  url: "https://www.pexels.com/photo/tennis-player-standing-with-racket-and-ball-5067817/"
+  url: "https://commons.wikimedia.org/wiki/File:Rod_Laver_Arena_Melbourne_Park_Australian_Open_2023_quarter_final_dusk.jpg"
 - title: "ECB euro foreign exchange reference rates, 4 December 2026"
   url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
@@ -85,4 +86,4 @@ The Australian summer calendar also identifies a separate US-dollar-equivalent o
 
 See the [Tennis finance homepage](/sport/tennis/) for more player-earnings and tournament-finance analysis.
 
-*Cover: Illustrative photograph of a tennis player preparing to serve, not the Australian Open. Anna Shvets / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/tennis-player-standing-with-racket-and-ball-5067817/).*
+*Cover: Rod Laver Arena at Melbourne Park during an Australian Open 2023 quarter-final at dusk, 25 January 2023; archival photograph. Gracchus250 / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 25 January 2023. [Original photo](https://commons.wikimedia.org/wiki/File:Rod_Laver_Arena_Melbourne_Park_Australian_Open_2023_quarter_final_dusk.jpg).*

@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "Compare published Irish golf club subscriptions for 2027, see worked annual budgets and calculate when membership may cost less than paying green fees."
 meta_description: "Compare published Irish golf club subscriptions for 2027, see worked annual budgets and calculate when membership may cost less than paying green fees."
 tags: ["Golf","Ireland","Membership","Personal finance"]
-hero_image_url: "https://images.pexels.com/photos/8218726/pexels-photo-8218726.jpeg?auto=compress&cs=tinysrgb&w=1600"
-hero_image_alt: "A golfer retrieves a ball on a green in Dublin, May 2021."
-hero_image_credit: "Michael Francis Redmond / Pexels License (https://www.pexels.com/license/); resized editorial photograph."
-hero_image_source: "https://www.pexels.com/photo/person-playing-golf-on-the-green-8218726/"
+image: "/static/images/sport-covers/cost-of-playing-golf-ireland-2027.jpg"
+social_image: "/static/images/sport-covers/cost-of-playing-golf-ireland-2027.jpg"
+image_alt: "The clubhouse and course at Royal Dublin Golf Club, Bull Island, Dublin, 21 May 2011; archival photograph."
+image_credit: "Andrew F Shinie / Wikimedia Commons, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0); resized archival photograph, 21 May 2011."
+image_source: "https://commons.wikimedia.org/wiki/File:Royal_Dublin_Golf_Club_clubhouse_Geograph-2424110-by-Andrew-F-Shinie.jpg"
 require_pinned_hero: true
 sources:
 - title: "East Clare Golf Club, 2027 membership subscriptions"
@@ -25,7 +26,7 @@ sources:
 - title: "Rathsallagh, published rates ending March 2027"
   url: "https://www.rathsallaghcountryclub.com/membership-rates.html"
 - title: "Cover photograph and licence"
-  url: "https://www.pexels.com/photo/person-playing-golf-on-the-green-8218726/"
+  url: "https://commons.wikimedia.org/wiki/File:Royal_Dublin_Golf_Club_clubhouse_Geograph-2424110-by-Andrew-F-Shinie.jpg"
 ---
 
 Golf in Ireland can be an affordable regular pastime or a sizeable household expense, depending on the club, membership category and frequency of play. A full adult subscription at East Clare Golf Club is €832 for its 2027 membership, while Ballinascorney advertises €1,200. These are examples from actual published tariffs, not national average prices.
@@ -69,4 +70,4 @@ Do not choose solely by the price. Travel time, tee-time availability, course qu
 
 **Prices checked 6 December 2026.** This guide uses published examples and transparent budgeting assumptions rather than claiming a single Irish golf price.
 
-*Cover: A golfer retrieves a ball on a green in Dublin, May 2021. Michael Francis Redmond / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/person-playing-golf-on-the-green-8218726/).*
+*Cover: The clubhouse and course at Royal Dublin Golf Club, Bull Island, Dublin, 21 May 2011; archival photograph. Andrew F Shinie / Wikimedia Commons, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0); resized archival photograph, 21 May 2011. [Original photo](https://commons.wikimedia.org/wiki/File:Royal_Dublin_Golf_Club_clubhouse_Geograph-2424110-by-Andrew-F-Shinie.jpg).*

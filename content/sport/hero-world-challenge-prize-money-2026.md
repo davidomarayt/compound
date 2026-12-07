@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "Scottie Scheffler earned $1m (≈ €925,840) at Albany on 6 December. See the PGA Tour’s final payouts for all 19 finishers, including tied positions."
 meta_description: "Scottie Scheffler won $1 million at the 2026 Hero World Challenge. See the official final prize money for all 19 finishers in dollars and euros."
 tags: ["news","golf","golf-finance","hero-world-challenge","prize-money"]
-hero_image_url: "https://images.pexels.com/photos/32031151/pexels-photo-32031151.jpeg?auto=compress&cs=tinysrgb&w=1600"
-hero_image_alt: "Illustrative golf photograph: a golfer placing a ball on a putting green on 10 May 2025, not the Hero World Challenge."
-hero_image_credit: "Ahmet Can Avcı / Pexels License (https://www.pexels.com/license/); resized editorial photograph."
-hero_image_source: "https://www.pexels.com/photo/close-up-of-golfer-placing-ball-on-putting-green-32031151/"
+image: "/static/images/sport-covers/hero-world-challenge-prize-money-2026.jpg"
+social_image: "/static/images/sport-covers/hero-world-challenge-prize-money-2026.jpg"
+image_alt: "Aerial view of the Albany resort and golf course, the Hero World Challenge venue in New Providence, Bahamas, taken from an aircraft on 8 May 2011; archival photograph."
+image_credit: "Oscar Flowers / Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0); resized archival photograph, 8 May 2011."
+image_source: "https://commons.wikimedia.org/wiki/File:Albany,_Nassau_-_panoramio.jpg"
 require_pinned_hero: true
 sources:
 - title: "PGA Tour — final player-by-player payouts, 6 December 2026"
@@ -31,7 +32,7 @@ sources:
 - title: "Golf Channel — tournament purse and withdrawal context, 6 December 2026"
   url: "https://www.golfchannel.com/pga-tour/news/hero-world-challenge-2026-prize-money-how-the-5-million-purse-will-be-paid-out"
 - title: "Cover photograph and licence"
-  url: "https://www.pexels.com/photo/close-up-of-golfer-placing-ball-on-putting-green-32031151/"
+  url: "https://commons.wikimedia.org/wiki/File:Albany,_Nassau_-_panoramio.jpg"
 - title: "ECB euro foreign exchange reference rates, 4 December 2026"
   url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
@@ -105,4 +106,4 @@ An invitational offers a relatively small field with concentrated attention on f
 
 The final payout report confirms that Scheffler received the $1m (≈ €925,840) first prize. The Hero World Challenge is an unofficial PGA Tour event and does not award FedExCup points. Compare this event with the [2026 PGA Tour prize-money rankings](/sport/golf/pga-tour-prize-money-rankings-2026/) and explore the [Golf section](/sport/golf/) for more prize-money analysis.
 
-*Cover: Illustrative golf photograph: a golfer placing a ball on a putting green on 10 May 2025, not the Hero World Challenge. Ahmet Can Avcı / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/close-up-of-golfer-placing-ball-on-putting-green-32031151/).*
+*Cover: Aerial view of the Albany resort and golf course, the Hero World Challenge venue in New Providence, Bahamas, taken from an aircraft on 8 May 2011; archival photograph. Oscar Flowers / Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0); resized archival photograph, 8 May 2011. [Original photo](https://commons.wikimedia.org/wiki/File:Albany,_Nassau_-_panoramio.jpg).*

@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "Alexander Zverev and Elena Rybakina led the late-November 2026 ATP and WTA prize-money tables. Compare reported tournament earnings and learn how prize money differs from take-home income."
 meta_description: "Alexander Zverev and Elena Rybakina led the late-November 2026 ATP and WTA prize-money tables. Compare reported tournament earnings and learn how prize money differs from take-home income."
 tags: ["Tennis","ATP","WTA","Prize money","2026"]
-hero_image_url: "https://images.pexels.com/photos/12611655/pexels-photo-12611655.jpeg?auto=compress&cs=tinysrgb&w=1600"
-hero_image_alt: "A tennis player on a court; illustrative sports photograph, May 2022."
-hero_image_credit: "Duren Williams / Pexels License (https://www.pexels.com/license/); resized editorial photograph."
-hero_image_source: "https://www.pexels.com/photo/a-tennis-player-on-a-tennis-court-12611655/"
+image: "/static/images/sport-covers/tennis-prize-money-rankings-2026.jpg"
+social_image: "/static/images/sport-covers/tennis-prize-money-rankings-2026.jpg"
+image_alt: "Jannik Sinner plays Richard Gasquet at the 2025 French Open, Roland Garros, 29 May 2025; archival photograph."
+image_credit: "Like tears in rain / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 29 May 2025."
+image_source: "https://commons.wikimedia.org/wiki/File:Jannik_Sinner_vs_Richard_Gasquet,_2025_Roland_Garros,_2025-05-29_(91).jpg"
 require_pinned_hero: true
 sources:
 - title: "ATP Tour, prize-money leaders, 30 November 2026 table"
@@ -25,7 +26,7 @@ sources:
 - title: "2026 ATP Tour, November prize-money table cross-check"
   url: "https://en.wikipedia.org/wiki/2026_ATP_Tour"
 - title: "Cover photograph and licence"
-  url: "https://www.pexels.com/photo/a-tennis-player-on-a-tennis-court-12611655/"
+  url: "https://commons.wikimedia.org/wiki/File:Jannik_Sinner_vs_Richard_Gasquet,_2025_Roland_Garros,_2025-05-29_(91).jpg"
 - title: "ECB euro foreign exchange reference rates, 4 December 2026"
   url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
@@ -82,4 +83,4 @@ Our [cost of being a professional tennis player](/sport/tennis/cost-of-being-pro
 
 **Method:** we retain the dates of the published tour tables, round figures to the nearest $10,000 (≈ €9,258) and exclude external endorsement estimates. The ATP rolling report's rendered archive may show a different date from its indexed text, so its November snapshot is also compared with the separate season table. Later corrections may change these rankings.
 
-*Cover: A tennis player on a court; illustrative sports photograph, May 2022. Duren Williams / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/a-tennis-player-on-a-tennis-court-12611655/).*
+*Cover: Jannik Sinner plays Richard Gasquet at the 2025 French Open, Roland Garros, 29 May 2025; archival photograph. Like tears in rain / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 29 May 2025. [Original photo](https://commons.wikimedia.org/wiki/File:Jannik_Sinner_vs_Richard_Gasquet,_2025_Roland_Garros,_2025-05-29_(91).jpg).*

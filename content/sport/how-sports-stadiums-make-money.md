@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "Ticket sales are only one part of stadium economics. Explore hospitality, sponsorship, concerts and operating costs, including a transparent worked stadium model."
 meta_description: "Ticket sales are only one part of stadium economics. Explore hospitality, sponsorship, concerts and operating costs, including a transparent worked stadium model."
 tags: ["Stadium finance","Sports business","Ticketing","Hospitality"]
-hero_image_url: "https://images.pexels.com/photos/29070371/pexels-photo-29070371.jpeg?auto=compress&cs=tinysrgb&w=1600"
-hero_image_alt: "Aerial view of a football stadium in West Yorkshire, October 2024."
-hero_image_credit: "David Pickup / Pexels License (https://www.pexels.com/license/); resized editorial photograph."
-hero_image_source: "https://www.pexels.com/photo/aerial-view-of-a-football-stadium-29070371/"
+image: "/static/images/sport-covers/how-sports-stadiums-make-money.jpg"
+social_image: "/static/images/sport-covers/how-sports-stadiums-make-money.jpg"
+image_alt: "Tottenham Hotspur Stadium and the Tottenham Experience building on High Road, London, 15 February 2019; archival photograph."
+image_credit: "Hzh / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 15 February 2019."
+image_source: "https://commons.wikimedia.org/wiki/File:Tottenham_Hotspur_Stadium_with_The_Tottenham_Experience,_February_2019.jpg"
 require_pinned_hero: true
 sources:
 - title: "Deloitte, 2026 Football Money League revenue breakdown"
@@ -25,7 +26,7 @@ sources:
 - title: "Forbes, NFL franchise valuation methodology"
   url: "https://tollbit.forbes.com/sites/justinteitelbaum/2026/09/09/the-nfls-most-valuable-teams-2026/"
 - title: "Cover photograph and licence"
-  url: "https://www.pexels.com/photo/aerial-view-of-a-football-stadium-29070371/"
+  url: "https://commons.wikimedia.org/wiki/File:Tottenham_Hotspur_Stadium_with_The_Tottenham_Experience,_February_2019.jpg"
 ---
 
 A stadium's economic value depends on how effectively it turns its seats, hospitality spaces and surrounding facilities into income throughout the year. Match tickets are visible, but they are just one part of the business.
@@ -71,4 +72,4 @@ Maintenance, security, insurance, utilities, stewarding, debt service and future
 
 The [2026 GAA county finances analysis](/sport/gaa/gaa-county-finances-2026/) offers Irish sporting-account context, while our [NFL franchise valuation table](/sport/american-football/nfl-team-valuations-2026/) shows why venue economics also influence ownership values. For any actual venue, use the relevant entity's accounts and the terms of its operating agreements rather than the hypothetical model above.
 
-*Cover: Aerial view of a football stadium in West Yorkshire, October 2024. David Pickup / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/aerial-view-of-a-football-stadium-29070371/).*
+*Cover: Tottenham Hotspur Stadium and the Tottenham Experience building on High Road, London, 15 February 2019; archival photograph. Hzh / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 15 February 2019. [Original photo](https://commons.wikimedia.org/wiki/File:Tottenham_Hotspur_Stadium_with_The_Tottenham_Experience,_February_2019.jpg).*
