@@ -1,0 +1,4 @@
+<article class="compound-story sport-story{% if featured %} sport-story-featured{% endif %}" data-pillar="sport">
+ {% if a.image %}<a class="card-image" href="{{ a.url }}" aria-label="Read {{ a.title }}"><img src="{{ a.image }}" alt="" width="800" height="520" loading="lazy"><span class="card-image-arrow" aria-hidden="true">↗</span></a>{% endif %}
+ <div class="card-content"><p class="meta">{% if 'news' in a.tags %}<span class="category category-news">News</span>{% endif %}{% if a.sport_section_label %}<span class="sport-pill">{{ a.sport_section_label }}</span>{% endif %}<span>{{ a.reading_minutes }} min read</span></p><h3><a href="{{ a.url }}">{{ a.title }}</a></h3><p class="summary">{{ a.description }}</p><div class="card-bottom"><time datetime="{{ a.date.isoformat() }}">{{ a.date | long_date }}</time><a href="{{ a.url }}" aria-label="Read {{ a.title }}">Read story <span aria-hidden="true">↗</span></a></div></div>
+</article>

@@ -1,0 +1,9 @@
+<a class="sport-tile{% if not category.cover %} sport-tile-plain{% endif %}" href="{{ category.url }}">
+  {% if category.cover %}<img src="{{ category.cover }}" alt="" width="800" height="520" loading="lazy">{% endif %}
+  <span class="sport-tile-body">
+    <span class="sport-tile-count">{% if category.count %}{{ category.count }} {% if category.count == 1 %}article{% else %}articles{% endif %}{% else %}Essentials{% endif %}</span>
+    <strong>{{ category.title }}</strong>
+    <span class="sport-tile-line">{{ category.headline }}</span>
+  </span>
+  <span class="sport-tile-arrow" aria-hidden="true">↗</span>
+</a>
