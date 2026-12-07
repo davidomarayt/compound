@@ -17,7 +17,7 @@
   <div class="earnings-cards">
     {% for profile in profiles %}
     <article class="earnings-card">
-      <h2><a href="{{ profile.url }}">{{ profile.title }}</a></h2>
+      <h2><a href="{{ profile.url }}">{{ profile.title.removeprefix('Who is ').removesuffix('?') }}</a></h2>
       <p>{{ profile.summary }}</p>
     </article>
     {% endfor %}
