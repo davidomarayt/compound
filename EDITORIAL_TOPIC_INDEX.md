@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 607 published articles and guides, 69 tools,
+**Included:** 608 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -128,6 +128,7 @@ For the complete register (including 510+ company profiles), open
 - [Clonmel Credit Union’s 20% rebate: what members should expect on 4 December](https://compound.ie/news/clonmel-credit-union-rebate/) — **Wealth**
 - [Closing on a House in Ireland: Keys, First Payments and What Comes Next](https://compound.ie/wealth/closing-buying-home-ireland/) — **Wealth**
 - [ConocoPhillips Returned 45% of Cash Flow. How Durable Is It When Price Does the Work?](https://compound.ie/wealth/conocophillips-cash-flow-shareholder-returns/) — **Wealth**
+- [Contactless is now on TFI Local Link nationwide: when tapping may cost more](https://compound.ie/news/tfi-local-link-contactless-payments-ireland-2026/) — **Wealth**
 - [Continuous combined HRT: how do I keep track of both hormones?](https://compound.ie/health/medicines/continuous-combined-hrt/) — **Health**
 - [CooperCompanies’ EPS rose 65%. The operating business did not.](https://compound.ie/wealth/coopercompanies-eps-tax-benefit-operating-profit/) — **Wealth**
 - [Could diesel prices in Ireland fall by 8c a litre? What the G7 oil release means for motorists](https://compound.ie/news/g7-oil-release-diesel-prices-ireland/) — **Wealth**
