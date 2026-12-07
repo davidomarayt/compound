@@ -12,10 +12,10 @@ editorial_review_status: "pending"
 summary: "Deloitte projects at least $3 billion (≈ €2.78bn) in global elite women's sports revenue in 2026. Examine the commercial, matchday and broadcast components and their financial implications."
 meta_description: "Deloitte projects at least $3 billion in global elite women's sports revenue in 2026. Examine the commercial, matchday and broadcast components and their financial implications."
 tags: ["sport-business","sports-business","womens-sport","revenue","sponsorship"]
-hero_image_url: "https://images.pexels.com/photos/3886271/pexels-photo-3886271.jpeg?auto=compress&cs=tinysrgb&w=1600"
-hero_image_alt: "Illustrative photograph of women playing football on a sports ground, taken 6 March 2020."
-hero_image_credit: "RF._.studio _ / Pexels License (https://www.pexels.com/license/); resized editorial photograph."
-hero_image_source: "https://www.pexels.com/photo/women-playing-in-soccer-on-stadium-3886271/"
+hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/3/34/Republic_of_Ireland_national_football_team_in_Oregon_2012.jpg"
+hero_image_alt: "Republic of Ireland women's football team players after a friendly against the United States in Portland, Oregon, 28 November 2012; archival photograph."
+hero_image_credit: "Hmlarson / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 28 November 2012."
+hero_image_source: "https://commons.wikimedia.org/wiki/File:Republic_of_Ireland_national_football_team_in_Oregon_2012.jpg"
 require_pinned_hero: true
 sources:
 - title: "Deloitte — 2026 women's elite sports revenues forecast, 8 April"
@@ -23,7 +23,7 @@ sources:
 - title: "Deloitte US — forecast methodology and matchday figures"
   url: "https://www.deloitte.com/us/en/about/press-room/deloitte-announces-womens-sports-revenue-report.html"
 - title: "Cover photograph and licence"
-  url: "https://www.pexels.com/photo/women-playing-in-soccer-on-stadium-3886271/"
+  url: "https://commons.wikimedia.org/wiki/File:Republic_of_Ireland_national_football_team_in_Oregon_2012.jpg"
 - title: "ECB euro foreign exchange reference rates, 4 December 2026"
   url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
@@ -65,4 +65,4 @@ Global market revenue is not the amount generated in Ireland. Irish organisation
 
 For further analysis, explore [Sports business](/sport/business/) and the [Compound stock directory](/stocks/).
 
-*Cover: Illustrative photograph of women playing football on a sports ground, taken 6 March 2020. RF._.studio _ / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/women-playing-in-soccer-on-stadium-3886271/).*
+*Cover: Republic of Ireland women's football team players after a friendly against the United States in Portland, Oregon, 28 November 2012; archival photograph. Hmlarson / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 28 November 2012. [Original photo](https://commons.wikimedia.org/wiki/File:Republic_of_Ireland_national_football_team_in_Oregon_2012.jpg).*

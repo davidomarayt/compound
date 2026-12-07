@@ -12,10 +12,10 @@ editorial_review_status: "pending"
 summary: "Max Verstappen and Lewis Hamilton lead RacingNews365’s 2026 salary estimates. Compare reported base pay across the grid, with an explanation of what is not disclosed."
 meta_description: "Max Verstappen and Lewis Hamilton lead RacingNews365’s 2026 salary estimates. Compare reported base pay across the grid, with an explanation of what is not disclosed."
 tags: ["Formula 1","Driver salaries","Sports finance","2026"]
-hero_image_url: "https://images.pexels.com/photos/29327972/pexels-photo-29327972.jpeg?auto=compress&cs=tinysrgb&w=1600"
-hero_image_alt: "Formula 1 pit crew working on a racing car in November 2024; illustrative archival photograph."
-hero_image_credit: "Jonathan Borba / Pexels License (https://www.pexels.com/license/); resized editorial photograph."
-hero_image_source: "https://www.pexels.com/photo/f1-pit-stop-crew-working-on-race-car-29327972/"
+hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/2024_British_Grand_Prix%2C_Verstappen_%283%29.jpg/1920px-2024_British_Grand_Prix%2C_Verstappen_%283%29.jpg"
+hero_image_alt: "Max Verstappen driving his Red Bull at the 2024 British Grand Prix, Silverstone, 6 July 2024; archival photograph."
+hero_image_credit: "Jen Ross / Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0); resized archival photograph, 6 July 2024."
+hero_image_source: "https://commons.wikimedia.org/wiki/File:2024_British_Grand_Prix,_Verstappen_(3).jpg"
 require_pinned_hero: true
 sources:
 - title: "RacingNews365, estimated driver salaries, 4 February 2026"
@@ -23,7 +23,7 @@ sources:
 - title: "FIA, Formula 1 regulations"
   url: "https://www.fia.com/regulation/category/110"
 - title: "Cover photograph and licence"
-  url: "https://www.pexels.com/photo/f1-pit-stop-crew-working-on-race-car-29327972/"
+  url: "https://commons.wikimedia.org/wiki/File:2024_British_Grand_Prix,_Verstappen_(3).jpg"
 - title: "ECB euro foreign exchange reference rates, 4 December 2026"
   url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
@@ -79,4 +79,4 @@ Check whether the figure refers to one season's base pay, a multi-year contract,
 
 These 2026 estimates are useful for comparing the broad scale of remuneration. They should not be treated as confirmed personal financial records. No 2027 salary assumptions are presented as facts.
 
-*Cover: Formula 1 pit crew working on a racing car in November 2024; illustrative archival photograph. Jonathan Borba / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/f1-pit-stop-crew-working-on-race-car-29327972/).*
+*Cover: Max Verstappen driving his Red Bull at the 2024 British Grand Prix, Silverstone, 6 July 2024; archival photograph. Jen Ross / Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0); resized archival photograph, 6 July 2024. [Original photo](https://commons.wikimedia.org/wiki/File:2024_British_Grand_Prix,_Verstappen_(3).jpg).*

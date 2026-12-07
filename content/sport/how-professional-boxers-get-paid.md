@@ -12,10 +12,10 @@ editorial_review_status: "pending"
 summary: "Understand the difference between a boxing purse, pay-per-view income, sponsorship and take-home pay, with worked examples and the US promoter disclosure rules."
 meta_description: "Understand the difference between a boxing purse, pay-per-view income, sponsorship and take-home pay, with worked examples and the US promoter disclosure rules."
 tags: ["Boxing","Fight purse","Athlete earnings","Sports finance"]
-hero_image_url: "https://images.pexels.com/photos/4401812/pexels-photo-4401812.jpeg?auto=compress&cs=tinysrgb&w=1600"
-hero_image_alt: "Athlete training in a boxing gym, June 2019; illustrative photograph."
-hero_image_credit: "Antoni Shkraba / Pexels License (https://www.pexels.com/license/); resized editorial photograph."
-hero_image_source: "https://www.pexels.com/photo/an-athlete-training-in-boxing-4401812/"
+hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/8/83/KSI_vs_Fury_during_their_boxing_match.jpg"
+hero_image_alt: "The ring at the KSI vs Tommy Fury professional boxing bout in Manchester, 14 October 2023; archival photograph."
+hero_image_credit: "GhaziTwaissi / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 14 October 2023."
+hero_image_source: "https://commons.wikimedia.org/wiki/File:KSI_vs_Fury_during_their_boxing_match.jpg"
 require_pinned_hero: true
 sources:
 - title: "WBA — Munguía vs Melikuziev purse bid order, 5 December 2026"
@@ -27,7 +27,7 @@ sources:
 - title: "15 USC §6307g, confidentiality provisions"
   url: "https://www.law.cornell.edu/uscode/text/15/6307g"
 - title: "Cover photograph and licence"
-  url: "https://www.pexels.com/photo/an-athlete-training-in-boxing-4401812/"
+  url: "https://commons.wikimedia.org/wiki/File:KSI_vs_Fury_during_their_boxing_match.jpg"
 - title: "ECB euro foreign exchange reference rates, 4 December 2026"
   url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
@@ -91,4 +91,4 @@ A hypothetical £50,000 (≈ €59,943) purse every three months would amount to
 
 For current examples, see the [Cacace vs Ball fight economics](/sport/boxing/anthony-cacace-nick-ball-fight-purse/) and [Fury vs Joshua purse analysis](/sport/boxing/tyson-fury-anthony-joshua-fight-purse/). The illustrations in this guide are educational and do not predict anyone's earnings.
 
-*Cover: Athlete training in a boxing gym, June 2019; illustrative photograph. Antoni Shkraba / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/an-athlete-training-in-boxing-4401812/).*
+*Cover: The ring at the KSI vs Tommy Fury professional boxing bout in Manchester, 14 October 2023; archival photograph. GhaziTwaissi / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 14 October 2023. [Original photo](https://commons.wikimedia.org/wiki/File:KSI_vs_Fury_during_their_boxing_match.jpg).*

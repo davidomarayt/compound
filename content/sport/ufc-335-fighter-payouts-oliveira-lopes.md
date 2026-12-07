@@ -12,10 +12,10 @@ editorial_review_status: "pending"
 summary: "UFC 335 is scheduled for 12 December. The fighters’ contractual pay remains private; TKO’s reported financial results explain the business backdrop to the event."
 meta_description: "UFC 335 is scheduled for 12 December. The fighters’ contractual pay remains private; TKO’s reported financial results explain the business backdrop to the event."
 tags: ["news","mma","mma-finance","ufc","ufc-335","fighter-pay"]
-hero_image_url: "https://images.pexels.com/photos/5485446/pexels-photo-5485446.jpeg?auto=compress&cs=tinysrgb&w=1600"
-hero_image_alt: "Illustrative photograph of two athletes training in an MMA cage; not UFC 335 or either named fighter."
-hero_image_credit: "Bruno Bueno / Pexels License (https://www.pexels.com/license/); resized editorial photograph."
-hero_image_source: "https://www.pexels.com/photo/two-men-fighting-in-a-cage-5485446/"
+hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Charles_Oliveira_UFC_%2851605799370%29.jpg/1920px-Charles_Oliveira_UFC_%2851605799370%29.jpg"
+hero_image_alt: "Charles Oliveira at a training gym, 5 October 2021; archival photograph, not UFC 335."
+hero_image_credit: "Renan Silva / Wikimedia Commons, Public domain; resized archival photograph, 5 October 2021."
+hero_image_source: "https://commons.wikimedia.org/wiki/File:Charles_Oliveira_UFC_(51605799370).jpg"
 require_pinned_hero: true
 sources:
 - title: "UFC — UFC 335 official event listing"
@@ -25,7 +25,7 @@ sources:
 - title: "TKO — third-quarter 2026 results"
   url: "https://investor.tkogrp.com/news/news-details/2026/TKO-Reports-Third-Quarter-2026-Results/default.aspx"
 - title: "Cover photograph and licence"
-  url: "https://www.pexels.com/photo/two-men-fighting-in-a-cage-5485446/"
+  url: "https://commons.wikimedia.org/wiki/File:Charles_Oliveira_UFC_(51605799370).jpg"
 - title: "ECB euro foreign exchange reference rates, 4 December 2026"
   url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
@@ -72,4 +72,4 @@ A publicised performance bonus, if confirmed after the event, would only establi
 
 We will update this article if reliable primary-source compensation information becomes available. The [MMA finance section](/sport/mma/) covers the business economics behind the fights.
 
-*Cover: Illustrative photograph of two athletes training in an MMA cage; not UFC 335 or either named fighter. Bruno Bueno / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/two-men-fighting-in-a-cage-5485446/).*
+*Cover: Charles Oliveira at a training gym, 5 October 2021; archival photograph, not UFC 335. Renan Silva / Wikimedia Commons, Public domain; resized archival photograph, 5 October 2021. [Original photo](https://commons.wikimedia.org/wiki/File:Charles_Oliveira_UFC_(51605799370).jpg).*

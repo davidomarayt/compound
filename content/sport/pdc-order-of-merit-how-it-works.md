@@ -12,16 +12,17 @@ editorial_review_status: "pending"
 summary: "Professional darts rankings use eligible prize money, not simply tournament points. Understand the rolling 104-week world ranking, prize expiry, unranked events and the PDPA levy."
 meta_description: "Professional darts rankings use eligible prize money, not simply tournament points. Understand the rolling 104-week world ranking, prize expiry, unranked events and the PDPA levy."
 tags: ["darts-finance","pdc","order-of-merit","explainer"]
-hero_image_url: "https://images.pexels.com/photos/8763241/pexels-photo-8763241.jpeg?auto=compress&cs=tinysrgb&w=1600"
-hero_image_alt: "Illustrative close-up of darts embedded in a dartboard."
-hero_image_credit: "Kevin Malik / Pexels License (https://www.pexels.com/license/); resized editorial photograph."
-hero_image_source: "https://www.pexels.com/photo/darts-on-a-dartboard-8763241/"
+hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/0/02/Michael_Smith_%26_Luke_Humphries.png"
+hero_image_alt: "Darts players Michael Smith and Luke Humphries at a press conference during the 2024 World Cup of Darts, 30 June 2024; archival still."
+hero_image_credit: "DARTS NOW / Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0); resized archival photograph, 30 June 2024."
+hero_image_source: "https://commons.wikimedia.org/wiki/File:Michael_Smith_&_Luke_Humphries.png"
 require_pinned_hero: true
+hero_image_crop_y: 0.3
 sources:
 - title: "Official PDC 2026 rankings rules, sections 2 and 3"
   url: "https://tickets.pdc.tv/rankings/pdc-rankings-rules"
 - title: "Cover photograph and licence"
-  url: "https://www.pexels.com/photo/darts-on-a-dartboard-8763241/"
+  url: "https://commons.wikimedia.org/wiki/File:Michael_Smith_&_Luke_Humphries.png"
 - title: "ECB euro foreign exchange reference rates, 4 December 2026"
   url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
@@ -61,4 +62,4 @@ Travel, accommodation, management arrangements, sponsorship and personal finance
 
 With a large tournament purse, the World Championship can significantly affect the ranking when prizes are credited and older results roll off. Read the [2027 World Championship prize-money breakdown](/sport/darts/world-darts-championship-prize-money-2027/) for announced amounts. Follow [darts finance](/sport/darts/) for more on the financial side of the sport.
 
-*Cover: Illustrative close-up of darts embedded in a dartboard. Kevin Malik / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/darts-on-a-dartboard-8763241/).*
+*Cover: Darts players Michael Smith and Luke Humphries at a press conference during the 2024 World Cup of Darts, 30 June 2024; archival still. DARTS NOW / Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0); resized archival photograph, 30 June 2024. [Original photo](https://commons.wikimedia.org/wiki/File:Michael_Smith_&_Luke_Humphries.png).*

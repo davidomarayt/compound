@@ -12,10 +12,10 @@ editorial_review_status: "pending"
 summary: "The NBA's official 2026/27 cap is $164.961m (≈ €152.73m), with a $200.428m tax threshold. Learn why teams can exceed the cap and how spending thresholds affect roster flexibility."
 meta_description: "The NBA's official 2026/27 cap is $164.961m, with a $200.428m tax threshold. Learn why teams can exceed the cap and how spending thresholds affect roster flexibility."
 tags: ["nba-finance","basketball","salary-cap","explainer"]
-hero_image_url: "https://images.pexels.com/photos/1752757/pexels-photo-1752757.jpeg?auto=compress&cs=tinysrgb&w=1600"
-hero_image_alt: "Illustrative photograph of a basketball dropping through the hoop during a game."
-hero_image_credit: "Markus Spiske / Pexels License (https://www.pexels.com/license/); resized editorial photograph."
-hero_image_source: "https://www.pexels.com/photo/basketball-hoop-in-basketball-court-1752757/"
+hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Crypto.com_Arena_interior_2024.jpg/1920px-Crypto.com_Arena_interior_2024.jpg"
+hero_image_alt: "Crypto.com Arena in Los Angeles during a Lakers NBA Cup game against the Oklahoma City Thunder, 29 November 2024; archival photograph."
+hero_image_credit: "Troutfarm27 / Wikimedia Commons, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0); resized archival photograph, 29 November 2024."
+hero_image_source: "https://commons.wikimedia.org/wiki/File:Crypto.com_Arena_interior_2024.jpg"
 require_pinned_hero: true
 sources:
 - title: "NBA official 2026/27 salary-cap announcement, 30 June 2026"
@@ -23,7 +23,7 @@ sources:
 - title: "National Basketball Players Association collective bargaining agreement"
   url: "https://nbpa.com/cba"
 - title: "Cover photograph and licence"
-  url: "https://www.pexels.com/photo/basketball-hoop-in-basketball-court-1752757/"
+  url: "https://commons.wikimedia.org/wiki/File:Crypto.com_Arena_interior_2024.jpg"
 - title: "ECB euro foreign exchange reference rates, 4 December 2026"
   url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
@@ -64,4 +64,4 @@ Spending above key thresholds can make a roster more expensive and difficult to 
 
 The practical questions are whether the club has cap room, which exceptions it can use, and what restrictions a transaction would trigger. For bonus payments separate from the cap headline, see [NBA Cup 2026 prize money](/sport/basketball/nba-cup-prize-money-2026/). More coverage is available under [basketball finance](/sport/basketball/).
 
-*Cover: Illustrative photograph of a basketball dropping through the hoop during a game. Markus Spiske / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/basketball-hoop-in-basketball-court-1752757/).*
+*Cover: Crypto.com Arena in Los Angeles during a Lakers NBA Cup game against the Oklahoma City Thunder, 29 November 2024; archival photograph. Troutfarm27 / Wikimedia Commons, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0); resized archival photograph, 29 November 2024. [Original photo](https://commons.wikimedia.org/wiki/File:Crypto.com_Arena_interior_2024.jpg).*

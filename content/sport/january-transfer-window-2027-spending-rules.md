@@ -12,10 +12,10 @@ editorial_review_status: "pending"
 summary: "January’s window operates under the Premier League’s new squad cost and financial resilience system. Understand the 85% threshold, cash, transfer accounting and what spending headroom actually means."
 meta_description: "January’s window operates under the Premier League’s new squad cost and financial resilience system. Understand the 85% threshold, cash, transfer accounting and what spending headroom actually means."
 tags: ["news","football","football-finance","premier-league","transfers"]
-hero_image_url: "https://images.pexels.com/photos/104675/pexels-photo-104675.jpeg?auto=compress&cs=tinysrgb&w=1600"
-hero_image_alt: "Illustrative photograph of a football pitch and players, taken 30 April 2016."
-hero_image_credit: "Markus Spiske / Pexels License (https://www.pexels.com/license/); resized editorial photograph."
-hero_image_source: "https://www.pexels.com/photo/field-grass-sport-ground-104675/"
+hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/London_Stamford_Bridge.jpg/1920px-London_Stamford_Bridge.jpg"
+hero_image_alt: "Aerial view of Stamford Bridge, Chelsea's stadium in London, 9 September 2023; archival photograph."
+hero_image_credit: "Arne Müseler / Wikimedia Commons, CC BY-SA 3.0 de (https://creativecommons.org/licenses/by-sa/3.0/de/deed.en); resized archival photograph, 9 September 2023."
+hero_image_source: "https://commons.wikimedia.org/wiki/File:London_Stamford_Bridge.jpg"
 require_pinned_hero: true
 sources:
 - title: "Premier League — confirmed winter transfer window dates"
@@ -25,7 +25,7 @@ sources:
 - title: "Premier League — new financial rules decision"
   url: "https://www.premierleague.com/en/news/4468470/premier-league-statement-new-financial-system"
 - title: "Cover photograph and licence"
-  url: "https://www.pexels.com/photo/field-grass-sport-ground-104675/"
+  url: "https://commons.wikimedia.org/wiki/File:London_Stamford_Bridge.jpg"
 - title: "ECB euro foreign exchange reference rates, 4 December 2026"
   url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
@@ -71,4 +71,4 @@ Clubs competing in UEFA competitions must consider the applicable UEFA framework
 
 We will track confirmed transfers and published financial information rather than invent a club-by-club spending allowance from rumours. For related coverage, see the [Football finance homepage](/sport/football/).
 
-*Cover: Illustrative photograph of a football pitch and players, taken 30 April 2016. Markus Spiske / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/field-grass-sport-ground-104675/).*
+*Cover: Aerial view of Stamford Bridge, Chelsea's stadium in London, 9 September 2023; archival photograph. Arne Müseler / Wikimedia Commons, CC BY-SA 3.0 de (https://creativecommons.org/licenses/by-sa/3.0/de/deed.en); resized archival photograph, 9 September 2023. [Original photo](https://commons.wikimedia.org/wiki/File:London_Stamford_Bridge.jpg).*
