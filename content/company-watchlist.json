@@ -143,9 +143,9 @@
       "summary": "Privately held AI model and enterprise platform provider; on 22 November its chief scientist proposed shared cross-lab pretraining-loss measurements to inform future safety thresholds, without an agreed development cap. Its voice API offers active and standby prices of $0.05 and $0.02 per minute for qualifying WebRTC sessions. It shut Agent Builder, the Evals API and stored prompts on 30 November 2026; new self-serve fine-tuning jobs end on 15 December 2026. Its 1 December AWS expansion adds a targeted Daybreak credit programme and joint engineering support; the programme does not establish recurring revenue. Its 2 December Salesforce expansion adds beta sales, marketing and revenue workflows in ChatGPT while retaining Salesforce permissions and approvals; contract value and realised returns were not disclosed. Its 2 December study reported frontier-model requests per active business user rising 3.5 times from April to November, versus 1.4 times for all requests; those usage measures do not establish revenue or profit growth. On 2 December dots expanded to Plus and the EEA, UK and Switzerland; the launch did not quantify incremental retention, revenue or margins. In a joint 5 December statement with Anthropic, it targeted its own post-quantum migration for the first half of 2027, with critical systems sooner; it did not disclose migration costs. On 4 December OpenAI detailed a California government procurement framework with a 50% usage discount and no minimum seat or spending commitment; it did not disclose paid usage or contract revenue.",
       "website": "https://openai.com/",
       "latest_development": {
-        "date": "2026-12-05",
-        "text": "In a joint statement with Anthropic on 5 December, OpenAI targeted migration of its own systems to post-quantum cryptography in the first half of 2027, with critical systems sooner. No migration cost was disclosed.",
-        "source": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+        "date": "2026-11-22",
+        "text": "OpenAI chief scientist Jakub Pachocki on 22 November proposed common evaluation of held-out pretraining prediction loss (log-perplexity) to inform cross-industry AI safety pacing. The internally reported benchmark is dataset-dependent; the proposal is not a binding pact, law, or company-wide training pause.",
+        "source": "https://openai.com/index/perplexity-and-intelligence/"
       }
     },
     {

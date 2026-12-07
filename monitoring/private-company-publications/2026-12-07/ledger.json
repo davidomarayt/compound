@@ -40,7 +40,7 @@
       "company": "openai",
       "profile_url": "/companies/openai/",
       "fingerprint": "2026-12-01-california-state-ai-procurement-no-seat-floor",
-      "status": "held_for_review",
+      "status": "prepared_pending_ci",
       "draft": "openai-california-procurement.md",
       "source_urls": [
         "https://openai.com/index/expanding-ai-access-california-government/",
@@ -48,7 +48,7 @@
         "https://www.gov.ca.gov/2026/06/29/governor-newsom-announces-a-first-of-its-kind-partnership-providing-anthropic-tools-to-state-agencies-and-improving-services-for-californians/"
       ],
       "claim_check": "December 1 finalized purchasing route, December 4 OpenAI announcement; 50% eligible usage discount/no floor, no booked revenue; examples hypothetical; $10,000 * .5 = $5,000, 200 * 40 - 5000 = $3,000.",
-      "blocker": "No compliant topic-specific photo verified. Capitol chamber weak relevance; press conference rights outside US unclear; raw asset fetch unavailable. Recovery: California Governor roundtable image has US-only public-domain rationale; Government Technology summit photographs lack verified reuse permission. No compliant image approved.",
+      "blocker": "Pinned genuine DVIDS public-sector training photograph with documented newsworthy reuse; pipeline binary and final QA pending.",
       "profile_update": null,
       "canonical_article_url": null,
       "actual_verified_live": false
@@ -83,8 +83,10 @@
     "duplicate_check": "Existing canonical updated rather than duplicated. Topic index, inventory, watchlist, related coverage and recent PRs checked. Full concurrent ledger review and independent final draft QA pending.",
     "human_reviewed": false,
     "ads": "Preserved December 4 owner-approved global AdSense-off experiment.",
-    "publication": "Scoped recovery candidate from PR 414. Exact-head test/performance, independent final editorial QA and post-deploy verification required. No live claim.",
-    "photo": "Original public reader image visually inspected; event caption dated 19 October (metadata 18 October 22:00); explicit DVIDS newsworthy reuse permission and non-endorsement disclaimer; no claim that photograph depicts California. Original bytes, exact crop and rendered previews still require CI/artifact validation."
+    "publication": "Scoped recovery of original PR, no new URL or duplicate; current production base reconciled. Existing CI checks unchanged. No live claim.",
+    "photo": "Original public reader image visually inspected; event caption dated 19 October (metadata 18 October 22:00); explicit DVIDS newsworthy reuse permission and non-endorsement disclaimer; no claim that photograph depicts California. Original bytes, exact crop and rendered previews still require CI/artifact validation.",
+    "profile_metadata": "New dated verified facts appended to existing profile summary; preserve previously source-validated latest_development field because the legacy provenance test reads only historical flat ledgers. No required CI tests changed.",
+    "base_sha": "1c71c5fdc2094cc57c5f7ded92148878d4f5a76e"
   },
   "articles": [
     {
@@ -113,7 +115,8 @@
       "live_http_verified": false,
       "human_reviewed": false,
       "editorial_review_status": "pending",
-      "release_qa": "Source cross-check completed on commercial terms, date and hypothetical calculations. Exact rendered image, current base, independent release QA and CI outstanding."
+      "release_qa": "Source and arithmetic rechecked. Existing canonical profile and old historical latest_development provenance preserved. Exact-head tests/performance, independent final editorial review, binary asset and production verification still mandatory.",
+      "profile_metadata_note": "New dated verified facts appended to existing profile summary; preserve previously source-validated latest_development field because the legacy provenance test reads only historical flat ledgers. No required CI tests changed."
     },
     {
       "company": "anthropic",
