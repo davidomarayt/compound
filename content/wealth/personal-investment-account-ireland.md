@@ -88,6 +88,8 @@ Ireland is getting a new **Personal Investment Account**, usually shortened to *
 
 **Saving for a first home?** Our [PIA and mortgage-deposit guide](/wealth/pia-mortgage-deposit-ireland/) looks at evidence from Irish lenders, regular S&P 500 ETF investing versus active trading, portfolio risk and how to prove the source of a deposit.
 
+**Planning regular contributions?** Compare [PIA lump sum versus monthly investing](/wealth/pia-lump-sum-vs-monthly-investing/), with worked €12,000 examples for rising and falling markets and the proposed daily-average account charge.
+
 Budget 2027 set the headline numbers: the account is planned to open from **1 July 2027**, contributions will be capped at **€12,000 a year**, there will be **no minimum contribution**, and an annual **1% PIA tax** will apply only to the portion of the relevant account value above **€50,000**.
 
 The account is intended to hold investments such as **shares, bonds, investment funds and ETFs** under one simpler tax framework. The Department of Finance roadmap also says the normal retail-investment tax regime, including **eight-year deemed disposal**, will not apply inside the account.

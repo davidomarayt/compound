@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-07",
+  "workflow": "PIA Content & Growth",
+  "run": "manual-rerun",
+  "fingerprint": "2026-12-07-pia-contribution-timing",
+  "daily_target": 1,
+  "previous_run_reference": "PR #415; legislative and publication recovery review, no new article",
+  "new_articles_prepared": 1,
+  "verified_live_new_articles": 0,
+  "articles": [
+    {
+      "title": "PIA Lump Sum vs Monthly Investing: What Happens to €12,000?",
+      "url": "/wealth/pia-lump-sum-vs-monthly-investing/",
+      "source_path": "content/wealth/pia-lump-sum-vs-monthly-investing.md",
+      "status": "pending_ci_and_deployment",
+      "image_status": "Wikimedia Commons CC0 source and original visually verified; rendered hero and metadata pending"
+    }
+  ],
+  "existing_pages_updated": [
+    "content/wealth/personal-investment-account-ireland.md: contextual backlink only"
+  ],
+  "legislative_check": "7 December: Dáil-passed Bill 98b, section 31, checked; official 3 December Seanad Order Paper p.1341 lists Committee Stage for 8 December, not completed. Direct bill status endpoint unavailable. No final enactment or commencement confirmed; leave tracker milestones unchanged.",
+  "provider_check": "Six official provider pages reviewed; no new verified fee or account opening details warranting tracker changes.",
+  "validation": {
+    "original_scenarios": "Monthly compound scenarios, step price paths and weighted 365-day average checked arithmetically.",
+    "duplication": "Inventory and current PIA guides inspected; contribution timing is distinct from pre-launch waiting, fee quotes, general calculator and existing risk guides.",
+    "production": "Pending GitHub checks; no claim of live publication.",
+    "ad_settings": "No changes."
+  },
+  "sources": [
+    "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf",
+    "https://data.oireachtas.ie/ie/oireachtas/parliamentaryBusiness/orderPaper/seanad/2026/2026-12-03_seanad-order-paper-thur_en.pdf#page=13",
+    "https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx"
+  ],
+  "notes": "Separate rerun ledger preserves morning PR #415 and avoids counting the same daily article twice."
+}
