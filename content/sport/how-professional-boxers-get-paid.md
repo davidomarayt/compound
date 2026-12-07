@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "Understand the difference between a boxing purse, pay-per-view income, sponsorship and take-home pay, with worked examples and the US promoter disclosure rules."
 meta_description: "Understand the difference between a boxing purse, pay-per-view income, sponsorship and take-home pay, with worked examples and the US promoter disclosure rules."
 tags: ["Boxing","Fight purse","Athlete earnings","Sports finance"]
-hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/8/83/KSI_vs_Fury_during_their_boxing_match.jpg"
-hero_image_alt: "The ring at the KSI vs Tommy Fury professional boxing bout in Manchester, 14 October 2023; archival photograph."
-hero_image_credit: "GhaziTwaissi / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 14 October 2023."
-hero_image_source: "https://commons.wikimedia.org/wiki/File:KSI_vs_Fury_during_their_boxing_match.jpg"
+image: "/static/images/sport-covers/how-professional-boxers-get-paid.jpg"
+social_image: "/static/images/sport-covers/how-professional-boxers-get-paid.jpg"
+image_alt: "The ring at the KSI vs Tommy Fury professional boxing bout in Manchester, 14 October 2023; archival photograph."
+image_credit: "GhaziTwaissi / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 14 October 2023."
+image_source: "https://commons.wikimedia.org/wiki/File:KSI_vs_Fury_during_their_boxing_match.jpg"
 require_pinned_hero: true
 sources:
 - title: "WBA — Munguía vs Melikuziev purse bid order, 5 December 2026"

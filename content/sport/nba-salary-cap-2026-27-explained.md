@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "The NBA's official 2026/27 cap is $164.961m (≈ €152.73m), with a $200.428m tax threshold. Learn why teams can exceed the cap and how spending thresholds affect roster flexibility."
 meta_description: "The NBA's official 2026/27 cap is $164.961m, with a $200.428m tax threshold. Learn why teams can exceed the cap and how spending thresholds affect roster flexibility."
 tags: ["nba-finance","basketball","salary-cap","explainer"]
-hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Crypto.com_Arena_interior_2024.jpg/1920px-Crypto.com_Arena_interior_2024.jpg"
-hero_image_alt: "Crypto.com Arena in Los Angeles during a Lakers NBA Cup game against the Oklahoma City Thunder, 29 November 2024; archival photograph."
-hero_image_credit: "Troutfarm27 / Wikimedia Commons, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0); resized archival photograph, 29 November 2024."
-hero_image_source: "https://commons.wikimedia.org/wiki/File:Crypto.com_Arena_interior_2024.jpg"
+image: "/static/images/sport-covers/nba-salary-cap-2026-27-explained.jpg"
+social_image: "/static/images/sport-covers/nba-salary-cap-2026-27-explained.jpg"
+image_alt: "Crypto.com Arena in Los Angeles during a Lakers NBA Cup game against the Oklahoma City Thunder, 29 November 2024; archival photograph."
+image_credit: "Troutfarm27 / Wikimedia Commons, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0); resized archival photograph, 29 November 2024."
+image_source: "https://commons.wikimedia.org/wiki/File:Crypto.com_Arena_interior_2024.jpg"
 require_pinned_hero: true
 sources:
 - title: "NBA official 2026/27 salary-cap announcement, 30 June 2026"

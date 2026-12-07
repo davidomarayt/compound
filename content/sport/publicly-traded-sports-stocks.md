@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "Explore four listed sports-related businesses, including Manchester United, Liberty Media, TKO and Nike, and the different ways they generate revenue."
 meta_description: "Explore four listed sports-related businesses, including Manchester United, Liberty Media, TKO and Nike, and the different ways they generate revenue."
 tags: ["Sports stocks","Sports business","Investing education","Public companies"]
-hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Nikeworldheadquarters.jpg/1920px-Nikeworldheadquarters.jpg"
-hero_image_alt: "Nike World Headquarters near Beaverton, Oregon, 9 September 2017; archival photograph of a listed sports company's head office."
-hero_image_credit: "Coolcaesar / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 9 September 2017."
-hero_image_source: "https://commons.wikimedia.org/wiki/File:Nikeworldheadquarters.jpg"
+image: "/static/images/sport-covers/publicly-traded-sports-stocks.jpg"
+social_image: "/static/images/sport-covers/publicly-traded-sports-stocks.jpg"
+image_alt: "Nike World Headquarters near Beaverton, Oregon, 9 September 2017; archival photograph of a listed sports company's head office."
+image_credit: "Coolcaesar / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 9 September 2017."
+image_source: "https://commons.wikimedia.org/wiki/File:Nikeworldheadquarters.jpg"
 require_pinned_hero: true
 sources:
 - title: "Manchester United, investor FAQs and listing details"

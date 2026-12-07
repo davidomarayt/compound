@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "Stephen Curry leads the 2026/27 NBA contract salary table at $62.59m (≈ €57.95m). Compare reported salaries with the league cap and median salary."
 meta_description: "Stephen Curry leads the 2026/27 NBA contract salary table at $62.59m. Compare reported salaries with the league cap and median salary."
 tags: ["NBA","Basketball","Player salaries","Salary cap"]
-hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Curry_and_James%2C_Team_USA%2C_Olympic_Games_2024.jpg/1920px-Curry_and_James%2C_Team_USA%2C_Olympic_Games_2024.jpg"
-hero_image_alt: "Stephen Curry and LeBron James playing for Team USA at the Paris 2024 Olympic Games, 3 August 2024; archival photograph."
-hero_image_credit: "Clément Bardot / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 3 August 2024."
-hero_image_source: "https://commons.wikimedia.org/wiki/File:Curry_and_James,_Team_USA,_Olympic_Games_2024.jpg"
+image: "/static/images/sport-covers/highest-paid-nba-players-2026-27.jpg"
+social_image: "/static/images/sport-covers/highest-paid-nba-players-2026-27.jpg"
+image_alt: "Stephen Curry and LeBron James playing for Team USA at the Paris 2024 Olympic Games, 3 August 2024; archival photograph."
+image_credit: "Clément Bardot / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 3 August 2024."
+image_source: "https://commons.wikimedia.org/wiki/File:Curry_and_James,_Team_USA,_Olympic_Games_2024.jpg"
 require_pinned_hero: true
 sources:
 - title: "Basketball-Reference, 2026/27 NBA player contracts"

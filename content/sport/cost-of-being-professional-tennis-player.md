@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "Travel, coaching and accommodation can consume a large share of tennis prize money. Compare illustrative annual touring budgets and actual 2026 Grand Slam payouts."
 meta_description: "Travel, coaching and accommodation can consume a large share of tennis prize money. Compare illustrative annual touring budgets and actual 2026 Grand Slam payouts."
 tags: ["tennis-finance","player-costs","prize-money"]
-hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/ATP_Challenger_Tour_Tournaments_%2851748767809%29.jpg/1920px-ATP_Challenger_Tour_Tournaments_%2851748767809%29.jpg"
-hero_image_alt: "A player serves beside the ATP Challenger Tour net sign at a grass-court Challenger event, 2021; archival photograph of the tour level where many professionals start."
-hero_image_credit: "Chris Czermak / Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0); resized archival photograph, 2021."
-hero_image_source: "https://commons.wikimedia.org/wiki/File:ATP_Challenger_Tour_Tournaments_(51748767809).jpg"
+image: "/static/images/sport-covers/cost-of-being-professional-tennis-player.jpg"
+social_image: "/static/images/sport-covers/cost-of-being-professional-tennis-player.jpg"
+image_alt: "A player serves beside the ATP Challenger Tour net sign at a grass-court Challenger event, 2021; archival photograph of the tour level where many professionals start."
+image_credit: "Chris Czermak / Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0); resized archival photograph, 2021."
+image_source: "https://commons.wikimedia.org/wiki/File:ATP_Challenger_Tour_Tournaments_(51748767809).jpg"
 require_pinned_hero: true
 sources:
 - title: "ATP Tour: US Open 2026 prize-money breakdown"

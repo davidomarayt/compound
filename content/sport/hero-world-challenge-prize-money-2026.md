@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "Scottie Scheffler earned $1m (≈ €925,840) at Albany on 6 December. See the PGA Tour’s final payouts for all 19 finishers, including tied positions."
 meta_description: "Scottie Scheffler won $1 million at the 2026 Hero World Challenge. See the official final prize money for all 19 finishers in dollars and euros."
 tags: ["news","golf","golf-finance","hero-world-challenge","prize-money"]
-hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Albany%2C_Nassau_-_panoramio.jpg/1920px-Albany%2C_Nassau_-_panoramio.jpg"
-hero_image_alt: "Aerial view of the Albany resort and golf course, the Hero World Challenge venue in New Providence, Bahamas, taken from an aircraft on 8 May 2011; archival photograph."
-hero_image_credit: "Oscar Flowers / Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0); resized archival photograph, 8 May 2011."
-hero_image_source: "https://commons.wikimedia.org/wiki/File:Albany,_Nassau_-_panoramio.jpg"
+image: "/static/images/sport-covers/hero-world-challenge-prize-money-2026.jpg"
+social_image: "/static/images/sport-covers/hero-world-challenge-prize-money-2026.jpg"
+image_alt: "Aerial view of the Albany resort and golf course, the Hero World Challenge venue in New Providence, Bahamas, taken from an aircraft on 8 May 2011; archival photograph."
+image_credit: "Oscar Flowers / Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0); resized archival photograph, 8 May 2011."
+image_source: "https://commons.wikimedia.org/wiki/File:Albany,_Nassau_-_panoramio.jpg"
 require_pinned_hero: true
 sources:
 - title: "PGA Tour — final player-by-player payouts, 6 December 2026"

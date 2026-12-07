@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "The NFL cap has crossed $300m (≈ €277.75m) per club for the first time. Explore the history, contract accounting, signing bonuses and the difference between cash paid and cap charges."
 meta_description: "The NFL cap has crossed $300m per club for the first time. Explore the history, contract accounting, signing bonuses and the difference between cash paid and cap charges."
 tags: ["nfl-finance","american-football","salary-cap","explainer"]
-hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/SoFi_%2852372640610%29.jpg/1920px-SoFi_%2852372640610%29.jpg"
-hero_image_alt: "Aerial view of SoFi Stadium in Inglewood, California, home of the Los Angeles Rams and Chargers, 8 September 2022; archival photograph."
-hero_image_credit: "Ron Reiring from Inland Empire of Southern California, USA / Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0); resized archival photograph, 8 September 2022."
-hero_image_source: "https://commons.wikimedia.org/wiki/File:SoFi_(52372640610).jpg"
+image: "/static/images/sport-covers/nfl-salary-cap-2026-explained.jpg"
+social_image: "/static/images/sport-covers/nfl-salary-cap-2026-explained.jpg"
+image_alt: "Aerial view of SoFi Stadium in Inglewood, California, home of the Los Angeles Rams and Chargers, 8 September 2022; archival photograph."
+image_credit: "Ron Reiring from Inland Empire of Southern California, USA / Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0); resized archival photograph, 8 September 2022."
+image_source: "https://commons.wikimedia.org/wiki/File:SoFi_(52372640610).jpg"
 require_pinned_hero: true
 sources:
 - title: "NFL official salary-cap history"

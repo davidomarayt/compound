@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "Ticket sales are only one part of stadium economics. Explore hospitality, sponsorship, concerts and operating costs, including a transparent worked stadium model."
 meta_description: "Ticket sales are only one part of stadium economics. Explore hospitality, sponsorship, concerts and operating costs, including a transparent worked stadium model."
 tags: ["Stadium finance","Sports business","Ticketing","Hospitality"]
-hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Tottenham_Hotspur_Stadium_with_The_Tottenham_Experience%2C_February_2019.jpg/1920px-Tottenham_Hotspur_Stadium_with_The_Tottenham_Experience%2C_February_2019.jpg"
-hero_image_alt: "Tottenham Hotspur Stadium and the Tottenham Experience building on High Road, London, 15 February 2019; archival photograph."
-hero_image_credit: "Hzh / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 15 February 2019."
-hero_image_source: "https://commons.wikimedia.org/wiki/File:Tottenham_Hotspur_Stadium_with_The_Tottenham_Experience,_February_2019.jpg"
+image: "/static/images/sport-covers/how-sports-stadiums-make-money.jpg"
+social_image: "/static/images/sport-covers/how-sports-stadiums-make-money.jpg"
+image_alt: "Tottenham Hotspur Stadium and the Tottenham Experience building on High Road, London, 15 February 2019; archival photograph."
+image_credit: "Hzh / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 15 February 2019."
+image_source: "https://commons.wikimedia.org/wiki/File:Tottenham_Hotspur_Stadium_with_The_Tottenham_Experience,_February_2019.jpg"
 require_pinned_hero: true
 sources:
 - title: "Deloitte, 2026 Football Money League revenue breakdown"

@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "Compare published Irish golf club subscriptions for 2027, see worked annual budgets and calculate when membership may cost less than paying green fees."
 meta_description: "Compare published Irish golf club subscriptions for 2027, see worked annual budgets and calculate when membership may cost less than paying green fees."
 tags: ["Golf","Ireland","Membership","Personal finance"]
-hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/9/94/Royal_Dublin_Golf_Club_clubhouse_Geograph-2424110-by-Andrew-F-Shinie.jpg"
-hero_image_alt: "The clubhouse and course at Royal Dublin Golf Club, Bull Island, Dublin, 21 May 2011; archival photograph."
-hero_image_credit: "Andrew F Shinie / Wikimedia Commons, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0); resized archival photograph, 21 May 2011."
-hero_image_source: "https://commons.wikimedia.org/wiki/File:Royal_Dublin_Golf_Club_clubhouse_Geograph-2424110-by-Andrew-F-Shinie.jpg"
+image: "/static/images/sport-covers/cost-of-playing-golf-ireland-2027.jpg"
+social_image: "/static/images/sport-covers/cost-of-playing-golf-ireland-2027.jpg"
+image_alt: "The clubhouse and course at Royal Dublin Golf Club, Bull Island, Dublin, 21 May 2011; archival photograph."
+image_credit: "Andrew F Shinie / Wikimedia Commons, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0); resized archival photograph, 21 May 2011."
+image_source: "https://commons.wikimedia.org/wiki/File:Royal_Dublin_Golf_Club_clubhouse_Geograph-2424110-by-Andrew-F-Shinie.jpg"
 require_pinned_hero: true
 sources:
 - title: "East Clare Golf Club, 2027 membership subscriptions"

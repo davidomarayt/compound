@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "The UFC announced $100,000 (≈ €92,584) performance and fight bonuses in 2026. See how contracted pay differs from public bonus announcements and what expenses can mean for a fighter’s income."
 meta_description: "The UFC announced $100,000 performance and fight bonuses in 2026. See how contracted pay differs from public bonus announcements and what expenses can mean for a fighter’s income."
 tags: ["UFC","MMA","Fighter pay","Sports finance"]
-hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/UFC-Octagon-USMCPhoto.jpg/1920px-UFC-Octagon-USMCPhoto.jpg"
-hero_image_alt: "The UFC Octagon canvas inside an arena before an event; undated U.S. Marine Corps photograph, archival."
-hero_image_credit: "U.S. Marine Corps / Wikimedia Commons, Public domain; resized archival photograph."
-hero_image_source: "https://commons.wikimedia.org/wiki/File:UFC-Octagon-USMCPhoto.jpg"
+image: "/static/images/sport-covers/how-much-ufc-fighters-get-paid.jpg"
+social_image: "/static/images/sport-covers/how-much-ufc-fighters-get-paid.jpg"
+image_alt: "The UFC Octagon canvas inside an arena before an event; undated U.S. Marine Corps photograph, archival."
+image_credit: "U.S. Marine Corps / Wikimedia Commons, Public domain; resized archival photograph."
+image_source: "https://commons.wikimedia.org/wiki/File:UFC-Octagon-USMCPhoto.jpg"
 require_pinned_hero: true
 sources:
 - title: "UFC — Riyadh performance bonuses, 5 December 2026"

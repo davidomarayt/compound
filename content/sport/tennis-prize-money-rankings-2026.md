@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "Alexander Zverev and Elena Rybakina led the late-November 2026 ATP and WTA prize-money tables. Compare reported tournament earnings and learn how prize money differs from take-home income."
 meta_description: "Alexander Zverev and Elena Rybakina led the late-November 2026 ATP and WTA prize-money tables. Compare reported tournament earnings and learn how prize money differs from take-home income."
 tags: ["Tennis","ATP","WTA","Prize money","2026"]
-hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Jannik_Sinner_vs_Richard_Gasquet%2C_2025_Roland_Garros%2C_2025-05-29_%2891%29.jpg/1920px-Jannik_Sinner_vs_Richard_Gasquet%2C_2025_Roland_Garros%2C_2025-05-29_%2891%29.jpg"
-hero_image_alt: "Jannik Sinner plays Richard Gasquet at the 2025 French Open, Roland Garros, 29 May 2025; archival photograph."
-hero_image_credit: "Like tears in rain / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 29 May 2025."
-hero_image_source: "https://commons.wikimedia.org/wiki/File:Jannik_Sinner_vs_Richard_Gasquet,_2025_Roland_Garros,_2025-05-29_(91).jpg"
+image: "/static/images/sport-covers/tennis-prize-money-rankings-2026.jpg"
+social_image: "/static/images/sport-covers/tennis-prize-money-rankings-2026.jpg"
+image_alt: "Jannik Sinner plays Richard Gasquet at the 2025 French Open, Roland Garros, 29 May 2025; archival photograph."
+image_credit: "Like tears in rain / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 29 May 2025."
+image_source: "https://commons.wikimedia.org/wiki/File:Jannik_Sinner_vs_Richard_Gasquet,_2025_Roland_Garros,_2025-05-29_(91).jpg"
 require_pinned_hero: true
 sources:
 - title: "ATP Tour, prize-money leaders, 30 November 2026 table"

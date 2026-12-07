@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "Irish rugby's central-contract arrangements changed in August 2026. Individual salaries remain private, but the funding model and public accounts explain how professional players are paid."
 meta_description: "Irish rugby's central-contract arrangements changed in August 2026. Individual salaries remain private, but the funding model and public accounts explain how professional players are paid."
 tags: ["rugby-finance","irfu","player-salaries","central-contracts"]
-hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Ireland_vs_Romania_rugby_match.jpg/1920px-Ireland_vs_Romania_rugby_match.jpg"
-hero_image_alt: "Ireland play Romania in a rugby international at Lansdowne Road, Dublin, 26 November 2005; archival photograph."
-hero_image_credit: "Joe Wicklow from Wicklow, Ireland / Wikimedia Commons, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0); resized archival photograph, 26 November 2005."
-hero_image_source: "https://commons.wikimedia.org/wiki/File:Ireland_vs_Romania_rugby_match.jpg"
+image: "/static/images/sport-covers/irish-rugby-player-salaries-central-contracts.jpg"
+social_image: "/static/images/sport-covers/irish-rugby-player-salaries-central-contracts.jpg"
+image_alt: "Ireland play Romania in a rugby international at Lansdowne Road, Dublin, 26 November 2005; archival photograph."
+image_credit: "Joe Wicklow from Wicklow, Ireland / Wikimedia Commons, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0); resized archival photograph, 26 November 2005."
+image_source: "https://commons.wikimedia.org/wiki/File:Ireland_vs_Romania_rugby_match.jpg"
 require_pinned_hero: true
 sources:
 - title: "IRFU announcement of national player contract funding change"

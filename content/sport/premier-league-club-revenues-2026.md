@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "Liverpool led English clubs in Deloitte’s 2026 Football Money League, with €836.1 million of 2024/25 revenue. Compare the top 15 English clubs and their sources of income."
 meta_description: "Liverpool led English clubs in Deloitte’s 2026 Football Money League, with €836.1 million of 2024/25 revenue. Compare the top 15 English clubs and their sources of income."
 tags: ["Premier League","Football finance","Club revenue","Deloitte"]
-hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Emirates_Stadium_2016.jpg/1920px-Emirates_Stadium_2016.jpg"
-hero_image_alt: "Exterior of the Emirates Stadium, Arsenal's ground in London, 11 April 2016; archival photograph."
-hero_image_credit: "Photo2023 / Wikimedia Commons, CC0 (https://creativecommons.org/publicdomain/zero/1.0/deed.en); resized archival photograph, 11 April 2016."
-hero_image_source: "https://commons.wikimedia.org/wiki/File:Emirates_Stadium_2016.jpg"
+image: "/static/images/sport-covers/premier-league-club-revenues-2026.jpg"
+social_image: "/static/images/sport-covers/premier-league-club-revenues-2026.jpg"
+image_alt: "Exterior of the Emirates Stadium, Arsenal's ground in London, 11 April 2016; archival photograph."
+image_credit: "Photo2023 / Wikimedia Commons, CC0 (https://creativecommons.org/publicdomain/zero/1.0/deed.en); resized archival photograph, 11 April 2016."
+image_source: "https://commons.wikimedia.org/wiki/File:Emirates_Stadium_2016.jpg"
 require_pinned_hero: true
 sources:
 - title: "Deloitte, 2026 Football Money League press release (22 January 2026)"

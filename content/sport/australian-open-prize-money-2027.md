@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "The Melbourne Grand Slam runs from 10–31 January 2027. The latest verified published prize schedule is the record A$111.5m (≈ €67.81m) 2026 pool; the 2027 figure is not assumed."
 meta_description: "The Melbourne Grand Slam runs from 10–31 January 2027. The latest verified published prize schedule is the record A$111.5m 2026 pool; the 2027 figure is not assumed."
 tags: ["tennis","tennis-finance","australian-open","prize-money","2027"]
-hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Rod_Laver_Arena_Melbourne_Park_Australian_Open_2023_quarter_final_dusk.jpg/1920px-Rod_Laver_Arena_Melbourne_Park_Australian_Open_2023_quarter_final_dusk.jpg"
-hero_image_alt: "Rod Laver Arena at Melbourne Park during an Australian Open 2023 quarter-final at dusk, 25 January 2023; archival photograph."
-hero_image_credit: "Gracchus250 / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 25 January 2023."
-hero_image_source: "https://commons.wikimedia.org/wiki/File:Rod_Laver_Arena_Melbourne_Park_Australian_Open_2023_quarter_final_dusk.jpg"
+image: "/static/images/sport-covers/australian-open-prize-money-2027.jpg"
+social_image: "/static/images/sport-covers/australian-open-prize-money-2027.jpg"
+image_alt: "Rod Laver Arena at Melbourne Park during an Australian Open 2023 quarter-final at dusk, 25 January 2023; archival photograph."
+image_credit: "Gracchus250 / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 25 January 2023."
+image_source: "https://commons.wikimedia.org/wiki/File:Rod_Laver_Arena_Melbourne_Park_Australian_Open_2023_quarter_final_dusk.jpg"
 require_pinned_hero: true
 sources:
 - title: "Australian Open — 2027 dates announcement"

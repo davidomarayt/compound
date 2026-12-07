@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "Deloitte projects at least $3 billion (≈ €2.78bn) in global elite women's sports revenue in 2026. Examine the commercial, matchday and broadcast components and their financial implications."
 meta_description: "Deloitte projects at least $3 billion in global elite women's sports revenue in 2026. Examine the commercial, matchday and broadcast components and their financial implications."
 tags: ["sport-business","sports-business","womens-sport","revenue","sponsorship"]
-hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/3/34/Republic_of_Ireland_national_football_team_in_Oregon_2012.jpg"
-hero_image_alt: "Republic of Ireland women's football team players after a friendly against the United States in Portland, Oregon, 28 November 2012; archival photograph."
-hero_image_credit: "Hmlarson / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 28 November 2012."
-hero_image_source: "https://commons.wikimedia.org/wiki/File:Republic_of_Ireland_national_football_team_in_Oregon_2012.jpg"
+image: "/static/images/sport-covers/womens-sport-revenue-2026.jpg"
+social_image: "/static/images/sport-covers/womens-sport-revenue-2026.jpg"
+image_alt: "Republic of Ireland women's football team players after a friendly against the United States in Portland, Oregon, 28 November 2012; archival photograph."
+image_credit: "Hmlarson / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 28 November 2012."
+image_source: "https://commons.wikimedia.org/wiki/File:Republic_of_Ireland_national_football_team_in_Oregon_2012.jpg"
 require_pinned_hero: true
 sources:
 - title: "Deloitte — 2026 women's elite sports revenues forecast, 8 April"

@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "January’s window operates under the Premier League’s new squad cost and financial resilience system. Understand the 85% threshold, cash, transfer accounting and what spending headroom actually means."
 meta_description: "January’s window operates under the Premier League’s new squad cost and financial resilience system. Understand the 85% threshold, cash, transfer accounting and what spending headroom actually means."
 tags: ["news","football","football-finance","premier-league","transfers"]
-hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/London_Stamford_Bridge.jpg/1920px-London_Stamford_Bridge.jpg"
-hero_image_alt: "Aerial view of Stamford Bridge, Chelsea's stadium in London, 9 September 2023; archival photograph."
-hero_image_credit: "Arne Müseler / Wikimedia Commons, CC BY-SA 3.0 de (https://creativecommons.org/licenses/by-sa/3.0/de/deed.en); resized archival photograph, 9 September 2023."
-hero_image_source: "https://commons.wikimedia.org/wiki/File:London_Stamford_Bridge.jpg"
+image: "/static/images/sport-covers/january-transfer-window-2027-spending-rules.jpg"
+social_image: "/static/images/sport-covers/january-transfer-window-2027-spending-rules.jpg"
+image_alt: "Aerial view of Stamford Bridge, Chelsea's stadium in London, 9 September 2023; archival photograph."
+image_credit: "Arne Müseler / Wikimedia Commons, CC BY-SA 3.0 de (https://creativecommons.org/licenses/by-sa/3.0/de/deed.en); resized archival photograph, 9 September 2023."
+image_source: "https://commons.wikimedia.org/wiki/File:London_Stamford_Bridge.jpg"
 require_pinned_hero: true
 sources:
 - title: "Premier League — confirmed winter transfer window dates"

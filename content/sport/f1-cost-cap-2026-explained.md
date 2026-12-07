@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "Formula 1's 2026 financial regulations set a $215m (≈ €199.06m) base cap for relevant team costs, with adjustments and important exclusions. Learn what the limit does and does not cover."
 meta_description: "Formula 1's 2026 financial regulations set a $215m base cap for relevant team costs, with adjustments and important exclusions. Learn what the limit does and does not cover."
 tags: ["f1-finance","formula-1","cost-cap","explainer"]
-hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Red_Bull_Racing_factory_entrance.jpg/1920px-Red_Bull_Racing_factory_entrance.jpg"
-hero_image_alt: "Entrance to the Red Bull Racing factory in Milton Keynes, 6 March 2013; archival photograph of a Formula 1 team headquarters."
-hero_image_credit: "Morio / Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0); resized archival photograph, 6 March 2013."
-hero_image_source: "https://commons.wikimedia.org/wiki/File:Red_Bull_Racing_factory_entrance.jpg"
+image: "/static/images/sport-covers/f1-cost-cap-2026-explained.jpg"
+social_image: "/static/images/sport-covers/f1-cost-cap-2026-explained.jpg"
+image_alt: "Entrance to the Red Bull Racing factory in Milton Keynes, 6 March 2013; archival photograph of a Formula 1 team headquarters."
+image_credit: "Morio / Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0); resized archival photograph, 6 March 2013."
+image_source: "https://commons.wikimedia.org/wiki/File:Red_Bull_Racing_factory_entrance.jpg"
 require_pinned_hero: true
 sources:
 - title: "FIA 2026 team financial regulations, issue 06, Articles D4–D6"

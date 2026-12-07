@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "UFC 335 is scheduled for 12 December. The fighters’ contractual pay remains private; TKO’s reported financial results explain the business backdrop to the event."
 meta_description: "UFC 335 is scheduled for 12 December. The fighters’ contractual pay remains private; TKO’s reported financial results explain the business backdrop to the event."
 tags: ["news","mma","mma-finance","ufc","ufc-335","fighter-pay"]
-hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Charles_Oliveira_UFC_%2851605799370%29.jpg/1920px-Charles_Oliveira_UFC_%2851605799370%29.jpg"
-hero_image_alt: "Charles Oliveira at a training gym, 5 October 2021; archival photograph, not UFC 335."
-hero_image_credit: "Renan Silva / Wikimedia Commons, Public domain; resized archival photograph, 5 October 2021."
-hero_image_source: "https://commons.wikimedia.org/wiki/File:Charles_Oliveira_UFC_(51605799370).jpg"
+image: "/static/images/sport-covers/ufc-335-fighter-payouts-oliveira-lopes.jpg"
+social_image: "/static/images/sport-covers/ufc-335-fighter-payouts-oliveira-lopes.jpg"
+image_alt: "Charles Oliveira at a training gym, 5 October 2021; archival photograph, not UFC 335."
+image_credit: "Renan Silva / Wikimedia Commons, Public domain; resized archival photograph, 5 October 2021."
+image_source: "https://commons.wikimedia.org/wiki/File:Charles_Oliveira_UFC_(51605799370).jpg"
 require_pinned_hero: true
 sources:
 - title: "UFC — UFC 335 official event listing"

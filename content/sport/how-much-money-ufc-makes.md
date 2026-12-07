@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "TKO reported $1.456bn (≈ €1.35bn) of UFC revenue and $820.2m of adjusted EBITDA for the first nine months of 2026. See the business's four main revenue sources."
 meta_description: "TKO reported $1.456bn of UFC revenue and $820.2m of adjusted EBITDA for the first nine months of 2026. See the business's four main revenue sources."
 tags: ["mma-finance","ufc","sports-business","financial-results"]
-hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/T-Mobile_Arena_in_Las_Vegas.jpg/1920px-T-Mobile_Arena_in_Las_Vegas.jpg"
-hero_image_alt: "T-Mobile Arena in Las Vegas, a regular UFC event venue, at night on 23 November 2017; archival photograph."
-hero_image_credit: "CrispyCream27 / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 23 November 2017."
-hero_image_source: "https://commons.wikimedia.org/wiki/File:T-Mobile_Arena_in_Las_Vegas.jpg"
+image: "/static/images/sport-covers/how-much-money-ufc-makes.jpg"
+social_image: "/static/images/sport-covers/how-much-money-ufc-makes.jpg"
+image_alt: "T-Mobile Arena in Las Vegas, a regular UFC event venue, at night on 23 November 2017; archival photograph."
+image_credit: "CrispyCream27 / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 23 November 2017."
+image_source: "https://commons.wikimedia.org/wiki/File:T-Mobile_Arena_in_Las_Vegas.jpg"
 require_pinned_hero: true
 sources:
 - title: "TKO Q3 2026 results, segment reporting and adjusted EBITDA"

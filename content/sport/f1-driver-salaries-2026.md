@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "Max Verstappen and Lewis Hamilton lead RacingNews365’s 2026 salary estimates. Compare reported base pay across the grid, with an explanation of what is not disclosed."
 meta_description: "Max Verstappen and Lewis Hamilton lead RacingNews365’s 2026 salary estimates. Compare reported base pay across the grid, with an explanation of what is not disclosed."
 tags: ["Formula 1","Driver salaries","Sports finance","2026"]
-hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/2024_British_Grand_Prix%2C_Verstappen_%283%29.jpg/1920px-2024_British_Grand_Prix%2C_Verstappen_%283%29.jpg"
-hero_image_alt: "Max Verstappen driving his Red Bull at the 2024 British Grand Prix, Silverstone, 6 July 2024; archival photograph."
-hero_image_credit: "Jen Ross / Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0); resized archival photograph, 6 July 2024."
-hero_image_source: "https://commons.wikimedia.org/wiki/File:2024_British_Grand_Prix,_Verstappen_(3).jpg"
+image: "/static/images/sport-covers/f1-driver-salaries-2026.jpg"
+social_image: "/static/images/sport-covers/f1-driver-salaries-2026.jpg"
+image_alt: "Max Verstappen driving his Red Bull at the 2024 British Grand Prix, Silverstone, 6 July 2024; archival photograph."
+image_credit: "Jen Ross / Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0); resized archival photograph, 6 July 2024."
+image_source: "https://commons.wikimedia.org/wiki/File:2024_British_Grand_Prix,_Verstappen_(3).jpg"
 require_pinned_hero: true
 sources:
 - title: "RacingNews365, estimated driver salaries, 4 February 2026"
