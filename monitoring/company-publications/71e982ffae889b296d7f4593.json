@@ -1,0 +1,94 @@
+{
+  "story_fingerprint": "71e982ffae889b296d7f4593",
+  "story_key": "SAIC-2026-10-30-bookings-margin-growth",
+  "date": "2026-12-07",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "Science Applications International Corporation",
+  "ticker": "SAIC",
+  "thesis": "SAIC's margin expansion, cash generation and higher profit guidance improve the per-share case, but a 0.8 trailing book-to-bill ratio and a modestly lower total backlog make funded award replenishment the decisive growth test.",
+  "article_path": "content/wealth/saic-bookings-margin-growth.md",
+  "canonical_url": "https://compound.ie/wealth/saic-bookings-margin-growth/",
+  "profile_url": null,
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1571123/000157112326000154/saic12032026ex991earningsr.htm",
+    "https://www.sec.gov/Archives/edgar/data/1571123/000157112326000157/saic-20261030.htm"
+  ],
+  "claim_checks": [
+    "Issuer identity verified as Science Applications International Corporation, CIK 1571123. Form 10-Q accession 0001571123-26-000157 was filed 3 December 2026 and covers the quarter ended 30 October 2026.",
+    "Quarterly revenue was $1.932bn versus $1.866bn, a calculated 3.536% increase; management attributed $14m to the SilverEdge acquisition and calculated organic growth of approximately 3%.",
+    "Operating income was $154m versus $128m; reported operating margins were 8.0% and 6.9%. Net income was $97m versus $78m, while diluted EPS was $2.27 versus $1.69 on 42.7m versus 46.1m diluted shares.",
+    "Quarterly operating cash flow was $169m versus $129m and company-defined free cash flow was $160m versus $135m. Management's working-capital and payment-timing explanations are clearly attributed rather than presented as recurring economics.",
+    "Quarterly bookings were approximately $2.0bn and book-to-bill was 1.0; trailing book-to-bill was 0.8. Total backlog declined 1.843% to $22.205bn; funded backlog rose 19.093% to $4.254bn and unfunded backlog fell 5.769% to $17.951bn.",
+    "Nine-month operating cash flow was $442m; repurchases were $292m and dividends were $48m. Current and long-term debt totalled $2.478bn against $195m cash.",
+    "Approximately $7.375bn revenue, $770m adjusted EBITDA, $11.50 adjusted EPS and above-$600m free cash flow are explicitly labelled management guidance; forward non-GAAP reconciliation limitations are disclosed."
+  ],
+  "direct_source_inspection": {
+    "status": "completed",
+    "date": "2026-12-07",
+    "method": "The complete official earnings exhibit and Form 10-Q were downloaded and read directly, including revenue, bookings, backlog definitions, cash flow, debt, buybacks and forward non-GAAP guidance.",
+    "downloaded_primary_document_sha256": {
+      "saic-release.html": "1ae125d374f4193dff7a6cf97a9264ea8f7c041b4dc537843f8575e6be4269b8",
+      "saic-10q.html": "5618c446b10d80ed3ce22f7a9a9d536bd377432ca5149e61ceed98841b39c95d"
+    }
+  },
+  "deduplication": {
+    "status": "checked",
+    "checked_sources": ["EDITORIAL_TOPIC_INDEX.md", "CONTENT_INVENTORY.md", "data/content-inventory.json", "live Compound site and past 14 days of posts", "actual related content files", "recent company-publication and workflow records", "current open and recently merged pull requests", "current publishing and earnings-monitor workflow runs"],
+    "finding": "No SAIC company analysis or stock profile exists, and no active workflow answers the margin-versus-bookings question. No profile link was invented."
+  },
+  "candidate_review": [
+    "Selected Samsara: revenue and ARR growth versus quarterly cash conversion, equity compensation and dilution.",
+    "Selected SAIC: margin and guidance gains versus a below-one trailing book-to-bill ratio and total-backlog decline.",
+    "Selected Lands' End: transaction-driven GAAP earnings versus near-break-even adjusted profit, inventory and borrowing.",
+    "Salesforce, Docusign, UiPath, Kroger, Dollar General, Ulta and Marvell were screened out because recent Compound coverage already addressed the relevant event or search intent.",
+    "Veeva, SentinelOne, ServiceTitan, PagerDuty, PVH and Toro were screened; the selected set offered stronger distinct questions, evidence and sector rotation.",
+    "OpenAI and Revolut were excluded because a separate 7 December held-research PR already occupies those fingerprints pending compliant imagery."
+  ],
+  "image": {
+    "original_sha256": "7970be10bdb55b1d271b116f44653a001ecb93f76c3a046c4cff62bbe9c04b16",
+    "sha256": "93cee6c7227f5e80d62749a3df1ea11d7b714a66e92fbb4b63ca4134c720dcbf",
+    "dimensions": [1600, 900],
+    "bytes": 503267,
+    "original_dimensions": [3921, 2940],
+    "source": "https://commons.wikimedia.org/wiki/File:SAIC_office_building_in_California,_Maryland.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/d/d8/SAIC_office_building_in_California%2C_Maryland.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Harrison Keely, via Wikimedia Commons. CC BY 4.0. Archival photograph taken 22 November 2024; resized and cropped.",
+    "photographer": "Harrison Keely",
+    "capture_date": "2024-11-22",
+    "asset_path": "compound/site/static/images/evergreen/saic-bookings-margin-growth.jpg",
+    "original_visually_inspected": true,
+    "final_asset_visually_inspected": true,
+    "rendered_hero_and_social_pending": false,
+    "rendered_cover_verified": true,
+    "rendered_social_verified": true,
+    "rendered_social_dimensions": [1200, 675],
+    "rendered_social_bytes": 235070,
+    "rendered_social_sha256": "1546b5799a2c8b10853a7206e0554d455ae9acfc05b5b048cf499c39ec060ac6"
+  },
+  "checks": {
+    "body_word_count": 884,
+    "local_photo_metadata": "complete",
+    "arithmetic": "Recomputed independently with Decimal; units, periods, backlog composition, cash-flow definition and guidance labels checked.",
+    "standard_ads": "Current site-wide master switch is off under the 4 December 2026 repository policy; article does not override consent, placements or the master switch.",
+    "social_posting": "disabled",
+    "stock_profile": "No current SAIC profile exists; no profile URL invented."
+  },
+  "status": "ready_for_publication",
+  "publication_state": "pending",
+  "verified_live": false,
+  "human_reviewed": false,
+  "editorial_review_status": "pending",
+  "new_articles_published": 0,
+  "release_gates_pending": ["exact_head_ci", "merge", "production_deploy", "live_page_and_social_verification"],
+  "independent_editorial_qa": {
+    "status": "passed_prepublication",
+    "reviewer": "Separate claim-by-claim publication QA pass",
+    "human_reviewed": false,
+    "date": "2026-12-07",
+    "scope": "Primary-source identity, dates, units, GAAP/non-GAAP definitions, Decimal arithmetic, backlog and cash-flow interpretation, duplication, image licence, readability and internal-link review."
+  },
+  "article_sha256": "8cd3f42738a6369389668102cbd521c949e74fff003c5e0ed5b238fc8ee04e48"
+}

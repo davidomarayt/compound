@@ -1,0 +1,96 @@
+{
+  "story_fingerprint": "f3ed2cb7e19589d7a0118499",
+  "story_key": "IOT-2026-10-31-growth-cash-flow-stock-compensation",
+  "date": "2026-12-07",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "Samsara Inc.",
+  "ticker": "IOT",
+  "thesis": "Samsara's 30% revenue and ARR growth is producing GAAP operating leverage, but the latest quarter's 2% free-cash-flow growth, material stock compensation and rising diluted share count make per-share cash conversion the key test.",
+  "article_path": "content/wealth/samsara-growth-cash-flow-stock-compensation.md",
+  "canonical_url": "https://compound.ie/wealth/samsara-growth-cash-flow-stock-compensation/",
+  "profile_url": null,
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077098/samsaraepr-q32027.htm",
+    "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077098/iot-20261203.htm",
+    "https://www.sec.gov/Archives/edgar/data/1642896/000162828026060909/iot-20260801.htm"
+  ],
+  "claim_checks": [
+    "Issuer identity verified as Samsara Inc., CIK 1642896. Form 8-K accession 0001628280-26-077098 was filed 3 December 2026 and reports fiscal Q3 ended 31 October 2026.",
+    "Quarterly revenue was $541.164m versus $415.975m, a calculated 30.0953% increase; ending ARR was $2.2631bn versus $1.7451bn, reported by management as 30% growth.",
+    "GAAP operating income was $45.158m versus a $1.706m loss; calculated operating margins were 8.3446% and negative 0.4101%.",
+    "Operating cash flow was $64.088m versus $63.704m; free cash flow was $56.957m versus $55.845m, a calculated 1.9912% increase. Calculated FCF margins were 10.525% and 13.425%, consistent with the company's rounded 11% and 13%.",
+    "Nine-month free cash flow was $194.875m versus $145.729m, a calculated 33.7242% increase; calculated margins were 12.751% and 12.408%.",
+    "Stock-based compensation-related charges were $89.060m versus $81.513m, calculated as 16.457% and 19.596% of revenue. Diluted weighted-average shares rose 1.7168% to 595.693m; the article does not attribute the entire change to employee awards.",
+    "Fiscal Q4 and full-year revenue, margin and EPS figures are explicitly labelled management guidance rather than achieved results; ARR and large-customer figures are identified as management-defined operating metrics."
+  ],
+  "direct_source_inspection": {
+    "status": "completed",
+    "date": "2026-12-07",
+    "method": "The complete official earnings exhibit, Form 8-K and prior Form 10-Q were downloaded and read directly, including GAAP tables, cash-flow measures, operating-metric definitions, stock compensation and guidance.",
+    "downloaded_primary_document_sha256": {
+      "samsara-release.html": "a528f5e1921bece1bebfd41f3a87d43a6b95ff40ffd75454c33d0097b366650b",
+      "samsara-q2-10q.html": "0e04389c2166bbd146afd7f790879ae805abfa95fc48aa527259c383ee4b7aea"
+    }
+  },
+  "deduplication": {
+    "status": "checked",
+    "checked_sources": ["EDITORIAL_TOPIC_INDEX.md", "CONTENT_INVENTORY.md", "data/content-inventory.json", "live Compound site and past 14 days of posts", "actual related content files", "recent company-publication and workflow records", "current open and recently merged pull requests", "current publishing and earnings-monitor workflow runs"],
+    "finding": "No Samsara company analysis or stock profile exists, and no active workflow covers the revenue-versus-cash-conversion question. No profile link was invented."
+  },
+  "candidate_review": [
+    "Selected Samsara: revenue and ARR growth versus quarterly cash conversion, equity compensation and dilution.",
+    "Selected SAIC: margin and guidance gains versus a below-one trailing book-to-bill ratio and total-backlog decline.",
+    "Selected Lands' End: transaction-driven GAAP earnings versus near-break-even adjusted profit, inventory and borrowing.",
+    "Salesforce, Docusign, UiPath, Kroger, Dollar General, Ulta and Marvell were screened out because recent Compound coverage already addressed the relevant event or search intent.",
+    "Veeva, SentinelOne, ServiceTitan, PagerDuty, PVH and Toro were screened; the selected set offered stronger distinct questions, evidence and sector rotation.",
+    "OpenAI and Revolut were excluded because a separate 7 December held-research PR already occupies those fingerprints pending compliant imagery."
+  ],
+  "image": {
+    "original_sha256": "b212ccff1fccd195da973a0f71df603d0502a005b0ca3f7a4f5d55d5036d4b11",
+    "sha256": "540cba2aac0c9525a6b04a2750ef909df646e3024c09f57440d64482d1770e53",
+    "dimensions": [1600, 900],
+    "bytes": 280482,
+    "original_dimensions": [2048, 1536],
+    "source": "https://commons.wikimedia.org/wiki/File:Dashcams_P1210466.JPG",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/43/Dashcams_P1210466.JPG",
+    "license": "Public domain",
+    "license_url": null,
+    "credit": "Fernost, via Wikimedia Commons. Public domain. Archival photograph taken 30 July 2013; illustrative of connected-vehicle cameras, not identified as Samsara equipment; resized and cropped.",
+    "photographer": "Fernost",
+    "capture_date": "2013-07-30",
+    "asset_path": "compound/site/static/images/evergreen/samsara-growth-cash-flow-stock-compensation.jpg",
+    "subject_note": "Illustrative connected-vehicle dashcams; the pictured devices are not identified as Samsara products.",
+    "original_visually_inspected": true,
+    "final_asset_visually_inspected": true,
+    "rendered_hero_and_social_pending": false,
+    "rendered_cover_verified": true,
+    "rendered_social_verified": true,
+    "rendered_social_dimensions": [1200, 675],
+    "rendered_social_bytes": 123206,
+    "rendered_social_sha256": "b429645db3210de4b8363e64061f760d435a136057f5c43264b52e4401168470"
+  },
+  "checks": {
+    "body_word_count": 873,
+    "local_photo_metadata": "complete",
+    "arithmetic": "Recomputed independently with Decimal; units, periods, GAAP/non-GAAP labels, ARR definition and guidance language checked.",
+    "standard_ads": "Current site-wide master switch is off under the 4 December 2026 repository policy; article does not override consent, placements or the master switch.",
+    "social_posting": "disabled",
+    "stock_profile": "No current IOT profile exists; no profile URL invented."
+  },
+  "status": "ready_for_publication",
+  "publication_state": "pending",
+  "verified_live": false,
+  "human_reviewed": false,
+  "editorial_review_status": "pending",
+  "new_articles_published": 0,
+  "release_gates_pending": ["exact_head_ci", "merge", "production_deploy", "live_page_and_social_verification"],
+  "independent_editorial_qa": {
+    "status": "passed_prepublication",
+    "reviewer": "Separate claim-by-claim publication QA pass",
+    "human_reviewed": false,
+    "date": "2026-12-07",
+    "scope": "Primary-source identity, dates, units, GAAP/non-GAAP definitions, Decimal arithmetic, ARR caveats, duplication, image licence and truthful labelling, readability and internal-link review."
+  },
+  "article_sha256": "b673a85d7c1e2208bafb606997bfd100ec6fc97f4d543af2e6af649b37328c3a"
+}

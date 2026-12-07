@@ -1,0 +1,95 @@
+{
+  "story_fingerprint": "df0a5940ac86ae8107aa300e",
+  "story_key": "LE-2026-10-30-brand-gain-inventory-operating-profit",
+  "date": "2026-12-07",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "Lands' End, Inc.",
+  "ticker": "LE",
+  "thesis": "Lands' End's more-than-$321m annual GAAP profit outlook is dominated by a one-off brand joint-venture gain, while near-break-even adjusted profit, lower gross margin, higher inventory and ABL borrowing expose the operating challenge after the transaction.",
+  "article_path": "content/wealth/lands-end-inventory-brand-profit.md",
+  "canonical_url": "https://compound.ie/wealth/lands-end-inventory-brand-profit/",
+  "profile_url": null,
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/799288/000119312526485898/le-ex99_1.htm",
+    "https://www.sec.gov/Archives/edgar/data/799288/000119312526486951/le-20261030.htm"
+  ],
+  "claim_checks": [
+    "Issuer identity verified as Lands' End, Inc., CIK 799288. Form 10-Q accession 0001193125-26-486951 was filed 3 December 2026 and covers the 13 weeks ended 30 October 2026.",
+    "Quarterly revenue was $298.776m versus $317.487m, a calculated 5.8935% decline; US ecommerce fell 6.3% according to management.",
+    "Gross profit was $124.501m versus $164.474m and gross margin fell from 51.8% to 41.7%. Management attributed about 600 basis points to the new royalty and about 200 basis points to warehouse costs; the remaining movement is not assigned to a single cause.",
+    "Operating loss was $15.373m versus $16.767m income; net loss was $25.674m versus $5.164m income; adjusted EBITDA was $0.5m versus $30.3m. Equity-method income was $6.583m.",
+    "The first 39 weeks included a $491.622m pre-tax WHP transaction gain and $308.470m GAAP net income. Fiscal-year guidance is $321m-$325m GAAP net income, negative $2m to positive $2m adjusted net result and $34m-$38m adjusted EBITDA.",
+    "Inventory was $396.4m versus $347.6m, a calculated 14.04% increase. Nine-month operating cash use was $142.978m versus $15.181m, including $128.422m versus $81.400m inventory absorption.",
+    "The $300m WHP proceeds are presented as an investing cash inflow, not operating cash. ABL borrowings were $131m versus $75m and availability was $82.7m versus $115.1m.",
+    "Fiscal Q4 revenue, net income, adjusted EBITDA and expected warehouse-margin pressure are explicitly labelled management guidance rather than achieved results."
+  ],
+  "direct_source_inspection": {
+    "status": "completed",
+    "date": "2026-12-07",
+    "method": "The complete official earnings exhibit and Form 10-Q were downloaded and read directly, including the WHP transaction accounting, joint-venture economics, cash-flow statement, inventory, ABL borrowing and guidance.",
+    "downloaded_primary_document_sha256": {
+      "lands-release.html": "6f10773b48523b1c686a67126e48fdee9e226d90c0ca662cb5f22013109a9e90",
+      "lands-10q.html": "9b964d333ff3ff1b1a6dc235f05b0ba11cb4b142edc60a54ed5af7db2a98cdeb"
+    }
+  },
+  "deduplication": {
+    "status": "checked",
+    "checked_sources": ["EDITORIAL_TOPIC_INDEX.md", "CONTENT_INVENTORY.md", "data/content-inventory.json", "live Compound site and past 14 days of posts", "actual related content files", "recent company-publication and workflow records", "current open and recently merged pull requests", "current publishing and earnings-monitor workflow runs"],
+    "finding": "No Lands' End company analysis or stock profile exists, and no active workflow covers the brand-gain-versus-operating-economics question. No profile link was invented."
+  },
+  "candidate_review": [
+    "Selected Samsara: revenue and ARR growth versus quarterly cash conversion, equity compensation and dilution.",
+    "Selected SAIC: margin and guidance gains versus a below-one trailing book-to-bill ratio and total-backlog decline.",
+    "Selected Lands' End: transaction-driven GAAP earnings versus near-break-even adjusted profit, inventory and borrowing.",
+    "Salesforce, Docusign, UiPath, Kroger, Dollar General, Ulta and Marvell were screened out because recent Compound coverage already addressed the relevant event or search intent.",
+    "Veeva, SentinelOne, ServiceTitan, PagerDuty, PVH and Toro were screened; the selected set offered stronger distinct questions, evidence and sector rotation.",
+    "OpenAI and Revolut were excluded because a separate 7 December held-research PR already occupies those fingerprints pending compliant imagery."
+  ],
+  "image": {
+    "original_sha256": "486717c7546943c562d8d5c8b870e00589abe4e5e48068f598d3958e372efed2",
+    "sha256": "78f434fdfb3b8dc6c4e69ecb5b7a80843894fc75130e8c91a484264bc221be91",
+    "dimensions": [1600, 900],
+    "bytes": 300963,
+    "original_dimensions": [4000, 3000],
+    "source": "https://commons.wikimedia.org/wiki/File:Lands%27_End_logo_sign.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Lands%27_End_logo_sign.jpg",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Wikideas1, via Wikimedia Commons. CC0 1.0 public-domain dedication. Archival photograph taken 15 April 2024; resized and cropped.",
+    "photographer": "Wikideas1",
+    "capture_date": "2024-04-15",
+    "asset_path": "compound/site/static/images/evergreen/lands-end-inventory-brand-profit.jpg",
+    "original_visually_inspected": true,
+    "final_asset_visually_inspected": true,
+    "rendered_hero_and_social_pending": false,
+    "rendered_cover_verified": true,
+    "rendered_social_verified": true,
+    "rendered_social_dimensions": [1200, 675],
+    "rendered_social_bytes": 97116,
+    "rendered_social_sha256": "e6373c052160e015e4a9acd86bd70682f47ccd94fa3ec3ff57fcec7d63af0614"
+  },
+  "checks": {
+    "body_word_count": 942,
+    "local_photo_metadata": "complete",
+    "arithmetic": "Recomputed independently with Decimal; units, periods, transaction-gain presentation, adjusted measures, inventory and cash-flow classification checked.",
+    "standard_ads": "Current site-wide master switch is off under the 4 December 2026 repository policy; article does not override consent, placements or the master switch.",
+    "social_posting": "disabled",
+    "stock_profile": "No current LE profile exists; no profile URL invented."
+  },
+  "status": "ready_for_publication",
+  "publication_state": "pending",
+  "verified_live": false,
+  "human_reviewed": false,
+  "editorial_review_status": "pending",
+  "new_articles_published": 0,
+  "release_gates_pending": ["exact_head_ci", "merge", "production_deploy", "live_page_and_social_verification"],
+  "independent_editorial_qa": {
+    "status": "passed_prepublication",
+    "reviewer": "Separate claim-by-claim publication QA pass",
+    "human_reviewed": false,
+    "date": "2026-12-07",
+    "scope": "Primary-source identity, dates, units, GAAP/non-GAAP and transaction-gain presentation, Decimal arithmetic, liquidity interpretation, duplication, image licence, readability and internal-link review."
+  },
+  "article_sha256": "6149128d9fde75f313cc9fd6095e39cff662ab6e273127796bfe4e5c155af85a"
+}
