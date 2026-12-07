@@ -243,3 +243,10 @@ body.compound-tv-scroll-lock{overflow:hidden}
 .stocks-company .stock-inline-ad-label{margin:0 0 13px;font-size:10px;line-height:1.4;letter-spacing:.12em;text-transform:uppercase;color:#76696f}
 .stocks-company .stock-inline-ad .ad{margin:0;max-width:100%;overflow:hidden}
 @media(max-width:700px){.stocks-company .stock-inline-ad{margin:10px 0 4px;padding:18px 0 22px}}
+
+
+/* The single profile link includes the heading, summary and tile padding. */
+.ceo-profile-card{display:block;color:inherit;text-decoration:none}
+.ceo-profile-card:hover{border-color:#70443e;text-decoration:none}
+.ceo-profile-card:hover h2,.ceo-profile-card:focus-visible h2{text-decoration:underline;text-underline-offset:3px}
+.ceo-profile-card:focus-visible{outline:2px solid #70443e;outline-offset:3px}
