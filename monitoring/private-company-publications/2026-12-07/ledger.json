@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-07",
+  "status": "held_for_review",
+  "new_articles_verified_live": 0,
+  "canonical_updates_verified_live": 0,
+  "recovery": {
+    "company": "anthropic",
+    "profile_url": "/stocks/ant/",
+    "canonical_article_url": "https://compound.ie/news/anthropic-encryption-breakthrough/",
+    "fingerprint": "2026-12-05-joint-post-quantum-migration-statement",
+    "prior_pr": 401,
+    "recovery_pr": 413,
+    "commit": "9a6394a97e4619ce99adaa13422e81925fb4aed5",
+    "status": "deployed_partial_live_verification",
+    "ci_run": 47769002639,
+    "ci": {
+      "test": "success",
+      "performance": "success"
+    },
+    "source_urls": [
+      "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "https://www.anthropic.com/news/joint-statement-cryptography"
+    ],
+    "profile_update": "Two watchlist summary additions, existing canonical and ANT tags retained; public result not yet verified at ledger creation.",
+    "live_verification": {
+      "deployment_run": 47769730351,
+      "build": "success",
+      "deploy": "success",
+      "article_text": "verified in public reader; 7 December migration update visible",
+      "profile_backlink": "verified in public reader",
+      "cover": "JPEG viewed in public reader",
+      "social": "unverified; public reader could not retrieve WebP; local DNS failed",
+      "ads": "master switch disabled; raw HTML ad checks outstanding",
+      "site_verify_live": "failed on earnings hub wording",
+      "private_company_live_check": "skipped outdated flat ledger; fix proposed in PR 419"
+    }
+  },
+  "assignments": [
+    {
+      "company": "openai",
+      "profile_url": "/companies/openai/",
+      "fingerprint": "2026-12-01-california-state-ai-procurement-no-seat-floor",
+      "status": "held_for_review",
+      "draft": "openai-california-procurement.md",
+      "source_urls": [
+        "https://openai.com/index/expanding-ai-access-california-government/",
+        "https://www.cdt.ca.gov/newsroom/2026/12/california-department-of-technology-advances-responsible-generative-artificiai-intelligence-adoption-across-state-government/",
+        "https://www.gov.ca.gov/2026/06/29/governor-newsom-announces-a-first-of-its-kind-partnership-providing-anthropic-tools-to-state-agencies-and-improving-services-for-californians/"
+      ],
+      "claim_check": "December 1 finalized purchasing route, December 4 OpenAI announcement; 50% eligible usage discount/no floor, no booked revenue; examples hypothetical; $10,000 * .5 = $5,000, 200 * 40 - 5000 = $3,000.",
+      "blocker": "No compliant topic-specific photo verified. Capitol chamber weak relevance; press conference rights outside US unclear; raw asset fetch unavailable. Recovery: California Governor roundtable image has US-only public-domain rationale; Government Technology summit photographs lack verified reuse permission. No compliant image approved.",
+      "profile_update": null,
+      "canonical_article_url": null,
+      "actual_verified_live": false
+    },
+    {
+      "company": "anthropic",
+      "profile_url": "/stocks/ant/",
+      "status": "canonical_update_only",
+      "canonical_article_url": "https://compound.ie/news/anthropic-encryption-breakthrough/",
+      "actual_verified_live": false,
+      "reason": "Joint statement overlaps existing canonical; recovery PR 413; no separate duplicate."
+    },
+    {
+      "company": "revolut",
+      "profile_url": "/companies/revolut/",
+      "fingerprint": "2026-12-04-uk-clearbank-savings-promo-expiry",
+      "status": "held_for_review",
+      "draft": "revolut-savings-retention.md",
+      "source_urls": [
+        "https://www.revolut.com/legal/promo-rate-savings-26-terms-and-summary-box-clearbank/",
+        "https://www.revolut.com/news/revolut_launches_market_leading_5_boosted_savings_rate_for_new_uk_customers/",
+        "https://www.revolut.com/legal/clearbank-savings-summary-box/"
+      ],
+      "claim_check": "Specific UK ClearBank-linked promotion ends Dec 4; 5% variable on eligible first £25k; Nov 6 summary 3.15% Standard/Plus; no campaign outcome disclosed; 10k*.0185=185 illustrative annualized. Ordinary adult ClearBank-linked summary box effective Nov 6 explicitly confirms Standard/Plus 3.15%; promotional terms confirm automatic conversion on expiry. Eligible ClearBank deposits aggregate to £120,000 per person per bank, not per account.",
+      "blocker": "Logo-only source, press kit inaccessible, payment card not savings-specific; no approved cover. Recovery: inspected Olgierd 2019 CC BY 2.0 photo; Czech-koruna current-account screen is not UK savings. Reject. Press kit search did not yield an accessible relevant licensed photograph.",
+      "profile_update": null,
+      "canonical_article_url": null,
+      "actual_verified_live": false
+    }
+  ],
+  "qa": {
+    "duplicate_check": "Existing canonical updated rather than duplicated. Topic index, inventory, watchlist, related coverage and recent PRs checked. Full concurrent ledger review and independent final draft QA pending.",
+    "human_reviewed": false,
+    "ads": "Preserved December 4 owner-approved global AdSense-off experiment.",
+    "publication": "Scoped recovery candidate from PR 414. Exact-head test/performance, independent final editorial QA and post-deploy verification required. No live claim.",
+    "photo": "Original official press asset visually inspected via its direct URL. Release date 17 January 2022 verified, but capture date and asset-specific reuse scope not conclusively confirmed; old 0.70% rate visible. Remain draft until original metadata and rights are verified and social preview cannot mislead."
+  },
+  "articles": [
+    {
+      "company": "openai",
+      "slug": "openai",
+      "action": "new_article_candidate",
+      "story_fingerprint": "2026-12-01-california-state-ai-procurement-no-seat-floor",
+      "canonical_url": null,
+      "profile_url": "https://compound.ie/companies/openai/",
+      "status": "held_for_review",
+      "live_http_verified": false,
+      "blocker": "No compliant topic-specific photo verified. Capitol chamber weak relevance; press conference rights outside US unclear; raw asset fetch unavailable. Recovery: California Governor roundtable image has US-only public-domain rationale; Government Technology summit photographs lack verified reuse permission. No compliant image approved."
+    },
+    {
+      "company": "anthropic",
+      "slug": "anthropic",
+      "action": "substantive_canonical_update",
+      "canonical_url": "https://compound.ie/news/anthropic-encryption-breakthrough/",
+      "profile_url": "https://compound.ie/stocks/ant/",
+      "article_path": "content/wealth/anthropic-encryption-breakthrough.md",
+      "live_required_fingerprint": "The material new commitment is operational",
+      "status": "merged_pending_live_verification",
+      "live_http_verified": false,
+      "story_fingerprint": "2026-12-05-joint-post-quantum-migration-statement",
+      "primary_source_urls": [
+        "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+        "https://www.anthropic.com/news/joint-statement-cryptography"
+      ]
+    },
+    {
+      "company": "revolut",
+      "slug": "revolut",
+      "action": "new_article",
+      "event_date": "2026-12-04",
+      "story_fingerprint": "2026-12-04-uk-clearbank-savings-promo-expiry",
+      "article_path": "content/wealth/revolut-uk-savings-promotion-deposit-retention.md",
+      "canonical_url": "https://compound.ie/wealth/revolut-uk-savings-promotion-deposit-retention/",
+      "profile_url": "https://compound.ie/companies/revolut/",
+      "primary_source_urls": [
+        "https://www.revolut.com/legal/promo-rate-savings-26-terms-and-summary-box-clearbank/",
+        "https://www.revolut.com/legal/clearbank-savings-summary-box/",
+        "https://www.revolut.com/news/revolut_launches_market_leading_5_boosted_savings_rate_for_new_uk_customers/"
+      ],
+      "claim_checks": [
+        "Specific UK ClearBank-linked promotion ends Dec 4; 5% variable on eligible first £25k; Nov 6 summary 3.15% Standard/Plus; no campaign outcome disclosed; 10k*.0185=185 illustrative annualized. Ordinary adult ClearBank-linked summary box effective Nov 6 explicitly confirms Standard/Plus 3.15%; promotional terms confirm automatic conversion on expiry. Eligible ClearBank deposits aggregate to £120,000 per person per bank, not per account."
+      ],
+      "image_source": "https://www.revolut.com/news/revolut_launches_market_leading_savings_vault_product_offers_0_7_annual_interest_paid_daily/",
+      "photo_download_url": "https://assets.revolut.com/Brand/Retail/Marketing%202021/%20Saving%20Vaults%20EU%20Q4/AlicaRollout/UK%20Savings%20Vault%20Metal%20Campaign%20Assets/Press%20Images/Savings%20Vault%20Metal%20UK%20Press%20Image%202",
+      "image_license": "Official Revolut press asset candidate; media page offers branded assets for reuse, asset-specific confirmation pending",
+      "image_note": "Original official press asset visually inspected via its direct URL. Release date 17 January 2022 verified, but capture date and asset-specific reuse scope not conclusively confirmed; old 0.70% rate visible. Remain draft until original metadata and rights are verified and social preview cannot mislead.",
+      "profile_update": "Its specific UK ClearBank-linked 5% variable AER savings promotion ended on 4 December 2026; no campaign-level retention or deposit economics were disclosed.",
+      "status": "held_for_review",
+      "live_http_verified": false,
+      "human_reviewed": false,
+      "editorial_review_status": "pending",
+      "release_qa": "Rechecked promotion expiry, plan rates, protection, UK-only scope, arithmetic. Photo capture date and rights still require confirmation; no publication authorised until all gates pass."
+    }
+  ]
+}
