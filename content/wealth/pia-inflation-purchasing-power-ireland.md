@@ -90,7 +90,7 @@ This uses a hypothetical average account value, not the closing balance or a ret
 
 If a household starts with a €500 monthly budget, matching a hypothetical 3% price increase for 20 years would require about €903 per month at that point. That is the same purchasing-power contribution, not a requirement to contribute or a guarantee that wages will grow at that rate.
 
-A household starting with €1,000 per month is already at the proposed yearly maximum if it makes twelve such payments. Keeping that amount constant in real terms would eventually exceed an unchanged nominal €12,000 cap. This is a reason to consider the whole household savings plan, rather than assuming a single tax wrapper can always accommodate the same real contribution.
+One eligible individual starting with €1,000 per month into their own PIA is already at the proposed yearly maximum if they make twelve such payments. Keeping that amount constant in real terms would eventually exceed an unchanged nominal €12,000 cap. This is a reason to consider the whole household savings plan, rather than assuming a single tax wrapper can always accommodate the same real contribution.
 
 There is no need to assume an unused allowance can be carried forward or that withdrawals restore contribution room. See the [complete PIA rules guide](/wealth/personal-investment-account-ireland/) before modelling contributions.
 
