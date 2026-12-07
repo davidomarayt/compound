@@ -13,7 +13,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
 - Information and policy pages: 36
-- Main hubs: 24
+- Main hubs: 25
 - Public-company directory profiles: 515
 - Private-company directory profiles: 12
 - Draft or unpublished editorial files: 0
@@ -895,11 +895,12 @@ Each entry lives within its corresponding calculator page; it is not a second st
 - [What Can I Claim? Irish Supports & Tax Reliefs](https://compound.ie/what-can-i-claim/)
 - [What Can You Claim After Having a Baby in Ireland?](https://compound.ie/claim-having-a-baby/)
 
-## Site hubs and directories — 24
+## Site hubs and directories — 25
 
 - [American Football](https://compound.ie/sport/american-football/)
 - [Basketball](https://compound.ie/sport/basketball/)
 - [Boxing](https://compound.ie/sport/boxing/)
+- [CEO Profiles](https://compound.ie/stocks/profile/)
 - [Company Earnings and Financial Results](https://compound.ie/wealth/earnings/)
 - [Darts](https://compound.ie/sport/darts/)
 - [Football](https://compound.ie/sport/football/)
