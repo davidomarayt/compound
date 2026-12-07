@@ -38,7 +38,7 @@ sources:
 - title: 'HPRA. Illegal medicines detained in 2025; enforcement release, 24 March 2026.'
   url: https://www.hpra.ie/news-events/news/article/over-750-000-units-of-illegal-medicines-detained-by-the-hpra-in-2025
 ---
-<p class="glp-note">Evidence checked 14 September 2026. This article concerns adults and the Republic of Ireland. It is general information, not a recommendation to start, stop or choose a medicine.</p>
+<p class="glp-note">Core evidence checked 14 September 2026; Irish Wegovy tablet launch and funding context updated 7 December 2026. This article concerns adults and the Republic of Ireland. It is general information, not a recommendation to start, stop or choose a medicine.</p>
 
 <p>For someone considering treatment, the questions are fairly immediate. Will it help? What are the side effects? Is it covered? And what happens if paying for it becomes difficult?</p>
 <p>The public conversation about Ozempic, Wegovy and Mounjaro can move quickly past those questions. A striking weight-loss photograph tells one kind of story. An Irish reimbursement record or a clinical trial tells another, usually with more qualifications.</p>
@@ -48,6 +48,7 @@ sources:
 <p>This page is the central guide to the Compound GLP-1 cluster. Use the route that matches the question you actually have.</p>
 <ul>
 <li><strong>Considering treatment:</strong> <a href="/health/how-to-get-ozempic-ireland/">how regulated Ozempic access works in Ireland</a> and <a href="/health/wegovy-mounjaro-ozempic-cost-ireland/">what Wegovy, Mounjaro and Ozempic cost</a>.</li>
+<li><strong>New oral option:</strong> Novo Nordisk has announced an Irish launch on 1 January 2027 for prescription Wegovy tablets. See <a href="/news/wegovy-tablet-ireland-january-2027-launch/">the launch, reported wholesale prices and funding update</a> and <a href="/health/oral-glp-1-medicines-ireland/">our oral GLP-1 comparison</a>. Retail prices and tablet-specific HSE cover have not been verified. <a href="https://www.rte.ie/news/ireland/2026/1205/1601808-wegovy-tablet/">RTÉ, 5 December 2026</a>.</li>
 <li><strong>Paying for treatment:</strong> <a href="/health/glp1-hse-medical-card-ireland/">GLP-1 medicines, the HSE and Medical Card</a>.</li>
 <li><strong>Already taking one:</strong> <a href="/health/glp1-side-effects-when-to-seek-help/">side effects and warning signs</a> and <a href="/health/stopping-glp1-weight-regain/">what happens after stopping treatment</a>.</li>
 <li><strong>Pregnant or planning pregnancy:</strong> <a href="/health/glp1-pregnancy-ozempic-wegovy-mounjaro-ireland/">GLP-1s and pregnancy</a>.</li>
@@ -76,6 +77,7 @@ sources:
 <p>The HSE patient guidance accessed for this article lists <strong>Wegovy and Mounjaro as not covered</strong> by the medical card, Long-Term Illness or Drugs Payment schemes. It lists Ozempic cover for type 2 diabetes and restricted Saxenda cover for weight management. Coverage must be checked for the particular medicine and indication. <a href="https://www2.hse.ie/conditions/obesity/medicines/">HSE</a>.</p>
 <p>There is an important difference between a European authorisation, an Irish value-for-money assessment and a decision to fund treatment.</p>
 <p>The NCPE record for <strong>Wegovy</strong> states that the applicant withdrew the pricing and reimbursement application for the specified pre-filled-pen presentation in March 2025, so cost-effectiveness could not be established through that process. It would be misleading to describe that particular application simply as “still awaiting assessment”. <a href="https://www.ncpe.ie/semaglutide-wegovy/">NCPE: Wegovy</a>.</p>
+<p>A separate adult Wegovy assessment (HTA 25024) was completed on 13 October 2026 and recommended consideration for reimbursement, with affordability needing consideration. That is not an HSE funding approval and does not establish tablet reimbursement. <a href="https://www.ncpe.ie/semaglutide-wegovy-hta-id-25024/">October NCPE assessment</a>.</p>
 <p>For <strong>Mounjaro in weight management</strong>, the NCPE’s December 2025 recommendation was to consider reimbursement <strong>if cost-effectiveness could be improved relative to existing treatments</strong>. That conditional recommendation is not a promise of funded access or a confirmed start date. <a href="https://www.ncpe.ie/tirzepatide-mounjaro-hta-id-24024/">NCPE: Mounjaro</a>.</p>
 <p>If paying privately, ask for a written breakdown covering the prescribed dose, the quantity supplied, consultations, follow-up and any tests. Check whether a quoted “month” means four weeks or a calendar month. A lower starting-dose price may not describe the eventual cost of continuing treatment.</p>
 <p>This article does not give a single national retail price: that would imply more consistency than a patient should assume. The useful figure is the full cost of your proposed care, explained before you commit.</p>

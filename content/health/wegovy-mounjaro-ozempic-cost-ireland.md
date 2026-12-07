@@ -1,6 +1,6 @@
 ---
 title: 'How much do Wegovy, Mounjaro and Ozempic cost in Ireland?'
-seo_title: "Mounjaro, Wegovy & Ozempic Cost Ireland | Price per Pen 2026"
+seo_title: "Mounjaro, Wegovy & Ozempic Cost Ireland | Pens and Tablets"
 slug: wegovy-mounjaro-ozempic-cost-ireland
 pillar: health
 date: '2026-09-14'
@@ -42,7 +42,7 @@ sources:
 - title: 'HPRA: illegal medicines detained in 2025; safety warning, 24 March 2026.'
   url: https://www.hpra.ie/news-events/news/article/over-750-000-units-of-illegal-medicines-detained-by-the-hpra-in-2025
 ---
-<p class="glp-note">Originally checked 14 September 2026; selected pharmacy listings and HSE reimbursement guidance rechecked 6 December 2026. Republic of Ireland; adult treatment. Advertised prices are examples, not guaranteed quotes or a national price survey. This is general information, not a recommendation to start, switch or stop a medicine.</p>
+<p class="glp-note">Originally checked 14 September 2026; selected pharmacy listings and HSE reimbursement guidance rechecked 6 December 2026; oral Wegovy launch and reported wholesale prices added 7 December 2026. Republic of Ireland; adult treatment. Advertised prices are examples, not guaranteed quotes or a national price survey. This is general information, not a recommendation to start, switch or stop a medicine.</p>
 
 **Calculate the longer-term budget:** Our [GLP-1 Cost Calculator for Ireland](/glp1-cost-calculator-ireland/) lets you compare ongoing medication, consultations and monitoring costs over a period you choose. Check the [GLP-1 HSE and medical card funding guide](/health/glp1-hse-medical-card-ireland/) before assuming any private price will be reimbursed. The examples below are dated observations, not guaranteed current prices.
 
@@ -51,6 +51,12 @@ A price beginning with “from” can answer the wrong question. It tells you wh
 For someone paying privately, those details are not small print. They are the budget.
 
 **The short answer (selected listings rechecked 6 December 2026):** Laois Pharmacy lists an Ozempic starter pen at €130, a Wegovy 0.25 mg pen at €200–€204 across two published pages, and a Mounjaro 2.5 mg pen at €238. Healthwave lists Wegovy at €240–€295 and Mounjaro at €265–€585 depending on strength. Earlier McGorisks examples below retain their September date. These are advertised prescription medicine prices for financial comparison, not a purchase recommendation or confirmation of availability. Those are specific pharmacy listings—not interchangeable treatment options or typical prices for every dose. The higher-dose examples below reach €295 for Wegovy and €585 for Mounjaro. [Laois: Ozempic/Wegovy](https://laoispharmacy.com/ozempic-ireland/), [Laois: Mounjaro](https://laoispharmacy.com/mounjaro-ireland/), [Healthwave: Wegovy](https://healthwave.ie/pages/wegovy), [Healthwave: Mounjaro](https://healthwave.ie/pages/mounjaro).
+
+## How much will Wegovy tablets cost in Ireland in 2027?
+
+Novo Nordisk has announced a planned Irish pharmacy launch on 1 January 2027 for once-daily Wegovy tablets. The Journal reported wholesale prices of €127.25 for a 30-tablet pack of either 1.5 mg or 4 mg, €144.25 for 9 mg and €181.21 for 25 mg on 6 December. These are not retail prices or patient quotes; pharmacy charges and other costs may apply.
+
+Do not directly compare wholesale tablet prices with four-dose injection pen retail prices. A 30-tablet pack is not a 28-day supply. See our [Wegovy tablet launch and price guide](/news/wegovy-tablet-ireland-january-2027-launch/) for the dated wholesale table, reimbursement caveats and an example of how pack size affects annual budgeting. [RTÉ, 5 December](https://www.rte.ie/news/ireland/2026/1205/1601808-wegovy-tablet/); [The Journal, 6 December](https://jrnl-lambda-front.lambda.jrnl.ie/wegovy-pill-ireland-7249057-Dec2026/). Neither the new formulation nor its price establishes that switching treatment is medically appropriate.
 
 ## First, these are not three versions of the same prescription
 

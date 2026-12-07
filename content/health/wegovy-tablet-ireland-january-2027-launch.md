@@ -5,7 +5,7 @@ slug: wegovy-tablet-ireland-january-2027-launch
 canonical_path: /news/wegovy-tablet-ireland-january-2027-launch/
 pillar: health
 date: '2026-12-06'
-research_checked: '2026-12-06'
+research_checked: '2026-12-07'
 publication_status: published
 editorial_review_status: pending
 draft: false
@@ -85,6 +85,14 @@ One reason the tablet may be priced differently from injectable Wegovy is Irish 
 
 For current context on injections and other medicines, see [Wegovy, Mounjaro and Ozempic prices in Ireland](/health/wegovy-mounjaro-ozempic-cost-ireland/) and Compound's [GLP-1 cost calculator](/glp1-cost-calculator-ireland/).
 
+## How does a 30-tablet pack affect the annual budget?
+
+The reported wholesale prices cover 30 tablets. For a once-daily prescription, that is a 30-day supply, not a four-week pen or necessarily a calendar month.
+
+For illustration only, a hypothetical patient price of €200 per 30-day pack would average about €2,433 over 365 days if price and treatment remained unchanged (€200 × 365 ÷ 30). Starting without existing stock, purchasing 13 whole packs would cost €2,600 and leave 25 days' supply after day 365. Neither figure is a forecast of the Irish retail price or a recommendation about treatment duration. Additional consultations or monitoring are excluded.
+
+The [GLP-1 cost calculator](/glp1-cost-calculator-ireland/) models four-week and calendar-month charges. For a 30-day quote, use an approximate calendar-month equivalent (the quoted price × 365 ÷ 30 ÷ 12) rather than entering the pack price as a four-week cost. Confirm the actual dispensing arrangement with your pharmacy.
+
 ## Who can be prescribed the Wegovy pill?
 
 The European authorisation is for weight management, alongside a reduced-calorie diet and increased physical activity, in **adults** with either:
@@ -132,7 +140,7 @@ As of 6 December, we could not verify an HSE reimbursement approval specifically
 
 Novo Nordisk announced a **€432 million expansion** of its oral-medicine manufacturing facility in Monksland, Athlone, in March 2026. Its [company announcement](https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916508) describes more capacity to manufacture oral GLP-1 treatments for markets outside the United States.
 
-The expansion is expected to be completed in stages from **late 2027 into 2028**. Novo Nordisk did not confirm to RTÉ where the initial Irish-market tablets would be manufactured. The existence of the Athlone investment **does not establish that the January launch stock is produced there**.
+The expansion is expected to be completed in stages from **late 2027 into 2028**. [RTÉ reported](https://www.rte.ie/news/ireland/2026/1205/1601808-wegovy-tablet/) that it understood the tablets would be made at the Athlone site, but Novo Nordisk declined to confirm the manufacturing location. It is not yet established where the initial Irish-market packs will be manufactured. The existence of the Athlone investment **does not establish that the January launch stock is produced there**.
 
 ## Frequently asked questions
 
@@ -152,6 +160,16 @@ The tablet is expected to have a different cost structure, including zero-rated 
 
 Keep following the instructions for the product prescribed to you. A new oral option does not mean an automatic change is appropriate. Any decision about switching, dose escalation or other medicines belongs with your doctor or pharmacist.
 
-*Last checked: 6 December 2026. This is independent health news and consumer information, not medical advice or an advertisement for prescription medicines.*
+## Explore Compound's GLP-1 information
+
+- [GLP-1 medicines in Ireland: evidence and access](/health/glp1-medicines-ireland-rise-evidence/) — our central guide.
+- [Oral GLP-1 medicines: Wegovy, Rybelsus and Foundayo](/health/oral-glp-1-medicines-ireland/) — differences between oral medicines and approved uses.
+- [Semaglutide medicine guide](/health/medicines/semaglutide/) — how to distinguish Wegovy, Ozempic and Rybelsus.
+- [Irish GLP-1 costs](/health/wegovy-mounjaro-ozempic-cost-ireland/) and [treatment cost calculator](/glp1-cost-calculator-ireland/) — compare actual prescribed-treatment quotes.
+- [Medical card, DPS and HSE funding](/health/glp1-hse-medical-card-ireland/) — reimbursement and eligibility.
+
+For the manufacturing company's financial disclosures, see [Novo Nordisk stock and earnings research](/stocks/nvo/).
+
+*Launch, manufacturing and cost context updated 7 December 2026; original publication 6 December. This is independent health news and consumer information, not medical advice or an advertisement for prescription medicines.*
 
 *Cover: archival photograph of injectable Wegovy packs in 2024, **not** the new tablets. Photograph by [Nelson R. de Lima Filho](https://commons.wikimedia.org/wiki/File:Wegovy_-_Semaglutide.jpg), used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); cropped for editorial presentation.*

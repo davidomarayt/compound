@@ -20,6 +20,12 @@ That €250 difference is not caused by a different medicine price. It comes ent
 
 For treatment periods shorter or longer than one year, the calculator scales the number of billing periods proportionally. This is a planning convention designed to make scenarios comparable. Real billing dates can fall differently depending on when treatment starts, dispensing arrangements and provider practices.
 
+### What if I have a quote for 30 Wegovy tablets?
+
+The [Wegovy tablet launch update](/news/wegovy-tablet-ireland-january-2027-launch/) explains the announced 1 January 2027 Irish launch and reported wholesale prices. These are not confirmed retail quotes and should not be used as if they were the amount a patient will pay.
+
+A 30-tablet pack for a once-daily prescription is a 30-day supply. This calculator currently supports four-week and calendar-month billing, not exact 30-day pack purchases. To approximate the annual cost of an actual 30-day retail quote using the calendar-month option, multiply that quote by 365 ÷ 30 ÷ 12. This assumes a 365-day year and unchanged cost; actual purchases of whole packs and dispensing arrangements may differ. The calculator does not determine the dose or duration of treatment.
+
 ## What costs to include
 
 The medicine price is usually the largest number in a private treatment budget, but it may not be the only one. Some people may also face separate consultation, prescription, monitoring, delivery, administration or other service charges. Whether these apply depends on the provider and the individual arrangement.

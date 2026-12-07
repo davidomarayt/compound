@@ -47,6 +47,10 @@ For adults seeking weight-management treatment, the current position is specific
 
 For a private treatment budget, compare dated Irish pharmacy price examples in our [Wegovy, Mounjaro and Ozempic cost guide](/health/wegovy-mounjaro-ozempic-cost-ireland/) and calculate your costs with the [GLP-1 cost calculator](/glp1-cost-calculator-ireland/). The HSE's medicine guidance was rechecked on 6 December 2026; it still distinguishes Ozempic coverage for type 2 diabetes from the absence of routine cover for Wegovy and tirzepatide through the listed schemes. Check your circumstances with your pharmacist or prescriber.
 
+## Will the HSE cover Wegovy tablets when they launch?
+
+Novo Nordisk has announced 1 January 2027 as the Irish pharmacy launch date for oral Wegovy. No tablet-specific reimbursement decision has been verified as of 7 December. The October 2026 NCPE assessment of injectable Wegovy should not be confused with approval to fund the tablets. The existence of an oral product licence and a pharmacy launch date is not a medical-card, DPS or LTI entitlement. See the [Wegovy tablet launch and funding update](/news/wegovy-tablet-ireland-january-2027-launch/). [RTÉ](https://www.rte.ie/news/ireland/2026/1205/1601808-wegovy-tablet/); [NCPE, HTA 25024](https://www.ncpe.ie/semaglutide-wegovy-hta-id-25024/).
+
 ## The position at a glance
 
 <table class="glp-table">

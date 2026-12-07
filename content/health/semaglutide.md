@@ -42,7 +42,7 @@ medicine_conditions: ["obesity", "type-2-diabetes"]
 The EMA documents describe the EU authorisation. Local stock and reimbursement are separate questions. Use the exact product on your prescription and check with your prescriber before switching between products. [EMA: Ozempic](https://www.ema.europa.eu/en/medicines/human/EPAR/ozempic) · [EMA: Wegovy](https://www.ema.europa.eu/en/documents/product-information/wegovy-epar-product-information_en.pdf) · [EMA: Rybelsus](https://www.ema.europa.eu/en/medicines/human/EPAR/rybelsus)
 
 
-For Irish access, check [GLP-1 prices](/health/wegovy-mounjaro-ozempic-cost-ireland/) and [HSE coverage](/health/glp1-hse-medical-card-ireland/).
+For Irish access, check [GLP-1 prices](/health/wegovy-mounjaro-ozempic-cost-ireland/) and [HSE coverage](/health/glp1-hse-medical-card-ireland/). **Irish launch update, 7 December 2026:** Novo Nordisk told RTÉ that Wegovy tablets are due in Irish pharmacies on 1 January 2027. See the [Wegovy tablet launch guide](/news/wegovy-tablet-ireland-january-2027-launch/) for reported wholesale prices, prescription status and how the tablet differs from injections. Retail prices and tablet-specific reimbursement are not yet verified. [RTÉ](https://www.rte.ie/news/ireland/2026/1205/1601808-wegovy-tablet/).
 
 ### How do the tablets get absorbed?
 
