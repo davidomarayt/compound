@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 604 published articles and guides, 69 tools,
+**Included:** 607 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -312,6 +312,7 @@ For the complete register (including 510+ company profiles), open
 - [Keysight’s AI Orders Are Surging. How Much Growth Is Truly Organic?](https://compound.ie/wealth/keysight-ai-orders-capacity/) — **Wealth**
 - [Kroger’s digital business is growing. The grocery recovery is still the test.](https://compound.ie/wealth/kroger-digital-growth-grocery-recovery/) — **Wealth**
 - [Lam Research Earnings: Strong Growth Meets an Even Higher Bar](https://compound.ie/wealth/lam-research-earnings-growth-expectations/) — **Wealth**
+- [Lands' End expects $321m of annual profit. Why is adjusted profit near zero?](https://compound.ie/wealth/lands-end-inventory-brand-profit/) — **Wealth**
 - [Lansoprazole: what if my capsule or tablet looks different?](https://compound.ie/health/medicines/lansoprazole/) — **Health**
 - [LEGO has the cash for a €1 billion factory. What will Portugal have to deliver?](https://compound.ie/wealth/lego-portugal-capacity/) — **Wealth**
 - [LEGO's Las Vegas F1 Race Was a Marketing Spectacle. Can the 2027 Sets Convert It Into Sales?](https://compound.ie/wealth/lego-formula-one-las-vegas-race-2027-product-licensing-economics/) — **Wealth**
@@ -468,9 +469,11 @@ For the complete register (including 510+ company profiles), open
 - [Robinhood Hits Record Revenue as Prediction Markets Overtake Crypto—but Earnings Fall](https://compound.ie/wealth/robinhood-earnings-prediction-markets-profit/) — **Wealth**
 - [RSUs & Share Options Tax in Ireland: How the Tax Works](https://compound.ie/wealth/rsu-share-options-tax-ireland/) — **Wealth**
 - [Rural House Planning Permission Ireland: One-Off Houses & Local Need](https://compound.ie/wealth/rural-one-off-house-planning-ireland/) — **Wealth**
+- [SAIC raised profit guidance. Does a 0.8 book-to-bill ratio limit the growth case?](https://compound.ie/wealth/saic-bookings-margin-growth/) — **Wealth**
 - [Sale Agreed in Ireland: Survey, Valuation and Property Checks](https://compound.ie/wealth/sale-agreed-survey-valuation-ireland/) — **Wealth**
 - [Salesforce’s EPS rose while net profit fell. What did the $25bn buyback change?](https://compound.ie/wealth/salesforce-buyback-eps-debt/) — **Wealth**
 - [Same Fuel, 5.9% More Money: What October's Retail Figures Show About Irish Shopping Bills](https://compound.ie/news/irish-retail-sales-october-2026-value-vs-volume/) — **Wealth**
+- [Samsara grew revenue 30%. Why did quarterly free cash flow barely move?](https://compound.ie/wealth/samsara-growth-cash-flow-stock-compensation/) — **Wealth**
 - [Sandisk Earnings: AI Storage Surges as an Eight-for-One Split Approaches](https://compound.ie/wealth/sandisk-earnings-ai-storage-stock-split/) — **Wealth**
 - [Sanmina’s Revenue Jumped 79% After ZT. How Much of the Cash Conversion Is Durable?](https://compound.ie/wealth/sanmina-zt-cash-conversion/) — **Wealth**
 - [Saving for your child in Ireland: tax, ownership and what happens at 18](https://compound.ie/wealth/saving-for-your-child-ireland/) — **Wealth**
