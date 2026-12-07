@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-07",
+  "timezone": "Europe/Dublin",
+  "series": "mag8",
+  "ticker": "AAPL",
+  "status": "updated_verified_live",
+  "action": "canonical_update",
+  "new_articles_published": 0,
+  "canonical_updates_published": 1,
+  "canonical_url": "https://compound.ie/wealth/apple-iphone-services-profit-2026/",
+  "selection": "Apple is least recently featured (29 November); existing buyback guide serves the same question, so improve its canonical rather than publish a competing page.",
+  "duplicate_checks": [
+    "Topic index, inventories, all current Apple articles and past 14-day coverage reviewed; no same-day Mag8 or legacy record.",
+    "Morning IOT/LE/SAIC coverage distinct. Tesla and Meta news and Lilly clinical news already covered elsewhere today.",
+    "Compound and FairPath open PRs inspected; no Apple overlap."
+  ],
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+    "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm"
+  ],
+  "claim_checks": [
+    "Both SEC cash-flow statements directly opened via web and separately retrieved/parsed; USD million source figures converted to billions.",
+    "145.097-9.041-86.390-15.721=33.945; nine-month equivalent 36.325; Q4 difference=-2.380. Decimal calculation cross-check.",
+    "Cash-flow repurchases distinguished from authorisation/equity statement; residual excludes other flows and is not change in cash; no borrowing attribution or guidance."
+  ],
+  "image": {
+    "source": "https://unsplash.com/photos/apple-logo-in-front-of-a-building-f-3mUXFLY2o",
+    "creator": "Medhat Dawoud",
+    "license": "Unsplash License",
+    "published": "2017-08-27",
+    "note": "Existing canonical documentary photograph retained; source licence and Amsterdam location rechecked."
+  },
+  "editorial_qa": {
+    "human_reviewed": false,
+    "review": "Source/period/unit/arithmetic checks conducted separately from drafting using independently retrieved SEC tables; readability, originality, metadata, links, disclosures and rendered table checked. No separate human approval claimed.",
+    "local_tests": "10 passed; metadata and article template rendered successfully.",
+    "ci_runs": [
+      47885212951,
+      47885208756
+    ],
+    "ci_result": "success",
+    "post_merge_ci": 47886993936,
+    "post_merge_ci_result": "success",
+    "deployment_run": 47886993727,
+    "deployment_jobs": {
+      "build": "success",
+      "deploy": "success",
+      "mobile-audit": "success",
+      "verify-finance-discovery": "success",
+      "verify-live": "success"
+    },
+    "browser": "Updated table and truthful Compound Research attribution verified in live browser.",
+    "image": "Live 1200x675 social image matches visually reviewed image byte-for-byte; canonical cover retained."
+  },
+  "ads": "Existing site-wide newsletter experiment disables ads per 4 December repository instruction; no review gate added.",
+  "social_posting": false,
+  "paid_llm_api": false,
+  "verified_live": true,
+  "live_verification": {
+    "verified_at": "2026-12-07T18:18:03.093969+00:00",
+    "http_status": 200,
+    "canonical": "https://compound.ie/wealth/apple-iphone-services-profit-2026/",
+    "updated_text_verified": true,
+    "social_image": "https://compound.ie/static/discover/apple-iphone-services-profit-2026-16x9.webp",
+    "social_dimensions": [
+      1200,
+      675
+    ],
+    "discovery": {
+      "/sitemap.xml": true,
+      "/finance/index.json": true,
+      "/finance/": true,
+      "/stocks/aapl/": true
+    },
+    "ads_loader_present": false,
+    "consent_present": true
+  },
+  "pull_request": "https://github.com/davidomarayt/compound/pull/450",
+  "merge_sha": "997e82733b2a5e03e9763e52e7d67504cb524e16",
+  "outcome": "Canonical update only; original publication date and URL preserved. No new standalone page because the same reader question belongs in the existing guide. No social posting, paid LLM API or schedule change."
+}
