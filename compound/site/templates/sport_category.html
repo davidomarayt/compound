@@ -8,33 +8,38 @@
 <meta property="og:title" content="{{ section.title }} | Compound Sport">
 <meta property="og:description" content="{{ section.description }}">
 <meta property="og:url" content="{{ site_url }}{{ section.url }}">
-<meta name="twitter:card" content="summary">
+{% if section.lead and section.lead.image.startswith("/") %}<meta property="og:image" content="{{ site_url }}{{ section.lead.image }}"><meta property="og:image:alt" content="{{ section.lead.image_alt }}"><meta name="twitter:card" content="summary_large_image">{% else %}<meta name="twitter:card" content="summary">{% endif %}
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":{{ section.title|tojson }},"description":{{ section.description|tojson }},"url":{{ (site_url ~ section.url)|tojson }},"inLanguage":"en-IE","isPartOf":{"@type":"CollectionPage","name":"Compound Sport","url":{{ (site_url ~ '/sport/')|tojson }}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":{{ (site_url ~ '/')|tojson }}},{"@type":"ListItem","position":2,"name":"Sport","item":{{ (site_url ~ '/sport/')|tojson }}},{"@type":"ListItem","position":3,"name":{{ section.label|tojson }},"item":{{ (site_url ~ section.url)|tojson }}}]}]}</script>
 {% endblock %}
-{% block post_styles %}<link rel="stylesheet" href="/static/sport.css?v=1">{% endblock %}
+{% block post_styles %}<link rel="stylesheet" href="/static/sport.css?v=2">{% if section.lead %}<link rel="preload" as="image" href="{{ section.lead.image }}">{% endif %}{% endblock %}
 {% block content %}
 <nav class="breadcrumbs sport-breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/sport/">Sport</a><span aria-hidden="true">/</span><span>{{ section.label }}</span></nav>
-<section class="news-hero sport-category-hero">
+<section class="news-hero sport-hero sport-category-hero{% if section.lead %} sport-hero-split{% endif %}">
+  <div class="sport-hero-copy">
   <p class="eyebrow">COMPOUND SPORT / {{ section.label|upper }}</p>
   <h1>{{ section.title }}</h1>
   <p class="sport-headline">{{ section.headline }}</p><p>{{ section.description }}</p>
+  {% if section.count %}<dl class="sport-stats"><div><dt>Articles</dt><dd>{{ section.count }}</dd></div>{% if section.news %}<div><dt>News</dt><dd>{{ section.news|length }}</dd></div>{% endif %}{% if section.guides %}<div><dt>Guides</dt><dd>{{ section.guides|length }}</dd></div>{% endif %}<div><dt>Last updated</dt><dd>{{ section.updated | long_date }}</dd></div></dl>{% endif %}
+  </div>
+  {% if section.lead %}{% with lead=section.lead, eager=True %}{% include "_sport_lead.html" %}{% endwith %}{% endif %}
 </section>
 {% include "_sport_nav.html" %}
-{% if section.news %}
-<div class="section-heading news-list-heading"><div><p class="eyebrow">LATEST ANALYSIS</p><h2>Latest news.</h2></div><span>{{ section.news|length }} {% if section.news|length == 1 %}story{% else %}stories{% endif %}</span></div>
-<div class="story-grid news-story-grid">{% for a in section.news %}{% include "_card.html" %}{% endfor %}</div>
+{% set coverage = (section.news + section.guides)|reject("equalto", section.lead)|list %}
+{% if coverage %}
+<div class="section-heading news-list-heading"><div><p class="eyebrow">LATEST ANALYSIS</p><h2>More {{ section.title }} coverage.</h2></div><span>{{ section.count }} {% if section.count == 1 %}article{% else %}articles{% endif %}</span></div>
+<div class="story-grid news-story-grid sport-story-grid">{% for a in coverage|sort(attribute="date", reverse=True) %}{% with featured=False %}{% include "_sport_card.html" %}{% endwith %}{% endfor %}</div>
 {% endif %}
 <section class="sport-essentials" aria-labelledby="sport-essentials-title">
 <div class="section-heading"><div><p class="eyebrow">FINANCIAL ESSENTIALS</p><h2 id="sport-essentials-title">Understand the numbers.</h2></div></div>
-<div class="sport-metric-grid">{% for metric in section.metrics %}<article class="sport-metric"><h3>{{ metric.label }}</h3><p>{{ metric.body }}</p></article>{% endfor %}</div>
+<ol class="sport-metric-grid">{% for metric in section.metrics %}<li class="sport-metric"><span class="sport-metric-num" aria-hidden="true">{{ '%02d' % loop.index }}</span><h3>{{ metric.label }}</h3><p>{{ metric.body }}</p></li>{% endfor %}</ol>
+<div class="sport-panel-row">
 <div class="sport-example"><p class="eyebrow">WORKED EXAMPLE · ILLUSTRATIVE ONLY</p><p>{{ section.example }}</p></div>
 <div class="sport-sources"><h3>Where to verify the numbers</h3><p>{{ section.sources }} Check reporting periods, currencies and definitions before comparing figures.</p></div>
+</div>
 </section>
-{% if section.guides %}
-<div class="section-heading collection-heading"><div><p class="eyebrow">THE BIGGER PICTURE</p><h2>Guides &amp; analysis.</h2></div><span>{{ section.guides|length }} {% if section.guides|length == 1 %}guide{% else %}guides{% endif %}</span></div>
-<div class="story-grid">{% for a in section.guides %}{% include "_card.html" %}{% endfor %}</div>
-{% endif %}
-{% if not section.count %}<p class="sport-sources">Dedicated {{ section.title }} articles will appear here as they are published. Explore the <a href="/sport/">full sport finance desk</a> in the meantime.</p>{% endif %}
+{% if not section.count %}<meta name="robots" content="noindex,follow">{% endif %}
+{% if not section.count %}<p class="sport-sources sport-empty">Dedicated {{ section.title }} articles will appear here as they are published. Explore the <a href="/sport/">full sport finance desk</a> in the meantime.</p>{% endif %}
+<section class="sport-directory sport-more" aria-labelledby="sport-more-title"><div class="section-heading"><div><p class="eyebrow">KEEP EXPLORING</p><h2 id="sport-more-title">More sports.</h2></div><a class="sport-more-all" href="/sport/">All sport <span aria-hidden="true">↗</span></a></div><div class="sport-tile-grid sport-tile-grid-compact">{% for category in sport_sections if category.slug != section.slug and category.count %}{% include "_sport_tile.html" %}{% endfor %}</div></section>
 {% with slot=adsense.slots.feed, name="feed" %}{% include "_ad.html" %}{% endwith %}
 {% with variant="home" %}{% include "_signup.html" %}{% endwith %}
 {% endblock %}

@@ -48,6 +48,12 @@ def test_sport_hub_build_navigation_sitemap_and_search(settings):
     assert 'href="/news/club-accounts/"' in hub
     assert "CollectionPage" in hub and "BreadcrumbList" in hub
     assert hub.count("<h1>") == 1
+    # Visual layout: photo-led lead story and sport tiles, with a large social image.
+    assert 'class="sport-lead"' in hub and hub.count('<a class="sport-tile') == len(SPORT_CATEGORIES)
+    assert '<meta property="og:image" content="https://example.test/static/images/home-wealth.webp">' in hub
+    gaa = (out / "sport/gaa/index.html").read_text(encoding="utf-8")
+    assert 'class="sport-lead"' not in gaa and 'sport-tile-grid-compact' in gaa
+    assert '<meta name="twitter:card" content="summary">' in gaa
     assert (out / "sport/gaa/club-funding/index.html").is_file()
     assert (out / "news/club-accounts/index.html").is_file()
     assert not (out / "sport/club-accounts/index.html").exists()

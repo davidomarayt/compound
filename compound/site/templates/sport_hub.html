@@ -7,26 +7,31 @@
 <meta property="og:title" content="Compound Sport — The money behind sport">
 <meta property="og:description" content="Independent reporting and practical guides on the business, economics and personal finances of sport.">
 <meta property="og:url" content="{{ site_url }}/sport/">
-<meta name="twitter:card" content="summary">
+{% if sport_lead and sport_lead.image.startswith("/") %}<meta property="og:image" content="{{ site_url }}{{ sport_lead.image }}"><meta property="og:image:alt" content="{{ sport_lead.image_alt }}"><meta name="twitter:card" content="summary_large_image">{% else %}<meta name="twitter:card" content="summary">{% endif %}
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"Compound Sport Finance","url":{{ (site_url ~ '/sport/')|tojson }},"description":"The money behind sport: club finances, athlete earnings, sponsorship, investment and the cost of taking part.","inLanguage":"en-IE","isPartOf":{"@type":"WebSite","name":"Compound","url":{{ (site_url ~ '/')|tojson }}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":{{ (site_url ~ '/')|tojson }}},{"@type":"ListItem","position":2,"name":"Sport","item":{{ (site_url ~ '/sport/')|tojson }}}]}]}</script>
 {% endblock %}
-{% block post_styles %}<link rel="stylesheet" href="/static/sport.css?v=1">{% endblock %}
+{% block post_styles %}<link rel="stylesheet" href="/static/sport.css?v=2">{% if sport_lead %}<link rel="preload" as="image" href="{{ sport_lead.image }}">{% endif %}{% endblock %}
 {% block content %}
-<section class="news-hero">
+<section class="news-hero sport-hero{% if sport_lead %} sport-hero-split{% endif %}">
+  <div class="sport-hero-copy">
   <p class="eyebrow">COMPOUND SPORT / BUSINESS &amp; ECONOMICS</p>
   <h1>The money<br>behind <em>sport.</em></h1>
   <p>Follow the finances of the games we love. From Irish clubs and the cost of playing to global teams, athlete earnings, sponsorship and the companies that power sport.</p>
-  <div class="news-principles"><span>Business of sport</span><span>Money &amp; investment</span><span>Irish context</span></div>
+  <dl class="sport-stats"><div><dt>Articles</dt><dd>{{ sport_count }}</dd></div><div><dt>Sports covered</dt><dd>{{ sport_sections|length }}</dd></div>{% if sport_lead %}<div><dt>Last updated</dt><dd>{{ (sport_news + sport_guides)[0].date | long_date }}</dd></div>{% endif %}</dl>
+  </div>
+  {% if sport_lead %}{% with lead=sport_lead, eager=True %}{% include "_sport_lead.html" %}{% endwith %}{% endif %}
 </section>
 {% include "_sport_nav.html" %}
-<section class="sport-directory" aria-labelledby="sport-directory-title"><div class="section-heading"><div><p class="eyebrow">EXPLORE BY SPORT</p><h2 id="sport-directory-title">Find your sport.</h2></div></div><div class="sport-category-grid">{% for category in sport_sections %}<a class="sport-category-card" href="{{ category.url }}"><strong>{{ category.title }}</strong><span>{{ category.description }}</span><small>{% if category.count %}{{ category.count }} {% if category.count == 1 %}article{% else %}articles{% endif %}{% else %}Explore the financial essentials{% endif %} <span aria-hidden="true">↗</span></small></a>{% endfor %}</div></section>
-{% if sport_news %}
+<section class="sport-directory" aria-labelledby="sport-directory-title"><div class="section-heading"><div><p class="eyebrow">EXPLORE BY SPORT</p><h2 id="sport-directory-title">Find your sport.</h2></div></div><div class="sport-tile-grid">{% for category in sport_sections %}{% include "_sport_tile.html" %}{% endfor %}</div></section>
+{% set news_rest = sport_news|reject("equalto", sport_lead)|list %}
+{% if news_rest %}
 <div class="section-heading news-list-heading"><div><p class="eyebrow">LATEST ANALYSIS</p><h2>Latest sport news.</h2></div><span>{{ sport_news|length }} {% if sport_news|length == 1 %}story{% else %}stories{% endif %}</span></div>
-<div class="story-grid news-story-grid">{% for a in sport_news %}{% include "_card.html" %}{% endfor %}</div>
+<div class="story-grid news-story-grid sport-story-grid">{% for a in news_rest %}{% with featured=loop.first %}{% include "_sport_card.html" %}{% endwith %}{% endfor %}</div>
 {% endif %}
-{% if sport_guides %}
+{% set guides_rest = sport_guides|reject("equalto", sport_lead)|list %}
+{% if guides_rest %}
 <div class="section-heading collection-heading"><div><p class="eyebrow">THE BIGGER PICTURE</p><h2>Guides &amp; analysis.</h2></div><span>{{ sport_guides|length }} {% if sport_guides|length == 1 %}guide{% else %}guides{% endif %}</span></div>
-<div class="story-grid">{% for a in sport_guides %}{% include "_card.html" %}{% endfor %}</div>
+<div class="story-grid sport-story-grid">{% for a in guides_rest %}{% with featured=False %}{% include "_sport_card.html" %}{% endwith %}{% endfor %}</div>
 {% endif %}
 <section class="editorial-note">
   <div><p class="eyebrow">FOLLOW THE MONEY</p><h2>How to read the finances of sport.</h2>

@@ -1840,11 +1840,22 @@ def build_site(settings: Settings) -> dict:
     sport_news = [a for a in sport_articles if a in news_articles]
     sport_guides = [a for a in sport_articles if a not in news_articles]
     sport_sections = []
+    # Directory tiles prefer evergreen guide photos and never repeat the hub's lead photo.
+    sport_lead = next((a for a in sport_news + sport_guides if a.image), None)
+    used_covers = {sport_lead.image} if sport_lead else set()
     for category in SPORT_CATEGORIES:
         stories = [a for a in sport_articles if a.sport_section == category["slug"]]
+        with_cover = [a for a in stories if a.image]
+        tile = next((a for a in sorted(with_cover, key=lambda a: a in news_articles)
+                     if a.image not in used_covers), with_cover[0] if with_cover else None)
+        if tile:
+            used_covers.add(tile.image)
         section = dict(category, url=f'/sport/{category["slug"]}/', count=len(stories),
                        news=[a for a in stories if a in news_articles],
-                       guides=[a for a in stories if a not in news_articles])
+                       guides=[a for a in stories if a not in news_articles],
+                       lead=with_cover[0] if with_cover else None,
+                       cover=tile.image if tile else "",
+                       updated=stories[0].date if stories else None)
         sport_sections.append(section)
     for section in sport_sections:
         _write(out / "sport" / section["slug"] / "index.html",
@@ -1855,7 +1866,9 @@ def build_site(settings: Settings) -> dict:
         if p == "sport":
             _write(out / "sport" / "index.html", env.get_template("sport_hub.html").render(
                 title="Sport Finance", pillar="sport", sport_page=True,
-                sport_news=sport_news, sport_guides=sport_guides, sport_sections=sport_sections))
+                sport_news=sport_news, sport_guides=sport_guides, sport_sections=sport_sections,
+                sport_lead=sport_lead,
+                sport_count=len(sport_articles)))
             continue
         if p == "happiness":
             # Public branding moved from /happiness/ to /life/. GitHub Pages
