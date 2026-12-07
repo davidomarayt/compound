@@ -86,6 +86,8 @@ Ireland is getting a new **Personal Investment Account**, usually shortened to *
 
 **Investing with a spouse or partner?** The draft allows only sole-name accounts, but two eligible adults could each use their own contribution limit and €50,000 annual-value threshold. Read [PIAs for couples in Ireland: joint accounts, gifting and worked tax examples](/wealth/pia-for-couples-ireland/) to see why legal ownership matters.
 
+**Planning a long-term spending goal?** See [PIA and inflation: what €100,000 may really be worth](/wealth/pia-inflation-purchasing-power-ireland/) for purchasing-power scenarios and the real value of the proposed nominal limits.
+
 **Saving for a first home?** Our [PIA and mortgage-deposit guide](/wealth/pia-mortgage-deposit-ireland/) looks at evidence from Irish lenders, regular S&P 500 ETF investing versus active trading, portfolio risk and how to prove the source of a deposit.
 
 Budget 2027 set the headline numbers: the account is planned to open from **1 July 2027**, contributions will be capped at **€12,000 a year**, there will be **no minimum contribution**, and an annual **1% PIA tax** will apply only to the portion of the relevant account value above **€50,000**.
