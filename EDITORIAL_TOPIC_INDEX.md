@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 617 published articles and guides, 69 tools,
+**Included:** 618 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -527,6 +527,7 @@ For the complete register (including 510+ company profiles), open
 - [TaxSaver commuter tickets: when does an annual pass beat pay as you go?](https://compound.ie/wealth/taxsaver-commuter-ticket-ireland/) — **Wealth**
 - [Temu's EU Promises: What Changes for Irish Shoppers, and What Was Already the Law](https://compound.ie/news/temu-eu-consumer-commitments-ireland-2026/) — **Wealth**
 - [Tennis prize money rankings 2026: ATP and WTA highest earners](https://compound.ie/sport/tennis/tennis-prize-money-rankings-2026/) — **Sport**
+- [Tesla and SpaceX Call Off Merger Talks: Why Elon Musk's Mega-Deal Collapsed](https://compound.ie/news/tesla-spacex-merger-called-off-december-2026/) — **Wealth**
 - [Tesla Earnings: Cash Flow Recovers, but Profit Remains Under Pressure](https://compound.ie/wealth/tesla-earnings-cash-flow-profit-investment/) — **Wealth**
 - [Tesla Has $45 Billion in Cash. Why Did It Line Up $30 Billion of Bank Credit?](https://compound.ie/wealth/tesla-30-billion-credit-facilities/) — **Wealth**
 - [Tesla Stock Guide: Cars, Energy, Autonomy and Valuation](https://compound.ie/wealth/tesla-q3-2026-autonomy-investment-case/) — **Wealth**
