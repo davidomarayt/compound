@@ -1,0 +1,1110 @@
+{
+  "run_id": "after-close-earnings-2026-12-07",
+  "date": "2026-12-07",
+  "timezone": "Europe/Dublin",
+  "checked_at": "2026-12-07T23:38:57.805883+00:00",
+  "status": "no_content_change_with_pending_reconciliation",
+  "scope": "Existing canonical earnings pages; prior NVIDIA one-off publication verified without duplication",
+  "repository": "davidomarayt/compound",
+  "publishing_branch": "claude/clever-babbage-uibieq",
+  "source_head": "3aa0264f1fdee9974c856f57c7f0ca6cd9c13ecd",
+  "reconciliation_window": {
+    "from_inclusive": "2026-11-23",
+    "through": "2026-12-07",
+    "basis": "Last durable full after-close review dated 23 November; 6 December triage/recovery is narrower. Include intervening weekends and missed full runs."
+  },
+  "discovery": {
+    "companies_scanned": 504,
+    "fetch_errors": [],
+    "method": "SEC recent-submissions JSON for active registry plus saved profiles; 8-K/A, 10-Q/A, 10-K/A and foreign reports included. Filing-date discovery does not independently verify every exhibit or issuer IR release.",
+    "candidate_pages_fetched": 35,
+    "live_fetch_errors": [],
+    "all_saved_source_links_present": true,
+    "candidates": [
+      {
+        "ticker": "A",
+        "url": "https://compound.ie/stocks/a/",
+        "status": 200,
+        "saved_latest": "0001090872-26-000082",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "8-K",
+            "filingDate": "2026-11-23",
+            "accessionNumber": "0001090872-26-000082",
+            "primaryDocument": "a-20261123.htm",
+            "items": "2.02,9.01",
+            "on_live": true
+          }
+        ]
+      },
+      {
+        "ticker": "ADI",
+        "url": "https://compound.ie/stocks/adi/",
+        "status": 200,
+        "saved_latest": "0000006281-26-000089",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-K",
+            "filingDate": "2026-11-24",
+            "accessionNumber": "0000006281-26-000089",
+            "primaryDocument": "adi-20261031.htm",
+            "items": "",
+            "on_live": true
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-11-24",
+            "accessionNumber": "0000006281-26-000087",
+            "primaryDocument": "adi-20261124.htm",
+            "items": "2.02,9.01",
+            "on_live": false
+          }
+        ]
+      },
+      {
+        "ticker": "ADSK",
+        "url": "https://compound.ie/stocks/adsk/",
+        "status": 200,
+        "saved_latest": "0000769397-26-000071",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-Q",
+            "filingDate": "2026-11-25",
+            "accessionNumber": "0000769397-26-000071",
+            "primaryDocument": "adsk-20261031.htm",
+            "items": "",
+            "on_live": true
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-11-24",
+            "accessionNumber": "0000769397-26-000069",
+            "primaryDocument": "adsk-20261124.htm",
+            "items": "2.02,7.01,9.01",
+            "on_live": false
+          }
+        ]
+      },
+      {
+        "ticker": "BBY",
+        "url": "https://compound.ie/stocks/bby/",
+        "status": 200,
+        "saved_latest": "0000764478-26-000049",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-Q",
+            "filingDate": "2026-12-02",
+            "accessionNumber": "0000764478-26-000049",
+            "primaryDocument": "bby-20261031.htm",
+            "items": "",
+            "on_live": true
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-11-24",
+            "accessionNumber": "0000764478-26-000045",
+            "primaryDocument": "bby-20261124.htm",
+            "items": "2.02,9.01",
+            "on_live": false
+          }
+        ]
+      },
+      {
+        "ticker": "BDX",
+        "url": "https://compound.ie/stocks/bdx/",
+        "status": 200,
+        "saved_latest": "0000010795-26-000039",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-K",
+            "filingDate": "2026-11-24",
+            "accessionNumber": "0000010795-26-000039",
+            "primaryDocument": "bdx-20260930.htm",
+            "items": "",
+            "on_live": true
+          }
+        ]
+      },
+      {
+        "ticker": "BF-B",
+        "url": "https://compound.ie/stocks/bf-b/",
+        "status": 200,
+        "saved_latest": "0000014693-26-000059",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-Q",
+            "filingDate": "2026-12-03",
+            "accessionNumber": "0000014693-26-000059",
+            "primaryDocument": "bfb-20261031.htm",
+            "items": "",
+            "on_live": true
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-12-03",
+            "accessionNumber": "0000014693-26-000055",
+            "primaryDocument": "bfb-20261203.htm",
+            "items": "2.02,9.01",
+            "on_live": false
+          }
+        ]
+      },
+      {
+        "ticker": "COO",
+        "url": "https://compound.ie/stocks/coo/",
+        "status": 200,
+        "saved_latest": "0001628280-26-077124",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "8-K",
+            "filingDate": "2026-12-03",
+            "accessionNumber": "0001628280-26-077124",
+            "primaryDocument": "coo-20261203.htm",
+            "items": "2.02,9.01",
+            "on_live": true
+          }
+        ]
+      },
+      {
+        "ticker": "COR",
+        "url": "https://compound.ie/stocks/cor/",
+        "status": 200,
+        "saved_latest": "0001140859-26-000044",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-K",
+            "filingDate": "2026-11-24",
+            "accessionNumber": "0001140859-26-000044",
+            "primaryDocument": "cor-20260930.htm",
+            "items": "",
+            "on_live": true
+          }
+        ]
+      },
+      {
+        "ticker": "CPRT",
+        "url": "https://compound.ie/stocks/cprt/",
+        "status": 200,
+        "saved_latest": "0001193125-26-482831",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "8-K",
+            "filingDate": "2026-12-01",
+            "accessionNumber": "0001193125-26-482831",
+            "primaryDocument": "cprt-20261201.htm",
+            "items": "2.02,9.01",
+            "on_live": true
+          }
+        ]
+      },
+      {
+        "ticker": "CRM",
+        "url": "https://compound.ie/stocks/crm/",
+        "status": 200,
+        "saved_latest": "0001108524-26-000260",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-Q",
+            "filingDate": "2026-12-03",
+            "accessionNumber": "0001108524-26-000260",
+            "primaryDocument": "crm-20261031.htm",
+            "items": "",
+            "on_live": true
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-12-02",
+            "accessionNumber": "0001108524-26-000258",
+            "primaryDocument": "crm-20261202.htm",
+            "items": "2.02,9.01",
+            "on_live": false
+          }
+        ]
+      },
+      {
+        "ticker": "CRWD",
+        "url": "https://compound.ie/stocks/crwd/",
+        "status": 200,
+        "saved_latest": "0001535527-26-000038",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-Q",
+            "filingDate": "2026-11-23",
+            "accessionNumber": "0001535527-26-000038",
+            "primaryDocument": "crwd-20261031.htm",
+            "items": "",
+            "on_live": true
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-11-23",
+            "accessionNumber": "0001535527-26-000035",
+            "primaryDocument": "crwd-20261123.htm",
+            "items": "2.02,9.01",
+            "on_live": false
+          }
+        ]
+      },
+      {
+        "ticker": "DE",
+        "url": "https://compound.ie/stocks/de/",
+        "status": 200,
+        "saved_latest": "0001104659-26-131741",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "8-K",
+            "filingDate": "2026-11-25",
+            "accessionNumber": "0001104659-26-131741",
+            "primaryDocument": "de-20261125x8k.htm",
+            "items": "2.02,7.01,9.01",
+            "on_live": true
+          }
+        ]
+      },
+      {
+        "ticker": "DELL",
+        "url": "https://compound.ie/stocks/dell/",
+        "status": 200,
+        "saved_latest": "0001571996-26-000050",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "8-K",
+            "filingDate": "2026-11-24",
+            "accessionNumber": "0001571996-26-000050",
+            "primaryDocument": "dell-20261124.htm",
+            "items": "2.02,9.01",
+            "on_live": true
+          }
+        ]
+      },
+      {
+        "ticker": "DG",
+        "url": "https://compound.ie/stocks/dg/",
+        "status": 200,
+        "saved_latest": "0001104659-26-134086",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-Q",
+            "filingDate": "2026-12-03",
+            "accessionNumber": "0001104659-26-134086",
+            "primaryDocument": "dg-20261030x10q.htm",
+            "items": "",
+            "on_live": true
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-12-03",
+            "accessionNumber": "0001104659-26-134075",
+            "primaryDocument": "tm2630604d1_8k.htm",
+            "items": "2.02,5.02,7.01,9.01",
+            "on_live": false
+          }
+        ]
+      },
+      {
+        "ticker": "DLTR",
+        "url": "https://compound.ie/stocks/dltr/",
+        "status": 200,
+        "saved_latest": "0000935703-26-000137",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-Q",
+            "filingDate": "2026-11-24",
+            "accessionNumber": "0000935703-26-000137",
+            "primaryDocument": "dltr-20261031.htm",
+            "items": "",
+            "on_live": true
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-11-24",
+            "accessionNumber": "0000935703-26-000136",
+            "primaryDocument": "dltr-20261124.htm",
+            "items": "2.02,7.01,9.01",
+            "on_live": false
+          }
+        ]
+      },
+      {
+        "ticker": "HPE",
+        "url": "https://compound.ie/stocks/hpe/",
+        "status": 200,
+        "saved_latest": "0001645590-26-000097",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "8-K",
+            "filingDate": "2026-11-23",
+            "accessionNumber": "0001645590-26-000097",
+            "primaryDocument": "hpe-20261123.htm",
+            "items": "2.02,7.01,9.01",
+            "on_live": true
+          }
+        ]
+      },
+      {
+        "ticker": "HPQ",
+        "url": "https://compound.ie/stocks/hpq/",
+        "status": 200,
+        "saved_latest": "0000047217-26-000057",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-K",
+            "filingDate": "2026-12-04",
+            "accessionNumber": "0000047217-26-000057",
+            "primaryDocument": "hpq-20261031.htm",
+            "items": "",
+            "on_live": true
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-11-24",
+            "accessionNumber": "0000047217-26-000054",
+            "primaryDocument": "hpq-20261124.htm",
+            "items": "2.02,7.01,9.01",
+            "on_live": false
+          }
+        ]
+      },
+      {
+        "ticker": "HRL",
+        "url": "https://compound.ie/stocks/hrl/",
+        "status": 200,
+        "saved_latest": "0000048465-26-000071",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-K",
+            "filingDate": "2026-12-03",
+            "accessionNumber": "0000048465-26-000071",
+            "primaryDocument": "hrl-20261025.htm",
+            "items": "",
+            "on_live": true
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-12-03",
+            "accessionNumber": "0000048465-26-000069",
+            "primaryDocument": "hrl-20261203.htm",
+            "items": "2.02,9.01",
+            "on_live": false
+          }
+        ]
+      },
+      {
+        "ticker": "J",
+        "url": "https://compound.ie/stocks/j/",
+        "status": 200,
+        "saved_latest": "0001628280-26-075495",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-K",
+            "filingDate": "2026-11-23",
+            "accessionNumber": "0001628280-26-075495",
+            "primaryDocument": "jec-20261002.htm",
+            "items": "",
+            "on_live": true
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-11-23",
+            "accessionNumber": "0001628280-26-075492",
+            "primaryDocument": "j-20261123.htm",
+            "items": "2.02,9.01",
+            "on_live": false
+          }
+        ]
+      },
+      {
+        "ticker": "KR",
+        "url": "https://compound.ie/stocks/kr/",
+        "status": 200,
+        "saved_latest": "0001104659-26-134087",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "8-K",
+            "filingDate": "2026-12-03",
+            "accessionNumber": "0001104659-26-134087",
+            "primaryDocument": "tm2630942d1_8k.htm",
+            "items": "2.02,9.01",
+            "on_live": true
+          }
+        ]
+      },
+      {
+        "ticker": "LOW",
+        "url": "https://compound.ie/stocks/low/",
+        "status": 200,
+        "saved_latest": "0000060667-26-000130",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-Q",
+            "filingDate": "2026-11-25",
+            "accessionNumber": "0000060667-26-000130",
+            "primaryDocument": "low-20261030.htm",
+            "items": "",
+            "on_live": true
+          }
+        ]
+      },
+      {
+        "ticker": "MDT",
+        "url": "https://compound.ie/stocks/mdt/",
+        "status": 200,
+        "saved_latest": "0001628280-26-076741",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-Q",
+            "filingDate": "2026-12-02",
+            "accessionNumber": "0001628280-26-076741",
+            "primaryDocument": "mdt-20261030.htm",
+            "items": "",
+            "on_live": true
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-11-24",
+            "accessionNumber": "0001628280-26-075604",
+            "primaryDocument": "mdt-20261124.htm",
+            "items": "2.02,9.01",
+            "on_live": false
+          }
+        ]
+      },
+      {
+        "ticker": "MRVL",
+        "url": "https://compound.ie/stocks/mrvl/",
+        "status": 200,
+        "saved_latest": "0001835632-26-000034",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-Q",
+            "filingDate": "2026-12-01",
+            "accessionNumber": "0001835632-26-000034",
+            "primaryDocument": "mrvl-20261031.htm",
+            "items": "",
+            "on_live": true
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-12-01",
+            "accessionNumber": "0001104659-26-133339",
+            "primaryDocument": "tm2630233d3_8k.htm",
+            "items": "2.02,9.01",
+            "on_live": false
+          }
+        ]
+      },
+      {
+        "ticker": "NTAP",
+        "url": "https://compound.ie/stocks/ntap/",
+        "status": 200,
+        "saved_latest": "0001193125-26-483827",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-Q",
+            "filingDate": "2026-12-01",
+            "accessionNumber": "0001193125-26-483827",
+            "primaryDocument": "ntap-20261030.htm",
+            "items": "",
+            "on_live": true
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-12-01",
+            "accessionNumber": "0001193125-26-483686",
+            "primaryDocument": "ntap-20261201.htm",
+            "items": "2.02,9.01",
+            "on_live": false
+          }
+        ]
+      },
+      {
+        "ticker": "OKTA",
+        "url": "https://compound.ie/stocks/okta/",
+        "status": 200,
+        "saved_latest": "0001660134-26-000087",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-Q",
+            "filingDate": "2026-12-02",
+            "accessionNumber": "0001660134-26-000087",
+            "primaryDocument": "okta-20261031.htm",
+            "items": "",
+            "on_live": true
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-12-01",
+            "accessionNumber": "0001660134-26-000086",
+            "primaryDocument": "okta-20261201.htm",
+            "items": "2.02,9.01",
+            "on_live": false
+          }
+        ]
+      },
+      {
+        "ticker": "RJF",
+        "url": "https://compound.ie/stocks/rjf/",
+        "status": 200,
+        "saved_latest": "0000720005-26-000086",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-K",
+            "filingDate": "2026-11-24",
+            "accessionNumber": "0000720005-26-000086",
+            "primaryDocument": "rjf-20260930.htm",
+            "items": "",
+            "on_live": true
+          }
+        ]
+      },
+      {
+        "ticker": "ROST",
+        "url": "https://compound.ie/stocks/rost/",
+        "status": 200,
+        "saved_latest": "0000745732-26-000047",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-Q",
+            "filingDate": "2026-12-07",
+            "accessionNumber": "0000745732-26-000050",
+            "primaryDocument": "rost-20261031.htm",
+            "items": "",
+            "on_live": false
+          }
+        ]
+      },
+      {
+        "ticker": "SJM",
+        "url": "https://compound.ie/stocks/sjm/",
+        "status": 200,
+        "saved_latest": "0000091419-26-000111",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-Q",
+            "filingDate": "2026-11-24",
+            "accessionNumber": "0000091419-26-000111",
+            "primaryDocument": "sjm-20261031.htm",
+            "items": "",
+            "on_live": true
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-11-24",
+            "accessionNumber": "0000091419-26-000110",
+            "primaryDocument": "sjm-20261124.htm",
+            "items": "2.02,9.01",
+            "on_live": false
+          }
+        ]
+      },
+      {
+        "ticker": "TGT",
+        "url": "https://compound.ie/stocks/tgt/",
+        "status": 200,
+        "saved_latest": "0000027419-26-000053",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-Q",
+            "filingDate": "2026-11-25",
+            "accessionNumber": "0000027419-26-000053",
+            "primaryDocument": "tgt-20261031.htm",
+            "items": "",
+            "on_live": true
+          }
+        ]
+      },
+      {
+        "ticker": "TJX",
+        "url": "https://compound.ie/stocks/tjx/",
+        "status": 200,
+        "saved_latest": "0000109198-26-000062",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-Q",
+            "filingDate": "2026-12-01",
+            "accessionNumber": "0000109198-26-000062",
+            "primaryDocument": "tjx-20261031.htm",
+            "items": "",
+            "on_live": true
+          }
+        ]
+      },
+      {
+        "ticker": "ULTA",
+        "url": "https://compound.ie/stocks/ulta/",
+        "status": 200,
+        "saved_latest": "0001104659-26-134326",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-Q",
+            "filingDate": "2026-12-03",
+            "accessionNumber": "0001104659-26-134326",
+            "primaryDocument": "ulta-20261031x10q.htm",
+            "items": "",
+            "on_live": true
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-12-03",
+            "accessionNumber": "0001104659-26-134325",
+            "primaryDocument": "ulta-20261203x8k.htm",
+            "items": "2.02,9.01",
+            "on_live": false
+          }
+        ]
+      },
+      {
+        "ticker": "VEEV",
+        "url": "https://compound.ie/stocks/veev/",
+        "status": 200,
+        "saved_latest": "0001393052-26-000050",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-Q",
+            "filingDate": "2026-12-04",
+            "accessionNumber": "0001393052-26-000050",
+            "primaryDocument": "veev-20261031.htm",
+            "items": "",
+            "on_live": true
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-12-03",
+            "accessionNumber": "0001393052-26-000046",
+            "primaryDocument": "veev-20261203.htm",
+            "items": "2.02,9.01",
+            "on_live": false
+          }
+        ]
+      },
+      {
+        "ticker": "WDAY",
+        "url": "https://compound.ie/stocks/wday/",
+        "status": 200,
+        "saved_latest": "0001327811-26-000058",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-Q",
+            "filingDate": "2026-11-24",
+            "accessionNumber": "0001327811-26-000058",
+            "primaryDocument": "wday-20261031.htm",
+            "items": "",
+            "on_live": true
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-11-24",
+            "accessionNumber": "0001327811-26-000057",
+            "primaryDocument": "wday-20261124.htm",
+            "items": "2.02,9.01",
+            "on_live": false
+          }
+        ]
+      },
+      {
+        "ticker": "WMT",
+        "url": "https://compound.ie/stocks/wmt/",
+        "status": 200,
+        "saved_latest": "0000104169-26-000174",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-Q",
+            "filingDate": "2026-11-30",
+            "accessionNumber": "0000104169-26-000174",
+            "primaryDocument": "wmt-20261031.htm",
+            "items": "",
+            "on_live": true
+          }
+        ]
+      },
+      {
+        "ticker": "WSM",
+        "url": "https://compound.ie/stocks/wsm/",
+        "status": 200,
+        "saved_latest": "0000719955-26-000248",
+        "saved_latest_on_live": true,
+        "filings": [
+          {
+            "form": "10-Q",
+            "filingDate": "2026-11-24",
+            "accessionNumber": "0000719955-26-000248",
+            "primaryDocument": "wsm-20261101.htm",
+            "items": "",
+            "on_live": true
+          }
+        ]
+      }
+    ]
+  },
+  "detailed_reviews": [
+    {
+      "ticker": "brk-b",
+      "url": "https://compound.ie/stocks/brk-b/",
+      "latest": {
+        "accession": "0001193125-26-452412",
+        "filed": "2026-11-09",
+        "form": "10-Q",
+        "fp": "Q3",
+        "fy": 2026,
+        "period_end": "2026-09-30",
+        "source": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+        "notes": [
+          "Issuer's consolidated 30 September 2026 Form 10-Q, unaudited, filed 9 November 2026. Amounts are for the three months ended September 30, not the nine-month column.",
+          "Revenue is total consolidated revenue of $105,647 million, distinct from $11,946 million in investment gains or losses, which are not included in the stated revenue figure.",
+          "Net income is earnings attributable to Berkshire shareholders ($22,112 million), not consolidated net earnings of $22,186 million including noncontrolling interests; the 2025 shareholder-attributable comparator is $30,796 million.",
+          "Diluted EPS is Berkshire's reported equivalent Class B per-share earnings ($10.33 versus $14.28). Class A equivalents are $15,502 versus $21,413; the report explains the 1:1,500 class relationship. Never display Class A EPS as Class B EPS.",
+          "Reported earnings include market-driven investment gains and losses; do not treat net earnings as recurring operating profit."
+        ],
+        "metrics": {
+          "revenue": {
+            "current": 105647000000,
+            "prior_year": 94972000000,
+            "unit": "USD",
+            "tag": "10-Q Consolidated Statement of Earnings: total revenues"
+          },
+          "net_income": {
+            "current": 22112000000,
+            "prior_year": 30796000000,
+            "unit": "USD",
+            "tag": "10-Q: net earnings attributable to Berkshire shareholders"
+          },
+          "diluted_eps": {
+            "current": 10.33,
+            "prior_year": 14.28,
+            "unit": "USD/shares",
+            "tag": "10-Q: per average equivalent Class B common share"
+          }
+        }
+      },
+      "status": "verified_already_current",
+      "ad_loader": false,
+      "slots": []
+    },
+    {
+      "ticker": "vmrk",
+      "url": "https://compound.ie/stocks/vmrk/",
+      "latest": {
+        "accession": "0001193125-26-453735",
+        "filed": "2026-11-09",
+        "form": "10-Q",
+        "fp": "Q3",
+        "fy": 2026,
+        "period_end": "2026-09-30",
+        "source": "https://www.sec.gov/Archives/edgar/data/906107/000119312526453735/vmrk-20260930.htm",
+        "notes": [
+          "Vivmark Residential is the combined entity created 17 August 2026 from AvalonBay Communities and Equity Residential. SEC 10-Q was filed 9 November 2026 and relates to the three months ended September 30.",
+          "The 2026 quarter includes AvalonBay before 17 August and the combined group after 17 August. Historical 2025 columns are AvalonBay only, not a like-for-like Vivmark year: deliberately omit prior-year values from the stock dashboard's automated percentage comparisons.",
+          "Q3 2026 total GAAP revenue was $1,195.484 million; 2025 AvalonBay-only comparator was $766.796 million. This is not a comparable organic growth rate.",
+          "Q3 2026 loss available to common shareholders was $735.503 million; 2025 predecessor comparison was income of $381.306 million. Consolidated net loss including noncontrolling interests was $747.141 million; distinguish the bases.",
+          "Diluted GAAP loss per common share was $1.27, compared with $0.96 per share profit for predecessor AvalonBay in Q3 2025. Merger accounting included substantial acquired in-place lease amortization and transaction costs. REIT FFO and Core FFO are separate non-GAAP metrics, not substituted in this GAAP table."
+        ],
+        "metrics": {
+          "revenue": {
+            "current": 1195484000,
+            "prior_year": null,
+            "unit": "USD",
+            "tag": "10-Q total revenues; 2025 predecessor not like-for-like"
+          },
+          "net_income": {
+            "current": -735503000,
+            "prior_year": null,
+            "unit": "USD",
+            "tag": "10-Q net loss available to common shares; merger-distorted"
+          },
+          "diluted_eps": {
+            "current": -1.27,
+            "prior_year": null,
+            "unit": "USD/shares",
+            "tag": "10-Q diluted loss available to common shares; merger-distorted"
+          }
+        }
+      },
+      "status": "verified_already_current",
+      "ad_loader": false,
+      "slots": []
+    },
+    {
+      "ticker": "hpe",
+      "url": "https://compound.ie/stocks/hpe/",
+      "latest": {
+        "fy": 2026,
+        "fp": "FY",
+        "period_end": "2026-10-31",
+        "filed": "2026-11-23",
+        "form": "8-K",
+        "accession": "0001645590-26-000097",
+        "source": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm",
+        "notes": [
+          "Fiscal 2026 (year ended 31 October 2026) figures are from HPE's 23 November 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the audited Form 10-K has not yet been filed.",
+          "Net income is net earnings attributable to HPE; diluted EPS is GAAP net earnings per share attributable to common stockholders. Fourth-quarter net revenue was $14,547 million (prior year $9,679 million) and fourth-quarter GAAP diluted EPS was $1.26 (prior year $0.11)."
+        ],
+        "metrics": {
+          "revenue": {
+            "current": 46739000000,
+            "prior_year": 34296000000,
+            "unit": "USD",
+            "tag": "SEC Exhibit reported GAAP revenue"
+          },
+          "net_income": {
+            "current": 4433000000,
+            "prior_year": 57000000,
+            "unit": "USD",
+            "tag": "SEC Exhibit reported GAAP net_income"
+          },
+          "diluted_eps": {
+            "current": 3.07,
+            "prior_year": -0.04,
+            "unit": "USD/shares",
+            "tag": "SEC Exhibit reported GAAP diluted_eps"
+          }
+        }
+      },
+      "status": "verified_already_current",
+      "ad_loader": false,
+      "slots": []
+    },
+    {
+      "ticker": "hpq",
+      "url": "https://compound.ie/stocks/hpq/",
+      "latest": {
+        "accession": "0000047217-26-000057",
+        "filed": "2026-12-04",
+        "form": "10-K",
+        "fp": "FY",
+        "fy": 2026,
+        "metrics": {
+          "diluted_eps": {
+            "current": 2.62,
+            "prior_year": 2.65,
+            "tag": "EarningsPerShareDiluted",
+            "unit": "USD/shares"
+          },
+          "net_income": {
+            "current": 2425000000,
+            "prior_year": 2529000000,
+            "tag": "NetIncomeLoss",
+            "unit": "USD"
+          },
+          "revenue": {
+            "current": 60527000000,
+            "prior_year": 55295000000,
+            "tag": "Revenues",
+            "unit": "USD"
+          }
+        },
+        "period_end": "2026-10-31",
+        "source": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm"
+      },
+      "status": "verified_already_current",
+      "ad_loader": false,
+      "slots": []
+    },
+    {
+      "ticker": "veev",
+      "url": "https://compound.ie/stocks/veev/",
+      "latest": {
+        "accession": "0001393052-26-000050",
+        "filed": "2026-12-04",
+        "form": "10-Q",
+        "fp": "Q3",
+        "fy": 2027,
+        "metrics": {
+          "diluted_eps": {
+            "current": 1.82,
+            "prior_year": 1.4,
+            "tag": "EarningsPerShareDiluted",
+            "unit": "USD/shares"
+          },
+          "net_income": {
+            "current": 304509000,
+            "prior_year": 236203000,
+            "tag": "NetIncomeLoss",
+            "unit": "USD"
+          },
+          "revenue": {
+            "current": 953436000,
+            "prior_year": 811236000,
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "unit": "USD"
+          }
+        },
+        "period_end": "2026-10-31",
+        "source": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000050/veev-20261031.htm"
+      },
+      "status": "verified_already_current",
+      "ad_loader": false,
+      "slots": []
+    }
+  ],
+  "review_limit": {
+    "maximum_companies": 5,
+    "completed": 5,
+    "basis": "docs/earnings-review-automation.md bounded company review protocol",
+    "unreviewed_candidates_remain_pending": true
+  },
+  "pending": [
+    {
+      "ticker": "ROST",
+      "url": "https://compound.ie/stocks/rost/",
+      "status": "new_10q_requires_reconciliation",
+      "new_filing": {
+        "form": "10-Q",
+        "filingDate": "2026-12-07",
+        "accessionNumber": "0000745732-26-000050",
+        "primaryDocument": "rost-20261031.htm",
+        "items": ""
+      },
+      "source_url": "https://www.sec.gov/Archives/edgar/data/745732/000074573226000050/rost-20261031.htm",
+      "saved_latest": {
+        "fy": 2026,
+        "fp": "Q3",
+        "period_end": "2026-10-31",
+        "filed": "2026-11-19",
+        "form": "8-K",
+        "accession": "0000745732-26-000047",
+        "source": "https://www.sec.gov/Archives/edgar/data/745732/000074573226000047/q326exhibit991.htm",
+        "metrics": {
+          "revenue": {
+            "current": 6255954000,
+            "prior_year": 5600946000,
+            "unit": "USD",
+            "tag": "SEC Exhibit reported GAAP revenue"
+          },
+          "net_income": {
+            "current": 606321000,
+            "prior_year": 511935000,
+            "unit": "USD",
+            "tag": "SEC Exhibit reported GAAP net_income"
+          },
+          "diluted_eps": {
+            "current": 1.91,
+            "prior_year": 1.58,
+            "unit": "USD/shares",
+            "tag": "SEC Exhibit reported GAAP diluted_eps"
+          }
+        }
+      },
+      "note": "Live page cites the 19 November earnings exhibit. New 7 December 10-Q is not yet a live source. Figures have not been compared in this bounded five-company run; no correction or change is inferred from filing freshness alone."
+    }
+  ],
+  "queues": {
+    "earnings_review_checked": "2026-12-07",
+    "earnings_review_counts": {
+      "active_issuers": 500,
+      "company_articles": 230,
+      "mapped_articles": 157,
+      "profiles_scanned": 502
+    },
+    "international_checked": "2026-12-07",
+    "international_companies": 11,
+    "international_pending": 33,
+    "international_new_candidates": 1,
+    "international_note": "Unsupported source items remain pending; this run does not certify full worldwide issuer IR/exhibit coverage.",
+    "earnings_job_status_counts": {
+      "pending": 225,
+      "reviewed": 12,
+      "dismissed": 1
+    }
+  },
+  "nvidia_one_off": {
+    "status": "previously_fulfilled_no_duplicate",
+    "prior_record": "monitoring/company-publications/2026-11-18-after-close-earnings.json",
+    "prior_sec_8k_exhibit_and_ir_verification": true,
+    "current_live_fetches": [
+      {
+        "url": "https://compound.ie/stocks/nvda/",
+        "http_status": 200,
+        "q3_fy2027_present": true,
+        "sec_source_present": true,
+        "canonical_present": true
+      },
+      {
+        "url": "https://compound.ie/news/nvidia-q3-fy2027-earnings-numbers/",
+        "http_status": 200,
+        "q3_fy2027_present": true,
+        "sec_source_present": true,
+        "canonical_present": true
+      }
+    ]
+  },
+  "validation": {
+    "targeted_tests": "27 passed: tests/test_earnings_review.py and tests/test_one_company_earnings.py",
+    "new_build": "not required: no rendered content changed",
+    "production_site_run": {
+      "id": 47934151059,
+      "url": "https://github.com/davidomarayt/compound/actions/runs/47934151059",
+      "status": "success",
+      "jobs": "build, deploy, mobile-audit, verify-live and finance discovery all successful"
+    },
+    "latest_earnings_monitor": {
+      "id": 47939810155,
+      "status": "success"
+    },
+    "existing_ci_failure": {
+      "id": 47934151094,
+      "status": "failure",
+      "result": "501 passed; 1 failed; 2 subtests passed",
+      "test": "tests/test_global_earnings_triage.py::test_independent_decisions_match_historical_queue_without_hiding_other_items",
+      "cause": "Hard-coded live queue assertion expects 32 pending items; current queue has 33. No assertion weakened or bypassed. Production site workflow succeeded separately."
+    }
+  },
+  "advertising": {
+    "master_switch": "content/site.yml adsense.enabled=false",
+    "observed": "No loader or slots on the five detailed-review pages. Current AGENTS.md records 4 December site-wide newsletter experiment; this is not a review-based gate. No advertising settings changed."
+  },
+  "concurrency": {
+    "open_prs_checked": true,
+    "overlapping_earnings_data_pr_found": false,
+    "active_ingestion_or_deployment_on_final_recheck": false,
+    "head_unchanged_on_final_recheck": true,
+    "shared_writer_data_mutation": "none; audit ledger only"
+  },
+  "recovered_failures": [
+    "Initial scratch /tmp capacity issue recovered using workspace paths; no data replaced or source files changed.",
+    "VEEV initial live fetch HTTP503; second attempt succeeded."
+  ],
+  "counts": {
+    "new_articles": 0,
+    "updated_stock_pages": 0,
+    "updated_existing_articles": 0,
+    "source_verified_current_profiles": 5,
+    "candidate_pages_fetched": 35
+  },
+  "content_commits": [],
+  "deployment_status": "No new content deployment requested. Existing live deployment verified; audit-only commit does not establish a new publication.",
+  "next_run": "Prioritise ROST new 10-Q reconciliation, then unresolved queue items. Resume this record on same-day retries; retain the normal recurring schedule."
+}
