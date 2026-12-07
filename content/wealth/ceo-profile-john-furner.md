@@ -34,7 +34,7 @@ sources:
 - title: succession announcement
   url: https://corporate.walmart.com/news/2025/11/14/walmart-announces-john-furner-as-president-and-chief-executive-o0
 - title: investor disclosures
-  url: https://stock.walmart.com/financials/annual-reports-and-proxies/default.aspx
+  url: https://stock.walmart.com/financial-information/annual-reports
 - title: Original archival photograph on Wikimedia Commons
   url: https://commons.wikimedia.org/wiki/File:John_Furner_headshot_2019.jpg
 - title: Photography rights (CC BY 4.0)
@@ -59,7 +59,7 @@ Furner joined in 1993, moving from the garden centre into buying, operations and
 
 A Walmart supercentre earns much of its traffic from groceries. A basket of food can bring customers back weekly and some add higher-margin merchandise. The same building can now supply pickup and home-delivery orders, placing inventory nearer to customers and giving Walmart more ways to use it. It also adds work in the form of picking, substitutions, refrigeration, and delivery handoffs. Orders accumulate more efficiently in dense areas and become harder to consolidate when homes are spread further apart.
 
-Walmart is also expanding its third-party marketplace and advertising business. The former gives shoppers access to goods outside a store’s assortment. The latter lets suppliers buy placements near the point where customers make purchases. These businesses can earn a larger share of revenue from services and fees, though they depend on shoppers continuing to trust product listings and the usefulness of search results. Walmart reports those activities alongside merchandise sales in its [investor disclosures](https://stock.walmart.com/financials/annual-reports-and-proxies/default.aspx).
+Walmart is also expanding its third-party marketplace and advertising business. The former gives shoppers access to goods outside a store’s assortment. The latter lets suppliers buy placements near the point where customers make purchases. These businesses can earn a larger share of revenue from services and fees, though they depend on shoppers continuing to trust product listings and the usefulness of search results. Walmart reports those activities alongside merchandise sales in its [investor disclosures](https://stock.walmart.com/financial-information/annual-reports).
 
 ### How the economics differ at Sam’s Club
 
