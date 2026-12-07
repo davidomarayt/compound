@@ -8,13 +8,13 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 620
+- Published editorial articles and guides: 645
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
 - Information and policy pages: 36
 - Main hubs: 24
-- Public-company directory profiles: 512
+- Public-company directory profiles: 515
 - Private-company directory profiles: 12
 - Draft or unpublished editorial files: 0
 
@@ -119,7 +119,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 452
+## Wealth articles and guides — 477
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -553,7 +553,32 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Where Burlington Found Its Extra $226 Million in Sales](https://compound.ie/wealth/burlington-store-growth-inventory/)
 - [Where did Tesla’s gross-profit growth come from? Start with services](https://compound.ie/wealth/tesla-services-gross-profit/)
 - [Who carries the risk on Waymo’s $5 billion loan?](https://compound.ie/wealth/alphabet-waymo-term-loan/)
+- [Who is Alex Karp?](https://compound.ie/stocks/profile/alex-karp/)
+- [Who is Andy Jassy?](https://compound.ie/stocks/profile/andy-jassy/)
+- [Who is Bill Ackman?](https://compound.ie/stocks/profile/bill-ackman/)
+- [Who is Brian Armstrong?](https://compound.ie/stocks/profile/brian-armstrong/)
+- [Who is Brian Chesky?](https://compound.ie/stocks/profile/brian-chesky/)
+- [Who is Dana White?](https://compound.ie/stocks/profile/dana-white/)
+- [Who is Dara Khosrowshahi?](https://compound.ie/stocks/profile/dara-khosrowshahi/)
+- [Who is Dario Amodei?](https://compound.ie/stocks/profile/dario-amodei/)
+- [Who is Elon Musk?](https://compound.ie/stocks/profile/elon-musk/)
+- [Who is Gwyneth Paltrow?](https://compound.ie/stocks/profile/gwyneth-paltrow/)
+- [Who is Jack Dorsey?](https://compound.ie/stocks/profile/jack-dorsey/)
+- [Who is Jamie Dimon?](https://compound.ie/stocks/profile/jamie-dimon/)
+- [Who is Jensen Huang?](https://compound.ie/stocks/profile/jensen-huang/)
+- [Who is Ken Griffin?](https://compound.ie/stocks/profile/ken-griffin/)
+- [Who is Larry Fink?](https://compound.ie/stocks/profile/larry-fink/)
+- [Who is Lisa Su?](https://compound.ie/stocks/profile/lisa-su/)
+- [Who is Marc Benioff?](https://compound.ie/stocks/profile/marc-benioff/)
+- [Who is Mark Zuckerberg?](https://compound.ie/stocks/profile/mark-zuckerberg/)
+- [Who is Mary Barra?](https://compound.ie/stocks/profile/mary-barra/)
+- [Who is Michael Dell?](https://compound.ie/stocks/profile/michael-dell/)
 - [Who is Palmer Luckey?](https://compound.ie/wealth/who-is-palmer-luckey/)
+- [Who is Sam Altman?](https://compound.ie/stocks/profile/sam-altman/)
+- [Who is Satya Nadella?](https://compound.ie/stocks/profile/satya-nadella/)
+- [Who is Stephen Schwarzman?](https://compound.ie/stocks/profile/stephen-schwarzman/)
+- [Who is Sundar Pichai?](https://compound.ie/stocks/profile/sundar-pichai/)
+- [Who is Ted Sarandos?](https://compound.ie/stocks/profile/ted-sarandos/)
 - [Who keeps the profit on an AI rack? AMD, Arista and Supermicro report](https://compound.ie/wealth/ai-infrastructure-earnings/)
 - [Who Would Pay for Palmer Luckey’s SLAB? The First Customer Could Decide](https://compound.ie/news/palmer-luckey-slab-first-customer-financing/)
 - [Why CrossLab earns almost half of Agilent’s segment profit](https://compound.ie/wealth/agilent-crosslab-share-of-operating-profit/)
@@ -897,7 +922,7 @@ Each entry lives within its corresponding calculator page; it is not a second st
 - [Tools and Calculators](https://compound.ie/tools/)
 - [Wealth](https://compound.ie/wealth/)
 
-## Listed company stock research profiles — 512
+## Listed company stock research profiles — 515
 
 These are generated directory profiles, not individually written evergreen articles.
 
@@ -1259,6 +1284,7 @@ These are generated directory profiles, not individually written evergreen artic
 - [PayPal (PYPL) Stock](https://compound.ie/stocks/pypl/)
 - [Pentair (PNR) Stock](https://compound.ie/stocks/pnr/)
 - [PepsiCo (PEP) Stock](https://compound.ie/stocks/pep/)
+- [Pershing Square (PS) Stock Research](https://compound.ie/stocks/ps/)
 - [Pfizer (PFE) Stock](https://compound.ie/stocks/pfe/)
 - [PG&E Corporation (PCG) Stock](https://compound.ie/stocks/pcg/)
 - [Philip Morris International (PM) Stock](https://compound.ie/stocks/pm/)
@@ -1291,6 +1317,7 @@ These are generated directory profiles, not individually written evergreen artic
 - [ResMed (RMD) Stock](https://compound.ie/stocks/rmd/)
 - [Revvity (RVTY) Stock](https://compound.ie/stocks/rvty/)
 - [Robinhood Markets (HOOD) Stock](https://compound.ie/stocks/hood/)
+- [Rocket Companies (RKT) Stock](https://compound.ie/stocks/rkt/)
 - [Rockwell Automation (ROK) Stock](https://compound.ie/stocks/rok/)
 - [Rollins, Inc. (ROL) Stock](https://compound.ie/stocks/rol/)
 - [Roper Technologies (ROP) Stock](https://compound.ie/stocks/rop/)
@@ -1306,6 +1333,7 @@ These are generated directory profiles, not individually written evergreen artic
 - [Seagate Technology (STX) Stock](https://compound.ie/stocks/stx/)
 - [Sempra (SRE) Stock](https://compound.ie/stocks/sre/)
 - [ServiceNow (NOW) Stock](https://compound.ie/stocks/now/)
+- [SharkNinja (SN) Stock](https://compound.ie/stocks/sn/)
 - [Sherwin-Williams (SHW) Stock](https://compound.ie/stocks/shw/)
 - [Simon Property Group (SPG) Stock](https://compound.ie/stocks/spg/)
 - [Skydance (SKYD) Stock](https://compound.ie/stocks/skyd/)
