@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 601
+- Published editorial articles and guides: 602
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -118,7 +118,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 439
+## Wealth articles and guides — 440
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -318,6 +318,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Ireland’s GDP Jumped 5.9%. Household Spending Tells a Quieter Story.](https://compound.ie/news/ireland-gdp-household-spending-q3-2026/)
 - [Ireland’s Poultry Housing Order Is Now in Force: What Backyard Hen Owners Must Do](https://compound.ie/news/ireland-poultry-housing-order-bird-flu-2026/)
 - [Ireland’s short-term letting register is open: fees and deadlines for hosts](https://compound.ie/news/irish-short-term-let-register-december-2026/)
+- [Irish credit union cyberattack: €500,000 ransom demand reported as Gardaí recover stolen data](https://compound.ie/news/irish-credit-union-cyberattack-500000-ransom-data-recovered/)
 - [Irish deposit savers warned about a clone using BNP Paribas’s Dublin details](https://compound.ie/news/irish-deposit-clone-warning/)
 - [Irish Employment Hits a Record, but 130,200 Part-Time Workers Want More Hours](https://compound.ie/news/ireland-employment-q3-2026-underemployment/)
 - [Irish energy prices fell in November. Why are they still 15.7% above last year?](https://compound.ie/news/irish-inflation-november-2026/)
