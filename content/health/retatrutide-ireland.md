@@ -6,9 +6,9 @@ pillar: health
 draft: false
 publication_status: published
 date: 2026-09-24
-research_checked: 2026-11-20
+research_checked: 2026-12-07
 editorial_review_status: pending
-summary: 'Retatrutide remains an investigational medicine with no Irish pharmacy launch date. The published Phase 3 obesity trial found 25.0% average weight loss at 80 weeks in one group. Here’s how to read the results, what side effects were reported and how the evidence compares with Mounjaro and Wegovy.'
+summary: 'Retatrutide is not approved in Ireland. Lilly’s new head-to-head TRIUMPH-5 study reports 25.7% average weight loss versus 20.3% with tirzepatide at 80 weeks under continued-treatment assumptions. Read the approval status, trial evidence and safety findings.'
 meta_description: 'Is retatrutide approved in Ireland? Learn what Phase 3 trials found, why two weight-loss figures are quoted, the side effects and how it compares with Mounjaro.'
 tags: [retatrutide, glp-1, mounjaro, wegovy, ozempic, obesity, weight-loss, medicines, ireland]
 hero_image_url: https://images.pexels.com/photos/7659869/pexels-photo-7659869.jpeg?auto=compress&cs=tinysrgb&w=1600
@@ -17,6 +17,8 @@ hero_image_credit: 'Thirdman on Pexels, Pexels License. Illustrative consultatio
 hero_image_source: https://www.pexels.com/photo/doctor-consulting-a-patient-7659869/
 require_pinned_hero: true
 sources:
+- title: 'Eli Lilly TRIUMPH-5 head-to-head topline results, 7 December 2026'
+  url: https://www.prnewswire.com/news-releases/lillys-retatrutide-is-the-first-therapy-to-deliver-superior-weight-loss-vs-zepbound-tirzepatide-in-head-to-head-phase-3-trial-302958333.html
 - title: 'Eli Lilly on investigational status and the three receptor targets'
   url: https://www.lilly.com/news/stories/what-to-know-about-retatrutide
 - title: 'Jastreboff et al. TRIUMPH-1 peer-reviewed Phase 3 obesity trial, NEJM, 2026'
@@ -59,11 +61,11 @@ sources:
   url: https://clinicaltrials.gov/study/NCT06859268
 ---
 
-<p class="glp-note">Evidence and Irish availability checked <time datetime="2026-11-20">20 November 2026</time>.</p>
+<p class="glp-note">Evidence and Irish availability checked <time datetime="2026-12-07">7 December 2026</time>.</p>
 
 **Retatrutide is not approved in Ireland.** There is no authorised pharmacy product, official Irish price or confirmed Irish launch date. Eli Lilly is studying it as a weekly injection that activates three hormone receptors involved in appetite and metabolism.
 
-In the published Phase 3 TRIUMPH-1 trial, adults with obesity or qualifying overweight, without diabetes, lost an average of **25.0% of their starting weight at 80 weeks** in the highest-dose group, compared with **3.9% with placebo**. Lilly reported **28.3%** for the same group using a different analysis. A direct comparison with tirzepatide, the active ingredient in Mounjaro, is still awaiting results. [TRIUMPH-1 paper](https://pubmed.ncbi.nlm.nih.gov/42814954/) · [TRIUMPH-5 trial register](https://clinicaltrials.gov/study/NCT06662383)
+In the published Phase 3 TRIUMPH-1 trial, adults with obesity or qualifying overweight, without diabetes, lost an average of **25.0% of their starting weight at 80 weeks** in the highest-dose group, compared with **3.9% with placebo**. Lilly reported **28.3%** for the same group using a different analysis. On 7 December 2026, Lilly also reported its first direct comparison with tirzepatide (TRIUMPH-5): 25.7% versus 20.3% weight reduction at 80 weeks in its efficacy analysis. More participants stopped retatrutide because of adverse events. The full results are not yet peer reviewed. [TRIUMPH-1 paper](https://pubmed.ncbi.nlm.nih.gov/42814954/) · [Read today's TRIUMPH-5 news and comparison tables](/news/retatrutide-vs-zepbound-triumph-5-results/)
 
 <nav class="glp-callout" aria-label="Jump to a retatrutide topic">
 <p><strong>Jump to</strong> <a href="#ireland-access">Irish approval and cost</a> · <a href="#phase-3-results">Phase 3 results</a> · <a href="#mounjaro-and-wegovy">Mounjaro and Wegovy</a> · <a href="#side-effects">Side effects</a> · <a href="#retatrutide-faq">FAQs</a></p>
@@ -73,7 +75,7 @@ In the published Phase 3 TRIUMPH-1 trial, adults with obesity or qualifying over
 
 Retatrutide is investigational and is available through Lilly’s authorised clinical trials subject to a trial’s locations, recruitment and eligibility. A GP cannot prescribe it through the usual Irish pharmacy route. An item's appearance in the EMA database can be misleading here. The public retatrutide entry records a **paediatric investigation plan**, which is a decision about research requirements. EU marketing authorisation is a separate regulatory decision. [Lilly investigational status](https://www.lilly.com/news/stories/what-to-know-about-retatrutide) · [EMA decision](https://www.ema.europa.eu/en/medicines/human/paediatric-investigation-plans/emea-003258-pip02-23) · [HPRA authorisation procedures](https://www.hpra.ie/regulation/human-medicine/marketing-authorisation-holders/new-applications/licensing-procedures)
 
-| Irish access question | Position on 20 November 2026 |
+| Irish access question | Position on 7 December 2026 |
 |---|---|
 | Can I get it from a GP or pharmacy? | No authorised commercial product is available. |
 | How much does retatrutide cost? | There is no official Irish pharmacy price. |
@@ -141,7 +143,7 @@ The **November knee osteoarthritis paper** also reports pain improvement in the 
 
 [EMA Mounjaro](https://www.ema.europa.eu/en/medicines/human/EPAR/mounjaro) · [EMA Wegovy](https://www.ema.europa.eu/en/documents/product-information/wegovy-epar-product-information_en.pdf) · [EMA Ozempic](https://www.ema.europa.eu/en/medicines/human/EPAR/ozempic)
 
-**Retatrutide vs Mounjaro.** TRIUMPH-5 is the direct Phase 3 comparison in adults with obesity. Its primary endpoint is percentage body-weight change at week 80. The registry listed it as active and no longer recruiting when checked, with no posted results. The estimated primary completion month is November 2026. That is the estimated end of primary data collection. A release date for the findings remains unconfirmed. [TRIUMPH-5 register](https://clinicaltrials.gov/study/NCT06662383)
+**Retatrutide vs Mounjaro.** Lilly’s 7 December 2026 TRIUMPH-5 topline announcement reported 25.7% average weight loss with retatrutide versus 20.3% with tirzepatide at 80 weeks in the efficacy estimand (continued-treatment assumptions). Adverse-event discontinuations were 7.9% versus 3.9%. This randomised trial studied adults with a BMI of at least 35, with or without type 2 diabetes. The complete peer-reviewed report remains outstanding. [TRIUMPH-5 register](https://clinicaltrials.gov/study/NCT06662383) · [Full news analysis and safety comparison](/news/retatrutide-vs-zepbound-triumph-5-results/)
 
 **Retatrutide vs Wegovy.** In the separate SURMOUNT-5 trial, tirzepatide and semaglutide produced 20.2% and 13.7% average weight loss respectively at 72 weeks. That was a direct comparison of those two medicines. Comparing those averages with retatrutide’s 80-week number cannot tell you how much extra weight a patient might lose by switching. The trials differed in duration, design, and how they handled events such as treatment discontinuation. [SURMOUNT-5 paper](https://pubmed.ncbi.nlm.nih.gov/40353578/)
 
@@ -168,7 +170,7 @@ A label saying “research use only” provides no assurance that a vial contain
 
 ## What to watch next {#what-to-watch}
 
-1. **TRIUMPH-5 results.** Read the direct comparison alongside rates of side effects and treatment discontinuation. [Trial register](https://clinicaltrials.gov/study/NCT06662383)
+1. **Full TRIUMPH-5 publication.** The topline results are available; the detailed peer-reviewed report and further safety evaluation are next. [TRIUMPH-5 news report](/news/retatrutide-vs-zepbound-triumph-5-results/)
 2. **European authorisation and Irish access.** Look for a published regulatory decision, approved product information and confirmation of Irish supply. Any HSE reimbursement decision has its own process. [HPRA authorisation guide](https://www.hpra.ie/regulation/human-medicine/marketing-authorisation-holders/new-applications/licensing-procedures) · [NCPE process](https://www.ncpe.ie/submission-process/overview-of-the-drug-reimbursement-process/)
 3. **Weight maintenance and health outcomes.** TRIUMPH-6 studies maintenance. TRIUMPH-Outcomes tests cardiovascular and kidney outcomes. Average weight loss alone cannot tell us whether a treatment prevents those events or how durable weight reduction is. [Maintenance trial](https://clinicaltrials.gov/study/NCT06859268) · [Outcomes trial](https://clinicaltrials.gov/study/NCT06383390)
 
@@ -192,7 +194,7 @@ The Phase 3 retatrutide trials discussed here studied an injection. Oral GLP-1 m
 
 ### Has retatrutide been shown to work better than Mounjaro?
 
-The direct TRIUMPH-5 comparison had no published results at the time of this evidence check. Until those results are available, neither the size of the difference nor the relative tolerability is established.
+Lilly’s 7 December 2026 topline TRIUMPH-5 data report a 5.4-percentage-point advantage in average weight loss for retatrutide under efficacy-estimand assumptions. However, treatment discontinuation due to adverse events was higher, the full results are not yet peer reviewed, and the medicine remains investigational. See [the detailed TRIUMPH-5 comparison](/news/retatrutide-vs-zepbound-triumph-5-results/).
 
 ## More on GLP-1 medicines in Ireland {#related-guides}
 
