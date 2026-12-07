@@ -4,10 +4,10 @@
   "edition": "morning",
   "news_search_cutoff": "2026-12-07T09:24:21+00:00",
   "maximum_new_articles": 3,
-  "selected_new_articles": 1,
+  "selected_new_articles": 3,
   "confirmed_live_new_articles": 1,
-  "unused_slots": 2,
-  "status": "published_verified_live",
+  "unused_slots": 0,
+  "status": "one_verified_live_two_prepared_pending_ci",
   "source_review": {
     "required_files_checked": [
       "AGENTS.md",
@@ -87,6 +87,59 @@
         "rendered_adsense_loader": false,
         "rendered_ad_slots": 0
       }
+    },
+    {
+      "fingerprint": "20261207-small-benefit-exemption-christmas-voucher",
+      "source_path": "content/wealth/small-benefit-exemption-ireland.md",
+      "canonical_url": "https://compound.ie/wealth/small-benefit-exemption-ireland/",
+      "primary_sources": [
+        "https://www.revenue.ie/en/employing-people/benefit-in-kind-for-employers/valuation-of-benefits/small-benefit-exemption.aspx",
+        "https://www.revenue.ie/en/tax-professionals/tdm/income-tax-capital-gains-tax-corporation-tax/part-05/05-01-01e.pdf"
+      ],
+      "claim_checks": [
+        "Five benefits, €1,500 cumulative limit and non-cash conditions from Revenue guidance and manual",
+        "Full new incentive taxable when cumulative limit breached; worked examples independently calculated",
+        "No carry-forward, no salary sacrifice, employer reporting"
+      ],
+      "cover": {
+        "source": "https://www.pexels.com/photo/colleagues-exchanging-gifts-in-an-office-14524120/",
+        "creator": "Utopix Pictures Pictures",
+        "licence": "Pexels licence",
+        "photo_verification": "Source page and licensing verified; exact CDN fetch unavailable from chat, CI pinned-image retrieval and rendered QA required"
+      },
+      "action": "new_article",
+      "content_type": "seasonal_evergreen",
+      "status": "committed_pending_ci_and_image_verification",
+      "human_reviewed": false,
+      "verified_live": false
+    },
+    {
+      "fingerprint": "20261207-medical-expenses-tax-relief",
+      "source_path": "content/wealth/medical-expenses-tax-relief-ireland.md",
+      "canonical_url": "https://compound.ie/wealth/medical-expenses-tax-relief-ireland/",
+      "primary_sources": [
+        "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/health-and-age/health-expenses/index.aspx",
+        "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/health-and-age/health-expenses/what-are-qualifying-expenses.aspx",
+        "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/health-and-age/health-expenses/dental-expenses.aspx",
+        "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/health-and-age/health-expenses/how-do-you-claim-health-expenses.aspx",
+        "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/four-year-rule/index.aspx"
+      ],
+      "claim_checks": [
+        "20% ordinary relief on unreimbursed qualifying costs; qualifying nursing home costs separate",
+        "2022 deadline 31 December 2026, separate years and six-year receipt retention",
+        "Family scenario: €2,920 gross minus €500 reimbursements and €100 nonqualifying = €2,320 eligible; 20%=€464"
+      ],
+      "cover": {
+        "source": "https://www.pexels.com/photo/a-man-giving-a-small-black-bottle-to-the-woman-8657359/",
+        "creator": "cottonbro studio",
+        "licence": "Pexels licence",
+        "photo_verification": "Source page and licensing verified; exact CDN fetch unavailable from chat, CI pinned-image retrieval and rendered QA required"
+      },
+      "action": "new_article",
+      "content_type": "seasonal_evergreen",
+      "status": "committed_pending_ci_and_image_verification",
+      "human_reviewed": false,
+      "verified_live": false
     }
   ],
   "ads_master_switch_unchanged": true,
@@ -99,5 +152,14 @@
     "merge_sha": "2f2177cd04577a129c2bc9e458468d0687a6f2bb",
     "pages_run_id": 47791087259,
     "verified_live": true
+  },
+  "rerun": {
+    "cutoff": "2026-12-07T10:53:42+00:00",
+    "edition": "morning_completion",
+    "news_slot_count": 1,
+    "evergreen_slot_count": 2,
+    "deduplication": "Audited repository topic index, inventory, tools, relevant canonical sources and current open PRs; health expense-specific guidance differs from the general PAYE checklist, employer voucher tax treatment differs from consumer gift voucher rights.",
+    "photo_gate": "Source pages and licensing verified; actual CDN retrieval and rendered images must be verified by CI/production before claiming publication.",
+    "ads_master_switch_unchanged": true
   }
 }
