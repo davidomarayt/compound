@@ -80,7 +80,7 @@ Keep the submission confirmation and supporting records. The deadline concerns m
 
 ## What might change the final calculation?
 
-Review legitimate **medical expenses**, **qualifying remote-working costs**, **rent relief** and any other applicable credits against official eligibility rules. Also disclose non-PAYE income when required. For a hypothetical worker with a provisional €300 overpayment and an additional valid €100 tax credit, the final result *might* increase, but only if the credit applies, the liability permits it and no further tax is due. This is an illustration, not a guarantee of €400.
+Review legitimate **medical expenses** ([what qualifies](/wealth/medical-expenses-tax-relief-ireland/)), **qualifying remote-working costs**, **rent relief** and any other applicable credits against official eligibility rules. Also disclose non-PAYE income when required. For a hypothetical worker with a provisional €300 overpayment and an additional valid €100 tax credit, the final result *might* increase, but only if the credit applies, the liability permits it and no further tax is due. This is an illustration, not a guarantee of €400.
 
 For people **jointly assessed** as a couple, Revenue says refunds are paid to each individual in proportion to the tax each actually paid. An aggregated household number may therefore not correspond to a single incoming transfer. [Revenue refund and joint-assessment guidance](https://www.revenue.ie/en/jobs-and-pensions/end-of-year-process/refund-if-due.aspx)
 
