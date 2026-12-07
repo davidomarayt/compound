@@ -2,7 +2,7 @@
   "date": "2026-12-07",
   "timezone": "Europe/Dublin",
   "run_type": "pia_content_growth",
-  "status": "new_article_committed_pending_qa_ci_deployment",
+  "status": "merged_deployed_verified_live",
   "action": "new_evergreen_article_and_source_review",
   "topic_fingerprint": "pia-inflation-real-spending-target-nominal-cap-threshold-2026-12-07",
   "source_urls": [
@@ -53,16 +53,16 @@
   },
   "new_articles_prepared": 1,
   "canonical_updates_prepared": 1,
-  "confirmed_live_new_articles": 0,
+  "confirmed_live_new_articles": 1,
   "confirmed_live_canonical_updates": 0,
-  "public_content_changed": false,
+  "public_content_changed": true,
   "tracker_changed": false,
   "tracker_global_checked_date_preserved": "2026-11-26",
   "provider_data_changed": false,
   "ads": "Respect site-wide adsense.enabled=false (4 December instruction); no settings changed.",
   "human_reviewed": false,
-  "verified_live": false,
-  "live_verification": "Not yet deployed; do not report live until exact page HTML, pinned image/social metadata and ads-disabled behaviour verified.",
+  "verified_live": true,
+  "live_verification": "Verified 2026-12-07 14:03 Europe/Dublin by direct HTTPS fetch: canonical page 200 with matching canonical link, title, og/twitter image; hero JPEG and 16x9 WebP social image return 200; CC BY-SA 3.0 credit visible; no AdSense loader, consistent with adsense.enabled=false; canonical PIA guide links to the new article.",
   "article_source": "content/wealth/pia-inflation-purchasing-power-ireland.md",
   "article_image": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Leclerc_Obst.JPG",
@@ -75,5 +75,19 @@
     "arithmetic": "Separate formula recomputation for 10/20/30 years at 2%, 3%, 4%; nominal target and real threshold/cap checked. Independent editorial review and CI pending.",
     "legal": "Draft status, exact €12k/€50k/1% rule, daily average vs year-end balance, no future indexation prediction.",
     "ads": "Master switch false preserved. Rendered HTML verification pending."
-  }
+  },
+  "release_pr": "https://github.com/davidomarayt/compound/pull/415",
+  "merge_commit": "95629239b7f6d408f13cd70f02caf987f0b939c0",
+  "production_deployment": {
+    "run_id": 47814002012,
+    "url": "https://github.com/davidomarayt/compound/actions/runs/47814002012",
+    "build": "success",
+    "deploy": "success",
+    "verify_live": "success",
+    "verify_finance_discovery": "success",
+    "mobile_audit": "success"
+  },
+  "tracker_recheck_1403": "Oireachtas API unchanged: lastUpdated 2026-12-03T10:10:58, Second Stage Seanad listed 8 Dec, stageCompleted false, no Act. Tracker unchanged.",
+  "other_open_pia_pr": "PR 430 (lump-sum vs monthly, separate manual rerun branch) left open and unmerged: today's one new PIA article is already live (PR 415), and the 7 Dec ledger recorded contribution timing as overlapping the calculator and wait tool.",
+  "ledger_reconciled_utc": "2026-12-07T14:05:00Z"
 }
