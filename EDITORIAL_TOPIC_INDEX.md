@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 645 published articles and guides, 69 tools,
+**Included:** 670 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -597,32 +597,57 @@ For the complete register (including 510+ company profiles), open
 - [Which of my inhalers is for relief and which is for regular use?](https://compound.ie/health/medicines/bronchodilators/) — **Health**
 - [Which steroid cream should I use on which area?](https://compound.ie/health/medicines/topical-corticosteroids/) — **Health**
 - [Who carries the risk on Waymo’s $5 billion loan?](https://compound.ie/wealth/alphabet-waymo-term-loan/) — **Wealth**
+- [Who is Abigail Johnson?](https://compound.ie/stocks/profile/abigail-johnson/) — **Wealth**
 - [Who is Alex Karp?](https://compound.ie/stocks/profile/alex-karp/) — **Wealth**
+- [Who is Andrew Wilson?](https://compound.ie/stocks/profile/andrew-wilson/) — **Wealth**
 - [Who is Andy Jassy?](https://compound.ie/stocks/profile/andy-jassy/) — **Wealth**
+- [Who is Ari Emanuel?](https://compound.ie/stocks/profile/ari-emanuel/) — **Wealth**
+- [Who is Arvind Krishna?](https://compound.ie/stocks/profile/arvind-krishna/) — **Wealth**
 - [Who is Bill Ackman?](https://compound.ie/stocks/profile/bill-ackman/) — **Wealth**
 - [Who is Brian Armstrong?](https://compound.ie/stocks/profile/brian-armstrong/) — **Wealth**
 - [Who is Brian Chesky?](https://compound.ie/stocks/profile/brian-chesky/) — **Wealth**
+- [Who is Brian Niccol?](https://compound.ie/stocks/profile/brian-niccol/) — **Wealth**
 - [Who is Dana White?](https://compound.ie/stocks/profile/dana-white/) — **Wealth**
 - [Who is Dara Khosrowshahi?](https://compound.ie/stocks/profile/dara-khosrowshahi/) — **Wealth**
 - [Who is Dario Amodei?](https://compound.ie/stocks/profile/dario-amodei/) — **Wealth**
+- [Who is David Baszucki?](https://compound.ie/stocks/profile/david-baszucki/) — **Wealth**
+- [Who is David Ellison?](https://compound.ie/stocks/profile/david-ellison/) — **Wealth**
+- [Who is David Solomon?](https://compound.ie/stocks/profile/david-solomon/) — **Wealth**
+- [Who is David Zaslav?](https://compound.ie/stocks/profile/david-zaslav/) — **Wealth**
+- [Who is Elliott Hill?](https://compound.ie/stocks/profile/elliott-hill/) — **Wealth**
 - [Who is Elon Musk?](https://compound.ie/stocks/profile/elon-musk/) — **Wealth**
+- [Who is Evan Spiegel?](https://compound.ie/stocks/profile/evan-spiegel/) — **Wealth**
+- [Who is Greg Abel?](https://compound.ie/stocks/profile/greg-abel/) — **Wealth**
 - [Who is Gwyneth Paltrow?](https://compound.ie/stocks/profile/gwyneth-paltrow/) — **Wealth**
+- [Who is Hock Tan?](https://compound.ie/stocks/profile/hock-tan/) — **Wealth**
 - [Who is Jack Dorsey?](https://compound.ie/stocks/profile/jack-dorsey/) — **Wealth**
 - [Who is Jamie Dimon?](https://compound.ie/stocks/profile/jamie-dimon/) — **Wealth**
+- [Who is Jane Fraser?](https://compound.ie/stocks/profile/jane-fraser/) — **Wealth**
 - [Who is Jensen Huang?](https://compound.ie/stocks/profile/jensen-huang/) — **Wealth**
+- [Who is Jim Farley?](https://compound.ie/stocks/profile/jim-farley/) — **Wealth**
+- [Who is John Ternus?](https://compound.ie/stocks/profile/john-ternus/) — **Wealth**
+- [Who is Josh D’Amaro?](https://compound.ie/stocks/profile/josh-damaro/) — **Wealth**
 - [Who is Ken Griffin?](https://compound.ie/stocks/profile/ken-griffin/) — **Wealth**
 - [Who is Larry Fink?](https://compound.ie/stocks/profile/larry-fink/) — **Wealth**
+- [Who is Lip-Bu Tan?](https://compound.ie/stocks/profile/lip-bu-tan/) — **Wealth**
 - [Who is Lisa Su?](https://compound.ie/stocks/profile/lisa-su/) — **Wealth**
 - [Who is Marc Benioff?](https://compound.ie/stocks/profile/marc-benioff/) — **Wealth**
 - [Who is Mark Zuckerberg?](https://compound.ie/stocks/profile/mark-zuckerberg/) — **Wealth**
 - [Who is Mary Barra?](https://compound.ie/stocks/profile/mary-barra/) — **Wealth**
 - [Who is Michael Dell?](https://compound.ie/stocks/profile/michael-dell/) — **Wealth**
 - [Who is Palmer Luckey?](https://compound.ie/wealth/who-is-palmer-luckey/) — **Wealth**
+- [Who is Patrick Collison?](https://compound.ie/stocks/profile/patrick-collison/) — **Wealth**
+- [Who is Ryan Cohen?](https://compound.ie/stocks/profile/ryan-cohen/) — **Wealth**
 - [Who is Sam Altman?](https://compound.ie/stocks/profile/sam-altman/) — **Wealth**
 - [Who is Satya Nadella?](https://compound.ie/stocks/profile/satya-nadella/) — **Wealth**
 - [Who is Stephen Schwarzman?](https://compound.ie/stocks/profile/stephen-schwarzman/) — **Wealth**
+- [Who is Steve Huffman?](https://compound.ie/stocks/profile/steve-huffman/) — **Wealth**
+- [Who is Strauss Zelnick?](https://compound.ie/stocks/profile/strauss-zelnick/) — **Wealth**
 - [Who is Sundar Pichai?](https://compound.ie/stocks/profile/sundar-pichai/) — **Wealth**
 - [Who is Ted Sarandos?](https://compound.ie/stocks/profile/ted-sarandos/) — **Wealth**
+- [Who is Tim Sweeney?](https://compound.ie/stocks/profile/tim-sweeney/) — **Wealth**
+- [Who is Travis Kalanick?](https://compound.ie/stocks/profile/travis-kalanick/) — **Wealth**
+- [Who is Vlad Tenev?](https://compound.ie/stocks/profile/vlad-tenev/) — **Wealth**
 - [Who keeps the profit on an AI rack? AMD, Arista and Supermicro report](https://compound.ie/wealth/ai-infrastructure-earnings/) — **Wealth**
 - [Who Would Pay for Palmer Luckey’s SLAB? The First Customer Could Decide](https://compound.ie/news/palmer-luckey-slab-first-customer-financing/) — **Wealth**
 - [Why am I taking esomeprazole, and what should I review?](https://compound.ie/health/medicines/esomeprazole/) — **Health**

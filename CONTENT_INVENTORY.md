@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 645
+- Published editorial articles and guides: 670
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -119,7 +119,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 477
+## Wealth articles and guides — 502
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -553,32 +553,57 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Where Burlington Found Its Extra $226 Million in Sales](https://compound.ie/wealth/burlington-store-growth-inventory/)
 - [Where did Tesla’s gross-profit growth come from? Start with services](https://compound.ie/wealth/tesla-services-gross-profit/)
 - [Who carries the risk on Waymo’s $5 billion loan?](https://compound.ie/wealth/alphabet-waymo-term-loan/)
+- [Who is Abigail Johnson?](https://compound.ie/stocks/profile/abigail-johnson/)
 - [Who is Alex Karp?](https://compound.ie/stocks/profile/alex-karp/)
+- [Who is Andrew Wilson?](https://compound.ie/stocks/profile/andrew-wilson/)
 - [Who is Andy Jassy?](https://compound.ie/stocks/profile/andy-jassy/)
+- [Who is Ari Emanuel?](https://compound.ie/stocks/profile/ari-emanuel/)
+- [Who is Arvind Krishna?](https://compound.ie/stocks/profile/arvind-krishna/)
 - [Who is Bill Ackman?](https://compound.ie/stocks/profile/bill-ackman/)
 - [Who is Brian Armstrong?](https://compound.ie/stocks/profile/brian-armstrong/)
 - [Who is Brian Chesky?](https://compound.ie/stocks/profile/brian-chesky/)
+- [Who is Brian Niccol?](https://compound.ie/stocks/profile/brian-niccol/)
 - [Who is Dana White?](https://compound.ie/stocks/profile/dana-white/)
 - [Who is Dara Khosrowshahi?](https://compound.ie/stocks/profile/dara-khosrowshahi/)
 - [Who is Dario Amodei?](https://compound.ie/stocks/profile/dario-amodei/)
+- [Who is David Baszucki?](https://compound.ie/stocks/profile/david-baszucki/)
+- [Who is David Ellison?](https://compound.ie/stocks/profile/david-ellison/)
+- [Who is David Solomon?](https://compound.ie/stocks/profile/david-solomon/)
+- [Who is David Zaslav?](https://compound.ie/stocks/profile/david-zaslav/)
+- [Who is Elliott Hill?](https://compound.ie/stocks/profile/elliott-hill/)
 - [Who is Elon Musk?](https://compound.ie/stocks/profile/elon-musk/)
+- [Who is Evan Spiegel?](https://compound.ie/stocks/profile/evan-spiegel/)
+- [Who is Greg Abel?](https://compound.ie/stocks/profile/greg-abel/)
 - [Who is Gwyneth Paltrow?](https://compound.ie/stocks/profile/gwyneth-paltrow/)
+- [Who is Hock Tan?](https://compound.ie/stocks/profile/hock-tan/)
 - [Who is Jack Dorsey?](https://compound.ie/stocks/profile/jack-dorsey/)
 - [Who is Jamie Dimon?](https://compound.ie/stocks/profile/jamie-dimon/)
+- [Who is Jane Fraser?](https://compound.ie/stocks/profile/jane-fraser/)
 - [Who is Jensen Huang?](https://compound.ie/stocks/profile/jensen-huang/)
+- [Who is Jim Farley?](https://compound.ie/stocks/profile/jim-farley/)
+- [Who is John Ternus?](https://compound.ie/stocks/profile/john-ternus/)
+- [Who is Josh D’Amaro?](https://compound.ie/stocks/profile/josh-damaro/)
 - [Who is Ken Griffin?](https://compound.ie/stocks/profile/ken-griffin/)
 - [Who is Larry Fink?](https://compound.ie/stocks/profile/larry-fink/)
+- [Who is Lip-Bu Tan?](https://compound.ie/stocks/profile/lip-bu-tan/)
 - [Who is Lisa Su?](https://compound.ie/stocks/profile/lisa-su/)
 - [Who is Marc Benioff?](https://compound.ie/stocks/profile/marc-benioff/)
 - [Who is Mark Zuckerberg?](https://compound.ie/stocks/profile/mark-zuckerberg/)
 - [Who is Mary Barra?](https://compound.ie/stocks/profile/mary-barra/)
 - [Who is Michael Dell?](https://compound.ie/stocks/profile/michael-dell/)
 - [Who is Palmer Luckey?](https://compound.ie/wealth/who-is-palmer-luckey/)
+- [Who is Patrick Collison?](https://compound.ie/stocks/profile/patrick-collison/)
+- [Who is Ryan Cohen?](https://compound.ie/stocks/profile/ryan-cohen/)
 - [Who is Sam Altman?](https://compound.ie/stocks/profile/sam-altman/)
 - [Who is Satya Nadella?](https://compound.ie/stocks/profile/satya-nadella/)
 - [Who is Stephen Schwarzman?](https://compound.ie/stocks/profile/stephen-schwarzman/)
+- [Who is Steve Huffman?](https://compound.ie/stocks/profile/steve-huffman/)
+- [Who is Strauss Zelnick?](https://compound.ie/stocks/profile/strauss-zelnick/)
 - [Who is Sundar Pichai?](https://compound.ie/stocks/profile/sundar-pichai/)
 - [Who is Ted Sarandos?](https://compound.ie/stocks/profile/ted-sarandos/)
+- [Who is Tim Sweeney?](https://compound.ie/stocks/profile/tim-sweeney/)
+- [Who is Travis Kalanick?](https://compound.ie/stocks/profile/travis-kalanick/)
+- [Who is Vlad Tenev?](https://compound.ie/stocks/profile/vlad-tenev/)
 - [Who keeps the profit on an AI rack? AMD, Arista and Supermicro report](https://compound.ie/wealth/ai-infrastructure-earnings/)
 - [Who Would Pay for Palmer Luckey’s SLAB? The First Customer Could Decide](https://compound.ie/news/palmer-luckey-slab-first-customer-financing/)
 - [Why CrossLab earns almost half of Agilent’s segment profit](https://compound.ie/wealth/agilent-crosslab-share-of-operating-profit/)
