@@ -70,10 +70,11 @@
       "source_urls": [
         "https://www.revolut.com/legal/promo-rate-savings-26-terms-and-summary-box-clearbank/",
         "https://www.revolut.com/news/revolut_launches_market_leading_5_boosted_savings_rate_for_new_uk_customers/",
-        "https://www.revolut.com/legal/clearbank-savings-summary-box/"
+        "https://www.revolut.com/legal/clearbank-savings-summary-box/",
+        "https://www.revolut.com/legal/IAS-Promotion-2026-iii/"
       ],
-      "claim_check": "Specific UK ClearBank-linked promotion ends Dec 4; 5% variable on eligible first £25k; Nov 6 summary 3.15% Standard/Plus; no campaign outcome disclosed; 10k*.0185=185 illustrative annualized. Ordinary adult ClearBank-linked summary box effective Nov 6 explicitly confirms Standard/Plus 3.15%; promotional terms confirm automatic conversion on expiry. Eligible ClearBank deposits aggregate to £120,000 per person per bank, not per account.",
-      "blocker": "Logo-only source, press kit inaccessible, payment card not savings-specific; no approved cover. Recovery: inspected Olgierd 2019 CC BY 2.0 photo; Czech-koruna current-account screen is not UK savings. Reject. Press kit search did not yield an accessible relevant licensed photograph.",
+      "claim_check": "Specific UK ClearBank-linked promotion ends Dec 4; 5% variable on eligible first £25k; Nov 6 summary 3.15% Standard/Plus; no campaign outcome disclosed; 10k*.0185=185 illustrative annualized. Ordinary adult ClearBank-linked summary box effective Nov 6 explicitly confirms Standard/Plus 3.15%; promotional terms confirm automatic conversion on expiry. Eligible ClearBank deposits aggregate to £120,000 per person per bank, not per account. Separate Revolut Bank UK Ltd campaign from 23 November: variable 5.25% AER on up to £25,000, up to 180 days; after the initial cycle, three eligible £5+ card payments to renew.",
+      "blocker": "Licensed London office cover sourced and original visually checked; rendered cover/social QA, CI and release review still required.",
       "profile_update": null,
       "canonical_article_url": null,
       "actual_verified_live": false
@@ -84,7 +85,7 @@
     "human_reviewed": false,
     "ads": "Preserved December 4 owner-approved global AdSense-off experiment.",
     "publication": "Scoped recovery candidate from PR 414. Exact-head test/performance, independent final editorial QA and post-deploy verification required. No live claim.",
-    "photo": "Original official press asset visually inspected via its direct URL. Release date 17 January 2022 verified, but capture date and asset-specific reuse scope not conclusively confirmed; old 0.70% rate visible. Remain draft until original metadata and rights are verified and social preview cannot mislead."
+    "photo": "Licensed London office cover sourced and original visually checked; rendered cover/social QA, CI and release review still required."
   },
   "articles": [
     {
@@ -126,21 +127,23 @@
       "primary_source_urls": [
         "https://www.revolut.com/legal/promo-rate-savings-26-terms-and-summary-box-clearbank/",
         "https://www.revolut.com/legal/clearbank-savings-summary-box/",
-        "https://www.revolut.com/news/revolut_launches_market_leading_5_boosted_savings_rate_for_new_uk_customers/"
+        "https://www.revolut.com/news/revolut_launches_market_leading_5_boosted_savings_rate_for_new_uk_customers/",
+        "https://www.revolut.com/legal/IAS-Promotion-2026-iii/"
       ],
       "claim_checks": [
-        "Specific UK ClearBank-linked promotion ends Dec 4; 5% variable on eligible first £25k; Nov 6 summary 3.15% Standard/Plus; no campaign outcome disclosed; 10k*.0185=185 illustrative annualized. Ordinary adult ClearBank-linked summary box effective Nov 6 explicitly confirms Standard/Plus 3.15%; promotional terms confirm automatic conversion on expiry. Eligible ClearBank deposits aggregate to £120,000 per person per bank, not per account."
+        "Specific UK ClearBank-linked promotion ends Dec 4; 5% variable on eligible first £25k; Nov 6 summary 3.15% Standard/Plus; no campaign outcome disclosed; 10k*.0185=185 illustrative annualized. Ordinary adult ClearBank-linked summary box effective Nov 6 explicitly confirms Standard/Plus 3.15%; promotional terms confirm automatic conversion on expiry. Eligible ClearBank deposits aggregate to £120,000 per person per bank, not per account.",
+        "Separate Revolut Bank UK Ltd campaign from 23 November: variable 5.25% AER on up to £25,000, up to 180 days; after the initial cycle, three eligible £5+ card payments to renew."
       ],
-      "image_source": "https://www.revolut.com/news/revolut_launches_market_leading_savings_vault_product_offers_0_7_annual_interest_paid_daily/",
-      "photo_download_url": "https://assets.revolut.com/Brand/Retail/Marketing%202021/%20Saving%20Vaults%20EU%20Q4/AlicaRollout/UK%20Savings%20Vault%20Metal%20Campaign%20Assets/Press%20Images/Savings%20Vault%20Metal%20UK%20Press%20Image%202",
-      "image_license": "Official Revolut press asset candidate; media page offers branded assets for reuse, asset-specific confirmation pending",
-      "image_note": "Original official press asset visually inspected via its direct URL. Release date 17 January 2022 verified, but capture date and asset-specific reuse scope not conclusively confirmed; old 0.70% rate visible. Remain draft until original metadata and rights are verified and social preview cannot mislead.",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Revolut_Banca.jpg",
+      "photo_download_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Revolut_Banca.jpg",
+      "image_license": "CC BY-SA 4.0, including cropped/resized derivatives; https://creativecommons.org/licenses/by-sa/4.0/",
+      "image_note": "Alerove, Revolut London offices, June 2026; archival. Source page date 27 June; embedded timestamp 23 June; only month stated. Original 4000×3000 JPEG visually checked. Cropped, resized, attribution and licence linked on page.",
       "profile_update": "Its specific UK ClearBank-linked 5% variable AER savings promotion ended on 4 December 2026; no campaign-level retention or deposit economics were disclosed.",
       "status": "held_for_review",
       "live_http_verified": false,
       "human_reviewed": false,
       "editorial_review_status": "pending",
-      "release_qa": "Rechecked promotion expiry, plan rates, protection, UK-only scope, arithmetic. Photo capture date and rights still require confirmation; no publication authorised until all gates pass."
+      "release_qa": "Licensed London office cover sourced and original visually checked; rendered cover/social QA, CI and release review still required."
     }
   ]
 }
