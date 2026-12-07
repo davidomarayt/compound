@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 615
+- Published editorial articles and guides: 616
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -18,7 +18,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - Private-company directory profiles: 12
 - Draft or unpublished editorial files: 0
 
-## Health articles and guides — 97
+## Health articles and guides — 98
 
 - [After a steroid injection, what should I record about my joint?](https://compound.ie/health/medicines/steroid-injections/)
 - [Am I taking two NSAID painkillers without realising it?](https://compound.ie/health/medicines/nsaids/)
@@ -76,6 +76,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Pregabalin: what should I record before a review?](https://compound.ie/health/medicines/pregabalin/)
 - [Pregnancy week by week in Ireland: GP, hospital and scan schedule](https://compound.ie/health/pregnancy-week-by-week-ireland-appointments/)
 - [Prescription opioid use rises more than 10% under Ireland's medical card scheme](https://compound.ie/news/prescription-opioid-use-ireland-gms-2026/)
+- [Retatrutide beats Zepbound in Phase 3 trial: Lilly reports 25.7% average weight loss](https://compound.ie/news/retatrutide-vs-zepbound-triumph-5-results/)
 - [Retatrutide in Ireland: approval, Phase 3 results and side effects](https://compound.ie/health/retatrutide-ireland/)
 - [Sequential combined HRT: what should I put on my calendar?](https://compound.ie/health/medicines/sequential-combined-hormone-replacement-therapy/)
 - [Standard drinks in Ireland: what a pint, glass of wine and spirit actually count as](https://compound.ie/health/standard-drinks-ireland-pints-wine-spirits/)

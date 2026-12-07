@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 615 published articles and guides, 69 tools,
+**Included:** 616 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -465,6 +465,7 @@ For the complete register (including 510+ company profiles), open
 - [Rent Tax Credit in Ireland: Who Can Claim It and How](https://compound.ie/wealth/rent-tax-credit-ireland-who-can-claim/) — **Wealth**
 - [Rent took 28.5% of disposable income in Fingal on the CSO’s 2024 measure](https://compound.ie/news/irish-rent-burden-cso-fingal-2024/) — **Wealth**
 - [Rent-a-Room Relief 2027: Will the €16,000 Limit Require Two Rooms?](https://compound.ie/news/rent-a-room-relief-20000-budget-2027/) — **Wealth**
+- [Retatrutide beats Zepbound in Phase 3 trial: Lilly reports 25.7% average weight loss](https://compound.ie/news/retatrutide-vs-zepbound-triumph-5-results/) — **Health**
 - [Retatrutide in Ireland: approval, Phase 3 results and side effects](https://compound.ie/health/retatrutide-ireland/) — **Health**
 - [Retention Planning Permission Ireland: Costs, Risks and What Happens If It Is Refused](https://compound.ie/wealth/retention-planning-permission-ireland/) — **Wealth**
 - [Retire at 61 or Work Until 66? The Five-Year Pension Gap in Ireland](https://compound.ie/news/retire-at-61-ireland-five-year-pension-gap/) — **Wealth**
