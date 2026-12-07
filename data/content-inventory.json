@@ -5461,6 +5461,25 @@
         "status": "published"
       },
       {
+        "title": "Irish Sports Funding in 2027: Where the €122 Million Sport Ireland Budget Goes",
+        "url": "/sport/business/irish-sports-funding-2027/",
+        "source": "content/sport/irish-sports-funding-2027.md",
+        "kind": "Editorial article / guide",
+        "category": "Sport",
+        "slug": "irish-sports-funding-2027",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "sport-business",
+          "ireland",
+          "budget-2027",
+          "public-spending",
+          "sport-ireland",
+          "research"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Irish Tolls Rise in January 2027: M50 Up, Port Tunnel €15, M3 Cars Spared",
         "url": "/news/ireland-toll-increases-2027/",
         "source": "content/wealth/ireland-toll-increases-2027.md",
@@ -6273,6 +6292,27 @@
           "stocks",
           "company-research",
           "mcd"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Medical-expense tax relief in Ireland: what qualifies and how to claim",
+        "url": "/wealth/medical-expenses-tax-relief-ireland/",
+        "source": "content/wealth/medical-expenses-tax-relief-ireland.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "medical-expenses-tax-relief-ireland",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "ireland",
+          "tax",
+          "revenue",
+          "medical-expenses",
+          "health",
+          "dental",
+          "household-budget",
+          "evergreen"
         ],
         "status": "published"
       },
@@ -9690,6 +9730,27 @@
           "myaccount",
           "income-tax",
           "wealth"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "TaxSaver commuter tickets: when does an annual pass beat pay as you go?",
+        "url": "/wealth/taxsaver-commuter-ticket-ireland/",
+        "source": "content/wealth/taxsaver-commuter-ticket-ireland.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "taxsaver-commuter-ticket-ireland",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "ireland",
+          "taxsaver",
+          "commuting",
+          "public-transport",
+          "tax",
+          "salary-sacrifice",
+          "household-budget",
+          "evergreen"
         ],
         "status": "published"
       },

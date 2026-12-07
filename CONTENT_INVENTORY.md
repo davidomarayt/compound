@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 611
+- Published editorial articles and guides: 614
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -118,7 +118,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 446
+## Wealth articles and guides — 448
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -361,6 +361,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Maternity and paternity benefits would rise to €309 a week under new Bill](https://compound.ie/news/social-welfare-bill-maternity-paternity-benefit-january-2027/)
 - [Mattel’s Gross Margin Jumped 4.8 Points. How Much Survives the Tariff Refund?](https://compound.ie/wealth/mattel-tariff-refund-margin/)
 - [McDonald’s Profit Grew While US Guest Counts Fell. How Much Protection Does Franchising Provide?](https://compound.ie/wealth/mcdonalds-guest-counts-franchise-margins/)
+- [Medical-expense tax relief in Ireland: what qualifies and how to claim](https://compound.ie/wealth/medical-expenses-tax-relief-ireland/)
 - [Medtronic After MiniMed: Is One Heart Franchise Carrying the Growth Story?](https://compound.ie/wealth/medtronic-after-minimed-ablation-eps/)
 - [Meta Earnings: Advertising Surges, but the AI Bill Consumes the Cash](https://compound.ie/wealth/meta-advertising-ai-spending-earnings/)
 - [Meta Has Raised Billions Since October. What Does the Class C Pause Hold Back?](https://compound.ie/wealth/meta-class-c-pause-funding/)
@@ -503,6 +504,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Stripe's Managed Stablecoin Cards Put the Costs Behind Interchange in Focus](https://compound.ie/wealth/stripe-managed-stablecoin-card-interchange-economics/)
 - [Tapestry Is Returning $2 Billion While Kate Spade Loses Money. Can Coach Carry Both?](https://compound.ie/wealth/tapestry-coach-kate-spade-capital-returns/)
 - [Tax credits in Ireland explained: what they are and how they work](https://compound.ie/wealth/tax-credits-ireland-explained/)
+- [TaxSaver commuter tickets: when does an annual pass beat pay as you go?](https://compound.ie/wealth/taxsaver-commuter-ticket-ireland/)
 - [Temu's EU Promises: What Changes for Irish Shoppers, and What Was Already the Law](https://compound.ie/news/temu-eu-consumer-commitments-ireland-2026/)
 - [Tesla Earnings: Cash Flow Recovers, but Profit Remains Under Pressure](https://compound.ie/wealth/tesla-earnings-cash-flow-profit-investment/)
 - [Tesla Has $45 Billion in Cash. Why Did It Line Up $30 Billion of Bank Credit?](https://compound.ie/wealth/tesla-30-billion-credit-facilities/)
@@ -596,7 +598,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Workplace stress in Ireland: new study finds job design matters for wellbeing](https://compound.ie/news/workplace-stress-ireland-job-design-wellbeing-2026/)
 - [Your Commute Could Be Costing You 10 Days a Year](https://compound.ie/life/commute-time-ireland-hidden-cost/)
 
-## Sport articles and guides — 42
+## Sport articles and guides — 43
 
 - [Alex Dunne wins F2: how much prize money does the 2026 champion get?](https://compound.ie/sport/formula-1/alex-dunne-f2-champion-prize-money-2026/)
 - [Anthony Cacace vs Nick Ball: Belfast fight purse, tickets and boxing economics](https://compound.ie/sport/boxing/anthony-cacace-nick-ball-fight-purse/)
@@ -621,6 +623,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [How Much Does It Cost to Run a GAA County Team?](https://compound.ie/sport/gaa/cost-of-running-gaa-county-team/)
 - [How Much Money Does the UFC Make? 2026 Revenue and Margins](https://compound.ie/sport/mma/how-much-money-ufc-makes/)
 - [How Much Money Does Women’s Sport Generate? The $3 Billion 2026 Forecast](https://compound.ie/sport/business/womens-sport-revenue-2026/)
+- [Irish Sports Funding in 2027: Where the €122 Million Sport Ireland Budget Goes](https://compound.ie/sport/business/irish-sports-funding-2027/)
 - [January Transfer Window 2027: How Much Can Premier League Clubs Spend?](https://compound.ie/sport/football/january-transfer-window-2027-spending-rules/)
 - [Joaquin Niemann suspended after Australian Open win: €207,180 prize and the cost of missing Dubai](https://compound.ie/sport/golf/joaquin-niemann-dp-world-tour-suspension-prize-money/)
 - [Luke Littler earnings in 2026: what his £2.95m darts ranking money means](https://compound.ie/sport/darts/luke-littler-earnings-2026/)
