@@ -3,10 +3,10 @@
   "timezone": "Europe/Dublin",
   "series": "mag8",
   "ticker": "AAPL",
-  "status": "held-for-review",
+  "status": "updated_verified_live",
   "action": "canonical_update",
   "new_articles_published": 0,
-  "canonical_updates_published": 0,
+  "canonical_updates_published": 1,
   "canonical_url": "https://compound.ie/wealth/apple-iphone-services-profit-2026/",
   "selection": "Apple is least recently featured (29 November); existing buyback guide serves the same question, so improve its canonical rather than publish a competing page.",
   "duplicate_checks": [
@@ -32,9 +32,50 @@
   },
   "editorial_qa": {
     "human_reviewed": false,
-    "review": "Separate source extraction and arithmetic pass; existing page preserved; pending CI and rendered/live checks."
+    "review": "Source/period/unit/arithmetic checks conducted separately from drafting using independently retrieved SEC tables; readability, originality, metadata, links, disclosures and rendered table checked. No separate human approval claimed.",
+    "local_tests": "10 passed; metadata and article template rendered successfully.",
+    "ci_runs": [
+      47885212951,
+      47885208756
+    ],
+    "ci_result": "success",
+    "post_merge_ci": 47886993936,
+    "post_merge_ci_result": "success",
+    "deployment_run": 47886993727,
+    "deployment_jobs": {
+      "build": "success",
+      "deploy": "success",
+      "mobile-audit": "success",
+      "verify-finance-discovery": "success",
+      "verify-live": "success"
+    },
+    "browser": "Updated table and truthful Compound Research attribution verified in live browser.",
+    "image": "Live 1200x675 social image matches visually reviewed image byte-for-byte; canonical cover retained."
   },
   "ads": "Existing site-wide newsletter experiment disables ads per 4 December repository instruction; no review gate added.",
   "social_posting": false,
-  "paid_llm_api": false
+  "paid_llm_api": false,
+  "verified_live": true,
+  "live_verification": {
+    "verified_at": "2026-12-07T18:18:03.093969+00:00",
+    "http_status": 200,
+    "canonical": "https://compound.ie/wealth/apple-iphone-services-profit-2026/",
+    "updated_text_verified": true,
+    "social_image": "https://compound.ie/static/discover/apple-iphone-services-profit-2026-16x9.webp",
+    "social_dimensions": [
+      1200,
+      675
+    ],
+    "discovery": {
+      "/sitemap.xml": true,
+      "/finance/index.json": true,
+      "/finance/": true,
+      "/stocks/aapl/": true
+    },
+    "ads_loader_present": false,
+    "consent_present": true
+  },
+  "pull_request": "https://github.com/davidomarayt/compound/pull/450",
+  "merge_sha": "997e82733b2a5e03e9763e52e7d67504cb524e16",
+  "outcome": "Canonical update only; original publication date and URL preserved. No new standalone page because the same reader question belongs in the existing guide. No social posting, paid LLM API or schedule change."
 }
