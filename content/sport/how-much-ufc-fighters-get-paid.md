@@ -7,7 +7,7 @@ sport_category: "mma"
 canonical_path: "/sport/mma/how-much-ufc-fighters-get-paid/"
 publication_status: "published"
 date: "2026-12-06"
-research_checked: "2026-12-06"
+research_checked: "2026-12-07"
 editorial_review_status: "pending"
 summary: "The UFC announced $100,000 (≈ €92,584) performance and fight bonuses in 2026. See how contracted pay differs from public bonus announcements and what expenses can mean for a fighter’s income."
 meta_description: "The UFC announced $100,000 performance and fight bonuses in 2026. See how contracted pay differs from public bonus announcements and what expenses can mean for a fighter’s income."
@@ -18,6 +18,10 @@ hero_image_credit: "Bruno Bueno / Pexels License (https://www.pexels.com/license
 hero_image_source: "https://www.pexels.com/photo/fighters-training-mixed-martial-arts-5424728/"
 require_pinned_hero: true
 sources:
+- title: "UFC — Riyadh performance bonuses, 5 December 2026"
+  url: "https://www.ufc.com/news/bonus-coverage-ufc-saudi-arabia"
+- title: "Sherdog — individual Riyadh bonus amounts, 5 December 2026"
+  url: "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-bonuses-Ian-Garry-3-more-earn-36100000-203867"
 - title: "UFC, post-UFC 324 explanation of 2026 bonus structure"
   url: "https://www.ufc.com/news/dana-white-talks-ufc-324-first-event-paramount-referees-injury-more"
 - title: "UFC, Qatar event and John Mitchell bonus, 21 November 2026"
@@ -48,6 +52,12 @@ One amount we can verify is a public bonus. Following UFC 324 in January 2026, t
 
 This means a bonus announcement provides evidence of one payment, not a fighter's total earnings for the night. For example, the UFC said that Ireland's John Mitchell earned a $100,000 (≈ €92,584) bonus for his November 21 debut in Qatar. It did not establish his complete compensation in that report.
 
+## Ian Machado Garry's December 2026 bonus
+
+Ireland's Ian Machado Garry received a Performance of the Night award at the 5 December UFC event in Riyadh. The [UFC's announcement](https://www.ufc.com/news/bonus-coverage-ufc-saudi-arabia) named him alongside Roman Kopylov, Mairon Santos and Jafel Filho; Sherdog reported that each received $100,000 (≈ €92,584). Those four awards amount to $400,000 (≈ €370,336) in disclosed performance bonuses, separate from the athletes' contracted purses. This establishes a specific payment to Garry, not his total earnings from the event or his annual income.
+
+The awards also illustrate that a decision victory can qualify for a performance bonus, as Kopylov's did. Eligibility is not limited to wins by knockout or submission. No further contractual compensation has been assumed here.
+
 ## A worked pay example
 
 Assume a hypothetical deal with $20,000 (≈ €18,517) guaranteed and a $20,000 (≈ €18,517) win payment. A loss would produce $20,000 (≈ €18,517) under the assumed contract; a victory would produce $40,000 (≈ €37,034); a win accompanied by a $100,000 (≈ €92,584) qualifying bonus would produce $140,000 (≈ €129,618). These numbers illustrate how the structure works; they are not reported UFC minimums or a claim about a named fighter.
@@ -66,6 +76,6 @@ A fighter receiving an illustrative $40,000 (≈ €37,034) per bout would have 
 
 The public accounts of the UFC's parent company, TKO, provide a different perspective: they show how the business earns revenue from rights, events and commercial activity. They do not itemise individual fighter contracts. See [how much money the UFC makes](/sport/mma/how-much-money-ufc-makes/) for the corporate financial figures, and [UFC 335 fighter earnings](/sport/mma/ufc-335-fighter-payouts-oliveira-lopes/) for a current event analysis.
 
-**Checked 6 December 2026.** Bonus eligibility and amounts may vary by event. Public bonus figures and example contracts are deliberately kept separate.
+**Checked 7 December 2026.** Bonus eligibility and amounts may vary by event. Public bonus figures and example contracts are deliberately kept separate.
 
 *Cover: Mixed martial arts fighters training in a cage; illustrative photograph. Bruno Bueno / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/fighters-training-mixed-martial-arts-5424728/).*

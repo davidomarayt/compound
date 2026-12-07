@@ -7,9 +7,9 @@ sport_category: "gaa"
 canonical_path: "/sport/gaa/gaa-county-finances-2026/"
 publication_status: "published"
 date: "2026-12-06"
-research_checked: "2026-12-06"
+research_checked: "2026-12-07"
 editorial_review_status: "pending"
-summary: "Cork’s convention report and Donegal’s treasurer figures provide a first look at 2026 county finances, including revenue, profitability, cash and stadium debt."
+summary: "Cork, Donegal and Kerry provide an early look at 2026 county finances, with reported revenue, surplus, borrowing and stadium debt."
 meta_description: "Cork’s convention report and Donegal’s treasurer figures provide a first look at 2026 county finances, including revenue, profitability, cash and stadium debt."
 tags: ["news","gaa","gaa-finance","county-accounts","ireland"]
 hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/0/0e/P%C3%A1irc_U%C3%AD_Chaoimh.jpg"
@@ -18,6 +18,8 @@ hero_image_credit: "Charlesolivercork / Wikimedia Commons, CC BY-SA 4.0 (https:/
 hero_image_source: "https://commons.wikimedia.org/wiki/File:P%C3%A1irc_U%C3%AD_Chaoimh.jpg"
 require_pinned_hero: true
 sources:
+- title: "Radio Kerry — reporting on Kerry county accounts, 2 December 2026"
+  url: "https://www.radiokerry.ie/sport/kerry-gaa-records-financial-surplus-of-over-e580k-508913"
 - title: "Cork GAA — convention booklet announcement, 3 December 2026"
   url: "https://gaacork.ie/2026/12/03/comhdhail-bhliantuil-2026-convention-booklet-and-arrangements/"
 - title: "Cork GAA — Convention Report 2026, PDF pages 87–88"
@@ -70,9 +72,23 @@ DonegalLive reported total income of €4,865,703, expenditure of €4,354,938 a
 
 Income increased by approximately 21.7%, expenditure by 15.1%. The implied surplus margin improved from 5.4% to 10.5%. These figures come from reporting on the treasurer's report, not a directly inspected full set of Donegal accounts.
 
+## Kerry: a reported €580,319 surplus
+
+Radio Kerry's [2 December report](https://www.radiokerry.ie/sport/kerry-gaa-records-financial-surplus-of-over-e580k-508913) on the county's annual accounts puts income above €6.9m, up more than 8% year on year, and the surplus at €580,319. This implies a surplus-to-income ratio below approximately 8.4% on the reported income floor, rather than a precise margin.
+
+| Metric | Reported 2026 figure or direction |
+|---|---:|
+| Income | More than €6.9m |
+| Surplus | €580,319 |
+| Team expenditure | Just over €2m; fell by more than €122,000 |
+| Staff costs | More than €1.5m; up nearly 19% |
+| Bank borrowing | Increased by nearly €1m |
+
+The report associates the borrowing increase with a year of investment in facilities. A positive surplus does not establish that investment was financed entirely from operating income. As the complete accounts were not inspected, we do not assume that Kerry's figures use the same consolidation or accounting basis as Cork's. The quoted thresholds should not be treated as exact balances.
+
 ## What can we compare between counties?
 
-For future entries we will record year-end date, reporting entity, ordinary income, operating expenditure, surplus, stadium treatment, debt, and any relevant grants separately. We will not treat missing values as zero or publish a richest-counties ranking based on two differently scoped reports.
+For future entries we will record year-end date, reporting entity, ordinary income, operating expenditure, surplus, stadium treatment, debt, and any relevant grants separately. We will not treat missing values as zero or publish a richest-counties ranking based on differently scoped reports.
 
 A county can generate high income yet have large financing obligations; another can report modest turnover and a stronger surplus. The best comparisons use a consistent definition of income and expenditure.
 

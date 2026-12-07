@@ -7,7 +7,7 @@ sport_category: "boxing"
 canonical_path: "/sport/boxing/how-professional-boxers-get-paid/"
 publication_status: "published"
 date: "2026-12-06"
-research_checked: "2026-12-06"
+research_checked: "2026-12-07"
 editorial_review_status: "pending"
 summary: "Understand the difference between a boxing purse, pay-per-view income, sponsorship and take-home pay, with worked examples and the US promoter disclosure rules."
 meta_description: "Understand the difference between a boxing purse, pay-per-view income, sponsorship and take-home pay, with worked examples and the US promoter disclosure rules."
@@ -18,6 +18,8 @@ hero_image_credit: "Antoni Shkraba / Pexels License (https://www.pexels.com/lice
 hero_image_source: "https://www.pexels.com/photo/an-athlete-training-in-boxing-4401812/"
 require_pinned_hero: true
 sources:
+- title: "WBA — Munguía vs Melikuziev purse bid order, 5 December 2026"
+  url: "https://www.wbaboxing.com/boxing-news/wba-calls-purse-bid-for-jaime-munguia-vs-bektemir-melikuziev"
 - title: "15 USC §6307e, required promoter disclosures"
   url: "https://www.law.cornell.edu/uscode/text/15/6307e"
 - title: "15 USC §6307d, sanctioning organisation disclosures"
@@ -32,7 +34,7 @@ sources:
 
 Professional boxers are usually paid for individual fights under a bout agreement, rather than receiving a predictable monthly salary like an employee in a conventional job. The contract can include a guaranteed purse, revenue participation, bonuses and obligations that affect the final payment.
 
-**Euro equivalents:** Approximate conversions use the [ECB reference rates on 4 December 2026](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf) (€1 = GBP 0.83413). Original figures remain in the reported currency; the euro amounts are rounded for comparison, not historical settlement rates or actual take-home pay.
+**Euro equivalents:** Approximate conversions use the [ECB reference rates on 4 December 2026](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf) (€1 = GBP 0.83413; USD 1.0801). Original figures remain in the reported currency; the euro amounts are rounded for comparison, not historical settlement rates or actual take-home pay.
 
 ## Where a fighter's income comes from
 
@@ -66,6 +68,20 @@ These deductions are assumptions, not standard percentages or recommended contra
 In the United States, federal boxing law requires certain disclosures by promoters to the responsible boxing commission and to the fighter. Section 6307e covers relevant agreements, charges, promoter-related deductions and other compensation information. Sanctioning organisations have separate disclosure obligations under section 6307d. Confidentiality rules also matter; disclosure to a commission is not equivalent to public disclosure of every contract.
 
 Other jurisdictions have different rules. These US requirements should not be interpreted as Irish or UK law.
+
+## What is a boxing purse bid? A December 2026 example
+
+A sanctioning body may order a purse bid when the camps have not reached terms during a negotiation window. Eligible promoters can bid for the right to stage the contest, and the published purse split identifies the allocation between the boxers. A minimum bid is not the final accepted bid, nor proof that a fight or payment has occurred.
+
+On 5 December 2026 the [World Boxing Association announced](https://www.wbaboxing.com/boxing-news/wba-calls-purse-bid-for-jaime-munguia-vs-bektemir-melikuziev) a 17 December purse bid for Jaime Munguía versus Bektemir Melikuziev, with a minimum of $200,000 (≈ €185,168) and a 60:40 allocation. If the eventual accepted bid were exactly the minimum, the arithmetic would be as follows:
+
+| Illustrative allocation at the minimum bid | Gross USD | Approx. EUR |
+|---|---:|---:|
+| Munguía (60%) | $120,000 | €111,101 |
+| Melikuziev (40%) | $80,000 | €74,067 |
+| Total | $200,000 | €185,168 |
+
+These are conditional calculations, not confirmed individual purses. The WBA said the procedure could be cancelled if the parties reached an agreement beforehand. The accepted bid, signed contracts, applicable deductions and the eventual staging of the fight would be relevant to determining what is actually payable.
 
 ## Read the numbers carefully
 

@@ -7,10 +7,10 @@ sport_category: "golf"
 canonical_path: "/sport/golf/hero-world-challenge-prize-money-2026/"
 publication_status: "published"
 date: "2026-12-06"
-research_checked: "2026-12-06"
+research_checked: "2026-12-07"
 editorial_review_status: "pending"
-summary: "The PGA Tour published a $5m (≈ €4.63m) prize fund and $1m first prize for the 3–6 December invitational. See every scheduled payout and how ties affect earnings."
-meta_description: "The PGA Tour published a $5m prize fund and $1m first prize for the 3–6 December invitational. See every scheduled payout and how ties affect earnings."
+summary: "Scottie Scheffler earned $1m (≈ €925,840) at Albany on 6 December. See the PGA Tour’s final payouts for all 19 finishers, including tied positions."
+meta_description: "Scottie Scheffler won $1 million at the 2026 Hero World Challenge. See the official final prize money for all 19 finishers in dollars and euros."
 tags: ["news","golf","golf-finance","hero-world-challenge","prize-money"]
 hero_image_url: "https://images.pexels.com/photos/32031151/pexels-photo-32031151.jpeg?auto=compress&cs=tinysrgb&w=1600"
 hero_image_alt: "Illustrative golf photograph: a golfer placing a ball on a putting green on 10 May 2025, not the Hero World Challenge."
@@ -18,6 +18,12 @@ hero_image_credit: "Ahmet Can Avcı / Pexels License (https://www.pexels.com/lic
 hero_image_source: "https://www.pexels.com/photo/close-up-of-golfer-placing-ball-on-putting-green-32031151/"
 require_pinned_hero: true
 sources:
+- title: "PGA Tour — final player-by-player payouts, 6 December 2026"
+  url: "https://www.pgatour.com/article/news/betting-dfs/2026/12/06/points-and-payouts-see-what-each-player-brings-home-from-hero-world-challenge"
+- title: "PGA Tour — final-round report, 6 December 2026"
+  url: "https://www.pgatour.com/article/news/daily-wrapup/2026/12/06/round-4-hero-world-challenge-albany-golf-club-tiger-woods-leaderboard-wrapup"
+- title: "ECB — reference rates as available on the morning of 7 December 2026"
+  url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.ff.html"
 - title: "PGA Tour — purse breakdown, 1 December 2026"
   url: "https://www.pgatour.com/article/news/latest/2026/12/01/purse-breakdown-prize-money-hero-world-challenge-albany-gc-the-bahamas"
 - title: "PGA Tour media — 2026 tournament information"
@@ -30,13 +36,41 @@ sources:
   url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
 
-The 2026 Hero World Challenge, held at Albany Golf Club in the Bahamas from 3 to 6 December, has a **$5 million (≈ €4.63m) prize fund and a scheduled $1 million (≈ €925,800) winner’s prize**. The event is a limited-field invitational, so its payout profile differs from larger tournaments.
+**Scottie Scheffler won $1 million (≈ €925,840)** at the 2026 Hero World Challenge on 6 December, finishing two strokes ahead of Cameron Young. The PGA Tour has now confirmed the individual payouts from the advertised $5 million (≈ €4.63m) purse at Albany Golf Club in the Bahamas. Young earned $450,000 (≈ €416,628). The event is a limited-field invitational, so its payout profile differs from larger tournaments.
 
 **Euro equivalents:** Approximate conversions use the [ECB reference rates on 4 December 2026](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf) (€1 = USD 1.0801). Original figures remain in the reported currency; the euro amounts are rounded for comparison, not historical settlement rates or actual take-home pay.
 
-## Full published payout schedule
+## Final prize money: all 19 finishers
 
-The PGA Tour announced these scheduled payouts before the final round. The figures below show individual finishing positions without ties; they are not yet a statement of the final payments to particular players.
+The [PGA Tour’s final payout report](https://www.pgatour.com/article/news/betting-dfs/2026/12/06/points-and-payouts-see-what-each-player-brings-home-from-hero-world-challenge) confirms the following gross amounts for the players who completed the tournament. Euro equivalents are rounded to the nearest euro.
+
+| Finish | Golfer | Gross prize (USD) | Approx. EUR |
+|---|---|---:|---:|
+| 1 | Scottie Scheffler | $1,000,000 | €925,840 |
+| 2 | Cameron Young | $450,000 | €416,628 |
+| T3 | Si Woo Kim | $258,333.33 | €239,175 |
+| T3 | Sam Burns | $258,333.33 | €239,175 |
+| T3 | Xander Schauffele | $258,333.33 | €239,175 |
+| T6 | J.J. Spaun | $217,500 | €201,370 |
+| T6 | Matt Fitzpatrick | $217,500 | €201,370 |
+| 8 | Jacob Bridgeman | $210,000 | €194,426 |
+| T9 | Ryan Gerard | $202,500 | €187,483 |
+| T9 | Michael Brennan | $202,500 | €187,483 |
+| 11 | Sepp Straka | $195,000 | €180,539 |
+| 12 | Keegan Bradley | $190,000 | €175,910 |
+| 13 | Tom Kim | $185,000 | €171,280 |
+| 14 | Rickie Fowler | $180,000 | €166,651 |
+| T15 | Hideki Matsuyama | $172,500 | €159,707 |
+| T15 | Chris Gotterup | $172,500 | €159,707 |
+| 17 | Akshay Bhatia | $165,000 | €152,764 |
+| 18 | Robert MacIntyre | $160,000 | €148,134 |
+| 19 | Tiger Woods | $155,000 | €143,505 |
+
+The three golfers tied for third shared the third-, fourth- and fifth-place allocations. Together, they earned $775,000 (≈ €717,526), before rounding of individual payments. Tiger Woods, the tournament host, finished 19th and received $155,000 (≈ €143,505). Justin Thomas withdrew; the Tour’s final table lists only the 19 finishers, so it does not establish a payment to him.
+
+## Original published payout schedule
+
+The PGA Tour announced this scheduled breakdown before the final round. The figures below are individual finishing-position allocations before ties, not the final player-by-player payouts shown above.
 
 | Position | Prize (USD) | Position | Prize (USD) |
 |---:|---:|---:|---:|
@@ -69,6 +103,6 @@ Equally, an individual golfer's prize earnings do not include every source of in
 
 An invitational offers a relatively small field with concentrated attention on familiar players. Its prize fund can be supported by commercial partners and event economics, but the advertised purse is not the organiser's profit. Ticketing, broadcasting, sponsorship and hospitality revenue must be distinguished from expenses.
 
-The $5m (≈ €4.63m) schedule is published by the PGA Tour; final player-by-player payments should be verified against the result and official payout information once available. See [Golf finance](/sport/golf/) for more prize-money analysis.
+The final payout report confirms that Scheffler received the $1m (≈ €925,840) first prize. The Hero World Challenge is an unofficial PGA Tour event and does not award FedExCup points. Compare this event with the [2026 PGA Tour prize-money rankings](/sport/golf/pga-tour-prize-money-rankings-2026/) and explore the [Golf section](/sport/golf/) for more prize-money analysis.
 
 *Cover: Illustrative golf photograph: a golfer placing a ball on a putting green on 10 May 2025, not the Hero World Challenge. Ahmet Can Avcı / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/close-up-of-golfer-placing-ball-on-putting-green-32031151/).*
