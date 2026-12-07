@@ -11,7 +11,7 @@
     "prior_pr": 401,
     "recovery_pr": 413,
     "commit": "9a6394a97e4619ce99adaa13422e81925fb4aed5",
-    "status": "merged_pending_live_verification",
+    "status": "deployed_partial_live_verification",
     "ci_run": 47769002639,
     "ci": {
       "test": "success",
@@ -21,7 +21,19 @@
       "https://openai.com/index/joint-statement-recent-advances-cryptography/",
       "https://www.anthropic.com/news/joint-statement-cryptography"
     ],
-    "profile_update": "Two watchlist summary additions, existing canonical and ANT tags retained; public result not yet verified at ledger creation."
+    "profile_update": "Two watchlist summary additions, existing canonical and ANT tags retained; public result not yet verified at ledger creation.",
+    "live_verification": {
+      "deployment_run": 47769730351,
+      "build": "success",
+      "deploy": "success",
+      "article_text": "verified in public reader; 7 December migration update visible",
+      "profile_backlink": "verified in public reader",
+      "cover": "JPEG viewed in public reader",
+      "social": "unverified; public reader could not retrieve WebP; local DNS failed",
+      "ads": "master switch disabled; raw HTML ad checks outstanding",
+      "site_verify_live": "failed on earnings hub wording",
+      "private_company_live_check": "skipped outdated flat ledger; fix proposed in PR 419"
+    }
   },
   "assignments": [
     {
@@ -36,7 +48,7 @@
         "https://www.gov.ca.gov/2026/06/29/governor-newsom-announces-a-first-of-its-kind-partnership-providing-anthropic-tools-to-state-agencies-and-improving-services-for-californians/"
       ],
       "claim_check": "December 1 finalized purchasing route, December 4 OpenAI announcement; 50% eligible usage discount/no floor, no booked revenue; examples hypothetical; $10,000 * .5 = $5,000, 200 * 40 - 5000 = $3,000.",
-      "blocker": "No compliant topic-specific photo verified. Capitol chamber weak relevance; press conference rights outside US unclear; raw asset fetch unavailable.",
+      "blocker": "No compliant topic-specific photo verified. Capitol chamber weak relevance; press conference rights outside US unclear; raw asset fetch unavailable. Recovery: California Governor roundtable image has US-only public-domain rationale; Government Technology summit photographs lack verified reuse permission. No compliant image approved.",
       "profile_update": null,
       "canonical_article_url": null,
       "actual_verified_live": false
@@ -57,10 +69,11 @@
       "draft": "revolut-savings-retention.md",
       "source_urls": [
         "https://www.revolut.com/legal/promo-rate-savings-26-terms-and-summary-box-clearbank/",
-        "https://www.revolut.com/news/revolut_launches_market_leading_5_boosted_savings_rate_for_new_uk_customers/"
+        "https://www.revolut.com/news/revolut_launches_market_leading_5_boosted_savings_rate_for_new_uk_customers/",
+        "https://www.revolut.com/legal/clearbank-savings-summary-box/"
       ],
-      "claim_check": "Specific UK ClearBank-linked promotion ends Dec 4; 5% variable on eligible first £25k; Nov 6 summary 3.15% Standard/Plus; no campaign outcome disclosed; 10k*.0185=185 illustrative annualized.",
-      "blocker": "Logo-only source, press kit inaccessible, payment card not savings-specific; no approved cover.",
+      "claim_check": "Specific UK ClearBank-linked promotion ends Dec 4; 5% variable on eligible first £25k; Nov 6 summary 3.15% Standard/Plus; no campaign outcome disclosed; 10k*.0185=185 illustrative annualized. Ordinary adult ClearBank-linked summary box effective Nov 6 explicitly confirms Standard/Plus 3.15%; promotional terms confirm automatic conversion on expiry. Eligible ClearBank deposits aggregate to £120,000 per person per bank, not per account.",
+      "blocker": "Logo-only source, press kit inaccessible, payment card not savings-specific; no approved cover. Recovery: inspected Olgierd 2019 CC BY 2.0 photo; Czech-koruna current-account screen is not UK savings. Reject. Press kit search did not yield an accessible relevant licensed photograph.",
       "profile_update": null,
       "canonical_article_url": null,
       "actual_verified_live": false
