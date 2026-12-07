@@ -41,6 +41,8 @@ In his [18 November post on X](https://x.com/PalmerLuckey/status/212286133437118
 
 Luckey said SLAB predates the current artificial-intelligence boom. He objected to suggestions that it was simply a new floating AI data-centre venture. **No public budget, confirmed site, dimensions, tenant contracts, construction timetable or audited project accounts accompanied the statement.** That leaves the central investment question open: can expensive offshore infrastructure produce enough recurring cash flow to justify its capital costs?
 
+For the wider story, read [who Palmer Luckey is and how he went from Oculus to Anduril](/wealth/who-is-palmer-luckey/).
+
 ## What is the SLAB project?
 
 SLAB is Luckey's proposed long-life offshore seastead: a platform or settlement at sea that could accommodate industrial facilities and supporting infrastructure. The accompanying image shows an immense city-like structure behind sea walls. It is conceptual artwork, not a measured engineering plan, a scale model or a construction photograph.
