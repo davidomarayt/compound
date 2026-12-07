@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 602
+- Published editorial articles and guides: 603
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -118,7 +118,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 440
+## Wealth articles and guides — 441
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -516,6 +516,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [UiPath’s software margins are strong. Implementation work still costs more than it earns.](https://compound.ie/wealth/uipath-professional-services-software-margins/)
 - [Ulta Beauty’s transaction growth lifts profit as borrowing rises](https://compound.ie/wealth/ulta-beauty-transactions-profit-cash/)
 - [UPS Is Delivering Fewer US Packages. Can Price and Automation Do the Rest?](https://compound.ie/wealth/ups-package-volume-pricing-automation/)
+- [US Stock Market Opening Hours in Ireland: New 23-Hour Trading Explained](https://compound.ie/news/us-stock-market-opening-hours-ireland/)
 - [Valve's Steam Machine Supply Problem: When Should a Gaming Platform Absorb Rising Hardware Costs?](https://compound.ie/wealth/valve-steam-machine-memory-cost-platform-economics/)
 - [Visa Earnings: Strong Payment Growth, but Watch the Incentives](https://compound.ie/wealth/visa-payments-growth-incentives/)
 - [Walmart Spent $22.6 Billion on Capex. Is Its New Profit Mix Paying for It?](https://compound.ie/wealth/walmart-profit-mix-capex-cash/)

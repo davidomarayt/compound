@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 602 published articles and guides, 69 tools,
+**Included:** 603 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -535,6 +535,7 @@ For the complete register (including 510+ company profiles), open
 - [UiPath’s software margins are strong. Implementation work still costs more than it earns.](https://compound.ie/wealth/uipath-professional-services-software-margins/) — **Wealth**
 - [Ulta Beauty’s transaction growth lifts profit as borrowing rises](https://compound.ie/wealth/ulta-beauty-transactions-profit-cash/) — **Wealth**
 - [UPS Is Delivering Fewer US Packages. Can Price and Automation Do the Rest?](https://compound.ie/wealth/ups-package-volume-pricing-automation/) — **Wealth**
+- [US Stock Market Opening Hours in Ireland: New 23-Hour Trading Explained](https://compound.ie/news/us-stock-market-opening-hours-ireland/) — **Wealth**
 - [Vaginal oestrogen: which symptoms should I track?](https://compound.ie/health/medicines/vaginal-oestrogen/) — **Health**
 - [Valve's Steam Machine Supply Problem: When Should a Gaming Platform Absorb Rising Hardware Costs?](https://compound.ie/wealth/valve-steam-machine-memory-cost-platform-economics/) — **Wealth**
 - [Venlafaxine: why does my pack say prolonged release?](https://compound.ie/health/medicines/venlafaxine/) — **Health**
