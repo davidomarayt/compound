@@ -1,6 +1,6 @@
 # Compound.ie — Master Content and Title Register
 
-Snapshot: 2026-12-06 | Source: publishing branch
+Snapshot: 2026-12-07 | Source: publishing branch
 
 PURPOSE: Check this register before creating a new article, guide or calculator. Search by exact title, keyword, synonym and reader intent. If the topic is already answered, update its canonical page instead of publishing an SEO duplicate.
 
@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 599
+- Published editorial articles and guides: 600
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -589,7 +589,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Workplace stress in Ireland: new study finds job design matters for wellbeing](https://compound.ie/news/workplace-stress-ireland-job-design-wellbeing-2026/)
 - [Your Commute Could Be Costing You 10 Days a Year](https://compound.ie/life/commute-time-ireland-hidden-cost/)
 
-## Sport articles and guides — 37
+## Sport articles and guides — 38
 
 - [Alex Dunne wins F2: how much prize money does the 2026 champion get?](https://compound.ie/sport/formula-1/alex-dunne-f2-champion-prize-money-2026/)
 - [Anthony Cacace vs Nick Ball: Belfast fight purse, tickets and boxing economics](https://compound.ie/sport/boxing/anthony-cacace-nick-ball-fight-purse/)
@@ -613,6 +613,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [How Much Money Does the UFC Make? 2026 Revenue and Margins](https://compound.ie/sport/mma/how-much-money-ufc-makes/)
 - [How Much Money Does Women’s Sport Generate? The $3 Billion 2026 Forecast](https://compound.ie/sport/business/womens-sport-revenue-2026/)
 - [January Transfer Window 2027: How Much Can Premier League Clubs Spend?](https://compound.ie/sport/football/january-transfer-window-2027-spending-rules/)
+- [Joaquin Niemann suspended after Australian Open win: €207,180 prize and the cost of missing Dubai](https://compound.ie/sport/golf/joaquin-niemann-dp-world-tour-suspension-prize-money/)
 - [Luke Littler earnings in 2026: what his £2.95m darts ranking money means](https://compound.ie/sport/darts/luke-littler-earnings-2026/)
 - [NBA Cup 2026 Prize Money: How Much Each Player Can Earn](https://compound.ie/sport/basketball/nba-cup-prize-money-2026/)
 - [NBA Salary Cap 2026/27 Explained: Luxury Tax and the Two Aprons](https://compound.ie/sport/basketball/nba-salary-cap-2026-27-explained/)

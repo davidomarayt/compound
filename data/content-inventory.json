@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-06",
+  "snapshot_date": "2026-12-07",
   "source": "Compound.ie GitHub publishing files",
   "sections": {
     "articles": [
@@ -5585,6 +5585,28 @@
           "investing",
           "earnings",
           "corporate-governance"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Joaquin Niemann suspended after Australian Open win: €207,180 prize and the cost of missing Dubai",
+        "url": "/sport/golf/joaquin-niemann-dp-world-tour-suspension-prize-money/",
+        "source": "content/sport/joaquin-niemann-dp-world-tour-suspension-prize-money.md",
+        "kind": "Editorial article / guide",
+        "category": "Sport",
+        "slug": "joaquin-niemann-dp-world-tour-suspension-prize-money",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "golf",
+          "golf-finance",
+          "sport-finance",
+          "joaquin-niemann",
+          "dp-world-tour",
+          "liv-golf",
+          "australian-open-golf",
+          "prize-money"
         ],
         "status": "published"
       },
