@@ -2,12 +2,13 @@
   "date": "2026-12-07",
   "timezone": "Europe/Dublin",
   "edition": "morning",
-  "news_search_cutoff": "2026-12-07T09:24:21+00:00",
+  "initial_news_search_cutoff": "2026-12-07T09:24:21+00:00",
+  "news_search_cutoff": "2026-12-07T10:52:48+00:00",
   "maximum_new_articles": 3,
-  "selected_new_articles": 1,
+  "selected_new_articles": 3,
   "confirmed_live_new_articles": 1,
-  "unused_slots": 2,
-  "status": "published_verified_live",
+  "unused_slots": 0,
+  "status": "two_evergreen_fallback_articles_pending_ci_and_deployment",
   "source_review": {
     "required_files_checked": [
       "AGENTS.md",
@@ -23,7 +24,7 @@
       "past 14 days of posts",
       "Irish finance, PIA, company-analysis and private-company ledgers"
     ],
-    "selected_reason": "The 6 December completion of contactless payment across regular TFI Local Link services is a fresh nationwide transport development with a distinct household-budget question: a bank-card tap buys a single fare, while Leap and TFI Go may remain better for return and seven-day travel.",
+    "selected_reason": "The morning edition first selected the fresh nationwide TFI Local Link contactless development. The 10:52:48 rerun found no two additional distinct post-weekend news developments that passed the quality and duplication gates, so the 7 December publisher amendment was applied to the two unused slots. The selected evergreen fallbacks answer uncovered, materially different reader questions on net medical-expense tax relief and the TaxSaver break-even point for hybrid commuters.",
     "excluded": [
       "Christmas Bonus payments beginning this week already covered by the established 2026 canonical guide",
       "CRU winter disconnection protection already incorporated into the established energy-arrears canonical page",
@@ -32,7 +33,7 @@
       "Foster-care allowances already covered by a 6 December Compound article",
       "Wegovy tablet launch already covered by a 6 December Compound article",
       "Irish credit-union cyberattack already covered by a 7 December Compound article",
-      "No second or third distinct post-weekend official development passed freshness, materiality, duplication and image-licensing checks by the cutoff"
+      "No second or third distinct post-weekend official development passed freshness, materiality, duplication and image-licensing checks by the rerun cutoff; the two slots were therefore assigned to correctly labelled evergreen guides"
     ]
   },
   "articles": [
@@ -87,6 +88,83 @@
         "rendered_adsense_loader": false,
         "rendered_ad_slots": 0
       }
+    },
+    {
+      "fingerprint": "20261207-medical-expenses-tax-relief-ireland",
+      "action": "new_evergreen_article",
+      "source_path": "content/wealth/medical-expenses-tax-relief-ireland.md",
+      "canonical_url": "https://compound.ie/wealth/medical-expenses-tax-relief-ireland/",
+      "status": "pending_ci_and_deployment",
+      "human_reviewed": false,
+      "verified_live": false,
+      "primary_sources": [
+        "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/health-and-age/health-expenses/index.aspx",
+        "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/health-and-age/health-expenses/what-are-qualifying-expenses.aspx",
+        "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/health-and-age/health-expenses/how-do-you-claim-health-expenses.aspx",
+        "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/health-and-age/health-expenses/dental-expenses.aspx",
+        "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/health-and-age/health-expenses/nursing-home-and-additional-nursing-care-expenses.aspx"
+      ],
+      "claim_checks": [
+        "Ordinary qualifying health expenses generally receive 20% relief; nursing-home expenses can receive relief at the claimant's highest Income Tax rate up to 40%.",
+        "Only the portion paid by the claimant and not reimbursed by insurance, a public authority or another source is included.",
+        "The worked example excludes routine dental treatment and calculates €280 relief on a €1,400 net qualifying amount.",
+        "Med 1 is no longer used; PAYE claims are made through myAccount and each tax year is claimed separately.",
+        "The four-year claim limit, six-year receipt rule and Med 2 requirement for non-routine dental treatment are stated with their limitations."
+      ],
+      "cover": {
+        "source": "https://commons.wikimedia.org/wiki/File:Royal_City_of_Dublin_Hospital,_Baggot_Street.JPG",
+        "creator": "DubhEire",
+        "licence": "CC0 1.0",
+        "capture_date": "2010-02-11",
+        "verified_subject": "Genuine photograph of the former Royal City of Dublin Hospital, Baggot Street",
+        "archival_disclosure": true,
+        "attribution_in_article": true
+      },
+      "release_checks": {}
+    },
+    {
+      "fingerprint": "20261207-taxsaver-commuter-ticket-break-even",
+      "action": "new_evergreen_article",
+      "source_path": "content/wealth/taxsaver-commuter-ticket-ireland.md",
+      "canonical_url": "https://compound.ie/wealth/taxsaver-commuter-ticket-ireland/",
+      "status": "pending_ci_and_deployment",
+      "human_reviewed": false,
+      "verified_live": false,
+      "primary_sources": [
+        "https://www.revenue.ie/en/employing-people/what-constitutes-pay/what-pay-includes/salary-sacrifice-arrangements.aspx",
+        "https://www.revenue.ie/en/employing-people/benefit-in-kind-for-employers/travel-passes-and-air-miles/index.aspx",
+        "https://www.taxsaver.ie/en-ie/ticket-types/annual-tickets/multimodal",
+        "https://www.taxsaver.ie/en-ie/employee/faq",
+        "https://www.taxsaver.ie/en-ie/tfi-taxsaver-revised-fares-and-important-order-deadlines",
+        "https://www.nationaltransport.ie/publications/nta-fares-determination-2026/",
+        "https://www.transportforireland.ie/fares/new-fare-zones/"
+      ],
+      "claim_checks": [
+        "The current official Dublin City Zone 1 annual price is €960 and the three stated net costs match TaxSaver's published illustrations; the official first-row saving field has a disclosed €1 arithmetic inconsistency.",
+        "The scheduled €1,100 Zone 1 annual fare applies to tickets commencing on or after 1 February 2027, and the guide labels its 2027 net-cost figures as Compound calculations.",
+        "Daily-cap break-even results of 77, 85 and 117 travel days are derived transparently from the official €6 Zone 1 cap.",
+        "The two-day and three-day hybrid examples use 46 travel weeks and distinguish a cap from an actual trip fare.",
+        "The employer must purchase the pass for the salary-sacrifice benefit; a directly purchased annual Leap ticket does not receive it.",
+        "Non-transferability, inability to pause and employer-dependent exit/refund treatment are disclosed."
+      ],
+      "cover": {
+        "source": "https://commons.wikimedia.org/wiki/File:Luas_Tram_crosses_O%27Connell_Street,_DUBLIN_-_panoramio.jpg",
+        "creator": "Pastor Sam",
+        "licence": "CC BY 3.0",
+        "capture_date": "2009-08-02",
+        "verified_subject": "Genuine photograph of a Luas tram crossing O'Connell Street, Dublin",
+        "archival_disclosure": true,
+        "attribution_in_article": true
+      },
+      "release_checks": {}
+    }
+  ],
+  "reruns": [
+    {
+      "cutoff": "2026-12-07T10:52:48+00:00",
+      "edition": "morning",
+      "counted_once": true,
+      "action": "Used the two remaining daily slots for distinct evergreen fallbacks after the news-only search produced no additional qualifying developments."
     }
   ],
   "ads_master_switch_unchanged": true,
