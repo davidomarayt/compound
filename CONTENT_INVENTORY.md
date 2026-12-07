@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 609
+- Published editorial articles and guides: 610
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -596,7 +596,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Workplace stress in Ireland: new study finds job design matters for wellbeing](https://compound.ie/news/workplace-stress-ireland-job-design-wellbeing-2026/)
 - [Your Commute Could Be Costing You 10 Days a Year](https://compound.ie/life/commute-time-ireland-hidden-cost/)
 
-## Sport articles and guides — 40
+## Sport articles and guides — 41
 
 - [Alex Dunne wins F2: how much prize money does the 2026 champion get?](https://compound.ie/sport/formula-1/alex-dunne-f2-champion-prize-money-2026/)
 - [Anthony Cacace vs Nick Ball: Belfast fight purse, tickets and boxing economics](https://compound.ie/sport/boxing/anthony-cacace-nick-ball-fight-purse/)
@@ -612,6 +612,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [How do professional boxers get paid? Fight purses, revenue shares and costs](https://compound.ie/sport/boxing/how-professional-boxers-get-paid/)
 - [How do sports stadiums make money? The economics of a live venue](https://compound.ie/sport/business/how-sports-stadiums-make-money/)
 - [How Does the IRFU Make Money? Irish Rugby's Revenue and Costs](https://compound.ie/sport/rugby/how-irfu-makes-money/)
+- [How Much Debt Does Manchester United Have? The £784.5 Million Borrowing Breakdown](https://compound.ie/sport/football/manchester-united-debt-explained/)
 - [How Much Do Irish Rugby Players Earn? Central Contracts Explained](https://compound.ie/sport/rugby/irish-rugby-player-salaries-central-contracts/)
 - [How much do UFC fighters get paid in 2026? Purses, bonuses and expenses](https://compound.ie/sport/mma/how-much-ufc-fighters-get-paid/)
 - [How Much Does It Cost to Be a Professional Tennis Player?](https://compound.ie/sport/tennis/cost-of-being-professional-tennis-player/)
