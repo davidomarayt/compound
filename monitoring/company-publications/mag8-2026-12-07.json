@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-07",
+  "timezone": "Europe/Dublin",
+  "series": "mag8",
+  "ticker": "AAPL",
+  "status": "held-for-review",
+  "action": "canonical_update",
+  "new_articles_published": 0,
+  "canonical_updates_published": 0,
+  "canonical_url": "https://compound.ie/wealth/apple-iphone-services-profit-2026/",
+  "selection": "Apple is least recently featured (29 November); existing buyback guide serves the same question, so improve its canonical rather than publish a competing page.",
+  "duplicate_checks": [
+    "Topic index, inventories, all current Apple articles and past 14-day coverage reviewed; no same-day Mag8 or legacy record.",
+    "Morning IOT/LE/SAIC coverage distinct. Tesla and Meta news and Lilly clinical news already covered elsewhere today.",
+    "Compound and FairPath open PRs inspected; no Apple overlap."
+  ],
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+    "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm"
+  ],
+  "claim_checks": [
+    "Both SEC cash-flow statements directly opened via web and separately retrieved/parsed; USD million source figures converted to billions.",
+    "145.097-9.041-86.390-15.721=33.945; nine-month equivalent 36.325; Q4 difference=-2.380. Decimal calculation cross-check.",
+    "Cash-flow repurchases distinguished from authorisation/equity statement; residual excludes other flows and is not change in cash; no borrowing attribution or guidance."
+  ],
+  "image": {
+    "source": "https://unsplash.com/photos/apple-logo-in-front-of-a-building-f-3mUXFLY2o",
+    "creator": "Medhat Dawoud",
+    "license": "Unsplash License",
+    "published": "2017-08-27",
+    "note": "Existing canonical documentary photograph retained; source licence and Amsterdam location rechecked."
+  },
+  "editorial_qa": {
+    "human_reviewed": false,
+    "review": "Separate source extraction and arithmetic pass; existing page preserved; pending CI and rendered/live checks."
+  },
+  "ads": "Existing site-wide newsletter experiment disables ads per 4 December repository instruction; no review gate added.",
+  "social_posting": false,
+  "paid_llm_api": false
+}
