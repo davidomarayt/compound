@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 610 published articles and guides, 69 tools,
+**Included:** 611 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -148,6 +148,7 @@ For the complete register (including 510+ company profiles), open
 - [Do I get public holiday pay if I don’t normally work that day?](https://compound.ie/wealth/public-holiday-pay-ireland-part-time/) — **Wealth**
 - [Do I pay tax on solar export payments in Ireland?](https://compound.ie/wealth/tax-on-solar-export-payments-ireland/) — **Wealth**
 - [Do Solar Panels Work in Winter in Ireland? Monthly Output and Savings](https://compound.ie/wealth/solar-panels-winter-ireland/) — **Wealth**
+- [Do Tennis Players Get a Guaranteed Salary? ATP Baseline Explained](https://compound.ie/sport/tennis/atp-baseline-minimum-earnings/) — **Sport**
 - [Do you actually need a battery with solar panels in Ireland?](https://compound.ie/wealth/solar-panels-vs-battery-ireland/) — **Wealth**
 - [Docusign’s IAM shift is accelerating. How much is new growth?](https://compound.ie/wealth/docusign-iam-arr-incremental-growth/) — **Wealth**
 - [Does my codeine medicine also contain paracetamol?](https://compound.ie/health/medicines/codeine/) — **Health**
