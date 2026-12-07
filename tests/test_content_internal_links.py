@@ -83,12 +83,16 @@ def test_kickstartsaver_article_links_savings_calculators():
 
 
 def _stock_routes():
-    """Stock profiles the build generates: S&P reference list + listed watchlist."""
+    """Return the stock, CEO and directory routes the build generates."""
     import json
     sp500 = json.loads((CONTENT / "earnings-sp500.json").read_text(encoding="utf-8"))
     watch = json.loads((CONTENT / "company-watchlist.json").read_text(encoding="utf-8"))
     routes = {"/stocks/" + c["symbol"].lower() + "/" for c in sp500.get("members", []) if c.get("symbol")}
-    routes |= {"/stocks/" + c["slug"] + "/" for c in watch.get("listed", [])}
+    routes |= {"/stocks/" + c["slug"] + "/"
+               for group in ("listed", "editorial_listed") for c in watch.get(group, [])}
+    ceo_profiles = {a.url for a in load_articles(CONTENT) if "ceo-profile" in a.tags}
+    if ceo_profiles:
+        routes.update(ceo_profiles | {"/stocks/profile/"})
     return routes
 
 

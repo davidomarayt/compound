@@ -1607,9 +1607,12 @@ def build_site(settings: Settings) -> dict:
     # the monitored S&P 500 or as SEC 10-Q earnings automation candidates.
     watchlist_path = settings.content_dir / "company-watchlist.json"
     watchlist = json.loads(watchlist_path.read_text(encoding="utf-8")) if watchlist_path.is_file() else {"listed": [], "private": [], "checked": "not yet"}
-    extra_listed, private_companies = watchlist.get("listed", []), watchlist.get("private", [])
-    if not isinstance(extra_listed, list) or not isinstance(private_companies, list):
+    monitored_companies = watchlist.get("listed", [])
+    editorial_companies = watchlist.get("editorial_listed", [])
+    private_companies = watchlist.get("private", [])
+    if not all(isinstance(group, list) for group in (monitored_companies, editorial_companies, private_companies)):
         raise ValueError("Invalid company watchlist")
+    extra_listed = monitored_companies + editorial_companies
     seen_company_slugs = {s.lower() for c in registry_members for s in c["symbols"]}
     for company in extra_listed + private_companies:
         slug = company.get("slug", "")
