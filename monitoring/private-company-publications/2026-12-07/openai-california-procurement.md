@@ -10,6 +10,8 @@ It does not, however, establish that California has committed to a specific volu
 
 OpenAI says the arrangement offers a 50% usage discount, no monthly platform fee per user and no minimum seat or spending requirement. CDT's statewide procurement mechanism requires participating agencies to obtain a quote and submit the applicable order documentation (Form 20A). The existence of the arrangement does not mean every California employee has been provisioned, or that a particular contract value has already been paid.
 
+CDT also says its 2026 risk-assessment process applies scrutiny in proportion to the proposed use's risk. Procurement approval therefore does not remove privacy, security, accessibility or oversight obligations; the buyer must consider these separately.
+
 For an agency, this structure changes the decision about whether to start. A team can test a narrow workflow without committing in advance to a large seat allocation. If the experiment is unsuccessful, the absence of a minimum spend limits one category of procurement risk.
 
 For OpenAI, the trade-off is that an attractive entry point does not automatically create predictable subscription revenue. The economics depend on sustained use and on the cost of serving that use. Neither announcement specifies the eventual number of users, actual paid consumption, the company's gross margin or a guaranteed revenue figure.
@@ -47,4 +49,4 @@ Primary sources:
 - https://www.cdt.ca.gov/newsroom/2026/12/california-department-of-technology-advances-responsible-generative-artificiai-intelligence-adoption-across-state-government/ — 1 December 2026.
 - https://www.gov.ca.gov/2026/06/29/governor-newsom-announces-a-first-of-its-kind-partnership-providing-anthropic-tools-to-state-agencies-and-improving-services-for-californians/ — 29 June 2026.
 
-Hold: Capitol chamber archival candidate is insufficiently specific to CDT procurement and direct image bytes unavailable. California press-conference image carries US-specific public-domain rationale; international reuse not established. No image approved. No article publication date or canonical article URL assigned.
+Hold: Capitol chamber archival candidate is insufficiently specific to CDT procurement and direct image bytes unavailable. California press-conference image carries US-specific public-domain rationale; international reuse not established. 7 December recovery: further checked the California Governor's 11 June 2026 tech-industry roundtable archival image (https://commons.wikimedia.org/wiki/File:California_governor_Newsom_meeting_with_tech_industry_leaders_(2026).jpg); Commons identifies a US public-domain basis, not a confirmed worldwide editorial licence. It does not show the December procurement announcement. Government Technology summit photographs were located but no reuse permission established. Neither candidate approved. No article publication date or canonical article URL assigned.
