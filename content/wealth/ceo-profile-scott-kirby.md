@@ -32,9 +32,9 @@ sources:
 - title: United’s management biography
   url: https://ir.united.com/management/j-scott-kirby/
 - title: United’s financial filings
-  url: https://ir.united.com/financial-performance/sec-filings
+  url: https://ir.united.com/financial-information/sec-filings
 - title: quarterly results
-  url: https://ir.united.com/financial-performance/quarterly-results
+  url: https://ir.united.com/financial-information/quarterly-results
 - title: Original archival photograph on Wikimedia Commons
   url: https://commons.wikimedia.org/wiki/File%3AScott_Kirby%2C_United_Airlines.jpg
 - title: Photography rights (CC BY 4.0)
@@ -58,7 +58,7 @@ Kirby served in the US Air Force and began in commercial aviation with America W
 
 ### What United Next needs to achieve
 
-United Next began with an order for 270 Airbus and Boeing aircraft. One aim was to replace smaller aircraft with larger narrowbodies on suitable routes, increasing capacity per departure. At an airport where gates, runway slots or staffing limit flight frequency, a larger plane can carry more people without requiring an additional takeoff. It only improves economics if demand holds up and yields cover incremental costs. [United’s financial filings](https://ir.united.com/financial-performance/sec-filings)
+United Next began with an order for 270 Airbus and Boeing aircraft. One aim was to replace smaller aircraft with larger narrowbodies on suitable routes, increasing capacity per departure. At an airport where gates, runway slots or staffing limit flight frequency, a larger plane can carry more people without requiring an additional takeoff. It only improves economics if demand holds up and yields cover incremental costs. [United’s financial filings](https://ir.united.com/financial-information/sec-filings)
 
 The expansion also brings timing risk. An airline must line up deliveries, ratings and training, maintenance, engines and gate capacity years in advance. When aircraft are delivered late, United can end up operating older jets longer or flying less than planned. When demand weakens, the same committed deliveries can put pressure on aircraft utilisation and cash flow.
 
@@ -66,6 +66,6 @@ The expansion also brings timing risk. An airline must line up deliveries, ratin
 
 United’s broad international network relies on customers from beyond its gateways. A traveller from a smaller US city can connect through Newark, Chicago, San Francisco or another United hub onto a route that would be unsustainable from the smaller airport alone. Schedules need to provide enough connection options, and aircraft on those routes spend hours away from base. Long-haul flying leaves United exposed to foreign demand, currency and geopolitical changes as well as domestic competition.
 
-A premium cabin and the MileagePlus programme can raise what United earns from customers with many choices. The company also depends on filling lower-priced seats on the same flights. Tracking unit revenue alongside capacity and non-fuel unit costs helps distinguish sustainable demand from growth bought by lowering fares. United’s [quarterly results](https://ir.united.com/financial-performance/quarterly-results) show how those measures change as Kirby’s planned aircraft arrive.
+A premium cabin and the MileagePlus programme can raise what United earns from customers with many choices. The company also depends on filling lower-priced seats on the same flights. Tracking unit revenue alongside capacity and non-fuel unit costs helps distinguish sustainable demand from growth bought by lowering fares. United’s [quarterly results](https://ir.united.com/financial-information/quarterly-results) show how those measures change as Kirby’s planned aircraft arrive.
 
 [Explore Compound’s United Airlines research](/stocks/ual/).

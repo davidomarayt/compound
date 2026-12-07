@@ -32,7 +32,7 @@ sources:
 - title: Coca-Cola leadership biography
   url: https://www.coca-colacompany.com/about-us/leadership/henrique-braun
 - title: Coca-Cola investor materials
-  url: https://investors.coca-colacompany.com/financial-information/annual-filings-10-k
+  url: https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0001628280-26-010047/ko-20251231.htm
 - title: Original archival photograph on Wikimedia Commons
   url: https://commons.wikimedia.org/wiki/File:Coca-Cola_World_Headquarters.jpg
 - title: Photography rights (CC BY-SA 4.0)
@@ -58,7 +58,7 @@ Braun held assignments in operations and commercial roles across Coca-Cola. He l
 
 In a typical bottling arrangement Coca-Cola sells beverage bases or syrups and manages the brands. A bottler provides much of the capital and labour to make, package and deliver the drinks. It might buy a filling line, own trucks, install chilled cabinets or negotiate shelf space with stores. The company also sells finished products in some businesses and markets, which changes reported revenue and margins.
 
-Refranchising bottling operations can make the company’s own business less capital intensive. It relies on capable partners and clear agreements about how price increases, investment and promotional spending are shared. If a bottle sells well in a store, the brand owner and the bottler both stand to gain. Their incentives can diverge if a larger share of costs lands on one side. [Coca-Cola investor materials](https://investors.coca-colacompany.com/financial-information/annual-filings-10-k)
+Refranchising bottling operations can make the company’s own business less capital intensive. It relies on capable partners and clear agreements about how price increases, investment and promotional spending are shared. If a bottle sells well in a store, the brand owner and the bottler both stand to gain. Their incentives can diverge if a larger share of costs lands on one side. [Coca-Cola investor materials](https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0001628280-26-010047/ko-20251231.htm)
 
 ### Where Braun’s international experience matters
 

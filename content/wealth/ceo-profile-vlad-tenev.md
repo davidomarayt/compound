@@ -32,7 +32,7 @@ sources:
 - title: Robinhood’s biography of Tenev
   url: https://investors.robinhood.com/management/vlad-tenev
 - title: Robinhood’s listing prospectus
-  url: https://www.sec.gov/Archives/edgar/data/1783879/000162828021015656/robinhood-424b4.htm
+  url: https://www.sec.gov/Archives/edgar/data/1783879/000162828021015076/robinhood424.htm
 - title: US House hearing record
   url: https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=111207
 - title: Robinhood’s Q3 2026 results
@@ -56,7 +56,7 @@ sources:
 
 ## From trading tools to a consumer brokerage
 
-Tenev was born in Bulgaria and grew up in the US. He studied mathematics at Stanford, where he met Bhatt. Their earlier ventures included software for traders. Robinhood applied their experience to an app designed to make it easier for a person with a small account to place an order. Conventional commissions had made a small order expensive relative to the amount invested. Removing them could therefore change who found it worthwhile to use a brokerage regularly. [Robinhood’s listing prospectus](https://www.sec.gov/Archives/edgar/data/1783879/000162828021015656/robinhood-424b4.htm)
+Tenev was born in Bulgaria and grew up in the US. He studied mathematics at Stanford, where he met Bhatt. Their earlier ventures included software for traders. Robinhood applied their experience to an app designed to make it easier for a person with a small account to place an order. Conventional commissions had made a small order expensive relative to the amount invested. Removing them could therefore change who found it worthwhile to use a brokerage regularly. [Robinhood’s listing prospectus](https://www.sec.gov/Archives/edgar/data/1783879/000162828021015076/robinhood424.htm)
 
 An order placed through the app can be routed to a market maker that earns from executing trades. The brokerage may receive payment for sending some kinds of orders. This arrangement became a subject of debate about execution quality and conflicts. The economic test for a client includes the price obtained and any fees charged by the account, while the brokerage has to follow applicable order routing and disclosure requirements.
 

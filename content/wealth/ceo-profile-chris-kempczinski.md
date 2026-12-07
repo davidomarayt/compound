@@ -34,7 +34,7 @@ sources:
 - title: McDonald’s investor overview
   url: https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/Investor%20Overview%20Deck_5.13.26.pdf
 - title: annual reports
-  url: https://corporate.mcdonalds.com/corpmcd/investors/annual-reports.html
+  url: https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/MCD%202025%20Annual%20Report.pdf
 - title: Original archival photograph on Wikimedia Commons
   url: https://commons.wikimedia.org/wiki/File:Chris_Kempczinski,_McDonald’s_President_and_CEO.jpg
 - title: Photography rights (CC BY-SA 4.0)
@@ -65,6 +65,6 @@ That distinction makes systemwide sales and corporate revenue separate measures.
 
 Loyalty programmes allow the company to recognise repeat customers and tailor an offer to them. Orders placed ahead of time can make drive-through or pickup service smoother. Poorly timed orders can also add to congestion at the busiest point in a restaurant’s day. The digital experience only improves customer loyalty if the order is ready, accurate and priced as expected.
 
-Kempczinski’s practical challenge is getting the benefits from standardised menus, purchasing and technology while leaving enough room for local franchisees to serve their customers profitably. The [annual reports](https://corporate.mcdonalds.com/corpmcd/investors/annual-reports.html) distinguish growth in restaurant openings from sales growth at existing stores. The second measure is most informative when viewed together with counts of guests and purchases per visit. A higher average ticket can lift reported sales even as a household buys a fast-food meal less often.
+Kempczinski’s practical challenge is getting the benefits from standardised menus, purchasing and technology while leaving enough room for local franchisees to serve their customers profitably. The [annual reports](https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/MCD%202025%20Annual%20Report.pdf) distinguish growth in restaurant openings from sales growth at existing stores. The second measure is most informative when viewed together with counts of guests and purchases per visit. A higher average ticket can lift reported sales even as a household buys a fast-food meal less often.
 
 [Explore Compound’s McDonald’s research](/stocks/mcd/).

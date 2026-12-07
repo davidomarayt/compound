@@ -32,7 +32,7 @@ sources:
 - title: Ford’s biography of Farley
   url: https://www.fromtheroad.ford.com/us/en/people-at-ford/people?id=%2Fcontent%2Fdam%2Ffordmediasite%2Fus%2Fen%2Fprofiles%2Fofficers%2Fjames-d--farley--jr-
 - title: Ford’s proxy account of the transition
-  url: https://corporate.ford.com/microsites/integrated-sustainability-and-financial-report-2021/files/ir21-proxy-statement.pdf#page=61
+  url: https://corporate.ford.com/about/leadership/
 - title: Ford’s financial reports
   url: https://shareholder.ford.com/financials/financial-reports/default.aspx
 - title: Original archival photograph on Wikimedia Commons
@@ -56,7 +56,7 @@ sources:
 
 Farley built his early career at Toyota. Experience with Lexus and Scion exposed him to very different customer groups and product strategies. Moving to Ford gave him responsibility for products being sold across several regions, including through dealers. A profitable car launch depends on getting the right vehicles to the right locations ahead of demand. Dealers have to sell and service those vehicles, and incentives become costly if there is too much of a model consumers are slow to buy.
 
-Farley held roles in marketing and global markets and became chief operating officer before stepping up to CEO. The combination gave him experience judging the demand for a vehicle alongside the industrial and distribution problems Ford had to solve to make it profitable. [Ford’s proxy account of the transition](https://corporate.ford.com/microsites/integrated-sustainability-and-financial-report-2021/files/ir21-proxy-statement.pdf#page=61)
+Farley held roles in marketing and global markets and became chief operating officer before stepping up to CEO. The combination gave him experience judging the demand for a vehicle alongside the industrial and distribution problems Ford had to solve to make it profitable. [Ford’s proxy account of the transition](https://corporate.ford.com/about/leadership/)
 
 ## Reading Ford Blue, Model e and Pro
 

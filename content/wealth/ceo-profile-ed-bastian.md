@@ -33,8 +33,8 @@ sources:
   url: https://ir.delta.com/governance/default.aspx
 - title: Delta’s reports and filings
   url: https://ir.delta.com/financials/default.aspx
-- title: US Department of Transportation statement
-  url: https://www.transportation.gov/briefing-room/usdot-opens-investigation-delta-air-lines-continued-flight-disruptions
+- title: US Department of Transportation account of the disruption
+  url: https://www.transportation.gov/sites/dot.gov/files/2024-12/ANPRM%20Airline%20Passenger%20Rights%20%282105-AF20%29.pdf#page=9
 - title: Original archival photograph on Wikimedia Commons
   url: https://commons.wikimedia.org/wiki/File%3AEd_Bastian_Delta_CEO.jpg
 - title: Photography rights (CC BY 2.0)
@@ -64,7 +64,7 @@ Delta also earns revenue across different cabin experiences, including extra-leg
 
 ### What operations contribute to the brand
 
-Large hubs let Delta combine travellers starting or ending trips in places like Atlanta with connecting passengers. That density supports flights which might be hard to sustain with local demand alone. The trade-off is that delays at a large hub can propagate across multiple connections, crews and aircraft assignments. In the 2024 outage sparked by a faulty software update, Delta’s extended disruption illustrated the financial exposure when systems and operational recovery fall short. [US Department of Transportation statement](https://www.transportation.gov/briefing-room/usdot-opens-investigation-delta-air-lines-continued-flight-disruptions)
+Large hubs let Delta combine travellers starting or ending trips in places like Atlanta with connecting passengers. That density supports flights which might be hard to sustain with local demand alone. The trade-off is that delays at a large hub can propagate across multiple connections, crews and aircraft assignments. In the 2024 outage sparked by a faulty software update, Delta’s extended disruption illustrated the financial exposure when systems and operational recovery fall short. [US Department of Transportation account of the disruption](https://www.transportation.gov/sites/dot.gov/files/2024-12/ANPRM%20Airline%20Passenger%20Rights%20%282105-AF20%29.pdf#page=9)
 
 To assess Bastian’s model, look at how ticket revenue per unit of capacity, operating cost and passenger retention move together. Robust card economics and a rise in premium ticket sales are strongest when backed by service passengers will choose again, particularly on routes where there is lasting competition.
 

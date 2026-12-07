@@ -31,7 +31,7 @@ sources:
 - title: EA’s executive biography
   url: https://www.ea.com/executives/andrew-wilson
 - title: the buyout closing release
-  url: https://www.ea.com/playtesting/news/ea-announces-completion-of-acquisition
+  url: https://www.ea.com/news/ea-announces-completion-of-acquisition
 - title: EA’s SEC filing history
   url: https://www.sec.gov/edgar/browse/?CIK=712515
 - title: Original archival photograph on Wikimedia Commons
@@ -40,7 +40,7 @@ sources:
   url: https://creativecommons.org/licenses/by-sa/3.0/
 ---
 
-**Andrew Wilson is the chairman and chief executive of Electronic Arts.** He became CEO in 2013 after leading EA Sports and working on the company’s digital distribution. He stayed in charge when Electronic Arts was acquired by a consortium including Saudi Arabia’s Public Investment Fund, Silver Lake and Affinity Partners in August 2026. [EA’s executive biography](https://www.ea.com/executives/andrew-wilson) and [the buyout closing release](https://www.ea.com/playtesting/news/ea-announces-completion-of-acquisition)
+**Andrew Wilson is the chairman and chief executive of Electronic Arts.** He became CEO in 2013 after leading EA Sports and working on the company’s digital distribution. He stayed in charge when Electronic Arts was acquired by a consortium including Saudi Arabia’s Public Investment Fund, Silver Lake and Affinity Partners in August 2026. [EA’s executive biography](https://www.ea.com/executives/andrew-wilson) and [the buyout closing release](https://www.ea.com/news/ea-announces-completion-of-acquisition)
 
 ## Career timeline
 
