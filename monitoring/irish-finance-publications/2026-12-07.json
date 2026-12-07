@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-07",
+  "timezone": "Europe/Dublin",
+  "edition": "morning",
+  "news_search_cutoff": "2026-12-07T09:24:21+00:00",
+  "maximum_new_articles": 3,
+  "selected_new_articles": 1,
+  "confirmed_live_new_articles": 0,
+  "unused_slots": 2,
+  "status": "prepared_pending_ci_and_deployment",
+  "source_review": {
+    "required_files_checked": [
+      "AGENTS.md",
+      "EDITORIAL_TOPIC_INDEX.md",
+      "CONTENT_INVENTORY.md",
+      "data/content-inventory.json",
+      "docs/seo-intelligence.md",
+      "docs/seo-editorial-priorities.md"
+    ],
+    "concurrency_checked": [
+      "recent publishing-branch commits",
+      "open pull requests",
+      "past 14 days of posts",
+      "Irish finance, PIA, company-analysis and private-company ledgers"
+    ],
+    "selected_reason": "The 6 December completion of contactless payment across regular TFI Local Link services is a fresh nationwide transport development with a distinct household-budget question: a bank-card tap buys a single fare, while Leap and TFI Go may remain better for return and seven-day travel.",
+    "excluded": [
+      "Christmas Bonus payments beginning this week already covered by the established 2026 canonical guide",
+      "CRU winter disconnection protection already incorporated into the established energy-arrears canonical page",
+      "RTB Q2 rent index already covered by a 6 December Compound article",
+      "Mortgage cashback comparison already covered by a 6 December Compound article",
+      "Foster-care allowances already covered by a 6 December Compound article",
+      "Wegovy tablet launch already covered by a 6 December Compound article",
+      "Irish credit-union cyberattack already covered by a 7 December Compound article",
+      "No second or third distinct post-weekend official development passed freshness, materiality, duplication and image-licensing checks by the cutoff"
+    ]
+  },
+  "articles": [
+    {
+      "fingerprint": "20261207-tfi-local-link-contactless-nationwide-cork",
+      "action": "new_article",
+      "source_path": "content/wealth/tfi-local-link-contactless-payments-ireland-2026.md",
+      "canonical_url": "https://compound.ie/news/tfi-local-link-contactless-payments-ireland-2026/",
+      "status": "prepared_pending_ci_and_deployment",
+      "human_reviewed": false,
+      "verified_live": false,
+      "primary_sources": [
+        "https://www.transportforireland.ie/news/cork-completes-nationwide-contactless-rollout-as-tap-to-pay-launches-on-tfi-local-link-services/",
+        "https://www.transportforireland.ie/tfi-local-link/ways-to-pay-on-tfi-local-link/",
+        "https://www.transportforireland.ie/fares/bus-fares/",
+        "https://www.nationaltransport.ie/public-transport-services/rural-transport-programme/"
+      ],
+      "claim_checks": [
+        "Cork was the final Local Link area in the nationwide contactless rollout announced 6 December 2026.",
+        "Contactless is limited to single fares; Leap and TFI Go retain day, return or seven-day options where offered.",
+        "October contactless use was 93,060 journeys, 14.8% of all journeys and 22.9% of paid journeys before Cork joined.",
+        "Published adult cash and Leap single ranges support the transparent 40-cent and €5.20 endpoint examples.",
+        "Regular scheduled services and pre-booked door-to-door services are explicitly distinguished."
+      ],
+      "cover": {
+        "source": "https://www.flickr.com/photos/davidwilson1949/53560726793",
+        "creator": "David Wilson",
+        "licence": "CC BY 2.0",
+        "capture_date": "2023-07-05",
+        "verified_subject": "Genuine TFI Local Link bus photograph",
+        "archival_disclosure": true,
+        "attribution_in_article": true
+      }
+    }
+  ],
+  "ads_master_switch_unchanged": true,
+  "ads_note": "The newer 4 December 2026 repository master switch remains adsense.enabled=false for the newsletter experiment. This run does not override that site-wide publisher setting.",
+  "production": {
+    "repository": "davidomarayt/compound",
+    "publishing_branch": "claude/clever-babbage-uibieq",
+    "pages_workflow": ".github/workflows/site.yml",
+    "pull_request": null,
+    "merge_sha": null,
+    "pages_run_id": null,
+    "verified_live": false
+  }
+}
