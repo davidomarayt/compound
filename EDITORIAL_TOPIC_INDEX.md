@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 608 published articles and guides, 69 tools,
+**Included:** 609 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -425,6 +425,7 @@ For the complete register (including 510+ company profiles), open
 - [Pay-related jobseeker claims rose by 5,077. What would the payment cover?](https://compound.ie/news/october-live-register-jobseekers-pay-related-benefit/) — **Wealth**
 - [PCP vs Hire Purchase vs Car Loan in Ireland: the real cost of each](https://compound.ie/wealth/pcp-vs-hp-vs-car-loan-ireland/) — **Wealth**
 - [PDC Order of Merit Explained: Prize Money, Rankings and the 104-Week Rule](https://compound.ie/sport/darts/pdc-order-of-merit-how-it-works/) — **Sport**
+- [PDC Q-School 2027 Cost: Entry Fees and the Price of Becoming a Professional Darts Player](https://compound.ie/sport/darts/pdc-q-school-cost-2027/) — **Sport**
 - [Pension Funds and Fees in Ireland: What to Check](https://compound.ie/wealth/pension-funds-fees-ireland/) — **Wealth**
 - [Pension Lump Sum Tax in Ireland: The €200,000 Lifetime Limit Explained](https://compound.ie/wealth/pension-lump-sum-tax-ireland/) — **Wealth**
 - [Pension Options in Ireland: Workplace Pension, PRSA or MyFutureFund?](https://compound.ie/wealth/pension-options-ireland/) — **Wealth**
