@@ -34,7 +34,7 @@ sources:
 - title: ExxonMobil’s closing announcement
   url: https://corporate.exxonmobil.com/news/news-releases/2024/0503_exxonmobil-completes-acquisition-of-pioneer-natural-resources
 - title: annual reports
-  url: https://investor.exxonmobil.com/financials/annual-reports
+  url: https://corporate.exxonmobil.com/publications
 - title: ExxonMobil’s Low Carbon Solutions overview
   url: https://corporate.exxonmobil.com/what-we-do/delivering-industrial-solutions
 - title: Original archival photograph on Wikimedia Commons
@@ -66,7 +66,7 @@ Guyana provides a different kind of growth. Development in the Stabroek block pr
 
 ### How the integrated model works
 
-A refinery can benefit when the gap between the price of fuel and the cost of crude widens. An oilfield typically benefits when it receives a higher crude price. Those two conditions can occur together or diverge. In chemicals, margins depend on the spread between feedstock and product prices. Exxon’s results therefore reflect both the direction of commodity markets and the company’s particular mix of projects and facilities. Its [annual reports](https://investor.exxonmobil.com/financials/annual-reports) break out those businesses and show where it commits capital.
+A refinery can benefit when the gap between the price of fuel and the cost of crude widens. An oilfield typically benefits when it receives a higher crude price. Those two conditions can occur together or diverge. In chemicals, margins depend on the spread between feedstock and product prices. Exxon’s results therefore reflect both the direction of commodity markets and the company’s particular mix of projects and facilities. Its [annual reports](https://corporate.exxonmobil.com/publications) break out those businesses and show where it commits capital.
 
 Woods also established Low Carbon Solutions, whose offerings include carbon capture and storage. Demand depends on the economics for industrial customers, including transport and storage costs, public policy and the length of customer commitments. Those activities are still small beside Exxon’s core production and processing operations. [ExxonMobil’s Low Carbon Solutions overview](https://corporate.exxonmobil.com/what-we-do/delivering-industrial-solutions)
 

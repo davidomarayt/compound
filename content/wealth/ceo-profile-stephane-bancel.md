@@ -33,7 +33,7 @@ sources:
 - title: quarterly results
   url: https://investors.modernatx.com/quarterly-results
 - title: Moderna’s filings and reports
-  url: https://investors.modernatx.com/financials-filings/sec-filings
+  url: https://investors.modernatx.com/annual-reports
 - title: Original archival photograph on Wikimedia Commons
   url: https://commons.wikimedia.org/wiki/File%3ANYCW_2026_-_St%C3%A9phane_Bancel_01.jpg
 - title: Photography rights (CC BY-SA 4.0)
@@ -63,7 +63,7 @@ Public procurement during the pandemic enabled Moderna to sell in unusually larg
 
 ### What cash buys and what it cannot decide
 
-The pandemic generated resources for Moderna to fund new development programmes in vaccines and other areas. Its annual cash use depends on the number of large programmes it funds in parallel, factories it operates, sales timing and commitments to outside partners. Prioritising one line of research can extend the cash runway available for the others. Deferring a more ambitious programme can also postpone any return from it. [Moderna’s filings and reports](https://investors.modernatx.com/financials-filings/sec-filings)
+The pandemic generated resources for Moderna to fund new development programmes in vaccines and other areas. Its annual cash use depends on the number of large programmes it funds in parallel, factories it operates, sales timing and commitments to outside partners. Prioritising one line of research can extend the cash runway available for the others. Deferring a more ambitious programme can also postpone any return from it. [Moderna’s filings and reports](https://investors.modernatx.com/annual-reports)
 
 When assessing Bancel’s strategy, look separately at the revenue prospects of approved products, the cash needed to support the clinical pipeline and the timing of the results that determine whether it continues. The significance of a new product lies in the breadth and repeatability of demand it creates and the commercial resources required to reach that demand. That distinction matters especially as sales of established products vary from one season to another.
 

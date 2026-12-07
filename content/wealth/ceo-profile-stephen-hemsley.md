@@ -34,7 +34,7 @@ sources:
 - title: UnitedHealth’s 2025 succession release
   url: https://www.unitedhealthgroup.com/newsroom/2025/2025-05-13-uhg-announces-leadership-transition.html
 - title: UnitedHealth’s annual reports
-  url: https://www.unitedhealthgroup.com/investors/annual-reports.html
+  url: https://www.sec.gov/Archives/edgar/data/731766/000073176626000062/unh-20251231.htm
 - title: Original archival photograph on Wikimedia Commons
   url: https://commons.wikimedia.org/wiki/File:Stephen_Hemsley.jpg
 - title: Photography rights (Public domain)
@@ -57,7 +57,7 @@ Hemsley spent part of his early career at Arthur Andersen. He moved to UnitedHea
 
 ### Insurance and services inside one group
 
-UnitedHealthcare collects premiums and pays medical costs for insured members. Government programmes, companies and individuals make up different customer groups and bring different contract terms. Optum includes care delivery through Optum Health, analytics and services through Optum Insight, and pharmacy services through Optum Rx. Optum also sells to outside clients. Consolidated results account for business between divisions and separately report the scale and performance of each one. [UnitedHealth’s annual reports](https://www.unitedhealthgroup.com/investors/annual-reports.html)
+UnitedHealthcare collects premiums and pays medical costs for insured members. Government programmes, companies and individuals make up different customer groups and bring different contract terms. Optum includes care delivery through Optum Health, analytics and services through Optum Insight, and pharmacy services through Optum Rx. Optum also sells to outside clients. Consolidated results account for business between divisions and separately report the scale and performance of each one. [UnitedHealth’s annual reports](https://www.sec.gov/Archives/edgar/data/731766/000073176626000062/unh-20251231.htm)
 
 For an insurer, the medical care ratio captures how much premium revenue went toward medical costs. When care use or prices rise faster than premiums, the margin can narrow. It can take months to reset prices or change a contract. For providers operating under certain risk-based arrangements, the cost of care can also move relative to agreed payments. Following the group therefore means examining the insurance and provider side together.
 
