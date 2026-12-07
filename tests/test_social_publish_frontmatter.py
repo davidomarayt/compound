@@ -1,5 +1,12 @@
 import importlib.util
+import sys
+import types
 from pathlib import Path
+
+# The CI test job does not install `requests` (only the social workflow does);
+# front-matter parsing never uses it, so stand in an empty module if it is missing.
+if importlib.util.find_spec("requests") is None:
+    sys.modules.setdefault("requests", types.ModuleType("requests"))
 
 ROOT = Path(__file__).resolve().parents[1]
 _spec = importlib.util.spec_from_file_location("social_publish", ROOT / "scripts" / "social_publish.py")
