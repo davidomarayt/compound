@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 738 published articles and guides, 69 tools,
+**Included:** 739 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -352,6 +352,7 @@ For the complete register (including 510+ company profiles), open
 - [Making a Will in Ireland: Complete Guide & Costs](https://compound.ie/wealth/how-to-make-a-will-ireland/) — **Wealth**
 - [Manchester City challenge Premier League ruling as full financial case is published](https://compound.ie/sport/football/manchester-city-appeal-full-premier-league-ruling-december-2026/) — **Sport**
 - [Manchester City found guilty on 114 financial-rule charges: what the case was really about](https://compound.ie/news/manchester-city-114-financial-rule-breaches-explained/) — **Wealth**
+- [Manchester United Wage Bill: What the £302 Million Staff Cost Really Includes](https://compound.ie/sport/football/manchester-united-wage-bill/) — **Sport**
 - [Marriott's Fees Are Outrunning Room Growth. What Is Funding the Buybacks?](https://compound.ie/wealth/marriott-fees-growth-buybacks-debt/) — **Wealth**
 - [Marvell added $3.6 billion of supplier commitments. When does the AI growth pay for them?](https://compound.ie/wealth/marvell-supplier-commitments-ai-growth/) — **Wealth**
 - [Maternity and paternity benefits would rise to €309 a week under new Bill](https://compound.ie/news/social-welfare-bill-maternity-paternity-benefit-january-2027/) — **Wealth**

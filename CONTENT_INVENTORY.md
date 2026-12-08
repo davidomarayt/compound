@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 738
+- Published editorial articles and guides: 739
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -713,7 +713,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Workplace stress in Ireland: new study finds job design matters for wellbeing](https://compound.ie/news/workplace-stress-ireland-job-design-wellbeing-2026/)
 - [Your Commute Could Be Costing You 10 Days a Year](https://compound.ie/life/commute-time-ireland-hidden-cost/)
 
-## Sport articles and guides — 52
+## Sport articles and guides — 53
 
 - [Alex Dunne wins F2: how much prize money does the 2026 champion get?](https://compound.ie/sport/formula-1/alex-dunne-f2-champion-prize-money-2026/)
 - [Anthony Cacace vs Nick Ball: Belfast fight purse, tickets and boxing economics](https://compound.ie/sport/boxing/anthony-cacace-nick-ball-fight-purse/)
@@ -750,6 +750,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Leopardstown Christmas Festival 2026 Prize Money: What Do the Winners Get?](https://compound.ie/sport/business/leopardstown-christmas-festival-prize-money-2026/)
 - [Luke Littler earnings in 2026: what his £2.95m darts ranking money means](https://compound.ie/sport/darts/luke-littler-earnings-2026/)
 - [Manchester City challenge Premier League ruling as full financial case is published](https://compound.ie/sport/football/manchester-city-appeal-full-premier-league-ruling-december-2026/)
+- [Manchester United Wage Bill: What the £302 Million Staff Cost Really Includes](https://compound.ie/sport/football/manchester-united-wage-bill/)
 - [NBA Cup 2026 Prize Money: How Much Each Player Can Earn](https://compound.ie/sport/basketball/nba-cup-prize-money-2026/)
 - [NBA Salary Cap 2026/27 Explained: Luxury Tax and the Two Aprons](https://compound.ie/sport/basketball/nba-salary-cap-2026-27-explained/)
 - [NFL Salary Cap 2026 Explained: $301.2 Million and How Contracts Work](https://compound.ie/sport/american-football/nfl-salary-cap-2026-explained/)
