@@ -5,9 +5,9 @@
   "news_search_cutoff": "2026-12-08T10:50:00+00:00",
   "maximum_new_articles": 3,
   "selected_new_articles": 3,
-  "confirmed_live_new_articles": 0,
+  "confirmed_live_new_articles": 3,
   "unused_slots": 0,
-  "status": "pending_publication",
+  "status": "published_verified_live",
   "resume_note": "An earlier 8 December run was cut off by an API error at about 08:47 UTC before it committed, opened a PR or wrote a ledger; this run started fresh and found no existing 8 December Irish finance articles.",
   "source_review": {
     "required_files_checked": [
@@ -38,9 +38,9 @@
       "action": "new_article",
       "source_path": "content/wealth/ireland-pay-rise-vs-inflation-q3-2026.md",
       "canonical_url": "https://compound.ie/news/ireland-pay-rise-vs-inflation-q3-2026/",
-      "status": "pending",
+      "status": "published_verified_live",
       "human_reviewed": false,
-      "verified_live": false,
+      "verified_live": true,
       "primary_sources": [
         "https://www.cso.ie/en/releasesandpublications/ep/p-elcq/earningsandlabourcostsq22026finalq32026preliminaryestimates/"
       ],
@@ -61,6 +61,21 @@
         "verified_subject": "Genuine photograph of Arnotts department store, Henry Street (retail sector, largest pay rise)",
         "archival_disclosure": true,
         "attribution_in_article": true
+      },
+      "release_checks": {
+        "pull_request": "https://github.com/davidomarayt/compound/pull/474",
+        "pr_head_sha": "58e364530d0a150f98103e215d2839d7cceeb8f2",
+        "pr_ci_test": "success",
+        "pr_ci_performance": "success",
+        "merge_sha": "09084da130d1a22d22486e3a63f3965040945855",
+        "pages_run_id_superseded": 48039393954,
+        "pages_run_id_deployed": 48039618686,
+        "pages_deployed_head": "aedfe68 (includes merge 09084da)",
+        "pages_conclusion": "success",
+        "direct_live_fetch": "200",
+        "canonical_verified": true,
+        "og_and_twitter_image_verified": "1200x675 discover webp rendered from the pinned licensed photo",
+        "rendered_adsense_loader": true
       }
     },
     {
@@ -68,9 +83,9 @@
       "action": "new_article",
       "source_path": "content/wealth/pregnancy-loss-leave-ireland-pay.md",
       "canonical_url": "https://compound.ie/news/pregnancy-loss-leave-ireland-pay/",
-      "status": "pending",
+      "status": "published_verified_live",
       "human_reviewed": false,
-      "verified_live": false,
+      "verified_live": true,
       "primary_sources": [
         "https://enterprise.gov.ie/en/legislation/legislation-files/general-scheme-of-the-pregnancy-loss-leave-bill-2026.pdf",
         "https://enterprise.gov.ie/en/news-and-events/department-news/2026/october/20261015.html",
@@ -92,6 +107,21 @@
         "verified_subject": "Genuine photograph of 23 Kildare Street, Department of Enterprise headquarters",
         "archival_disclosure": true,
         "attribution_in_article": true
+      },
+      "release_checks": {
+        "pull_request": "https://github.com/davidomarayt/compound/pull/474",
+        "pr_head_sha": "58e364530d0a150f98103e215d2839d7cceeb8f2",
+        "pr_ci_test": "success",
+        "pr_ci_performance": "success",
+        "merge_sha": "09084da130d1a22d22486e3a63f3965040945855",
+        "pages_run_id_superseded": 48039393954,
+        "pages_run_id_deployed": 48039618686,
+        "pages_deployed_head": "aedfe68 (includes merge 09084da)",
+        "pages_conclusion": "success",
+        "direct_live_fetch": "200",
+        "canonical_verified": true,
+        "og_and_twitter_image_verified": "1200x675 discover webp rendered from the pinned licensed photo",
+        "rendered_adsense_loader": true
       }
     },
     {
@@ -99,9 +129,9 @@
       "action": "new_article",
       "source_path": "content/wealth/unit-pricing-ireland-mr-price-fine-shoppers.md",
       "canonical_url": "https://compound.ie/news/unit-pricing-ireland-mr-price-fine-shoppers/",
-      "status": "pending",
+      "status": "published_verified_live",
       "human_reviewed": false,
-      "verified_live": false,
+      "verified_live": true,
       "primary_sources": [
         "https://www.ccpc.ie/consumers/shopping/pricing/",
         "https://www.rte.ie/news/ireland/2026/1207/1602009-mr-price-breach/",
@@ -124,8 +154,35 @@
         "verified_subject": "Genuine photograph of a Mr Price shop in Bettystown (not a store named in the case, disclosed)",
         "archival_disclosure": true,
         "attribution_in_article": true
+      },
+      "release_checks": {
+        "pull_request": "https://github.com/davidomarayt/compound/pull/474",
+        "pr_head_sha": "58e364530d0a150f98103e215d2839d7cceeb8f2",
+        "pr_ci_test": "success",
+        "pr_ci_performance": "success",
+        "merge_sha": "09084da130d1a22d22486e3a63f3965040945855",
+        "pages_run_id_superseded": 48039393954,
+        "pages_run_id_deployed": 48039618686,
+        "pages_deployed_head": "aedfe68 (includes merge 09084da)",
+        "pages_conclusion": "success",
+        "direct_live_fetch": "200",
+        "canonical_verified": true,
+        "og_and_twitter_image_verified": "1200x675 discover webp rendered from the pinned licensed photo",
+        "rendered_adsense_loader": true
       }
     }
   ],
-  "ads_master_switch_unchanged": true
+  "ads_master_switch_unchanged": true,
+  "ads_note": "content/site.yml adsense.enabled is true (restored by the publisher in commit 3c35cbd before this run); this run did not change it.",
+  "production": {
+    "repository": "davidomarayt/compound",
+    "publishing_branch": "claude/clever-babbage-uibieq",
+    "pages_workflow": ".github/workflows/site.yml",
+    "pull_request": "https://github.com/davidomarayt/compound/pull/474",
+    "merge_sha": "09084da130d1a22d22486e3a63f3965040945855",
+    "verified_live_at": "2026-12-08T10:40:00+00:00",
+    "morning_url_watchdog_run_id": 48039393969,
+    "morning_url_watchdog_initial_result": "failed_before_pages_deploy",
+    "morning_url_watchdog_rerun": "requested_after_site_completed"
+  }
 }
