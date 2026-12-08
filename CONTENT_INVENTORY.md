@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 744
+- Published editorial articles and guides: 749
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -714,8 +714,9 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Workplace stress in Ireland: new study finds job design matters for wellbeing](https://compound.ie/news/workplace-stress-ireland-job-design-wellbeing-2026/)
 - [Your Commute Could Be Costing You 10 Days a Year](https://compound.ie/life/commute-time-ireland-hidden-cost/)
 
-## Sport articles and guides — 57
+## Sport articles and guides — 62
 
+- [Alex Dunne to IndyCar? What could the Irish F2 champion earn in America?](https://compound.ie/sport/formula-1/alex-dunne-indycar-earnings-prize-money-2027/)
 - [Alex Dunne wins F2: how much prize money does the 2026 champion get?](https://compound.ie/sport/formula-1/alex-dunne-f2-champion-prize-money-2026/)
 - [Anthony Cacace vs Nick Ball: Belfast fight purse, tickets and boxing economics](https://compound.ie/sport/boxing/anthony-cacace-nick-ball-fight-purse/)
 - [Australian Open 1 Point Slam Prize Money: Can One Point Win A$1 Million?](https://compound.ie/sport/tennis/australian-open-1-point-slam-prize-money-2027/)
@@ -738,11 +739,13 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [How Does the IRFU Make Money? Irish Rugby's Revenue and Costs](https://compound.ie/sport/rugby/how-irfu-makes-money/)
 - [How Much Could Josh Rock Win at the 2027 World Darts Championship?](https://compound.ie/sport/darts/josh-rock-world-darts-championship-prize-money-2027/)
 - [How Much Debt Does Manchester United Have? The £784.5 Million Borrowing Breakdown](https://compound.ie/sport/football/manchester-united-debt-explained/)
+- [How much do Charlie Smyth and Daniel Whelan earn in the NFL?](https://compound.ie/sport/american-football/charlie-smyth-daniel-whelan-nfl-salary-contracts-2026/)
 - [How Much Do Irish Rugby Players Earn? Central Contracts Explained](https://compound.ie/sport/rugby/irish-rugby-player-salaries-central-contracts/)
 - [How much do UFC fighters get paid in 2026? Purses, bonuses and expenses](https://compound.ie/sport/mma/how-much-ufc-fighters-get-paid/)
 - [How Much Does It Cost to Be a Professional Tennis Player?](https://compound.ie/sport/tennis/cost-of-being-professional-tennis-player/)
 - [How much does it cost to play golf in Ireland in 2027?](https://compound.ie/sport/golf/cost-of-playing-golf-ireland-2027/)
 - [How Much Does It Cost to Run a GAA County Team?](https://compound.ie/sport/gaa/cost-of-running-gaa-county-team/)
+- [How much is Ireland's 2027 Women's World Cup qualification worth?](https://compound.ie/sport/football/ireland-womens-world-cup-qualification-funding-2027/)
 - [How Much Money Does the UFC Make? 2026 Revenue and Margins](https://compound.ie/sport/mma/how-much-money-ufc-makes/)
 - [How Much Money Does Women’s Sport Generate? The $3 Billion 2026 Forecast](https://compound.ie/sport/business/womens-sport-revenue-2026/)
 - [How to watch Real Betis vs Como in Ireland: TV channel, kick-off time and free live stream](https://compound.ie/sport/football/real-betis-vs-como-how-to-watch-ireland/)
@@ -754,6 +757,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Leopardstown Christmas Festival 2026 Prize Money: What Do the Winners Get?](https://compound.ie/sport/business/leopardstown-christmas-festival-prize-money-2026/)
 - [Luke Littler earnings in 2026: what his £2.95m darts ranking money means](https://compound.ie/sport/darts/luke-littler-earnings-2026/)
 - [Manchester City challenge Premier League ruling as full financial case is published](https://compound.ie/sport/football/manchester-city-appeal-full-premier-league-ruling-december-2026/)
+- [Manchester United avoid Leipzig forfeit risk: what is €2.1 million in Champions League prize money worth?](https://compound.ie/sport/football/manchester-united-rb-leipzig-forfeit-prize-money/)
 - [Manchester United Matchday Revenue: How Much Does Old Trafford Make?](https://compound.ie/sport/football/manchester-united-matchday-revenue/)
 - [Manchester United Wage Bill: What the £302 Million Staff Cost Really Includes](https://compound.ie/sport/football/manchester-united-wage-bill/)
 - [NBA Cup 2026 Prize Money: How Much Each Player Can Earn](https://compound.ie/sport/basketball/nba-cup-prize-money-2026/)
@@ -772,6 +776,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Tennis prize money rankings 2026: ATP and WTA highest earners](https://compound.ie/sport/tennis/tennis-prize-money-rankings-2026/)
 - [Tyson Fury vs Anthony Joshua Prize Money: What Is Confirmed About the Fight Purse?](https://compound.ie/sport/boxing/tyson-fury-anthony-joshua-fight-purse/)
 - [UFC 335 Fighter Payouts: What We Know About Oliveira vs Lopes Earnings](https://compound.ie/sport/mma/ufc-335-fighter-payouts-oliveira-lopes/)
+- [World Darts Championship 2027: Irish players, fixtures and prize money](https://compound.ie/sport/darts/irish-players-world-darts-championship-2027-fixtures-prize-money/)
 - [World Darts Championship Prize Money 2027: £5 Million Payout Breakdown](https://compound.ie/sport/darts/world-darts-championship-prize-money-2027/)
 
 ## Automated / legacy earnings source files — 11

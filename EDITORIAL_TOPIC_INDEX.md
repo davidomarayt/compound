@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 744 published articles and guides, 69 tools,
+**Included:** 749 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -23,6 +23,7 @@ For the complete register (including 510+ company profiles), open
 - [AI therapy in Ireland: 61% say they use AI for mental health — but what does the evidence actually show?](https://compound.ie/news/ai-therapy-ireland-chatgpt-mental-health/) — **Life**
 - [AIB Cuts Four-Year Fixed Mortgage Rates by Up to 0.35%: What You Could Save](https://compound.ie/news/aib-mortgage-rate-cut-october-2026/) — **Wealth**
 - [Airbnb’s Bookings Grew 21%, but Free Cash Flow Rose 6%. Is the Buyback Earning Its Keep?](https://compound.ie/wealth/airbnb-bookings-free-cash-flow/) — **Wealth**
+- [Alex Dunne to IndyCar? What could the Irish F2 champion earn in America?](https://compound.ie/sport/formula-1/alex-dunne-indycar-earnings-prize-money-2027/) — **Sport**
 - [Alex Dunne wins F2: how much prize money does the 2026 champion get?](https://compound.ie/sport/formula-1/alex-dunne-f2-champion-prize-money-2026/) — **Sport**
 - [Alphabet Stock Guide: Google Search, Cloud, AI and Valuation](https://compound.ie/wealth/alphabet-search-ai-economics-2026/) — **Wealth**
 - [Alphabet's cash-flow squeeze deepens as Cloud doubles](https://compound.ie/wealth/alphabet-ai-capex-free-cash-flow/) — **Wealth**
@@ -239,6 +240,7 @@ For the complete register (including 510+ company profiles), open
 - [How Many Solar Panels Do You Need in Ireland? 4kW vs 6kW vs 8kW](https://compound.ie/wealth/how-many-solar-panels-do-i-need-ireland/) — **Wealth**
 - [How Much Could Josh Rock Win at the 2027 World Darts Championship?](https://compound.ie/sport/darts/josh-rock-world-darts-championship-prize-money-2027/) — **Sport**
 - [How Much Debt Does Manchester United Have? The £784.5 Million Borrowing Breakdown](https://compound.ie/sport/football/manchester-united-debt-explained/) — **Sport**
+- [How much do Charlie Smyth and Daniel Whelan earn in the NFL?](https://compound.ie/sport/american-football/charlie-smyth-daniel-whelan-nfl-salary-contracts-2026/) — **Sport**
 - [How Much Do Irish Rugby Players Earn? Central Contracts Explained](https://compound.ie/sport/rugby/irish-rugby-player-salaries-central-contracts/) — **Sport**
 - [How much do UFC fighters get paid in 2026? Purses, bonuses and expenses](https://compound.ie/sport/mma/how-much-ufc-fighters-get-paid/) — **Sport**
 - [How much do Wegovy, Mounjaro and Ozempic cost in Ireland?](https://compound.ie/health/wegovy-mounjaro-ozempic-cost-ireland/) — **Health**
@@ -248,6 +250,7 @@ For the complete register (including 510+ company profiles), open
 - [How much does your lifestyle actually cost over a lifetime?](https://compound.ie/wealth/lifetime-cost-of-lifestyle-ireland/) — **Wealth**
 - [How much electricity does an Irish home use? A practical 2026 guide](https://compound.ie/wealth/average-home-electricity-use-ireland/) — **Wealth**
 - [How much extra should I get for working a Sunday in Ireland?](https://compound.ie/wealth/sunday-premium-pay-ireland/) — **Wealth**
+- [How much is Ireland's 2027 Women's World Cup qualification worth?](https://compound.ie/sport/football/ireland-womens-world-cup-qualification-funding-2027/) — **Sport**
 - [How Much Money Does the UFC Make? 2026 Revenue and Margins](https://compound.ie/sport/mma/how-much-money-ufc-makes/) — **Sport**
 - [How Much Money Does Women’s Sport Generate? The $3 Billion 2026 Forecast](https://compound.ie/sport/business/womens-sport-revenue-2026/) — **Sport**
 - [How much of Apple’s next year of sales is already on the books?](https://compound.ie/wealth/apple-deferred-revenue/) — **Wealth**
@@ -355,6 +358,7 @@ For the complete register (including 510+ company profiles), open
 - [Making a Will in Ireland: Complete Guide & Costs](https://compound.ie/wealth/how-to-make-a-will-ireland/) — **Wealth**
 - [Manchester City challenge Premier League ruling as full financial case is published](https://compound.ie/sport/football/manchester-city-appeal-full-premier-league-ruling-december-2026/) — **Sport**
 - [Manchester City found guilty on 114 financial-rule charges: what the case was really about](https://compound.ie/news/manchester-city-114-financial-rule-breaches-explained/) — **Wealth**
+- [Manchester United avoid Leipzig forfeit risk: what is €2.1 million in Champions League prize money worth?](https://compound.ie/sport/football/manchester-united-rb-leipzig-forfeit-prize-money/) — **Sport**
 - [Manchester United Matchday Revenue: How Much Does Old Trafford Make?](https://compound.ie/sport/football/manchester-united-matchday-revenue/) — **Sport**
 - [Manchester United Wage Bill: What the £302 Million Staff Cost Really Includes](https://compound.ie/sport/football/manchester-united-wage-bill/) — **Sport**
 - [Marriott's Fees Are Outrunning Room Growth. What Is Funding the Buybacks?](https://compound.ie/wealth/marriott-fees-growth-buybacks-debt/) — **Wealth**
@@ -745,6 +749,7 @@ For the complete register (including 510+ company profiles), open
 - [Will Tesla and SpaceX Merge in 2027? The Financial Case, Risks and Shareholder Impact](https://compound.ie/wealth/tesla-spacex-merger-2027/) — **Wealth**
 - [Workday Is Borrowing to Shrink Its Share Count. Is the Business Keeping Up?](https://compound.ie/wealth/workday-buybacks-debt-subscription-growth/) — **Wealth**
 - [Workplace stress in Ireland: new study finds job design matters for wellbeing](https://compound.ie/news/workplace-stress-ireland-job-design-wellbeing-2026/) — **Life**
+- [World Darts Championship 2027: Irish players, fixtures and prize money](https://compound.ie/sport/darts/irish-players-world-darts-championship-2027-fixtures-prize-money/) — **Sport**
 - [World Darts Championship Prize Money 2027: £5 Million Payout Breakdown](https://compound.ie/sport/darts/world-darts-championship-prize-money-2027/) — **Sport**
 - [Young Irish Adults Are Saving More — but the Investment-Knowledge Gap Is Wide](https://compound.ie/news/irish-young-savers-investing-survey-2026/) — **Wealth**
 - [Your Commute Could Be Costing You 10 Days a Year](https://compound.ie/life/commute-time-ireland-hidden-cost/) — **Life**
