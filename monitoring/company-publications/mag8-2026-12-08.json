@@ -4,8 +4,8 @@
   "series": "mag8",
   "company": "Alphabet Inc.",
   "ticker": "GOOGL",
-  "status": "pr_open",
-  "new_articles_published": 0,
+  "status": "published_verified_live",
+  "new_articles_published": 1,
   "canonical_updates_published": 0,
   "article_path": "content/wealth/alphabet-ai-funding-bonds-shares-preferred.md",
   "canonical_url": "https://compound.ie/wealth/alphabet-ai-funding-bonds-shares-preferred/",
@@ -43,9 +43,45 @@
   "editorial_qa": {
     "human_reviewed": false,
     "second_pass": "Periods, units, GAAP line items and arithmetic rechecked against the 10-Q and 8-Ks; calculations labelled as Compound's. No human approval claimed.",
-    "tests": "54 focused tests passed locally (internal links, H1, social dimensions, news images, mag7 autopublish)."
+    "tests": "54 focused tests passed locally (internal links, H1, social dimensions, news images, mag7 autopublish).",
+    "ci": {
+      "pull_request": 483,
+      "reviewed_head": "bb5330c7a8d2b7da5fd7b96daaa8576f6197d3f6",
+      "checks": "test and performance passed on exact PR head; base change 2456c37 (Pages payload optimiser) touched no content and PR was mergeable clean.",
+      "merge_sha": "1f75c60d26ec40993528412814017e8c2403370a",
+      "production_run": 48151497228,
+      "production_jobs": {
+        "build": "success",
+        "deploy": "success",
+        "verify-finance-discovery": "success",
+        "verify-live": "success",
+        "mobile-audit": "not complete at verification time"
+      }
+    }
   },
   "outcome_notes": "Run resumed at ~20:00 Dublin after the 17:47 run was cut off by an API error before any work was saved. No paid LLM API, no social posting.",
-  "publication_state": "pending_merge",
-  "verified_live": false
+  "publication_state": "published",
+  "verified_live": true,
+  "pull_request_url": "https://github.com/davidomarayt/compound/pull/483",
+  "ads": "AdSense loader present on rendered page (site.yml adsense.enabled=true); consent controls present.",
+  "live_verification": {
+    "verified_at": "2026-12-08T20:25:27.052308+00:00",
+    "http_status": 200,
+    "canonical": "https://compound.ie/wealth/alphabet-ai-funding-bonds-shares-preferred/",
+    "social_url": "https://compound.ie/static/discover/alphabet-ai-funding-bonds-shares-preferred-16x9.webp",
+    "social_dimensions": [
+      1200,
+      675
+    ],
+    "social_matches_reviewed_crop": true,
+    "discovery": {
+      "/sitemap.xml": true,
+      "/finance/index.json": true,
+      "/finance/": true,
+      "/stocks/googl/": true
+    },
+    "ads_loader_present": true,
+    "consent_controls_present": true,
+    "human_reviewed": false
+  }
 }
