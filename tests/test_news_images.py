@@ -1,4 +1,5 @@
 import pytest
+import hashlib
 from io import BytesIO
 from pathlib import Path
 from types import SimpleNamespace
@@ -414,6 +415,86 @@ def test_pinned_photo_without_crop_keeps_original_download_bytes(pinned_portrait
 
     assert news_images.process(photo.article, "") == "pinned-url"
     assert photo.asset.read_bytes() == photo.source_bytes
+
+
+@pytest.fixture
+def pinned_checkout(pinned_portrait):
+    photo = pinned_portrait
+    photo.write_article()
+    photo.asset.parent.mkdir(parents=True)
+    with Image.open(BytesIO(photo.source_bytes)) as original:
+        original.thumbnail((120, 120))
+        original.convert("RGB").save(photo.asset, format="JPEG")
+    committed = photo.asset.read_bytes()
+    assert committed != photo.source_bytes
+    assert news_images.process_cached(photo.article, "", photo.cache) == "pinned-url"
+    assert len(photo.downloads) == 1
+    assert photo.asset.read_bytes() == photo.source_bytes
+    return photo, committed
+
+
+@pytest.mark.parametrize("body", ["Original body.", "Edited body."])
+def test_fresh_checkout_of_committed_thumbnail_reuses_verified_photo(pinned_checkout, body):
+    photo, committed = pinned_checkout
+    # A runner restores the cache alongside a fresh checkout of both tracked files.
+    # Repeat to exercise the exact entry saved after a successful copy-edit restore.
+    for _ in range(2):
+        photo.write_article(body=body)
+        photo.asset.write_bytes(committed)
+        news_images.process_cached(photo.article, "", photo.cache)
+        assert len(photo.downloads) == 1
+        assert photo.asset.read_bytes() == photo.source_bytes
+        assert photo.article.read_text().endswith(body)
+        assert news_images.parse(photo.article)[0]["image_source"] == "https://example.org/licence-record"
+
+
+@pytest.mark.parametrize("body", ["Original body.", "Edited body."])
+def test_changed_checkout_artwork_is_reprocessed(pinned_checkout, body):
+    photo, _ = pinned_checkout
+    photo.write_article(body=body)
+    Image.new("RGB", (72, 48), "green").save(photo.asset, format="JPEG")
+    assert news_images.process_cached(photo.article, "", photo.cache) == "pinned-url"
+    assert len(photo.downloads) == 2
+    assert photo.asset.read_bytes() == photo.source_bytes
+
+
+def test_committed_thumbnail_cannot_restore_corrupt_approved_blob(pinned_checkout):
+    photo, committed = pinned_checkout
+    blob = photo.cache / hashlib.sha256(photo.source_bytes).hexdigest()
+    # A different valid JPEG must fail digest verification even though it decodes.
+    blob.write_bytes(committed)
+    photo.write_article()
+    photo.asset.write_bytes(committed)
+    assert news_images.process_cached(photo.article, "", photo.cache) == "pinned-url"
+    assert len(photo.downloads) == 2
+    assert photo.asset.read_bytes() == blob.read_bytes() == photo.source_bytes
+
+
+def test_committed_thumbnail_cannot_restore_changed_photo_credit(pinned_checkout):
+    photo, committed = pinned_checkout
+    photo.write_article()
+    photo.article.write_text(photo.article.read_text().replace("Photographer / CC BY 4.0", "Updated credit"))
+    photo.asset.write_bytes(committed)
+    assert news_images.process_cached(photo.article, "", photo.cache) == "pinned-url"
+    assert len(photo.downloads) == 2
+    assert news_images.parse(photo.article)[0]["image_credit"] == "Updated credit"
+
+
+@pytest.mark.parametrize(
+    "tag,expected,download_count",
+    [("automated-earnings", "skip:automated-earnings-text-only", 1), ("mag7-research", "pinned-url", 2)],
+)
+def test_changed_article_policy_precedes_pinned_photo_restore(pinned_checkout, tag, expected, download_count):
+    photo, committed = pinned_checkout
+    photo.write_article()
+    frontmatter = photo.article.read_text().replace("slug: portrait\n", f"slug: portrait\ntags: [{tag}]\n")
+    photo.article.write_text(frontmatter)
+    photo.asset.write_bytes(committed)
+
+    assert news_images.process_cached(photo.article, "", photo.cache) == expected
+    assert len(photo.downloads) == download_count
+    expected_image = committed if tag == "automated-earnings" else photo.source_bytes
+    assert photo.asset.read_bytes() == expected_image
 
 
 @pytest.mark.parametrize("before,after", [(None, "0.0"), ("0.0", "1.0"), ("0.0", None)])
