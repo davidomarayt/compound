@@ -7,8 +7,8 @@
   "prepared_at": "2026-12-08T06:55:00+00:00",
   "target_new_articles": 3,
   "new_article_count_prepared": 3,
-  "confirmed_live_new_articles": 0,
-  "status": "prepared_pending_ci",
+  "confirmed_live_new_articles": 3,
+  "status": "live_verified",
   "human_reviewed": false,
   "editorial_review_status": "pending",
   "ads_policy": "adsense.enabled=true in content/site.yml (publisher restored advertising 8 Dec, commit 3c35cbd); untouched by this run.",
@@ -44,7 +44,8 @@
       ],
       "image_source": "https://commons.wikimedia.org/wiki/File:SOCEUR_builds_practical_GenAI_skills_across_regional_commands_(10057192).jpg",
       "image_license": "Public domain (US Army / DVIDS), archival 19 Oct 2026",
-      "status": "prepared_pending_ci"
+      "status": "live_verified",
+      "live_http_verified": true
     },
     {
       "company": "Anthropic",
@@ -69,7 +70,8 @@
       ],
       "image_source": "https://commons.wikimedia.org/wiki/File:Nasdaq_Tower_May_2026.jpg",
       "image_license": "CC BY 4.0, Nielsoncaetanosalmeron, 12 May 2026; 1280px original viewed, crop_y 0.55 viewed; screen text unrelated and disclosed in alt; no Dario Amodei.",
-      "status": "prepared_pending_ci"
+      "status": "live_verified",
+      "live_http_verified": true
     },
     {
       "company": "Revolut",
@@ -91,11 +93,24 @@
       ],
       "image_source": "https://commons.wikimedia.org/wiki/File:Revolut_card.jpg",
       "image_license": "CC BY-SA 4.0, archival 5 Jan 2018",
-      "status": "prepared_pending_ci"
+      "status": "live_verified",
+      "live_http_verified": true
     }
   ],
   "production_deployment": {
     "status": "not_attempted",
     "url_verified": false
-  }
+  },
+  "merge": {
+    "pr": 467,
+    "merge_commit": "c99f06c099e08395ca316d9371068f59853b8bae",
+    "site_run": 48006268953,
+    "jobs": {
+      "build": "success",
+      "deploy": "success",
+      "verify-live": "success",
+      "mobile-audit": "success"
+    }
+  },
+  "live_verification": "Fetched each canonical URL (HTTP 200), og:image WebP (200, image/webp), ad loader present, and backlink on /stocks/ant/, /companies/openai/, /companies/revolut/ at ~07:10 Dublin."
 }
