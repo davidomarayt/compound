@@ -78,4 +78,49 @@ def test_audit_and_optimisation_preserve_all_public_paths(tmp_path):
     assert logo.read_bytes() == logo_bytes
     assert (public / "index.html").read_text() == "<html>home</html>"
     assert "BEFORE:" in output and "AFTER:" in output
-    assert "750,000,000" in output
+    assert "500,000,000" in output
+
+
+def test_oversized_cover_uses_bounded_decode_and_preserves_metadata(tmp_path):
+    p = tmp_path / "static/images/evergreen/large.jpg"
+    p.parent.mkdir(parents=True)
+    # Large enough to exercise the formerly skipped >16 MP JPEG path.
+    photo = Image.effect_noise((1600, 1200), 55).filter(
+        ImageFilter.GaussianBlur(0.7)).convert("RGB")
+    exif = Image.Exif()
+    exif[274] = 1
+    exif[33432] = "Example licence credit"
+    photo.resize((4800, 3600), Image.Resampling.BICUBIC).save(
+        p, "JPEG", quality=100, exif=exif.tobytes())
+    raw = p.read_bytes()
+    with Image.open(BytesIO(raw)) as original:
+        ref = opt.cover_reference(original, (1600, 1200))
+        assert original.width * original.height <= opt.MAX_FULL_DECODE_PIXELS
+        assert ref.size == (1600, 1200)
+    cache = tmp_path / "cache"
+    state, saved = opt.optimise_one(p, cache)
+    assert state == "resized"
+    assert saved > len(raw) * 0.5
+    with Image.open(p) as result:
+        assert result.size == (1600, 1200)
+        assert result.format == "JPEG"
+        assert result.getexif()[33432] == "Example licence credit"
+        assert opt.psnr(ref, result) >= opt.MIN_PSNR
+    changed = p.read_bytes()
+    p.write_bytes(raw)
+    assert opt.optimise_one(p, cache) == ("resized-cache-hit", saved)
+    assert p.read_bytes() == changed
+
+
+def test_discover_geometry_and_no_upscaling(tmp_path):
+    assert opt.cover_dimensions(4800, 2700) == (1600, 900)
+    assert opt.cover_dimensions(1200, 675) == (1200, 675)
+    assert opt.cover_dimensions(3000, 6000) == (1200, 2400)
+    p = tmp_path / "static/discover/article-16x9.webp"
+    p.parent.mkdir(parents=True)
+    Image.effect_noise((1200, 675), 45).convert("RGB").save(
+        p, "WEBP", quality=100)
+    opt.optimise_one(p)
+    with Image.open(p) as result:
+        assert result.size == (1200, 675)
+        assert result.format == "WEBP"
