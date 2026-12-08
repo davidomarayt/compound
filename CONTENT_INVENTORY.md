@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 730
+- Published editorial articles and guides: 731
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -706,7 +706,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Workplace stress in Ireland: new study finds job design matters for wellbeing](https://compound.ie/news/workplace-stress-ireland-job-design-wellbeing-2026/)
 - [Your Commute Could Be Costing You 10 Days a Year](https://compound.ie/life/commute-time-ireland-hidden-cost/)
 
-## Sport articles and guides — 51
+## Sport articles and guides — 52
 
 - [Alex Dunne wins F2: how much prize money does the 2026 champion get?](https://compound.ie/sport/formula-1/alex-dunne-f2-champion-prize-money-2026/)
 - [Anthony Cacace vs Nick Ball: Belfast fight purse, tickets and boxing economics](https://compound.ie/sport/boxing/anthony-cacace-nick-ball-fight-purse/)
@@ -734,6 +734,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [How Much Does It Cost to Run a GAA County Team?](https://compound.ie/sport/gaa/cost-of-running-gaa-county-team/)
 - [How Much Money Does the UFC Make? 2026 Revenue and Margins](https://compound.ie/sport/mma/how-much-money-ufc-makes/)
 - [How Much Money Does Women’s Sport Generate? The $3 Billion 2026 Forecast](https://compound.ie/sport/business/womens-sport-revenue-2026/)
+- [How to watch Real Betis vs Como in Ireland: TV channel, kick-off time and free live stream](https://compound.ie/sport/football/real-betis-vs-como-how-to-watch-ireland/)
 - [Irish Sports Funding in 2027: Where the €122 Million Sport Ireland Budget Goes](https://compound.ie/sport/business/irish-sports-funding-2027/)
 - [Is Alex Dunne in F1 for 2027?](https://compound.ie/sport/formula-1/is-alex-dunne-in-f1-for-2027/)
 - [January Transfer Window 2027: How Much Can Premier League Clubs Spend?](https://compound.ie/sport/football/january-transfer-window-2027-spending-rules/)

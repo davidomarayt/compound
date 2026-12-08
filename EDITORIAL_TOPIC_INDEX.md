@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 730 published articles and guides, 69 tools,
+**Included:** 731 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -264,6 +264,7 @@ For the complete register (including 510+ company profiles), open
 - [How to make friends as an adult in Ireland](https://compound.ie/life/how-to-make-friends-as-an-adult-ireland/) — **Life**
 - [How to Start Investing in Ireland: A Beginner’s Guide](https://compound.ie/wealth/how-to-start-investing-in-ireland/) — **Wealth**
 - [How to stop worrying and overthinking: what the trials actually show](https://compound.ie/life/how-to-stop-worrying-and-overthinking/) — **Life**
+- [How to watch Real Betis vs Como in Ireland: TV channel, kick-off time and free live stream](https://compound.ie/sport/football/real-betis-vs-como-how-to-watch-ireland/) — **Sport**
 - [HPE’s flat quarterly cash flow included a larger contribution from asset sales](https://compound.ie/wealth/hpe-free-cash-flow-asset-sales/) — **Wealth**
 - [IBM Earnings: Stronger Cash Flow, but the Recovery Is Uneven](https://compound.ie/wealth/ibm-earnings-software-growth-cash-flow/) — **Wealth**
 - [Ibuprofen vs paracetamol: what is the difference?](https://compound.ie/health/medicines/ibuprofen-vs-paracetamol/) — **Health**
