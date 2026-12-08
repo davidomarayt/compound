@@ -1,0 +1,92 @@
+{
+  "story_fingerprint": "2bc53e42921120164ba7447b",
+  "story_key": "HQY-2026-10-31-hsa-cash-yield-repricing",
+  "date": "2026-12-08",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "HealthEquity, Inc.",
+  "ticker": "HQY",
+  "thesis": "About two-thirds of HealthEquity's revenue growth came from a higher yield on HSA cash while cash balances grew 2%; the repricing ladder gives a near-term tailwind on $1.6bn at 1.5% but leaves custodial revenue exposed to a sustained fall in rates.",
+  "article_path": "content/wealth/healthequity-hsa-cash-yield-repricing.md",
+  "canonical_url": "https://compound.ie/wealth/healthequity-hsa-cash-yield-repricing/",
+  "profile_url": null,
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1428336/000142833626000048/hqyearningsrelease-fy27q3.htm",
+    "https://www.sec.gov/Archives/edgar/data/1428336/000142833626000049/hqy-20261031.htm"
+  ],
+  "claim_checks": [
+    "Issuer HealthEquity, Inc., CIK 1428336; 8-K (0001428336-26-000048) and 10-Q (0001428336-26-000049) filed 1 December 2026 for quarter ended 31 October 2026 (fiscal Q3 2027).",
+    "Revenue $350.157m vs $322.164m; service $127.591m vs $120.286m; custodial $178.046m vs $159.067m; interchange $44.520m vs $42.811m. Custodial share of growth $19.0m of $28.0m (calculated 68%).",
+    "Average annualised HSA cash yield 3.90% vs 3.53%; average daily HSA cash $17.315bn vs $16.942bn (+2%).",
+    "HSA cash $17.310bn (+2%); HSA investments $20.959bn (+20%); total HSA assets $38.269bn (+11%). HSAs 10.9m (+8%); new HSAs from sales 223k (+27%); CDBs -2%.",
+    "Repricing schedule at 31 Oct 2026: rest of FY2027 $1.6bn at 1.5%; FY2028 $2.5bn at 4.1%; FY2029 $1.9bn at 3.8%; FY2030 $2.4bn at 4.4%; thereafter $8.3bn at 4.4%; total $16.7bn at 4.0%; $0.6bn floating excluded. ~10% of insurance-partner assets reprice per year. Treasury forwards weighted 3.99%.",
+    "Net income $71.3m vs $51.7m; diluted EPS $0.86 vs $0.59; diluted shares 83.329m vs 86.970m. Q3 buybacks $102.7m; nine months $332.891m; $846.6m authorisation remaining.",
+    "Revolver $335.0m at 5.28% (vs $361.9m at 31 Jan); $600m 4.50% senior notes due 1 Oct 2029; cash $258.232m; nine-month OCF $370.575m.",
+    "FY2027 guidance revenue $1.418bn-$1.425bn, net income $259m-$264m, adjusted EBITDA $643m-$650m, labelled as management guidance."
+  ],
+  "direct_source_inspection": {
+    "status": "completed",
+    "date": "2026-12-08",
+    "method": "Official earnings exhibit and Form 10-Q downloaded from SEC EDGAR and read directly; figures recomputed.",
+    "downloaded_primary_document_sha256": {
+      "hqy-release.html": "5cc1f362bbfdce8ba1431777d875927ffe5fc318c5234c2e038c049a0ee81c55",
+      "hqy-10q.html": "b7a56306783c9f1a5b04fcb2a885d773701b3610149d390e322f229a8d34d77b"
+    }
+  },
+  "deduplication": {
+    "status": "checked",
+    "checked_sources": [
+      "EDITORIAL_TOPIC_INDEX.md",
+      "CONTENT_INVENTORY.md",
+      "content/wealth and content/news file search",
+      "content/earnings-profiles",
+      "monitoring/company-publications ledgers for the past 14 days",
+      "monitoring/earnings-review-queue.json",
+      "open pull requests on 8 December 2026"
+    ],
+    "finding": "No existing Compound article, stock profile or in-progress workflow covers HealthEquity, Inc.. No profile URL invented."
+  },
+  "candidate_review": [
+    "Selected Argan: record profit versus a $704m backlog decline and $706m of customer prepayments within cash.",
+    "Selected Credo: doubled revenue versus 51% single-customer concentration, $102m quarterly stock pay and cash conversion.",
+    "Selected HealthEquity: custodial revenue growth driven by HSA cash yield rather than balances; repricing schedule and rate exposure.",
+    "Five Below screened and verified (Q3 comps +15.9%, Q4 guide +4% to +6%, $400m buyback) but set aside for sector rotation after several recent retail pieces (Lands' End 7 Dec, Ulta, Kroger, Dollar General, Dollar Tree).",
+    "Snowflake, Zscaler, MongoDB, Rubrik, GitLab, NetApp and Signet noted as uncovered recent reporters; not reviewed in depth this run.",
+    "Samsara, SAIC, Lands' End, Guidewire, CooperCompanies, ChargePoint, UiPath, Kroger, Docusign, Ulta, HPE, Brown-Forman, Marvell, Okta, Salesforce and other names covered in the last 14 days were excluded; OpenAI, Anthropic, Revolut and Mag 8 names are handled by other routines."
+  ],
+  "image": {
+    "original_sha256": "0c8ad0ab71f858f8bd9d4ccab9bdeaf47bee21d80d1a57f130629ecb96c45b8d",
+    "sha256": "419cfcfdad2cd676f145c501b110a21a9bfe6e8969efa6ca54a49b470ba7eb6b",
+    "dimensions": [
+      1600,
+      900
+    ],
+    "bytes": 425307,
+    "original_dimensions": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Ec_05_(26114196145).jpg",
+    "license": "Public domain (PD-USGov-Federal Reserve; FlickreviewR passed)",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Federal_Reserve",
+    "photographer": "Federal Reserve",
+    "capture_date": "2012-09-01",
+    "asset_path": "compound/site/static/images/evergreen/healthequity-hsa-cash-yield-repricing.jpg",
+    "note": "Illustrative: thesis is US interest-rate exposure; labelled as archival illustrative.",
+    "original_visually_inspected": true,
+    "final_asset_visually_inspected": true,
+    "rendered_cover_verified": false,
+    "rendered_social_verified": false
+  },
+  "checks": {
+    "local_photo_metadata": "complete",
+    "arithmetic": "Recomputed from primary filings; Compound calculations labelled in text.",
+    "standard_ads": "Article does not override the site-wide advertising switch, consent or placements.",
+    "social_posting": "disabled",
+    "stock_profile": "No current profile exists; none invented."
+  },
+  "status": "pr_open_pending_merge",
+  "publication_state": "pending",
+  "verified_live": false,
+  "human_reviewed": false,
+  "editorial_review_status": "pending",
+  "new_articles_published": 0,
+  "article_sha256": "d9ffa8cd6ae9a924ff5fe01ebaee8044b8ab804498f81db7bc6362b44105d808"
+}

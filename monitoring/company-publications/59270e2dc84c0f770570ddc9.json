@@ -1,0 +1,96 @@
+{
+  "story_fingerprint": "59270e2dc84c0f770570ddc9",
+  "story_key": "CRDO-2026-10-31-customer-concentration-stock-pay",
+  "date": "2026-12-08",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "Credo Technology Group Holding Ltd",
+  "ticker": "CRDO",
+  "thesis": "Credo's doubled revenue is concentrated (one customer 51% of sales) and $102m of quarterly stock pay plus working-capital build mean GAAP profit, free cash flow and dilution are the measures to judge, not adjusted earnings.",
+  "article_path": "content/wealth/credo-customer-concentration-stock-compensation.md",
+  "canonical_url": "https://compound.ie/wealth/credo-customer-concentration-stock-compensation/",
+  "profile_url": null,
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm"
+  ],
+  "claim_checks": [
+    "Issuer Credo Technology Group Holding Ltd, CIK 1807794; 8-K filed 1 December 2026 (0001628280-26-076473) and 10-Q filed 2 December 2026 (0001628280-26-076748) for quarter ended 31 October 2026 (fiscal Q2 2027).",
+    "Revenue $540.189m vs $268.027m (+101.5%) and vs $479.003m prior quarter (+12.8%). GAAP gross margin 63.9% vs 67.5%; GAAP operating margin 26.7% vs 29.4%; non-GAAP 48.6%.",
+    "GAAP net income $156.977m vs $82.636m; non-GAAP $271.079m vs $127.788m. Reconciliation includes SBC $101.973m (vs $45.324m), amortisation $14.550m, acquisition costs $1.801m and a $14.423m unrealised gain removed.",
+    "Operating-expense SBC $95.958m of $200.936m GAAP opex. SBC/revenue 18.9% (calculated).",
+    "Customer A 51% (vs 16%) and Customer B 21% (vs 64%) of quarterly revenue; Customer A 55% of receivables. North America 70% vs 39% of revenue.",
+    "Basic weighted shares 188.221m vs 175.307m (+7.4%); diluted 195.283m vs 187.659m (+4.1%).",
+    "Six-month OCF $243.0m, capex $38.2m (FCF ~$204.8m calculated) vs GAAP NI $286.4m and non-GAAP NI $507.341m; AR +$151.6m, inventory +$178.0m, write-downs $36.1m vs $8.1m.",
+    "DustPhotonics acquired 28 May 2026 for $1,251.111m: cash $769.587m, shares $169.069m, replacement awards $2.455m, contingent $310.0m. Goodwill $986.683m vs $92.798m; intangibles $364.326m. Cash+STI $872.576m vs $1,443.286m.",
+    "Q3 FY2027 outlook revenue $645m-$655m (calculated +19.4% to +21.3% sequential); GAAP opex $204m-$209m incl. $102m SBC, labelled as guidance."
+  ],
+  "direct_source_inspection": {
+    "status": "completed",
+    "date": "2026-12-08",
+    "method": "Official earnings exhibit and Form 10-Q downloaded from SEC EDGAR and read directly; figures recomputed.",
+    "downloaded_primary_document_sha256": {
+      "crdo-release.html": "6963c95cf4139c90386ae316d3cc3b9816f3cbc8627a6fdacb72e57d6f4776cc",
+      "crdo-10q.html": "f88444714e51915e9e429b9e9cd78fc89d5705f5fc798a3128da8a9f2cdd5bc6"
+    }
+  },
+  "deduplication": {
+    "status": "checked",
+    "checked_sources": [
+      "EDITORIAL_TOPIC_INDEX.md",
+      "CONTENT_INVENTORY.md",
+      "content/wealth and content/news file search",
+      "content/earnings-profiles",
+      "monitoring/company-publications ledgers for the past 14 days",
+      "monitoring/earnings-review-queue.json",
+      "open pull requests on 8 December 2026"
+    ],
+    "finding": "No existing Compound article, stock profile or in-progress workflow covers Credo Technology Group Holding Ltd. No profile URL invented."
+  },
+  "candidate_review": [
+    "Selected Argan: record profit versus a $704m backlog decline and $706m of customer prepayments within cash.",
+    "Selected Credo: doubled revenue versus 51% single-customer concentration, $102m quarterly stock pay and cash conversion.",
+    "Selected HealthEquity: custodial revenue growth driven by HSA cash yield rather than balances; repricing schedule and rate exposure.",
+    "Five Below screened and verified (Q3 comps +15.9%, Q4 guide +4% to +6%, $400m buyback) but set aside for sector rotation after several recent retail pieces (Lands' End 7 Dec, Ulta, Kroger, Dollar General, Dollar Tree).",
+    "Snowflake, Zscaler, MongoDB, Rubrik, GitLab, NetApp and Signet noted as uncovered recent reporters; not reviewed in depth this run.",
+    "Samsara, SAIC, Lands' End, Guidewire, CooperCompanies, ChargePoint, UiPath, Kroger, Docusign, Ulta, HPE, Brown-Forman, Marvell, Okta, Salesforce and other names covered in the last 14 days were excluded; OpenAI, Anthropic, Revolut and Mag 8 names are handled by other routines."
+  ],
+  "image": {
+    "original_sha256": "799dfcbead610dedd0bd97fb0229604da99099258514218a60f59e3e55e0b2c1",
+    "sha256": "2170f659da8826be89c39c9fbc3d7ca630fa4c551d0a2c468fe4eec59f9d1354",
+    "dimensions": [
+      1600,
+      900
+    ],
+    "bytes": 79896,
+    "original_dimensions": [
+      1920,
+      1196
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:40Gb_QSFP%2B_copper_twinax_cable.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photographer": "Dmitry Nosachev",
+    "capture_date": "2016-02-25",
+    "asset_path": "compound/site/static/images/evergreen/credo-customer-concentration-stock-compensation.jpg",
+    "note": "Downloaded 1280px Commons thumbnail; illustrative, labelled as not a Credo product.",
+    "original_visually_inspected": true,
+    "final_asset_visually_inspected": true,
+    "rendered_cover_verified": false,
+    "rendered_social_verified": false
+  },
+  "checks": {
+    "local_photo_metadata": "complete",
+    "arithmetic": "Recomputed from primary filings; Compound calculations labelled in text.",
+    "standard_ads": "Article does not override the site-wide advertising switch, consent or placements.",
+    "social_posting": "disabled",
+    "stock_profile": "No current profile exists; none invented."
+  },
+  "status": "pr_open_pending_merge",
+  "publication_state": "pending",
+  "verified_live": false,
+  "human_reviewed": false,
+  "editorial_review_status": "pending",
+  "new_articles_published": 0,
+  "article_sha256": "a940619703dfc194a0ea3f6c4359e74a2ed8042dcee9d5efc01966efcb81fb55"
+}
