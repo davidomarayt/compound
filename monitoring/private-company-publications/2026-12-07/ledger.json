@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-07",
+  "timezone": "Europe/Dublin",
+  "run_type": "private_company_daily_late_rerun",
+  "production_branch": "claude/clever-babbage-uibieq",
+  "work_branch": "claude/project-thread-fdiqbu",
+  "prepared_at": "2026-12-07T14:13:36+00:00",
+  "target_new_articles": 3,
+  "new_article_count_prepared": 3,
+  "confirmed_live_new_articles": 0,
+  "status": "not_published_carried_to_2026-12-08",
+  "human_reviewed": false,
+  "editorial_review_status": "pending",
+  "ads_policy": "Preserve Dec 4 publisher master switch adsense.enabled=false; no ad restoration or ad-fill claim.",
+  "supersedes_prs": [
+    422,
+    423
+  ],
+  "note": "06:43 run was cut off by an API error before any work; late rerun from 14:06 UTC. Combines the OpenAI (PR 422) and Revolut (PR 423) recovery drafts with one new Anthropic article, so the day stays at three.",
+  "prior_recovery": {
+    "company": "anthropic",
+    "profile_url": "/stocks/ant/",
+    "canonical_article_url": "https://compound.ie/news/anthropic-encryption-breakthrough/",
+    "fingerprint": "2026-12-05-joint-post-quantum-migration-statement",
+    "prior_pr": 401,
+    "recovery_pr": 413,
+    "commit": "9a6394a97e4619ce99adaa13422e81925fb4aed5",
+    "status": "deployed_partial_live_verification",
+    "ci_run": 47769002639,
+    "ci": {
+      "test": "success",
+      "performance": "success"
+    },
+    "source_urls": [
+      "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "https://www.anthropic.com/news/joint-statement-cryptography"
+    ],
+    "profile_update": "Two watchlist summary additions, existing canonical and ANT tags retained; public result not yet verified at ledger creation.",
+    "live_verification": {
+      "deployment_run": 47769730351,
+      "build": "success",
+      "deploy": "success",
+      "article_text": "verified in public reader; 7 December migration update visible",
+      "profile_backlink": "verified in public reader",
+      "cover": "JPEG viewed in public reader",
+      "social": "unverified; public reader could not retrieve WebP; local DNS failed",
+      "ads": "master switch disabled; raw HTML ad checks outstanding",
+      "site_verify_live": "failed on earnings hub wording",
+      "private_company_live_check": "skipped outdated flat ledger; fix proposed in PR 419"
+    }
+  },
+  "duplication_checks": {
+    "openai": "California procurement framework not covered elsewhere; distinct from 2 Dec AWS marketplace procurement article (linked).",
+    "anthropic": "No existing Nasdaq-100 coverage in content/ or ledgers; the 6 Dec cryptography canonical update (PR 413) is already live and is not counted today. Lock-up schedule article is linked, not duplicated: new piece is about index weighting rules.",
+    "revolut": "Distinct from the Lithuanian credit-card promotion article (linked); Revolut not covered by other company tasks in the last 14 days per ledgers."
+  },
+  "articles": [
+    {
+      "company": "OpenAI",
+      "slug": "openai",
+      "event_date": "2026-12-04",
+      "action": "new_article",
+      "story_fingerprint": "openai-california-sites-usage-discount-procurement-economics",
+      "article_path": "content/wealth/openai-california-government-ai-procurement.md",
+      "canonical_url": "https://compound.ie/wealth/openai-california-government-ai-procurement/",
+      "profile_url": "https://compound.ie/companies/openai/",
+      "primary_source_urls": [
+        "https://openai.com/index/expanding-ai-access-california-government/",
+        "https://www.cdt.ca.gov/newsroom/2026/12/california-department-of-technology-advances-responsible-generative-artificiai-intelligence-adoption-across-state-government/"
+      ],
+      "claim_checks": [
+        "OpenAI page rechecked 7 Dec: dated 4 Dec, 50% usage discount, no monthly per-user platform fee, no minimum seat/spend, quote plus Form 20A.",
+        "Hypotheticals: 10,000*0.5=5,000; 200*40-5,000=3,000; 5,000/40=125 hours."
+      ],
+      "image_source": "https://commons.wikimedia.org/wiki/File:SOCEUR_builds_practical_GenAI_skills_across_regional_commands_(10057192).jpg",
+      "image_license": "Public domain (US Army / DVIDS), archival 19 Oct 2026",
+      "status": "carried_to_2026-12-08"
+    },
+    {
+      "company": "Anthropic",
+      "slug": "anthropic",
+      "event_date": "2026-12-03",
+      "action": "new_article",
+      "story_fingerprint": "ant-nasdaq-100-fast-entry-3x-float-cap-lockup-timing",
+      "article_path": "content/wealth/anthropic-nasdaq-100-inclusion-float-cap.md",
+      "canonical_url": "https://compound.ie/news/anthropic-nasdaq-100-inclusion-float-cap/",
+      "profile_url": "https://compound.ie/stocks/ant/",
+      "primary_source_urls": [
+        "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual",
+        "https://indexes.nasdaqomx.com/docs/2026_NDX_Changes_FAQ.pdf",
+        "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+        "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm"
+      ],
+      "claim_checks": [
+        "Nasdaq release 3 Dec: effective before open Mon 21 Dec, fast entry, results after close Fri 11 Dec, >200 products, >$800bn AUM; no replaced company, float or weight disclosed.",
+        "FAQ: ranking on listed+unlisted shares; weight = lesser of listed value or 3x float value; cap binds below 33.3% float; future lock-ups not anticipated; float changes only at quarterly reviews; worked example $1tn/6%/$180bn/~1%/$6bn.",
+        "424B4: Class A outstanding 7,730,103,996 with option exercised; Class N 5,636,538,278, not listed. 8-K: 1.127bn Class A sold. Lock-up: 315m Class A day one; 15 Dec 174m A + 129m N.",
+        "Arithmetic: 1.127/7.7301=14.6%, x3=43.7%; 1.442/7.7301=18.7%, x3=56.0%; 7.7301/3=2.577bn; 1% of $800bn = $8bn (rule of thumb, labelled)."
+      ],
+      "image_source": "https://commons.wikimedia.org/wiki/File:Nasdaq_Tower_May_2026.jpg",
+      "image_license": "CC BY 4.0, Nielsoncaetanosalmeron, 12 May 2026; 1280px original viewed, crop_y 0.55 viewed; screen text unrelated and disclosed in alt; no Dario Amodei.",
+      "status": "carried_to_2026-12-08"
+    },
+    {
+      "company": "Revolut",
+      "slug": "revolut",
+      "event_date": "2026-12-04",
+      "action": "new_article",
+      "story_fingerprint": "revolut-uk-fixed-expiry-promo-ii-deposit-retention-economics",
+      "article_path": "content/wealth/revolut-uk-savings-promotion-deposit-retention.md",
+      "canonical_url": "https://compound.ie/wealth/revolut-uk-savings-promotion-deposit-retention/",
+      "profile_url": "https://compound.ie/companies/revolut/",
+      "primary_source_urls": [
+        "https://www.revolut.com/legal/promo-rate-savings-26-terms-and-summary-box-clearbank/",
+        "https://www.revolut.com/legal/clearbank-savings-summary-box/",
+        "https://www.revolut.com/legal/IAS-Promotion-2026-iii/"
+      ],
+      "claim_checks": [
+        "Carried from PR 423 checks (revolut.com returned 403 to this rerun): 5% variable AER on first 25k ended 4 Dec; ordinary Standard/Plus 3.15% from 6 Nov summary box; separate 5.25% Revolut Bank UK campaign from 23 Nov with 3 card payments of 5 GBP per 30-day cycle.",
+        "10,000*(0.05-0.0315)=185 illustrative."
+      ],
+      "image_source": "https://commons.wikimedia.org/wiki/File:Revolut_card.jpg",
+      "image_license": "CC BY-SA 4.0, archival 5 Jan 2018",
+      "status": "carried_to_2026-12-08"
+    }
+  ],
+  "production_deployment": {
+    "status": "not_attempted",
+    "url_verified": false
+  },
+  "carry_forward_note": "PR 445 waited on a publisher choice on 7 December (manual-volume day) and was not merged. The 8 December 06:43 run carried the three drafts forward under the 8 December quota (see 2026-12-08/ledger.json); nothing counted on 7 December."
+}
