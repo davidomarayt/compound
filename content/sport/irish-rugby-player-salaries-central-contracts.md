@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "Irish rugby's central-contract arrangements changed in August 2026. Individual salaries remain private, but the funding model and public accounts explain how professional players are paid."
 meta_description: "Irish rugby's central-contract arrangements changed in August 2026. Individual salaries remain private, but the funding model and public accounts explain how professional players are paid."
 tags: ["rugby-finance","irfu","player-salaries","central-contracts"]
-hero_image_url: "https://images.pexels.com/photos/3743152/pexels-photo-3743152.jpeg?auto=compress&cs=tinysrgb&w=1600"
-hero_image_alt: "Illustrative rugby match with players competing for the ball; not an Irish international fixture."
-hero_image_credit: "Patrick Case / Pexels License (https://www.pexels.com/license/); resized editorial photograph."
-hero_image_source: "https://www.pexels.com/photo/people-playing-rugby-3743152/"
+image: "/static/images/sport-covers/irish-rugby-player-salaries-central-contracts.jpg"
+social_image: "/static/images/sport-covers/irish-rugby-player-salaries-central-contracts.jpg"
+image_alt: "Ireland play Romania in a rugby international at Lansdowne Road, Dublin, 26 November 2005; archival photograph."
+image_credit: "Joe Wicklow from Wicklow, Ireland / Wikimedia Commons, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0); resized archival photograph, 26 November 2005."
+image_source: "https://commons.wikimedia.org/wiki/File:Ireland_vs_Romania_rugby_match.jpg"
 require_pinned_hero: true
 sources:
 - title: "IRFU announcement of national player contract funding change"
@@ -25,7 +26,7 @@ sources:
 - title: "Revenue: sportsperson's relief"
   url: "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/income-and-employment/sports-person-relief/about-the-relief.aspx"
 - title: "Cover photograph and licence"
-  url: "https://www.pexels.com/photo/people-playing-rugby-3743152/"
+  url: "https://commons.wikimedia.org/wiki/File:Ireland_vs_Romania_rugby_match.jpg"
 ---
 
 Irish rugby players can earn professional salaries through their contracts, but the actual contractual amounts for individual players are usually not publicly disclosed. National player contracts, provincial contracts, bonuses and commercial income must be distinguished before comparing any reported earnings.
@@ -56,4 +57,4 @@ Whether an athlete qualifies depends on the individual circumstances, residency 
 
 Read [how the IRFU makes money](/sport/rugby/how-irfu-makes-money/) for the wider finances and [rugby finance](/sport/rugby/) for more. Without published contracts, precise player-by-player salaries remain unverified.
 
-*Cover: Illustrative rugby match with players competing for the ball; not an Irish international fixture. Patrick Case / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/people-playing-rugby-3743152/).*
+*Cover: Ireland play Romania in a rugby international at Lansdowne Road, Dublin, 26 November 2005; archival photograph. Joe Wicklow from Wicklow, Ireland / Wikimedia Commons, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0); resized archival photograph, 26 November 2005. [Original photo](https://commons.wikimedia.org/wiki/File:Ireland_vs_Romania_rugby_match.jpg).*

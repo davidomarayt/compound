@@ -2,33 +2,37 @@
   "cik": 900075,
   "company": "Copart",
   "latest": {
-    "accession": "0001193125-26-405731",
-    "filed": "2026-09-29",
-    "form": "10-K",
-    "fp": "FY",
-    "fy": 2026,
+    "fy": 2027,
+    "fp": "Q1",
+    "period_end": "2026-10-31",
+    "filed": "2026-12-01",
+    "form": "8-K",
+    "accession": "0001193125-26-482831",
+    "source": "https://www.sec.gov/Archives/edgar/data/900075/000119312526482831/cprt-ex99_1.htm",
+    "notes": [
+      "First quarter of fiscal 2027 (three months ended 31 October 2026) figures are from Copart's 1 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the Form 10-Q had not been filed when this was added.",
+      "Revenue is total service revenues and vehicle sales. Net income is net income attributable to Copart, Inc.; diluted EPS is GAAP. Copart also reports non-GAAP diluted EPS of $0.37, excluding $17.3 million of acquisition and integration costs linked to the ACV acquisition completed on 16 October 2026; that adjusted figure is not used here."
+    ],
     "metrics": {
-      "diluted_eps": {
-        "current": 1.55,
-        "prior_year": 1.59,
-        "tag": "EarningsPerShareDiluted",
-        "unit": "USD/shares"
+      "revenue": {
+        "current": 1210944000,
+        "prior_year": 1155030000,
+        "unit": "USD",
+        "tag": "SEC Exhibit reported GAAP revenue"
       },
       "net_income": {
-        "current": 1484270000,
-        "prior_year": 1552449000,
-        "tag": "NetIncomeLoss",
-        "unit": "USD"
+        "current": 326992000,
+        "prior_year": 403714000,
+        "unit": "USD",
+        "tag": "SEC Exhibit reported GAAP net_income"
       },
-      "revenue": {
-        "current": 4666209000,
-        "prior_year": 4646958000,
-        "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
-        "unit": "USD"
+      "diluted_eps": {
+        "current": 0.35,
+        "prior_year": 0.41,
+        "unit": "USD/shares",
+        "tag": "SEC Exhibit reported GAAP diluted_eps"
       }
-    },
-    "period_end": "2026-07-31",
-    "source": "https://www.sec.gov/Archives/edgar/data/900075/000119312526405731/cprt-20260731.htm"
+    }
   },
   "periods": [
     {
@@ -117,9 +121,42 @@
       },
       "period_end": "2026-07-31",
       "source": "https://www.sec.gov/Archives/edgar/data/900075/000119312526405731/cprt-20260731.htm"
+    },
+    {
+      "fy": 2027,
+      "fp": "Q1",
+      "period_end": "2026-10-31",
+      "filed": "2026-12-01",
+      "form": "8-K",
+      "accession": "0001193125-26-482831",
+      "source": "https://www.sec.gov/Archives/edgar/data/900075/000119312526482831/cprt-ex99_1.htm",
+      "notes": [
+        "First quarter of fiscal 2027 (three months ended 31 October 2026) figures are from Copart's 1 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the Form 10-Q had not been filed when this was added.",
+        "Revenue is total service revenues and vehicle sales. Net income is net income attributable to Copart, Inc.; diluted EPS is GAAP. Copart also reports non-GAAP diluted EPS of $0.37, excluding $17.3 million of acquisition and integration costs linked to the ACV acquisition completed on 16 October 2026; that adjusted figure is not used here."
+      ],
+      "metrics": {
+        "revenue": {
+          "current": 1210944000,
+          "prior_year": 1155030000,
+          "unit": "USD",
+          "tag": "SEC Exhibit reported GAAP revenue"
+        },
+        "net_income": {
+          "current": 326992000,
+          "prior_year": 403714000,
+          "unit": "USD",
+          "tag": "SEC Exhibit reported GAAP net_income"
+        },
+        "diluted_eps": {
+          "current": 0.35,
+          "prior_year": 0.41,
+          "unit": "USD/shares",
+          "tag": "SEC Exhibit reported GAAP diluted_eps"
+        }
+      }
     }
   ],
   "source_type": "US SEC XBRL; no analyst estimates",
   "ticker": "CPRT",
-  "updated": "2026-10-15"
+  "updated": "2026-12-07"
 }

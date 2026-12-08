@@ -135,6 +135,19 @@
       "source": "https://www.lvmh.com/en/investors/frequently-asked-questions"
     }
   ],
+  "editorial_listed": [
+    {
+      "slug": "ps",
+      "name": "Pershing Square",
+      "ticker": "PS",
+      "exchange": "NYSE",
+      "sector": "Asset management",
+      "market": "United States",
+      "tv_symbol": "NYSE:PS",
+      "summary": "Bill Ackman’s publicly traded investment management company. Pershing Square Inc. and the separately traded closed-end fund Pershing Square USA (PSUS) began trading on 29 April 2026.",
+      "source": "https://pershingsquareinc.com/pershing-square-announces-the-closing-of-the-combined-ipo-of-pershing-square-usa-and-pershing-square-inc/"
+    }
+  ],
   "private": [
     {
       "slug": "openai",

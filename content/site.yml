@@ -6,7 +6,7 @@
 # the AdSense console: EU readers must be asked before personalised ads are shown.
 adsense:
   # Master switch: false pauses all AdSense rendering; publisher and slot IDs stay saved.
-  enabled: false
+  enabled: true
   client: "ca-pub-6115783809711785"
   slots:
     article_top: ""      # under the standfirst, above the article body

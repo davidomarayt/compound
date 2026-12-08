@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "Stephen Curry leads the 2026/27 NBA contract salary table at $62.59m (≈ €57.95m). Compare reported salaries with the league cap and median salary."
 meta_description: "Stephen Curry leads the 2026/27 NBA contract salary table at $62.59m. Compare reported salaries with the league cap and median salary."
 tags: ["NBA","Basketball","Player salaries","Salary cap"]
-hero_image_url: "https://images.pexels.com/photos/8441519/pexels-photo-8441519.jpeg?auto=compress&cs=tinysrgb&w=1600"
-hero_image_alt: "Basketball hoop on an indoor court; illustrative basketball photograph."
-hero_image_credit: "David Mielimonka / Pexels License (https://www.pexels.com/license/); resized editorial photograph."
-hero_image_source: "https://www.pexels.com/photo/basketball-hoop-on-basketball-court-8441519/"
+image: "/static/images/sport-covers/highest-paid-nba-players-2026-27.jpg"
+social_image: "/static/images/sport-covers/highest-paid-nba-players-2026-27.jpg"
+image_alt: "Stephen Curry and LeBron James playing for Team USA at the Paris 2024 Olympic Games, 3 August 2024; archival photograph."
+image_credit: "Clément Bardot / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 3 August 2024."
+image_source: "https://commons.wikimedia.org/wiki/File:Curry_and_James,_Team_USA,_Olympic_Games_2024.jpg"
 require_pinned_hero: true
 sources:
 - title: "Basketball-Reference, 2026/27 NBA player contracts"
@@ -25,7 +26,7 @@ sources:
 - title: "Basketball Evolution, November 2026 contract salary comparison"
   url: "https://www.basketball-evolution.com/highest-paid-nba-players-2026-27/"
 - title: "Cover photograph and licence"
-  url: "https://www.pexels.com/photo/basketball-hoop-on-basketball-court-8441519/"
+  url: "https://commons.wikimedia.org/wiki/File:Curry_and_James,_Team_USA,_Olympic_Games_2024.jpg"
 - title: "ECB euro foreign exchange reference rates, 4 December 2026"
   url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
@@ -69,4 +70,4 @@ Players may receive additional endorsements, business income or bonuses, and age
 
 **Checked 6 December 2026.** We avoid assigning exact values to private commercial deals. Salary trackers may be updated as contracts and incentives are clarified.
 
-*Cover: Basketball hoop on an indoor court; illustrative basketball photograph. David Mielimonka / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/basketball-hoop-on-basketball-court-8441519/).*
+*Cover: Stephen Curry and LeBron James playing for Team USA at the Paris 2024 Olympic Games, 3 August 2024; archival photograph. Clément Bardot / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 3 August 2024. [Original photo](https://commons.wikimedia.org/wiki/File:Curry_and_James,_Team_USA,_Olympic_Games_2024.jpg).*

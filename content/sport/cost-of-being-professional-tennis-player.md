@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "Travel, coaching and accommodation can consume a large share of tennis prize money. Compare illustrative annual touring budgets and actual 2026 Grand Slam payouts."
 meta_description: "Travel, coaching and accommodation can consume a large share of tennis prize money. Compare illustrative annual touring budgets and actual 2026 Grand Slam payouts."
 tags: ["tennis-finance","player-costs","prize-money"]
-hero_image_url: "https://images.pexels.com/photos/13464779/pexels-photo-13464779.jpeg?auto=compress&cs=tinysrgb&w=1600"
-hero_image_alt: "Illustrative close-up of a tennis player with racket on a clay court."
-hero_image_credit: "Gaspar Zaldo / Pexels License (https://www.pexels.com/license/); resized editorial photograph."
-hero_image_source: "https://www.pexels.com/photo/close-up-of-person-with-tennis-racket-13464779/"
+image: "/static/images/sport-covers/cost-of-being-professional-tennis-player.jpg"
+social_image: "/static/images/sport-covers/cost-of-being-professional-tennis-player.jpg"
+image_alt: "A player serves beside the ATP Challenger Tour net sign at a grass-court Challenger event, 2021; archival photograph of the tour level where many professionals start."
+image_credit: "Chris Czermak / Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0); resized archival photograph, 2021."
+image_source: "https://commons.wikimedia.org/wiki/File:ATP_Challenger_Tour_Tournaments_(51748767809).jpg"
 require_pinned_hero: true
 sources:
 - title: "ATP Tour: US Open 2026 prize-money breakdown"
@@ -23,7 +24,7 @@ sources:
 - title: "ATP Tour: Roland Garros 2026 prize-money breakdown"
   url: "https://www.atptour.com/en/news/roland-garros-2026-prize-money"
 - title: "Cover photograph and licence"
-  url: "https://www.pexels.com/photo/close-up-of-person-with-tennis-racket-13464779/"
+  url: "https://commons.wikimedia.org/wiki/File:ATP_Challenger_Tour_Tournaments_(51748767809).jpg"
 - title: "ECB euro foreign exchange reference rates, 4 December 2026"
   url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
@@ -60,4 +61,4 @@ Players may share coaches, use training bases, receive federation assistance or 
 
 Read [Australian Open prize money for 2027](/sport/tennis/australian-open-prize-money-2027/) and [tennis finance](/sport/tennis/) for tournament-level reporting. The key distinction throughout is gross prize money versus the money actually left after the cost of competing.
 
-*Cover: Illustrative close-up of a tennis player with racket on a clay court. Gaspar Zaldo / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/close-up-of-person-with-tennis-racket-13464779/).*
+*Cover: A player serves beside the ATP Challenger Tour net sign at a grass-court Challenger event, 2021; archival photograph of the tour level where many professionals start. Chris Czermak / Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0); resized archival photograph, 2021. [Original photo](https://commons.wikimedia.org/wiki/File:ATP_Challenger_Tour_Tournaments_(51748767809).jpg).*

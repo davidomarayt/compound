@@ -1,0 +1,8 @@
+<a class="sport-lead" href="{{ lead.url }}">
+  <img src="{{ lead.image }}" alt="{{ lead.image_alt }}" width="1200" height="800"{% if eager %} fetchpriority="high"{% else %} loading="lazy"{% endif %}>
+  <span class="sport-lead-body">
+    <span class="sport-lead-kicker">{% if 'news' in lead.tags %}Latest · {% else %}Featured · {% endif %}{{ lead.sport_section_label }}</span>
+    <strong>{{ lead.title }}</strong>
+    <span class="sport-lead-meta"><time datetime="{{ lead.date.isoformat() }}">{{ lead.date | long_date }}</time> · {{ lead.reading_minutes }} min read</span>
+  </span>
+</a>

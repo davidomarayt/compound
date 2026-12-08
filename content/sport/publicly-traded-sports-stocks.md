@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "Explore four listed sports-related businesses, including Manchester United, Liberty Media, TKO and Nike, and the different ways they generate revenue."
 meta_description: "Explore four listed sports-related businesses, including Manchester United, Liberty Media, TKO and Nike, and the different ways they generate revenue."
 tags: ["Sports stocks","Sports business","Investing education","Public companies"]
-hero_image_url: "https://images.pexels.com/photos/26891191/pexels-photo-26891191.jpeg?auto=compress&cs=tinysrgb&w=1600"
-hero_image_alt: "Sports footwear displayed on retail shelves, photographed in July 2024."
-hero_image_credit: "Connor Scott McManus / Pexels License (https://www.pexels.com/license/); resized editorial photograph."
-hero_image_source: "https://www.pexels.com/photo/shelf-with-sports-footwear-in-store-26891191/"
+image: "/static/images/sport-covers/publicly-traded-sports-stocks.jpg"
+social_image: "/static/images/sport-covers/publicly-traded-sports-stocks.jpg"
+image_alt: "Nike World Headquarters near Beaverton, Oregon, 9 September 2017; archival photograph of a listed sports company's head office."
+image_credit: "Coolcaesar / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 9 September 2017."
+image_source: "https://commons.wikimedia.org/wiki/File:Nikeworldheadquarters.jpg"
 require_pinned_hero: true
 sources:
 - title: "Manchester United, investor FAQs and listing details"
@@ -29,7 +30,7 @@ sources:
 - title: "Nike, fiscal 2026 annual report"
   url: "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-26-000088/nke-20260531.htm"
 - title: "Cover photograph and licence"
-  url: "https://www.pexels.com/photo/shelf-with-sports-footwear-in-store-26891191/"
+  url: "https://commons.wikimedia.org/wiki/File:Nikeworldheadquarters.jpg"
 - title: "ECB euro foreign exchange reference rates, 4 December 2026"
   url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
@@ -67,4 +68,4 @@ For an Irish investor, a US listing also creates possible currency exposure, and
 
 Our [Premier League club revenue comparison](/sport/football/premier-league-club-revenues-2026/) and [UFC business analysis](/sport/mma/how-much-money-ufc-makes/) explore the underlying businesses in greater detail.
 
-*Cover: Sports footwear displayed on retail shelves, photographed in July 2024. Connor Scott McManus / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/shelf-with-sports-footwear-in-store-26891191/).*
+*Cover: Nike World Headquarters near Beaverton, Oregon, 9 September 2017; archival photograph of a listed sports company's head office. Coolcaesar / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 9 September 2017. [Original photo](https://commons.wikimedia.org/wiki/File:Nikeworldheadquarters.jpg).*

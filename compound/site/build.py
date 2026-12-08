@@ -291,6 +291,7 @@ PILLAR_BLURBS = {
     "sport": "The money behind sport: club finances, athlete earnings, sponsorship, investment and the cost of taking part.",
 }
 HERE = Path(__file__).parent
+CEO_PROFILES_URL = "/stocks/profile/"
 FRONT_MATTER = re.compile(r"^---\s*\n(.*?)\n---\s*\n?", re.DOTALL)
 
 
@@ -960,7 +961,11 @@ def article_breadcrumb_jsonld(a: Article, site_url: str) -> str:
             "@type": "BreadcrumbList",
             "itemListElement": items,
         }, ensure_ascii=False)
-    if a.sport_section:
+    if "ceo-profile" in a.tags:
+        items.append({"@type": "ListItem", "position": 2, "name": "Stocks", "item": f"{base}/stocks/"})
+        items.append({"@type": "ListItem", "position": 3, "name": "CEO Profiles",
+                      "item": f"{base}{CEO_PROFILES_URL}"})
+    elif a.sport_section:
         items.append({"@type": "ListItem", "position": 2, "name": "Sport", "item": f"{base}/sport/"})
         items.append({"@type": "ListItem", "position": 3, "name": a.sport_section_label,
                       "item": f"{base}/sport/{a.sport_section}/"})
@@ -1276,9 +1281,19 @@ def build_site(settings: Settings) -> dict:
         reserved.update(condition_urls)
     if len({pg.url for pg in pages}) != len(pages):
         raise ValueError("Duplicate static page canonical routes")
-    seen_urls = set(reserved)
+    if CEO_PROFILES_URL in reserved:
+        raise ValueError(f"CEO profile directory conflicts with another page: {CEO_PROFILES_URL}")
+    seen_urls = reserved | {CEO_PROFILES_URL}
+    ceo_profiles = []
     for article in articles:
-        if article.url in seen_urls or article.url.startswith(("/preview/", "/static/", "/tag/", "/stocks/", "/companies/")):
+        is_ceo_profile = "ceo-profile" in article.tags
+        if is_ceo_profile:
+            if article.pillar != "wealth" or article.url != f"{CEO_PROFILES_URL}{article.slug}/":
+                raise ValueError(f"Invalid CEO profile route: {article.url}")
+            ceo_profiles.append(article)
+        is_reserved_stock_route = article.url.startswith("/stocks/") and not is_ceo_profile
+        if (article.url in seen_urls or is_reserved_stock_route
+                or article.url.startswith(("/preview/", "/static/", "/tag/", "/companies/"))):
             raise ValueError(f"Article route conflicts with another page: {article.url}")
         seen_urls.add(article.url)
     image_owners = {}
@@ -1592,9 +1607,12 @@ def build_site(settings: Settings) -> dict:
     # the monitored S&P 500 or as SEC 10-Q earnings automation candidates.
     watchlist_path = settings.content_dir / "company-watchlist.json"
     watchlist = json.loads(watchlist_path.read_text(encoding="utf-8")) if watchlist_path.is_file() else {"listed": [], "private": [], "checked": "not yet"}
-    extra_listed, private_companies = watchlist.get("listed", []), watchlist.get("private", [])
-    if not isinstance(extra_listed, list) or not isinstance(private_companies, list):
+    monitored_companies = watchlist.get("listed", [])
+    editorial_companies = watchlist.get("editorial_listed", [])
+    private_companies = watchlist.get("private", [])
+    if not all(isinstance(group, list) for group in (monitored_companies, editorial_companies, private_companies)):
         raise ValueError("Invalid company watchlist")
+    extra_listed = monitored_companies + editorial_companies
     seen_company_slugs = {s.lower() for c in registry_members for s in c["symbols"]}
     for company in extra_listed + private_companies:
         slug = company.get("slug", "")
@@ -1734,11 +1752,33 @@ def build_site(settings: Settings) -> dict:
         key=lambda company: (company["name"].casefold(), company["slug"]),
     )
     stock_sectors = sorted({company["sector"] for company in stock_directory_companies})
+    # Editorial company research on issuers without a Compound profile page
+    # would otherwise be reachable only via the sitemap once it drops off the
+    # Wealth hub's latest feed. List it on /stocks/ so every piece keeps an
+    # indexable inbound link.
+    profiled_research = {
+        a.slug
+        for stories in (*company_stories.values(), *listed_stories.values(), *private_stories.values())
+        for a in stories
+    }
+    unprofiled_research = sorted(
+        (a for a in articles
+         if a.pillar == "wealth" and a.publication_status == "published"
+         and "company-research" in a.tags and "automated-earnings" not in a.tags
+         and "ceo-profile" not in a.tags  # listed on /stocks/profile/
+         and a.slug not in profiled_research),
+        key=lambda a: (a.date, a.slug), reverse=True,
+    )
     _write(out / "stocks" / "index.html", env.get_template("stocks_hub.html").render(
         title="Stocks Directory and Company Research", pillar="wealth",
         registry=earnings_registry, companies=stock_directory_companies,
         checked=watchlist.get("checked") or earnings_registry.get("checked"),
-        sectors=stock_sectors))
+        sectors=stock_sectors, has_ceo_profiles=bool(ceo_profiles),
+        unprofiled_research=unprofiled_research))
+    if ceo_profiles:
+        _write(out / "stocks" / "profile" / "index.html", env.get_template("ceo_profiles.html").render(
+            title="CEO Profiles", pillar="wealth",
+            profiles=sorted(ceo_profiles, key=lambda a: a.title.casefold()), ads_allowed=True))
     from compound.site.tradingview import render_tradingview_panel
     for company in registry_members:
         company_symbol = company["symbol"].lower()
@@ -1840,11 +1880,22 @@ def build_site(settings: Settings) -> dict:
     sport_news = [a for a in sport_articles if a in news_articles]
     sport_guides = [a for a in sport_articles if a not in news_articles]
     sport_sections = []
+    # Directory tiles prefer evergreen guide photos and never repeat the hub's lead photo.
+    sport_lead = next((a for a in sport_news + sport_guides if a.image), None)
+    used_covers = {sport_lead.image} if sport_lead else set()
     for category in SPORT_CATEGORIES:
         stories = [a for a in sport_articles if a.sport_section == category["slug"]]
+        with_cover = [a for a in stories if a.image]
+        tile = next((a for a in sorted(with_cover, key=lambda a: a in news_articles)
+                     if a.image not in used_covers), with_cover[0] if with_cover else None)
+        if tile:
+            used_covers.add(tile.image)
         section = dict(category, url=f'/sport/{category["slug"]}/', count=len(stories),
                        news=[a for a in stories if a in news_articles],
-                       guides=[a for a in stories if a not in news_articles])
+                       guides=[a for a in stories if a not in news_articles],
+                       lead=with_cover[0] if with_cover else None,
+                       cover=tile.image if tile else "",
+                       updated=stories[0].date if stories else None)
         sport_sections.append(section)
     for section in sport_sections:
         _write(out / "sport" / section["slug"] / "index.html",
@@ -1855,7 +1906,9 @@ def build_site(settings: Settings) -> dict:
         if p == "sport":
             _write(out / "sport" / "index.html", env.get_template("sport_hub.html").render(
                 title="Sport Finance", pillar="sport", sport_page=True,
-                sport_news=sport_news, sport_guides=sport_guides, sport_sections=sport_sections))
+                sport_news=sport_news, sport_guides=sport_guides, sport_sections=sport_sections,
+                sport_lead=sport_lead,
+                sport_count=len(sport_articles)))
             continue
         if p == "happiness":
             # Public branding moved from /happiness/ to /life/. GitHub Pages
@@ -2239,6 +2292,14 @@ def build_site(settings: Settings) -> dict:
                 "description": c["summary"], "image": "", "reading_minutes": 3,
                 "date_label": "Company profile",
             })
+    if ceo_profiles:
+        index.append({
+            "title": "CEO Profiles", "url": CEO_PROFILES_URL, "pillar": "Wealth",
+            "date": max(a.date for a in ceo_profiles).isoformat(),
+            "summary": "The careers and companies behind major public and private businesses.",
+            "tags": ["stocks", "ceo profile", "founders"], "image": "",
+            "reading_minutes": 1, "date_label": "Research directory",
+        })
     if conditions:
         index[0:0] = condition_search_entries(conditions)
     _write(out / "search.json", json.dumps(index, ensure_ascii=False))
@@ -2315,6 +2376,9 @@ def build_site(settings: Settings) -> dict:
         (settings.site_base_url + "/pia/", pia_updated),
         (settings.site_base_url + "/pia/providers/", pia_updated),
     ])
+    if ceo_profiles:
+        sitemap_entries.append((settings.site_base_url + CEO_PROFILES_URL,
+                                max(a.date for a in ceo_profiles).isoformat()))
     if tools:
         sitemap_entries.append((settings.site_base_url + "/tools/", max(str(t.get("updated") or "") for t in tools)))
         sitemap_entries.extend(

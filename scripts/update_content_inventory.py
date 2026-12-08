@@ -109,6 +109,8 @@ def build():
     occupied_urls = {x["url"] for x in [*articles, *earnings, *pages]}
     hubs = [item(title, url, "compound/site/build.py", "Hub / landing page")
             for title, url in HUBS if url not in occupied_urls]
+    if any("ceo-profile" in article["tags"] for article in articles):
+        hubs.append(item("CEO Profiles", "/stocks/profile/", "compound/site/build.py", "Hub / landing page"))
     stock = json.loads((ROOT / "content" / "earnings-sp500.json").read_text(encoding="utf-8"))
     watch = json.loads((ROOT / "content" / "company-watchlist.json").read_text(encoding="utf-8"))
     listed = []
@@ -119,7 +121,7 @@ def build():
                                "/stocks/" + symbol.lower() + "/",
                                "content/earnings-sp500.json", "Public-company profile",
                                ticker=symbol, origin="S&P reference list"))
-    for co in watch.get("listed", []):
+    for co in watch.get("listed", []) + watch.get("editorial_listed", []):
         listed.append(item(str(co["name"]) + " (" + co["ticker"] + ") Stock Research",
                            "/stocks/" + co["slug"] + "/", "content/company-watchlist.json",
                            "Public-company profile", ticker=co["ticker"],

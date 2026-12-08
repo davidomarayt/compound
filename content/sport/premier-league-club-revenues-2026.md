@@ -12,10 +12,11 @@ editorial_review_status: "pending"
 summary: "Liverpool led English clubs in Deloitte’s 2026 Football Money League, with €836.1 million of 2024/25 revenue. Compare the top 15 English clubs and their sources of income."
 meta_description: "Liverpool led English clubs in Deloitte’s 2026 Football Money League, with €836.1 million of 2024/25 revenue. Compare the top 15 English clubs and their sources of income."
 tags: ["Premier League","Football finance","Club revenue","Deloitte"]
-hero_image_url: "https://images.pexels.com/photos/15976858/pexels-photo-15976858.jpeg?auto=compress&cs=tinysrgb&w=1600"
-hero_image_alt: "Illustrative photograph of a football pitch inside a stadium."
-hero_image_credit: "Muhammad Taqwa Aulia / Pexels License (https://www.pexels.com/license/); resized editorial photograph."
-hero_image_source: "https://www.pexels.com/photo/soccer-field-in-stadium-15976858/"
+image: "/static/images/sport-covers/premier-league-club-revenues-2026.jpg"
+social_image: "/static/images/sport-covers/premier-league-club-revenues-2026.jpg"
+image_alt: "Exterior of the Emirates Stadium, Arsenal's ground in London, 11 April 2016; archival photograph."
+image_credit: "Photo2023 / Wikimedia Commons, CC0 (https://creativecommons.org/publicdomain/zero/1.0/deed.en); resized archival photograph, 11 April 2016."
+image_source: "https://commons.wikimedia.org/wiki/File:Emirates_Stadium_2016.jpg"
 require_pinned_hero: true
 sources:
 - title: "Deloitte, 2026 Football Money League press release (22 January 2026)"
@@ -25,7 +26,7 @@ sources:
 - title: "GOAL, published Money League revenue table"
   url: "https://www.goal.com/en-us/news/deloitte-football-money-league-2026/bltedf9c4b411ec7212"
 - title: "Cover photograph and licence"
-  url: "https://www.pexels.com/photo/soccer-field-in-stadium-15976858/"
+  url: "https://commons.wikimedia.org/wiki/File:Emirates_Stadium_2016.jpg"
 ---
 
 Liverpool topped the English contingent in Deloitte's January 2026 Football Money League, recording **€836.1 million** in football revenue for the 2024/25 season. Manchester City and Arsenal followed closely. These are comparable historical revenues, not forecasts of the 2026/27 season or the latest individually released club accounts.
@@ -70,4 +71,4 @@ The rankings also do not measure market value. To understand why a fee paid for 
 
 **Data date:** the 2026 publication relates to 2024/25. Later annual reports may show different numbers and reporting periods; we do not mix those into this like-for-like ranking.
 
-*Cover: Illustrative photograph of a football pitch inside a stadium. Muhammad Taqwa Aulia / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/soccer-field-in-stadium-15976858/).*
+*Cover: Exterior of the Emirates Stadium, Arsenal's ground in London, 11 April 2016; archival photograph. Photo2023 / Wikimedia Commons, CC0 (https://creativecommons.org/publicdomain/zero/1.0/deed.en); resized archival photograph, 11 April 2016. [Original photo](https://commons.wikimedia.org/wiki/File:Emirates_Stadium_2016.jpg).*

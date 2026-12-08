@@ -1,6 +1,6 @@
 # Compound.ie — Quick Editorial Topic Index
 
-Updated: 2026-12-07 | Automatically rebuilt from published source
+Updated: 2026-12-08 | Automatically rebuilt from published source
 
 **Before recommending a new article:** search this page by keyword, synonym,
 and reader question. An existing article or tool may already cover the idea.
@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 617 published articles and guides, 69 tools,
+**Included:** 726 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -70,6 +70,7 @@ For the complete register (including 510+ company profiles), open
 - [Aptiv Spun Off Its Wiring Business. Did the Remaining Company Get Better?](https://compound.ie/wealth/aptiv-post-spin-segment-quality/) — **Wealth**
 - [AT&T Earnings: Fibre Growth Strengthens the Case, but Cash Still Matters](https://compound.ie/wealth/att-earnings-fiber-growth-dividend-cash-flow/) — **Wealth**
 - [Attic Conversion & Dormer Planning Permission Ireland](https://compound.ie/wealth/attic-conversion-dormer-planning-permission-ireland/) — **Wealth**
+- [Australian Open 1 Point Slam Prize Money: Can One Point Win A$1 Million?](https://compound.ie/sport/tennis/australian-open-1-point-slam-prize-money-2027/) — **Sport**
 - [Australian Open Prize Money 2027: What Is Confirmed and the 2026 Benchmark](https://compound.ie/sport/tennis/australian-open-prize-money-2027/) — **Sport**
 - [Autodesk paid $3.66 billion for MaintainX. What does the $3.12 billion of goodwill buy?](https://compound.ie/wealth/autodesk-maintainx-goodwill-financing/) — **Wealth**
 - [Axon’s Software Is Accelerating. Is Hardware and Drone Investment Changing the Risk?](https://compound.ie/wealth/axon-software-growth-skydio-capital-risk/) — **Wealth**
@@ -85,6 +86,7 @@ For the complete register (including 510+ company profiles), open
 - [Block’s Lending Engine Is Growing Fast. Are Credit Costs Keeping Up?](https://compound.ie/wealth/block-cash-app-lending-credit-losses/) — **Wealth**
 - [Bloom Energy Earnings: Sales Surge, but Cash Flow Tells a Different Story](https://compound.ie/wealth/bloom-energy-earnings-growth-cash-flow/) — **Wealth**
 - [Blue Origin Has Qualified a New Glenn Valve Fix. The Hard Part Is Returning to Flight.](https://compound.ie/wealth/blue-origin-new-glenn-valve-fix-launch-economics/) — **Wealth**
+- [Blue Origin Raises Over $10 Billion at a $140 Billion-Plus Valuation: Can Jeff Bezos Challenge SpaceX?](https://compound.ie/news/blue-origin-10-billion-funding-140-billion-valuation/) — **Wealth**
 - [Boeing Is Generating Cash Again. Is the Recovery Durable?](https://compound.ie/wealth/boeing-cash-flow-commercial-airplanes-losses/) — **Wealth**
 - [Brown-Forman’s cash flow improved as capital spending fell. Demand still needs to recover](https://compound.ie/wealth/brown-forman-cash-flow-capital-spending/) — **Wealth**
 - [Budget 2027 gives health €29.1bn. So why aren’t Mounjaro and Wegovy funded for obesity?](https://compound.ie/news/budget-2027-obesity-mounjaro-wegovy-ireland/) — **Health**
@@ -174,6 +176,7 @@ For the complete register (including 510+ company profiles), open
 - [F1 Constructors’ Championship 2026 Prize Money: What Each Position Means](https://compound.ie/sport/formula-1/f1-prize-money-2026/) — **Sport**
 - [F1 Cost Cap 2026 Explained: The $215 Million Team Limit](https://compound.ie/sport/formula-1/f1-cost-cap-2026-explained/) — **Sport**
 - [F1 driver salaries 2026: how much are Formula 1 drivers reportedly paid?](https://compound.ie/sport/formula-1/f1-driver-salaries-2026/) — **Sport**
+- [FA Cup Prize Money 2026/27: What Is a Cup Run Worth?](https://compound.ie/sport/football/fa-cup-prize-money-2026-27/) — **Sport**
 - [Ferrous fumarate: which iron blood test am I looking at?](https://compound.ie/health/medicines/ferrous-fumarate/) — **Health**
 - [Finance Bill: The Redundancy Lump-Sum Fix Was Paused, and Big Pensions Got a New Valuation](https://compound.ie/news/finance-bill-2026-redundancy-lump-sum-sft-pension-changes/) — **Wealth**
 - [First-Time Buyer Supports in Ireland: Help to Buy and First Home Scheme](https://compound.ie/wealth/first-time-buyer-supports-ireland/) — **Wealth**
@@ -226,6 +229,7 @@ For the complete register (including 510+ company profiles), open
 - [How long do you stay on Mounjaro or Wegovy?](https://compound.ie/health/how-long-stay-on-mounjaro-wegovy-ireland/) — **Health**
 - [How long does omeprazole take to help heartburn?](https://compound.ie/health/medicines/omeprazole/) — **Health**
 - [How Many Solar Panels Do You Need in Ireland? 4kW vs 6kW vs 8kW](https://compound.ie/wealth/how-many-solar-panels-do-i-need-ireland/) — **Wealth**
+- [How Much Could Josh Rock Win at the 2027 World Darts Championship?](https://compound.ie/sport/darts/josh-rock-world-darts-championship-prize-money-2027/) — **Sport**
 - [How Much Debt Does Manchester United Have? The £784.5 Million Borrowing Breakdown](https://compound.ie/sport/football/manchester-united-debt-explained/) — **Sport**
 - [How Much Do Irish Rugby Players Earn? Central Contracts Explained](https://compound.ie/sport/rugby/irish-rugby-player-salaries-central-contracts/) — **Sport**
 - [How much do UFC fighters get paid in 2026? Purses, bonuses and expenses](https://compound.ie/sport/mma/how-much-ufc-fighters-get-paid/) — **Sport**
@@ -321,6 +325,7 @@ For the complete register (including 510+ company profiles), open
 - [Lansoprazole: what if my capsule or tablet looks different?](https://compound.ie/health/medicines/lansoprazole/) — **Health**
 - [LEGO has the cash for a €1 billion factory. What will Portugal have to deliver?](https://compound.ie/wealth/lego-portugal-capacity/) — **Wealth**
 - [LEGO's Las Vegas F1 Race Was a Marketing Spectacle. Can the 2027 Sets Convert It Into Sales?](https://compound.ie/wealth/lego-formula-one-las-vegas-race-2027-product-licensing-economics/) — **Wealth**
+- [Leopardstown Christmas Festival 2026 Prize Money: What Do the Winners Get?](https://compound.ie/sport/business/leopardstown-christmas-festival-prize-money-2026/) — **Sport**
 - [Li Auto Is Earning More per Car Again. Can It Sell Enough of Them?](https://compound.ie/wealth/li-auto-pricing-mix-deliveries-cash-flow/) — **Wealth**
 - [Life for a 100-Year Life: Connection, Purpose and Ordinary Days](https://compound.ie/life/happiness-for-a-100-year-life/) — **Life**
 - [Life Insurance Ireland 2026: Costs, Cover, Policy Types and How Much You Need](https://compound.ie/wealth/life-insurance-ireland/) — **Wealth**
@@ -451,6 +456,7 @@ For the complete register (including 510+ company profiles), open
 - [Pregabalin: what should I record before a review?](https://compound.ie/health/medicines/pregabalin/) — **Health**
 - [Pregnancy week by week in Ireland: GP, hospital and scan schedule](https://compound.ie/health/pregnancy-week-by-week-ireland-appointments/) — **Health**
 - [Premier League club revenues in 2026: which English football clubs make the most money?](https://compound.ie/sport/football/premier-league-club-revenues-2026/) — **Sport**
+- [Premier League Darts 2027 Prize Money: What Is a Night Win Worth?](https://compound.ie/sport/darts/premier-league-darts-prize-money-2027/) — **Sport**
 - [PrepayPower Freezes Winter Energy Prices — But Are Customers Getting a Good Deal?](https://compound.ie/news/prepaypower-price-freeze-winter-2026-2027/) — **Wealth**
 - [Prescription opioid use rises more than 10% under Ireland's medical card scheme](https://compound.ie/news/prescription-opioid-use-ireland-gms-2026/) — **Health**
 - [Probate Costs & Fees in Ireland: What Does It Actually Cost?](https://compound.ie/wealth/probate-costs-fees-ireland/) — **Wealth**
@@ -496,6 +502,7 @@ For the complete register (including 510+ company profiles), open
 - [Shopify merchants sold $119 billion. How much cash reached Shopify?](https://compound.ie/wealth/shopify-merchant-sales-cash-flow/) — **Wealth**
 - [Six Nations Ticket Prices 2027: The Cost of Watching Ireland at the Aviva](https://compound.ie/sport/rugby/six-nations-ticket-prices-ireland-2027/) — **Sport**
 - [Smucker's Coffee Profit Doubled. How Much of It Will Last?](https://compound.ie/wealth/smucker-coffee-profit-tariff-refunds/) — **Wealth**
+- [Snooker Masters 2027 Prize Money: What Does the Winner Get?](https://compound.ie/sport/business/snooker-masters-prize-money-2027/) — **Sport**
 - [Solar export payments are not being scrapped: what ESB's clarification means](https://compound.ie/news/solar-export-payments-ireland-clean-export-guarantee/) — **Wealth**
 - [Solar panel 'dawn raids' in Ireland: what the CCPC investigation means for homeowners](https://compound.ie/news/solar-panel-ccpc-dawn-raids-bid-rigging-ireland/) — **Wealth**
 - [Solar Panels for New Builds in Ireland: Costs, Timing, Sizing and Grants](https://compound.ie/wealth/solar-panels-new-builds-ireland/) — **Wealth**
@@ -527,6 +534,7 @@ For the complete register (including 510+ company profiles), open
 - [TaxSaver commuter tickets: when does an annual pass beat pay as you go?](https://compound.ie/wealth/taxsaver-commuter-ticket-ireland/) — **Wealth**
 - [Temu's EU Promises: What Changes for Irish Shoppers, and What Was Already the Law](https://compound.ie/news/temu-eu-consumer-commitments-ireland-2026/) — **Wealth**
 - [Tennis prize money rankings 2026: ATP and WTA highest earners](https://compound.ie/sport/tennis/tennis-prize-money-rankings-2026/) — **Sport**
+- [Tesla and SpaceX Call Off Merger Talks: Why Elon Musk's Mega-Deal Collapsed](https://compound.ie/news/tesla-spacex-merger-called-off-december-2026/) — **Wealth**
 - [Tesla Earnings: Cash Flow Recovers, but Profit Remains Under Pressure](https://compound.ie/wealth/tesla-earnings-cash-flow-profit-investment/) — **Wealth**
 - [Tesla Has $45 Billion in Cash. Why Did It Line Up $30 Billion of Bank Credit?](https://compound.ie/wealth/tesla-30-billion-credit-facilities/) — **Wealth**
 - [Tesla Stock Guide: Cars, Energy, Autonomy and Valuation](https://compound.ie/wealth/tesla-q3-2026-autonomy-investment-case/) — **Wealth**
@@ -595,6 +603,107 @@ For the complete register (including 510+ company profiles), open
 - [Which of my inhalers is for relief and which is for regular use?](https://compound.ie/health/medicines/bronchodilators/) — **Health**
 - [Which steroid cream should I use on which area?](https://compound.ie/health/medicines/topical-corticosteroids/) — **Health**
 - [Who carries the risk on Waymo’s $5 billion loan?](https://compound.ie/wealth/alphabet-waymo-term-loan/) — **Wealth**
+- [Who is Abigail Johnson?](https://compound.ie/stocks/profile/abigail-johnson/) — **Wealth**
+- [Who is Albert Bourla?](https://compound.ie/stocks/profile/albert-bourla/) — **Wealth**
+- [Who is Alex Karp?](https://compound.ie/stocks/profile/alex-karp/) — **Wealth**
+- [Who is Ali Ghodsi?](https://compound.ie/stocks/profile/ali-ghodsi/) — **Wealth**
+- [Who is Andrew Wilson?](https://compound.ie/stocks/profile/andrew-wilson/) — **Wealth**
+- [Who is Andy Jassy?](https://compound.ie/stocks/profile/andy-jassy/) — **Wealth**
+- [Who is Anil Chakravarthy?](https://compound.ie/stocks/profile/anil-chakravarthy/) — **Wealth**
+- [Who is Aravind Srinivas?](https://compound.ie/stocks/profile/aravind-srinivas/) — **Wealth**
+- [Who is Ari Emanuel?](https://compound.ie/stocks/profile/ari-emanuel/) — **Wealth**
+- [Who is Arvind Krishna?](https://compound.ie/stocks/profile/arvind-krishna/) — **Wealth**
+- [Who is Bill Ackman?](https://compound.ie/stocks/profile/bill-ackman/) — **Wealth**
+- [Who is Bill McDermott?](https://compound.ie/stocks/profile/bill-mcdermott/) — **Wealth**
+- [Who is Brian Armstrong?](https://compound.ie/stocks/profile/brian-armstrong/) — **Wealth**
+- [Who is Brian Chesky?](https://compound.ie/stocks/profile/brian-chesky/) — **Wealth**
+- [Who is Brian Moynihan?](https://compound.ie/stocks/profile/brian-moynihan/) — **Wealth**
+- [Who is Brian Niccol?](https://compound.ie/stocks/profile/brian-niccol/) — **Wealth**
+- [Who is Brian Roberts?](https://compound.ie/stocks/profile/brian-roberts/) — **Wealth**
+- [Who is Brian Schimpf?](https://compound.ie/stocks/profile/brian-schimpf/) — **Wealth**
+- [Who is Charlie Scharf?](https://compound.ie/stocks/profile/charlie-scharf/) — **Wealth**
+- [Who is Chris Cocks?](https://compound.ie/stocks/profile/chris-cocks/) — **Wealth**
+- [Who is Chris Kempczinski?](https://compound.ie/stocks/profile/chris-kempczinski/) — **Wealth**
+- [Who is Chuck Robbins?](https://compound.ie/stocks/profile/chuck-robbins/) — **Wealth**
+- [Who is Clay Magouyrk?](https://compound.ie/stocks/profile/clay-magouyrk/) — **Wealth**
+- [Who is Cristiano Amon?](https://compound.ie/stocks/profile/cristiano-amon/) — **Wealth**
+- [Who is Dan Schulman?](https://compound.ie/stocks/profile/dan-schulman/) — **Wealth**
+- [Who is Dana White?](https://compound.ie/stocks/profile/dana-white/) — **Wealth**
+- [Who is Dara Khosrowshahi?](https://compound.ie/stocks/profile/dara-khosrowshahi/) — **Wealth**
+- [Who is Dario Amodei?](https://compound.ie/stocks/profile/dario-amodei/) — **Wealth**
+- [Who is Darren Woods?](https://compound.ie/stocks/profile/darren-woods/) — **Wealth**
+- [Who is Dave Limp?](https://compound.ie/stocks/profile/dave-limp/) — **Wealth**
+- [Who is David Baszucki?](https://compound.ie/stocks/profile/david-baszucki/) — **Wealth**
+- [Who is David Ellison?](https://compound.ie/stocks/profile/david-ellison/) — **Wealth**
+- [Who is David Joyner?](https://compound.ie/stocks/profile/david-joyner/) — **Wealth**
+- [Who is David Ricks?](https://compound.ie/stocks/profile/david-ricks/) — **Wealth**
+- [Who is David Solomon?](https://compound.ie/stocks/profile/david-solomon/) — **Wealth**
+- [Who is David Zaslav?](https://compound.ie/stocks/profile/david-zaslav/) — **Wealth**
+- [Who is Dylan Field?](https://compound.ie/stocks/profile/dylan-field/) — **Wealth**
+- [Who is Ed Bastian?](https://compound.ie/stocks/profile/ed-bastian/) — **Wealth**
+- [Who is Elliott Hill?](https://compound.ie/stocks/profile/elliott-hill/) — **Wealth**
+- [Who is Elon Musk?](https://compound.ie/stocks/profile/elon-musk/) — **Wealth**
+- [Who is Emma Grede?](https://compound.ie/stocks/profile/emma-grede/) — **Wealth**
+- [Who is Evan Spiegel?](https://compound.ie/stocks/profile/evan-spiegel/) — **Wealth**
+- [Who is George Kurtz?](https://compound.ie/stocks/profile/george-kurtz/) — **Wealth**
+- [Who is Greg Abel?](https://compound.ie/stocks/profile/greg-abel/) — **Wealth**
+- [Who is Greg Peters?](https://compound.ie/stocks/profile/greg-peters/) — **Wealth**
+- [Who is Gwyneth Paltrow?](https://compound.ie/stocks/profile/gwyneth-paltrow/) — **Wealth**
+- [Who is Henrique Braun?](https://compound.ie/stocks/profile/henrique-braun/) — **Wealth**
+- [Who is Hock Tan?](https://compound.ie/stocks/profile/hock-tan/) — **Wealth**
+- [Who is Ilya Sutskever?](https://compound.ie/stocks/profile/ilya-sutskever/) — **Wealth**
+- [Who is Jack Dorsey?](https://compound.ie/stocks/profile/jack-dorsey/) — **Wealth**
+- [Who is Jamie Dimon?](https://compound.ie/stocks/profile/jamie-dimon/) — **Wealth**
+- [Who is Jane Fraser?](https://compound.ie/stocks/profile/jane-fraser/) — **Wealth**
+- [Who is Jensen Huang?](https://compound.ie/stocks/profile/jensen-huang/) — **Wealth**
+- [Who is Jim Farley?](https://compound.ie/stocks/profile/jim-farley/) — **Wealth**
+- [Who is Joaquin Duato?](https://compound.ie/stocks/profile/joaquin-duato/) — **Wealth**
+- [Who is John Furner?](https://compound.ie/stocks/profile/john-furner/) — **Wealth**
+- [Who is John Ternus?](https://compound.ie/stocks/profile/john-ternus/) — **Wealth**
+- [Who is Josh D’Amaro?](https://compound.ie/stocks/profile/josh-damaro/) — **Wealth**
+- [Who is Kelly Ortberg?](https://compound.ie/stocks/profile/kelly-ortberg/) — **Wealth**
+- [Who is Ken Griffin?](https://compound.ie/stocks/profile/ken-griffin/) — **Wealth**
+- [Who is Larry Culp?](https://compound.ie/stocks/profile/larry-culp/) — **Wealth**
+- [Who is Larry Fink?](https://compound.ie/stocks/profile/larry-fink/) — **Wealth**
+- [Who is Lip-Bu Tan?](https://compound.ie/stocks/profile/lip-bu-tan/) — **Wealth**
+- [Who is Lisa Su?](https://compound.ie/stocks/profile/lisa-su/) — **Wealth**
+- [Who is Marc Benioff?](https://compound.ie/stocks/profile/marc-benioff/) — **Wealth**
+- [Who is Mark Zuckerberg?](https://compound.ie/stocks/profile/mark-zuckerberg/) — **Wealth**
+- [Who is Martina Cheung?](https://compound.ie/stocks/profile/martina-cheung/) — **Wealth**
+- [Who is Marvin Ellison?](https://compound.ie/stocks/profile/marvin-ellison/) — **Wealth**
+- [Who is Mary Barra?](https://compound.ie/stocks/profile/mary-barra/) — **Wealth**
+- [Who is Michael Dell?](https://compound.ie/stocks/profile/michael-dell/) — **Wealth**
+- [Who is Michael Fiddelke?](https://compound.ie/stocks/profile/michael-fiddelke/) — **Wealth**
+- [Who is Michael Rubin?](https://compound.ie/stocks/profile/michael-rubin/) — **Wealth**
+- [Who is Mike Wirth?](https://compound.ie/stocks/profile/mike-wirth/) — **Wealth**
+- [Who is Mira Murati?](https://compound.ie/stocks/profile/mira-murati/) — **Wealth**
+- [Who is Nikesh Arora?](https://compound.ie/stocks/profile/nikesh-arora/) — **Wealth**
+- [Who is Palmer Luckey?](https://compound.ie/wealth/who-is-palmer-luckey/) — **Wealth**
+- [Who is Patrick Collison?](https://compound.ie/stocks/profile/patrick-collison/) — **Wealth**
+- [Who is Peter Beck?](https://compound.ie/stocks/profile/peter-beck/) — **Wealth**
+- [Who is Ramon Laguarta?](https://compound.ie/stocks/profile/ramon-laguarta/) — **Wealth**
+- [Who is Richard McPhail?](https://compound.ie/stocks/profile/richard-mcphail/) — **Wealth**
+- [Who is Robert Isom?](https://compound.ie/stocks/profile/robert-isom/) — **Wealth**
+- [Who is Ron Vachris?](https://compound.ie/stocks/profile/ron-vachris/) — **Wealth**
+- [Who is Ryan Cohen?](https://compound.ie/stocks/profile/ryan-cohen/) — **Wealth**
+- [Who is Sam Altman?](https://compound.ie/stocks/profile/sam-altman/) — **Wealth**
+- [Who is Satya Nadella?](https://compound.ie/stocks/profile/satya-nadella/) — **Wealth**
+- [Who is Scott Boatwright?](https://compound.ie/stocks/profile/scott-boatwright/) — **Wealth**
+- [Who is Scott Kirby?](https://compound.ie/stocks/profile/scott-kirby/) — **Wealth**
+- [Who is Sridhar Ramaswamy?](https://compound.ie/stocks/profile/sridhar-ramaswamy/) — **Wealth**
+- [Who is Stephen Hemsley?](https://compound.ie/stocks/profile/stephen-hemsley/) — **Wealth**
+- [Who is Stephen Schwarzman?](https://compound.ie/stocks/profile/stephen-schwarzman/) — **Wealth**
+- [Who is Steve Huffman?](https://compound.ie/stocks/profile/steve-huffman/) — **Wealth**
+- [Who is Strauss Zelnick?](https://compound.ie/stocks/profile/strauss-zelnick/) — **Wealth**
+- [Who is Stéphane Bancel?](https://compound.ie/stocks/profile/stephane-bancel/) — **Wealth**
+- [Who is Sundar Pichai?](https://compound.ie/stocks/profile/sundar-pichai/) — **Wealth**
+- [Who is Ted Pick?](https://compound.ie/stocks/profile/ted-pick/) — **Wealth**
+- [Who is Ted Sarandos?](https://compound.ie/stocks/profile/ted-sarandos/) — **Wealth**
+- [Who is Tim Sweeney?](https://compound.ie/stocks/profile/tim-sweeney/) — **Wealth**
+- [Who is Tony Xu?](https://compound.ie/stocks/profile/tony-xu/) — **Wealth**
+- [Who is Travis Kalanick?](https://compound.ie/stocks/profile/travis-kalanick/) — **Wealth**
+- [Who is Vlad Tenev?](https://compound.ie/stocks/profile/vlad-tenev/) — **Wealth**
+- [Who is Ynon Kreiz?](https://compound.ie/stocks/profile/ynon-kreiz/) — **Wealth**
 - [Who keeps the profit on an AI rack? AMD, Arista and Supermicro report](https://compound.ie/wealth/ai-infrastructure-earnings/) — **Wealth**
 - [Who Would Pay for Palmer Luckey’s SLAB? The First Customer Could Decide](https://compound.ie/news/palmer-luckey-slab-first-customer-financing/) — **Wealth**
 - [Why am I taking esomeprazole, and what should I review?](https://compound.ie/health/medicines/esomeprazole/) — **Health**

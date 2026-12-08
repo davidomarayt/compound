@@ -7,7 +7,7 @@ pillar: wealth
 draft: false
 publication_status: published
 date: '2026-10-19'
-reviewed: '2026-10-20'
+updated: '2026-12-07'
 summary: 'An evergreen guide to Apple stock: iPhone demand, Services margins, the ecosystem, buybacks, cash flow,
   valuation and key investment risks.'
 meta_description: 'An evergreen guide to Apple stock: iPhone demand, Services margins, the ecosystem, buybacks,
@@ -25,9 +25,17 @@ hero_image_credit: Medhat Dawoud / Unsplash (2017; Unsplash License)
 hero_image_source: https://unsplash.com/photos/apple-logo-in-front-of-a-building-f-3mUXFLY2o
 require_pinned_hero: true
 sources:
+- title: Apple FY2026 Form 10-K cash-flow statement
+  url: https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+- title: Apple Q3 FY2026 Form 10-Q cash-flow statement
+  url: https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm
 - title: Company primary reporting — business model and risk disclosures
   url: https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
-editorial_status: Evergreen guide expanded and primary sources checked on 2026-10-20
+editorial_status: Canonical cash-flow analysis updated from SEC filings on 2026-12-07; no human review claimed
+author: Compound Research
+social: {enabled: false}
+editorial_review_status: pending
+research_checked: 2026-12-07
 image: /static/images/evergreen/apple-iphone-services-profit-2026.jpg
 social_image: /static/images/evergreen/apple-iphone-services-profit-2026.jpg
 image_alt: Apple retail store sign in Amsterdam, photographed in 2017.
@@ -78,9 +86,25 @@ A mix shift can improve group gross margin even if individual product margins do
 
 Repurchases can increase the ownership percentage of continuing shareholders, but their value depends partly on the price paid and how much they offset new share issuance. Compare the diluted share count over time rather than assuming the full cash amount is equivalent to a dividend.
 
-A **hypothetical illustration**: a company earns $100 with 100 shares outstanding, giving earnings per share of $1. If profit stays at $100 and shares fall to 95, EPS rises to about $1.053, or 5.3%. The company has not increased total profit. This does not make the EPS improvement meaningless; it explains its source.
+### Did fiscal 2026 cash generation cover capital returns?
 
-Also check funding. A business returning more cash than it generates may be using accumulated cash or increasing debt. Neither is automatically wrong, but it cannot continue without balance-sheet consequences.
+**Yes over the full year, but not in the final quarter on the same measure.** That distinction makes the funding question more useful than the size of a repurchase authorisation.
+
+| US$ billion | FY2026 | First nine months | Fourth quarter, derived |
+|---|---:|---:|---:|
+| Operating cash flow | 145.097 | 116.996 | 28.101 |
+| Cash purchases of property, plant and equipment | 9.041 | 6.799 | 2.242 |
+| Operating cash flow less those purchases | 136.056 | 110.197 | 25.859 |
+| Cash repurchases plus dividends | 102.111 | 73.872 | 28.239 |
+| Residual after those capital returns | 33.945 | 36.325 | −2.380 |
+
+Sources: [FY2026 Form 10-K, cash-flow statement](https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm) and [June 2026 Form 10-Q, cash-flow statement](https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm). Fiscal year ended 26 September; nine months ended 27 June. Fourth-quarter figures are Compound calculations: annual less nine-month amounts. These are historical results, not guidance.
+
+The annual $102.111 billion comprises $86.390 billion of cash repurchases and $15.721 billion of dividends and dividend equivalents. Cash-flow payments are the consistent basis here; repurchase authorisations and equity-statement amounts answer different questions. The first-nine-month equivalents were $62.094 billion and $11.778 billion.
+
+Apple therefore retained substantial cash on this deliberately narrow annual measure, while fourth-quarter distributions exceeded it by $2.380 billion. That does not establish a funding crisis or prove borrowing funded a particular buyback. The residual excludes other investing and financing flows, including debt repayments and equity-award tax settlements; it is not the change in cash or a forecast of distributable surplus.
+
+For investors, the practical test is whether coverage persists across a full cycle. Quarterly working-capital movements can change it sharply. Our [vendor-receivables analysis](/wealth/apple-vendor-receivables-concentration/) examines one such movement; it is already included in operating cash flow and must not be subtracted again. Keep the repurchase price and actual share-count reduction alongside this funding check when judging shareholder value.
 
 ## A practical valuation framework
 
@@ -127,4 +151,4 @@ Compare the other guides: [Tesla](/wealth/tesla-q3-2026-autonomy-investment-case
 
 ## Sources and review approach
 
-The linked primary reports support the business descriptions. The valuation frameworks, monitoring questions and hypothetical examples are Compound analysis, not company forecasts. This guide was expanded on **20 October 2026**; its original publication date and URL are retained. It does not quote a live valuation or make a buy/sell recommendation. Use the linked company page and current issuer filings for updated figures.
+The linked primary reports support the business descriptions. The valuation frameworks, monitoring questions and hypothetical examples are Compound analysis, not company forecasts. This guide was expanded on **20 October 2026** and its capital-return analysis updated on **7 December 2026**; its original publication date and URL are retained. It does not quote a live valuation or make a buy/sell recommendation. Use the linked company page and current issuer filings for updated figures.

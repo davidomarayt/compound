@@ -6,7 +6,7 @@
 <meta property="og:type" content="website">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Compound","item":{{ (site_url ~ '/')|tojson }}},{"@type":"ListItem","position":2,"name":"Wealth","item":{{ (site_url ~ '/wealth/')|tojson }}},{"@type":"ListItem","position":3,"name":"Stocks","item":{{ (site_url ~ '/stocks/')|tojson }}}]}</script>
 {% endblock %}
-{% block post_styles %}<link rel="stylesheet" href="/static/earnings.css?v=8"><link rel="stylesheet" href="/static/stocks-research.css?v=2">{% endblock %}
+{% block post_styles %}<link rel="stylesheet" href="/static/earnings.css?v=8"><link rel="stylesheet" href="/static/stocks-research.css?v=3">{% endblock %}
 {% block content %}
 <div class="earnings-hub stocks-directory stocks-research-hub">
 <nav class="earnings-crumb" aria-label="Breadcrumb"><a href="/">Compound</a> / <a href="/wealth/">Wealth</a> / <span aria-current="page">Stocks</span></nav>
@@ -16,6 +16,7 @@
     <h1 id="sr-title">Understand the business <em>behind the ticker.</em></h1>
     <p class="sr-hero-lede">Browse S&P 500 stocks and tracked public companies by name, ticker or sector. Explore reported earnings, SEC filings and original analysis where verified research is available.</p>
     <div class="sr-hero-actions"><a class="sr-primary" href="#stocks-companies">Find a company <span aria-hidden="true">↗</span></a><a class="sr-secondary" href="/wealth/earnings/">Explore earnings <span aria-hidden="true">↗</span></a></div>
+    {% if has_ceo_profiles %}<p><a href="/stocks/profile/">Browse CEO profiles ↗</a></p>{% endif %}
     <p class="sr-hero-small">Independent analysis · Primary-source figures · No price predictions</p>
   </div>
   <aside class="sr-hero-aside" aria-label="Research pathways">
@@ -26,7 +27,7 @@
     <div class="sr-aside-footer">Research first. Decisions second.</div>
   </aside>
 </section>
-<nav class="sr-jump" aria-label="Stocks page sections"><span>EXPLORE STOCKS</span><a href="#sr-featured">Research highlights ↘</a><a href="#stocks-companies">Full directory ↘</a><a href="#sr-method">How to use the data ↘</a></nav>
+<nav class="sr-jump" aria-label="Stocks page sections"><span>EXPLORE STOCKS</span><a href="#sr-featured">Research highlights ↘</a><a href="#stocks-companies">Full directory ↘</a>{% if unprofiled_research %}<a href="#sr-more-research">More research ↘</a>{% endif %}<a href="#sr-method">How to use the data ↘</a></nav>
 <section class="sr-section" id="sr-featured" aria-labelledby="sr-featured-heading">
   <div class="sr-section-heading"><div><p class="sr-kicker">A PLACE TO BEGIN</p><h2 id="sr-featured-heading">Companies worth <em>understanding.</em></h2></div><p>Starting points from our research coverage, not buy recommendations. Select a company to see its available reports and source documents.</p></div>
   <div class="sr-featured-grid">
@@ -69,6 +70,11 @@
   <p class="earnings-directory-source">Data sources: <a href="{{ registry.source }}" rel="noopener">public company dataset</a> and official exchange and investor-relations records. Register checked {{ checked or 'not yet' }}. Financial results link to primary issuer releases or regulatory filings, as applicable.</p>
   {% else %}<div class="earnings-empty"><h3>Company register being prepared</h3><p>Company profiles will appear here as listing details are confirmed.</p></div>{% endif %}
 </section>
+{% if unprofiled_research %}<section class="sr-section sr-more-research" id="sr-more-research" aria-labelledby="sr-more-research-heading">
+  <div class="sr-section-heading"><div><p class="sr-kicker">MORE COMPANY RESEARCH</p><h2 id="sr-more-research-heading">Beyond <em>the directory.</em></h2></div><p>Original analysis of listed companies that do not yet have a Compound stock profile, newest first.</p></div>
+  <ul class="sr-research-list">{% for a in unprofiled_research %}<li><a href="{{ a.url }}"><strong>{{ a.title }}</strong><time datetime="{{ a.date.isoformat() }}">{{ a.date.strftime('%-d %b %Y') }}</time></a></li>{% endfor %}</ul>
+</section>
+{% endif %}
 <section class="sr-method" id="sr-method" aria-labelledby="sr-method-heading"><div><p class="sr-kicker">RESEARCH NOTES</p><h2 id="sr-method-heading">Price is not <em>performance.</em></h2></div><div><p>Share-price charts use TradingView data and may be delayed. Earnings numbers come from dated primary reports and company filings. Fiscal periods, reporting standards and accounting estimates vary, so comparisons require context.</p><p>Compound provides information and research, not personalised investment advice. Read the <a href="/editorial-policy/">editorial policy</a> and explore <a href="/wealth/earnings/">earnings reports</a> or <a href="/pia/">Irish investment accounts</a>.</p></div></section>
 </div>
 <script src="/static/earnings-directory.js?v=20261123-ticker-aliases" defer></script>

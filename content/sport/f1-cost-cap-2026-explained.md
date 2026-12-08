@@ -12,16 +12,17 @@ editorial_review_status: "pending"
 summary: "Formula 1's 2026 financial regulations set a $215m (≈ €199.06m) base cap for relevant team costs, with adjustments and important exclusions. Learn what the limit does and does not cover."
 meta_description: "Formula 1's 2026 financial regulations set a $215m base cap for relevant team costs, with adjustments and important exclusions. Learn what the limit does and does not cover."
 tags: ["f1-finance","formula-1","cost-cap","explainer"]
-hero_image_url: "https://images.pexels.com/photos/29255756/pexels-photo-29255756.jpeg?auto=compress&cs=tinysrgb&w=1600"
-hero_image_alt: "Archival photograph of a Formula 1 pit crew working on a racing car in a garage, November 2024."
-hero_image_credit: "Jonathan Borba / Pexels License (https://www.pexels.com/license/); resized editorial photograph."
-hero_image_source: "https://www.pexels.com/photo/formula-1-pit-crew-working-on-racing-car-29255756/"
+image: "/static/images/sport-covers/f1-cost-cap-2026-explained.jpg"
+social_image: "/static/images/sport-covers/f1-cost-cap-2026-explained.jpg"
+image_alt: "Entrance to the Red Bull Racing factory in Milton Keynes, 6 March 2013; archival photograph of a Formula 1 team headquarters."
+image_credit: "Morio / Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0); resized archival photograph, 6 March 2013."
+image_source: "https://commons.wikimedia.org/wiki/File:Red_Bull_Racing_factory_entrance.jpg"
 require_pinned_hero: true
 sources:
 - title: "FIA 2026 team financial regulations, issue 06, Articles D4–D6"
   url: "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_d_financial_-_f1_teams_-_iss_06_-_2026-04-28.pdf"
 - title: "Cover photograph and licence"
-  url: "https://www.pexels.com/photo/formula-1-pit-crew-working-on-racing-car-29255756/"
+  url: "https://commons.wikimedia.org/wiki/File:Red_Bull_Racing_factory_entrance.jpg"
 - title: "ECB euro foreign exchange reference rates, 4 December 2026"
   url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 ---
@@ -57,4 +58,4 @@ The set of included and excluded activities matters as much as the nominal ceili
 
 The FIA's formal assessment includes reporting, review, adjustments and enforcement provisions. A press estimate of a team's budget is not a compliance determination. For revenue rather than spending, read [F1 constructors' championship prize money in 2026](/sport/formula-1/f1-prize-money-2026/) and [Formula 1 finance](/sport/formula-1/).
 
-*Cover: Archival photograph of a Formula 1 pit crew working on a racing car in a garage, November 2024. Jonathan Borba / Pexels License (https://www.pexels.com/license/); resized editorial photograph. [Original photo](https://www.pexels.com/photo/formula-1-pit-crew-working-on-racing-car-29255756/).*
+*Cover: Entrance to the Red Bull Racing factory in Milton Keynes, 6 March 2013; archival photograph of a Formula 1 team headquarters. Morio / Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0); resized archival photograph, 6 March 2013. [Original photo](https://commons.wikimedia.org/wiki/File:Red_Bull_Racing_factory_entrance.jpg).*

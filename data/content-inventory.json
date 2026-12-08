@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-07",
+  "snapshot_date": "2026-12-08",
   "source": "Compound.ie GitHub publishing files",
   "sections": {
     "articles": [
@@ -958,7 +958,7 @@
         "category": "Wealth",
         "slug": "apple-iphone-services-profit-2026",
         "date": "2026-10-19",
-        "reviewed": "2026-10-20",
+        "reviewed": "",
         "tags": [
           "wealth",
           "stocks",
@@ -1094,6 +1094,25 @@
           "rooflight",
           "home-improvement",
           "ireland"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Australian Open 1 Point Slam Prize Money: Can One Point Win A$1 Million?",
+        "url": "/sport/tennis/australian-open-1-point-slam-prize-money-2027/",
+        "source": "content/sport/australian-open-1-point-slam-prize-money-2027.md",
+        "kind": "Editorial article / guide",
+        "category": "Sport",
+        "slug": "australian-open-1-point-slam-prize-money-2027",
+        "date": "2026-12-08",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "tennis",
+          "australian-open",
+          "1-point-slam",
+          "prize-money",
+          "sport-finance"
         ],
         "status": "published"
       },
@@ -1370,6 +1389,34 @@
           "blue-origin",
           "launch",
           "aerospace"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Blue Origin Raises Over $10 Billion at a $140 Billion-Plus Valuation: Can Jeff Bezos Challenge SpaceX?",
+        "url": "/news/blue-origin-10-billion-funding-140-billion-valuation/",
+        "source": "content/wealth/blue-origin-10-billion-funding-140-billion-valuation.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "blue-origin-10-billion-funding-140-billion-valuation",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "wealth",
+          "company-research",
+          "private-company",
+          "company-blue-origin",
+          "blue-origin",
+          "jeff-bezos",
+          "stock-spcx",
+          "stock-amzn",
+          "stock-nvda",
+          "spacex",
+          "amazon",
+          "nvidia",
+          "openai",
+          "orbital-data-centres"
         ],
         "status": "published"
       },
@@ -3087,6 +3134,26 @@
         "status": "published"
       },
       {
+        "title": "FA Cup Prize Money 2026/27: What Is a Cup Run Worth?",
+        "url": "/sport/football/fa-cup-prize-money-2026-27/",
+        "source": "content/sport/fa-cup-prize-money-2026-27.md",
+        "kind": "Editorial article / guide",
+        "category": "Sport",
+        "slug": "fa-cup-prize-money-2026-27",
+        "date": "2026-12-08",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "football",
+          "fa-cup",
+          "club-finances",
+          "england",
+          "prize-money",
+          "sport-finance"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Ferrous fumarate: which iron blood test am I looking at?",
         "url": "/health/medicines/ferrous-fumarate/",
         "source": "content/health/ferrous-fumarate.md",
@@ -4044,6 +4111,26 @@
           "seai-grant",
           "solar-payback",
           "ireland"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "How Much Could Josh Rock Win at the 2027 World Darts Championship?",
+        "url": "/sport/darts/josh-rock-world-darts-championship-prize-money-2027/",
+        "source": "content/sport/josh-rock-world-darts-championship-prize-money-2027.md",
+        "kind": "Editorial article / guide",
+        "category": "Sport",
+        "slug": "josh-rock-world-darts-championship-prize-money-2027",
+        "date": "2026-12-08",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "darts",
+          "josh-rock",
+          "world-darts-championship",
+          "northern-ireland",
+          "prize-money",
+          "sport-finance"
         ],
         "status": "published"
       },
@@ -5876,6 +5963,26 @@
           "marketing",
           "toys",
           "retail"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Leopardstown Christmas Festival 2026 Prize Money: What Do the Winners Get?",
+        "url": "/sport/business/leopardstown-christmas-festival-prize-money-2026/",
+        "source": "content/sport/leopardstown-christmas-festival-prize-money-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Sport",
+        "slug": "leopardstown-christmas-festival-prize-money-2026",
+        "date": "2026-12-08",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "horse-racing",
+          "leopardstown",
+          "savills-chase",
+          "ireland",
+          "prize-money",
+          "sport-finance"
         ],
         "status": "published"
       },
@@ -8386,6 +8493,26 @@
         "status": "published"
       },
       {
+        "title": "Premier League Darts 2027 Prize Money: What Is a Night Win Worth?",
+        "url": "/sport/darts/premier-league-darts-prize-money-2027/",
+        "source": "content/sport/premier-league-darts-prize-money-2027.md",
+        "kind": "Editorial article / guide",
+        "category": "Sport",
+        "slug": "premier-league-darts-prize-money-2027",
+        "date": "2026-12-08",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "darts",
+          "premier-league-darts",
+          "dublin",
+          "belfast",
+          "prize-money",
+          "sport-finance"
+        ],
+        "status": "published"
+      },
+      {
         "title": "PrepayPower Freezes Winter Energy Prices — But Are Customers Getting a Good Deal?",
         "url": "/news/prepaypower-price-freeze-winter-2026-2027/",
         "source": "content/wealth/prepaypower-price-freeze-winter-2026-2027.md",
@@ -9260,6 +9387,25 @@
         "status": "published"
       },
       {
+        "title": "Snooker Masters 2027 Prize Money: What Does the Winner Get?",
+        "url": "/sport/business/snooker-masters-prize-money-2027/",
+        "source": "content/sport/snooker-masters-prize-money-2027.md",
+        "kind": "Editorial article / guide",
+        "category": "Sport",
+        "slug": "snooker-masters-prize-money-2027",
+        "date": "2026-12-08",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "snooker",
+          "snooker-masters",
+          "alexandra-palace",
+          "prize-money",
+          "sport-finance"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Solar export payments are not being scrapped: what ESB's clarification means",
         "url": "/news/solar-export-payments-ireland-clean-export-guarantee/",
         "source": "content/wealth/solar-export-payments-ireland-clean-export-guarantee.md",
@@ -9852,6 +9998,29 @@
           "WTA",
           "Prize money",
           "2026"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Tesla and SpaceX Call Off Merger Talks: Why Elon Musk's Mega-Deal Collapsed",
+        "url": "/news/tesla-spacex-merger-called-off-december-2026/",
+        "source": "content/wealth/tesla-spacex-merger-called-off-december-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "tesla-spacex-merger-called-off-december-2026",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "tesla",
+          "tsla",
+          "spacex",
+          "spcx",
+          "stocks",
+          "company-research",
+          "mergers",
+          "elon-musk",
+          "ai"
         ],
         "status": "published"
       },
@@ -11091,6 +11260,1713 @@
           "company-research",
           "googl",
           "mag8-analysis"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Abigail Johnson?",
+        "url": "/stocks/profile/abigail-johnson/",
+        "source": "content/wealth/ceo-profile-abigail-johnson.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "abigail-johnson",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Albert Bourla?",
+        "url": "/stocks/profile/albert-bourla/",
+        "source": "content/wealth/ceo-profile-albert-bourla.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "albert-bourla",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "pfe"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Alex Karp?",
+        "url": "/stocks/profile/alex-karp/",
+        "source": "content/wealth/ceo-profile-alex-karp.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "alex-karp",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "pltr"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Ali Ghodsi?",
+        "url": "/stocks/profile/ali-ghodsi/",
+        "source": "content/wealth/ceo-profile-ali-ghodsi.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ali-ghodsi",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "company-databricks"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Andrew Wilson?",
+        "url": "/stocks/profile/andrew-wilson/",
+        "source": "content/wealth/ceo-profile-andrew-wilson.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "andrew-wilson",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Andy Jassy?",
+        "url": "/stocks/profile/andy-jassy/",
+        "source": "content/wealth/ceo-profile-andy-jassy.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "andy-jassy",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "amzn"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Anil Chakravarthy?",
+        "url": "/stocks/profile/anil-chakravarthy/",
+        "source": "content/wealth/ceo-profile-anil-chakravarthy.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "anil-chakravarthy",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "adbe"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Aravind Srinivas?",
+        "url": "/stocks/profile/aravind-srinivas/",
+        "source": "content/wealth/ceo-profile-aravind-srinivas.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "aravind-srinivas",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Ari Emanuel?",
+        "url": "/stocks/profile/ari-emanuel/",
+        "source": "content/wealth/ceo-profile-ari-emanuel.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ari-emanuel",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "tko"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Arvind Krishna?",
+        "url": "/stocks/profile/arvind-krishna/",
+        "source": "content/wealth/ceo-profile-arvind-krishna.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "arvind-krishna",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "ibm"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Bill Ackman?",
+        "url": "/stocks/profile/bill-ackman/",
+        "source": "content/wealth/ceo-profile-bill-ackman.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "bill-ackman",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "stock-ps"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Bill McDermott?",
+        "url": "/stocks/profile/bill-mcdermott/",
+        "source": "content/wealth/ceo-profile-bill-mcdermott.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "bill-mcdermott",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "now"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Brian Armstrong?",
+        "url": "/stocks/profile/brian-armstrong/",
+        "source": "content/wealth/ceo-profile-brian-armstrong.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "brian-armstrong",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "coin"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Brian Chesky?",
+        "url": "/stocks/profile/brian-chesky/",
+        "source": "content/wealth/ceo-profile-brian-chesky.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "brian-chesky",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "abnb"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Brian Moynihan?",
+        "url": "/stocks/profile/brian-moynihan/",
+        "source": "content/wealth/ceo-profile-brian-moynihan.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "brian-moynihan",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "bac"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Brian Niccol?",
+        "url": "/stocks/profile/brian-niccol/",
+        "source": "content/wealth/ceo-profile-brian-niccol.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "brian-niccol",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "sbux"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Brian Roberts?",
+        "url": "/stocks/profile/brian-roberts/",
+        "source": "content/wealth/ceo-profile-brian-roberts.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "brian-roberts",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "cmcsa"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Brian Schimpf?",
+        "url": "/stocks/profile/brian-schimpf/",
+        "source": "content/wealth/ceo-profile-brian-schimpf.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "brian-schimpf",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "company-anduril"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Charlie Scharf?",
+        "url": "/stocks/profile/charlie-scharf/",
+        "source": "content/wealth/ceo-profile-charlie-scharf.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "charlie-scharf",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "wfc"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Chris Cocks?",
+        "url": "/stocks/profile/chris-cocks/",
+        "source": "content/wealth/ceo-profile-chris-cocks.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "chris-cocks",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "has"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Chris Kempczinski?",
+        "url": "/stocks/profile/chris-kempczinski/",
+        "source": "content/wealth/ceo-profile-chris-kempczinski.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "chris-kempczinski",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "mcd"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Chuck Robbins?",
+        "url": "/stocks/profile/chuck-robbins/",
+        "source": "content/wealth/ceo-profile-chuck-robbins.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "chuck-robbins",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "csco"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Clay Magouyrk?",
+        "url": "/stocks/profile/clay-magouyrk/",
+        "source": "content/wealth/ceo-profile-clay-magouyrk.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "clay-magouyrk",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "orcl"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Cristiano Amon?",
+        "url": "/stocks/profile/cristiano-amon/",
+        "source": "content/wealth/ceo-profile-cristiano-amon.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "cristiano-amon",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "qcom"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Dan Schulman?",
+        "url": "/stocks/profile/dan-schulman/",
+        "source": "content/wealth/ceo-profile-dan-schulman.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "dan-schulman",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "vz"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Dana White?",
+        "url": "/stocks/profile/dana-white/",
+        "source": "content/wealth/ceo-profile-dana-white.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "dana-white",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "tko"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Dara Khosrowshahi?",
+        "url": "/stocks/profile/dara-khosrowshahi/",
+        "source": "content/wealth/ceo-profile-dara-khosrowshahi.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "dara-khosrowshahi",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "uber"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Dario Amodei?",
+        "url": "/stocks/profile/dario-amodei/",
+        "source": "content/wealth/ceo-profile-dario-amodei.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "dario-amodei",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "stock-ant",
+          "company-anthropic"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Darren Woods?",
+        "url": "/stocks/profile/darren-woods/",
+        "source": "content/wealth/ceo-profile-darren-woods.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "darren-woods",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "xom"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Dave Limp?",
+        "url": "/stocks/profile/dave-limp/",
+        "source": "content/wealth/ceo-profile-dave-limp.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "dave-limp",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "company-blue-origin"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is David Baszucki?",
+        "url": "/stocks/profile/david-baszucki/",
+        "source": "content/wealth/ceo-profile-david-baszucki.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "david-baszucki",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is David Ellison?",
+        "url": "/stocks/profile/david-ellison/",
+        "source": "content/wealth/ceo-profile-david-ellison.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "david-ellison",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is David Joyner?",
+        "url": "/stocks/profile/david-joyner/",
+        "source": "content/wealth/ceo-profile-david-joyner.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "david-joyner",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "cvs"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is David Ricks?",
+        "url": "/stocks/profile/david-ricks/",
+        "source": "content/wealth/ceo-profile-david-ricks.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "david-ricks",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "lly"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is David Solomon?",
+        "url": "/stocks/profile/david-solomon/",
+        "source": "content/wealth/ceo-profile-david-solomon.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "david-solomon",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "gs"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is David Zaslav?",
+        "url": "/stocks/profile/david-zaslav/",
+        "source": "content/wealth/ceo-profile-david-zaslav.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "david-zaslav",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Dylan Field?",
+        "url": "/stocks/profile/dylan-field/",
+        "source": "content/wealth/ceo-profile-dylan-field.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "dylan-field",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Ed Bastian?",
+        "url": "/stocks/profile/ed-bastian/",
+        "source": "content/wealth/ceo-profile-ed-bastian.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ed-bastian",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "dal"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Elliott Hill?",
+        "url": "/stocks/profile/elliott-hill/",
+        "source": "content/wealth/ceo-profile-elliott-hill.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "elliott-hill",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "nke"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Elon Musk?",
+        "url": "/stocks/profile/elon-musk/",
+        "source": "content/wealth/ceo-profile-elon-musk.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "elon-musk",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "tsla",
+          "stock-spcx",
+          "company-neuralink"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Emma Grede?",
+        "url": "/stocks/profile/emma-grede/",
+        "source": "content/wealth/ceo-profile-emma-grede.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "emma-grede",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Evan Spiegel?",
+        "url": "/stocks/profile/evan-spiegel/",
+        "source": "content/wealth/ceo-profile-evan-spiegel.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "evan-spiegel",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is George Kurtz?",
+        "url": "/stocks/profile/george-kurtz/",
+        "source": "content/wealth/ceo-profile-george-kurtz.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "george-kurtz",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "crwd"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Greg Abel?",
+        "url": "/stocks/profile/greg-abel/",
+        "source": "content/wealth/ceo-profile-greg-abel.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "greg-abel",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "brk-b"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Greg Peters?",
+        "url": "/stocks/profile/greg-peters/",
+        "source": "content/wealth/ceo-profile-greg-peters.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "greg-peters",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "nflx"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Gwyneth Paltrow?",
+        "url": "/stocks/profile/gwyneth-paltrow/",
+        "source": "content/wealth/ceo-profile-gwyneth-paltrow.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "gwyneth-paltrow",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Henrique Braun?",
+        "url": "/stocks/profile/henrique-braun/",
+        "source": "content/wealth/ceo-profile-henrique-braun.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "henrique-braun",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "ko"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Hock Tan?",
+        "url": "/stocks/profile/hock-tan/",
+        "source": "content/wealth/ceo-profile-hock-tan.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "hock-tan",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "avgo"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Ilya Sutskever?",
+        "url": "/stocks/profile/ilya-sutskever/",
+        "source": "content/wealth/ceo-profile-ilya-sutskever.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ilya-sutskever",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Jack Dorsey?",
+        "url": "/stocks/profile/jack-dorsey/",
+        "source": "content/wealth/ceo-profile-jack-dorsey.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "jack-dorsey",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "xyz"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Jamie Dimon?",
+        "url": "/stocks/profile/jamie-dimon/",
+        "source": "content/wealth/ceo-profile-jamie-dimon.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "jamie-dimon",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "jpm"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Jane Fraser?",
+        "url": "/stocks/profile/jane-fraser/",
+        "source": "content/wealth/ceo-profile-jane-fraser.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "jane-fraser",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "c"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Jensen Huang?",
+        "url": "/stocks/profile/jensen-huang/",
+        "source": "content/wealth/ceo-profile-jensen-huang.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "jensen-huang",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "nvda"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Jim Farley?",
+        "url": "/stocks/profile/jim-farley/",
+        "source": "content/wealth/ceo-profile-jim-farley.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "jim-farley",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "f"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Joaquin Duato?",
+        "url": "/stocks/profile/joaquin-duato/",
+        "source": "content/wealth/ceo-profile-joaquin-duato.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "joaquin-duato",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "jnj"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is John Furner?",
+        "url": "/stocks/profile/john-furner/",
+        "source": "content/wealth/ceo-profile-john-furner.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "john-furner",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "wmt"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is John Ternus?",
+        "url": "/stocks/profile/john-ternus/",
+        "source": "content/wealth/ceo-profile-john-ternus.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "john-ternus",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "aapl"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Josh D’Amaro?",
+        "url": "/stocks/profile/josh-damaro/",
+        "source": "content/wealth/ceo-profile-josh-damaro.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "josh-damaro",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "dis"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Kelly Ortberg?",
+        "url": "/stocks/profile/kelly-ortberg/",
+        "source": "content/wealth/ceo-profile-kelly-ortberg.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "kelly-ortberg",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "ba"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Ken Griffin?",
+        "url": "/stocks/profile/ken-griffin/",
+        "source": "content/wealth/ceo-profile-ken-griffin.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ken-griffin",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Larry Culp?",
+        "url": "/stocks/profile/larry-culp/",
+        "source": "content/wealth/ceo-profile-larry-culp.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "larry-culp",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "ge"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Larry Fink?",
+        "url": "/stocks/profile/larry-fink/",
+        "source": "content/wealth/ceo-profile-larry-fink.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "larry-fink",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "blk"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Lip-Bu Tan?",
+        "url": "/stocks/profile/lip-bu-tan/",
+        "source": "content/wealth/ceo-profile-lip-bu-tan.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "lip-bu-tan",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "intc"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Lisa Su?",
+        "url": "/stocks/profile/lisa-su/",
+        "source": "content/wealth/ceo-profile-lisa-su.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "lisa-su",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "amd"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Marc Benioff?",
+        "url": "/stocks/profile/marc-benioff/",
+        "source": "content/wealth/ceo-profile-marc-benioff.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "marc-benioff",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "crm"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Mark Zuckerberg?",
+        "url": "/stocks/profile/mark-zuckerberg/",
+        "source": "content/wealth/ceo-profile-mark-zuckerberg.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "mark-zuckerberg",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "meta"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Martina Cheung?",
+        "url": "/stocks/profile/martina-cheung/",
+        "source": "content/wealth/ceo-profile-martina-cheung.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "martina-cheung",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "spgi"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Marvin Ellison?",
+        "url": "/stocks/profile/marvin-ellison/",
+        "source": "content/wealth/ceo-profile-marvin-ellison.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "marvin-ellison",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "low"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Mary Barra?",
+        "url": "/stocks/profile/mary-barra/",
+        "source": "content/wealth/ceo-profile-mary-barra.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "mary-barra",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "gm"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Michael Dell?",
+        "url": "/stocks/profile/michael-dell/",
+        "source": "content/wealth/ceo-profile-michael-dell.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "michael-dell",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "dell"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Michael Fiddelke?",
+        "url": "/stocks/profile/michael-fiddelke/",
+        "source": "content/wealth/ceo-profile-michael-fiddelke.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "michael-fiddelke",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "tgt"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Michael Rubin?",
+        "url": "/stocks/profile/michael-rubin/",
+        "source": "content/wealth/ceo-profile-michael-rubin.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "michael-rubin",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Mike Wirth?",
+        "url": "/stocks/profile/mike-wirth/",
+        "source": "content/wealth/ceo-profile-mike-wirth.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "mike-wirth",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "cvx"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Mira Murati?",
+        "url": "/stocks/profile/mira-murati/",
+        "source": "content/wealth/ceo-profile-mira-murati.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "mira-murati",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Nikesh Arora?",
+        "url": "/stocks/profile/nikesh-arora/",
+        "source": "content/wealth/ceo-profile-nikesh-arora.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "nikesh-arora",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "panw"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Palmer Luckey?",
+        "url": "/wealth/who-is-palmer-luckey/",
+        "source": "content/wealth/who-is-palmer-luckey.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "who-is-palmer-luckey",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "founder-profile",
+          "technology",
+          "company-research",
+          "palmer-luckey",
+          "oculus",
+          "anduril",
+          "modretro",
+          "erebor",
+          "warhound",
+          "slab"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Patrick Collison?",
+        "url": "/stocks/profile/patrick-collison/",
+        "source": "content/wealth/ceo-profile-patrick-collison.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "patrick-collison",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "company-stripe"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Peter Beck?",
+        "url": "/stocks/profile/peter-beck/",
+        "source": "content/wealth/ceo-profile-peter-beck.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "peter-beck",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Ramon Laguarta?",
+        "url": "/stocks/profile/ramon-laguarta/",
+        "source": "content/wealth/ceo-profile-ramon-laguarta.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ramon-laguarta",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "pep"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Richard McPhail?",
+        "url": "/stocks/profile/richard-mcphail/",
+        "source": "content/wealth/ceo-profile-richard-mcphail.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "richard-mcphail",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "hd"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Robert Isom?",
+        "url": "/stocks/profile/robert-isom/",
+        "source": "content/wealth/ceo-profile-robert-isom.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "robert-isom",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Ron Vachris?",
+        "url": "/stocks/profile/ron-vachris/",
+        "source": "content/wealth/ceo-profile-ron-vachris.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ron-vachris",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "cost"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Ryan Cohen?",
+        "url": "/stocks/profile/ryan-cohen/",
+        "source": "content/wealth/ceo-profile-ryan-cohen.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ryan-cohen",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Sam Altman?",
+        "url": "/stocks/profile/sam-altman/",
+        "source": "content/wealth/ceo-profile-sam-altman.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "sam-altman",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "company-openai"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Satya Nadella?",
+        "url": "/stocks/profile/satya-nadella/",
+        "source": "content/wealth/ceo-profile-satya-nadella.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "satya-nadella",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "msft"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Scott Boatwright?",
+        "url": "/stocks/profile/scott-boatwright/",
+        "source": "content/wealth/ceo-profile-scott-boatwright.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "scott-boatwright",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "cmg"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Scott Kirby?",
+        "url": "/stocks/profile/scott-kirby/",
+        "source": "content/wealth/ceo-profile-scott-kirby.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "scott-kirby",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "ual"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Sridhar Ramaswamy?",
+        "url": "/stocks/profile/sridhar-ramaswamy/",
+        "source": "content/wealth/ceo-profile-sridhar-ramaswamy.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "sridhar-ramaswamy",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Stephen Hemsley?",
+        "url": "/stocks/profile/stephen-hemsley/",
+        "source": "content/wealth/ceo-profile-stephen-hemsley.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "stephen-hemsley",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "unh"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Stephen Schwarzman?",
+        "url": "/stocks/profile/stephen-schwarzman/",
+        "source": "content/wealth/ceo-profile-stephen-schwarzman.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "stephen-schwarzman",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "bx"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Steve Huffman?",
+        "url": "/stocks/profile/steve-huffman/",
+        "source": "content/wealth/ceo-profile-steve-huffman.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "steve-huffman",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "rddt"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Strauss Zelnick?",
+        "url": "/stocks/profile/strauss-zelnick/",
+        "source": "content/wealth/ceo-profile-strauss-zelnick.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "strauss-zelnick",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "ttwo"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Stéphane Bancel?",
+        "url": "/stocks/profile/stephane-bancel/",
+        "source": "content/wealth/ceo-profile-stephane-bancel.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "stephane-bancel",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "mrna"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Sundar Pichai?",
+        "url": "/stocks/profile/sundar-pichai/",
+        "source": "content/wealth/ceo-profile-sundar-pichai.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "sundar-pichai",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "googl"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Ted Pick?",
+        "url": "/stocks/profile/ted-pick/",
+        "source": "content/wealth/ceo-profile-ted-pick.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ted-pick",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "ms"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Ted Sarandos?",
+        "url": "/stocks/profile/ted-sarandos/",
+        "source": "content/wealth/ceo-profile-ted-sarandos.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ted-sarandos",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "nflx"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Tim Sweeney?",
+        "url": "/stocks/profile/tim-sweeney/",
+        "source": "content/wealth/ceo-profile-tim-sweeney.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "tim-sweeney",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "company-epic-games"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Tony Xu?",
+        "url": "/stocks/profile/tony-xu/",
+        "source": "content/wealth/ceo-profile-tony-xu.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "tony-xu",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "dash"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Travis Kalanick?",
+        "url": "/stocks/profile/travis-kalanick/",
+        "source": "content/wealth/ceo-profile-travis-kalanick.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "travis-kalanick",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Vlad Tenev?",
+        "url": "/stocks/profile/vlad-tenev/",
+        "source": "content/wealth/ceo-profile-vlad-tenev.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "vlad-tenev",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research",
+          "hood"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Who is Ynon Kreiz?",
+        "url": "/stocks/profile/ynon-kreiz/",
+        "source": "content/wealth/ceo-profile-ynon-kreiz.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ynon-kreiz",
+        "date": "2026-12-07",
+        "reviewed": "",
+        "tags": [
+          "evergreen",
+          "ceo-profile",
+          "company-research"
         ],
         "status": "published"
       },
@@ -13162,6 +15038,12 @@
       {
         "title": "Boxing",
         "url": "/sport/boxing/",
+        "source": "compound/site/build.py",
+        "kind": "Hub / landing page"
+      },
+      {
+        "title": "CEO Profiles",
+        "url": "/stocks/profile/",
         "source": "compound/site/build.py",
         "kind": "Hub / landing page"
       },
@@ -16158,6 +18040,14 @@
         "origin": "S&P reference list"
       },
       {
+        "title": "Pershing Square (PS) Stock Research",
+        "url": "/stocks/ps/",
+        "source": "content/company-watchlist.json",
+        "kind": "Public-company profile",
+        "ticker": "PS",
+        "origin": "Additional listed company"
+      },
+      {
         "title": "Pfizer (PFE) Stock",
         "url": "/stocks/pfe/",
         "source": "content/earnings-sp500.json",
@@ -16414,6 +18304,14 @@
         "origin": "S&P reference list"
       },
       {
+        "title": "Rocket Companies (RKT) Stock",
+        "url": "/stocks/rkt/",
+        "source": "content/earnings-sp500.json",
+        "kind": "Public-company profile",
+        "ticker": "RKT",
+        "origin": "S&P reference list"
+      },
+      {
         "title": "Rockwell Automation (ROK) Stock",
         "url": "/stocks/rok/",
         "source": "content/earnings-sp500.json",
@@ -16531,6 +18429,14 @@
         "source": "content/earnings-sp500.json",
         "kind": "Public-company profile",
         "ticker": "NOW",
+        "origin": "S&P reference list"
+      },
+      {
+        "title": "SharkNinja (SN) Stock",
+        "url": "/stocks/sn/",
+        "source": "content/earnings-sp500.json",
+        "kind": "Public-company profile",
+        "ticker": "SN",
         "origin": "S&P reference list"
       },
       {
