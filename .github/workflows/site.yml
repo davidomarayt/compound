@@ -5,7 +5,7 @@ name: site
 on:
   push:
     branches: ["claude/clever-babbage-uibieq"]
-    paths: ["content/**", "compound/site/**", "scripts/news_images.py", "scripts/render_editorial_heroes.py", "scripts/verify_solar_mobile.py", "scripts/verify_private_company_live.py", "scripts/verify_finance_discovery.py", "tests/test_finance_discovery.py", "tests/test_verify_finance_discovery.py", ".github/workflows/site.yml"]
+    paths: ["scripts/optimise_pages_payload.py", "tests/test_optimise_pages_payload.py", "content/**", "compound/site/**", "scripts/news_images.py", "scripts/render_editorial_heroes.py", "scripts/verify_solar_mobile.py", "scripts/verify_private_company_live.py", "scripts/verify_finance_discovery.py", "tests/test_finance_discovery.py", "tests/test_verify_finance_discovery.py", ".github/workflows/site.yml"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -86,6 +86,17 @@ jobs:
           SITE_BASE_URL: https://compound.ie
           PREVIEW_BASE_URL: https://compound.ie
           COMPOUND_ARTICLE_CACHE_DIR: .cache/compound-article-html
+      - name: Test Pages payload optimisation and quality guards
+        run: python -m pytest -q tests/test_optimise_pages_payload.py
+      - name: Restore publication-only optimised image cache
+        uses: actions/cache@v4
+        with:
+          path: .cache/pages-assets
+          key: pages-assets-${{ runner.os }}-${{ hashFiles('scripts/optimise_pages_payload.py') }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            pages-assets-${{ runner.os }}-${{ hashFiles('scripts/optimise_pages_payload.py') }}-
+      - name: Audit and optimise the Pages payload before publication checks
+        run: python scripts/optimise_pages_payload.py --root public --cache .cache/pages-assets
       - name: Verify site-wide advertising switch and retained ads.txt
         run: python scripts/verify_advertising_switch.py
       - name: Verify private-company launch, ads, documentary photos and social metadata
