@@ -90,4 +90,4 @@ It would weaken if market rates fall well below the 4% that most contracts now e
 
 HealthEquity has a large, growing account base and a deliberately laddered cash book. For now, though, its revenue growth depends more on the price of money than on the amount of cash it holds.
 
-For background on US rate moves, read [what the Fed's September rate rise could mean for Ireland](/wealth/fed-rate-hike-ireland-september-2026/), and explore more company filings in Compound's [earnings hub](/wealth/earnings/).
+For background on US rate moves, read [what the Fed's September rate rise could mean for Ireland](/news/fed-rate-hike-ireland-september-2026/), and explore more company filings in Compound's [earnings hub](/wealth/earnings/).
