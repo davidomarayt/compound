@@ -128,7 +128,9 @@ def encode(original: Image.Image, quality: int) -> bytes:
             kwargs[key] = original.info[key]
     if original.format == "JPEG":
         kwargs.update(optimize=True, progressive=True)
-        sampling = JpegImagePlugin.get_sampling(original)
+        sampling = original.info.get("_pages_resize_sampling", JpegImagePlugin.get_sampling(original))
+        if "_pages_resize_sampling" in original.info and quality >= 94:
+            sampling = 0
         if sampling >= 0:
             kwargs["subsampling"] = sampling
     else:
@@ -184,6 +186,8 @@ def cover_reference(original: Image.Image, target: tuple[int, int]) -> Image.Ima
     reference = original.resize(target, Image.Resampling.LANCZOS, reducing_gap=3.0)
     reference.format = fmt
     reference.info = metadata
+    if fmt == "JPEG":
+        reference.info["_pages_resize_sampling"] = JpegImagePlugin.get_sampling(original)
     return reference
 
 
@@ -197,7 +201,13 @@ def optimise_one(path: Path, cache: Path | None = None) -> tuple[str, int]:
     # Discover images already have exact SEO dimensions. Do not downsample.
     if not is_cover and old_size <= threshold:
         return "small", 0
-    with Image.open(path) as original:
+    try:
+        opened = Image.open(path)
+    except (OSError, Image.DecompressionBombError):
+        # Some pre-existing specialist assets are intentionally served as-is.
+        # Leave them intact, and surface oversized exceptions in the audit.
+        return "protected", 0
+    with opened as original:
         # Do not change alpha, animations, non-RGB or mismatched extensions.
         if (original.format != fmt or original.mode != "RGB"
                 or getattr(original, "is_animated", False)):
