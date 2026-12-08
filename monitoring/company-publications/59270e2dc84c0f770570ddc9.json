@@ -76,8 +76,8 @@
     "note": "Downloaded 1280px Commons thumbnail; illustrative, labelled as not a Credo product.",
     "original_visually_inspected": true,
     "final_asset_visually_inspected": true,
-    "rendered_cover_verified": false,
-    "rendered_social_verified": false
+    "rendered_cover_verified": true,
+    "rendered_social_verified": true
   },
   "checks": {
     "local_photo_metadata": "complete",
@@ -86,11 +86,27 @@
     "social_posting": "disabled",
     "stock_profile": "No current profile exists; none invented."
   },
-  "status": "pr_open_pending_merge",
-  "publication_state": "pending",
-  "verified_live": false,
+  "status": "published_verified_live",
+  "publication_state": "published",
+  "verified_live": true,
   "human_reviewed": false,
   "editorial_review_status": "pending",
-  "new_articles_published": 0,
-  "article_sha256": "a940619703dfc194a0ea3f6c4359e74a2ed8042dcee9d5efc01966efcb81fb55"
+  "new_articles_published": 1,
+  "article_sha256": "a940619703dfc194a0ea3f6c4359e74a2ed8042dcee9d5efc01966efcb81fb55",
+  "publication_evidence": {
+    "pull_request": "https://github.com/davidomarayt/compound/pull/473",
+    "reviewed_head_sha": "fccd777683cacb9095d00f229e3e6f4585d68c00",
+    "production_merge_sha": "aedfe6819784e3a80d34a32aca3c29a50e4fe0d2",
+    "exact_head_ci_result": "success (test, performance)",
+    "site_run": 48039618686,
+    "site_result": "success"
+  },
+  "live_verification": {
+    "checked_at": "2026-12-08T10:45Z",
+    "canonical_url_status": 200,
+    "cover": "/static/images/evergreen/credo-customer-concentration-stock-compensation.jpg returns 200",
+    "og_image": "https://compound.ie/static/discover/credo-customer-concentration-stock-compensation-16x9.webp returns 200",
+    "ad_loader": "adsbygoogle.js loader present",
+    "stocks_directory_listing": "listed on /stocks/ research list"
+  }
 }
