@@ -39,14 +39,17 @@ def test_independent_decisions_match_historical_queue_without_hiding_other_items
     original = json.loads((ROOT / "monitoring/global-earnings-review.json").read_text())
     decision_data = json.loads((ROOT / "monitoring/global-earnings-decisions.json").read_text())
     audit = json.loads((ROOT / "monitoring/global-earnings-triage-2026-12-06.json").read_text())
-    known = {item["id"] for item in original["pending_review"]}
+    live_pending = {item["id"] for item in original["pending_review"]}
     historical = {item["id"] for item in audit["items"]}
     done = set(decision_data["decisions"])
+    # The live queue keeps growing as the monitor discovers new filings, so
+    # pin the 6 December audit's 32 open items rather than the live count.
+    known = historical - done
     assert len(known) == 32
     assert len(historical) == 42
     assert len(done) == 10
-    assert not (done & known)
-    assert known | done == historical
+    assert not (done & live_pending)
+    assert known <= live_pending
     assert audit["totals"]["discovered"] == 42
     assert audit["totals"]["closed"] == 10
     assert audit["totals"]["pending"] == 32
@@ -54,7 +57,9 @@ def test_independent_decisions_match_historical_queue_without_hiding_other_items
 
     # Recreate the historical 42-item input, then confirm a rerun retires
     # precisely the ten reviewed IDs without disturbing the other 32.
-    historical_queue = {**original, "pending_review": original["pending_review"] + [
+    historical_queue = {**original, "pending_review": [
+        item for item in original["pending_review"] if item["id"] in known
+    ] + [
         {"id": item["id"], "slug": item["slug"], "company": item["company"],
          "title": item["document_title"], "source": "SEC EDGAR",
          "filed": item["source_date"], "url": item["source_url"]}
