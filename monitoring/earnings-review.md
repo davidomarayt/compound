@@ -1,10 +1,10 @@
 # Compound company review queue
 
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 - 502 saved profiles checked against structural and issuer rules.
-- 230 existing company articles; 157 mapped to monitored issuers.
-- 225 pending review items; 13 recorded decisions.
+- 336 existing company articles; 231 mapped to monitored issuers.
+- 334 pending review items; 13 recorded decisions.
 
 This is a review queue, not a claim that every figure or source has been independently verified.
 The existing SEC monitor updates company datasets. This job never edits or publishes articles.
@@ -101,6 +101,14 @@ Files: `content/wealth/shopify-merchant-sales-cash-flow.md`
 
 ### UNMAPPED · article_mapping · medium
 
+ID: `2056efb8d7e89160b2cd445b`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-tim-sweeney.md`
+
+### UNMAPPED · article_mapping · medium
+
 ID: `22f61eb2c07d128d93b56315`
 
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
@@ -125,6 +133,22 @@ Files: `content/wealth/openai-cisco-shirudo-runtime-patch-cost.md`
 
 ### UNMAPPED · article_mapping · medium
 
+ID: `27ca71738244b4131630f27c`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-david-zaslav.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `2b88adfe89258a3bb6310599`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-david-ellison.md`
+
+### UNMAPPED · article_mapping · medium
+
 ID: `3b7738537cea9953bd513d1b`
 
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
@@ -133,11 +157,59 @@ Files: `content/wealth/databricks-cross-regulatory-cloud-sharing-governance-econ
 
 ### UNMAPPED · article_mapping · medium
 
+ID: `439efb65111d60b9d20e0ac7`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/openai-california-government-ai-procurement.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `45a4f90bbf47544d539eb92f`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/revolut-uk-savings-promotion-deposit-retention.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `46e93d1bcd39b1275d35ded5`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-gwyneth-paltrow.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `48757bb6132a1dee1b806968`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-emma-grede.md`
+
+### UNMAPPED · article_mapping · medium
+
 ID: `4918cf382a466e5e7b738dad`
 
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
 
 Files: `content/wealth/zoom-enterprise-growth-capital-returns.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `4b186fda6f4086890b596d8b`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-sam-altman.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `4c77164980cab475f1de8d80`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-andrew-wilson.md`
 
 ### UNMAPPED · article_mapping · medium
 
@@ -154,6 +226,14 @@ ID: `56253cc2bcf7e804d854993d`
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
 
 Files: `content/wealth/openai-chatgpt-shared-usage-allowance-codex-metering-economics.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `586a1ad4ba53b3c1e1dae917`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-mira-murati.md`
 
 ### UNMAPPED · article_mapping · medium
 
@@ -221,11 +301,35 @@ Files: `content/wealth/databricks-gemini-4-promotion-ends-ai-gateway-pricing.md`
 
 ### UNMAPPED · article_mapping · medium
 
+ID: `62c455d00a431ca53ece8954`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-ryan-cohen.md`
+
+### UNMAPPED · article_mapping · medium
+
 ID: `63e79d1c034b7d9a1b8647cb`
 
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
 
 Files: `content/wealth/canva-ai-controls-opt-out-creator-economics.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `64a7391f1d29b7bbe605e33c`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-ali-ghodsi.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `677891ef339081c7c2cc7088`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/credo-customer-concentration-stock-compensation.md`
 
 ### UNMAPPED · article_mapping · medium
 
@@ -242,6 +346,14 @@ ID: `69e3350d92b48150ecccb7f5`
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
 
 Files: `content/wealth/bj-membership-margin-capex.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `6d2a5b3e88e740fbfb4b18eb`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-dave-limp.md`
 
 ### UNMAPPED · article_mapping · medium
 
@@ -277,6 +389,22 @@ Files: `content/wealth/blue-origin-new-glenn-valve-fix-launch-economics.md`
 
 ### UNMAPPED · article_mapping · medium
 
+ID: `73e2b308717ea60fbca59358`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/warhound-company-valuation-funding.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `7665a974659b853a7483a918`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-dylan-field.md`
+
+### UNMAPPED · article_mapping · medium
+
 ID: `77335c42715f2f1d0aa7328b`
 
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
@@ -309,6 +437,14 @@ Files: `content/wealth/openai-private-inference-confidential-computing-enterpris
 
 ### UNMAPPED · article_mapping · medium
 
+ID: `8431447499a5b5dfd4c69f77`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-sridhar-ramaswamy.md`
+
+### UNMAPPED · article_mapping · medium
+
 ID: `86f591b7d64f5978774c93ff`
 
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
@@ -322,6 +458,14 @@ ID: `8bb520030ff066c827c2d062`
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
 
 Files: `content/wealth/blue-origin-google-suncatcher-new-glenn-launch-economics.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `8d622d496188a6644d439355`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-aravind-srinivas.md`
 
 ### UNMAPPED · article_mapping · medium
 
@@ -365,6 +509,14 @@ Files: `content/wealth/openai-usage-policy-intermediaries-approval-ai-business-r
 
 ### UNMAPPED · article_mapping · medium
 
+ID: `954a0ff385947f6cea06eecf`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-michael-rubin.md`
+
+### UNMAPPED · article_mapping · medium
+
 ID: `97b2e1be6ce5ff5a18773f98`
 
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
@@ -389,6 +541,14 @@ Files: `content/wealth/openai-openworks-small-business-ai-subsidy-economics.md`
 
 ### UNMAPPED · article_mapping · medium
 
+ID: `a40f4eb4f8bc493bb20b5d75`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-brian-schimpf.md`
+
+### UNMAPPED · article_mapping · medium
+
 ID: `a43e76f67d7941fc6a904ed4`
 
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
@@ -402,6 +562,14 @@ ID: `a5552d6fe7430733620e939e`
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
 
 Files: `content/wealth/openai-frontier-model-demand-revenue.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `a921dadbf462784eeb6fdf76`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-patrick-collison.md`
 
 ### UNMAPPED · article_mapping · medium
 
@@ -421,6 +589,22 @@ Files: `content/wealth/stripe-deel-card-stablecoin-contractor-spending-economics
 
 ### UNMAPPED · article_mapping · medium
 
+ID: `addd692631d1e823fbae382e`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-abigail-johnson.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `aed8721d3f50bc2771797104`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-bill-ackman.md`
+
+### UNMAPPED · article_mapping · medium
+
 ID: `af2dd9fcb66df6b5b3722222`
 
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
@@ -434,6 +618,14 @@ ID: `b4393fc1634cd572a0ade2b7`
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
 
 Files: `content/wealth/chagee-company-owned-store-growth.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `b457bc3e906bfe4a4f4888ea`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/argan-backlog-customer-cash.md`
 
 ### UNMAPPED · article_mapping · medium
 
@@ -453,11 +645,43 @@ Files: `content/wealth/stripe-valuation-ipo.md`
 
 ### UNMAPPED · article_mapping · medium
 
+ID: `bc174c99af92254b50218b53`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-ilya-sutskever.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `bdc6d93e2cb83fad98ec4af7`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-evan-spiegel.md`
+
+### UNMAPPED · article_mapping · medium
+
 ID: `bf32cc1e6b8a432426e29125`
 
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
 
 Files: `content/wealth/openai-healthcare-api-economics.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `bfbf2be90eba3a892584e249`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-robert-isom.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `c0e501323bdf16e0772aab90`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/healthequity-hsa-cash-yield-repricing.md`
 
 ### UNMAPPED · article_mapping · medium
 
@@ -485,6 +709,22 @@ Files: `content/wealth/dycom-receivables-cash-conversion.md`
 
 ### UNMAPPED · article_mapping · medium
 
+ID: `d682a9b095d5ab1da4e8e293`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-ken-griffin.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `d84deff2058de5520408af83`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-peter-beck.md`
+
+### UNMAPPED · article_mapping · medium
+
 ID: `db2f004713638d126726a1ff`
 
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
@@ -506,6 +746,14 @@ ID: `e59ed5dbd3c1661e3a390b2a`
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
 
 Files: `content/wealth/openai-chatgpt-space-plus-rollout-collaboration-economics.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `e899c09c262f65b0b033fd33`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-david-baszucki.md`
 
 ### UNMAPPED · article_mapping · medium
 
@@ -586,6 +834,14 @@ ID: `f3e2945ee93c4eb8f6e8d274`
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
 
 Files: `content/wealth/li-auto-pricing-mix-deliveries-cash-flow.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `fd58f8920572c7ae67482bd6`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-ynon-kreiz.md`
 
 ### UNMAPPED · article_mapping · medium
 
@@ -935,6 +1191,22 @@ Files: `content/wealth/walmart-profit-mix-capex-cash.md`, `content/earnings-prof
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm · Q3 FY2027 · period end 2026-10-31 · filed 2026-11-30
 
+### RKT · coverage_check · medium
+
+ID: `68be82dd5f27b1e9d4490051`
+
+No saved profile for an active issuer. Check ingestion and official filings; never fill gaps with estimates.
+
+Files: `content/earnings-profiles/rkt.json`
+
+### SN · coverage_check · medium
+
+ID: `d69b6a1b24749b88c50c5f9e`
+
+No saved profile for an active issuer. Check ingestion and official filings; never fill gaps with estimates.
+
+Files: `content/earnings-profiles/sn.json`
+
 ### A · article_review · low
 
 ID: `6c479749e6d6fc76398c3687`
@@ -985,6 +1257,26 @@ Files: `content/wealth/apple-vendor-receivables-concentration.md`, `content/earn
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm · FY FY2026 · period end 2026-09-26 · filed 2026-11-03
 
+### AAPL · article_review · low
+
+ID: `c32cbd11d1ff4a109dc4d6e2`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-john-ternus.md`, `content/earnings-profiles/aapl.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm · FY FY2026 · period end 2026-09-26 · filed 2026-11-03
+
+### ABNB · article_review · low
+
+ID: `3b513049f1a1b6653940f4a1`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-brian-chesky.md`, `content/earnings-profiles/abnb.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/abnb-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-05
+
 ### ABNB · article_review · low
 
 ID: `6275f266037381958b0b19bb`
@@ -994,6 +1286,16 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/airbnb-bookings-free-cash-flow.md`, `content/earnings-profiles/abnb.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/abnb-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-05
+
+### ADBE · article_review · low
+
+ID: `4660dad4a5681689155ea1b3`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-anil-chakravarthy.md`, `content/earnings-profiles/adbe.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm · Q3 FY2026 · period end 2026-08-28 · filed 2026-09-22
 
 ### ADI · article_review · low
 
@@ -1014,6 +1316,16 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/autodesk-maintainx-goodwill-financing.md`, `content/earnings-profiles/adsk.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/769397/000076939726000071/adsk-20261031.htm · Q3 FY2027 · period end 2026-10-31 · filed 2026-11-25
+
+### AMD · article_review · low
+
+ID: `484e2b2e6aaac6f55194274a`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-lisa-su.md`, `content/earnings-profiles/amd.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm · Q3 FY2026 · period end 2026-09-26 · filed 2026-11-04
 
 ### AMZN · article_review · low
 
@@ -1042,6 +1354,16 @@ ID: `4d237c88fdbf03cd53a42c45`
 Baseline consistency review of this article against the saved company results and its original sources.
 
 Files: `content/wealth/openai-aws-marketplace-enterprise-procurement-economics.md`, `content/earnings-profiles/amzn.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-30
+
+### AMZN · article_review · low
+
+ID: `785b2b5f26294fcdc469c8b1`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-andy-jassy.md`, `content/earnings-profiles/amzn.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-30
 
@@ -1165,6 +1487,14 @@ Files: `content/wealth/anthropic-messages-api-rust-migration-serving-cost-econom
 
 ### ANT · article_review · low
 
+ID: `827c962a2ef7ef7f06a4b252`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-dario-amodei.md`, `content/earnings-profiles/ant.json`
+
+### ANT · article_review · low
+
 ID: `953cb3b9c05d9e688c5b8740`
 
 Baseline consistency review of this article against the saved company results and its original sources.
@@ -1237,6 +1567,16 @@ Files: `content/wealth/aptiv-post-spin-segment-quality.md`, `content/earnings-pr
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1521332/000152133226000075/aptv-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-03
 
+### AVGO · article_review · low
+
+ID: `dee3d86bc0eadc1bf83f3c91`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-hock-tan.md`, `content/earnings-profiles/avgo.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm · Q3 FY2026 · period end 2026-08-02 · filed 2026-09-10
+
 ### AXON · article_review · low
 
 ID: `480671f259a5f23c3324aba5`
@@ -1259,6 +1599,16 @@ Saved evidence: https://www.sec.gov/Archives/edgar/data/4962/000000496226000409/
 
 ### BA · article_review · low
 
+ID: `b55bd3473601627cdfd3a4f6`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-kelly-ortberg.md`, `content/earnings-profiles/ba.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-27
+
+### BA · article_review · low
+
 ID: `bb7481a03c832f07bc0a6b22`
 
 Baseline consistency review of this article against the saved company results and its original sources.
@@ -1266,6 +1616,16 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/boeing-cash-flow-commercial-airplanes-losses.md`, `content/earnings-profiles/ba.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-27
+
+### BAC · article_review · low
+
+ID: `131e817d0f7b93b5e9a7a39f`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-brian-moynihan.md`, `content/earnings-profiles/bac.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/70858/000007085826000548/bac-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-30
 
 ### BE · article_review · low
 
@@ -1287,6 +1647,46 @@ Files: `content/wealth/brown-forman-cash-flow-capital-spending.md`, `content/ear
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/14693/000001469326000059/bfb-20261031.htm · Q2 FY2027 · period end 2026-10-31 · filed 2026-12-03
 
+### BLK · article_review · low
+
+ID: `d760e45792a548b10b6b3437`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-larry-fink.md`, `content/earnings-profiles/blk.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/2012383/000119312526447043/blk-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-04
+
+### BRK-B · article_review · low
+
+ID: `f5d99ec35a2f42ae1ea63c4e`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-greg-abel.md`, `content/earnings-profiles/brk-b.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-09
+
+### BX · article_review · low
+
+ID: `f214f5fc43b0ef0626ad2a64`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-stephen-schwarzman.md`, `content/earnings-profiles/bx.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1393818/000119312526451802/d179995d10q.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-06
+
+### C · article_review · low
+
+ID: `0c254e3c9f0da8e83c2773e6`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-jane-fraser.md`, `content/earnings-profiles/c.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/831001/000083100126000056/c-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-05
+
 ### CI · article_review · low
 
 ID: `372deb60a0a2ac561ceae5c3`
@@ -1296,6 +1696,36 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/cigna-pharmacy-margin-modernization.md`, `content/earnings-profiles/ci.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1739940/000173994026000071/ci-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-05
+
+### CMCSA · article_review · low
+
+ID: `4df17f0e4af6b785df6884cb`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-brian-roberts.md`, `content/earnings-profiles/cmcsa.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1166691/000162828026066863/cmcsa-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-22
+
+### CMG · article_review · low
+
+ID: `efdccb17630774c786da5c51`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-scott-boatwright.md`, `content/earnings-profiles/cmg.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1058090/000105809026000104/cmg-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-29
+
+### COIN · article_review · low
+
+ID: `eb0687e82e4f352af471c811`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-brian-armstrong.md`, `content/earnings-profiles/coin.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-29
 
 ### COO · article_review · low
 
@@ -1317,6 +1747,26 @@ Files: `content/wealth/conocophillips-cash-flow-shareholder-returns.md`, `conten
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1163165/000116316526000045/cop-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-05
 
+### COST · article_review · low
+
+ID: `04c7984951d4cf94bd7991a4`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-ron-vachris.md`, `content/earnings-profiles/cost.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm · FY FY2026 · period end 2026-08-30 · filed 2026-10-07
+
+### CRM · article_review · low
+
+ID: `20c582c8ba286263a9165b89`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-marc-benioff.md`, `content/earnings-profiles/crm.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm · Q3 FY2027 · period end 2026-10-31 · filed 2026-12-03
+
 ### CRM · article_review · low
 
 ID: `4a6574da9d5cf2457aecc462`
@@ -1337,6 +1787,16 @@ Files: `content/wealth/salesforce-buyback-eps-debt.md`, `content/earnings-profil
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm · Q3 FY2027 · period end 2026-10-31 · filed 2026-12-03
 
+### CRWD · article_review · low
+
+ID: `c5900860b81fe7a75b6008a1`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-george-kurtz.md`, `content/earnings-profiles/crwd.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1535527/000153552726000038/crwd-20261031.htm · Q3 FY2027 · period end 2026-10-31 · filed 2026-11-23
+
 ### CSCO · article_review · low
 
 ID: `76342c276bac106ea96626b0`
@@ -1346,6 +1806,26 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/cisco-ai-network-supply-commitments.md`, `content/earnings-profiles/csco.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/858877/000085887726000185/csco-20261024.htm · Q1 FY2027 · period end 2026-10-24 · filed 2026-11-17
+
+### CSCO · article_review · low
+
+ID: `9d85608accc5954f9acd8f66`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-chuck-robbins.md`, `content/earnings-profiles/csco.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/858877/000085887726000185/csco-20261024.htm · Q1 FY2027 · period end 2026-10-24 · filed 2026-11-17
+
+### CVS · article_review · low
+
+ID: `c0394f87d7a4e6483a96dbba`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-david-joyner.md`, `content/earnings-profiles/cvs.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/64803/000006480326000108/cvs-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-04
 
 ### CVS · article_review · low
 
@@ -1357,6 +1837,36 @@ Files: `content/wealth/cvs-separation-segment-economics.md`, `content/earnings-p
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/64803/000006480326000108/cvs-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-04
 
+### CVX · article_review · low
+
+ID: `1b7aefd35e4fb4f3213a1bb1`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-mike-wirth.md`, `content/earnings-profiles/cvx.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/93410/000009341026000200/cvx-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-05
+
+### DAL · article_review · low
+
+ID: `49eabd6e8521b6d505c596bf`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-ed-bastian.md`, `content/earnings-profiles/dal.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/27904/000002790426000038/dal-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-09
+
+### DASH · article_review · low
+
+ID: `fc07b8ca3d610ed15c694e78`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-tony-xu.md`, `content/earnings-profiles/dash.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1792789/000179278926000070/dash-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-30
+
 ### DE · article_review · low
 
 ID: `bfba8c6a354ddd739d3d4cca`
@@ -1366,6 +1876,16 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/deere-2027-outlook-large-ag-recovery.md`, `content/earnings-profiles/de.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm · FY FY2026 · period end 2026-11-01 · filed 2026-11-25
+
+### DELL · article_review · low
+
+ID: `096cc9a6a31e8c22057954d9`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-michael-dell.md`, `content/earnings-profiles/dell.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm · Q3 FY2027 · period end 2026-10-30 · filed 2026-11-24
 
 ### DELL · article_review · low
 
@@ -1407,6 +1927,16 @@ Files: `content/wealth/disney-experiences-capital-spending-returns.md`, `content
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm · FY FY2026 · period end 2026-10-03 · filed 2026-11-17
 
+### DIS · article_review · low
+
+ID: `ebfef57377423202e5b3381d`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-josh-damaro.md`, `content/earnings-profiles/dis.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm · FY FY2026 · period end 2026-10-03 · filed 2026-11-17
+
 ### DLTR · article_review · low
 
 ID: `e4b670a6c0f69c66713229e5`
@@ -1427,6 +1957,16 @@ Files: `content/wealth/duke-energy-capital-spending-load-growth.md`, `content/ea
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1326160/000132616026000051/duk-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-05
 
+### F · article_review · low
+
+ID: `9021628bcd099c193e125ec7`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-jim-farley.md`, `content/earnings-profiles/f.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/37996/000003799626000191/f-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-29
+
 ### FE · article_review · low
 
 ID: `4354dfe6e56315607a83f5ae`
@@ -1437,6 +1977,16 @@ Files: `content/wealth/firstenergy-capex-equity-funding.md`, `content/earnings-p
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1031296/000103129626000144/fe-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-28
 
+### GE · article_review · low
+
+ID: `5e2bc9b2e91a60cb254cf254`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-larry-culp.md`, `content/earnings-profiles/ge.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/40545/000004054526000064/ge-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-20
+
 ### GEV · article_review · low
 
 ID: `856ebe73a6569e59577a25c6`
@@ -1446,6 +1996,16 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/ge-vernova-backlog-cash-flow.md`, `content/earnings-profiles/gev.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-28
+
+### GM · article_review · low
+
+ID: `7da38a8462176a60af16aedc`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-mary-barra.md`, `content/earnings-profiles/gm.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1467858/000146785826000059/gm-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-20
 
 ### GOOGL · article_review · low
 
@@ -1469,6 +2029,16 @@ Saved evidence: https://www.sec.gov/Archives/edgar/data/1652044/0001652044260000
 
 ### GOOGL · article_review · low
 
+ID: `8338c27495917917a8011c39`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-sundar-pichai.md`, `content/earnings-profiles/googl.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-29
+
+### GOOGL · article_review · low
+
 ID: `ee8a0f8af927dca041183a10`
 
 Baseline consistency review of this article against the saved company results and its original sources.
@@ -1487,6 +2057,36 @@ Files: `content/wealth/alphabet-data-centre-credit-backstops.md`, `content/earni
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-29
 
+### GS · article_review · low
+
+ID: `1e463d1e9af8939e8154f972`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-david-solomon.md`, `content/earnings-profiles/gs.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/886982/000088698226000532/gs-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-02
+
+### HAS · article_review · low
+
+ID: `488079afdd38c4ef93dcbb41`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-chris-cocks.md`, `content/earnings-profiles/has.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/46080/000004608026000065/has-20260927.htm · Q3 FY2026 · period end 2026-09-27 · filed 2026-10-29
+
+### HD · article_review · low
+
+ID: `fd50ab7cc6e8e31e5279381e`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-richard-mcphail.md`, `content/earnings-profiles/hd.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm · Q3 FY2026 · period end 2026-11-01 · filed 2026-11-20
+
 ### HON · article_review · low
 
 ID: `12374d854994476420edb231`
@@ -1496,6 +2096,16 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/honeywell-earnings-organic-growth-guidance.md`, `content/earnings-profiles/hon.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/773840/000077384026000143/hon-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-22
+
+### HOOD · article_review · low
+
+ID: `b24304d97905757b272cb765`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-vlad-tenev.md`, `content/earnings-profiles/hood.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/hood-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-28
 
 ### HPE · article_review · low
 
@@ -1527,6 +2137,16 @@ Files: `content/wealth/hershey-pricing-volume-margin.md`, `content/earnings-prof
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/47111/000162828026068136/hsy-20260927.htm · Q3 FY2026 · period end 2026-09-27 · filed 2026-10-29
 
+### IBM · article_review · low
+
+ID: `c570339300058dc8d3eee9bd`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-arvind-krishna.md`, `content/earnings-profiles/ibm.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/ibm-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-22
+
 ### IDXX · article_review · low
 
 ID: `8259959f5084152072e90e42`
@@ -1536,6 +2156,16 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/idexx-recurring-diagnostics-growth-margin.md`, `content/earnings-profiles/idxx.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/874716/000087471626000135/idxx-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-02
+
+### INTC · article_review · low
+
+ID: `1acd72e067a41ff7c26b1694`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-lip-bu-tan.md`, `content/earnings-profiles/intc.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm · Q3 FY2026 · period end 2026-09-26 · filed 2026-10-30
 
 ### INTU · article_review · low
 
@@ -1577,6 +2207,26 @@ Files: `content/wealth/jacobs-backlog-cash-conversion-debt.md`, `content/earning
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/52988/000162828026075495/jec-20261002.htm · FY FY2026 · period end 2026-10-02 · filed 2026-11-23
 
+### JNJ · article_review · low
+
+ID: `e69beb3c6b0a8e42504e545a`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-joaquin-duato.md`, `content/earnings-profiles/jnj.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/200406/000020040626000197/jnj-20260927.htm · Q3 FY2026 · period end 2026-09-27 · filed 2026-10-21
+
+### JPM · article_review · low
+
+ID: `f6f1ad1f66b0685f023f9ed9`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-jamie-dimon.md`, `content/earnings-profiles/jpm.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/19617/000162828026069523/jpm-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-03
+
 ### KEYS · article_review · low
 
 ID: `c42e14d38537e2636c4cf82a`
@@ -1587,6 +2237,16 @@ Files: `content/wealth/keysight-ai-orders-capacity.md`, `content/earnings-profil
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1601046/000160104626000040/exhibit991-q426pressrelease.htm · FY FY2026 · period end 2026-10-31 · filed 2026-11-19
 
+### KO · article_review · low
+
+ID: `49050073bf1ea8545c42d48b`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-henrique-braun.md`, `content/earnings-profiles/ko.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/21344/000162828026067844/ko-20261002.htm · Q3 FY2026 · period end 2026-10-02 · filed 2026-10-28
+
 ### KR · article_review · low
 
 ID: `290df13b38e7be4689a39e26`
@@ -1596,6 +2256,16 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/kroger-digital-growth-grocery-recovery.md`, `content/earnings-profiles/kr.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm · Q3 FY2026 · period end 2026-11-07 · filed 2026-12-03
+
+### LLY · article_review · low
+
+ID: `1a295c965d62a83f2db785f6`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-david-ricks.md`, `content/earnings-profiles/lly.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-29
 
 ### LLY · article_review · low
 
@@ -1637,6 +2307,16 @@ Files: `content/wealth/lilly-mounjaro-china-reimbursement.md`, `content/earnings
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-29
 
+### LOW · article_review · low
+
+ID: `9e780cc89803b40d20ef7a80`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-marvin-ellison.md`, `content/earnings-profiles/low.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/60667/000006066726000130/low-20261030.htm · Q3 FY2026 · period end 2026-10-30 · filed 2026-11-25
+
 ### LRCX · article_review · low
 
 ID: `2abb2849c77d5064c43ad7a5`
@@ -1666,6 +2346,16 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/marriott-fees-growth-buybacks-debt.md`, `content/earnings-profiles/mar.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1048286/000104828626000043/mar-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-02
+
+### MCD · article_review · low
+
+ID: `f548658c277be3fd5bc4d438`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-chris-kempczinski.md`, `content/earnings-profiles/mcd.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/63908/000006390826000083/mcd-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-06
 
 ### META · article_review · low
 
@@ -1707,6 +2397,16 @@ Files: `content/wealth/meta-irl-app-release-date.md`, `content/earnings-profiles
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-22
 
+### META · article_review · low
+
+ID: `fdd6f6d5cb453a7fcde47b54`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-mark-zuckerberg.md`, `content/earnings-profiles/meta.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-22
+
 ### MNST · article_review · low
 
 ID: `bb613888aabc0fefe1cc376a`
@@ -1717,6 +2417,16 @@ Files: `content/wealth/monster-case-volume-margin-pressure.md`, `content/earning
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/865752/000110465926123503/mnst-20260930x10q.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-06
 
+### MRNA · article_review · low
+
+ID: `c1a3297d896f0327400da2e2`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-stephane-bancel.md`, `content/earnings-profiles/mrna.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1682852/000168285226000197/mrna-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-06
+
 ### MRVL · article_review · low
 
 ID: `143ebfb089e0c179b3ec05b6`
@@ -1726,6 +2436,16 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/marvell-supplier-commitments-ai-growth.md`, `content/earnings-profiles/mrvl.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm · Q3 FY2027 · period end 2026-10-31 · filed 2026-12-01
+
+### MS · article_review · low
+
+ID: `5f06607434a79e484b615dca`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-ted-pick.md`, `content/earnings-profiles/ms.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/895421/000089542126000293/ms-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-05
 
 ### MSFT · article_review · low
 
@@ -1769,6 +2489,16 @@ Saved evidence: https://www.sec.gov/Archives/edgar/data/789019/00011931252643613
 
 ### MSFT · article_review · low
 
+ID: `83a745d59e15136c6491860e`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-satya-nadella.md`, `content/earnings-profiles/msft.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm · Q1 FY2027 · period end 2026-09-30 · filed 2026-10-28
+
+### MSFT · article_review · low
+
 ID: `9efb4fd665c6be05e74f3e82`
 
 Baseline consistency review of this article against the saved company results and its original sources.
@@ -1787,6 +2517,26 @@ Files: `content/wealth/microsoft-xbox-content-recovery.md`, `content/earnings-pr
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm · Q1 FY2027 · period end 2026-09-30 · filed 2026-10-28
 
+### NFLX · article_review · low
+
+ID: `2a6ee4841c81afe2d831ba92`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-greg-peters.md`, `content/earnings-profiles/nflx.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-21
+
+### NFLX · article_review · low
+
+ID: `bae780a86f9d8d820b9aa678`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-ted-sarandos.md`, `content/earnings-profiles/nflx.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-21
+
 ### NKE · article_review · low
 
 ID: `a4be7bf8f09e94fb04d16bee`
@@ -1796,6 +2546,26 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/nike-margin-demand-turnaround.md`, `content/earnings-profiles/nke.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/320187/000032018726000193/nke-20260831.htm · Q1 FY2027 · period end 2026-08-31 · filed 2026-10-02
+
+### NKE · article_review · low
+
+ID: `d4da9fcea9e546ac9987d326`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-elliott-hill.md`, `content/earnings-profiles/nke.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/320187/000032018726000193/nke-20260831.htm · Q1 FY2027 · period end 2026-08-31 · filed 2026-10-02
+
+### NOW · article_review · low
+
+ID: `ac1a075affa4e65ff24023fc`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-bill-mcdermott.md`, `content/earnings-profiles/now.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1373715/000137371526000096/now-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-28
 
 ### NVDA · article_review · low
 
@@ -1827,6 +2597,16 @@ Files: `content/wealth/blue-origin-10-billion-funding-140-billion-valuation.md`,
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-11-17
 
+### NVDA · article_review · low
+
+ID: `a3cb497071b2da9bfb250c9a`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-jensen-huang.md`, `content/earnings-profiles/nvda.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-11-17
+
 ### OKTA · article_review · low
 
 ID: `4fe59824130124e0b38531f2`
@@ -1847,6 +2627,16 @@ Files: `content/wealth/onsemi-margin-recovery-ai-data-centre.md`, `content/earni
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1097864/000109786426000021/on-20261002.htm · Q3 FY2026 · period end 2026-10-02 · filed 2026-11-02
 
+### ORCL · article_review · low
+
+ID: `23c76c8a962750a8beb1e248`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-clay-magouyrk.md`, `content/earnings-profiles/orcl.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm · Q1 FY2027 · period end 2026-08-31 · filed 2026-09-11
+
 ### PANW · article_review · low
 
 ID: `1256e5ce62d2aca843b4b261`
@@ -1857,6 +2647,56 @@ Files: `content/wealth/palo-alto-growth-margin-acquisitions.md`, `content/earnin
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1327567/000132756726000033/panw-20261031.htm · Q1 FY2027 · period end 2026-10-31 · filed 2026-11-19
 
+### PANW · article_review · low
+
+ID: `525e3d173f34c6fc585d9465`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-nikesh-arora.md`, `content/earnings-profiles/panw.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1327567/000132756726000033/panw-20261031.htm · Q1 FY2027 · period end 2026-10-31 · filed 2026-11-19
+
+### PEP · article_review · low
+
+ID: `4911356ed4f363da5bc2a1df`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-ramon-laguarta.md`, `content/earnings-profiles/pep.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/77476/000007747626000048/pep-20260905.htm · Q3 FY2026 · period end 2026-09-05 · filed 2026-10-08
+
+### PFE · article_review · low
+
+ID: `2aaf991bb6444cb4c53c5c95`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-albert-bourla.md`, `content/earnings-profiles/pfe.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/78003/000007800326000127/pfe-20260927.htm · Q3 FY2026 · period end 2026-09-27 · filed 2026-11-03
+
+### PLTR · article_review · low
+
+ID: `7849af50c46468c8d24a25a3`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-alex-karp.md`, `content/earnings-profiles/pltr.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-03
+
+### QCOM · article_review · low
+
+ID: `9bde090e92766f4ddcea5337`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-cristiano-amon.md`, `content/earnings-profiles/qcom.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm · FY FY2026 · period end 2026-09-27 · filed 2026-11-04
+
 ### RDDT · article_review · low
 
 ID: `5c19dedad246065c859c0288`
@@ -1864,6 +2704,16 @@ ID: `5c19dedad246065c859c0288`
 Baseline consistency review of this article against the saved company results and its original sources.
 
 Files: `content/wealth/reddit-revenue-user-growth.md`, `content/earnings-profiles/rddt.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1713445/000171344526000116/rddt-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-30
+
+### RDDT · article_review · low
+
+ID: `701a671fa8dd49dbab4789f8`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-steve-huffman.md`, `content/earnings-profiles/rddt.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1713445/000171344526000116/rddt-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-30
 
@@ -1876,6 +2726,16 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/ralph-lauren-full-price-margin.md`, `content/earnings-profiles/rl.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1037038/000162828026070697/rl-20260926.htm · Q2 FY2027 · period end 2026-09-26 · filed 2026-11-05
+
+### SBUX · article_review · low
+
+ID: `403fa485717b9cd1bd42000a`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-brian-niccol.md`, `content/earnings-profiles/sbux.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm · FY FY2026 · period end 2026-09-27 · filed 2026-11-12
 
 ### SJM · article_review · low
 
@@ -1907,6 +2767,26 @@ Files: `content/wealth/blue-origin-10-billion-funding-140-billion-valuation.md`,
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-22
 
+### SPCX · article_review · low
+
+ID: `fbe80d9ac3b647c91c867dd5`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-elon-musk.md`, `content/earnings-profiles/spcx.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-22
+
+### SPGI · article_review · low
+
+ID: `11295ce62fe6194eee82712b`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-martina-cheung.md`, `content/earnings-profiles/spgi.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/64040/000006404026000058/spgi-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-28
+
 ### T · article_review · low
 
 ID: `1756912285ce69e0038e5db8`
@@ -1916,6 +2796,36 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/att-earnings-fiber-growth-dividend-cash-flow.md`, `content/earnings-profiles/t.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/732717/000073271726000372/t-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-21
+
+### TGT · article_review · low
+
+ID: `f7e273fde69c8cab98d24927`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-michael-fiddelke.md`, `content/earnings-profiles/tgt.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/27419/000002741926000053/tgt-20261031.htm · Q3 FY2026 · period end 2026-10-31 · filed 2026-11-25
+
+### TKO · article_review · low
+
+ID: `203ed649944dd7656517c44e`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-ari-emanuel.md`, `content/earnings-profiles/tko.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1973266/000119312526447266/tko-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-04
+
+### TKO · article_review · low
+
+ID: `c73951ab93b20a0553f3f998`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-dana-white.md`, `content/earnings-profiles/tko.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1973266/000119312526447266/tko-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-04
 
 ### TPR · article_review · low
 
@@ -1979,6 +2889,16 @@ Saved evidence: https://www.sec.gov/Archives/edgar/data/1318605/0001628280260667
 
 ### TSLA · article_review · low
 
+ID: `f1fe3d1bb02784367d25346e`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-elon-musk.md`, `content/earnings-profiles/tsla.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-22
+
+### TSLA · article_review · low
+
 ID: `fd7669fa178da22fa21fe43a`
 
 Baseline consistency review of this article against the saved company results and its original sources.
@@ -1999,6 +2919,16 @@ Saved evidence: https://www.sec.gov/Archives/edgar/data/100493/00001004932600007
 
 ### TTWO · article_review · low
 
+ID: `6493d41b21c868fcc9c0c854`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-strauss-zelnick.md`, `content/earnings-profiles/ttwo.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/946581/000162828026072254/ttwo-20260930.htm · Q2 FY2027 · period end 2026-09-30 · filed 2026-11-09
+
+### TTWO · article_review · low
+
 ID: `b5d10a809b6195aa46d0e0af`
 
 Baseline consistency review of this article against the saved company results and its original sources.
@@ -2006,6 +2936,16 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/gta-6-100-million-ttwo-valuation.md`, `content/earnings-profiles/ttwo.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/946581/000162828026072254/ttwo-20260930.htm · Q2 FY2027 · period end 2026-09-30 · filed 2026-11-09
+
+### UAL · article_review · low
+
+ID: `7a19282f1b8de9a2a34735ee`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-scott-kirby.md`, `content/earnings-profiles/ual.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/100517/000010051726000186/ual-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-21
 
 ### UBER · article_review · low
 
@@ -2027,6 +2967,26 @@ Files: `content/wealth/uber-audience-growth-operating-leverage.md`, `content/ear
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/uber-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-04
 
+### UBER · article_review · low
+
+ID: `85745756ea46d0565bdf30c6`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-travis-kalanick.md`, `content/earnings-profiles/uber.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/uber-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-04
+
+### UBER · article_review · low
+
+ID: `a4038803c07a3ba187922d02`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-dara-khosrowshahi.md`, `content/earnings-profiles/uber.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/uber-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-04
+
 ### ULTA · article_review · low
 
 ID: `ea5bb326310ea87750547f52`
@@ -2036,6 +2996,26 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/ulta-beauty-transactions-profit-cash.md`, `content/earnings-profiles/ulta.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1403568/000110465926134326/ulta-20261031x10q.htm · Q3 FY2026 · period end 2026-10-31 · filed 2026-12-03
+
+### UNH · article_review · low
+
+ID: `5832006f35c85d30543d007d`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-stephen-hemsley.md`, `content/earnings-profiles/unh.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/731766/000073176626000266/unh-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-03
+
+### VZ · article_review · low
+
+ID: `3ca1b55902c246a2c416c53b`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-dan-schulman.md`, `content/earnings-profiles/vz.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/732712/000073271226000052/vz-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-29
 
 ### WDAY · article_review · low
 
@@ -2057,6 +3037,36 @@ Files: `content/wealth/western-digital-earnings-ai-storage-cash-flow.md`, `conte
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/106040/000162828026066933/wdc-20261002.htm · Q1 FY2027 · period end 2026-10-02 · filed 2026-10-23
 
+### WFC · article_review · low
+
+ID: `b92ecf604113a0f01b97fd5f`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-charlie-scharf.md`, `content/earnings-profiles/wfc.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/72971/000007297126000327/wfc-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-28
+
+### WMT · article_review · low
+
+ID: `9ed7280bdaa58b45fa5e8de1`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-john-furner.md`, `content/earnings-profiles/wmt.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm · Q3 FY2027 · period end 2026-10-31 · filed 2026-11-30
+
+### XOM · article_review · low
+
+ID: `a7f19303235b8bbbc13cf5cb`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-darren-woods.md`, `content/earnings-profiles/xom.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/2115436/000211543626000020/xom-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-02
+
 ### XYZ · article_review · low
 
 ID: `1e733ccacf8fb947ffd8c0d2`
@@ -2064,6 +3074,16 @@ ID: `1e733ccacf8fb947ffd8c0d2`
 Baseline consistency review of this article against the saved company results and its original sources.
 
 Files: `content/wealth/block-cash-app-lending-credit-losses.md`, `content/earnings-profiles/xyz.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1512673/000162828026069524/xyz-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-03
+
+### XYZ · article_review · low
+
+ID: `6315d26256c8cfac38f3c5b8`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/ceo-profile-jack-dorsey.md`, `content/earnings-profiles/xyz.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1512673/000162828026069524/xyz-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-03
 
