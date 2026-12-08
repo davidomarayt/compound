@@ -5,8 +5,8 @@ slug: anthropic-nasdaq-100-inclusion-float-cap
 pillar: wealth
 canonical_path: /news/anthropic-nasdaq-100-inclusion-float-cap/
 publication_status: published
-date: '2026-12-07'
-research_checked: '2026-12-07'
+date: '2026-12-08'
+research_checked: '2026-12-08'
 editorial_review_status: pending
 author: Compound Research
 social:

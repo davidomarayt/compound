@@ -8,7 +8,7 @@
   "target_new_articles": 3,
   "new_article_count_prepared": 3,
   "confirmed_live_new_articles": 0,
-  "status": "prepared_pending_ci",
+  "status": "not_published_carried_to_2026-12-08",
   "human_reviewed": false,
   "editorial_review_status": "pending",
   "ads_policy": "Preserve Dec 4 publisher master switch adsense.enabled=false; no ad restoration or ad-fill claim.",
@@ -74,7 +74,7 @@
       ],
       "image_source": "https://commons.wikimedia.org/wiki/File:SOCEUR_builds_practical_GenAI_skills_across_regional_commands_(10057192).jpg",
       "image_license": "Public domain (US Army / DVIDS), archival 19 Oct 2026",
-      "status": "prepared_pending_ci"
+      "status": "carried_to_2026-12-08"
     },
     {
       "company": "Anthropic",
@@ -99,7 +99,7 @@
       ],
       "image_source": "https://commons.wikimedia.org/wiki/File:Nasdaq_Tower_May_2026.jpg",
       "image_license": "CC BY 4.0, Nielsoncaetanosalmeron, 12 May 2026; 1280px original viewed, crop_y 0.55 viewed; screen text unrelated and disclosed in alt; no Dario Amodei.",
-      "status": "prepared_pending_ci"
+      "status": "carried_to_2026-12-08"
     },
     {
       "company": "Revolut",
@@ -121,11 +121,12 @@
       ],
       "image_source": "https://commons.wikimedia.org/wiki/File:Revolut_card.jpg",
       "image_license": "CC BY-SA 4.0, archival 5 Jan 2018",
-      "status": "prepared_pending_ci"
+      "status": "carried_to_2026-12-08"
     }
   ],
   "production_deployment": {
     "status": "not_attempted",
     "url_verified": false
-  }
+  },
+  "carry_forward_note": "PR 445 waited on a publisher choice on 7 December (manual-volume day) and was not merged. The 8 December 06:43 run carried the three drafts forward under the 8 December quota (see 2026-12-08/ledger.json); nothing counted on 7 December."
 }
