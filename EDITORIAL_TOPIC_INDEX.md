@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 732 published articles and guides, 69 tools,
+**Included:** 735 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -74,6 +74,7 @@ For the complete register (including 510+ company profiles), open
 - [Australian Open 1 Point Slam Prize Money: Can One Point Win A$1 Million?](https://compound.ie/sport/tennis/australian-open-1-point-slam-prize-money-2027/) — **Sport**
 - [Australian Open Prize Money 2027: What Is Confirmed and the 2026 Benchmark](https://compound.ie/sport/tennis/australian-open-prize-money-2027/) — **Sport**
 - [Autodesk paid $3.66 billion for MaintainX. What does the $3.12 billion of goodwill buy?](https://compound.ie/wealth/autodesk-maintainx-goodwill-financing/) — **Wealth**
+- [Average pay rose 3.7%. So did prices. Which workers actually fell behind?](https://compound.ie/news/ireland-pay-rise-vs-inflation-q3-2026/) — **Wealth**
 - [Axon’s Software Is Accelerating. Is Hardware and Drone Investment Changing the Risk?](https://compound.ie/wealth/axon-software-growth-skydio-capital-risk/) — **Wealth**
 - [Bank of Ireland Launches 5% Savings Account: Is KickstartSaver Worth It?](https://compound.ie/news/bank-of-ireland-5-percent-savings-account/) — **Wealth**
 - [Bath & Body Works Approved a $500 Million Buyback. Is the Core Business Ready?](https://compound.ie/wealth/bath-body-works-buyback-store-sales/) — **Wealth**
@@ -381,6 +382,7 @@ For the complete register (including 510+ company profiles), open
 - [Mortgage Protection and Drawdown in Ireland: Final Approval Checklist](https://compound.ie/wealth/mortgage-protection-drawdown-ireland/) — **Wealth**
 - [Mortgage Protection Insurance in Ireland: The Complete 2026 Guide](https://compound.ie/wealth/mortgage-protection-insurance-ireland/) — **Wealth**
 - [Mounjaro in Ireland: what should I ask before starting tirzepatide?](https://compound.ie/health/medicines/tirzepatide/) — **Health**
+- [Mr Price fined over missing unit prices: how to use the per-kilo price this Christmas](https://compound.ie/news/unit-pricing-ireland-mr-price-fine-shoppers/) — **Wealth**
 - [MyFutureFund vs a private pension in Ireland: how auto-enrolment compares](https://compound.ie/wealth/myfuturefund-vs-private-pension-ireland/) — **Wealth**
 - [NBA Cup 2026 Prize Money: How Much Each Player Can Earn](https://compound.ie/sport/basketball/nba-cup-prize-money-2026/) — **Sport**
 - [NBA Salary Cap 2026/27 Explained: Luxury Tax and the Two Aprons](https://compound.ie/sport/basketball/nba-salary-cap-2026-27-explained/) — **Sport**
@@ -434,6 +436,7 @@ For the complete register (including 510+ company profiles), open
 - [Ozempic, Wegovy & Mounjaro: medical card cover in Ireland](https://compound.ie/health/glp1-hse-medical-card-ireland/) — **Health**
 - [Ozempic, Wegovy or Rybelsus: which semaglutide product do I have?](https://compound.ie/health/medicines/semaglutide/) — **Health**
 - [Padel in Ireland: Rules, Courts, Costs & How to Start Playing](https://compound.ie/life/padel-ireland/) — **Life**
+- [Paid leave after early pregnancy loss: what employees would get, and what is not law yet](https://compound.ie/news/pregnancy-loss-leave-ireland-pay/) — **Wealth**
 - [Palmer Luckey's SLAB Project: $1B Valuation, Costs and Floating City Economics](https://compound.ie/news/palmer-luckey-slab-project-cost-valuation-floating-city/) — **Wealth**
 - [Palo Alto Networks Grew 39%, but Gross Margin Fell 6.2 Points. What Changed?](https://compound.ie/wealth/palo-alto-growth-margin-acquisitions/) — **Wealth**
 - [Pay-related jobseeker claims rose by 5,077. What would the payment cover?](https://compound.ie/news/october-live-register-jobseekers-pay-related-benefit/) — **Wealth**

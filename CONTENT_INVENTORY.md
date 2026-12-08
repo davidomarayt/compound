@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 732
+- Published editorial articles and guides: 735
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -119,7 +119,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 556
+## Wealth articles and guides — 559
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -168,6 +168,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [AT&T Earnings: Fibre Growth Strengthens the Case, but Cash Still Matters](https://compound.ie/wealth/att-earnings-fiber-growth-dividend-cash-flow/)
 - [Attic Conversion & Dormer Planning Permission Ireland](https://compound.ie/wealth/attic-conversion-dormer-planning-permission-ireland/)
 - [Autodesk paid $3.66 billion for MaintainX. What does the $3.12 billion of goodwill buy?](https://compound.ie/wealth/autodesk-maintainx-goodwill-financing/)
+- [Average pay rose 3.7%. So did prices. Which workers actually fell behind?](https://compound.ie/news/ireland-pay-rise-vs-inflation-q3-2026/)
 - [Axon’s Software Is Accelerating. Is Hardware and Drone Investment Changing the Risk?](https://compound.ie/wealth/axon-software-growth-skydio-capital-risk/)
 - [Bank of Ireland Launches 5% Savings Account: Is KickstartSaver Worth It?](https://compound.ie/news/bank-of-ireland-5-percent-savings-account/)
 - [Bath & Body Works Approved a $500 Million Buyback. Is the Core Business Ready?](https://compound.ie/wealth/bath-body-works-buyback-store-sales/)
@@ -389,6 +390,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Mortgage Cashback in Ireland: Is €5,000 Worth a Higher Interest Rate?](https://compound.ie/news/irish-mortgage-cashback-switching-december-2026/)
 - [Mortgage Protection and Drawdown in Ireland: Final Approval Checklist](https://compound.ie/wealth/mortgage-protection-drawdown-ireland/)
 - [Mortgage Protection Insurance in Ireland: The Complete 2026 Guide](https://compound.ie/wealth/mortgage-protection-insurance-ireland/)
+- [Mr Price fined over missing unit prices: how to use the per-kilo price this Christmas](https://compound.ie/news/unit-pricing-ireland-mr-price-fine-shoppers/)
 - [MyFutureFund vs a private pension in Ireland: how auto-enrolment compares](https://compound.ie/wealth/myfuturefund-vs-private-pension-ireland/)
 - [Netflix Earnings: Profit Rises, but the Growth Story Gets Harder](https://compound.ie/wealth/netflix-earnings-growth-advertising-outlook/)
 - [Neuralink's LINK Pivotal Trial: FDA Approval Opens the Road to Market, Not the Market Itself](https://compound.ie/wealth/neuralink-link-pivotal-trial-fda-approval-commercial-path/)
@@ -433,6 +435,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [OpenAI's Salesforce Expansion: The Business Case Depends on Approved Work](https://compound.ie/wealth/openai-salesforce-workflow-approval-economics/)
 - [OpenAI’s California government deal has no seat floor. What does that mean for revenue?](https://compound.ie/wealth/openai-california-government-ai-procurement/)
 - [OpenAI’s healthcare API gives buyers a price they can model, and a cost they still have to measure](https://compound.ie/wealth/openai-healthcare-api-economics/)
+- [Paid leave after early pregnancy loss: what employees would get, and what is not law yet](https://compound.ie/news/pregnancy-loss-leave-ireland-pay/)
 - [Palmer Luckey's SLAB Project: $1B Valuation, Costs and Floating City Economics](https://compound.ie/news/palmer-luckey-slab-project-cost-valuation-floating-city/)
 - [Palo Alto Networks Grew 39%, but Gross Margin Fell 6.2 Points. What Changed?](https://compound.ie/wealth/palo-alto-growth-margin-acquisitions/)
 - [Pay-related jobseeker claims rose by 5,077. What would the payment cover?](https://compound.ie/news/october-live-register-jobseekers-pay-related-benefit/)
