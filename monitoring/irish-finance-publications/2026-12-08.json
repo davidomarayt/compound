@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-08",
+  "timezone": "Europe/Dublin",
+  "edition": "morning",
+  "news_search_cutoff": "2026-12-08T10:50:00+00:00",
+  "maximum_new_articles": 3,
+  "selected_new_articles": 3,
+  "confirmed_live_new_articles": 0,
+  "unused_slots": 0,
+  "status": "pending_publication",
+  "resume_note": "An earlier 8 December run was cut off by an API error at about 08:47 UTC before it committed, opened a PR or wrote a ledger; this run started fresh and found no existing 8 December Irish finance articles.",
+  "source_review": {
+    "required_files_checked": [
+      "AGENTS.md",
+      "EDITORIAL_TOPIC_INDEX.md",
+      "CONTENT_INVENTORY.md",
+      "data/content-inventory.json",
+      "docs/seo-intelligence.md",
+      "docs/seo-editorial-priorities.md"
+    ],
+    "concurrency_checked": [
+      "publishing-branch commits to 10e7252",
+      "open pull requests #466, #468, #471 (PIA State Savings comparison)",
+      "past 14 days of news-tagged posts",
+      "Irish finance, PIA, company and private-company ledgers"
+    ],
+    "excluded": [
+      "Central Bank payment-fraud report (4 December) is older than 48 hours and overlaps the 5 December bank-transfer scam refund article",
+      "Christmas debt surveys overlap the established Christmas spending 2026 article",
+      "Zippay delay story is a reader column, not a new official development",
+      "EU Digital Markets Act cloud designation has no direct Irish household-money effect",
+      "Electricity supply pressure (EirGrid, 7 December) is a system alert without a tariff or bill change"
+    ]
+  },
+  "articles": [
+    {
+      "fingerprint": "20261208-cso-earnings-q3-2026-pay-vs-inflation",
+      "action": "new_article",
+      "source_path": "content/wealth/ireland-pay-rise-vs-inflation-q3-2026.md",
+      "canonical_url": "https://compound.ie/news/ireland-pay-rise-vs-inflation-q3-2026/",
+      "status": "pending",
+      "human_reviewed": false,
+      "verified_live": false,
+      "primary_sources": [
+        "https://www.cso.ie/en/releasesandpublications/ep/p-elcq/earningsandlabourcostsq22026finalq32026preliminaryestimates/"
+      ],
+      "claim_checks": [
+        "Average weekly earnings €1,032.46 in Q3 2026, up 3.7% from €996.10 (CSO preliminary).",
+        "CSO statement: CPI increased 3.7% over the same period.",
+        "€996.10 x 1.037 = €1,032.96; actual about 50 cent lower.",
+        "11 of 13 sectors had annual weekly-earnings rises below 3.7% (CSO Table 1); retail +8.3%, accommodation and food +7.6%.",
+        "Private sector +3.8% to €955.18; public sector +2.2% to €1,273.07.",
+        "Three-year rise 13.8%; vacancy rate 1.2%."
+      ],
+      "duplication_check": "No existing article on the CSO Earnings and Labour Costs quarterly release; distinct from the 19 November wage-bill article (annual national accounts)",
+      "cover": {
+        "source": "https://commons.wikimedia.org/wiki/File:Arnotts,_Henry_Street,_Dublin.jpg",
+        "creator": "Kenneth C. Zirkel",
+        "licence": "CC BY 4.0",
+        "capture_date": "2024-06-08",
+        "verified_subject": "Genuine photograph of Arnotts department store, Henry Street (retail sector, largest pay rise)",
+        "archival_disclosure": true,
+        "attribution_in_article": true
+      }
+    },
+    {
+      "fingerprint": "20261208-pregnancy-loss-leave-bill-pay",
+      "action": "new_article",
+      "source_path": "content/wealth/pregnancy-loss-leave-ireland-pay.md",
+      "canonical_url": "https://compound.ie/news/pregnancy-loss-leave-ireland-pay/",
+      "status": "pending",
+      "human_reviewed": false,
+      "verified_live": false,
+      "primary_sources": [
+        "https://enterprise.gov.ie/en/legislation/legislation-files/general-scheme-of-the-pregnancy-loss-leave-bill-2026.pdf",
+        "https://enterprise.gov.ie/en/news-and-events/department-news/2026/october/20261015.html",
+        "https://www.rte.ie/news/ireland/2026/1208/1602069-ireland-cabinet/"
+      ],
+      "claim_checks": [
+        "8 December: Cabinet due to approve plans; RTÉ reports leave to be provided early next year. Described as not yet law.",
+        "General scheme: at least 5 working days a year, before 23 weeks, medical certification, day-one leave right, 13 weeks' service for pay, within 56 weeks, separate from sick leave, more favourable employer schemes exempt.",
+        "Pay 70% of gross normal earnings capped at €110/day (DETE explanatory note).",
+        "Worked examples: €600/5=€120x0.7=€84; €900/5=€180x0.7=€126 capped €110; cap threshold €110/0.7=€157.14/day.",
+        "€10m annual cost attributed to RTÉ July report, not to the department."
+      ],
+      "duplication_check": "No existing pregnancy loss leave article",
+      "cover": {
+        "source": "https://commons.wikimedia.org/wiki/File:Dept_of_Industry_and_Commerce.jpg",
+        "creator": "Jnestorius",
+        "licence": "CC BY-SA 3.0",
+        "capture_date": "2009-05-25",
+        "verified_subject": "Genuine photograph of 23 Kildare Street, Department of Enterprise headquarters",
+        "archival_disclosure": true,
+        "attribution_in_article": true
+      }
+    },
+    {
+      "fingerprint": "20261208-mr-price-unit-pricing-fine",
+      "action": "new_article",
+      "source_path": "content/wealth/unit-pricing-ireland-mr-price-fine-shoppers.md",
+      "canonical_url": "https://compound.ie/news/unit-pricing-ireland-mr-price-fine-shoppers/",
+      "status": "pending",
+      "human_reviewed": false,
+      "verified_live": false,
+      "primary_sources": [
+        "https://www.ccpc.ie/consumers/shopping/pricing/",
+        "https://www.rte.ie/news/ireland/2026/1207/1602009-mr-price-breach/",
+        "https://www.irishtimes.com/ireland/2026/12/07/mr-price-fined-for-repeated-pricing-display-breaches-in-kildare-and-mayo-shops/",
+        "https://www.irishlegal.com/articles/mr-price-operators-plead-guilty-to-pricing-failures"
+      ],
+      "claim_checks": [
+        "7 December 2026, Dublin District Court: six counts, €1,000 fine, €1,500 costs, Judge Anthony Halpin.",
+        "Stores: Newbridge, Naas, Ballina; 15 FPNs 2023-2026, 12 for unit pricing since February 2025.",
+        "CCPC guidance: unit price per kg, litre or metre; deposit excluded; 30-day prior price; displayed-price rule.",
+        "Illustrative example: €3.50/0.5kg=€7.00/kg vs €3.00/0.45kg=€6.67/kg.",
+        "CCPC primary press release page not retrievable; CCPC statement taken from Irish Legal News reproduction and RTÉ/Irish Times reports."
+      ],
+      "duplication_check": "No existing grocery unit-pricing article; Black Friday rights article covers sale prices only",
+      "cover": {
+        "source": "https://commons.wikimedia.org/wiki/File:Mr_Price_Branded_Bargains,_The_Anchorage,_Main_Road,_Bettystown,_Co._Meath_-_geograph.org.uk_-_7909750.jpg",
+        "creator": "P L Chadwick",
+        "licence": "CC BY-SA 2.0",
+        "capture_date": "2024-10-22",
+        "verified_subject": "Genuine photograph of a Mr Price shop in Bettystown (not a store named in the case, disclosed)",
+        "archival_disclosure": true,
+        "attribution_in_article": true
+      }
+    }
+  ],
+  "ads_master_switch_unchanged": true
+}
