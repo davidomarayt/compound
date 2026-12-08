@@ -4,7 +4,7 @@
  */
 (function () {
   'use strict';
-  if (typeof document === 'undefined' || typeof window === 'undefined') return;
+  if (typeof document === 'undefined' || typeof window === 'undefined' || window.compoundClubAdFree === true) return;
   var placements = Array.prototype.slice.call(document.querySelectorAll('.wmm-ad[data-wmm-ad-slot]'));
   if (!placements.length) return;
 

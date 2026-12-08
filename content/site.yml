@@ -7,6 +7,8 @@
 adsense:
   # Master switch: false pauses all AdSense rendering; publisher and slot IDs stay saved.
   enabled: true
+  # Club experiment: false restores ads for everyone and removes the ad-free offer on the next build.
+  club_ad_free: true
   client: "ca-pub-6115783809711785"
   slots:
     article_top: ""      # under the standfirst, above the article body

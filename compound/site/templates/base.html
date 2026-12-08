@@ -5,6 +5,17 @@
 {% set is_private_installer_portal = page is defined and page.slug == 'solar-installer-portal' %}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+{% if adsense.club_ad_free and not preview and not is_private_installer_portal %}
+<script>
+(function () {
+  window.compoundClubAdFreeEnabled = true;
+  window.compoundClubAdFree = false;
+  try { window.compoundClubAdFree = localStorage.getItem("compound_club_preference_v1") === "signup-requested"; } catch (_) {}
+  if (window.compoundClubAdFree) document.documentElement.classList.add("compound-club-ad-free");
+})();
+</script>
+<style>html.compound-club-ad-free .ad,html.compound-club-ad-free .stock-inline-ad,html.compound-club-ad-free .earnings-report-ad,html.compound-club-ad-free .wmm-ad,html.compound-club-ad-free [data-club-ad-privacy],html.compound-club-ad-free .club-native--member .club-fields,html.compound-club-ad-free .club-native--member .club-consent{display:none!important}</style>
+{% endif %}
 <script>try{if(localStorage.getItem('compound_analytics_consent'))document.documentElement.classList.add('analytics-consent-set')}catch(e){}</script>
 <meta name="theme-color" content="#33252e">
 <meta name='impact-site-verification' value='ed8874b0-4836-4d6a-b0cc-42104a8a0221'>
@@ -26,7 +37,15 @@ window.compoundStartAnalytics=function(){if(document.querySelector('script[data-
 };
 if(choice==='granted')window.compoundStartAnalytics();})();
 </script>{% endif %}
-{% if ads_configured and not preview and not is_private_installer_portal and (ads_allowed is not defined or ads_allowed) %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ adsense.client }}" crossorigin="anonymous"></script>{% endif %}
+{% if ads_configured and not preview and not is_private_installer_portal and (ads_allowed is not defined or ads_allowed) %}{% if adsense.club_ad_free %}<script>
+if (!window.compoundClubAdFree) {
+  var compoundAdScript = document.createElement("script");
+  compoundAdScript.async = true;
+  compoundAdScript.crossOrigin = "anonymous";
+  compoundAdScript.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ adsense.client }}";
+  document.head.appendChild(compoundAdScript);
+}
+</script>{% else %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ adsense.client }}" crossorigin="anonymous"></script>{% endif %}{% endif %}
 <link rel="stylesheet" href="/static/style.css?v=20261206-sport">
 <link rel="stylesheet" href="/static/compound-club.css?v=10">
 {% block post_styles %}{% endblock %}
@@ -62,7 +81,7 @@ if(choice==='granted')window.compoundStartAnalytics();})();
 </main>
 <footer class="site-footer">
  <div class="footer-top"><div><a class="wordmark" href="/">compound<span class="brand-dot">.</span></a><p>Good things build on each other.</p></div><div class="footer-mission">Understand businesses.<br>Make informed decisions.<br>Build wealth over time.</div><nav aria-label="Footer navigation"><a href="/club/">The Compound Club</a><a href="/wheres-my-money/">Where's My Money?</a><a href="/finance/">Finance directory</a><a href="/about/">Our approach</a><a href="/contact/">Get in touch</a><a href="/search/">Explore the journal</a><a href="/news/">Latest news</a><a href="/sport/">Sport finance</a><a href="/tools/">Tools & calculators</a><a href="/health/">Health guides</a><a href="/life/">Life guides</a><a href="/ai/">Artificial intelligence</a><a href="/feed.xml">Follow via RSS ↗</a></nav></div>
- <div class="footer-bottom"><span>© {{ year }} Compound · Made for life in Ireland</span><nav aria-label="Policies"><a href="/editorial-policy/">Editorial policy</a><a href="/privacy/">Privacy</a><a href="/cookies/">Cookies</a><a href="/disclaimer/">Disclaimer</a>{% if analytics.measurement_id and not preview and not is_private_installer_portal %}<a href="#" data-privacy-settings>Analytics settings</a>{% endif %}{% if ads_configured and not preview and not is_private_installer_portal and (ads_allowed is not defined or ads_allowed) %}<a href="#" onclick="window.googlefc&&googlefc.callbackQueue.push({CONSENT_DATA_READY:function(){googlefc.showRevocationMessage()}});return false;">Privacy settings</a>{% endif %}</nav></div>
+ <div class="footer-bottom"><span>© {{ year }} Compound · Made for life in Ireland</span><nav aria-label="Policies"><a href="/editorial-policy/">Editorial policy</a><a href="/privacy/">Privacy</a><a href="/cookies/">Cookies</a><a href="/disclaimer/">Disclaimer</a>{% if analytics.measurement_id and not preview and not is_private_installer_portal %}<a href="#" data-privacy-settings>Analytics settings</a>{% endif %}{% if ads_configured and not preview and not is_private_installer_portal and (ads_allowed is not defined or ads_allowed) %}<a href="#" data-club-ad-privacy onclick="window.googlefc&&googlefc.callbackQueue.push({CONSENT_DATA_READY:function(){googlefc.showRevocationMessage()}});return false;">Privacy settings</a>{% endif %}</nav></div>
  <p class="footer-disclaimer">For information, not individual medical, financial or tax advice. Check the sources and speak to a qualified professional about your circumstances.</p>
 </footer>
 {% if analytics.measurement_id and not preview and not is_private_installer_portal %}<section class="privacy-banner" data-privacy-banner aria-labelledby="privacy-banner-title" aria-live="polite">

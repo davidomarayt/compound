@@ -2,7 +2,7 @@
 title: Cookie policy
 meta_description: Learn which analytics and advertising cookies Compound uses and how to change your consent choices on the site or in your browser.
 ---
-*Last updated: 6 December 2026*
+*Last updated: 8 December 2026*
 
 Cookies are small files a website stores in your browser. This page explains which ones are used on Compound (compound.ie).
 
@@ -16,7 +16,7 @@ Your analytics choice is saved in your browser's local storage so the site can r
 
 The Compound Club uses a native signup form with a Vercel-hosted subscription endpoint. Beehiiv may process technical information or use storage necessary to operate and protect the signup form. We do not load its optional website attribution tracking script. When you actively submit a signup form, its placement and broad financial topic are passed to Beehiiv as signup attribution; no health condition, medicine interest, page URL or browser history is included.
 
-The newsletter invitation may appear after you spend time on a page or navigate from another Compound page. It uses the current page and referrer in memory; no visitor identifier or page-visit history is stored for this purpose. When you select “hide for 14 days”, a local storage preference (`compound_club_preference_v1`) remembers your choice for 14 days. When a signup request succeeds, the same preference prevents repeat invitations on that browser until you clear it. This preference is used only to respect your choice, not for advertising or cross-site tracking. With analytics permission, we measure invitation views, dismissals and accepted signup requests by placement and broad financial topic; we do not send your email address or form contents to Analytics. See the [privacy policy](/privacy/) and [Beehiiv privacy policy](https://www.beehiiv.com/privacy).
+The newsletter invitation may appear after you spend time on a page or navigate from another Compound page. It uses the current page and referrer in memory; no visitor identifier or page-visit history is stored for this purpose. When you select “hide for 14 days”, a local storage preference (`compound_club_preference_v1`) remembers your choice for 14 days. When a signup request succeeds, the same preference prevents repeat invitations on that browser until you clear it. While the optional Club ad-free benefit is enabled, the same accepted-signup preference also prevents Compound from loading AdSense on that browser. It stores no email address or visitor identifier and is not used to target ads or track you across sites. It is browser-specific, can be cleared in your browser settings, and is not linked to your subsequent newsletter unsubscribe status. With analytics permission, we measure invitation views, dismissals and accepted signup requests by placement and broad financial topic; we do not send your email address or form contents to Analytics. See the [privacy policy](/privacy/) and [Beehiiv privacy policy](https://www.beehiiv.com/privacy).
 
 ## Advertising cookies
 

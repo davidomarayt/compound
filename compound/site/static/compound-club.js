@@ -16,6 +16,13 @@
       status.textContent = message;
     }
 
+    if (window.compoundClubAdFree === true) {
+      form.classList.add('club-native--complete', 'club-native--member');
+      button.disabled = true;
+      show('You’re enjoying Compound.ie ad-free on this browser.', 'success');
+      return;
+    }
+
     form.addEventListener('submit', async function (event) {
       event.preventDefault();
       if (button.disabled || !form.reportValidity()) return;
@@ -54,13 +61,24 @@
           'Your signup has been received.', 'success');
         button.textContent = active ? 'Joined' : 'Signup received';
         // Count accepted requests separately from the provider's active status.
-        try { localStorage.setItem('compound_club_preference_v1', 'signup-requested'); } catch (_) {}
+        let preferenceSaved = false;
+        try {
+          localStorage.setItem('compound_club_preference_v1', 'signup-requested');
+          preferenceSaved = localStorage.getItem('compound_club_preference_v1') === 'signup-requested';
+        } catch (_) {}
         try {
           if (localStorage.getItem('compound_analytics_consent') === 'granted' && typeof window.gtag === 'function') {
             window.gtag('event', 'club_signup_accepted', { club_placement: placement, club_topic: topic, club_subscription_status: result.subscription_status || 'unknown' });
           }
         } catch (_) {}
         document.dispatchEvent(new CustomEvent('compound:club-signup-accepted', { detail: { placement } }));
+        // Reload the same page, so no already-running AdSense code survives the switch.
+        if (window.compoundClubAdFreeEnabled === true && preferenceSaved) {
+          show('Welcome to the Club! Switching to ad-free browsing…', 'success');
+          location.reload();
+        } else if (window.compoundClubAdFreeEnabled === true) {
+          show('Signup received. Enable browser storage to remember your ad-free preference.', 'success');
+        }
       } catch (_) {
         show('We could not complete your signup. Please try again.', 'error');
       } finally {

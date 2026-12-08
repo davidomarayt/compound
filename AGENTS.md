@@ -2,7 +2,8 @@
 
 ## Site-wide advertising master switch (publisher instruction, 4 December 2026)
 
-- `content/site.yml` → `adsense.enabled` is the authoritative site-wide switch. It is currently `false` for the newsletter experiment. Do not change it unless the publisher explicitly requests advertising to be restored.
+- `content/site.yml` → `adsense.enabled` is the authoritative site-wide switch. It is currently `true`: ads are on by default. Do not change it unless the publisher explicitly requests a site-wide change.
+- `adsense.club_ad_free` independently enables the browser-local Club benefit after an accepted signup. Set it to `false` and publish to restore normal ads for Club readers and remove the offer; never change newsletter subscriptions. Keep consent and the site-wide master switch intact.
 - When false, suppress all AdSense scripts and ad slots while preserving publisher/slot IDs and ads.txt. All publishing and verification workflows must respect this setting. The requirements below apply only when the master switch is enabled.
 
 ## Advertising from publication (publisher instruction, 11 November 2026)

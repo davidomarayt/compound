@@ -32,6 +32,7 @@
   </div>
   {% endif %}
   <div class="club-signup-form">
+    {% if adsense is defined and adsense.club_ad_free %}<p class="club-pitch"><strong>Enjoy Compound.ie ad-free.</strong> Join for free and browse without display ads on this browser while the benefit is available.</p>{% endif %}
     {% if variant in ["home", "club", "article", "popup", "tool"] %}
     <form class="club-native" data-club-native data-club-placement="{{ variant }}" data-club-topic="{{ club_topic }}" action="https://compound-newsletter-api.vercel.app/api/subscribe" method="post">
       <div class="club-fields">
@@ -47,7 +48,7 @@
       <p class="club-status" data-club-status role="status" aria-live="polite" hidden></p>
     </form>
     <noscript><p class="club-noscript">Enable JavaScript to subscribe securely without leaving Compound.ie.</p></noscript>
-    <script defer src="/static/compound-club.js?v=8"></script>
+    <script defer src="/static/compound-club.js?v=9"></script>
     {% else %}
     <a class="club-button" href="/club/">Join for free <span aria-hidden="true">→</span></a>
     {% endif %}

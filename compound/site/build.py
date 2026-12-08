@@ -1091,6 +1091,7 @@ def load_site_config(content_dir: Path) -> dict:
     return {
         "adsense": {
             "enabled": ads.get("enabled", True) is True,
+            "club_ad_free": ads.get("club_ad_free", False) is True,
             "client": str(ads.get("client") or "").strip(),
             "slots": {k: str(slots.get(k) or "").strip() for k in ("article_top", "article_bottom", "earnings_mid", "feed", "stock_mid", "stock_lower", "wmm_receipt", "wmm_spending", "wmm_budget")},
         },
@@ -1108,7 +1109,7 @@ def _env(settings: Settings) -> Environment:
     if audit_mode or not adsense_cfg["enabled"]:
         # Suppress the loader and every manual slot in rendering only. The saved
         # publisher ID remains available to the ads.txt generator.
-        adsense_cfg = {"enabled": False, "client": "", "slots": {k: "" for k in adsense_cfg["slots"]}}
+        adsense_cfg = {"enabled": False, "club_ad_free": False, "client": "", "slots": {k: "" for k in adsense_cfg["slots"]}}
     env.globals.update(adsense=adsense_cfg)
     env.globals.update(analytics=site_cfg["analytics"])
     env.globals.update(

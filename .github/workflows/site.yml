@@ -25,10 +25,11 @@ jobs:
       - run: pip install -e ".[dev]"
       - name: Test newsletter signup and popup rules
         run: |
-          python -m pytest -q tests/test_club_signup.py
+          python -m pytest -q tests/test_club_signup.py tests/test_advertising_switch.py
           node --check compound/site/static/compound-club.js
           node --check compound/site/static/compound-club-popup.js
           node tests/club_popup.cjs
+          node tests/club_ad_free.cjs
           node --test newsletter-api/tests/subscribe.test.mjs
       - name: Test image cache and metadata processing
         run: python -m pytest -q tests/test_news_images.py

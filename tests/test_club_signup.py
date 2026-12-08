@@ -25,7 +25,7 @@ def test_native_signup_on_home_article_and_club():
         assert 'role="status" aria-live="polite"' in html
         assert "subscribe-forms.beehiiv.com" not in html
         assert 'data-club-fallback' not in html
-        assert "/static/compound-club.js?v=8" in html
+        assert "/static/compound-club.js?v=9" in html
 
 
 def test_club_landing_uses_one_headline():
@@ -132,3 +132,26 @@ def test_contextual_club_messages_and_safe_attribution():
     assert "placement: placement" in js and "topic: topic" in js
     assert "result.subscription_status === 'active'" in js
     assert "club_topic: topic" in js
+
+
+def test_ad_free_offer_follows_independent_feature_switch():
+    env = Environment(loader=FileSystemLoader(str(TEMPLATE_DIR)))
+    template = env.get_template("_signup.html")
+    for variant in ("home", "article", "club", "popup", "tool"):
+        for enabled in (False, True):
+            html = template.render(variant=variant, preview=False, is_private_installer_portal=False,
+                                   adsense={"club_ad_free": enabled})
+            assert ("Enjoy Compound.ie ad-free." in html) is enabled
+            assert 'name="consent" required' in html
+    base = env.get_template("base.html")
+    for enabled in (False, True):
+        html = base.render(adsense={"client": "ca-pub-test", "club_ad_free": enabled}, analytics={},
+                           preview=False, site_identity_jsonld="{}")
+        assert ("window.compoundClubAdFreeEnabled = true" in html) is enabled
+        assert ("if (!window.compoundClubAdFree)" in html) is enabled
+        assert "pagead2.googlesyndication.com/pagead/js/adsbygoogle.js" in html
+    js = (STATIC_DIR / "compound-club.js").read_text()
+    assert js.index("result.ok !== true") < js.index("location.reload()")
+    assert "window.compoundClubAdFreeEnabled === true && preferenceSaved" in js
+    assert "window.compoundClubAdFree" in (TEMPLATE_DIR / "_ad.html").read_text()
+    assert "window.compoundClubAdFree === true" in (STATIC_DIR / "wheres-my-money-ads.js").read_text()

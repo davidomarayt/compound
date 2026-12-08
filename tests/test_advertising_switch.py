@@ -19,3 +19,16 @@ def test_advertising_switch_preserves_ids_and_removes_all_rendered_slots(setting
 def test_legacy_config_defaults_to_enabled(settings):
     (settings.content_dir / "site.yml").write_text("adsense:\n  client: ca-pub-test\n")
     assert load_site_config(settings.content_dir)["adsense"]["enabled"] is True
+
+
+def test_club_ad_free_switch_independent_of_master_switch(settings, monkeypatch):
+    monkeypatch.delenv("COMPOUND_AUDIT_MODE", raising=False)
+    path = settings.content_dir / "site.yml"
+    for master in (False, True):
+        for club in (False, True):
+            path.write_text(f"adsense:\n  enabled: {str(master).lower()}\n  club_ad_free: {str(club).lower()}\n  client: ca-pub-test\n")
+            cfg = load_site_config(settings.content_dir)["adsense"]
+            assert cfg["club_ad_free"] is club
+            effective = _env(settings).globals["adsense"]
+            assert effective["club_ad_free"] is (master and club)
+            assert bool(effective["client"]) is master
