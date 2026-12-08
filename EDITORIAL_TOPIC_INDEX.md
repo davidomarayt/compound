@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 729 published articles and guides, 69 tools,
+**Included:** 730 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -308,6 +308,7 @@ For the complete register (including 510+ company profiles), open
 - [Irish Tolls Rise in January 2027: M50 Up, Port Tunnel €15, M3 Cars Spared](https://compound.ie/news/ireland-toll-increases-2027/) — **Wealth**
 - [Irish Unemployment Holds at 4.7% as the Jobless Count Falls by 2,600](https://compound.ie/news/ireland-november-unemployment-2026/) — **Wealth**
 - [Is a PIA Protected If the Provider Fails?](https://compound.ie/wealth/pia-provider-failure-protection-ireland/) — **Wealth**
+- [Is Alex Dunne in F1 for 2027?](https://compound.ie/sport/formula-1/is-alex-dunne-in-f1-for-2027/) — **Sport**
 - [Is Claude Sabotaging ML Research? What Anthropic Actually Limits, and Why It Matters for ANT](https://compound.ie/wealth/anthropic-claude-ml-research-limits-sabotage-claims-customer-trust/) — **Wealth**
 - [Is it financially worth returning to work after having children in Ireland?](https://compound.ie/wealth/returning-to-work-childcare-costs-ireland/) — **Wealth**
 - [Is orforglipron (Foundayo) available in Ireland?](https://compound.ie/health/medicines/orforglipron/) — **Health**
