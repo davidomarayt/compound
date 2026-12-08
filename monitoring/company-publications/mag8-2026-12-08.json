@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-08",
+  "timezone": "Europe/Dublin",
+  "series": "mag8",
+  "company": "Alphabet Inc.",
+  "ticker": "GOOGL",
+  "status": "pr_open",
+  "new_articles_published": 0,
+  "canonical_updates_published": 0,
+  "article_path": "content/wealth/alphabet-ai-funding-bonds-shares-preferred.md",
+  "canonical_url": "https://compound.ie/wealth/alphabet-ai-funding-bonds-shares-preferred/",
+  "article_sha256": "4ece1b79fcbb10e54033f6d829137ebc7d3e439f469714d635b0954442091e6a",
+  "story_fingerprint": "GOOGL-2026-funding-mix-debt-common-ATM-mandatory-convertible-preferred",
+  "selection": "Least recently featured: Alphabet 30 Nov; Amazon 1 Dec, MSFT 2, NVDA 3, TSLA 4 (plus open PR 446 Tesla/SpaceX), META 5, LLY 6, AAPL 7. No mag8-2026-12-08 or legacy Mag7 record and no mag8 branch for the day. Morning batch AGX/CRDO/HQY and private-company ANT/OpenAI/Revolut distinct.",
+  "duplicate_checks": [
+    "Six existing Alphabet articles cover capex/FCF (Oct), Europe, stock guide, Waymo loan, data-centre backstops and Cloud backlog; none covers 2026 bond/common/ATM/preferred funding or the buyback halt. No content mentions GOOGM, mandatory convertible or the Berkshire placement.",
+    "Open PRs inspected; none concerns Alphabet financing."
+  ],
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1652044/000119312526257724/d83560d8k.htm",
+    "https://www.sec.gov/Archives/edgar/data/1652044/000119312526259830/d36818d8k.htm",
+    "https://www.sec.gov/Archives/edgar/data/1652044/000119312526051423/d946885d8k.htm",
+    "https://www.sec.gov/Archives/edgar/data/1652044/000119312526449835/d174184d8k.htm",
+    "https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm"
+  ],
+  "claim_checks": [
+    "9M 2026 cash flow: OCF 127,149m; PP&E 131,953m (gap 4,804m); acquisitions 34,103m; repurchases 0 vs 39,810m; debt proceeds 85,222m; common 42,870m; preferred 19,063m; sum 147,155m; repayments 8,879m; dividends 8,167m; stock-award net payments 17,424m.",
+    "Debt face 49,085m (Dec 2025) to 127,485m (30 Sep 2026), x2.597. Sterling notes due 2126 at 6.125%, GBP1bn (8-K 13 Feb). EUR6bn closed 5 Nov, CAD6bn closed 24 Nov, both after the 10-Q period.",
+    "Q3 interest expense 967m net of 405m capitalised = 1,372m vs 143+130 = 273m (x5.03). Q3 interest income 1,768m.",
+    "Common offering 25,459,689+3,818,953 per class = 29.28m each, net 20.5bn; Berkshire 14,212,035 A + 14,359,656 C = 28.57m, 10bn; ATM $40bn, 12m A + 24m C, net 12.4bn, 27.6bn remaining, mainly for employee-equity tax obligations. Shares 12,088m to 12,294m (+1.70%). Buyback authorisation 69.5bn remaining; no repurchases in 2026.",
+    "Preferred: 385m depositary = 19.25m preferred x $1,000; net 19.0bn; 6.25% = 1.203bn/yr; Q3 preferred dividends 298m. Conversion ~15 May 2029: A 2.2520-2.8160, B 2.2740-2.8420; 9.625m each = 43.56m-54.46m shares (0.354%-0.443% of 12,294m). Thresholds 1000/2.8160=355.11, 1000/2.2520=444.05. Capped call premium 1.0bn, caps 532.6704/527.7974. Equity 677,549m. Decimal arithmetic."
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Mountain_View_(CA,_USA),_Charleston_Road,_Google-Schild_--_2022_--_2896.jpg",
+    "creator": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "capture_date": "2022-06-30",
+    "archival": true,
+    "unique_source_in_repository": true,
+    "qa": "Commons Quality Image; 1920px thumb cropped to 1600x900 and inspected; sign and logo retained."
+  },
+  "editorial_qa": {
+    "human_reviewed": false,
+    "second_pass": "Periods, units, GAAP line items and arithmetic rechecked against the 10-Q and 8-Ks; calculations labelled as Compound's. No human approval claimed.",
+    "tests": "54 focused tests passed locally (internal links, H1, social dimensions, news images, mag7 autopublish)."
+  },
+  "outcome_notes": "Run resumed at ~20:00 Dublin after the 17:47 run was cut off by an API error before any work was saved. No paid LLM API, no social posting.",
+  "publication_state": "pending_merge",
+  "verified_live": false
+}
