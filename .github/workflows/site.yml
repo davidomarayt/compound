@@ -95,6 +95,7 @@ jobs:
           key: pages-assets-${{ runner.os }}-${{ hashFiles('scripts/optimise_pages_payload.py') }}-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
             pages-assets-${{ runner.os }}-${{ hashFiles('scripts/optimise_pages_payload.py') }}-
+            pages-assets-${{ runner.os }}-
       - name: Audit and optimise the Pages payload before publication checks
         run: python scripts/optimise_pages_payload.py --root public --cache .cache/pages-assets
       - name: Verify site-wide advertising switch and retained ads.txt
