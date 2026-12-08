@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-08",
+  "timezone": "Europe/Dublin",
+  "run_type": "pia_content_growth",
+  "status": "prepared_pending_qa_ci_deploy",
+  "action": "new_evergreen_article_and_source_review",
+  "topic_fingerprint": "pia-vs-state-savings-fixed-term-capital-protection-three-year-comparison",
+  "canonical_url": "https://compound.ie/wealth/pia-vs-state-savings-ireland/",
+  "article_source": "content/wealth/pia-vs-state-savings-ireland.md",
+  "source_urls": [
+    "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf",
+    "https://data.oireachtas.ie/ie/oireachtas/parliamentaryBusiness/orderPaper/seanad/2026/2026-12-03_seanad-order-paper-thur_en.pdf#page=13",
+    "https://api.oireachtas.ie/v1/legislation?bill_year=2026&bill_no=98",
+    "https://www.oireachtas.ie/en/debates/debate/seanad/2026-12-02/",
+    "https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx",
+    "https://www.aib.ie/make-a-plan/investments/personal-investment-account",
+    "https://personalbanking.bankofireland.com/save-and-invest/investments/personal-investment-account/",
+    "https://www.irishlife.ie/investments/pia/",
+    "https://www.ptsb.ie/saving-and-investing/investments/state-investment-account/",
+    "https://www.zurich.ie/blog/a-guide-to-irelands-new-investment-account/",
+    "https://www.newireland.ie/investments/individual-investment-account-faqs/",
+    "https://www.statesavings.ie/our-products",
+    "https://www.statesavings.ie/terms-and-conditions",
+    "https://www.statesavings.ie/",
+    "https://www.statesavings.ie/help-support/help-articles/how-do-i-request-a-repayment-of-my-state-savings-p",
+    "https://www.ccpc.ie/manage-your-money/saving-and-investments/compare-savings-accounts/",
+    "https://commons.wikimedia.org/wiki/File:General_Post_Office_(Dublin)_-_2026.jpg"
+  ],
+  "proposed_change": "New distinct comparison of State Savings fixed-term products and proposed PIA, with current dated State Savings terms, explicit future hypothetical PIA assumptions and capital/access differences; contextual link from canonical guide.",
+  "source_checks": {
+    "legislation": "Dáil-passed Bill retrieved; 3 Dec Order Paper printed p1341 visually checked: Committee listed 8 Dec, no verified outcome. Official API, bill landing page and 2 Dec debate unavailable through web reader; secondary sources disagree on stage. No enactment claim.",
+    "revenue": "7 Oct notice confirms 1 July 2027 target conditional on enactment.",
+    "providers": "All six source pages retrieved and relevant opening/fees language inspected; no verified operational launch or complete product fee schedule. PTSB and Irish Life use IIA terminology; no change to announced availability.",
+    "state_savings": "Product list current on retrieval; Issue 19 specific conditions effective 30 Aug 2026, 0/3/6% cumulative bonus at first/second/third anniversary. CCPC distinguishes investment risk and State savings."
+  },
+  "deduplication": "Read AGENTS, topic index and inventory PIA entries, JSON inventory including draft sections, SEO docs, canonical guide, calculator guide, pension comparison, tracker and provider data, recent commits and PIA PRs. No State Savings comparison found in inventory or complete guide. Contribution timing has open PR 430 (prior day; left untouched); inflation published yesterday; fees covered by dedicated quote tool. No prior 8 Dec date ledger found.",
+  "prior_publication_recovery": {
+    "date": "2026-12-07",
+    "pr": "https://github.com/davidomarayt/compound/pull/415",
+    "production_run": "https://github.com/davidomarayt/compound/actions/runs/47814002012",
+    "jobs": "all five successful",
+    "public_text_verified": true,
+    "prior_ledger_verified_live": true,
+    "canonical_url": "https://compound.ie/wealth/pia-inflation-purchasing-power-ireland/",
+    "older_update": "6 Dec guide updated text and cover visible; previous raw HTML metadata/ads verification still outstanding; no failed deployment found."
+  },
+  "tracker_changed": false,
+  "tracker_global_checked_date_preserved": "2026-11-26",
+  "provider_data_changed": false,
+  "new_articles_prepared": 1,
+  "confirmed_live_new_articles": 0,
+  "verified_live": false,
+  "live_verification": "Not deployed; do not mark as live.",
+  "ads": "Current production content/site.yml reads adsense.enabled=true, overriding stale false description. Preserve actual config; loader/CMP checks required. No settings changed.",
+  "qa": {
+    "arithmetic": "Independent recalculation using exponent formula: 8574,10000,10927,11910; benchmark 10600; break-even 1.961282%. Fixed product maturity values 10600/11200/13000.",
+    "image": "Wikimedia Commons CC BY 4.0, Thomas Dahlstrøm Nielsen, 26 October 2026. 1280px image fetched and visually inspected. Rendered asset/social metadata still pending.",
+    "independent_editorial": "Pending",
+    "ci": "Pending"
+  },
+  "human_reviewed": false
+}
