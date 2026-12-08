@@ -480,6 +480,23 @@ def test_committed_thumbnail_cannot_restore_changed_photo_credit(pinned_checkout
     assert news_images.parse(photo.article)[0]["image_credit"] == "Updated credit"
 
 
+@pytest.mark.parametrize(
+    "tag,expected,download_count",
+    [("automated-earnings", "skip:automated-earnings-text-only", 1), ("mag7-research", "pinned-url", 2)],
+)
+def test_changed_article_policy_precedes_pinned_photo_restore(pinned_checkout, tag, expected, download_count):
+    photo, committed = pinned_checkout
+    photo.write_article()
+    frontmatter = photo.article.read_text().replace("slug: portrait\n", f"slug: portrait\ntags: [{tag}]\n")
+    photo.article.write_text(frontmatter)
+    photo.asset.write_bytes(committed)
+
+    assert news_images.process_cached(photo.article, "", photo.cache) == expected
+    assert len(photo.downloads) == download_count
+    expected_image = committed if tag == "automated-earnings" else photo.source_bytes
+    assert photo.asset.read_bytes() == expected_image
+
+
 @pytest.mark.parametrize("before,after", [(None, "0.0"), ("0.0", "1.0"), ("0.0", None)])
 def test_changed_crop_cannot_restore_previous_approved_photo(pinned_portrait, before, after):
     photo = pinned_portrait

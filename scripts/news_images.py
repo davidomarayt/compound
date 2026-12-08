@@ -652,8 +652,10 @@ def restore_pinned_photo_from_cache(path: Path, cache_dir: Path) -> bool:
     meta, raw, match = parse(path)
     slug = str(meta.get("slug") or path.stem)
     url = str(meta.get("hero_image_url") or "").strip()
-    if not url:
+    tags = {str(tag).lower() for tag in meta.get("tags") or []}
+    if not url or "automated-earnings" in tags:
         return False
+    mag7 = "mag7-research" in tags
     crop_y = hero_image_crop_y(meta)
     expected = f"images/evergreen/{slug}.jpg"
     for record in cache_dir.glob("*.json"):
@@ -668,6 +670,11 @@ def restore_pinned_photo_from_cache(path: Path, cache_dir: Path) -> bool:
             if (str(previous.get("slug") or slug) != slug
                     or previous.get("hero_image_url") != url
                     or previous.get("image") != f"/static/{expected}"):
+                continue
+            previous_tags = {str(tag).lower() for tag in previous.get("tags") or []}
+            if "automated-earnings" in previous_tags or mag7 != ("mag7-research" in previous_tags):
+                continue
+            if mag7 and is_published(meta) and not is_published(previous):
                 continue
             if any(
                 str(meta.get(source_key) or "") != str(previous.get(source_key) or "")
