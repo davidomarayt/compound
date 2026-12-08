@@ -2,7 +2,7 @@
   "date": "2026-12-08",
   "timezone": "Europe/Dublin",
   "run_type": "pia_content_growth",
-  "status": "prepared_pending_qa_ci_deploy",
+  "status": "merged_deployed_verified_live",
   "action": "new_evergreen_article_and_source_review",
   "topic_fingerprint": "pia-vs-state-savings-fixed-term-capital-protection-three-year-comparison",
   "canonical_url": "https://compound.ie/wealth/pia-vs-state-savings-ireland/",
@@ -42,21 +42,26 @@
     "public_text_verified": true,
     "prior_ledger_verified_live": true,
     "canonical_url": "https://compound.ie/wealth/pia-inflation-purchasing-power-ireland/",
-    "older_update": "6 Dec guide updated text and cover visible; previous raw HTML metadata/ads verification still outstanding; no failed deployment found."
+    "older_update": "6 Dec guide update now fully verified by direct curl on 8 Dec: text fingerprint, canonical, og/twitter image and AdSense loader present."
   },
   "tracker_changed": false,
   "tracker_global_checked_date_preserved": "2026-11-26",
   "provider_data_changed": false,
   "new_articles_prepared": 1,
-  "confirmed_live_new_articles": 0,
-  "verified_live": false,
-  "live_verification": "Not deployed; do not mark as live.",
+  "confirmed_live_new_articles": 1,
+  "verified_live": true,
+  "live_verification": "PR 471 squash-merged as baae94a (exact head 3f3e4e9 passed test and performance). site run 48038380716: build, deploy, verify-live, mobile-audit, verify-finance-discovery all success. Direct curl of canonical URL: HTTP 200, unique passage 'cube root of 1.06' present, canonical tag self-referencing, og:image and twitter:image discover webp assets return 200, Commons photo credit visible, AdSense loader present. Complete guide links to the new article.",
   "ads": "Current production content/site.yml reads adsense.enabled=true, overriding stale false description. Preserve actual config; loader/CMP checks required. No settings changed.",
   "qa": {
     "arithmetic": "Independent recalculation using exponent formula: 8574,10000,10927,11910; benchmark 10600; break-even 1.961282%. Fixed product maturity values 10600/11200/13000.",
     "image": "Wikimedia Commons CC BY 4.0, Thomas Dahlstrøm Nielsen, 26 October 2026. 1280px image fetched and visually inspected. Rendered asset/social metadata still pending.",
-    "independent_editorial": "Pending",
-    "ci": "Pending"
+    "independent_editorial": "Passed in 10:17 run: State Savings rates (Issue 19 6%/1.96%, Issue 26 12%/2.29%, NSB Issue 10 30%/2.66%) and Issue 19 0/3/6% bonus table rechecked on statesavings.ie; arithmetic recomputed; Commons licence CC BY 4.0 and author confirmed via API; Oireachtas API rechecked 10:2x (lastUpdated 2026-12-03, act null, Second Stage 8 Dec not completed), no tracker change.",
+    "ci": "test and performance success on exact head 3f3e4e9"
   },
-  "human_reviewed": false
+  "human_reviewed": false,
+  "merge": {
+    "pr": "https://github.com/davidomarayt/compound/pull/471",
+    "merge_sha": "baae94a9f288bdde0cfdc11294fcc637f99c8884",
+    "site_run": "https://github.com/davidomarayt/compound/actions/runs/48038380716"
+  }
 }
