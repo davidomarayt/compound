@@ -1752,11 +1752,29 @@ def build_site(settings: Settings) -> dict:
         key=lambda company: (company["name"].casefold(), company["slug"]),
     )
     stock_sectors = sorted({company["sector"] for company in stock_directory_companies})
+    # Editorial company research on issuers without a Compound profile page
+    # would otherwise be reachable only via the sitemap once it drops off the
+    # Wealth hub's latest feed. List it on /stocks/ so every piece keeps an
+    # indexable inbound link.
+    profiled_research = {
+        a.slug
+        for stories in (*company_stories.values(), *listed_stories.values(), *private_stories.values())
+        for a in stories
+    }
+    unprofiled_research = sorted(
+        (a for a in articles
+         if a.pillar == "wealth" and a.publication_status == "published"
+         and "company-research" in a.tags and "automated-earnings" not in a.tags
+         and "ceo-profile" not in a.tags  # listed on /stocks/profile/
+         and a.slug not in profiled_research),
+        key=lambda a: (a.date, a.slug), reverse=True,
+    )
     _write(out / "stocks" / "index.html", env.get_template("stocks_hub.html").render(
         title="Stocks Directory and Company Research", pillar="wealth",
         registry=earnings_registry, companies=stock_directory_companies,
         checked=watchlist.get("checked") or earnings_registry.get("checked"),
-        sectors=stock_sectors, has_ceo_profiles=bool(ceo_profiles)))
+        sectors=stock_sectors, has_ceo_profiles=bool(ceo_profiles),
+        unprofiled_research=unprofiled_research))
     if ceo_profiles:
         _write(out / "stocks" / "profile" / "index.html", env.get_template("ceo_profiles.html").render(
             title="CEO Profiles", pillar="wealth",
