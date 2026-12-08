@@ -9,7 +9,7 @@ publication_status: "published"
 date: "2026-12-08"
 research_checked: "2026-12-08"
 editorial_review_status: "pending"
-summary: "Manchester United recorded £153.555m in matchday revenue in 2025/26. Compare three audited seasons and see how extra fixtures, hospitality and ticket sales affect income."
+summary: "Manchester United recorded £153.555m (approximately €183.52m) in matchday revenue in 2025/26. Compare three audited seasons and see how extra fixtures, hospitality and ticket sales affect income."
 meta_description: "How much does Old Trafford make? Compare Manchester United's audited 2024–2026 matchday revenue, the effect of ten fewer home games and matchday economics in euros."
 tags: ["football-finance","manchester-united","old-trafford","club-finances","original-research"]
 hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/7/74/Inside_Old_Trafford_Football_Stadium_-_geograph.org.uk_-_1777320.jpg"
@@ -42,7 +42,7 @@ Old Trafford's capacity, the number of home matches and the mix of standard admi
 | 2025 | £160.263m (≈ €191.54m) | £666.514m (≈ €796.60m) | 24.0% |
 | 2026 | £153.555m (≈ €183.52m) | £677.649m (≈ €809.91m) | 22.7% |
 
-Source: [Manchester United fiscal 2026 Form 20-F, revenue table](https://www.sec.gov/Archives/edgar/data/1549107/000110465926110384/manu-20260630x20f.htm). Figures are shown to the precision of the published thousands-of-pounds table. The narrative section describes the latest result as £153.5m (≈ €183.45m).
+Source: [Manchester United fiscal 2026 Form 20-F, revenue table](https://www.sec.gov/Archives/edgar/data/1549107/000110465926110384/manu-20260630x20f.htm). Figures are shown to the precision of the published thousands-of-pounds table. The narrative section describes the latest result as £153.5m (≈ €183.46m).
 
 The matchday line fell by £6.708m (≈ €8.02m), or 4.2%, year on year, but remained 12.0% above fiscal 2024. The club's 2026 revenue mix therefore became less dependent on matchday receipts than in the previous year.
 
