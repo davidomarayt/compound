@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 726
+- Published editorial articles and guides: 729
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -119,7 +119,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 552
+## Wealth articles and guides — 555
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -142,6 +142,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [An Post now lets you send small tracked parcels from 2,600 postboxes](https://compound.ie/news/an-post-postbox-drop-off-small-parcels-2026/)
 - [Analog Devices Plans to More Than Double Capital Spending. Can Cash Returns Keep Pace?](https://compound.ie/wealth/analog-devices-capex-cash-returns/)
 - [Anduril and HD Hyundai Built a 600-Tonne Autonomous Ship. Who Will Pay for a Fleet?](https://compound.ie/wealth/anduril-hd-hyundai-asv-alpha-navy-procurement-economics/)
+- [ANT joins the Nasdaq-100 on 21 December. Its float, not its size, sets the weight](https://compound.ie/news/anthropic-nasdaq-100-inclusion-float-cap/)
 - [Anthropic IPO Economics: $83 Final Price, $93.5 Billion Public Sale and Compute Commitments](https://compound.ie/wealth/anthropic-ipo-2026-prospectus-numbers-valuation/)
 - [Anthropic IPO Opens at $111.50. Here’s the ANT Lock-Up Release Schedule](https://compound.ie/news/anthropic-ipo-lockup-release-schedule/)
 - [Anthropic IPO: $83 Offer, $111.50 Opening and $97.17 First Close](https://compound.ie/news/anthropic-ipo-pricing-nasdaq/)
@@ -430,6 +431,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [OpenAI's OpenWorks: Can Subsidised AI Training Turn Small Businesses Into Lasting Customers?](https://compound.ie/wealth/openai-openworks-small-business-ai-subsidy-economics/)
 - [OpenAI's Private Inference Test: Why Business Privacy Is Becoming a Hardware-Capacity Product](https://compound.ie/wealth/openai-private-inference-confidential-computing-enterprise-economics/)
 - [OpenAI's Salesforce Expansion: The Business Case Depends on Approved Work](https://compound.ie/wealth/openai-salesforce-workflow-approval-economics/)
+- [OpenAI’s California government deal has no seat floor. What does that mean for revenue?](https://compound.ie/wealth/openai-california-government-ai-procurement/)
 - [OpenAI’s healthcare API gives buyers a price they can model, and a cost they still have to measure](https://compound.ie/wealth/openai-healthcare-api-economics/)
 - [Palmer Luckey's SLAB Project: $1B Valuation, Costs and Floating City Economics](https://compound.ie/news/palmer-luckey-slab-project-cost-valuation-floating-city/)
 - [Palo Alto Networks Grew 39%, but Gross Margin Fell 6.2 Points. What Changed?](https://compound.ie/wealth/palo-alto-growth-margin-acquisitions/)
@@ -469,6 +471,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Revolut Launches Joint Investment Accounts in Ireland: What Couples Need to Know](https://compound.ie/news/revolut-joint-investment-accounts-ireland-2026/)
 - [Revolut Mobile launches in Ireland at €9.99. What would switching save?](https://compound.ie/news/revolut-mobile-ireland-launch-price-esim/)
 - [Revolut Pay Enters Uber Checkout. Can Rewards Turn Payments Into a Habit?](https://compound.ie/wealth/revolut-pay-uber-rewards-payment-economics-2026/)
+- [Revolut’s UK savings offers: after 5%, why the new 5.25% boost depends on card use](https://compound.ie/wealth/revolut-uk-savings-promotion-deposit-retention/)
 - [RLX Revenue Rose 69.7%, but the Acquisition Changed the Economics](https://compound.ie/wealth/rlx-acquisition-revenue-margin-cash/)
 - [Robinhood Hits Record Revenue as Prediction Markets Overtake Crypto—but Earnings Fall](https://compound.ie/wealth/robinhood-earnings-prediction-markets-profit/)
 - [RSUs & Share Options Tax in Ireland: How the Tax Works](https://compound.ie/wealth/rsu-share-options-tax-ireland/)

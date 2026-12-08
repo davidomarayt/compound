@@ -586,6 +586,27 @@
         "status": "published"
       },
       {
+        "title": "ANT joins the Nasdaq-100 on 21 December. Its float, not its size, sets the weight",
+        "url": "/news/anthropic-nasdaq-100-inclusion-float-cap/",
+        "source": "content/wealth/anthropic-nasdaq-100-inclusion-float-cap.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "anthropic-nasdaq-100-inclusion-float-cap",
+        "date": "2026-12-08",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "finance",
+          "anthropic",
+          "company-anthropic",
+          "stock-ant",
+          "nasdaq",
+          "index-funds",
+          "investing"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Anthony Cacace vs Nick Ball: Belfast fight purse, tickets and boxing economics",
         "url": "/sport/boxing/anthony-cacace-nick-ball-fight-purse/",
         "source": "content/sport/anthony-cacace-nick-ball-fight-purse.md",
@@ -7904,6 +7925,25 @@
         "status": "published"
       },
       {
+        "title": "OpenAI’s California government deal has no seat floor. What does that mean for revenue?",
+        "url": "/wealth/openai-california-government-ai-procurement/",
+        "source": "content/wealth/openai-california-government-ai-procurement.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "openai-california-government-ai-procurement",
+        "date": "2026-12-08",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "private-company",
+          "company-openai",
+          "openai",
+          "artificial-intelligence"
+        ],
+        "status": "published"
+      },
+      {
         "title": "OpenAI’s healthcare API gives buyers a price they can model, and a cost they still have to measure",
         "url": "/wealth/openai-healthcare-api-economics/",
         "source": "content/wealth/openai-healthcare-api-economics.md",
@@ -8965,6 +9005,25 @@
           "revolut",
           "payments",
           "fintech"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Revolut’s UK savings offers: after 5%, why the new 5.25% boost depends on card use",
+        "url": "/wealth/revolut-uk-savings-promotion-deposit-retention/",
+        "source": "content/wealth/revolut-uk-savings-promotion-deposit-retention.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "revolut-uk-savings-promotion-deposit-retention",
+        "date": "2026-12-08",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "private-company",
+          "company-revolut",
+          "revolut",
+          "savings"
         ],
         "status": "published"
       },
