@@ -62,7 +62,7 @@ For example, someone going out on Thursday 3 December who wants a train after mi
 
 ## What will the journey cost?
 
-Iarnród Éireann says the extra trains charge normal fares. Valid weekly, monthly and annual season tickets can be used without an extra charge. That can make the return journey useful for commuters who have already paid for the relevant travel.
+Iarnród Éireann says the extra trains charge normal fares. Valid weekly, monthly and annual season tickets can be used without an extra charge. That can make the return journey useful for commuters who have already paid for the relevant travel. If your employer offers TaxSaver, the [TaxSaver break-even guide](/wealth/taxsaver-commuter-ticket-ireland/) shows when an annual ticket beats paying as you go.
 
 For pay-as-you-go travel, the fare depends on the route and ticket. The familiar **€2 adult TFI 90-minute fare** applies to eligible Dublin City Bus, Luas, DART and commuter-rail journeys within **Zone 1**. The corresponding eligible Young Adult/Student fare is €1 and the Child fare is 65c, according to [TFI's fare information](https://www.transportforireland.ie/fares/bus-fares/).
 
