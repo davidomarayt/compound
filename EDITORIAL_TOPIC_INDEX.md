@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 731 published articles and guides, 69 tools,
+**Included:** 732 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -450,6 +450,7 @@ For the complete register (including 510+ company profiles), open
 - [PGA Tour Prize Money Rankings 2026: The Top 15 Earners](https://compound.ie/sport/golf/pga-tour-prize-money-rankings-2026/) — **Sport**
 - [PIA and Inflation in Ireland: What Will €100,000 Really Be Worth?](https://compound.ie/wealth/pia-inflation-purchasing-power-ireland/) — **Wealth**
 - [PIA Dividend vs Growth Portfolio: Which Builds More Wealth?](https://compound.ie/wealth/pia-dividend-vs-growth-portfolio/) — **Wealth**
+- [PIA vs State Savings in Ireland: What Is the Difference?](https://compound.ie/wealth/pia-vs-state-savings-ireland/) — **Wealth**
 - [PIAs for Couples in Ireland: Joint Accounts, €24,000 Limits and Tax Examples](https://compound.ie/wealth/pia-for-couples-ireland/) — **Wealth**
 - [Pickleball in Ireland: How to Play, Rules, Clubs & Where to Start](https://compound.ie/life/pickleball-ireland/) — **Life**
 - [Planning Appeals Ireland: Deadline, Fees and How the Process Works](https://compound.ie/wealth/planning-appeal-ireland/) — **Wealth**
