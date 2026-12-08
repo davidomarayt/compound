@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 735 published articles and guides, 69 tools,
+**Included:** 738 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -69,6 +69,7 @@ For the complete register (including 510+ company profiles), open
 - [Apple’s $89.7 billion supply commitment puts more cash behind its demand forecast](https://compound.ie/wealth/apple-manufacturing-purchase-commitments/) — **Wealth**
 - [Apple’s US supplier push: resilience before margin claims](https://compound.ie/wealth/apple-us-iphone-suppliers-manufacturing/) — **Wealth**
 - [Aptiv Spun Off Its Wiring Business. Did the Remaining Company Get Better?](https://compound.ie/wealth/aptiv-post-spin-segment-quality/) — **Wealth**
+- [Argan holds $1.18 billion of cash and investments. How much of it is customer money?](https://compound.ie/wealth/argan-backlog-customer-cash/) — **Wealth**
 - [AT&T Earnings: Fibre Growth Strengthens the Case, but Cash Still Matters](https://compound.ie/wealth/att-earnings-fiber-growth-dividend-cash-flow/) — **Wealth**
 - [Attic Conversion & Dormer Planning Permission Ireland](https://compound.ie/wealth/attic-conversion-dormer-planning-permission-ireland/) — **Wealth**
 - [Australian Open 1 Point Slam Prize Money: Can One Point Win A$1 Million?](https://compound.ie/sport/tennis/australian-open-1-point-slam-prize-money-2027/) — **Sport**
@@ -137,6 +138,7 @@ For the complete register (including 510+ company profiles), open
 - [CooperCompanies’ EPS rose 65%. The operating business did not.](https://compound.ie/wealth/coopercompanies-eps-tax-benefit-operating-profit/) — **Wealth**
 - [Could diesel prices in Ireland fall by 8c a litre? What the G7 oil release means for motorists](https://compound.ie/news/g7-oil-release-diesel-prices-ireland/) — **Wealth**
 - [Creatine in Ireland: what it does, how to take it and what to watch](https://compound.ie/health/creatine-benefits-dosage-safety-ireland/) — **Health**
+- [Credo doubled revenue. How much depends on one customer and on stock pay?](https://compound.ie/wealth/credo-customer-concentration-stock-compensation/) — **Wealth**
 - [CVS Plans to Split in Two. Do the Segment Economics Support the Separation?](https://compound.ie/wealth/cvs-separation-segment-economics/) — **Wealth**
 - [D.R. Horton Returned $4.1 Billion as Home Demand Softened. Can It Continue?](https://compound.ie/wealth/dr-horton-cash-returns-land-control/) — **Wealth**
 - [Databricks Can Now Share Data Across Regulated Clouds. Who Bears the Compliance Risk?](https://compound.ie/wealth/databricks-cross-regulatory-cloud-sharing-governance-economics/) — **Wealth**
@@ -209,6 +211,7 @@ For the complete register (including 510+ company profiles), open
 - [Health for a 100-Year Life: Staying Capable, Connected and Well](https://compound.ie/health/health-for-a-100-year-life/) — **Health**
 - [Health Insurance in Ireland: Costs, Cover & How to Choose a Plan](https://compound.ie/wealth/health-insurance-ireland/) — **Wealth**
 - [Health insurance prices are rising — but some plan benefits are being cut](https://compound.ie/news/health-insurance-price-rises-benefit-cuts-ireland/) — **Wealth**
+- [HealthEquity's growth leans on interest yields. How exposed is it to lower rates?](https://compound.ie/wealth/healthequity-hsa-cash-yield-repricing/) — **Wealth**
 - [Heat Pumps in Ireland: Costs, Grants, Running Costs & Suitability](https://compound.ie/wealth/heat-pumps-ireland/) — **Wealth**
 - [Hero World Challenge 2026 Prize Money: Full $5 Million Payout Table](https://compound.ie/sport/golf/hero-world-challenge-prize-money-2026/) — **Sport**
 - [Hershey Raised Prices 11% and Volume Fell 10%. How Durable Is the Margin Recovery?](https://compound.ie/wealth/hershey-pricing-volume-margin/) — **Wealth**
