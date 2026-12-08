@@ -629,6 +629,18 @@ def process(path: Path, api_key: str, force: bool = False) -> str:
 
 
 
+def cached_image_needs_copy(destination: Path, verified: bytes, asset: dict) -> bool:
+    if not destination.exists():
+        return True
+    local = destination.read_bytes()
+    if local == verified:
+        return False
+    # A fresh checkout can contain the smaller input that the approved pin replaced.
+    if asset.get("pinned_input_sha256") == hashlib.sha256(local).hexdigest():
+        return True
+    raise ValueError("Local image changed")
+
+
 def restore_pinned_photo_from_cache(path: Path, cache_dir: Path) -> bool:
     """Recover exact approved image bytes across article-text edits, never search for a substitute.
 
@@ -682,10 +694,8 @@ def restore_pinned_photo_from_cache(path: Path, cache_dir: Path) -> bool:
             destination = (STATIC / expected).resolve()
             if not destination.is_relative_to((STATIC / "images").resolve()):
                 continue
-            if destination.exists() and destination.read_bytes() != data:
-                continue
-            destination.parent.mkdir(parents=True, exist_ok=True)
-            if not destination.exists():
+            if cached_image_needs_copy(destination, data, asset):
+                destination.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(blob, destination)
             inject_fields(path, raw, match, {
                 key: str(previous[key])
@@ -723,26 +733,32 @@ def process_cached(path: Path, api_key: str, cache_dir: Path, force: bool = Fals
                     raise ValueError("Corrupt cached image")
                 with Image.open(blob) as image:
                     image.verify()
-                # Never overwrite a committed or freshly generated cover.
-                if target.exists() and target.read_bytes() != data:
-                    raise ValueError("Local image changed")
-                targets.append((blob, target))
-            for blob, target in targets:
-                target.parent.mkdir(parents=True, exist_ok=True)
-                if not target.exists():
-                    shutil.copyfile(blob, target)
+                if cached_image_needs_copy(target, data, asset):
+                    targets.append((blob, target))
             if not FRONT.match(saved["processed"]):
                 raise ValueError("Invalid cached article")
             yaml.safe_load(FRONT.match(saved["processed"]).group(1))
+            for blob, target in targets:
+                target.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(blob, target)
             path.write_text(saved["processed"], encoding="utf-8")
             return "skip:cached-images"
         except (OSError, ValueError, KeyError, yaml.YAMLError):
             pass
     # Refresh pinned URLs on misses: an existing slug may reference a new photo.
     # Preserve approved local covers and existing non-pinned selections.
+    source, _, _ = parse(path)
+    has_pin = bool(source.get("hero_image_url"))
+    pinned_target = None
+    input_sha = None
+    if has_pin:
+        slug = str(source.get("slug") or path.stem)
+        pinned_target = (STATIC / "images" / "evergreen" / f"{slug}.jpg").resolve()
+        if pinned_target.is_relative_to((STATIC / "images").resolve()) and pinned_target.is_file():
+            input_sha = hashlib.sha256(pinned_target.read_bytes()).hexdigest()
     restored = not force and restore_pinned_photo_from_cache(path, cache_dir)
     result = "skip:restored-approved-pinned-image" if restored else process(
-        path, api_key, force=force or bool(parse(path)[0].get("hero_image_url"))
+        path, api_key, force=force or has_pin
     )
     meta, processed, _ = parse(path)
     assets = []
@@ -758,7 +774,10 @@ def process_cached(path: Path, api_key: str, cache_dir: Path, force: bool = Fals
         digest = hashlib.sha256(data).hexdigest()
         cache_dir.mkdir(parents=True, exist_ok=True)
         (cache_dir / digest).write_bytes(data)
-        assets.append({"path": str(target.relative_to(STATIC.resolve())), "sha": digest})
+        asset = {"path": str(target.relative_to(STATIC.resolve())), "sha": digest}
+        if target == pinned_target and input_sha and input_sha != digest and (restored or result == "pinned-url"):
+            asset["pinned_input_sha256"] = input_sha
+        assets.append(asset)
     # Don't cache unavailable/failed lookups: allow them to recover next build.
     if assets and not any(word in result for word in ("failed", "unavailable", "fallback")):
         entry.write_text(json.dumps({"processed": processed, "assets": assets}))
