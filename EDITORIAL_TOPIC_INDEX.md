@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 750 published articles and guides, 69 tools,
+**Included:** 751 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -25,6 +25,7 @@ For the complete register (including 510+ company profiles), open
 - [Airbnb’s Bookings Grew 21%, but Free Cash Flow Rose 6%. Is the Buyback Earning Its Keep?](https://compound.ie/wealth/airbnb-bookings-free-cash-flow/) — **Wealth**
 - [Alex Dunne to IndyCar? What could the Irish F2 champion earn in America?](https://compound.ie/sport/formula-1/alex-dunne-indycar-earnings-prize-money-2027/) — **Sport**
 - [Alex Dunne wins F2: how much prize money does the 2026 champion get?](https://compound.ie/sport/formula-1/alex-dunne-f2-champion-prize-money-2026/) — **Sport**
+- [Alphabet Raised $147 Billion in Nine Months. What Does the AI Funding Cost Shareholders?](https://compound.ie/wealth/alphabet-ai-funding-bonds-shares-preferred/) — **Wealth**
 - [Alphabet Stock Guide: Google Search, Cloud, AI and Valuation](https://compound.ie/wealth/alphabet-search-ai-economics-2026/) — **Wealth**
 - [Alphabet's cash-flow squeeze deepens as Cloud doubles](https://compound.ie/wealth/alphabet-ai-capex-free-cash-flow/) — **Wealth**
 - [Alphabet’s $48 Billion Data-Centre Backstops Grew as Their Book Value Fell](https://compound.ie/wealth/alphabet-data-centre-credit-backstops/) — **Wealth**
