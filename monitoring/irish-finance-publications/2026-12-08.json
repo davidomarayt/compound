@@ -180,7 +180,7 @@
     "pages_workflow": ".github/workflows/site.yml",
     "pull_request": "https://github.com/davidomarayt/compound/pull/474",
     "merge_sha": "09084da130d1a22d22486e3a63f3965040945855",
-    "verified_live_at": "2026-12-08T10:40:00+00:00",
+    "verified_live_at": "2026-12-08T10:30:00+00:00",
     "morning_url_watchdog_run_id": 48039393969,
     "morning_url_watchdog_initial_result": "failed_before_pages_deploy",
     "morning_url_watchdog_rerun": "requested_after_site_completed"
