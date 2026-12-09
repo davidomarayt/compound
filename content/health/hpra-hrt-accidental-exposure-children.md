@@ -5,7 +5,6 @@ date: 2026-12-09
 pillar: health
 ---
 
-# HPRA warns of accidental HRT exposure risk to children
 
 Ireland’s medicines regulator has reminded patients using certain hormone replacement therapy (HRT) products to take care to prevent accidental exposure to other people, particularly young children.
 
