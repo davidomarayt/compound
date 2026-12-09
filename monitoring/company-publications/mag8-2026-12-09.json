@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-09",
+  "timezone": "Europe/Dublin",
+  "series": "mag8",
+  "company": "Amazon.com, Inc.",
+  "ticker": "AMZN",
+  "status": "canonical_update_pr_open",
+  "action": "canonical_update",
+  "new_articles_published": 0,
+  "canonical_updates_published": 0,
+  "article_path": "content/wealth/amazon-aws-profit-investment-gains.md",
+  "canonical_url": "https://compound.ie/wealth/amazon-aws-profit-investment-gains/",
+  "article_blob_sha": "c9bd0184546612aa0ae9ca04f5cb2f493a3f3829",
+  "story_fingerprint": "AMZN-2026-Q3-Anthropic-Level3-valuation-gains-discrete-tax-expense-cash-investment-vs-AWS-operating-performance",
+  "selection": "Amazon was the least recently featured Mag 8 company after the verified 8 December Alphabet publication: Amazon last featured 1 December, followed by Microsoft 2 December, Nvidia 3 December, Tesla 4 December, Meta 5 December, Lilly 6 December and Apple 7 December. No 9 December Mag 8 or legacy Mag 7 audit existed before this run.",
+  "duplicate_checks": [
+    "EDITORIAL_TOPIC_INDEX.md, CONTENT_INVENTORY.md, Amazon stock profile and existing Amazon research pages inspected. Existing coverage includes the 29 October Q3 earnings update (AWS growth, free cash flow and 2025 Anthropic gain), 6 November advertising/Prime Day, 21 November AWS backlog/customer funding, 1 December uncommenced leases, and 4 December Blue Origin launch order.",
+    "The 9 December Q3 Form 10-Q's detailed combination of Anthropic Level 3 fair-value gains, the $15.2bn discrete tax expense and cash investment outlays was not in the existing earnings analysis. Updated that canonical URL instead of creating a competing Amazon earnings page.",
+    "Open PRs inspected; no Amazon financial-analysis overlap. 9 December merged morning work covered Irish household finance and earnings/inflation plus Manchester City campus economics; open PIA research is unrelated. 8 December Alphabet article PR #483 is merged; no same-day legacy Mag 7 publication.",
+    "Concurrent publication inventory and open Compound work checked for the same company, event, claim, audience question and search intent; no matching 9 December AMZN item found."
+  ],
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
+    "https://commons.wikimedia.org/wiki/File:Amazon_delivery_van.jpg"
+  ],
+  "claim_checks": [
+    "Q3 2026 Form 10-Q Note 2: 9M net other income $68.4bn; $62.8bn upward adjustment to Anthropic nonvoting preferred shares and $4.5bn reclassification gain on convertible notes converted to preferred stock. These two components are not presented as a complete reconciliation.",
+    "Q3 2026 Form 10-Q Note 2: Anthropic preferred stock carrying amount approximately $92.5bn at 30 September 2026; convertible notes estimated fair value $146.2bn with $140.3bn unrealised gain in accumulated other comprehensive income. These are separate accounting categories.",
+    "Q3 2026 Form 10-Q Note 7: 9M income tax provision $33.9bn, including $15.2bn net discrete tax expense primarily attributable to upward adjustments to Anthropic investments; 2025 comparison $14.1bn provision and $354m discrete expense. Cash tax paid net of refunds was $5.3bn versus $6.8bn. No claim that the discrete expense equals cash tax paid.",
+    "Q3 2026 Form 10-Q: $63.8bn cash payments related to acquisition and other investment activity in 9M 2026; separately identifies $50bn OpenAI Series C investment and $10bn Anthropic preferred investment. 9M cash capex $172.2bn.",
+    "Q3 2026 Form 10-Q free-cash-flow reconciliation: TTM operating cash flow $168.3bn less net PP&E purchases $210.7bn = negative $42.4bn. Company warns its FCF measure excludes cash payments for non-marketable investments and business acquisitions.",
+    "Q3 2026 earnings release: revenue $201.944bn, operating income $28.076bn, diluted EPS $1.89; AWS revenue $45.984bn and operating income $17.773bn. AWS segment operating margin approximately 38.7% (Compound calculation).",
+    "Independent arithmetic check: 17.773 / 45.984 = 38.65%; 168.300 - 210.657 = -42.357; units and reporting periods retained in article."
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Amazon_delivery_van.jpg",
+    "creator": "Thomasfan1916",
+    "license": "CC BY-SA 4.0",
+    "capture_date": "2025-07-28",
+    "archival": true,
+    "qa": "Existing canonical's authentic, licensed Amazon-branded photograph retained; source page confirms creator, capture date, original dimensions 2267x1700 and CC BY-SA 4.0. No image bytes changed. Existing 16:9 hero/social asset remains pinned."
+  },
+  "editorial_qa": {
+    "human_reviewed": false,
+    "second_pass": "Primary filing and earnings-release figures independently checked; periods, USD units, tax-provision versus cash-paid distinction, Level 3 versus quoted valuation distinction and Compound arithmetic rechecked. Related links, canonical preservation, source list, disclosure and article structure checked.",
+    "local_tests": "Not run in this environment; exact-head CI and production build are required before merge.",
+    "image": "Existing canonical asset and Wikimedia licence metadata retained; exact rendered mobile/social crop and live social image must be rechecked after deployment."
+  },
+  "ads": "AGENTS.md confirms adsense.enabled=true. No ad, consent or site-wide configuration changed; rendered loader and configured slots must be verified after deployment.",
+  "social_posting": false,
+  "paid_llm_api": false,
+  "publication_state": "pending_merge",
+  "verified_live": false,
+  "outcome_notes": "Material Q3 filing analysis added to the existing Amazon earnings canonical; no new competing URL. Do not count as published until the merged page is fetched live and canonical, social image, sitemap/discovery and advertising are verified."
+}
