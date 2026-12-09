@@ -9,7 +9,7 @@ publication_status: "published"
 date: "2026-12-09"
 research_checked: "2026-12-09"
 editorial_review_status: "pending"
-summary: "Manchester City's £300m-plus Etihad Campus investment (approximately €359m) adds more than 7,000 seats, a 401-room hotel and year-round attractions. We examine the commercial opportunity and the returns the project would need to generate."
+summary: "Manchester City's £300m-plus Etihad Campus investment (over approximately €359m) adds more than 7,000 seats, a 401-room hotel and year-round attractions. We examine the commercial opportunity and the returns the project would need to generate."
 meta_description: "Manchester City's £300m Etihad Campus expansion adds 7,000-plus seats, a 401-room hotel and entertainment facilities. Explore the revenue opportunities, costs and illustrative payback maths."
 tags: ["football-finance","manchester-city","etihad-stadium","stadium-finance","stadium-expansion","commercial-revenue","original-research"]
 hero_image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Manchester_city_etihad_stadium.jpg/1280px-Manchester_city_etihad_stadium.jpg"
@@ -40,7 +40,7 @@ sources:
   url: "https://commons.wikimedia.org/wiki/File:Manchester_city_etihad_stadium.jpg"
 ---
 
-Manchester City's Etihad Campus is becoming more than a football ground. A project announced as an investment of **more than £300 million (approximately €359 million)** is adding more than 7,000 general-admission seats, a 401-room hotel and attractions intended to bring supporters and visitors to east Manchester throughout the year.
+Manchester City's Etihad Campus is becoming more than a football ground. A project announced as an investment of **more than £300 million (over approximately €359 million)** is adding more than 7,000 general-admission seats, a 401-room hotel and attractions intended to bring supporters and visitors to east Manchester throughout the year.
 
 The expanded North Stand opened in phases during 2026. The Medlock, the campus hotel operated by Valor Hospitality under the Radisson brand, has also opened. The remaining commercial opportunity is broader than selling extra match tickets: it includes hospitality, food and drink, retail, museum visits, events and hotel stays.
 
@@ -149,7 +149,7 @@ For more on the club's separate financial-rule dispute, read our [Manchester Cit
 
 **How much is Manchester City's Etihad Stadium expansion costing?**
 
-Manchester City announced an investment of more than £300m (approximately €359m at the ECB reference rate used here). The figure was presented as investment into east Manchester for the wider development, not as a separately audited final project-cost statement.
+Manchester City announced an investment of more than £300m (over approximately €359m at the ECB reference rate used here). The figure was presented as investment into east Manchester for the wider development, not as a separately audited final project-cost statement.
 
 **How many seats has the Etihad Stadium added?**
 
