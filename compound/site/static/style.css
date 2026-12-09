@@ -747,6 +747,25 @@ button {
   height:100%;
   filter:saturate(.65)}
 /* Preserve the approved portrait framing on these editorial covers. */
+/* Keep the Jennifer Carroll MacNeill archival portrait fully visible. */
+.article-cover--portrait {
+  height:auto;
+  min-height:0;
+  background:#eee9e3;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.article-cover--portrait > img {
+  width:100%;
+  height:auto;
+  max-height:560px;
+  object-fit:contain;
+  object-position:center;
+}
+.article-cover--portrait > span {
+  display:none;
+}
 .article-cover.article-cover--full-frame {
   height:auto;
   aspect-ratio:auto}
