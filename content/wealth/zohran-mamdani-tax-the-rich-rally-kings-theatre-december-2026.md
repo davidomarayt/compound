@@ -9,7 +9,7 @@ publication_status: published
 date: 2026-12-09
 summary: "New York City Mayor Zohran Mamdani used a rally at Brooklyn's Kings Theatre to promote higher taxes on millionaires and the most profitable corporations, with City Hall estimating the proposals could raise more than $8 billion a year."
 meta_description: "Zohran Mamdani's Tax the Rich rally explained: the proposed NYC income and corporate tax increases, the $8 billion revenue target and what the money could fund."
-image: /static/news/mamdani-kings-theatre.webp
+image: /static/images/tax-paperwork.jpg
 image_alt: "Tax documents and paperwork representing the proposed New York City tax increases."
 image_credit: "Compound illustrative image"
 image_source: ""
