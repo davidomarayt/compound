@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 759 published articles and guides, 69 tools,
+**Included:** 761 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -184,6 +184,7 @@ For the complete register (including 510+ company profiles), open
 - [F1 Cost Cap 2026 Explained: The $215 Million Team Limit](https://compound.ie/sport/formula-1/f1-cost-cap-2026-explained/) — **Sport**
 - [F1 driver salaries 2026: how much are Formula 1 drivers reportedly paid?](https://compound.ie/sport/formula-1/f1-driver-salaries-2026/) — **Sport**
 - [FA Cup Prize Money 2026/27: What Is a Cup Run Worth?](https://compound.ie/sport/football/fa-cup-prize-money-2026-27/) — **Sport**
+- [Fed raises interest rates to 4.25% as it signals further hikes in 2027](https://compound.ie/news/fed-raises-rates-december-2026/) — **Wealth**
 - [Ferrous fumarate: which iron blood test am I looking at?](https://compound.ie/health/medicines/ferrous-fumarate/) — **Health**
 - [Finance Bill: The Redundancy Lump-Sum Fix Was Paused, and Big Pensions Got a New Valuation](https://compound.ie/news/finance-bill-2026-redundancy-lump-sum-sft-pension-changes/) — **Wealth**
 - [First-Time Buyer Supports in Ireland: Help to Buy and First Home Scheme](https://compound.ie/wealth/first-time-buyer-supports-ireland/) — **Wealth**
@@ -299,6 +300,7 @@ For the complete register (including 510+ company profiles), open
 - [Ireland Reports the Most Payment Fraud Attempts in the Euro Area, and Cash Is Getting Harder to Reach](https://compound.ie/news/ecb-space-2026-ireland-cash-cards-fraud/) — **Wealth**
 - [Ireland to Ban Loyalty-Card Alcohol Discounts: What Changes From March 2028](https://compound.ie/news/alcohol-loyalty-card-discounts-ban-ireland-2028/) — **Health**
 - [Ireland's 40% tax band starts at €44,000 — how that really compares with Europe](https://compound.ie/news/ireland-40-percent-tax-rate-threshold-europe/) — **Wealth**
+- [Ireland's Triple Lock: Dáil votes 89–76 to remove UN requirement](https://compound.ie/news/triple-lock-dail-vote-ireland-december-2026/) — **Wealth**
 - [Ireland's Typical First-Time Buyer Now Has €82,600 Income and Is 36](https://compound.ie/news/first-time-buyers-ireland-income-age-help-to-buy-2024/) — **Wealth**
 - [Ireland's Wage Bill Reached €165.2bn — but That Is Not a 4.4% Pay Rise](https://compound.ie/news/ireland-wage-bill-2025-pay-rise-meaning/) — **Wealth**
 - [Ireland's €73.1bn Social-Protection Total: Cash, Care and Housing Explained](https://compound.ie/news/irish-social-protection-2025-cash-services/) — **Wealth**
