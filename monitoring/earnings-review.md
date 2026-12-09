@@ -1,10 +1,10 @@
 # Compound company review queue
 
-Checked: 2026-12-08
+Checked: 2026-12-09
 
 - 502 saved profiles checked against structural and issuer rules.
-- 336 existing company articles; 231 mapped to monitored issuers.
-- 334 pending review items; 13 recorded decisions.
+- 337 existing company articles; 232 mapped to monitored issuers.
+- 336 pending review items; 12 recorded decisions.
 
 This is a review queue, not a claim that every figure or source has been independently verified.
 The existing SEC monitor updates company datasets. This job never edits or publishes articles.
@@ -881,6 +881,16 @@ Files: `content/wealth/ai-infrastructure-earnings.md`, `content/earnings-profile
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm · Q3 FY2026 · period end 2026-09-26 · filed 2026-11-04
 
+### AMZN · article_review · medium
+
+ID: `32906b2666323d0e08fd2e4d`
+
+Newer filing than the article review date; assess whether claims or outlook need updating.
+
+Files: `content/wealth/amazon-aws-profit-investment-gains.md`, `content/earnings-profiles/amzn.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-30
+
 ### ANET · article_review · medium
 
 ID: `5bd7ec60dbd46b7fa55c0f96`
@@ -910,6 +920,26 @@ Newer filing than the article review date; assess whether claims or outlook need
 Files: `content/wealth/caterpillar-margin-growth.md`, `content/earnings-profiles/cat.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-04
+
+### DELL · article_review · medium
+
+ID: `6fa9718de0d43fd1f346c79e`
+
+Newer filing than the article review date; assess whether claims or outlook need updating.
+
+Files: `content/wealth/ceo-profile-michael-dell.md`, `content/earnings-profiles/dell.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm · Q3 FY2027 · period end 2026-10-30 · filed 2026-12-08
+
+### DELL · article_review · medium
+
+ID: `d97bc4721fb798fbf31e61b3`
+
+Newer filing than the article review date; assess whether claims or outlook need updating.
+
+Files: `content/wealth/dell-ai-backlog-working-capital-cash.md`, `content/earnings-profiles/dell.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm · Q3 FY2027 · period end 2026-10-30 · filed 2026-12-08
 
 ### HPQ · article_review · medium
 
@@ -1877,26 +1907,6 @@ Files: `content/wealth/deere-2027-outlook-large-ag-recovery.md`, `content/earnin
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm · FY FY2026 · period end 2026-11-01 · filed 2026-11-25
 
-### DELL · article_review · low
-
-ID: `096cc9a6a31e8c22057954d9`
-
-Baseline consistency review of this article against the saved company results and its original sources.
-
-Files: `content/wealth/ceo-profile-michael-dell.md`, `content/earnings-profiles/dell.json`
-
-Saved evidence: https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm · Q3 FY2027 · period end 2026-10-30 · filed 2026-11-24
-
-### DELL · article_review · low
-
-ID: `c7502283f43807ffa36c54dd`
-
-Baseline consistency review of this article against the saved company results and its original sources.
-
-Files: `content/wealth/dell-ai-backlog-working-capital-cash.md`, `content/earnings-profiles/dell.json`
-
-Saved evidence: https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm · Q3 FY2027 · period end 2026-10-30 · filed 2026-11-24
-
 ### DG · article_review · low
 
 ID: `9adb73fd6c87221286562372`
@@ -2034,6 +2044,16 @@ ID: `8338c27495917917a8011c39`
 Baseline consistency review of this article against the saved company results and its original sources.
 
 Files: `content/wealth/ceo-profile-sundar-pichai.md`, `content/earnings-profiles/googl.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-29
+
+### GOOGL · article_review · low
+
+ID: `9b5f6de329fca7181248311d`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/alphabet-ai-funding-bonds-shares-preferred.md`, `content/earnings-profiles/googl.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-29
 
