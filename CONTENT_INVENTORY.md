@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 754
+- Published editorial articles and guides: 755
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -18,7 +18,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - Private-company directory profiles: 12
 - Draft or unpublished editorial files: 0
 
-## Health articles and guides — 98
+## Health articles and guides — 99
 
 - [After a steroid injection, what should I record about my joint?](https://compound.ie/health/medicines/steroid-injections/)
 - [Am I taking two NSAID painkillers without realising it?](https://compound.ie/health/medicines/nsaids/)
@@ -56,6 +56,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [How to get Ozempic in Ireland: prescription, eligibility, cost and alternatives](https://compound.ie/health/how-to-get-ozempic-ireland/)
 - [How to lower blood pressure naturally: what works and by how much](https://compound.ie/health/lower-blood-pressure-naturally-what-works/)
 - [How to lower cholesterol: what actually moves LDL, and by how much](https://compound.ie/health/how-to-lower-cholesterol-what-moves-ldl/)
+- [HPRA warns of accidental HRT exposure risk to children](https://compound.ie/health/hpra-hrt-accidental-exposure-children/)
 - [Ibuprofen vs paracetamol: what is the difference?](https://compound.ie/health/medicines/ibuprofen-vs-paracetamol/)
 - [Ireland has a new five-year sepsis strategy — here are the warning signs the HSE wants people to know](https://compound.ie/news/ireland-sepsis-strategy-warning-signs-2026/)
 - [Ireland to Ban Loyalty-Card Alcohol Discounts: What Changes From March 2028](https://compound.ie/news/alcohol-loyalty-card-discounts-ban-ireland-2028/)

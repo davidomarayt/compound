@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 754 published articles and guides, 69 tools,
+**Included:** 755 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -277,6 +277,7 @@ For the complete register (including 510+ company profiles), open
 - [How to stop worrying and overthinking: what the trials actually show](https://compound.ie/life/how-to-stop-worrying-and-overthinking/) — **Life**
 - [How to watch Real Betis vs Como in Ireland: TV channel, kick-off time and free live stream](https://compound.ie/sport/football/real-betis-vs-como-how-to-watch-ireland/) — **Sport**
 - [HPE’s flat quarterly cash flow included a larger contribution from asset sales](https://compound.ie/wealth/hpe-free-cash-flow-asset-sales/) — **Wealth**
+- [HPRA warns of accidental HRT exposure risk to children](https://compound.ie/health/hpra-hrt-accidental-exposure-children/) — **Health**
 - [IBM Earnings: Stronger Cash Flow, but the Recovery Is Uneven](https://compound.ie/wealth/ibm-earnings-software-growth-cash-flow/) — **Wealth**
 - [Ibuprofen vs paracetamol: what is the difference?](https://compound.ie/health/medicines/ibuprofen-vs-paracetamol/) — **Health**
 - [IDEXX's Recurring Diagnostics Engine Is Expanding. How Durable Is It?](https://compound.ie/wealth/idexx-recurring-diagnostics-growth-margin/) — **Wealth**
