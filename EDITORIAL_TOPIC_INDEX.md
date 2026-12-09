@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 761 published articles and guides, 69 tools,
+**Included:** 762 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -619,6 +619,7 @@ For the complete register (including 510+ company profiles), open
 - [What Ireland's 131kg Food-Waste Figure Means for Your Grocery Bill](https://compound.ie/news/ireland-food-waste-grocery-savings/) — **Wealth**
 - [What Is a REIT? How Property Investing Can Generate Income and Growth](https://compound.ie/wealth/what-is-a-reit/) — **Wealth**
 - [What is my beta blocker meant to help with?](https://compound.ie/health/medicines/beta-blockers/) — **Health**
+- [What Is the Triple Lock? Ireland’s Overseas Troop Deployment Rules Explained](https://compound.ie/wealth/what-is-the-triple-lock/) — **Wealth**
 - [What Is Warhound? Inside the $1.2 Billion Military Biotechnology Startup](https://compound.ie/wealth/warhound-company-valuation-funding/) — **Wealth**
 - [What lethal injection drugs actually do to the body: the science of pentobarbital](https://compound.ie/news/lethal-injection-drugs-pentobarbital-science/) — **Health**
 - [What medicine list do I need for a Paxlovid assessment?](https://compound.ie/health/medicines/paxlovid/) — **Health**
