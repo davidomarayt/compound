@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 753 published articles and guides, 69 tools,
+**Included:** 754 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -358,6 +358,7 @@ For the complete register (including 510+ company profiles), open
 - [Macronutrients and micronutrients: a complete guide for Ireland](https://compound.ie/health/macronutrients-micronutrients-guide-ireland/) — **Health**
 - [Magnera Generated $115 Million of Free Cash Flow. Is That Enough for $1.85 Billion of Debt?](https://compound.ie/wealth/magnera-cash-flow-debt-volume/) — **Wealth**
 - [Making a Will in Ireland: Complete Guide & Costs](https://compound.ie/wealth/how-to-make-a-will-ireland/) — **Wealth**
+- [Mamdani Calls for $8 Billion Tax Plan at 'Tax the Rich' Rally in Brooklyn](https://compound.ie/news/zohran-mamdani-tax-the-rich-rally-kings-theatre-december-2026/) — **Wealth**
 - [Manchester City challenge Premier League ruling as full financial case is published](https://compound.ie/sport/football/manchester-city-appeal-full-premier-league-ruling-december-2026/) — **Sport**
 - [Manchester City found guilty on 114 financial-rule charges: what the case was really about](https://compound.ie/news/manchester-city-114-financial-rule-breaches-explained/) — **Wealth**
 - [Manchester United avoid Leipzig forfeit risk: what is €2.1 million in Champions League prize money worth?](https://compound.ie/sport/football/manchester-united-rb-leipzig-forfeit-prize-money/) — **Sport**
