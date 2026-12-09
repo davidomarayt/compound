@@ -12,7 +12,7 @@ meta_description: "Zohran Mamdani's Tax the Rich rally explained: the proposed N
 image: /static/news/mamdani-kings-theatre.webp
 image_alt: "A crowd fills the auditorium at Kings Theatre in Brooklyn, with the stage and red curtain visible during the December 8, 2026 rally."
 image_credit: "Photograph supplied to Compound"
-image_source: "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-calls-to-tax-the-rich-to-cut-our-costs--"
+image_source: ""
 tags: [news, united-states, new-york, zohran-mamdani, tax, economy, politics, affordability]
 sources:
   - title: "New York City Mayor's Office, 8 December 2026: Mayor Mamdani Calls to Tax The Rich"
