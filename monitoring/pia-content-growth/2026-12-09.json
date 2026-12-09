@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-09",
+  "timezone": "Europe/Dublin",
+  "run_type": "pia_content_growth",
+  "status": "research_complete_publication_held_primary_legislative_text_unverified",
+  "action": "source_review_and_documented_content_gap",
+  "topic_fingerprint": "pia-provider-to-provider-transfer-in-specie-versus-liquidation-current-seanad-text-2026-12-09",
+  "canonical_url": "https://compound.ie/wealth/personal-investment-account-ireland/",
+  "tracker_url": "https://compound.ie/pia/#pia-launch-tracker",
+  "proposed_change": "Potential distinct explainer: what happens when an account holder switches PIA provider, including in-specie versus liquidation transfers, timing, fee and market-exposure implications. Do not publish until the official 8 December Seanad amendments / current Bill text are retrieved and compared with Dáil-passed section 31. Existing guide already covers moving existing investments into a PIA; this proposed topic is specifically provider-to-provider transfer mechanics.",
+  "source_urls": [
+    "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf",
+    "https://data.oireachtas.ie/ie/oireachtas/parliamentaryBusiness/orderPaper/seanad/2026/2026-12-08_seanad-order-paper-tues_en.pdf",
+    "https://service.betterregulation.com/document/870787",
+    "https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx",
+    "https://www.aib.ie/make-a-plan/investments/personal-investment-account",
+    "https://personalbanking.bankofireland.com/save-and-invest/investments/personal-investment-account/",
+    "https://www.irishlife.ie/investments/pia/",
+    "https://www.ptsb.ie/saving-and-investing/investments/state-investment-account/",
+    "https://www.zurich.ie/blog/a-guide-to-irelands-new-investment-account/",
+    "https://www.newireland.ie/investments/individual-investment-account-faqs/"
+  ],
+  "source_checks": {
+    "terminology": "The Dáil-passed Bill calls the statutory product an Individual Investment Account (IIA); PIA is provider/editorial shorthand. Not two products.",
+    "legal_stage": "Official 8 Dec Seanad Order Paper schedules Committee Stage. The Oireachtas 8 Dec current Bill/amendment documents and official debate text could not be retrieved in this run. Secondary bill-history service shows the Bill still at Seanad Second Stage and lists 8 Dec amendments; not used as authority for substantive legal changes. No enactment/commencement verified.",
+    "revenue": "7 Oct Revenue notice still says the proposed 1 July 2027 opening is subject to enactment; infrastructure and provider technical engagement only.",
+    "providers": "AIB, BOI, Irish Life, PTSB, Zurich and New Ireland first-party pages inspected. They remain pre-launch announcements/intentions; no complete fee schedules or open application path verified.",
+    "fees": "No material provider-specific PIA fee change verified.",
+    "calculator": "Live /pia-calculator/ reviewed; labels proposed assumptions and illustrative returns; current calculator guide read. No code change proposed.",
+    "canonicals": "Live /pia/, /wealth/personal-investment-account-ireland/, /pia/vs-pension/ and 8 Dec State Savings article inspected. Existing pages already cover key broad questions; provider-to-provider transfer detail is a narrower potential gap.",
+    "advertising": "content/site.yml currently has adsense.enabled=true and club_ad_free=true. No config changed; rendered ad/consent loader not independently verified in this run."
+  },
+  "deduplication": "Read AGENTS.md, EDITORIAL_TOPIC_INDEX.md, CONTENT_INVENTORY.md, data/content-inventory.json PIA entries, SEO intelligence and editorial priorities, PIA guide, PIA-vs-pension page/calculator source, calculator embedded guide, daily valuation page, tracker docs/YAML, provider YAML, recent commits, open PRs and 6–8 Dec PIA ledgers. 7 Dec contribution-timing PR #430 remains open; 7 Dec inflation article PR #415 merged; 8 Dec State Savings article PR #471 merged and is live. No duplicate provider-transfer article identified.",
+  "alternatives_considered": [
+    "PIA provider transfer mechanics: distinct but current Seanad amendments unavailable; held.",
+    "PIA vs pension: already has a detailed calculator and source-linked comparison; no duplicate.",
+    "PIA vs State Savings: published 8 Dec and verified live.",
+    "Inflation/purchasing power: published 7 Dec and verified live.",
+    "Fees, couples, losses, excess contributions, inheritance, non-residence, provider failure, mortgage deposits, eligibility and daily valuation: already covered by canonical guides/tools."
+  ],
+  "new_articles_prepared": 0,
+  "canonical_updates_prepared": 0,
+  "confirmed_live_new_articles": 0,
+  "confirmed_live_canonical_updates": 0,
+  "verified_live": false,
+  "live_verification": "Live PIA calculator, PIA centre, full guide, PIA-vs-pension calculator, and 8 Dec State Savings article fetched and inspected. No PIA page changed today. No claims of a new article or update being live.",
+  "tracker_global_checked_date_preserved": "2026-11-26",
+  "provider_data_changed": false,
+  "human_reviewed": false,
+  "blockers": [
+    "Official Oireachtas 8 December Seanad amendment list and current consolidated Bill text were not retrievable in this run; do not infer transfer provisions from secondary coverage or the 25 November Dáil-passed draft.",
+    "Exact rendered ad loader/CMP and all social image metadata not independently verified."
+  ],
+  "next_action": "Retrieve official Seanad 8 December amendment list and updated Bill text, diff section 31 against Bill 98b, then decide whether a focused provider-transfer article or canonical update is justified. Only then update tracker/guide and run full tests, build, CI and live verification."
+}
