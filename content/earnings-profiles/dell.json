@@ -2,36 +2,33 @@
   "cik": 1571996,
   "company": "Dell Technologies",
   "latest": {
-    "fy": 2027,
+    "accession": "0001571996-26-000054",
+    "filed": "2026-12-08",
+    "form": "10-Q",
     "fp": "Q3",
-    "period_end": "2026-10-30",
-    "filed": "2026-11-24",
-    "form": "8-K",
-    "accession": "0001571996-26-000050",
-    "source": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
-    "notes": [
-      "Q3 fiscal 2027 (three months ended 30 October 2026) GAAP figures are from Dell Technologies' 24 November 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the Form 10-Q has not yet been filed."
-    ],
+    "fy": 2027,
     "metrics": {
-      "revenue": {
-        "current": 54937000000,
-        "prior_year": 27005000000,
-        "unit": "USD",
-        "tag": "SEC Exhibit reported GAAP revenue"
+      "diluted_eps": {
+        "current": 8.82,
+        "prior_year": 2.28,
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares"
       },
       "net_income": {
         "current": 5673000000,
         "prior_year": 1548000000,
-        "unit": "USD",
-        "tag": "SEC Exhibit reported GAAP net_income"
+        "tag": "NetIncomeLoss",
+        "unit": "USD"
       },
-      "diluted_eps": {
-        "current": 8.82,
-        "prior_year": 2.28,
-        "unit": "USD/shares",
-        "tag": "SEC Exhibit reported GAAP diluted_eps"
+      "revenue": {
+        "current": 54937000000,
+        "prior_year": 27005000000,
+        "tag": "Revenues",
+        "unit": "USD"
       }
-    }
+    },
+    "period_end": "2026-10-30",
+    "source": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm"
   },
   "periods": [
     {
@@ -93,39 +90,36 @@
       "source": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000046/dell-20260731.htm"
     },
     {
-      "fy": 2027,
+      "accession": "0001571996-26-000054",
+      "filed": "2026-12-08",
+      "form": "10-Q",
       "fp": "Q3",
-      "period_end": "2026-10-30",
-      "filed": "2026-11-24",
-      "form": "8-K",
-      "accession": "0001571996-26-000050",
-      "source": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
-      "notes": [
-        "Q3 fiscal 2027 (three months ended 30 October 2026) GAAP figures are from Dell Technologies' 24 November 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the Form 10-Q has not yet been filed."
-      ],
+      "fy": 2027,
       "metrics": {
-        "revenue": {
-          "current": 54937000000,
-          "prior_year": 27005000000,
-          "unit": "USD",
-          "tag": "SEC Exhibit reported GAAP revenue"
+        "diluted_eps": {
+          "current": 8.82,
+          "prior_year": 2.28,
+          "tag": "EarningsPerShareDiluted",
+          "unit": "USD/shares"
         },
         "net_income": {
           "current": 5673000000,
           "prior_year": 1548000000,
-          "unit": "USD",
-          "tag": "SEC Exhibit reported GAAP net_income"
+          "tag": "NetIncomeLoss",
+          "unit": "USD"
         },
-        "diluted_eps": {
-          "current": 8.82,
-          "prior_year": 2.28,
-          "unit": "USD/shares",
-          "tag": "SEC Exhibit reported GAAP diluted_eps"
+        "revenue": {
+          "current": 54937000000,
+          "prior_year": 27005000000,
+          "tag": "Revenues",
+          "unit": "USD"
         }
-      }
+      },
+      "period_end": "2026-10-30",
+      "source": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm"
     }
   ],
   "source_type": "US SEC XBRL; no analyst estimates",
   "ticker": "DELL",
-  "updated": "2026-11-26"
+  "updated": "2026-12-09"
 }
