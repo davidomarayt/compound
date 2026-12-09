@@ -2,33 +2,33 @@
   "cik": 1474432,
   "company": "Everpure",
   "latest": {
-    "fy": 2027,
+    "accession": "0001474432-26-000114",
+    "filed": "2026-12-09",
+    "form": "10-Q",
     "fp": "Q3",
-    "period_end": "2026-11-01",
-    "filed": "2026-11-18",
-    "form": "8-K",
-    "accession": "0001474432-26-000110",
-    "source": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000110/everpure-ex991q3fy2027xpre.htm",
+    "fy": 2027,
     "metrics": {
-      "revenue": {
-        "current": 1459791000,
-        "prior_year": 964453000,
-        "unit": "USD",
-        "tag": "SEC Exhibit reported GAAP revenue"
+      "diluted_eps": {
+        "current": 0.29,
+        "prior_year": 0.16,
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares"
       },
       "net_income": {
         "current": 100395000,
         "prior_year": 54806000,
-        "unit": "USD",
-        "tag": "SEC Exhibit reported GAAP net_income"
+        "tag": "NetIncomeLoss",
+        "unit": "USD"
       },
-      "diluted_eps": {
-        "current": 0.29,
-        "prior_year": 0.16,
-        "unit": "USD/shares",
-        "tag": "SEC Exhibit reported GAAP diluted_eps"
+      "revenue": {
+        "current": 1459791000,
+        "prior_year": 964453000,
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD"
       }
-    }
+    },
+    "period_end": "2026-11-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000114/pstg-20261101.htm"
   },
   "periods": [
     {
@@ -90,36 +90,36 @@
       "source": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000088/pstg-20260802.htm"
     },
     {
-      "fy": 2027,
+      "accession": "0001474432-26-000114",
+      "filed": "2026-12-09",
+      "form": "10-Q",
       "fp": "Q3",
-      "period_end": "2026-11-01",
-      "filed": "2026-11-18",
-      "form": "8-K",
-      "accession": "0001474432-26-000110",
-      "source": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000110/everpure-ex991q3fy2027xpre.htm",
+      "fy": 2027,
       "metrics": {
-        "revenue": {
-          "current": 1459791000,
-          "prior_year": 964453000,
-          "unit": "USD",
-          "tag": "SEC Exhibit reported GAAP revenue"
+        "diluted_eps": {
+          "current": 0.29,
+          "prior_year": 0.16,
+          "tag": "EarningsPerShareDiluted",
+          "unit": "USD/shares"
         },
         "net_income": {
           "current": 100395000,
           "prior_year": 54806000,
-          "unit": "USD",
-          "tag": "SEC Exhibit reported GAAP net_income"
+          "tag": "NetIncomeLoss",
+          "unit": "USD"
         },
-        "diluted_eps": {
-          "current": 0.29,
-          "prior_year": 0.16,
-          "unit": "USD/shares",
-          "tag": "SEC Exhibit reported GAAP diluted_eps"
+        "revenue": {
+          "current": 1459791000,
+          "prior_year": 964453000,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD"
         }
-      }
+      },
+      "period_end": "2026-11-01",
+      "source": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000114/pstg-20261101.htm"
     }
   ],
-  "source_type": "US SEC XBRL for earlier periods; SEC Form 8-K earnings exhibit for latest quarter; no analyst estimates",
+  "source_type": "US SEC XBRL; no analyst estimates",
   "ticker": "P",
-  "updated": "2026-11-19"
+  "updated": "2026-12-09"
 }

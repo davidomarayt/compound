@@ -2,38 +2,33 @@
   "cik": 1045810,
   "company": "Nvidia",
   "latest": {
-    "accession": "0001045810-26-000088",
-    "filed": "2026-11-17",
-    "published": "2026-11-17",
-    "form": "8-K",
+    "accession": "0001045810-26-000101",
+    "filed": "2026-12-09",
+    "form": "10-Q",
     "fp": "Q3",
     "fy": 2027,
-    "period_end": "2026-10-25",
-    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
     "metrics": {
-      "revenue": {
-        "current": 115844000000,
-        "prior_year": 57006000000,
-        "tag": "NVIDIA Q3 earnings release: GAAP Revenue",
-        "unit": "USD"
+      "diluted_eps": {
+        "current": 2.7,
+        "prior_year": 1.3,
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares"
       },
       "net_income": {
         "current": 65287000000,
         "prior_year": 31910000000,
-        "tag": "NVIDIA Q3 earnings release: GAAP NetIncome",
+        "tag": "NetIncomeLoss",
         "unit": "USD"
       },
-      "diluted_eps": {
-        "current": 2.7,
-        "prior_year": 1.3,
-        "tag": "NVIDIA Q3 earnings release: GAAP EarningsPerShareDiluted",
-        "unit": "USD/shares"
+      "revenue": {
+        "current": 115844000000,
+        "prior_year": 57006000000,
+        "tag": "Revenues",
+        "unit": "USD"
       }
     },
-    "notes": [
-      "Q3 FY2027 figures verified against NVIDIA\u2019s official release and Exhibit 99.1 furnished with its 17 November 2026 Form 8-K. Statements are unaudited.",
-      "Data Center revenue: $107.6 billion; GAAP gross margin: 74.8%; Q4 FY2027 revenue guidance: $130 billion \u00b13%, covering an additional week. Non-GAAP EPS: $2.68."
-    ]
+    "period_end": "2026-10-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
   },
   "periods": [
     {
@@ -95,41 +90,36 @@
       "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
     },
     {
-      "accession": "0001045810-26-000088",
-      "filed": "2026-11-17",
-      "published": "2026-11-17",
-      "form": "8-K",
+      "accession": "0001045810-26-000101",
+      "filed": "2026-12-09",
+      "form": "10-Q",
       "fp": "Q3",
       "fy": 2027,
-      "period_end": "2026-10-25",
-      "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
       "metrics": {
-        "revenue": {
-          "current": 115844000000,
-          "prior_year": 57006000000,
-          "tag": "NVIDIA Q3 earnings release: GAAP Revenue",
-          "unit": "USD"
+        "diluted_eps": {
+          "current": 2.7,
+          "prior_year": 1.3,
+          "tag": "EarningsPerShareDiluted",
+          "unit": "USD/shares"
         },
         "net_income": {
           "current": 65287000000,
           "prior_year": 31910000000,
-          "tag": "NVIDIA Q3 earnings release: GAAP NetIncome",
+          "tag": "NetIncomeLoss",
           "unit": "USD"
         },
-        "diluted_eps": {
-          "current": 2.7,
-          "prior_year": 1.3,
-          "tag": "NVIDIA Q3 earnings release: GAAP EarningsPerShareDiluted",
-          "unit": "USD/shares"
+        "revenue": {
+          "current": 115844000000,
+          "prior_year": 57006000000,
+          "tag": "Revenues",
+          "unit": "USD"
         }
       },
-      "notes": [
-        "Q3 FY2027 figures verified against NVIDIA\u2019s official release and Exhibit 99.1 furnished with its 17 November 2026 Form 8-K. Statements are unaudited.",
-        "Data Center revenue: $107.6 billion; GAAP gross margin: 74.8%; Q4 FY2027 revenue guidance: $130 billion \u00b13%, covering an additional week. Non-GAAP EPS: $2.68."
-      ]
+      "period_end": "2026-10-25",
+      "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
     }
   ],
-  "source_type": "US SEC XBRL for Q1/Q2; SEC Form 8-K Exhibit 99.1 and NVIDIA official earnings release for Q3; no analyst estimates",
+  "source_type": "US SEC XBRL; no analyst estimates",
   "ticker": "NVDA",
-  "updated": "2026-11-18"
+  "updated": "2026-12-09"
 }
