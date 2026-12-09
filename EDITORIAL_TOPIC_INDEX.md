@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 752 published articles and guides, 69 tools,
+**Included:** 753 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -328,6 +328,7 @@ For the complete register (including 510+ company profiles), open
 - [Jacobs Has a Record Backlog. Is Cash Keeping Up With It?](https://compound.ie/wealth/jacobs-backlog-cash-conversion-debt/) — **Wealth**
 - [January Transfer Window 2027: How Much Can Premier League Clubs Spend?](https://compound.ie/sport/football/january-transfer-window-2027-spending-rules/) — **Sport**
 - [Jeff Bezos-backed consortium wins approval for £2bn Liverpool investment](https://compound.ie/sport/football/liverpool-jeff-bezos-investment-approved-2026/) — **Sport**
+- [Jennifer Carroll MacNeill Survives Dáil Confidence Vote After Health Service Controversies](https://compound.ie/news/jennifer-carroll-macneill-confidence-vote-december-2026/) — **Wealth**
 - [Jensen Huang Resigns as Nvidia CEO: Who Replaces Him and What It Means for NVDA Stock](https://compound.ie/news/jensen-huang-resigns-nvidia-ceo/) — **Wealth**
 - [Jensen Huang Returns as Nvidia CEO as NVDA Shares Surge](https://compound.ie/news/jensen-huang-willing-return-nvidia-ceo-nvda-2026/) — **Wealth**
 - [Joaquin Niemann suspended after Australian Open win: €207,180 prize and the cost of missing Dubai](https://compound.ie/sport/golf/joaquin-niemann-dp-world-tour-suspension-prize-money/) — **Sport**
