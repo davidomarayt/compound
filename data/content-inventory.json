@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-08",
+  "snapshot_date": "2026-12-09",
   "source": "Compound.ie GitHub publishing files",
   "sections": {
     "articles": [
@@ -11068,6 +11068,26 @@
           "investing",
           "warren-buffett",
           "berkshire-hathaway"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Was Cloudflare Hacked? What the December 2026 Security Claims Really Mean",
+        "url": "/news/cloudflare-hack-rumours-december-2026/",
+        "source": "content/wealth/cloudflare-hack-rumours-december-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "cloudflare-hack-rumours-december-2026",
+        "date": "2026-12-09",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "cloudflare",
+          "cybersecurity",
+          "encryption",
+          "artificial-intelligence",
+          "technology",
+          "wealth"
         ],
         "status": "published"
       },

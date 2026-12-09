@@ -1,6 +1,6 @@
 # Compound.ie — Quick Editorial Topic Index
 
-Updated: 2026-12-08 | Automatically rebuilt from published source
+Updated: 2026-12-09 | Automatically rebuilt from published source
 
 **Before recommending a new article:** search this page by keyword, synonym,
 and reader question. An existing article or tool may already cover the idea.
@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 751 published articles and guides, 69 tools,
+**Included:** 752 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -589,6 +589,7 @@ For the complete register (including 510+ company profiles), open
 - [Walmart Spent $22.6 Billion on Capex. Is Its New Profit Mix Paying for It?](https://compound.ie/wealth/walmart-profit-mix-capex-cash/) — **Wealth**
 - [Warfarin: what should I bring to my next INR check?](https://compound.ie/health/medicines/warfarin/) — **Health**
 - [Warren Buffett Dies Aged 96: The Legacy of the Oracle of Omaha](https://compound.ie/wealth/warren-buffett-death/) — **Wealth**
+- [Was Cloudflare Hacked? What the December 2026 Security Claims Really Mean](https://compound.ie/news/cloudflare-hack-rumours-december-2026/) — **Wealth**
 - [Was Tesla's Cybertruck a Failure? The Numbers Behind the Wind-Down](https://compound.ie/news/tesla-cybertruck-success-failure-numbers/) — **Wealth**
 - [Wealth for a 100-Year Life: Money, Housing and Choices in Ireland](https://compound.ie/wealth/wealth-for-a-100-year-life/) — **Wealth**
 - [Wegovy tablets coming to Ireland on 1 January 2027: price, eligibility and HSE funding](https://compound.ie/news/wegovy-tablet-ireland-january-2027-launch/) — **Health**
