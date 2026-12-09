@@ -11,7 +11,7 @@ publication_status: published
 editorial_review_status: pending
 author: Compound Research
 summary: Amazon's Q3 filing reveals $68.4bn of nine-month investment gains, a $15.2bn discrete tax charge and $63.8bn of cash investment outlays. They are not AWS operating cash flow.
-meta_description: Amazon's Q3 2026 filing separates Anthropic valuation gains, tax expense, cash investment and AWS operating performance. What LLY investors should watch? 
+meta_description: Amazon's Q3 2026 filing separates Anthropic valuation gains, tax expense, cash investment and AWS operating performance. 
 tags:
 - wealth
 - stocks
@@ -42,7 +42,7 @@ For investors, the question is not whether the investments could ultimately be v
 
 ## AWS is stronger, but it is not the whole earnings story
 
-Amazon's [Q3 results release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm) reported revenue of **$201.944 billion**, operating income of **$28.076 billion** and diluted earnings of **$1.95 a share** for the three months ended 30 September 2026. AWS generated **$45.984 billion of revenue**, up 39%, and **$17.773 billion of operating income**. Its approximate segment operating margin was 38.7%, calculated by dividing reported operating income by revenue.
+Amazon's [Q3 results release](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm) reported revenue of **$201.944 billion**, operating income of **$28.076 billion** and diluted earnings of **$1.89 a share** for the three months ended 30 September 2026. AWS generated **$45.984 billion of revenue**, up 39%, and **$17.773 billion of operating income**. Its approximate segment operating margin was 38.7%, calculated by dividing reported operating income by revenue.
 
 That is a strong operating business. It is also important to keep segment operating income separate from group investment gains. AWS's growth and profitability are earned through cloud services; the valuation changes described below arise from Amazon's holdings in private companies.
 
