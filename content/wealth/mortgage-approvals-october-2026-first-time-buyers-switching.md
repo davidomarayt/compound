@@ -5,7 +5,7 @@ slug: mortgage-approvals-october-2026-first-time-buyers-switching
 canonical_path: /news/mortgage-approvals-october-2026-first-time-buyers-switching/
 pillar: wealth
 date: '2026-11-27'
-research_checked: '2026-11-27'
+research_checked: '2026-12-09'
 publication_status: published
 editorial_review_status: pending
 draft: false
@@ -36,11 +36,21 @@ sources:
   url: https://www.rte.ie/news/business/2026/1127/1600840-banking-payments-federation-ireland-mortgages/
 - title: "Central Bank of Ireland: Mortgage measures"
   url: https://www.centralbank.ie/financial-system/financial-stability/macro-prudential-policy/mortgage-measures
+- title: "Central Bank of Ireland: Retail Interest Rates, October 2026"
+  url: https://edit.centralbank.ie/statistics/data-and-analysis/credit-and-banking-statistics/retail-interest-rates
 ---
 
 **Banks and other lenders approved 5,265 mortgages worth €1.704 billion in October, according to the [Banking & Payments Federation Ireland (BPFI)](https://bpfi.ie/publications/bpfi-mortgage-approvals-october-2026/), which published the figures on Friday 27 November. That is 10.1% more approvals than a year earlier. Over the first ten months of 2026, 49,213 mortgages were approved, the highest January-to-October total since the series began in 2011.**
 
-The headline is about volume. For households, two numbers inside the report matter more: how much first-time buyers are borrowing, and how fast mortgage switching is growing.
+The headline is about volume. For households, two numbers inside the report matter more: how much first-time buyers are borrowing, and how fast mortgage switching is growing. The latest Central Bank rate data adds useful context: the average rate on new Irish mortgages was 3.50% in October, 22 basis points below the euro-area average of 3.72%.
+
+## What mortgage rates were doing in October
+
+The Central Bank's [October retail interest rate statistics](https://edit.centralbank.ie/statistics/data-and-analysis/credit-and-banking-statistics/retail-interest-rates) put the weighted average rate on new Irish mortgage agreements at **3.50%**, down 2 basis points on September and 6 basis points year on year. The comparable euro-area average was **3.72%**, leaving Ireland 22 basis points lower.
+
+Fixed-rate agreements made up 94% of new mortgage volume and averaged **3.46%**. New variable-rate agreements averaged **4.17%**. These are market-wide averages, not rates available to every borrower; an individual offer depends on loan-to-value, loan size, term, energy rating and lender criteria.
+
+The Central Bank recorded €1.4 billion in new mortgage agreements in October, up 4% on the previous month. This is a separate measure from BPFI approvals: approvals are formal offers for specific properties, while drawdowns and new lending measure loans actually taken out.
 
 ## October in one table
 

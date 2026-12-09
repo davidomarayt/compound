@@ -5,7 +5,7 @@ slug: irish-bank-transfer-scam-refund-review
 canonical_path: /news/irish-bank-transfer-scam-refund-review/
 pillar: wealth
 date: '2026-12-05'
-research_checked: '2026-12-05'
+research_checked: '2026-12-09'
 publication_status: published
 editorial_review_status: pending
 draft: false
@@ -28,6 +28,8 @@ hero_image_source: https://commons.wikimedia.org/wiki/File:North_Wall,_Dublin_in
 sources:
 - title: Central Bank of Ireland — Cross-sector APP fraud review announcement, 4 December 2026
   url: https://www.centralbank.ie/news/article/press-release-firms-must-do-more-to-protect-customers-as-payment-fraud-continues-to-rise-4-december-2026
+- title: Central Bank of Ireland — Payment Fraud Statistics 2025, 4 September 2026
+  url: https://edit.centralbank.ie/news/article/press-release-payment-fraud-increases-by-27-to-reach-179-million-in-2025-central-bank-of-ireland-report-finds
 - title: Central Bank of Ireland — Scams, reporting and fraudulent recovery schemes
   url: https://www.centralbank.ie/consumer-hub/explainers/how-can-i-avoid-a-financial-services-scam
 - title: Central Bank of Ireland — Consumer Protection Code, scams and fraud
@@ -42,6 +44,8 @@ sources:
   url: https://creativecommons.org/licenses/by/2.0/
 ---
 **Irish banks and payment firms should investigate a reported transfer scam promptly, without waiting for a formal complaint, and compensate customers where failures in their own systems contributed to the loss. That is the practical message of a Central Bank review published on 4 December. It does not promise every victim an automatic refund.**
+
+The scale of the problem is visible in the Central Bank's annual figures: Irish-resident payment providers reported **€179.04 million in fraudulent payments in 2025**, up 27.2% from €140.80 million in 2024. Authorised push payment fraud accounted for €74.86 million of that total. The annual statistics cover the full reporting population; the December thematic review examined a sample of major retail banks and payment firms, so the two publications answer different questions.
 
 The [review announcement](https://www.centralbank.ie/news/article/press-release-firms-must-do-more-to-protect-customers-as-payment-fraud-continues-to-rise-4-december-2026) concerns **authorised push payment fraud**: a person is deceived into approving a transfer to a fraudster. The customer may have pressed the payment button, but the regulator still expects the firm to examine the circumstances and its own controls.
 
