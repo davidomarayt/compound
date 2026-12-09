@@ -18,12 +18,6 @@
 </section>
 {% with variant="home" %}{% include "_signup.html" %}{% endwith %}
 
-{% for a in articles %}{% if a.slug == 'meta-muse-ireland-ai-agent' and 'news' in a.tags %}
-<section class="home-latest-news" aria-labelledby="home-latest-news-title">
- <div class="section-heading"><div><p class="eyebrow">LATEST NEWS</p><h2 id="home-latest-news-title">The latest from Compound.</h2></div><a class="text-link" href="/news/">All news ↗</a></div>
- <div class="story-grid news-story-grid">{% include "_card.html" %}</div>
-</section>
-{% endif %}{% endfor %}
 
 {% if today_ireland is defined and '2026-12-05' <= today_ireland <= '2026-12-31' %}
 <section class="home-money-dates" data-home-expires="2026-12-31" aria-labelledby="money-dates-heading">
