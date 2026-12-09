@@ -10,7 +10,7 @@ date: 2026-12-09
 summary: "Health Minister Jennifer Carroll MacNeill has survived a Dáil confidence vote by 91 votes to 75 after weeks of controversy involving the HSE, Cork University Hospital and allegations about a patient-treatment query."
 meta_description: "Jennifer Carroll MacNeill survives a Dáil confidence vote 91–75. Here are the controversies involving the HSE, Cork University Hospital and her response."
 tags: [news, ireland, irish-politics, jennifer-carroll-macneill, health, hse, dail, fine-gael]
-hero_image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Jennifer_Carroll_MacNeill%2C_September_2022_%28headshot%29.jpg/548px-Jennifer_Carroll_MacNeill%2C_September_2022_%28headshot%29.jpg"
+hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/0/01/Jennifer_Carroll_MacNeill%2C_September_2022_%28headshot%29.jpg"
 hero_image_alt: "Archival headshot of Jennifer Carroll MacNeill taken in September 2022; it is not a photograph of the December 2026 Dáil vote."
 hero_image_credit: "Maxwell Photography / Houses of the Oireachtas, via Wikimedia Commons, CC BY 2.0"
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Jennifer_Carroll_MacNeill,_September_2022_(headshot).jpg"
