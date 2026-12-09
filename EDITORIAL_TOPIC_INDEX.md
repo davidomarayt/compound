@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 762 published articles and guides, 69 tools,
+**Included:** 763 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -199,6 +199,7 @@ For the complete register (including 510+ company profiles), open
 - [Furosemide: what should I track besides passing more urine?](https://compound.ie/health/medicines/furosemide/) — **Health**
 - [GAA County Finances 2026: Cork’s €16.9m Revenue and Donegal’s Surplus](https://compound.ie/sport/gaa/gaa-county-finances-2026/) — **Sport**
 - [GAA Season Ticket Prices 2027: Football, Hurling and Club+ Costs](https://compound.ie/sport/gaa/gaa-season-ticket-prices-2027/) — **Sport**
+- [Gaberil: Did an Unreleased Anthropic AI Model Invent a Secret Language?](https://compound.ie/wealth/gaberil/) — **Wealth**
 - [Garage Conversion & Change of Use Planning Permission Ireland](https://compound.ie/wealth/garage-conversion-change-of-use-planning-ireland/) — **Wealth**
 - [Gartner’s Contract Value Is Growing Slowly. Are Buybacks Doing Too Much Work?](https://compound.ie/wealth/gartner-contract-value-buybacks/) — **Wealth**
 - [GE Vernova: The $197 Billion Backlog Still Has to Become Profit](https://compound.ie/wealth/ge-vernova-backlog-cash-flow/) — **Wealth**
