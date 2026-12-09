@@ -1,22 +1,17 @@
 ---
-title: 'Fed raises US interest rates to 4.00%–4.25%: what it means for Ireland'
-seo_title: 'Fed Rate Hike December 2026: What It Means for Ireland'
+title: 'The Fed has raised US interest rates: what could it mean for Ireland?'
+seo_title: 'Fed Rate Hike September 2026: What It Could Mean for Ireland'
 slug: fed-rate-hike-ireland-september-2026
 pillar: wealth
 canonical_path: /news/fed-rate-hike-ireland-september-2026/
 draft: false
 publication_status: published
 date: 2026-09-22
-updated: 2026-12-09
-reviewed: 2026-12-09
-summary: 'The Federal Reserve has raised US interest rates by another 0.25 percentage points, taking its target range to 4.00%–4.25%. Irish mortgage rates are not set by the Fed, but the decision matters for investors, currencies and global financial conditions.'
-meta_description: 'The Fed raised US interest rates to 4.00%–4.25% on 9 December 2026. Find out why, and what the move could mean for Irish mortgages, savings and investments.'
+reviewed: 2026-09-22
+summary: 'The US Federal Reserve has raised rates by 0.25 percentage points. It does not set Irish mortgage rates, but the move can still matter for Irish investors, the euro-dollar exchange rate and global financial conditions.'
+meta_description: 'The US Federal Reserve raised rates to 3.75%–4.00% in September 2026. Here is what the decision can — and cannot — mean for Irish mortgages, savers and investors.'
 tags: [news, federal-reserve, interest-rates, investing, mortgages, ireland, united-states]
-hero_image_url: https://upload.wikimedia.org/wikipedia/commons/f/f4/Federal_Reserve.jpg
-hero_image_alt: 'The Marriner S. Eccles Building, headquarters of the US Federal Reserve, in Washington DC. Archival photograph taken in 2004.'
-hero_image_credit: 'Dan Smith / Wikimedia Commons, CC BY-SA 2.5. Archival photograph taken on 5 September 2004.'
-hero_image_source: https://commons.wikimedia.org/wiki/File:Federal_Reserve.jpg
-require_pinned_hero: true
+news_image_query: 'US dollar banknotes finance interest rates economy'
 related_tools:
 - mortgage-calculator
 - mortgage-switch-calculator
@@ -27,129 +22,154 @@ social:
   x:
     enabled: true
     text: >-
-      The Fed has raised US interest rates again, taking its target range to
-      4.00%–4.25%. It does not set Irish mortgage rates, but the move matters
-      for global markets, the dollar and Irish investors.
+      The US Federal Reserve has raised rates by 0.25 percentage points.
+      That does not directly set Irish mortgage rates — but it can still matter
+      for Irish investors, the euro-dollar exchange rate and global markets.
   linkedin:
     enabled: true
     text: >-
-      The Federal Reserve raised its benchmark rate by 0.25 percentage points
-      on 9 December, taking the target range to 4.00%–4.25%. What does that
-      mean for Irish borrowers, savers and investors? The key distinction is
-      that the ECB, not the Fed, sets euro-area monetary policy.
+      The US Federal Reserve raised its target rate by 0.25 percentage points
+      on 16 September. For Ireland, the important distinction is between what
+      the Fed controls directly and what can spill over indirectly through
+      currencies, markets and global financial conditions. We break down the
+      practical Irish angle.
   instagram:
     enabled: false
     caption: >-
-      The Fed has raised US rates to 4.00%–4.25%. Irish mortgage rates are not
-      set by the Federal Reserve, but the decision can still affect markets,
-      currencies and Irish investors.
+      The Fed has raised US rates. What does that actually mean in Ireland?
+      Irish mortgage rates are not set by the Federal Reserve, but US monetary
+      policy can still affect markets, currencies and Irish investors.
 sources:
-- title: 'Federal Reserve: FOMC statement, 9 December 2026'
-  url: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
-- title: 'Federal Reserve: FOMC statement, 28 October 2026'
-  url: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm
-- title: 'European Central Bank: Monetary policy decisions, 29 October 2026'
-  url: https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html
-- title: 'European Central Bank: Governing Council meeting calendar'
-  url: https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
+- title: 'Federal Reserve: FOMC statement, 16 September 2026'
+  url: https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm
+- title: 'Federal Reserve: September 2026 economic projections'
+  url: https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm
+- title: 'ECB: Monetary policy decisions, 10 September 2026'
+  url: https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260910~314e508016.en.html
 - title: 'Central Bank of Ireland: What is a tracker mortgage?'
   url: https://www.centralbank.ie/consumer-hub/explainers/what-is-the-tracker-mortgage-examination
 - title: 'CCPC: Understanding mortgages in Ireland'
   url: https://www.ccpc.ie/manage-your-money/buying-a-home/about-mortgages/understanding-mortgages
 ---
 
-<p><em>News analysis · Originally published 22 September 2026; updated 9 December 2026 following the Federal Reserve's latest decision. The photograph is an archival image of the Fed's Washington headquarters, not a photograph of today's meeting.</em></p>
+<p><em>News analysis · 22 September 2026. This article explains the possible Irish transmission channels from a US interest-rate decision; it does not assume a particular future path for exchange rates, markets or Irish lending rates.</em></p>
 
-The US Federal Reserve has raised interest rates by another **0.25 percentage points**, taking its benchmark federal funds target range to **4.00%–4.25%**.
+The US Federal Reserve has raised its main policy rate by **0.25 percentage points**, taking the federal funds target range to **3.75%–4.00%**.
 
-The Federal Open Market Committee (FOMC) announced the decision on **Wednesday 9 December 2026**, approving the increase unanimously. It is the second quarter-point increase since September. At its October meeting, the Fed had left rates unchanged at 3.75%–4.00%.
+The Federal Open Market Committee approved the move unanimously on 16 September, saying US inflation remained elevated and that the increase was intended to support a return to its 2% inflation goal. [Federal Reserve statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm).
 
-The Fed said US economic activity was expanding at a strong pace while inflation remained elevated. It said the latest move was intended to support a return to its 2% inflation goal. [Read the Federal Reserve's statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm).
+For someone in Ireland, the obvious question is:
 
-For readers in Ireland, the most important distinction is this: **the Federal Reserve does not set Irish mortgage or savings rates.** But its decisions can still influence global markets, the US dollar and the value of investments held by Irish savers.
+> **Does a US rate rise make my mortgage more expensive?**
 
-## What exactly did the Fed decide?
+Not directly.
 
-| | Federal funds target range |
-|---|---:|
-| Before the December decision | 3.75%–4.00% |
-| New target range | **4.00%–4.25%** |
-| Change | **+0.25 percentage points** |
+But the decision can still matter through financial markets, currencies and the value of US investments held by Irish savers.
 
-A quarter-point increase is also known as 25 basis points. The decision was unanimous, according to the Fed's statement.
+## The Fed does not set Irish mortgage rates
 
-The previous meeting, on 28 October, resulted in no change. The latest increase therefore follows September's quarter-point rise, rather than representing a series of consecutive monthly increases.
+The Federal Reserve sets monetary policy for the United States.
 
-The federal funds rate is a key US policy rate. It influences financial conditions across the American economy, including short-term borrowing costs and the returns investors demand from some assets.
+Ireland is part of the euro area, so the central bank that matters directly for euro-area monetary policy is the **European Central Bank**.
 
-## Does this mean Irish mortgage rates will rise?
+That distinction is particularly clear for Irish tracker mortgages.
 
-**Not automatically.** The Fed sets monetary policy for the United States. Ireland uses the euro, and euro-area monetary policy is set by the **European Central Bank (ECB)**.
+The Central Bank of Ireland explains that a tracker mortgage typically follows a publicly available rate set by the ECB, commonly the ECB's main refinancing operations rate. [Central Bank of Ireland](https://www.centralbank.ie/consumer-hub/explainers/what-is-the-tracker-mortgage-examination).
 
-That is particularly important for tracker mortgages. The Central Bank of Ireland explains that tracker mortgages are linked to a specified ECB interest rate, with the lender's agreed margin added on top. A Federal Reserve decision does not directly change that ECB rate.
+The CCPC similarly describes Irish tracker mortgages as a fixed margin above an ECB rate. [CCPC mortgage guide](https://www.ccpc.ie/manage-your-money/buying-a-home/about-mortgages/understanding-mortgages).
 
-The ECB's latest published monetary-policy decision, on 29 October 2026, was to leave its three key rates unchanged:
+So a Federal Reserve decision does **not** mechanically add 0.25 percentage points to an Irish mortgage.
 
-- Deposit facility rate: **2.50%**
-- Main refinancing operations rate: **2.65%**
-- Marginal lending facility rate: **2.90%**
+## The ECB has also raised rates
 
-Those are the latest rates confirmed in the ECB's October decision. The ECB's next scheduled monetary-policy meeting is on **17 December 2026**. It will make its own decision based on euro-area conditions; it is not required to follow the Fed.
+The timing makes this particularly interesting.
 
-For Irish borrowers:
+Six days before the Federal Reserve decision, the ECB raised its own three key interest rates by **25 basis points**.
 
-- **Tracker mortgage holders:** watch the ECB rate specified in your mortgage, not the US federal funds rate.
-- **Standard variable-rate customers:** your lender sets the rate, so any change is a decision for that bank.
-- **Fixed-rate customers:** the rate agreed for your fixed period does not automatically change because the Fed moves. Rates offered on new fixed deals can be influenced by market funding costs and competition.
+From 16 September, the ECB deposit facility rate is 2.50%, the main refinancing operations rate 2.65% and the marginal lending facility rate 2.90%. [ECB monetary-policy decision](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260910~314e508016.en.html).
 
-If you are comparing mortgage options, use our [Irish mortgage calculator](/mortgage-calculator/) or [mortgage switching calculator](/mortgage-switch-calculator/).
+For Irish borrowers, that ECB decision has the more direct monetary-policy connection.
 
-## Why should Irish investors care?
+For fixed and variable mortgage customers, however, the amount actually charged still depends on the lender, the mortgage product, funding costs, competition and the terms of the loan.
 
-The Fed's decision can matter even if you have no US borrowing.
+If you are reviewing whether paying extra off a mortgage makes sense, our [Irish mortgage overpayment guide](/wealth/mortgage-overpayments-100-euro-ireland/) lets you test different balances, rates and monthly overpayments.
 
-Irish investors may hold US shares directly, S&P 500 or Nasdaq funds, global equity funds, or pensions with significant exposure to American companies.
+## Why should an Irish investor care about the Fed?
 
-Higher interest rates can affect the way investors value future company earnings. When the return available from cash or bonds increases, investors may demand a higher potential return before paying a particular price for shares. That can put pressure on some growth-stock valuations.
+Because a large share of many Irish investment portfolios ultimately sits in US assets.
 
-But a rate increase does **not** guarantee that the stock market will fall. Share prices respond to the decision relative to what investors had already expected, as well as company results, economic data and the Fed's guidance about future policy.
+A global equity fund, S&P 500 fund or Nasdaq-heavy portfolio can contain substantial exposure to US companies.
 
-The Fed's statement describes the current economic picture; it does not promise a particular path for rates in 2027.
+A Federal Reserve rate decision can influence:
 
-## What about the euro and the US dollar?
+- US government bond yields;
+- borrowing costs for companies;
+- investor expectations;
+- valuations placed on shares;
+- the US dollar;
+- global risk appetite.
 
-Currency movements are another channel for Irish investors.
+None of those relationships is perfectly mechanical.
 
-If you own an investment priced in US dollars, your return in euro depends on both the investment's performance and the exchange rate when you convert it.
+A rate rise does not guarantee that US shares fall, that the dollar rises or that any particular asset class will move in one direction.
 
-For example, a US share could rise in dollar terms while the dollar weakens against the euro. The gain measured in euro would then be smaller. The reverse can also happen.
+Markets also react to what investors had expected **before** the announcement.
 
-Interest-rate differences between the US and euro area can influence currency markets, but the exchange rate also responds to expectations, economic data, trade and geopolitical developments. A Fed hike alone does not tell us whether the dollar will strengthen or weaken.
+## The euro-dollar exchange rate creates another layer
 
-## Will Irish savings rates increase?
+For an Irish investor measuring wealth in euro, a US investment has two moving parts:
 
-Not as a direct consequence of this announcement.
+1. the investment's value in US dollars; and
+2. the exchange rate between the dollar and the euro.
 
-Irish banks set deposit rates according to factors such as euro-area interest rates, their own funding requirements, competition and commercial decisions. A higher US policy rate does not require Irish banks to increase what they pay savers.
+Imagine that a US share is unchanged in dollar terms.
 
-If you are comparing savings accounts, focus on the rate actually offered, whether it is fixed or variable, access restrictions, deposit protection and the effect of inflation on purchasing power.
+If the dollar strengthens against the euro, its euro value can rise.
 
-Our [compound interest calculator](/compound-interest-calculator/) can help model how regular contributions and different assumed returns affect a savings balance. The results are illustrations, not forecasts or guaranteed investment returns.
+If the dollar weakens, the opposite can happen.
 
-## What happens next?
+That means Irish investors can experience gains or losses from currency movements even when the underlying US investment itself has barely moved.
 
-The Fed's December decision puts its target range at 4.00%–4.25%. Investors will now assess the accompanying economic projections and comments from Fed Chair Kevin Warsh for clues about the likely direction of policy in 2027.
+The Fed's decisions are one factor that can influence currency markets, but they are far from the only one.
 
-The next ECB monetary-policy decision is scheduled for 17 December. That meeting is more directly relevant to euro-area borrowing costs and Irish tracker mortgage holders.
+## Does this mean Irish savings rates should rise?
 
-Neither central bank has committed to a predetermined path. Future decisions will depend on incoming inflation, employment and economic data.
+Again, not directly because of the Fed.
 
-## The bottom line for Ireland
+An Irish bank does not normally change deposit rates simply because the US Federal Reserve changed its policy rate.
 
-The Federal Reserve has raised US rates by 25 basis points, bringing the target range to 4.00%–4.25%. It is a significant development for global financial conditions, particularly for investors exposed to US shares and the dollar.
+Irish deposit pricing is much more closely connected to euro-area interest rates, each bank's funding needs, competition and commercial decisions.
 
-But it does **not** mean Irish mortgage rates have just risen by 0.25 percentage points. The ECB sets euro-area monetary policy, and Irish lenders determine the rates on their own mortgage and savings products.
+The more useful comparison for an Irish saver is therefore between the rates actually available here, inflation, access to the money and the risk level involved.
 
-For Irish households, the practical step is to keep an eye on the ECB's 17 December meeting and on the terms and rates offered by their own bank.
+For long-term scenarios, the [Compound Interest Calculator](/compound-interest-calculator/) can model different return assumptions, contributions, fees and inflation. It is a modelling tool rather than a forecast of what markets will do after the Fed decision.
+
+## Why did the Fed raise rates?
+
+The Federal Reserve said economic activity was expanding at a solid pace while inflation remained elevated.
+
+Its September projections put median **PCE inflation at 3.7% for 2026**, falling to 2.3% in 2027 and 2.1% in 2028. These are projections from Federal Reserve participants, not guaranteed outcomes. [Federal Reserve projections](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm).
+
+The Fed also stressed that future decisions would depend on incoming information and the evolving economic outlook.
+
+In other words, one rate increase does not establish a guaranteed path for the next several meetings.
+
+## What should someone in Ireland actually watch?
+
+For an Irish household, it helps to separate the channels.
+
+**If you have an Irish mortgage:** watch the ECB, your lender and the specific terms of your mortgage.
+
+**If you have cash savings:** watch Irish and euro-area deposit rates rather than assuming US rates will be passed through here.
+
+**If you own US shares or global funds:** the Fed is more relevant because it can affect US markets, bond yields and the dollar.
+
+**If you run or invest in an Irish business with significant US exposure:** financing conditions and currency movements can also matter.
+
+The key point is that the Federal Reserve matters globally without being Ireland's central bank.
+
+A US rate rise can ripple into Ireland.
+
+It just does not arrive as a simple one-for-one change to an Irish mortgage or savings account.
 
 <p><em>Compound provides general information, not individual investment or financial advice. Investment values and exchange rates can rise or fall.</em></p>
