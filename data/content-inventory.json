@@ -5754,6 +5754,27 @@
         "status": "published"
       },
       {
+        "title": "Irish Household Wealth Hits €1.43 Trillion. Who Owns It?",
+        "url": "/news/irish-household-wealth-q2-2026-distribution/",
+        "source": "content/wealth/irish-household-wealth-q2-2026-distribution.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "irish-household-wealth-q2-2026-distribution",
+        "date": "2026-12-09",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "household-wealth",
+          "wealth-inequality",
+          "housing",
+          "savings",
+          "pensions",
+          "central-bank"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Irish housing market is cooling — but buyers are not suddenly getting cheap homes",
         "url": "/news/ireland-house-prices-cooling-daft-dublin-2026/",
         "source": "content/wealth/ireland-house-prices-cooling-daft-dublin-2026.md",
@@ -5884,6 +5905,28 @@
           "employment",
           "cso",
           "household-finances"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Irish Wages Rose 3.7% — Exactly Matching Inflation. What Does That Mean for Your Pay?",
+        "url": "/news/irish-wages-inflation-q3-2026/",
+        "source": "content/wealth/irish-wages-inflation-q3-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "irish-wages-inflation-q3-2026",
+        "date": "2026-12-09",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "wages",
+          "salaries",
+          "earnings",
+          "inflation",
+          "cso",
+          "household-finances",
+          "employment"
         ],
         "status": "published"
       },
