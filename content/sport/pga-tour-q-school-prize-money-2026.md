@@ -19,15 +19,13 @@ hero_image_source: "https://commons.wikimedia.org/wiki/File:TPC_at_Sawgrass_(342
 require_pinned_hero: true
 sources:
 - title: "PGA TOUR — Q-School Final Stage purse breakdown, 7 December 2026"
-  url: "https://www.pgatour.com/article/news/latest/2026/12/07/purse-breakdown-prize-money-pga-tour-q-school-presented-by-korn-ferry-ponte-vedra-beach-florida-dyes-valley-course"
-- title: "PGA TOUR — 2026 Q-School Regulations, Final Stage prize money"
+  url: "https://beta.pgatour.com/article/news/latest/2026/12/07/purse-breakdown-prize-money-pga-tour-q-school-presented-by-korn-ferry-ponte-vedra-beach-florida-dyes-valley-course"
+- title: "PGA TOUR — 2026 Q-School Regulations, Final Stage prize money and membership"
   url: "https://qualifying.pgatourhq.com/static-assets/uploads/2026%20Q-School%20Regulations.pdf"
-- title: "PGA TOUR — Final Stage format and five Tour cards, 7 December 2026"
-  url: "https://www.pgatour.com/article/news/latest/2026/12/07/how-to-watch-pga-tour-q-school-presented-by-korn-ferry-tv-times-coverage-details-leaderboard-updates"
-- title: "PGA TOUR — Final Stage field and qualification details, 7 December 2026"
-  url: "https://www.pgatour.com/article/news/inside-the-field/2026/12/07/see-full-field-for-2026-pga-tour-q-school-presented-by-korn-ferry-tour-final-stage-tpc-sawgrass-valley-course-pga-tour-cards-status"
+- title: "PGA TOUR — Final Stage preview and format, 7 December 2026"
+  url: "https://www.pgatour.com/article/news/the-first-look/2026/12/07/q-school-presented-by-korn-ferry-storylines-preview-tpc-sawgrass-dyes-valley-field-tee-times-how-to-watch"
 - title: "ECB — euro foreign exchange reference rates, 9 December 2026"
-  url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html?date=2026-11-12"
+  url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
 - title: "Cover photograph and licence"
   url: "https://commons.wikimedia.org/wiki/File:TPC_at_Sawgrass_(3424743150).jpg"
 ---
