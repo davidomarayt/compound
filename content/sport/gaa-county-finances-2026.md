@@ -7,7 +7,7 @@ sport_category: "gaa"
 canonical_path: "/sport/gaa/gaa-county-finances-2026/"
 publication_status: "published"
 date: "2026-12-06"
-research_checked: "2026-12-07"
+research_checked: "2026-12-10"
 editorial_review_status: "pending"
 summary: "Cork, Donegal and Kerry provide an early look at 2026 county finances, with reported revenue, surplus, borrowing and stadium debt."
 meta_description: "Cork’s convention report and Donegal’s treasurer figures provide a first look at 2026 county finances, including revenue, profitability, cash and stadium debt."
@@ -26,11 +26,36 @@ sources:
   url: "https://gaacork.ie/wp-content/uploads/2026/12/gaa1016_2026.pdf"
 - title: "DonegalLive — treasurer report, 4 December 2026"
   url: "https://www.donegallive.ie/sport/gaa/donegal-treasurer-report-to-convention-reveals-turnover-of-eur467m-9462218"
+- title: "GAA — 2026 Annual Report and 2025 consolidated financial statements"
+  url: "https://www.gaa.ie/api/images/image/upload/t_q-best/prd/vbixfzsvoglf5qnvh4yf.pdf"
+- title: "GAA — 83 cent of every euro reinvested, 11 February 2026"
+  url: "https://www.gaa.ie/article/gaa-reinvests-83-cent-of-every-euro-generated-into-development-of-association"
 - title: "Cover photograph and licence"
   url: "https://commons.wikimedia.org/wiki/File:P%C3%A1irc_U%C3%AD_Chaoimh.jpg"
 ---
 
 The December county convention season is giving a clearer picture of the economics of Gaelic games. Cork has published its 2026 convention booklet ahead of its 8 December meeting, while Donegal’s treasurer figures were reported on 4 December. This is the first instalment of Compound's county-finance comparison, **not a complete ranking of Ireland’s counties**.
+
+## The national association: €142 million in consolidated revenue
+
+The GAA's 2025 annual report, published in May 2026, adds the national picture behind the county accounts. The Association reported **consolidated revenue of €142 million** and a **consolidated surplus of €3.7 million**, compared with €133 million of revenue in 2024. The GAA says 83 cent of every euro generated was reinvested in the development of the Association.
+
+Gate receipts were €45.7 million, up €6.6 million or 17% year on year. Attendance at inter-county games rose 21% to 1.8 million. Commercial income was €23.3 million, while state funding was €11.0 million in the central GAA entity's income statement.
+
+These figures must be read on the correct accounting basis. The central entity's statement of income reports €96.2 million of revenue; the €142 million figure is the consolidated total, which includes the wider group. Do not add the two figures together or compare the consolidated national total directly with a county board's standalone turnover.
+
+| National GAA measure | 2025 |
+|---|---:|
+| Consolidated revenue | €142.0m |
+| Consolidated surplus | €3.7m |
+| Gate receipts | €45.7m |
+| Commercial income in central entity statement | €23.3m |
+| State funding in central entity statement | €11.0m |
+| Inter-county attendance | 1.8m |
+
+The annual report also says the GAA's four-year coaching and games funding model entered its third year in 2025. The programme represents a €50 million multi-year investment. The Association said a review was under way to assess its outputs and impact. That is a planned programme total, not a single-year 2025 expense.
+
+This national funding and revenue context helps explain why county-level finances cannot be assessed from gate receipts or a stadium balance sheet alone. The Association distributes resources across clubs, schools, counties and provinces, while counties also carry their own team-preparation and facilities costs.
 
 ## Cork GAA: combined county board and stadium finances
 
