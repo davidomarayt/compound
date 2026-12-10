@@ -65,7 +65,7 @@ The financial year is unusually important when comparing rugby accounts. A Lions
 | Commercial income (sponsorship and royalties) | €16.0m |
 | Provincial income from URC and EPCR tournaments | €8.5m |
 
-Professional-game and high-performance costs increased by €4.4m. The IRFU attributed €2.9m of the rise in player and management costs to higher provincial costs and the return of staff seconded to the Lions in 2024/25. Match costs also rose because of the Chicago fixture and additional home Six Nations game.
+Professional-game and high-performance costs increased by €4.4m. The IRFU attributed €2.9m of the rise in player and management costs to higher provincial costs and the return of staff seconded to the Lions in 2024/25. National match costs also rose by €1.3m, reflecting the Chicago fixture and additional home Six Nations game.
 
 Provincial income from URC and EPCR competitions fell by almost €0.9m to €8.5m, reflecting lower broadcast and sponsorship values. This is one reason the Union's financial result should not be confused with the financial position of any one province.
 
@@ -87,7 +87,7 @@ The cash flow statement recorded an €18.3m net operating cash outflow, while p
 
 ## What to watch next
 
-The Union is budgeting to break even in 2026/27, excluding exceptional items. Longer term, the IRFU expects the Nations Championship to support income growth, while it continues to work with provinces on shared procurement, revenue opportunities and a single enterprise resource planning system.
+The Union is budgeting to break even in 2026/27, according to the treasurer's report. Longer term, the IRFU expects the Nations Championship to support income growth, while it continues to work with provinces on shared procurement, revenue opportunities and a single enterprise resource planning system.
 
 The key question is whether the IRFU can maintain a strong recurring result without relying on unusually favourable international calendars or one-off commercial receipts. A debt-free balance sheet provides flexibility, but the accounts show that professional rugby, provincial funding and the cost of the national teams remain substantial commitments.
 
