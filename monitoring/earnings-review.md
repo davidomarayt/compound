@@ -1,6 +1,6 @@
 # Compound company review queue
 
-Checked: 2026-12-09
+Checked: 2026-12-10
 
 - 502 saved profiles checked against structural and issuer rules.
 - 337 existing company articles; 232 mapped to monitored issuers.
@@ -1043,53 +1043,93 @@ Saved evidence: https://www.sec.gov/Archives/edgar/data/1065280/0001065280260002
 
 ### NVDA · article_review · medium
 
-ID: `2aca441eecb50eb321ca9dee`
+ID: `665190b887a25d39650d924f`
 
 Newer filing than the article review date; assess whether claims or outlook need updating.
 
 Files: `content/wealth/nvidia-ai-gpu-margins-2026.md`, `content/earnings-profiles/nvda.json`
 
-Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-11-17
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-12-09
 
 ### NVDA · article_review · medium
 
-ID: `77082fc30233f6e6937a0216`
+ID: `6fd3e7637658d1646cdf7248`
 
 Newer filing than the article review date; assess whether claims or outlook need updating.
 
-Files: `content/wealth/nvidia-warranty-reserve.md`, `content/earnings-profiles/nvda.json`
+Files: `content/wealth/nvidia-q3-fy2027-earnings-numbers.md`, `content/earnings-profiles/nvda.json`
 
-Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-11-17
-
-### NVDA · article_review · medium
-
-ID: `a1de68815cc10c0fbab8ef74`
-
-Newer filing than the article review date; assess whether claims or outlook need updating.
-
-Files: `content/wealth/nvidia-gross-margin-ai-demand.md`, `content/earnings-profiles/nvda.json`
-
-Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-11-17
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-12-09
 
 ### NVDA · article_review · medium
 
-ID: `c554e8040237438021234b30`
+ID: `7a2aec723f2e5beb927a8a59`
 
 Newer filing than the article review date; assess whether claims or outlook need updating.
 
 Files: `content/wealth/nvidia-torchneuron-software-competition.md`, `content/earnings-profiles/nvda.json`
 
-Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-11-17
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-12-09
 
 ### NVDA · article_review · medium
 
-ID: `f8f5361c1050925e5d5a5f0f`
+ID: `8adfeeb032a7ab2214b506d2`
+
+Newer filing than the article review date; assess whether claims or outlook need updating.
+
+Files: `content/wealth/blue-origin-10-billion-funding-140-billion-valuation.md`, `content/earnings-profiles/nvda.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-12-09
+
+### NVDA · article_review · medium
+
+ID: `9923a36d38b2eac783dc01d0`
+
+Newer filing than the article review date; assess whether claims or outlook need updating.
+
+Files: `content/wealth/ceo-profile-jensen-huang.md`, `content/earnings-profiles/nvda.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-12-09
+
+### NVDA · article_review · medium
+
+ID: `bf05ebfe64c6248c221753b9`
+
+Newer filing than the article review date; assess whether claims or outlook need updating.
+
+Files: `content/wealth/nvidia-private-investment-valuation.md`, `content/earnings-profiles/nvda.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-12-09
+
+### NVDA · article_review · medium
+
+ID: `db2d74bb999aec24072da821`
+
+Newer filing than the article review date; assess whether claims or outlook need updating.
+
+Files: `content/wealth/nvidia-warranty-reserve.md`, `content/earnings-profiles/nvda.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-12-09
+
+### NVDA · article_review · medium
+
+ID: `f140b77b09b9a9fe7fd539bf`
 
 Newer filing than the article review date; assess whether claims or outlook need updating.
 
 Files: `content/wealth/nokia-ai-growth-cash-flow.md`, `content/earnings-profiles/nvda.json`
 
-Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-11-17
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-12-09
+
+### NVDA · article_review · medium
+
+ID: `fdd5f57ae9a0876fa2aaa727`
+
+Newer filing than the article review date; assess whether claims or outlook need updating.
+
+Files: `content/wealth/nvidia-gross-margin-ai-demand.md`, `content/earnings-profiles/nvda.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-12-09
 
 ### SBUX · article_review · medium
 
@@ -2586,46 +2626,6 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/ceo-profile-bill-mcdermott.md`, `content/earnings-profiles/now.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1373715/000137371526000096/now-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-28
-
-### NVDA · article_review · low
-
-ID: `85345a980f61b6a216f75055`
-
-Baseline consistency review of this article against the saved company results and its original sources.
-
-Files: `content/wealth/nvidia-q3-fy2027-earnings-numbers.md`, `content/earnings-profiles/nvda.json`
-
-Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-11-17
-
-### NVDA · article_review · low
-
-ID: `87c3c3fe6b34d46af8086f70`
-
-Baseline consistency review of this article against the saved company results and its original sources.
-
-Files: `content/wealth/nvidia-private-investment-valuation.md`, `content/earnings-profiles/nvda.json`
-
-Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-11-17
-
-### NVDA · article_review · low
-
-ID: `97a3ef0697caaf4e62981498`
-
-Baseline consistency review of this article against the saved company results and its original sources.
-
-Files: `content/wealth/blue-origin-10-billion-funding-140-billion-valuation.md`, `content/earnings-profiles/nvda.json`
-
-Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-11-17
-
-### NVDA · article_review · low
-
-ID: `a3cb497071b2da9bfb250c9a`
-
-Baseline consistency review of this article against the saved company results and its original sources.
-
-Files: `content/wealth/ceo-profile-jensen-huang.md`, `content/earnings-profiles/nvda.json`
-
-Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-11-17
 
 ### OKTA · article_review · low
 
