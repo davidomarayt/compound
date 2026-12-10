@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 765 published articles and guides, 69 tools,
+**Included:** 766 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -477,6 +477,7 @@ For the complete register (including 510+ company profiles), open
 - [Pensions in Ireland 101: A Complete Beginner’s Guide](https://compound.ie/wealth/pensions-in-ireland/) — **Wealth**
 - [Personal Investment Account Ireland (PIA): Complete 2027 Guide](https://compound.ie/wealth/personal-investment-account-ireland/) — **Wealth**
 - [PGA Tour Prize Money Rankings 2026: The Top 15 Earners](https://compound.ie/sport/golf/pga-tour-prize-money-rankings-2026/) — **Sport**
+- [PGA Tour Q-School 2026 Prize Money: $1.25m Purse and Payouts](https://compound.ie/sport/golf/pga-tour-q-school-prize-money-2026/) — **Sport**
 - [PIA and Inflation in Ireland: What Will €100,000 Really Be Worth?](https://compound.ie/wealth/pia-inflation-purchasing-power-ireland/) — **Wealth**
 - [PIA Dividend vs Growth Portfolio: Which Builds More Wealth?](https://compound.ie/wealth/pia-dividend-vs-growth-portfolio/) — **Wealth**
 - [PIA vs State Savings in Ireland: What Is the Difference?](https://compound.ie/wealth/pia-vs-state-savings-ireland/) — **Wealth**
