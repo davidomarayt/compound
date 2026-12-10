@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 768 published articles and guides, 69 tools,
+**Included:** 769 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -153,6 +153,7 @@ For the complete register (including 510+ company profiles), open
 - [Deere Expects a Large-Ag Upturn in 2027. Why Does Its Profit Guide Barely Move?](https://compound.ie/wealth/deere-2027-outlook-large-ag-recovery/) — **Wealth**
 - [Dell's $132 Billion AI Backlog: Who Is Paying for the Build?](https://compound.ie/wealth/dell-ai-backlog-working-capital-cash/) — **Wealth**
 - [Did Claude Solve the Riemann Hypothesis? What the Proof Claim Says](https://compound.ie/news/claude-riemann-hypothesis-proof/) — **Wealth**
+- [Digital Euro €3,000 Limit: What the New EU Deal Means for Ireland](https://compound.ie/news/digital-euro-3000-limit-ireland-december-2026/) — **Wealth**
 - [Disney Is Spending $9 Billion on Experiences. Can Parks and Cruises Earn the Return?](https://compound.ie/wealth/disney-experiences-capital-spending-returns/) — **Wealth**
 - [Dividend Investing in Ireland: How Dividend Stocks Work](https://compound.ie/wealth/dividend-investing-ireland/) — **Wealth**
 - [Do GAA Players Get Paid? Amateur Status, Expenses and Player Grants](https://compound.ie/sport/gaa/do-gaa-players-get-paid/) — **Sport**

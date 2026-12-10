@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 768
+- Published editorial articles and guides: 769
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -120,7 +120,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 574
+## Wealth articles and guides — 575
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -236,6 +236,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Deere Expects a Large-Ag Upturn in 2027. Why Does Its Profit Guide Barely Move?](https://compound.ie/wealth/deere-2027-outlook-large-ag-recovery/)
 - [Dell's $132 Billion AI Backlog: Who Is Paying for the Build?](https://compound.ie/wealth/dell-ai-backlog-working-capital-cash/)
 - [Did Claude Solve the Riemann Hypothesis? What the Proof Claim Says](https://compound.ie/news/claude-riemann-hypothesis-proof/)
+- [Digital Euro €3,000 Limit: What the New EU Deal Means for Ireland](https://compound.ie/news/digital-euro-3000-limit-ireland-december-2026/)
 - [Disney Is Spending $9 Billion on Experiences. Can Parks and Cruises Earn the Return?](https://compound.ie/wealth/disney-experiences-capital-spending-returns/)
 - [Dividend Investing in Ireland: How Dividend Stocks Work](https://compound.ie/wealth/dividend-investing-ireland/)
 - [Do I get public holiday pay if I don’t normally work that day?](https://compound.ie/wealth/public-holiday-pay-ireland-part-time/)
