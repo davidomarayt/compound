@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 771
+- Published editorial articles and guides: 772
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -731,7 +731,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Workplace stress in Ireland: new study finds job design matters for wellbeing](https://compound.ie/news/workplace-stress-ireland-job-design-wellbeing-2026/)
 - [Your Commute Could Be Costing You 10 Days a Year](https://compound.ie/life/commute-time-ireland-hidden-cost/)
 
-## Sport articles and guides — 67
+## Sport articles and guides — 68
 
 - [Alex Dunne to IndyCar? What could the Irish F2 champion earn in America?](https://compound.ie/sport/formula-1/alex-dunne-indycar-earnings-prize-money-2027/)
 - [Alex Dunne wins F2: how much prize money does the 2026 champion get?](https://compound.ie/sport/formula-1/alex-dunne-f2-champion-prize-money-2026/)
@@ -798,6 +798,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Tyson Fury vs Anthony Joshua Prize Money: What Is Confirmed About the Fight Purse?](https://compound.ie/sport/boxing/tyson-fury-anthony-joshua-fight-purse/)
 - [UFC 335 Fighter Payouts: What We Know About Oliveira vs Lopes Earnings](https://compound.ie/sport/mma/ufc-335-fighter-payouts-oliveira-lopes/)
 - [Visa Enters Professional Cycling With Red Bull–BORA–hansgrohe Deal](https://compound.ie/sport/business/visa-red-bull-bora-hansgrohe-sponsorship-2027/)
+- [What Were Ireland’s Biggest Sports Search Trends in 2026? Google’s Top 10 Revealed](https://compound.ie/sport/football/most-searched-sports-ireland-2026/)
 - [World Darts Championship 2027: Irish players, fixtures and prize money](https://compound.ie/sport/darts/irish-players-world-darts-championship-2027-fixtures-prize-money/)
 - [World Darts Championship Prize Money 2027: £5 Million Payout Breakdown](https://compound.ie/sport/darts/world-darts-championship-prize-money-2027/)
 

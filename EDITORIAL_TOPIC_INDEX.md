@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 771 published articles and guides, 69 tools,
+**Included:** 772 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -634,6 +634,7 @@ For the complete register (including 510+ company profiles), open
 - [What medicine list do I need for a Paxlovid assessment?](https://compound.ie/health/medicines/paxlovid/) — **Health**
 - [What should I check before my prednisolone course ends?](https://compound.ie/health/medicines/prednisolone/) — **Health**
 - [What should I track before my first sertraline review?](https://compound.ie/health/medicines/sertraline/) — **Health**
+- [What Were Ireland’s Biggest Sports Search Trends in 2026? Google’s Top 10 Revealed](https://compound.ie/sport/football/most-searched-sports-ireland-2026/) — **Sport**
 - [What would an extra €100 a month do to your mortgage?](https://compound.ie/wealth/mortgage-overpayments-100-euro-ireland/) — **Wealth**
 - [When Can You Access Your Pension in Ireland? Retirement Options Explained](https://compound.ie/wealth/when-can-i-access-pension-ireland/) — **Wealth**
 - [When did you last do something just for fun?](https://compound.ie/life/when-did-you-last-do-something-for-fun/) — **Life**
