@@ -82,7 +82,7 @@ def verify() -> None:
         assert ledger["date"] == ledger_date.isoformat(), f"Ledger date does not match path: {ledger_file}"
     migrated_profiles = company_profile_paths()
     count = 0
-    for story in ledger["articles"]
+    for story in ledger["articles"]:
         if story.get("status") in {"blocked", "skipped", "held_for_review", "failed"}:
             continue
         url = story["canonical_url"]
