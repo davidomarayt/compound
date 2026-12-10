@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 769
+- Published editorial articles and guides: 770
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -120,7 +120,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 575
+## Wealth articles and guides — 576
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -569,6 +569,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [What if GTA 6 sells 100 million copies? A Take-Two stock valuation](https://compound.ie/wealth/gta-6-100-million-ttwo-valuation/)
 - [What Ireland's 131kg Food-Waste Figure Means for Your Grocery Bill](https://compound.ie/news/ireland-food-waste-grocery-savings/)
 - [What Is a REIT? How Property Investing Can Generate Income and Growth](https://compound.ie/wealth/what-is-a-reit/)
+- [What Is the Digital Euro? Explained for Ireland](https://compound.ie/news/what-is-the-digital-euro-ireland/)
 - [What Is the Triple Lock? Ireland’s Overseas Troop Deployment Rules Explained](https://compound.ie/wealth/what-is-the-triple-lock/)
 - [What Is Warhound? Inside the $1.2 Billion Military Biotechnology Startup](https://compound.ie/wealth/warhound-company-valuation-funding/)
 - [What would an extra €100 a month do to your mortgage?](https://compound.ie/wealth/mortgage-overpayments-100-euro-ireland/)
