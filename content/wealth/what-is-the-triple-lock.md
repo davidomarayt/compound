@@ -22,7 +22,7 @@ sources:
   url: https://www.irishexaminer.com/news/politics/arid-41948560.html
 ---
 
-# What is the triple lock?
+## What is the triple lock?
 
 The **triple lock is a set of three approvals that Ireland traditionally required before more than 12 members of the Defence Forces could be sent overseas on a peace-support operation**. The three approvals were:
 
