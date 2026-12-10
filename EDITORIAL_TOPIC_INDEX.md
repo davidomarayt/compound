@@ -236,7 +236,6 @@ For the complete register (including 510+ company profiles), open
 - [How do I find the Irish leaflet for my exact medicine?](https://compound.ie/health/medicines/how-to-find-your-patient-information-leaflet-online/) — **Health**
 - [How do professional boxers get paid? Fight purses, revenue shares and costs](https://compound.ie/sport/boxing/how-professional-boxers-get-paid/) — **Sport**
 - [How do sports stadiums make money? The economics of a live venue](https://compound.ie/sport/business/how-sports-stadiums-make-money/) — **Sport**
-- [How Does the IRFU Make Money? Irish Rugby's Revenue and Costs](https://compound.ie/sport/rugby/how-irfu-makes-money/) — **Sport**
 - [How does Utrogestan fit into my HRT schedule?](https://compound.ie/health/medicines/utrogestan/) — **Health**
 - [How Ireland exercises: walking dominates, gyms are second and work gets in the way](https://compound.ie/news/how-ireland-exercises-most-popular-sports-2025/) — **Life**
 - [How long do you stay on Mounjaro or Wegovy?](https://compound.ie/health/how-long-stay-on-mounjaro-wegovy-ireland/) — **Health**
@@ -310,6 +309,7 @@ For the complete register (including 510+ company profiles), open
 - [Ireland’s Poultry Housing Order Is Now in Force: What Backyard Hen Owners Must Do](https://compound.ie/news/ireland-poultry-housing-order-bird-flu-2026/) — **Wealth**
 - [Ireland’s short-term letting register is open: fees and deadlines for hosts](https://compound.ie/news/irish-short-term-let-register-december-2026/) — **Wealth**
 - [Ireland’s TV Licence Is Dying. The Numbers Show Why.](https://compound.ie/news/ireland-tv-licence-decline-2026/) — **Life**
+- [IRFU Finances 2025/26: €108m Income and a Return to Surplus](https://compound.ie/sport/rugby/how-irfu-makes-money/) — **Sport**
 - [Irish credit union cyberattack: €500,000 ransom demand reported as Gardaí recover stolen data](https://compound.ie/news/irish-credit-union-cyberattack-500000-ransom-data-recovered/) — **Wealth**
 - [Irish deposit savers warned about a clone using BNP Paribas’s Dublin details](https://compound.ie/news/irish-deposit-clone-warning/) — **Wealth**
 - [Irish Employment Hits a Record, but 130,200 Part-Time Workers Want More Hours](https://compound.ie/news/ireland-employment-q3-2026-underemployment/) — **Wealth**

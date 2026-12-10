@@ -4274,22 +4274,6 @@
         "status": "published"
       },
       {
-        "title": "How Does the IRFU Make Money? Irish Rugby's Revenue and Costs",
-        "url": "/sport/rugby/how-irfu-makes-money/",
-        "source": "content/sport/how-irfu-makes-money.md",
-        "kind": "Editorial article / guide",
-        "category": "Sport",
-        "slug": "how-irfu-makes-money",
-        "date": "2026-12-06",
-        "reviewed": "",
-        "tags": [
-          "rugby-finance",
-          "irfu",
-          "annual-accounts"
-        ],
-        "status": "published"
-      },
-      {
         "title": "How does Utrogestan fit into my HRT schedule?",
         "url": "/health/medicines/utrogestan/",
         "source": "content/health/utrogestan.md",
@@ -5689,6 +5673,25 @@
           "public-service-media",
           "television",
           "budget-2027"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "IRFU Finances 2025/26: €108m Income and a Return to Surplus",
+        "url": "/sport/rugby/how-irfu-makes-money/",
+        "source": "content/sport/how-irfu-makes-money.md",
+        "kind": "Editorial article / guide",
+        "category": "Sport",
+        "slug": "how-irfu-makes-money",
+        "date": "2026-12-10",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "rugby",
+          "rugby-finance",
+          "irfu",
+          "annual-accounts",
+          "irish-rugby"
         ],
         "status": "published"
       },
