@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 766 published articles and guides, 69 tools,
+**Included:** 767 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -598,6 +598,7 @@ For the complete register (including 510+ company profiles), open
 - [Valve's Steam Machine Supply Problem: When Should a Gaming Platform Absorb Rising Hardware Costs?](https://compound.ie/wealth/valve-steam-machine-memory-cost-platform-economics/) — **Wealth**
 - [Venlafaxine: why does my pack say prolonged release?](https://compound.ie/health/medicines/venlafaxine/) — **Health**
 - [Visa Earnings: Strong Payment Growth, but Watch the Incentives](https://compound.ie/wealth/visa-payments-growth-incentives/) — **Wealth**
+- [Visa Enters Professional Cycling With Red Bull–BORA–hansgrohe Deal](https://compound.ie/sport/business/visa-red-bull-bora-hansgrohe-sponsorship-2027/) — **Sport**
 - [Vitamin D in winter: who in Ireland should take a supplement](https://compound.ie/health/vitamin-d-ireland-winter-who-should-take-it/) — **Health**
 - [Walmart Spent $22.6 Billion on Capex. Is Its New Profit Mix Paying for It?](https://compound.ie/wealth/walmart-profit-mix-capex-cash/) — **Wealth**
 - [Warfarin: what should I bring to my next INR check?](https://compound.ie/health/medicines/warfarin/) — **Health**
