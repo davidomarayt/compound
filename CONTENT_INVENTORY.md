@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 767
+- Published editorial articles and guides: 768
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -697,8 +697,9 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [€400 Energy Credit Proposal: What Budget 2027 Actually Did](https://compound.ie/news/social-democrats-400-energy-credit-budget-2027/)
 - [€600 SEAI Home Battery Grant Ireland: Who Qualifies and Is It Worth It?](https://compound.ie/news/solar-battery-grant-ireland-budget-2027/)
 
-## Life articles and guides — 27
+## Life articles and guides — 28
 
+- [2027 Could Be the Hottest Year on Record Globally: What It Means for Ireland and Solar Panels](https://compound.ie/news/2027-hottest-year-record-ireland-solar-panels/)
 - [7 in 10 young adults are considering leaving Ireland — but the migration data tells a more complicated story](https://compound.ie/news/young-people-considering-emigration-ireland-2026/)
 - [A Buddhist monk has begun 12 years on a mountain. What can it teach us about the modern mind?](https://compound.ie/news/12-year-buddhist-retreat-meditation-mental-wellbeing/)
 - [AI therapy in Ireland: 61% say they use AI for mental health — but what does the evidence actually show?](https://compound.ie/news/ai-therapy-ireland-chatgpt-mental-health/)
