@@ -6,7 +6,7 @@ pillar: "sport"
 sport_category: "gaa"
 canonical_path: "/sport/gaa/gaa-county-finances-2026/"
 publication_status: "published"
-date: "2026-12-06"
+date: "2026-12-10"
 research_checked: "2026-12-10"
 editorial_review_status: "pending"
 summary: "Cork, Donegal and Kerry provide an early look at 2026 county finances, with reported revenue, surplus, borrowing and stadium debt."
@@ -35,6 +35,8 @@ sources:
 ---
 
 The December county convention season is giving a clearer picture of the economics of Gaelic games. Cork has published its 2026 convention booklet ahead of its 8 December meeting, while Donegal’s treasurer figures were reported on 4 December. This is the first instalment of Compound's county-finance comparison, **not a complete ranking of Ireland’s counties**.
+
+*Updated 10 December 2026 with the GAA's 2025 consolidated annual-report figures. First published 6 December 2026.*
 
 ## The national association: €142 million in consolidated revenue
 
