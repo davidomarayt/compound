@@ -1,6 +1,6 @@
 # Compound.ie — Master Content and Title Register
 
-Snapshot: 2026-12-09 | Source: publishing branch
+Snapshot: 2026-12-10 | Source: publishing branch
 
 PURPOSE: Check this register before creating a new article, guide or calculator. Search by exact title, keyword, synonym and reader intent. If the topic is already answered, update its canonical page instead of publishing an SEO duplicate.
 
@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 763
+- Published editorial articles and guides: 764
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -120,7 +120,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 573
+## Wealth articles and guides — 574
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -203,6 +203,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Caterpillar Earnings: Why the Margin Matters More Than the Sales Headline](https://compound.ie/wealth/caterpillar-margin-growth/)
 - [CEG vs SRESS in Ireland: which solar export route fits your project?](https://compound.ie/wealth/ceg-vs-sress-ireland/)
 - [Census 2027 Jobs: Deadline Extended to 11 December in Selected Areas](https://compound.ie/news/census-2027-field-support-officer-jobs/)
+- [Central Bank of Ireland proposes 60% cut in roles requiring regulatory pre-approval](https://compound.ie/news/central-bank-ireland-60-percent-cut-pre-approval-roles-2026/)
 - [Chagee’s company-owned tea shops supplied 88% of its extra revenue. Is the change worth the cost?](https://compound.ie/wealth/chagee-company-owned-store-growth/)
 - [Changing Jobs and Pension Transfers in Ireland](https://compound.ie/wealth/changing-jobs-transfer-pension-ireland/)
 - [ChargePoint reached positive adjusted EBITDA. Has it solved cash conversion?](https://compound.ie/wealth/chargepoint-adjusted-ebitda-cash-conversion/)

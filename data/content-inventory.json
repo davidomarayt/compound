@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-09",
+  "snapshot_date": "2026-12-10",
   "source": "Compound.ie GitHub publishing files",
   "sections": {
     "articles": [
@@ -1951,6 +1951,26 @@
           "part-time-work",
           "cso",
           "public-service"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Central Bank of Ireland proposes 60% cut in roles requiring regulatory pre-approval",
+        "url": "/news/central-bank-ireland-60-percent-cut-pre-approval-roles-2026/",
+        "source": "content/wealth/central-bank-ireland-60-percent-cut-pre-approval-roles-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "central-bank-ireland-60-percent-cut-pre-approval-roles-2026",
+        "date": "2026-12-10",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "personal-finance",
+          "banking",
+          "central-bank",
+          "financial-regulation",
+          "fitness-and-probity"
         ],
         "status": "published"
       },

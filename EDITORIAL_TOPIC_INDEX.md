@@ -1,6 +1,6 @@
 # Compound.ie — Quick Editorial Topic Index
 
-Updated: 2026-12-09 | Automatically rebuilt from published source
+Updated: 2026-12-10 | Automatically rebuilt from published source
 
 **Before recommending a new article:** search this page by keyword, synonym,
 and reader question. An existing article or tool may already cover the idea.
@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 763 published articles and guides, 69 tools,
+**Included:** 764 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -114,6 +114,7 @@ For the complete register (including 510+ company profiles), open
 - [Caterpillar Earnings: Why the Margin Matters More Than the Sales Headline](https://compound.ie/wealth/caterpillar-margin-growth/) — **Wealth**
 - [CEG vs SRESS in Ireland: which solar export route fits your project?](https://compound.ie/wealth/ceg-vs-sress-ireland/) — **Wealth**
 - [Census 2027 Jobs: Deadline Extended to 11 December in Selected Areas](https://compound.ie/news/census-2027-field-support-officer-jobs/) — **Wealth**
+- [Central Bank of Ireland proposes 60% cut in roles requiring regulatory pre-approval](https://compound.ie/news/central-bank-ireland-60-percent-cut-pre-approval-roles-2026/) — **Wealth**
 - [Chagee’s company-owned tea shops supplied 88% of its extra revenue. Is the change worth the cost?](https://compound.ie/wealth/chagee-company-owned-store-growth/) — **Wealth**
 - [Champions Cup Final Tickets 2027: Lyon Prices and the Cost of Going from Ireland](https://compound.ie/sport/rugby/champions-cup-final-tickets-lyon-2027/) — **Sport**
 - [Changing Jobs and Pension Transfers in Ireland](https://compound.ie/wealth/changing-jobs-transfer-pension-ireland/) — **Wealth**
