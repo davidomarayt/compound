@@ -19,7 +19,8 @@
         "Total revenue $75.767bn vs $67.307bn",
         "Net income $2.514bn vs $2.001bn",
         "Diluted EPS $5.66 vs $4.50",
-        "Company identified EPS benefits $0.13 + $0.34 + $0.26"
+        "Company identified EPS benefits $0.13 + $0.34 + $0.26",
+        "Prior-year Q1 FY2026 diluted EPS of $4.50 included a $0.16/share tax benefit related to stock-based compensation."
       ]
     },
     {
@@ -44,7 +45,7 @@
   "claim_checks": [
     {
       "claim": "Illustrative EPS excluding identified benefits",
-      "evidence": "$5.66 - $0.13 - $0.34 - $0.26 = $4.93; compared with prior-year $4.50 = +9.56%. This is Compound's arithmetic, not company-reported adjusted EPS."
+      "evidence": "$5.66 - $0.13 - $0.34 - $0.26 = $4.93 current illustrative EPS; $4.50 - $0.16 = $4.34 prior illustrative EPS; ($4.93 / $4.34) - 1 = +13.59%. Compound arithmetic only, not a company-reported adjusted EPS measure."
     },
     {
       "claim": "Reported EPS growth",

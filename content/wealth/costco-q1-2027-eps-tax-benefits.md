@@ -39,7 +39,7 @@ Costco reported net sales of **$74.36 billion** for the 12 weeks ended 22 Novemb
 
 Costco says this quarter’s diluted EPS included three benefits: $0.13 from the tax treatment of stock-based compensation, $0.34 from the deductibility of the $30 special dividend to the extent received by 401(k) plan participants, and $0.26 from IEEPA tariff refunds, net of partial investment in increased member value.
 
-Together, those items total **$0.73 per diluted share**. A simple subtraction gives an illustrative $4.93, around 9.6% above last year’s $4.50. This is not a company-reported adjusted EPS measure, and it does not replace a full tax or cash-flow reconciliation. It is a useful way to see why the reported 25.8% EPS increase should not be treated as a repeatable earnings run-rate.
+Together, those items total **$0.73 per diluted share**. A simple subtraction gives an illustrative $4.93. Last year’s $4.50 also included a $0.16 per-share tax benefit from stock-based compensation, which Costco disclosed in the same release. Subtracting that prior-year benefit gives $4.34; on this more comparable but still approximate basis, EPS increased about **13.6%** ($4.93 divided by $4.34, less one). This is not a company-reported adjusted EPS measure and does not replace a full tax or cash-flow reconciliation. It does show why the reported 25.8% increase overstates the recurring pace.
 
 The tariff refund deserves particular care. Costco says part of the benefit was invested in lower member prices. That means the economic effect is not simply a windfall retained by shareholders: management says some of it was passed back through member value.
 
