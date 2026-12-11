@@ -2,41 +2,56 @@
   "date": "2026-12-11",
   "timezone": "Europe/Dublin",
   "run_type": "pia_content_growth",
-  "status": "article_committed_pending_independent_qa_ci_and_live_verification",
-  "action": "new_evergreen_article_plus_canonical_inbound_link",
-  "topic_fingerprint": "child-junior-pia-eligibility-age-18-parent-owned-account-irish-tax-residence-ppsn",
-  "proposed_change": "Publish a distinct guide answering whether a parent can open the proposed Irish Individual Investment Account for a child. Explain the Dáil-passed draft's adult eligibility, sole-name and beneficial-ownership rules; distinguish a child's own account from a parent's own account; link from the existing PIA pillar guide.",
-  "canonical_url": "https://compound.ie/wealth/can-a-child-open-pia-ireland/",
-  "updated_canonical_url": "https://compound.ie/wealth/personal-investment-account-ireland/",
+  "status": "no_qualifying_new_topic_primary_legislative_outcome_unverified",
+  "action": "documented_content_gap_no_new_article_no_canonical_update",
+  "topic_fingerprint": "pia-eligibility-provider-legislation-and-existing-canonical-coverage-review-2026-12-11",
+  "canonical_url": "https://compound.ie/pia/",
   "source_urls": [
     "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf",
     "https://assets.gov.ie/static/documents/8ee6faff/Finance_No._2_Bill_2026_Explanatory_Memorandum.pdf",
     "https://data.oireachtas.ie/ie/oireachtas/parliamentaryBusiness/orderPaper/seanad/2026/2026-12-08_seanad-order-paper-tues_en.pdf",
+    "https://www.oireachtas.ie/en/bills/bill/2026/98/",
     "https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx",
-    "https://commons.wikimedia.org/wiki/File:School_age_children_learn_to_save_(4195436).jpg"
+    "https://www.aib.ie/make-a-plan/investments/personal-investment-account",
+    "https://personalbanking.bankofireland.com/save-and-invest/investments/personal-investment-account/",
+    "https://www.irishlife.ie/investments/pia/",
+    "https://www.ptsb.ie/saving-and-investing/investments/state-investment-account/",
+    "https://www.zurich.ie/blog/a-guide-to-irelands-new-investment-account/",
+    "https://www.newireland.ie/investments/individual-investment-account-faqs/"
   ],
-  "legal_position": "The statutory term in the Dáil-passed Bill 98b is Individual Investment Account (IIA); PIA is editorial/provider shorthand. Proposed qualifying individual must be 18 or older, resident in the State for tax purposes and have a PPSN. The account is sole-name and investments beneficially owned by the qualifying individual. Bill is not an Act. The 8 December Seanad Order Paper proves scheduled Committee Stage only; no later official consolidated text or final outcome was verified in this run.",
-  "editorial_checks": {
-    "duplicate_check": "Checked 30-day PIA inventory, published PIA articles and open PIA PRs #430, #486 and #492. No dedicated child/junior eligibility article found. Main guide had only a brief future-policy mention; updated that canonical page with inbound link.",
-    "alternative_topics": "Cash handling and withdrawal mechanics are already explained in the main PIA guide; contribution timing is covered by open PR #430; provider transfers are already reserved in PR #486 and provider switching coverage. Child eligibility is a distinct reader question.",
-    "calculations": "No calculations used.",
-    "image": "U.S. Air Force photo by Airman 1st Class William Tracy, 2 March 2018; U.S. federal government work identified as public domain in the United States by Wikimedia Commons. Archival, topic-specific child savings activity. Alt, credit, source and hero pin metadata included.",
-    "advertising": "No site-wide settings changed. content/site.yml remains authoritative; AdSense enabled=true and club_ad_free=true. Rendered loader/consent verification remains a CI/live check.",
-    "independent_qa": "Not yet run; required before merge.",
-    "ci_build": "Not yet run; required before merge.",
-    "live_verification": "Not yet run. No claim of publication."
+  "findings": {
+    "terminology": "The Dáil-passed Bill 98b uses the statutory label Individual Investment Account (IIA); PIA is provider/editorial shorthand for the same proposed framework.",
+    "legislative_status": "Bill 98b was passed by the Dáil on 25 November 2026. The official Seanad Order Paper dated 8 December lists Committee Stage, but an official debate record or later consolidated Bill text confirming the outcome was not retrievable. The Oireachtas Bill tracker page still displays an outdated 19 October record. No enactment or commencement was verified. Revenue's 7 October notice keeps 1 July 2027 conditional on enactment.",
+    "eligibility": "Bill 98b section 747H defines a qualifying individual as 18 or older, resident in the State for tax purposes and holding a PPSN. Section 747O repeats the age/residence declaration and section 747L requires sole-name holding and beneficial ownership. These remain draft provisions, not current live account rules.",
+    "providers": "Opened the first-party pages for AIB, Bank of Ireland, Irish Life, PTSB, Zurich and New Ireland Assurance. These remain announcements/proposed product information; no complete fee schedules or open application processes verified. No material provider change justified editing the comparison dataset.",
+    "existing_coverage": "The live PIA guide already contains a dedicated 'Can children have a Personal Investment Account?' section and FAQ, states no Junior PIA is available under the initial design, links to the existing 'Saving and Investing for Your Child in Ireland' guide, and explains the draft age/residence/PPSN conditions. A proposed new child-eligibility article was removed before merge after this live-page inspection.",
+    "alternatives_deduped": "Cash handling and withdrawals are covered in the PIA guide; contribution timing is in open PR #430; provider transfers are covered in existing canonical content and the 9 December research hold #486; provider and legislative status are documented in #492. No distinct, well-supported new question cleared the duplication and source gates today.",
+    "tracker": "No material primary-source change verified. Kept content/pia-launch-tracker.yml unchanged and did not advance its 26 November global checked date."
+  },
+  "sources_checked_at": "2026-12-11",
+  "proposed_change": "No article or canonical update. Continue primary-source recovery for the 8 December Seanad Committee Stage outcome before changing the PIA launch tracker or publishing an amendment-specific explainer.",
+  "new_article": null,
+  "canonical_update": null,
+  "status_reason": "The best initial evergreen candidate (child PIA eligibility) is already answered in depth on the live canonical PIA guide and links to an existing child-savings guide. Other plausible topics overlap existing articles or open PRs. The legislative stage outcome remains unverified from an authoritative current consolidated source.",
+  "qa": {
+    "source_date_check": "Bill 98b date 25 November; Seanad Order Paper date 8 December (schedule only); Revenue notice published 7 October; source event and publication dates kept distinct.",
+    "calculator": "Live /pia-calculator/ inspected. It describes the 1 July 2027 launch as proposed, €12,000 annual contribution limit and 1% charge above €50,000 as announced design assumptions; it labels projections illustrative and not official tax calculations.",
+    "canonical_pages": "Live /pia/, /wealth/personal-investment-account-ireland/, /pia-calculator/ and /pia/vs-pension/ inspected. The main guide's child section and child-savings link make a new page duplicative.",
+    "provider_pages": "Six named first-party provider pages opened; no material verified product/fee/availability changes found.",
+    "ads_consent": "content/site.yml remains unchanged: adsense.enabled=true, club_ad_free=true. Public text extraction does not expose enough raw markup to verify the loader, slot rendering or CMP scripts.",
+    "independent_qa": "Research and duplication review complete. No new article submitted for publication.",
+    "ci_build": "Not applicable to public content; ledger-only PR checks pending.",
+    "live_verification": "No public content changed. No deployment claimed."
   },
   "pending_prs": [
-    "#492 (10 Dec legislative hold)",
-    "#486 (9 Dec legislative hold)",
-    "#430 (7 Dec lump-sum versus monthly contributions)"
+    "#492 (10 December legislative verification hold)",
+    "#486 (9 December legislative source hold)",
+    "#430 (7 December lump-sum versus monthly article and pillar link)"
   ],
-  "canonical_status": "new URL pending deployment; existing PIA guide link update pending deployment",
   "live_verification": {
-    "canonical_html": false,
-    "hero_image": false,
-    "og_twitter": false,
-    "ads_consent": false,
-    "deployment": false
+    "new_article": false,
+    "canonical_update": false,
+    "tracker_change": false,
+    "production_deployment": false
   }
 }
