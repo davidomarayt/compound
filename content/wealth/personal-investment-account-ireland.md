@@ -7,7 +7,7 @@ draft: false
 publication_status: published
 date: 2026-09-25
 reviewed: 2026-11-07
-research_checked: 2026-12-04
+research_checked: 2026-12-11
 editorial_review_status: pending
 approved_by: "Explicit evergreen upgrade instruction — 6 October 2026"
 summary: "Ireland's new Personal Investment Account (PIA) is planned for 1 July 2027. This complete guide explains the €50,000 threshold, 1% annual tax, €12,000 contribution limit, ETFs, shares, withdrawals, providers and the rules still awaiting legislation."
@@ -282,7 +282,7 @@ Not under the initial design.
 
 The roadmap says the first version is for Irish-resident adults aged 18 and over.
 
-It also explicitly says that a version for children has attracted interest and may be considered in **future Finance Bills**.
+It also explicitly says that a version for children has attracted interest and may be considered in **future Finance Bills**. For the current draft eligibility test, see [can a child have a PIA in Ireland?](/wealth/can-a-child-open-pia-ireland/), including the age, residence and PPSN requirements.
 
 There is therefore no Junior PIA or children's PIA to plan around yet.
 
