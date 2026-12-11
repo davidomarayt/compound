@@ -18,7 +18,9 @@ hero_image_credit: "JKBrooks85 / Wikimedia Commons, public domain; resized archi
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Hinkle_panorama_inside.JPG"
 require_pinned_hero: true
 sources:
-- title: "NBA — Emirates NBA Cup Media Day Notebook, 11 December 2026"\n  url: "https://www.nba.com/news/emirates-nba-cup-championship-media-day-takeaways"\n- title: "Dallas Mavericks — Cup bonus amounts, 3 December 2026"
+- title: "NBA — Emirates NBA Cup Media Day Notebook, 11 December 2026"
+  url: "https://www.nba.com/news/emirates-nba-cup-championship-media-day-takeaways"
+- title: "Dallas Mavericks — Cup bonus amounts, 3 December 2026"
   url: "https://www.nba.com/mavs/news/mavericks-spurs-preview-emirates-nba-cup-provides-pride-money-and-prestige"
 - title: "NBA — official 2026 Cup dates and schedule"
   url: "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule"
@@ -26,8 +28,8 @@ sources:
   url: "https://www.nba.com/news/nba-cup-frequently-asked-questions"
 - title: "Cover photograph and licence"
   url: "https://commons.wikimedia.org/wiki/File:Hinkle_panorama_inside.JPG"
-- title: "ECB euro foreign exchange reference rates, 4 December 2026"
-  url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
+- title: "ECB euro foreign exchange reference rates, 10 December 2026"
+  url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261210.pdf"
 ---
 
 The NBA Cup championship game is scheduled for 11 December 2026 at Hinkle Fieldhouse in Indianapolis. Alongside the trophy, players on teams progressing through the knockout rounds are eligible for significant financial awards.
@@ -67,11 +69,11 @@ If 15 players were all eligible for the full winning amount, the arithmetic woul
 
 The prize money is distinct from ordinary team salaries, broadcast fees and sponsorship. The team does not automatically earn the sum as its commercial revenue.
 
-## Which teams are still in contention?
+## Who is in the NBA Cup final?
 
-The NBA's schedule identifies Boston, Atlanta, San Antonio and Memphis as the four semi-finalists as of 6 December. The semi-finals are scheduled for 8 December and the final for 11 December.
+The NBA's 11 December media-day coverage identifies **Boston and San Antonio** as the finalists. The championship game is scheduled for Friday, 11 December, at Hinkle Fieldhouse in Indianapolis. At the time of this update, the result has not been played, so no winner or final team payout is claimed.
 
-That schedule means the knockout-stage awards are already commercially relevant, but the final winner is unknown. We will not publish a winning team's final payout until the event concludes and the relevant details are verified.
+The final winner's per-player allocation is $604,985 (approximately €557,333); each player on the runner-up team receives $241,994 (approximately €222,933), subject to the applicable eligibility rules.
 
 Read more on the [Basketball finance homepage](/sport/basketball/), including the financial rules behind team budgets.
 
