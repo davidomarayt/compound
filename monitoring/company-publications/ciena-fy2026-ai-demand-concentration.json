@@ -1,0 +1,103 @@
+{
+  "company": "Ciena Corporation",
+  "ticker": "CIEN",
+  "story_fingerprint": "ciena-fy2026-ai-demand-concentration",
+  "thesis": "Ciena's AI-network demand supports 33% FY2027 revenue growth guidance, but margin recovery, large-customer concentration, inventory charges and convertible financing are key tests.",
+  "article_path": "content/wealth/ciena-ai-network-growth-margins.md",
+  "canonical_url": "https://compound.ie/wealth/ciena-ai-network-growth-margins/",
+  "publication_date": "2026-12-11",
+  "status": "prepared_pending_ci",
+  "source_checks": [
+    {
+      "url": "https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results/",
+      "document": "FY2026 Q4 results release",
+      "issuer": "Ciena Corporation, NYSE CIEN",
+      "period": "Fiscal year ended 2026-10-31; Q4 ended 2026-10-31",
+      "currency_units": "USD millions unless stated",
+      "verified_claims": [
+        "FY revenue $6.4665bn vs $4.7695bn (+35.6%)",
+        "Q4 revenue $1.7976bn vs $1.352bn (+33.0%)",
+        "FY GAAP GM 43.4%, adjusted GM 44.3%; adjusted operating margin 19.6%",
+        "FY2027 revenue outlook $8.60bn +/- $0.20bn; adjusted GM 46% +/-1; adjusted operating margin 27% +/-1",
+        "Two customers represented >10% each and 38% of FY revenue; 42% of Q4 revenue",
+        "Q4 inventory charge impact ~3.4 points; FY impact ~1 point",
+        "$5bn repurchase authorisation; discretionary"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/cien-20261210.htm",
+      "document": "Form 8-K",
+      "accession": "0001628280-26-078279",
+      "filed": "2026-12-10",
+      "verified_claims": [
+        "Issuer identity and ticker CIEN",
+        "Items 2.02, 8.01 and 9.01; exhibits 99.1 and 99.2"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9922026q4earningsprese.htm",
+      "document": "FY2026 Q4 earnings presentation, Exhibit 99.2",
+      "verified_claims": [
+        "Cloud-provider revenue up 74%, 49% of total",
+        "Pluggables revenue more than doubled for second consecutive year",
+        "$2.9bn zero-coupon convertible debt offering",
+        "FY26 returned ~$451m via buybacks"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026060361/cien-20260801.htm",
+      "document": "Q3 FY2026 Form 10-Q",
+      "accession": "0001628280-26-060361",
+      "period": "Quarter ended 2026-08-01",
+      "verified_claims": [
+        "Earlier-period contract and supply disclosures; not represented as year-end values"
+      ]
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "FY revenue growth",
+      "evidence": "($6,466.5m / $4,769.5m) - 1 = 35.58%."
+    },
+    {
+      "claim": "FY2027 revenue guidance growth at midpoint",
+      "evidence": "($8.60bn / $6.4665bn) - 1 = 33.00%."
+    },
+    {
+      "claim": "Customer concentration",
+      "evidence": "Company release reports two customers >10% each; combined 38% FY2026 revenue and 42% Q4."
+    }
+  ],
+  "duplication_checks": {
+    "editorial_topic_index": "No existing Ciena AI-network margin/customer-concentration article found.",
+    "content_inventory": "Maintained /stocks/cien/ profile exists; no separate article found.",
+    "recent_prs": "Recent and open PRs checked; no overlapping Ciena analysis found.",
+    "other_workflows": "Open PR #493 covers OpenAI, Anthropic and Databricks; no Ciena overlap."
+  },
+  "image_provenance": {
+    "source": "https://commons.wikimedia.org/wiki/File:Dwdm_equipment.jpg",
+    "direct_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Dwdm_equipment.jpg",
+    "photographer": "Slava dwdm",
+    "license": "CC BY-SA 4.0",
+    "captured": "2020-08-10",
+    "alt": "Archival DWDM optical-networking equipment; representative infrastructure, not Ciena hardware.",
+    "status": "source_and_license_verified; download_and_render_pending_CI"
+  },
+  "checks": {
+    "editorial": "passed_initial_review",
+    "source_fact_check": "passed",
+    "duplication": "passed",
+    "image_metadata": "passed; pinned download pending",
+    "production_build": "pending",
+    "exact_head_ci": "pending",
+    "live_page": "pending",
+    "social_image": "pending",
+    "sitemap_catalogue": "pending",
+    "ads_loader_slots": "pending"
+  },
+  "publication": {
+    "status": "not_published",
+    "live_url": null,
+    "verified_at": null
+  }
+}

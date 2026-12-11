@@ -1,0 +1,90 @@
+{
+  "company": "Costco Wholesale Corporation",
+  "ticker": "COST",
+  "story_fingerprint": "costco-q1-2027-eps-quality",
+  "thesis": "Reported Q1 FY2027 EPS growth of 25.8% includes $0.73/share of company-identified tax and tariff benefits; underlying traffic, adjusted comparable sales and membership trends remain solid.",
+  "article_path": "content/wealth/costco-q1-2027-eps-tax-benefits.md",
+  "canonical_url": "https://compound.ie/wealth/costco-q1-2027-eps-tax-benefits/",
+  "publication_date": "2026-12-11",
+  "status": "prepared_pending_ci",
+  "source_checks": [
+    {
+      "url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx",
+      "document": "Q1 FY2027 release",
+      "issuer": "Costco Wholesale Corporation, Nasdaq COST",
+      "period": "12 weeks ended 2026-11-22",
+      "currency_units": "USD millions except per-share; sales in USD billions",
+      "verified_claims": [
+        "Net sales $74.355bn vs $65.978bn (+12.7%)",
+        "Total revenue $75.767bn vs $67.307bn",
+        "Net income $2.514bn vs $2.001bn",
+        "Diluted EPS $5.66 vs $4.50",
+        "Company identified EPS benefits $0.13 + $0.34 + $0.26"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/cost-20261210.htm",
+      "document": "Form 8-K",
+      "accession": "0000909832-26-000181",
+      "filed": "2026-12-10",
+      "verified_claims": [
+        "Issuer identity and ticker COST",
+        "Item 2.02 identifies Q1 FY2027 results and Exhibit 99.2 supplement"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9928-k121026.htm",
+      "document": "Exhibit 99.2 Q1 FY2027 supplemental information",
+      "verified_claims": [
+        "Adjusted comparable sales +7.7%; traffic +4.5%; ticket +3.0%",
+        "Worldwide renewal 90.0%; 151.5m cardholders; 84.6m paid memberships; membership income +6.2%"
+      ]
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "Illustrative EPS excluding identified benefits",
+      "evidence": "$5.66 - $0.13 - $0.34 - $0.26 = $4.93; compared with prior-year $4.50 = +9.56%. This is Compound's arithmetic, not company-reported adjusted EPS."
+    },
+    {
+      "claim": "Reported EPS growth",
+      "evidence": "($5.66 / $4.50) - 1 = 25.78%."
+    },
+    {
+      "claim": "Operating income growth",
+      "evidence": "($2,920m / $2,463m) - 1 = 18.55%."
+    }
+  ],
+  "duplication_checks": {
+    "editorial_topic_index": "No existing Costco Q1 FY2027 EPS-quality article found.",
+    "content_inventory": "Costco stock profile /stocks/cost/ and generated earnings record exist; no existing article answering tax/tariff benefits versus recurring earnings.",
+    "recent_prs": "Recent PRs and open PRs checked; no overlapping Costco analysis found.",
+    "other_workflows": "Open PR #493 covers OpenAI, Anthropic and Databricks; no Costco overlap."
+  },
+  "image_provenance": {
+    "source": "https://commons.wikimedia.org/wiki/File:Costco_SSF_interior.JPG",
+    "direct_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Costco_SSF_interior.JPG",
+    "photographer": "BrokenSphere",
+    "license": "CC BY-SA 2.5",
+    "captured": "2008-01-19",
+    "alt": "Archival Costco warehouse interior in South San Francisco; not current store layout.",
+    "status": "source_and_license_verified; download_and_render_pending_CI"
+  },
+  "checks": {
+    "editorial": "passed_initial_review",
+    "source_fact_check": "passed",
+    "duplication": "passed",
+    "image_metadata": "passed; pinned download pending",
+    "production_build": "pending",
+    "exact_head_ci": "pending",
+    "live_page": "pending",
+    "social_image": "pending",
+    "sitemap_catalogue": "pending",
+    "ads_loader_slots": "pending"
+  },
+  "publication": {
+    "status": "not_published",
+    "live_url": null,
+    "verified_at": null
+  }
+}
