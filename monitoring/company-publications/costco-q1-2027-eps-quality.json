@@ -38,14 +38,15 @@
       "document": "Exhibit 99.2 Q1 FY2027 supplemental information",
       "verified_claims": [
         "Adjusted comparable sales +7.7%; traffic +4.5%; ticket +3.0%",
-        "Worldwide renewal 90.0%; 151.5m cardholders; 84.6m paid memberships; membership income +6.2%"
+        "Worldwide renewal 90.0%; 151.5m cardholders; 84.6m paid memberships; membership income +6.2%",
+        "Exhibit 99.2 explicitly reports that excluding the listed items, net income grew 13.5% and EPS grew 13.6%."
       ]
     }
   ],
   "claim_checks": [
     {
       "claim": "Illustrative EPS excluding identified benefits",
-      "evidence": "$5.66 - $0.13 - $0.34 - $0.26 = $4.93 current illustrative EPS; $4.50 - $0.16 = $4.34 prior illustrative EPS; ($4.93 / $4.34) - 1 = +13.59%. Compound arithmetic only, not a company-reported adjusted EPS measure."
+      "evidence": "Costco Exhibit 99.2 reports excluding the identified items net income growth of 13.5% and EPS growth of 13.6%. Cross-check: $5.66 - $0.73 = $4.93 current; $4.50 - $0.16 = $4.34 prior; ($4.93 / $4.34) - 1 = +13.59%. This is the company's comparison, not a separately defined EPS run-rate."
     },
     {
       "claim": "Reported EPS growth",
