@@ -19,7 +19,7 @@ hero_image_source: https://commons.wikimedia.org/wiki/File:Manchester_United_Old
 require_pinned_hero: true
 sources:
 - title: Manchester United plc — 2026 Annual Report on Form 20-F, year ended 30 June 2026
-  url: https://ir.manutd.com/~/media/Files/M/Manutd-IR/documents/2026-mu-plc-form-20-f.pdf
+  url: https://www.sec.gov/Archives/edgar/data/1549107/000110465926110384/manu-20260630x20f.htm
 - title: European Central Bank — euro foreign exchange reference rates, 10 December 2026
   url: https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261210.pdf
 - title: Cover photograph and licence — Old Trafford aerial photograph, 31 July 2023
