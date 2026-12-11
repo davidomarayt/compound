@@ -1,38 +1,34 @@
 {
   "cik": 711404,
-  "company": "Cooper Companies (The)",
+  "company": "The Cooper Companies",
   "latest": {
-    "fy": 2026,
+    "accession": "0001628280-26-078440",
+    "filed": "2026-12-10",
+    "form": "10-K",
     "fp": "FY",
-    "period_end": "2026-10-31",
-    "filed": "2026-12-03",
-    "form": "8-K",
-    "accession": "0001628280-26-077124",
-    "source": "https://www.sec.gov/Archives/edgar/data/711404/000162828026077124/cooperq42026pressrelease.htm",
-    "notes": [
-      "Fiscal 2026 (year ended 31 October 2026) figures are from CooperCompanies' 3 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the audited Form 10-K has not yet been filed.",
-      "Revenue is net sales; net income and diluted EPS are GAAP. Fourth-quarter net sales were $1,074.6 million (prior year $1,065.2 million), fourth-quarter GAAP net income was $110.9 million (prior year $84.6 million) and fourth-quarter GAAP diluted EPS was $0.58 (prior year $0.43). Non-GAAP diluted EPS ($4.54 for the year, $1.08 for the quarter) is not used here."
-    ],
+    "fy": 2026,
     "metrics": {
-      "revenue": {
-        "current": 4246300000,
-        "prior_year": 4092400000,
-        "unit": "USD",
-        "tag": "SEC Exhibit reported GAAP revenue"
+      "diluted_eps": {
+        "current": 3.08,
+        "prior_year": 1.87,
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares"
       },
       "net_income": {
         "current": 596600000,
         "prior_year": 374900000,
-        "unit": "USD",
-        "tag": "SEC Exhibit reported GAAP net_income"
+        "tag": "NetIncomeLoss",
+        "unit": "USD"
       },
-      "diluted_eps": {
-        "current": 3.08,
-        "prior_year": 1.87,
-        "unit": "USD/shares",
-        "tag": "SEC Exhibit reported GAAP diluted_eps"
+      "revenue": {
+        "current": 4246300000,
+        "prior_year": 4092400000,
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD"
       }
-    }
+    },
+    "period_end": "2026-10-31",
+    "source": "https://www.sec.gov/Archives/edgar/data/711404/000162828026078440/coo-20261031.htm"
   },
   "periods": [
     {
@@ -123,40 +119,36 @@
       "source": "https://www.sec.gov/Archives/edgar/data/711404/000162828026061160/coo-20260731.htm"
     },
     {
-      "fy": 2026,
+      "accession": "0001628280-26-078440",
+      "filed": "2026-12-10",
+      "form": "10-K",
       "fp": "FY",
-      "period_end": "2026-10-31",
-      "filed": "2026-12-03",
-      "form": "8-K",
-      "accession": "0001628280-26-077124",
-      "source": "https://www.sec.gov/Archives/edgar/data/711404/000162828026077124/cooperq42026pressrelease.htm",
-      "notes": [
-        "Fiscal 2026 (year ended 31 October 2026) figures are from CooperCompanies' 3 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the audited Form 10-K has not yet been filed.",
-        "Revenue is net sales; net income and diluted EPS are GAAP. Fourth-quarter net sales were $1,074.6 million (prior year $1,065.2 million), fourth-quarter GAAP net income was $110.9 million (prior year $84.6 million) and fourth-quarter GAAP diluted EPS was $0.58 (prior year $0.43). Non-GAAP diluted EPS ($4.54 for the year, $1.08 for the quarter) is not used here."
-      ],
+      "fy": 2026,
       "metrics": {
-        "revenue": {
-          "current": 4246300000,
-          "prior_year": 4092400000,
-          "unit": "USD",
-          "tag": "SEC Exhibit reported GAAP revenue"
+        "diluted_eps": {
+          "current": 3.08,
+          "prior_year": 1.87,
+          "tag": "EarningsPerShareDiluted",
+          "unit": "USD/shares"
         },
         "net_income": {
           "current": 596600000,
           "prior_year": 374900000,
-          "unit": "USD",
-          "tag": "SEC Exhibit reported GAAP net_income"
+          "tag": "NetIncomeLoss",
+          "unit": "USD"
         },
-        "diluted_eps": {
-          "current": 3.08,
-          "prior_year": 1.87,
-          "unit": "USD/shares",
-          "tag": "SEC Exhibit reported GAAP diluted_eps"
+        "revenue": {
+          "current": 4246300000,
+          "prior_year": 4092400000,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD"
         }
-      }
+      },
+      "period_end": "2026-10-31",
+      "source": "https://www.sec.gov/Archives/edgar/data/711404/000162828026078440/coo-20261031.htm"
     }
   ],
   "source_type": "US SEC XBRL; no analyst estimates",
   "ticker": "COO",
-  "updated": "2026-12-07"
+  "updated": "2026-12-11"
 }
