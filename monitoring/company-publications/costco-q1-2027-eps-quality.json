@@ -69,7 +69,8 @@
     "license": "CC BY-SA 2.5",
     "captured": "2008-01-19",
     "alt": "Archival Costco warehouse interior in South San Francisco; not current store layout.",
-    "status": "source_and_license_verified; download_and_render_pending_CI"
+    "status": "source_and_license_verified; download_and_render_pending_CI",
+    "modification": "Downloaded from the original Wikimedia Commons file and cropped/resized to 1600x900 (16:9) for the Compound cover and social preview; this modification is disclosed in the on-page credit."
   },
   "checks": {
     "editorial": "passed_initial_review",

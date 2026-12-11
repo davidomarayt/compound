@@ -20,7 +20,7 @@ tags:
   - artificial-intelligence
 hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/a/af/Dwdm_equipment.jpg"
 hero_image_alt: "Archival photograph of dense wavelength-division multiplexing optical networking equipment in a rack, photographed 10 August 2020; representative infrastructure, not Ciena-branded equipment."
-hero_image_credit: "Slava dwdm / Wikimedia Commons, CC BY-SA 4.0. Photographed 10 August 2020; archival representative equipment, not a Ciena product."
+hero_image_credit: "Slava dwdm / Wikimedia Commons, CC BY-SA 4.0. Photographed 10 August 2020; archival representative equipment, cropped to 16:9 for this article, not a Ciena product."
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Dwdm_equipment.jpg"
 hero_image_crop_y: 0.5
 require_pinned_hero: true
@@ -72,4 +72,4 @@ See [Ciena’s maintained stock profile](/stocks/cien/) and [Compound’s earnin
 
 *Figures are in US dollars. Ciena’s fiscal 2026 ended 31 October 2026. Adjusted measures and forward guidance are company-defined non-GAAP measures; they are not interchangeable with GAAP results. The Q3 10-Q is cited only for its earlier-period disclosures. General information, not personal investment advice.*
 
-*Cover: Slava dwdm, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dwdm_equipment.jpg), CC BY-SA 4.0. Photographed 10 August 2020; archival representative DWDM equipment, not Ciena-branded hardware.*
+*Cover: Slava dwdm, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dwdm_equipment.jpg), CC BY-SA 4.0. Photographed 10 August 2020; archival representative DWDM equipment, cropped to 16:9 for this article, not Ciena-branded hardware.*

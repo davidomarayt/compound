@@ -20,7 +20,7 @@ tags:
   - consumer-brands
 hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Birkenstock_Sandals.jpg"
 hero_image_alt: "Archival photograph of Birkenstock sandals worn outdoors, photographed 21 May 2011; it does not represent the current product range."
-hero_image_credit: "Tony Alter / Wikimedia Commons, CC BY 2.0. Original Flickr photograph captured 21 May 2011; archival image."
+hero_image_credit: "Tony Alter / Wikimedia Commons, CC BY 2.0. Original Flickr photograph captured 21 May 2011; archival image, cropped to 16:9 for this article."
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Birkenstock_Sandals.jpg"
 hero_image_crop_y: 0.62
 require_pinned_hero: true
@@ -74,4 +74,4 @@ See [Compound’s earnings hub](/wealth/earnings/) and our [guide to diversifica
 
 *Figures are in euros unless otherwise stated. Birkenstock’s fiscal 2026 ended 30 September 2026. Adjusted measures are company-defined; audited operating and net profit figures are IFRS measures from the 20-F. General information, not personal investment advice.*
 
-*Cover: Tony Alter, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Birkenstock_Sandals.jpg), CC BY 2.0. Photograph captured 21 May 2011; archival image, not a current product catalogue.*
+*Cover: Tony Alter, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Birkenstock_Sandals.jpg), CC BY 2.0. Photograph captured 21 May 2011; archival image, cropped to 16:9 for this article, not a current product catalogue.*

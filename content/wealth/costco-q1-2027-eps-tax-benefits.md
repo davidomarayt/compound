@@ -19,7 +19,7 @@ tags:
   - costco
 hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Costco_SSF_interior.JPG"
 hero_image_alt: "Archival photograph of the interior of a Costco warehouse in South San Francisco, photographed 19 January 2008; it is not a picture of the current quarter or a current store layout."
-hero_image_credit: "BrokenSphere / Wikimedia Commons, CC BY-SA 2.5. Photographed 19 January 2008; archival photograph, colour-balanced."
+hero_image_credit: "BrokenSphere / Wikimedia Commons, CC BY-SA 2.5. Photographed 19 January 2008; archival photograph, cropped to 16:9 for this article."
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Costco_SSF_interior.JPG"
 hero_image_crop_y: 0.5
 require_pinned_hero: true
@@ -69,4 +69,4 @@ See [Costco’s maintained stock profile](/stocks/cost/) and [Compound’s earni
 
 *Figures are in US dollars. Costco’s Q1 FY2027 was a 12-week period ended 22 November 2026. The $4.93 EPS figure is Compound’s illustrative subtraction of company-identified per-share benefits, not Costco guidance or a company-reported non-GAAP measure. General information, not personal investment advice.*
 
-*Cover: BrokenSphere, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Costco_SSF_interior.JPG), CC BY-SA 2.5. Photographed 19 January 2008 in South San Francisco; archival image, colour-balanced, and not a depiction of the current quarter.*
+*Cover: BrokenSphere, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Costco_SSF_interior.JPG), CC BY-SA 2.5. Photographed 19 January 2008 in South San Francisco; archival image, cropped to 16:9 for this article, and not a depiction of the current quarter.*
