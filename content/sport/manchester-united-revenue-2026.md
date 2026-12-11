@@ -14,7 +14,7 @@ meta_description: Manchester United reported £677.6m revenue in 2025/26. See th
 tags: [news, football, football-finance, sport-finance, manchester-united, premier-league, club-revenue, sponsorship, broadcasting, annual-accounts]
 hero_image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Manchester_United_Old_Trafford.jpg/1280px-Manchester_United_Old_Trafford.jpg
 hero_image_alt: Aerial view of Old Trafford, Manchester United's stadium, photographed on 31 July 2023; archival photograph.
-hero_image_credit: Arne Müseler / arne-mueseler.com, Wikimedia Commons, CC BY-SA 3.0 DE; archival aerial photograph taken 31 July 2023, resized and cropped.
+hero_image_credit: Arne Müseler / [arne-mueseler.com](https://www.arne-mueseler.com) / [CC BY-SA 3.0 DE](https://creativecommons.org/licenses/by-sa/3.0/de/deed.en); archival aerial photograph taken 31 July 2023, resized and cropped.
 hero_image_source: https://commons.wikimedia.org/wiki/File:Manchester_United_Old_Trafford.jpg
 require_pinned_hero: true
 sources:
@@ -101,4 +101,4 @@ The clearest reading of the 2025/26 accounts is that United's revenue growth was
 
 **Currency basis:** Sterling figures are converted using the ECB reference rate on 10 December 2026: €1 = £0.83418. Euro equivalents are calculated by dividing the reported pound amount by 0.83418 and rounding to the nearest €0.1m. The ECB rate is an illustrative reference rate, not a transaction rate.
 
-*Cover: Aerial view of Old Trafford, Manchester United's stadium, photographed on 31 July 2023; archival photograph. Arne Müseler / arne-mueseler.com, Wikimedia Commons, CC BY-SA 3.0 DE. [Original photograph and licence](https://commons.wikimedia.org/wiki/File:Manchester_United_Old_Trafford.jpg).*
+*Cover: Aerial view of Old Trafford, Manchester United's stadium, photographed on 31 July 2023; archival photograph. Arne Müseler / [arne-mueseler.com](https://www.arne-mueseler.com), Wikimedia Commons, [CC BY-SA 3.0 DE](https://creativecommons.org/licenses/by-sa/3.0/de/deed.en). [Original photograph](https://commons.wikimedia.org/wiki/File:Manchester_United_Old_Trafford.jpg).*
