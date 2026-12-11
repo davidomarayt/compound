@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-10",
+  "snapshot_date": "2026-12-11",
   "source": "Compound.ie GitHub publishing files",
   "sections": {
     "articles": [
@@ -5796,6 +5796,27 @@
           "unemployment",
           "labour-market",
           "cso"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Irish Energy Bills: How to Check If You Are Paying the Loyalty Penalty",
+        "url": "/news/irish-energy-bills-loyalty-penalty-switching-december-2026/",
+        "source": "content/wealth/irish-energy-bills-loyalty-penalty-switching-december-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "irish-energy-bills-loyalty-penalty-switching-december-2026",
+        "date": "2026-12-11",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "news",
+          "ireland",
+          "electricity",
+          "gas",
+          "energy-bills",
+          "cost-of-living",
+          "consumer-rights"
         ],
         "status": "published"
       },
