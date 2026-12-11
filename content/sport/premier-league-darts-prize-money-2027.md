@@ -1,6 +1,6 @@
 ---
 title: 'Premier League Darts 2027 Prize Money: £1.4m Purse and 10-Player Format'
-seo_title: Premier League Darts 2027 Prize Money: Full Payouts and New Format
+seo_title: "Premier League Darts 2027 Prize Money: Full Payouts and New Format"
 slug: premier-league-darts-prize-money-2027
 pillar: sport
 sport_category: darts
