@@ -34,7 +34,7 @@ sources:
 
 The NBA Cup championship game is scheduled for 11 December 2026 at Hinkle Fieldhouse in Indianapolis. Alongside the trophy, players on teams progressing through the knockout rounds are eligible for significant financial awards.
 
-**Euro equivalents:** Approximate conversions use the [ECB reference rates on 4 December 2026](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf) (€1 = USD 1.0855). Original figures remain in the reported currency; the euro amounts are rounded for comparison, not historical settlement rates or actual take-home pay.
+**Euro equivalents:** Approximate conversions use the [ECB reference rates on 10 December 2026](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261210.pdf) (€1 = USD 1.0855). Original figures remain in the reported currency; the euro amounts are rounded for comparison, not historical settlement rates or actual take-home pay.
 
 The NBA's own media-day coverage on 11 December confirms the 2026 per-player prize-pool allocations. The same amounts had been reported earlier by the Dallas Mavericks.
 
