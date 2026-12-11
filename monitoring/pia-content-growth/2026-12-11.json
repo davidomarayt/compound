@@ -41,7 +41,8 @@
     "ads_consent": "content/site.yml remains unchanged: adsense.enabled=true, club_ad_free=true. Public text extraction does not expose enough raw markup to verify the loader, slot rendering or CMP scripts.",
     "independent_qa": "Research and duplication review complete. No new article submitted for publication.",
     "ci_build": "Not applicable to public content; ledger-only PR checks pending.",
-    "live_verification": "No public content changed. No deployment claimed."
+    "live_verification": "No public content changed. No deployment claimed.",
+    "calculator_code": "Inspected content/tools.yml (PIA calculator fields and limits), compound/site/templates/tool.html (PIA presets and tools.js loader), compound/site/static/tools.js (illustrative 365-day year, month-end contributions, daily closing-value average and annual 1% charge above €50,000), content/tool-guides/pia-calculator.md and calculator regression tests. Live calculator caveats are visible to readers."
   },
   "pending_prs": [
     "#492 (10 December legislative verification hold)",
