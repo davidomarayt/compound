@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 778
+- Published editorial articles and guides: 779
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -120,7 +120,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 582
+## Wealth articles and guides — 583
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -438,6 +438,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [OpenAI Brings Dots to Plus. The Commercial Test Is Paid Retention](https://compound.ie/wealth/openai-dots-plus-retention-compute-economics/)
 - [OpenAI Is Building a Business Channel Inside ChatGPT. Who Captures the Value?](https://compound.ie/wealth/openai-business-agents-chatgpt-merchant-economics-2026/)
 - [OpenAI Launches GPT-6.2 Astra and Sol: The Cost of the New AI Race](https://compound.ie/news/openai-gpt-6-2-astra-sol-pricing-performance-2026/)
+- [OpenAI Launches GPT-6.3 Astra: New AI Model Adds Persistent Mode and Native Video Understanding](https://compound.ie/news/gpt-6-3-astra-release-features-chatgpt-2026/)
 - [OpenAI Says NATO Used Up to 300 Billion Tokens a Month. What Does That Prove?](https://compound.ie/wealth/openai-nato-cybersecurity-300-billion-tokens-economics/)
 - [OpenAI switched off Agent Builder and Evals. Fine-tuning is next](https://compound.ie/wealth/openai-developer-platform-shutdowns-fine-tuning/)
 - [OpenAI Tested AI on 100 Real Lab Tasks. The Hard Problem Is Knowing When Not to Trust It](https://compound.ie/wealth/openai-biobasicsbench-wet-lab-ai-evidence-reliability/)

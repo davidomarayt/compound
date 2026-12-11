@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 778 published articles and guides, 69 tools,
+**Included:** 779 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -450,6 +450,7 @@ For the complete register (including 510+ company profiles), open
 - [OpenAI Brings Dots to Plus. The Commercial Test Is Paid Retention](https://compound.ie/wealth/openai-dots-plus-retention-compute-economics/) — **Wealth**
 - [OpenAI Is Building a Business Channel Inside ChatGPT. Who Captures the Value?](https://compound.ie/wealth/openai-business-agents-chatgpt-merchant-economics-2026/) — **Wealth**
 - [OpenAI Launches GPT-6.2 Astra and Sol: The Cost of the New AI Race](https://compound.ie/news/openai-gpt-6-2-astra-sol-pricing-performance-2026/) — **Wealth**
+- [OpenAI Launches GPT-6.3 Astra: New AI Model Adds Persistent Mode and Native Video Understanding](https://compound.ie/news/gpt-6-3-astra-release-features-chatgpt-2026/) — **Wealth**
 - [OpenAI Says NATO Used Up to 300 Billion Tokens a Month. What Does That Prove?](https://compound.ie/wealth/openai-nato-cybersecurity-300-billion-tokens-economics/) — **Wealth**
 - [OpenAI switched off Agent Builder and Evals. Fine-tuning is next](https://compound.ie/wealth/openai-developer-platform-shutdowns-fine-tuning/) — **Wealth**
 - [OpenAI Tested AI on 100 Real Lab Tasks. The Hard Problem Is Knowing When Not to Trust It](https://compound.ie/wealth/openai-biobasicsbench-wet-lab-ai-evidence-reliability/) — **Wealth**
