@@ -282,7 +282,7 @@ Not under the initial design.
 
 The roadmap says the first version is for Irish-resident adults aged 18 and over.
 
-It also explicitly says that a version for children has attracted interest and may be considered in **future Finance Bills**. For the current draft eligibility test, see [can a child have a PIA in Ireland?](/wealth/can-a-child-open-pia-ireland/), including the age, residence and PPSN requirements.
+It also explicitly says that a version for children has attracted interest and may be considered in **future Finance Bills**.
 
 There is therefore no Junior PIA or children's PIA to plan around yet.
 
