@@ -27,7 +27,7 @@ sources:
 - title: "LPGA 2026 tournament schedule"
   url: "https://www.lpga.com/tournaments?year=2026"
 - title: "ECB reference rates, 10 December 2026"
-  url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.eu.html"
+  url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261210.pdf"
 - title: "Cover photograph and licence"
   url: "https://commons.wikimedia.org/wiki/File:Nelly_Korda.jpg"
 ---
@@ -36,7 +36,7 @@ The 2026 Grant Thornton Invitational has an official total purse of **$4,100,000
 
 The tournament runs from 11 to 13 December at Tiburón Golf Club in Naples, Florida. Sixteen pairs, each made up of a PGA Tour and LPGA player, compete over three rounds. The amounts below are the announced finishing-position awards, not the results of a tournament that has yet to take place.
 
-Euro amounts use the [ECB reference rate for 10 December 2026](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.eu.html) of €1 = $1.0855. Divide dollars by 1.0865 and round to the nearest euro; actual settlement rates and tax deductions will differ.
+Euro amounts use the [ECB reference rate for 10 December 2026](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.eu.html) of €1 = $1.0855. Divide dollars by 1.0855 and round to the nearest euro; actual settlement rates and tax deductions will differ.
 
 ## Full 2026 Grant Thornton Invitational prize money
 
