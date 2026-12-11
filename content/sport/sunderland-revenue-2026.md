@@ -9,8 +9,8 @@ publication_status: published
 date: '2026-12-11'
 research_checked: '2026-12-11'
 editorial_review_status: pending
-summary: Sunderland's first season back in the Premier League lifted turnover to £231.6m, almost 5.7 times the previous year. The audited accounts also show a small operating loss and an £8.3m gain from selling a majority stake in the women's team.
-meta_description: Sunderland's 2025/26 accounts show £231.6m turnover, £4.6m profit and £168.4m in TV and media income. See the revenue breakdown, staff costs and one-off gains.
+summary: Sunderland's first season back in the Premier League lifted turnover to £231.6m (≈ €277.6m), almost 5.7 times the previous year. The audited accounts also show a £4.6m (≈ €5.5m) profit and an £8.3m gain on the women's team sale.
+meta_description: Sunderland's 2025/26 accounts show £231.6m (≈ €277.6m) turnover, £4.6m (≈ €5.5m) profit and £168.4m (≈ €201.9m) in TV and media income.
 tags: [news, football, football-finance, sport-finance, sunderland, premier-league, club-accounts, revenue, broadcast-income, promotion]
 hero_image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Stadium_of_Light_%28Sunderland%29.jpg/1280px-Stadium_of_Light_%28Sunderland%29.jpg
 hero_image_alt: The Stadium of Light before Sunderland's Premier League match against Newcastle United on 14 December 2025; archival photograph.
@@ -28,7 +28,7 @@ sources:
   url: https://commons.wikimedia.org/wiki/File:Stadium_of_Light_%28Sunderland%29.jpg
 ---
 
-Sunderland's first season back in the Premier League transformed the club's revenue. The consolidated accounts for the year ended **31 July 2026** report turnover of **£231.6 million (approximately €277.6 million)**, compared with £40.3 million (approximately €48.3 million) in the previous Championship season. That is growth of 474.7%, or almost 5.7 times.
+Sunderland's first season back in the Premier League transformed the club's revenue. The consolidated accounts for the year ended **31 July 2026** report turnover of **£231.6 million (approximately €277.6 million)**, compared with £40.3 million (approximately €48.3 million) in the previous Championship season. That is a £191.3m increase (approximately €229.3m), growth of 474.7%, or almost 5.7 times.
 
 But the headline profit needs context. Sunderland reported a £4.6 million (approximately €5.5 million) profit before tax, while the income statement also shows an operating loss of £1.6 million (approximately €1.9 million). The final profit included gains from player trading and the sale of 80% of Sunderland AFC Women.
 
