@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 775 published articles and guides, 69 tools,
+**Included:** 776 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -439,6 +439,7 @@ For the complete register (including 510+ company profiles), open
 - [Nvidia’s next competitive test is software portability](https://compound.ie/wealth/nvidia-torchneuron-software-competition/) — **Wealth**
 - [Nvidia’s Private Investment Portfolio Grew Despite a $1 Billion Valuation Setback](https://compound.ie/wealth/nvidia-private-investment-valuation/) — **Wealth**
 - [Oestrogen HRT: what changes between a patch, gel, spray and tablet?](https://compound.ie/health/medicines/oestrogen-tablets-patches-gel-spray/) — **Health**
+- [Oil Prices Fall More Than 5%: Could Petrol and Diesel Get Cheaper in Ireland?](https://compound.ie/news/oil-prices-fall-december-2026-petrol-diesel-ireland/) — **Wealth**
 - [Okta’s operating profit more than quadrupled. What explains the increase?](https://compound.ie/wealth/okta-operating-profit-stock-compensation/) — **Wealth**
 - [One in Four Irish Pupils Used Back-to-School Support: What Families Can Check](https://compound.ie/news/irish-school-family-supports-cso-2026/) — **Wealth**
 - [One in Seven Irish Adults Now Receive Financial Help From Family](https://compound.ie/news/family-financial-support-ireland-2026/) — **Wealth**
