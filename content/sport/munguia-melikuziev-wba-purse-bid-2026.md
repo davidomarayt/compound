@@ -14,7 +14,7 @@ meta_description: The WBA set a $200,000 minimum purse bid for Munguía vs Melik
 tags: [news, boxing, boxing-finance, jaime-munguia, bektemir-melikuziev, fight-purse, wba, purse-bid]
 hero_image_url: https://upload.wikimedia.org/wikipedia/commons/3/31/Jaime_Munguia.jpg
 hero_image_alt: Archival portrait of boxer Jaime Munguía, photographed on 18 November 2021.
-hero_image_credit: Mayweather Promotion's LLC (uploaded by International.Boxing.Entertainment), Wikimedia Commons, CC BY-SA 4.0; archival photograph dated 18 November 2021.
+hero_image_credit: Mayweather Promotion's LLC (uploaded by International.Boxing.Entertainment), Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); archival photograph dated 18 November 2021.
 hero_image_source: https://commons.wikimedia.org/wiki/File:Jaime_Munguia.jpg
 require_pinned_hero: true
 sources:
