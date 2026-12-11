@@ -19,7 +19,7 @@ hero_image_source: "https://commons.wikimedia.org/wiki/File:Hinkle_panorama_insi
 require_pinned_hero: true
 sources:
 - title: "NBA — Emirates NBA Cup Media Day Notebook, 11 December 2026"
-  url: "https://www.nba.com/news/emirates-nba-cup-championship-media-day-takeaways"
+  url: "https://cdn-uat.nba.com/news/emirates-nba-cup-championship-media-day-takeaways"
 - title: "Dallas Mavericks — Cup bonus amounts, 3 December 2026"
   url: "https://www.nba.com/mavs/news/mavericks-spurs-preview-emirates-nba-cup-provides-pride-money-and-prestige"
 - title: "NBA — official 2026 Cup dates and schedule"
