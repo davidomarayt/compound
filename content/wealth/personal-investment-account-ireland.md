@@ -7,7 +7,7 @@ draft: false
 publication_status: published
 date: 2026-09-25
 reviewed: 2026-11-07
-research_checked: 2026-12-11
+research_checked: 2026-12-04
 editorial_review_status: pending
 approved_by: "Explicit evergreen upgrade instruction — 6 October 2026"
 summary: "Ireland's new Personal Investment Account (PIA) is planned for 1 July 2027. This complete guide explains the €50,000 threshold, 1% annual tax, €12,000 contribution limit, ETFs, shares, withdrawals, providers and the rules still awaiting legislation."
