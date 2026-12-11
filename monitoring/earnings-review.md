@@ -1,6 +1,6 @@
 # Compound company review queue
 
-Checked: 2026-12-10
+Checked: 2026-12-11
 
 - 502 saved profiles checked against structural and issuer rules.
 - 337 existing company articles; 232 mapped to monitored issuers.
@@ -921,6 +921,16 @@ Files: `content/wealth/caterpillar-margin-growth.md`, `content/earnings-profiles
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-04
 
+### COO · article_review · medium
+
+ID: `a50a93456648c8874d58154d`
+
+Newer filing than the article review date; assess whether claims or outlook need updating.
+
+Files: `content/wealth/coopercompanies-eps-tax-benefit-operating-profit.md`, `content/earnings-profiles/coo.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/711404/000162828026078440/coo-20261031.htm · FY FY2026 · period end 2026-10-31 · filed 2026-12-10
+
 ### DELL · article_review · medium
 
 ID: `6fa9718de0d43fd1f346c79e`
@@ -1796,16 +1806,6 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/ceo-profile-brian-armstrong.md`, `content/earnings-profiles/coin.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-29
-
-### COO · article_review · low
-
-ID: `2254dbab5669652b6558bfa7`
-
-Baseline consistency review of this article against the saved company results and its original sources.
-
-Files: `content/wealth/coopercompanies-eps-tax-benefit-operating-profit.md`, `content/earnings-profiles/coo.json`
-
-Saved evidence: https://www.sec.gov/Archives/edgar/data/711404/000162828026077124/cooperq42026pressrelease.htm · FY FY2026 · period end 2026-10-31 · filed 2026-12-03
 
 ### COP · article_review · low
 
