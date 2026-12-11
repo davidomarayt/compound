@@ -50,7 +50,7 @@ The audited 20-F provides another important perspective. Operating profit increa
 
 Management specifically identified the US as an area needing more attention. It said the business had become too concentrated in clogs and particularly the Boston Taupe, while the US footwear market had become more promotional. The company described a softer-than-expected start to the holiday season and elevated inventory, especially in that style.
 
-These are management’s explanations, not independently established evidence of a permanent demand problem. But they matter because Birkenstock’s brand positioning depends partly on full-price realisation and controlled distribution. If it has to use promotions to clear excess stock, the pressure can reach both gross margin and the brand’s perceived scarcity.
+These are management’s explanations, not independently established evidence of a permanent demand problem. Management says it views the slowdown as a temporary market and execution issue rather than a change in the brand’s underlying potential; subsequent full-price sell-through will be the test. The issue matters because Birkenstock’s brand positioning depends partly on full-price realisation and controlled distribution. If it has to use promotions to clear excess stock, the pressure can reach both gross margin and the brand’s perceived scarcity.
 
 Management says it plans stricter product allocation, more product innovation in the US and further expansion of its own retail network. The trade-off is that own stores can improve control over presentation and assortment, but require investment and add operating commitments. The strategy needs to reduce dependence on a narrow product mix without creating a larger fixed-cost base than demand can support.
 
