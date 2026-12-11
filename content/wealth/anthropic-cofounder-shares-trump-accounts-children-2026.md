@@ -41,7 +41,7 @@ sources:
 
 Anthropic co-founder Tom Brown and his wife, Michelle Valentine, have pledged to give one share of their personal Anthropic stock to nearly **20 million children in the United States**.
 
-The shares are intended to be placed in the children's Trump Accounts, a US government-backed investment account programme. Based on Anthropic's share price around the announcement, the proposed gift has been estimated at approximately **$2.3 billion (€2 billion, approximately)**.
+The shares are intended to be placed in the children's Trump Accounts, a US government-backed investment account programme. Based on Anthropic's share price around the announcement, the proposed gift has been estimated at approximately **$2.3 billion**.
 
 Brown, Anthropic's chief compute officer, announced the pledge on Friday, 11 December. The gift is personal stock held by Brown and Valentine, rather than a donation of company-owned shares.
 
