@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Europe/Dublin",
+  "run_type": "pia_content_growth",
+  "status": "article_committed_pending_independent_qa_ci_and_live_verification",
+  "action": "new_evergreen_article_plus_canonical_inbound_link",
+  "topic_fingerprint": "child-junior-pia-eligibility-age-18-parent-owned-account-irish-tax-residence-ppsn",
+  "proposed_change": "Publish a distinct guide answering whether a parent can open the proposed Irish Individual Investment Account for a child. Explain the Dáil-passed draft's adult eligibility, sole-name and beneficial-ownership rules; distinguish a child's own account from a parent's own account; link from the existing PIA pillar guide.",
+  "canonical_url": "https://compound.ie/wealth/can-a-child-open-pia-ireland/",
+  "updated_canonical_url": "https://compound.ie/wealth/personal-investment-account-ireland/",
+  "source_urls": [
+    "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf",
+    "https://assets.gov.ie/static/documents/8ee6faff/Finance_No._2_Bill_2026_Explanatory_Memorandum.pdf",
+    "https://data.oireachtas.ie/ie/oireachtas/parliamentaryBusiness/orderPaper/seanad/2026/2026-12-08_seanad-order-paper-tues_en.pdf",
+    "https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx",
+    "https://commons.wikimedia.org/wiki/File:School_age_children_learn_to_save_(4195436).jpg"
+  ],
+  "legal_position": "The statutory term in the Dáil-passed Bill 98b is Individual Investment Account (IIA); PIA is editorial/provider shorthand. Proposed qualifying individual must be 18 or older, resident in the State for tax purposes and have a PPSN. The account is sole-name and investments beneficially owned by the qualifying individual. Bill is not an Act. The 8 December Seanad Order Paper proves scheduled Committee Stage only; no later official consolidated text or final outcome was verified in this run.",
+  "editorial_checks": {
+    "duplicate_check": "Checked 30-day PIA inventory, published PIA articles and open PIA PRs #430, #486 and #492. No dedicated child/junior eligibility article found. Main guide had only a brief future-policy mention; updated that canonical page with inbound link.",
+    "alternative_topics": "Cash handling and withdrawal mechanics are already explained in the main PIA guide; contribution timing is covered by open PR #430; provider transfers are already reserved in PR #486 and provider switching coverage. Child eligibility is a distinct reader question.",
+    "calculations": "No calculations used.",
+    "image": "U.S. Air Force photo by Airman 1st Class William Tracy, 2 March 2018; U.S. federal government work identified as public domain in the United States by Wikimedia Commons. Archival, topic-specific child savings activity. Alt, credit, source and hero pin metadata included.",
+    "advertising": "No site-wide settings changed. content/site.yml remains authoritative; AdSense enabled=true and club_ad_free=true. Rendered loader/consent verification remains a CI/live check.",
+    "independent_qa": "Not yet run; required before merge.",
+    "ci_build": "Not yet run; required before merge.",
+    "live_verification": "Not yet run. No claim of publication."
+  },
+  "pending_prs": [
+    "#492 (10 Dec legislative hold)",
+    "#486 (9 Dec legislative hold)",
+    "#430 (7 Dec lump-sum versus monthly contributions)"
+  ],
+  "canonical_status": "new URL pending deployment; existing PIA guide link update pending deployment",
+  "live_verification": {
+    "canonical_html": false,
+    "hero_image": false,
+    "og_twitter": false,
+    "ads_consent": false,
+    "deployment": false
+  }
+}
