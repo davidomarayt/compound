@@ -19,7 +19,7 @@ tags:
   - energy-bills
   - cost-of-living
   - consumer-rights
-hero_image_url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Smart_Electrical_Meter.jpg/960px-Smart_Electrical_Meter.jpg'
+hero_image_url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Smart_Electrical_Meter.jpg/960px-Smart_Electrical_Meter.jpg'
 hero_image_alt: 'A digital electricity meter with a green backlit display.'
 hero_image_credit: 'Aliva Sahoo, Wikimedia Commons, CC BY-SA 4.0.'
 hero_image_source: 'https://commons.wikimedia.org/wiki/File:Smart_Electrical_Meter.jpg'
