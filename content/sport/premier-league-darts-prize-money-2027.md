@@ -96,7 +96,7 @@ The expanded field means more players receive a finishing payment, while the top
 
 ## How much could two night wins add?
 
-Two nightly victories would generate **£20,000 (approximately €23,976)** in bonuses, in addition to the player's league-position award. The full 16-night bonus pool is £160,000 (approximately €191,794).
+Two nightly victories would generate **£20,000 (approximately €23,976)** in bonuses, in addition to the player's league-position award. The full 16-night bonus pool is £160,000 (approximately €191,805).
 
 The World Championship pays according to a player's finishing round, while the Premier League combines a final league position with individual nightly bonuses. See the [World Darts Championship prize-money guide](/sport/darts/world-darts-championship-prize-money-2027/) for the knockout comparison.
 
