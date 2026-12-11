@@ -58,7 +58,7 @@
   ],
   "duplication_checks": {
     "editorial_topic_index": "No existing Costco Q1 FY2027 EPS-quality article found.",
-    "content_inventory": "Costco stock profile /stocks/cost/ and generated earnings record exist; no existing article answering tax/tariff benefits versus recurring earnings.",
+    "content_inventory": "Costco stock profile /stocks/cost/ and generated earnings record exist. The 7 December CEO profile /stocks/profile/ron-vachris/ covers leadership and the membership model, but does not analyse Q1 FY2027 EPS benefits, the traffic/ticket split or the earnings-quality question; no same-intent article found.",
     "recent_prs": "Recent PRs and open PRs checked; no overlapping Costco analysis found.",
     "other_workflows": "Open PR #493 covers OpenAI, Anthropic and Databricks; no Costco overlap."
   },
