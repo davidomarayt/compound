@@ -9,8 +9,8 @@
   "status": "prepared_pending_ci",
   "source_checks": [
     {
-      "url": "https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results/",
-      "document": "FY2026 Q4 results release",
+      "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
+      "document": "FY2026 Q4 results release, SEC Exhibit 99.1",
       "issuer": "Ciena Corporation, NYSE CIEN",
       "period": "Fiscal year ended 2026-10-31; Q4 ended 2026-10-31",
       "currency_units": "USD millions unless stated",

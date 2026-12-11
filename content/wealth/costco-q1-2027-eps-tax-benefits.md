@@ -24,8 +24,8 @@ hero_image_source: "https://commons.wikimedia.org/wiki/File:Costco_SSF_interior.
 hero_image_crop_y: 0.5
 require_pinned_hero: true
 sources:
-  - title: "Costco Q1 fiscal 2027 results release, 10 December 2026"
-    url: "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx"
+  - title: "Costco Q1 fiscal 2027 results release, SEC Exhibit 99.1, 10 December 2026"
+    url: "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm"
   - title: "Costco Form 8-K, 10 December 2026, accession 0000909832-26-000181"
     url: "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/cost-20261210.htm"
   - title: "Costco Q1 fiscal 2027 supplemental information, Exhibit 99.2"

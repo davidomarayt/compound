@@ -25,8 +25,8 @@ hero_image_source: "https://commons.wikimedia.org/wiki/File:Dwdm_equipment.jpg"
 hero_image_crop_y: 0.5
 require_pinned_hero: true
 sources:
-  - title: "Ciena fiscal Q4 and FY2026 results release, 10 December 2026"
-    url: "https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results/"
+  - title: "Ciena fiscal Q4 and FY2026 results release, SEC Exhibit 99.1, 10 December 2026"
+    url: "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm"
   - title: "Ciena Form 8-K, 10 December 2026, accession 0001628280-26-078279"
     url: "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/cien-20261210.htm"
   - title: "Ciena fiscal Q4 2026 earnings presentation, Exhibit 99.2"

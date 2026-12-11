@@ -9,8 +9,8 @@
   "status": "prepared_pending_ci",
   "source_checks": [
     {
-      "url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx",
-      "document": "Q1 FY2027 release",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
+      "document": "Q1 FY2027 results release, SEC Exhibit 99.1",
       "issuer": "Costco Wholesale Corporation, Nasdaq COST",
       "period": "12 weeks ended 2026-11-22",
       "currency_units": "USD millions except per-share; sales in USD billions",
