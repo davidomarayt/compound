@@ -77,9 +77,9 @@ Source: [PDC 2027 ranking rules and prize-fund breakdowns](https://w.pdc.tv/news
 
 ## What changed from 2026?
 
-The total prize fund rises from £1.25m in 2026 to £1.4m in 2027, an increase of £150,000 or 12%. The champion's £350,000 award is unchanged, but the runner-up's payment rises from £170,000 to £175,000. The 2027 schedule also adds ninth- and tenth-place payments of £75,000 and £70,000 respectively.
+The total prize fund rises from £1.25m (approximately €1,498,480) in 2026 to £1.4m (approximately €1,678,295) in 2027, an increase of £150,000 (approximately €179,817), or 12%. These historical and current values are both converted at the 10 December 2026 ECB reference rate for a consistent comparison. The champion's £350,000 award (approximately €419,574) is unchanged, but the runner-up's payment rises from £170,000 (approximately €203,791) to £175,000 (approximately €209,787). The 2027 schedule also adds ninth- and tenth-place payments of £75,000 and £70,000 respectively.
 
-The 16 league-night bonuses remain £10,000 each. Together they account for £160,000, or approximately 11.4% of the new total purse. The bonus is paid for an individual night victory and is separate from the final league-position payment, so a player can earn both.
+The 16 league-night bonuses remain £10,000 each (approximately €11,988). Together they account for £160,000 (approximately €191,805), or approximately 11.4% of the new total purse. The bonus is paid for an individual night victory and is separate from the final league-position payment, so a player can earn both.
 
 ## How does the new 10-player format work?
 
