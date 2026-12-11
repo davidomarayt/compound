@@ -22,6 +22,7 @@ hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/a/af/Dwdm_equipm
 hero_image_alt: "Archival photograph of dense wavelength-division multiplexing optical networking equipment in a rack, photographed 10 August 2020; representative infrastructure, not Ciena-branded equipment."
 hero_image_credit: "Slava dwdm / Wikimedia Commons, CC BY-SA 4.0. Photographed 10 August 2020; archival representative equipment, not a Ciena product."
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Dwdm_equipment.jpg"
+hero_image_crop_y: 0.5
 require_pinned_hero: true
 sources:
   - title: "Ciena fiscal Q4 and FY2026 results release, 10 December 2026"

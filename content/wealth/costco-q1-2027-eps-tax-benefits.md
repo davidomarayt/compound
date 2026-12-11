@@ -21,6 +21,7 @@ hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Costco_SSF_
 hero_image_alt: "Archival photograph of the interior of a Costco warehouse in South San Francisco, photographed 19 January 2008; it is not a picture of the current quarter or a current store layout."
 hero_image_credit: "BrokenSphere / Wikimedia Commons, CC BY-SA 2.5. Photographed 19 January 2008; archival photograph, colour-balanced."
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Costco_SSF_interior.JPG"
+hero_image_crop_y: 0.5
 require_pinned_hero: true
 sources:
   - title: "Costco Q1 fiscal 2027 results release, 10 December 2026"

@@ -22,6 +22,7 @@ hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Birkenstock
 hero_image_alt: "Archival photograph of Birkenstock sandals worn outdoors, photographed 21 May 2011; it does not represent the current product range."
 hero_image_credit: "Tony Alter / Wikimedia Commons, CC BY 2.0. Original Flickr photograph captured 21 May 2011; archival image."
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Birkenstock_Sandals.jpg"
+hero_image_crop_y: 0.62
 require_pinned_hero: true
 sources:
   - title: "Birkenstock fiscal 2026 results release, 10 December 2026, SEC Exhibit 99.1"
