@@ -72,7 +72,8 @@
     "captured": "2011-05-21",
     "alt": "Archival photograph of Birkenstock sandals worn outdoors; not a current product range.",
     "status": "source_and_license_verified; download_and_render_pending_CI",
-    "modification": "Downloaded from the original Wikimedia Commons file and cropped/resized to 1600x900 (16:9) for the Compound cover and social preview; this modification is disclosed in the on-page credit."
+    "modification": "Downloaded from the original Wikimedia Commons file and cropped/resized to 1600x900 (16:9) for the Compound cover and social preview; this modification is disclosed in the on-page credit.",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/"
   },
   "checks": {
     "editorial": "passed_initial_review",

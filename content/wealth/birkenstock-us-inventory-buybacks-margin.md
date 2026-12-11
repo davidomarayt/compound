@@ -74,4 +74,4 @@ See [Compound’s earnings hub](/wealth/earnings/) and our [guide to diversifica
 
 *Figures are in euros unless otherwise stated. Birkenstock’s fiscal 2026 ended 30 September 2026. Adjusted measures are company-defined; audited operating and net profit figures are IFRS measures from the 20-F. General information, not personal investment advice.*
 
-*Cover: Tony Alter, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Birkenstock_Sandals.jpg), CC BY 2.0. Photograph captured 21 May 2011; archival image, cropped to 16:9 for this article, not a current product catalogue.*
+*Cover: Tony Alter, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Birkenstock_Sandals.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Photograph captured 21 May 2011; archival image, cropped to 16:9 for this article, not a current product catalogue.*
