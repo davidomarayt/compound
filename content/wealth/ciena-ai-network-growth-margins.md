@@ -1,6 +1,6 @@
 ---
-title: "Ciena’s AI Network Boom: Can Margins Keep Up With $8.6bn Guidance?"
-seo_title: "Ciena FY2026 Results: AI Network Growth, Margins and Buybacks"
+title: "Ciena’s AI Network Boom: Can Cash Conversion Keep Up With $8.6bn Guidance?"
+seo_title: "Ciena FY2026 Results: AI Network Growth, Cash Flow and Margins"
 slug: ciena-ai-network-growth-margins
 pillar: wealth
 canonical_path: /wealth/ciena-ai-network-growth-margins/
@@ -9,7 +9,7 @@ publication_status: published
 date: '2026-12-11'
 reviewed: '2026-12-11'
 summary: "Ciena’s AI-related network demand is driving rapid growth, but customer concentration, inventory charges and a large buyback authorisation make cash conversion and margins the next tests."
-meta_description: "Ciena FY2026 revenue rose 36% and FY2027 guidance implies 33% growth. We examine optical-network margins, customer concentration and its $5bn buyback."
+meta_description: "Ciena FY2026 revenue rose 36% and FY2027 guidance implies 33% growth. We examine margins, cash conversion, customer concentration and its $5bn buyback."
 tags:
   - wealth
   - stocks
@@ -60,7 +60,7 @@ The company’s earlier fiscal Q3 10-Q also described long-lead supply commitmen
 
 Ciena’s board authorised repurchases of up to $5.0 billion. The company says timing and amounts depend on liquidity, cash flow, share price and market conditions, and the programme can be changed or suspended. Ciena had already repurchased approximately $450.5 million of shares during fiscal 2026.
 
-The earnings presentation also reports a $2.9 billion zero-coupon convertible debt offering. A zero coupon reduces cash interest, but convertible securities can create future dilution depending on their terms and settlement. A large buyback authorisation should therefore be assessed alongside the financing structure, investment needs and actual shares repurchased—not treated as an immediate $5bn cash return.
+The earnings presentation reports a **$2.9 billion zero-coupon convertible debt offering**. At year-end, Ciena reported $2.11 billion of cash and cash equivalents and $3.23 billion of long-term debt, compared with $1.09 billion and $1.52 billion respectively a year earlier. The cash-flow statement records $2.875 billion of proceeds from convertible notes. A zero coupon reduces cash interest, but convertible securities can create future dilution depending on their terms and settlement. A large buyback authorisation should therefore be assessed alongside the financing structure, investment needs and actual shares repurchased—not treated as an immediate $5bn cash return.
 
 ## What would confirm the case?
 

@@ -21,7 +21,8 @@
         "FY2027 revenue outlook $8.60bn +/- $0.20bn; adjusted GM 46% +/-1; adjusted operating margin 27% +/-1",
         "Two customers represented >10% each and 38% of FY revenue; 42% of Q4 revenue",
         "Q4 inventory charge impact ~3.4 points; FY impact ~1 point",
-        "$5bn repurchase authorisation; discretionary"
+        "$5bn repurchase authorisation; discretionary",
+        "FY26 operating cash flow $943.882m vs $806.093m; payments for equipment/furniture/fixtures $259.797m vs $140.801m; Q4 DSO 73 days and FY average DSO 81 days."
       ]
     },
     {
@@ -31,7 +32,8 @@
       "filed": "2026-12-10",
       "verified_claims": [
         "Issuer identity and ticker CIEN",
-        "Items 2.02, 8.01 and 9.01; exhibits 99.1 and 99.2"
+        "Items 2.02, 8.01 and 9.01; exhibits 99.1 and 99.2",
+        "Year-end cash $2.106710bn and long-term debt $3.232126bn; prior-year cash $1.091952bn and long-term debt $1.524158bn."
       ]
     },
     {
@@ -66,6 +68,14 @@
     {
       "claim": "Customer concentration",
       "evidence": "Company release reports two customers >10% each; combined 38% FY2026 revenue and 42% Q4."
+    },
+    {
+      "claim": "Simple capex-adjusted cash-flow proxy",
+      "evidence": "FY26: $943.882m operating cash flow - $259.797m equipment/furniture/fixtures payments = $684.085m. FY25: $806.093m - $140.801m = $665.292m. Growth = +2.83%. Compound calculation, not Ciena's reported free cash flow."
+    },
+    {
+      "claim": "Cash and long-term debt",
+      "evidence": "FY26 cash $2,106.710m vs $1,091.952m; long-term debt $3,232.126m vs $1,524.158m; values from unaudited year-end balance sheet in FY2026 results release."
     }
   ],
   "duplication_checks": {
