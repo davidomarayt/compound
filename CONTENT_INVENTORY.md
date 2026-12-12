@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 782
+- Published editorial articles and guides: 783
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -740,11 +740,12 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Workplace stress in Ireland: new study finds job design matters for wellbeing](https://compound.ie/news/workplace-stress-ireland-job-design-wellbeing-2026/)
 - [Your Commute Could Be Costing You 10 Days a Year](https://compound.ie/life/commute-time-ireland-hidden-cost/)
 
-## Sport articles and guides — 69
+## Sport articles and guides — 70
 
 - [Alex Dunne to IndyCar? What could the Irish F2 champion earn in America?](https://compound.ie/sport/formula-1/alex-dunne-indycar-earnings-prize-money-2027/)
 - [Alex Dunne wins F2: how much prize money does the 2026 champion get?](https://compound.ie/sport/formula-1/alex-dunne-f2-champion-prize-money-2026/)
 - [Anthony Cacace vs Nick Ball: Belfast fight purse, tickets and boxing economics](https://compound.ie/sport/boxing/anthony-cacace-nick-ball-fight-purse/)
+- [Arsenal Received £198.1m From the Premier League in 2025/26: How the Payments Work](https://compound.ie/sport/football/arsenal-premier-league-central-payments-2025-26/)
 - [Australian Open 1 Point Slam Prize Money: Can One Point Win A$1 Million?](https://compound.ie/sport/tennis/australian-open-1-point-slam-prize-money-2027/)
 - [Australian Open Prize Money 2027: What Is Confirmed and the 2026 Benchmark](https://compound.ie/sport/tennis/australian-open-prize-money-2027/)
 - [Champions Cup Final Tickets 2027: Lyon Prices and the Cost of Going from Ireland](https://compound.ie/sport/rugby/champions-cup-final-tickets-lyon-2027/)
@@ -799,7 +800,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [PGA Tour Prize Money Rankings 2026: The Top 15 Earners](https://compound.ie/sport/golf/pga-tour-prize-money-rankings-2026/)
 - [PGA Tour Q-School 2026 Prize Money: $1.25m Purse and Payouts](https://compound.ie/sport/golf/pga-tour-q-school-prize-money-2026/)
 - [Premier League club revenues in 2026: which English football clubs make the most money?](https://compound.ie/sport/football/premier-league-club-revenues-2026/)
-- [Premier League Darts 2027 Prize Money: What Is a Night Win Worth?](https://compound.ie/sport/darts/premier-league-darts-prize-money-2027/)
+- [Premier League Darts 2027 Prize Money: £1.4m Purse and 10-Player Format](https://compound.ie/sport/darts/premier-league-darts-prize-money-2027/)
 - [Six Nations Ticket Prices 2027: The Cost of Watching Ireland at the Aviva](https://compound.ie/sport/rugby/six-nations-ticket-prices-ireland-2027/)
 - [Snooker Masters 2027 Prize Money: What Does the Winner Get?](https://compound.ie/sport/business/snooker-masters-prize-money-2027/)
 - [Sports stocks: publicly traded companies behind football, F1 and live sport](https://compound.ie/sport/business/publicly-traded-sports-stocks/)

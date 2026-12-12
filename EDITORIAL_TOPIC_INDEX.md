@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 782 published articles and guides, 69 tools,
+**Included:** 783 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -76,6 +76,7 @@ For the complete register (including 510+ company profiles), open
 - [Apple’s US supplier push: resilience before margin claims](https://compound.ie/wealth/apple-us-iphone-suppliers-manufacturing/) — **Wealth**
 - [Aptiv Spun Off Its Wiring Business. Did the Remaining Company Get Better?](https://compound.ie/wealth/aptiv-post-spin-segment-quality/) — **Wealth**
 - [Argan holds $1.18 billion of cash and investments. How much of it is customer money?](https://compound.ie/wealth/argan-backlog-customer-cash/) — **Wealth**
+- [Arsenal Received £198.1m From the Premier League in 2025/26: How the Payments Work](https://compound.ie/sport/football/arsenal-premier-league-central-payments-2025-26/) — **Sport**
 - [AT&T Earnings: Fibre Growth Strengthens the Case, but Cash Still Matters](https://compound.ie/wealth/att-earnings-fiber-growth-dividend-cash-flow/) — **Wealth**
 - [Attic Conversion & Dormer Planning Permission Ireland](https://compound.ie/wealth/attic-conversion-dormer-planning-permission-ireland/) — **Wealth**
 - [Australian Open 1 Point Slam Prize Money: Can One Point Win A$1 Million?](https://compound.ie/sport/tennis/australian-open-1-point-slam-prize-money-2027/) — **Sport**
@@ -502,7 +503,7 @@ For the complete register (including 510+ company profiles), open
 - [Pregabalin: what should I record before a review?](https://compound.ie/health/medicines/pregabalin/) — **Health**
 - [Pregnancy week by week in Ireland: GP, hospital and scan schedule](https://compound.ie/health/pregnancy-week-by-week-ireland-appointments/) — **Health**
 - [Premier League club revenues in 2026: which English football clubs make the most money?](https://compound.ie/sport/football/premier-league-club-revenues-2026/) — **Sport**
-- [Premier League Darts 2027 Prize Money: What Is a Night Win Worth?](https://compound.ie/sport/darts/premier-league-darts-prize-money-2027/) — **Sport**
+- [Premier League Darts 2027 Prize Money: £1.4m Purse and 10-Player Format](https://compound.ie/sport/darts/premier-league-darts-prize-money-2027/) — **Sport**
 - [PrepayPower Freezes Winter Energy Prices — But Are Customers Getting a Good Deal?](https://compound.ie/news/prepaypower-price-freeze-winter-2026-2027/) — **Wealth**
 - [Prescription opioid use rises more than 10% under Ireland's medical card scheme](https://compound.ie/news/prescription-opioid-use-ireland-gms-2026/) — **Health**
 - [Probate Costs & Fees in Ireland: What Does It Actually Cost?](https://compound.ie/wealth/probate-costs-fees-ireland/) — **Wealth**
