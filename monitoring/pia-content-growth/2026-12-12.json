@@ -6,7 +6,7 @@
   "action": "update_existing_canonical_pia_guide_and_launch_tracker_no_new_article",
   "topic_fingerprint": "pia-seanad-revenue-identity-and-one-account-opening-checks-2026-12-12",
   "canonical_url": "https://compound.ie/wealth/personal-investment-account-ireland/",
-  "proposed_change": "Update the existing PIA guide and /pia/#pia-launch-tracker with the 8 December Seanad recommendations to Dáil-passed Bill 98b: applicant name, permanent address including Eircode, PPSN and DOB; provider sends details to Revenue before opening; Revenue confirms identity and one-account eligibility; provider cannot open before notification. Also record recommendation to notify Revenue if a requested transfer does not proceed to a transfer response. Clearly label all as recommendations, not enacted law.",
+  "proposed_change": "Update the existing PIA guide and /pia/#pia-launch-tracker with the 8 December Seanad recommendations to Dáil-passed Bill 98b: applicant name, permanent address including Eircode, PPSN and DOB; provider sends details to Revenue before opening; Revenue confirms identity and one-account eligibility; provider cannot open before notification. Also record recommendation to notify Revenue if a requested transfer does not proceed to a transfer response. Clearly label all as recommendations, not enacted law. Also refresh the PIA Centre's source note and link directly to the primary Bill, Seanad Cream List and Revenue notice.",
   "new_article_created": false,
   "source_urls": [
     "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/seanad/6/amendment/creamList/eng/b98b26d-cl.pdf",
@@ -62,5 +62,14 @@
     "Review final diff and merge only after required checks pass.",
     "Verify GitHub Pages site build/deploy, then fetch the public canonical guide and PIA Centre HTML; confirm new recommendation passage, canonical and image/social metadata.",
     "Verify rendered AdSense loader/slots and consent markup against adsense.enabled=true; if not verifiable, report as blocked."
+  ],
+  "also_updated": [
+    "https://compound.ie/pia/#pia-launch-tracker"
+  ],
+  "changed_files": [
+    "content/wealth/personal-investment-account-ireland.md",
+    "content/pia-launch-tracker.yml",
+    "compound/site/templates/pia_centre.html",
+    "monitoring/pia-content-growth/2026-12-12.json"
   ]
 }
