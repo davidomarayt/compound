@@ -3,10 +3,10 @@
 # State "confirmed" = this HISTORICAL EVENT occurred; does not imply final law.
 # State "unverified" = no final supporting evidence at this checkpoint.
 # State "target" = stated future objective, not a guaranteed product release.
-checked: '2026-11-26'
+checked: '2026-12-12'
 target_date: '2027-07-01'
 headline: 'The Seanad published 29 recommendations to Dáil-passed Finance (No. 2) Bill 2026 on 8 December. They include Revenue identity and one-account checks before opening; these are recommendations, not enacted law. Dáil consideration, final law and provider opening remain unverified'
-next_checkpoint: 'Check the Dáil record and any decision on the Seanad recommendations dated 8 December, especially the proposed Revenue identity/eligibility notification before account opening and notification when a provider transfer does not proceed. Then verify any final Act, commencement order, Revenue implementation details and provider readiness. Provider source checks remain incomplete; do not advance the global checked date until all named provider sources have been verified.'
+next_checkpoint: 'Check the Dáil record and any decision on the Seanad recommendations dated 8 December, especially the proposed Revenue identity/eligibility notification before account opening and notification when a provider transfer does not proceed. Then verify any final Act, commencement order, Revenue implementation details and provider readiness. All six named provider source pages were checked on 12 December; no complete fee schedule or open application process was verified.'
 milestones:
   - id: budget-2027
     title: 'Investment account design announced'
@@ -74,8 +74,8 @@ milestones:
   - id: provider-terms
     title: 'Provider fees and account opening'
     state: unverified
-    date_label: 'Not yet verified'
-    summary: 'Providers have published pre-launch plans, but a complete verified PIA fee schedule and open application process have not been established in our tracker.'
+    date_label: 'Checked 12 December 2026'
+    summary: 'The six named provider pages were checked on 12 December 2026. They continue to describe pre-launch plans, register-interest or future product details; no complete PIA fee schedule or open application process was verified.'
     source_label: 'Revenue implementation notice'
     source_url: 'https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx'
     internal_url: '/pia/providers/'
