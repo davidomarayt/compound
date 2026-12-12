@@ -5,8 +5,8 @@
 # State "target" = stated future objective, not a guaranteed product release.
 checked: '2026-11-26'
 target_date: '2027-07-01'
-headline: 'The Dáil passed Finance (No. 2) Bill 2026 on 25 November. The Seanad Order Paper dated 3 December lists Committee Stage for 8 December; this differs from the earlier legislative API entry. Final law and provider opening remain unverified'
-next_checkpoint: 'Reconcile the 2 December Seanad Second Stage outcome with the official debate or division record and check the Committee Stage business listed for 8 December, including any recommendation on Revenue-provider information at account opening. Then check later stages, the signed Act, any commencement order and provider readiness.'
+headline: 'The Seanad published 29 recommendations to Dáil-passed Finance (No. 2) Bill 2026 on 8 December. They include Revenue identity and one-account checks before opening; these are recommendations, not enacted law. Dáil consideration, final law and provider opening remain unverified'
+next_checkpoint: 'Check the Dáil record and any decision on the Seanad recommendations dated 8 December, especially the proposed Revenue identity/eligibility notification before account opening and notification when a provider transfer does not proceed. Then verify any final Act, commencement order, Revenue implementation details and provider readiness. Provider source checks remain incomplete; do not advance the global checked date until all named provider sources have been verified.'
 milestones:
   - id: budget-2027
     title: 'Investment account design announced'
@@ -56,13 +56,21 @@ milestones:
     summary: 'Report Stage resumed and the Dáil passed the Bill by 86 votes to 67. Further Government investment account amendments were agreed, including the rule for closing an account and requiring providers to remove over-limit contributions and ineligible investments and tell the account holder. Opposition amendments on yearly fee disclosure and a fees report were defeated. This is not enactment: the Seanad and signing into law still follow.'
     source_label: 'Dáil debate record, 25 November'
     source_url: 'https://www.oireachtas.ie/en/debates/debate/dail/2026-11-25/17/'
+  - id: seanad-recommendations
+    title: 'Seanad makes Revenue verification recommendations for PIA opening'
+    state: confirmed
+    date: '2026-12-08'
+    date_label: '8 December 2026'
+    summary: 'The Seanad published 29 recommendations to Dáil-passed Bill No. 98b. Recommendation 1 would require a provider to collect the applicant’s name, permanent address including Eircode, PPSN and date of birth, send those details to Revenue before opening, and receive a Revenue notification confirming identity and one-account eligibility. The recommendations are not enacted law.'
+    source_label: 'Oireachtas: Seanad recommendations (Cream List)'
+    source_url: 'https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/seanad/6/amendment/creamList/eng/b98b26d-cl.pdf'
   - id: enacted-law
     title: 'Final law and commencement'
     state: unverified
-    date_label: 'Committee Stage listed for 8 December; stage outcome unverified'
-    summary: 'Item checked 6 December 2026: the official Seanad Order Paper dated 3 December lists this certified Money Bill for Committee Stage on 8 December. The legislative API checked on 3 December instead listed Second Stage for that date. The direct API and 2 December debate record could not be retrieved on 6 December, so the exact Second Stage outcome remains unverified here. The Order Paper verifies scheduled business, not enactment, commencement or provider opening.'
-    source_label: 'Oireachtas Bill 98/2026: Seanad Order Paper, 3 December (p. 1341)'
-    source_url: 'https://data.oireachtas.ie/ie/oireachtas/parliamentaryBusiness/orderPaper/seanad/2026/2026-12-03_seanad-order-paper-thur_en.pdf'
+    date_label: 'Dáil consideration of Seanad recommendations; enactment and commencement not verified'
+    summary: 'The Seanad recommendations dated 8 December are published, but the final legal position, Dáil consideration of the recommendations, presidential signature and commencement have not been verified. The 1 July 2027 opening remains a conditional Government target, not a confirmed provider opening.'
+    source_label: 'Oireachtas: Seanad recommendations to Dáil Bill No. 98b'
+    source_url: 'https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/seanad/6/amendment/creamList/eng/b98b26d-cl.pdf'
   - id: provider-terms
     title: 'Provider fees and account opening'
     state: unverified
