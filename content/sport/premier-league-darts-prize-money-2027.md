@@ -60,7 +60,7 @@ Belfast and Dublin both return to the 2027 schedule. The published fixtures list
 | Ninth | £75,000 | €89,815 |
 | Tenth | £70,000 | €83,827 |
 | Night winner, each of 16 nights | £10,000 | €11,975 |
-| **Total prize fund** | **£1,400,000** | **€1,676,547** |
+| **Total prize fund** | **£1,400,000** | **€1,676,546** |
 
 Source: PDC 2027 rankings rules, section 8. The 16 nightly bonuses are additional to the season-finishing awards and are included in the stated total fund.
 
