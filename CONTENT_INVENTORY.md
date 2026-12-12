@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 781
+- Published editorial articles and guides: 782
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -120,7 +120,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 585
+## Wealth articles and guides — 586
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -361,6 +361,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Jennifer Carroll MacNeill Survives Dáil Confidence Vote After Health Service Controversies](https://compound.ie/news/jennifer-carroll-macneill-confidence-vote-december-2026/)
 - [Jensen Huang Resigns as Nvidia CEO: Who Replaces Him and What It Means for NVDA Stock](https://compound.ie/news/jensen-huang-resigns-nvidia-ceo/)
 - [Jensen Huang Returns as Nvidia CEO as NVDA Shares Surge](https://compound.ie/news/jensen-huang-willing-return-nvidia-ceo-nvda-2026/)
+- [Jet2 Data Breach: 75,000 Customers Reportedly Affected in APEXX Incident Linked to Ryanair](https://compound.ie/news/jet2-data-breach-75000-customers/)
 - [Jobseeker penalty would rise from €90 to €100 under Social Welfare Bill](https://compound.ie/news/jobseeker-penalty-social-welfare-bill-2026/)
 - [Keysight’s AI Orders Are Surging. How Much Growth Is Truly Organic?](https://compound.ie/wealth/keysight-ai-orders-capacity/)
 - [Kroger’s digital business is growing. The grocery recovery is still the test.](https://compound.ie/wealth/kroger-digital-growth-grocery-recovery/)

@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 781 published articles and guides, 69 tools,
+**Included:** 782 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -345,6 +345,7 @@ For the complete register (including 510+ company profiles), open
 - [Jennifer Carroll MacNeill Survives Dáil Confidence Vote After Health Service Controversies](https://compound.ie/news/jennifer-carroll-macneill-confidence-vote-december-2026/) — **Wealth**
 - [Jensen Huang Resigns as Nvidia CEO: Who Replaces Him and What It Means for NVDA Stock](https://compound.ie/news/jensen-huang-resigns-nvidia-ceo/) — **Wealth**
 - [Jensen Huang Returns as Nvidia CEO as NVDA Shares Surge](https://compound.ie/news/jensen-huang-willing-return-nvidia-ceo-nvda-2026/) — **Wealth**
+- [Jet2 Data Breach: 75,000 Customers Reportedly Affected in APEXX Incident Linked to Ryanair](https://compound.ie/news/jet2-data-breach-75000-customers/) — **Wealth**
 - [Joaquin Niemann suspended after Australian Open win: €207,180 prize and the cost of missing Dubai](https://compound.ie/sport/golf/joaquin-niemann-dp-world-tour-suspension-prize-money/) — **Sport**
 - [Jobseeker penalty would rise from €90 to €100 under Social Welfare Bill](https://compound.ie/news/jobseeker-penalty-social-welfare-bill-2026/) — **Wealth**
 - [Keysight’s AI Orders Are Surging. How Much Growth Is Truly Organic?](https://compound.ie/wealth/keysight-ai-orders-capacity/) — **Wealth**
