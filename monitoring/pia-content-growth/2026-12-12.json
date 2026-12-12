@@ -49,7 +49,8 @@
     "adsense": "content/site.yml unchanged; adsense.enabled remains true and club_ad_free remains true.",
     "consent_cmp": "No template or consent changes.",
     "independent_editorial_qa": "Pending GitHub checks and diff review.",
-    "build_tests": "Pending CI."
+    "build_tests": "Pending CI.",
+    "test_changes": "Updated regression assertions for the new dated Seanad milestone and tracker checked date; no tests disabled."
   },
   "deployment": {
     "status": "not_deployed",
@@ -70,6 +71,8 @@
     "content/wealth/personal-investment-account-ireland.md",
     "content/pia-launch-tracker.yml",
     "compound/site/templates/pia_centre.html",
+    "docs/pia-launch-tracker.md",
+    "tests/test_pia_launch_tracker.py",
     "monitoring/pia-content-growth/2026-12-12.json"
   ]
 }
