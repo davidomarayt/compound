@@ -31,8 +31,6 @@ sources:
     url: "https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/"
 ---
 
-# What is the digital euro?
-
 The **digital euro is a proposed electronic form of money issued by the European Central Bank (ECB)**. It would give people across the euro area, including Ireland, another way to pay: using digital money backed directly by the central bank rather than a balance that represents a claim on a commercial bank.
 
 Think of it as the digital equivalent of euro cash. You would be able to use it for everyday payments, both online and in physical shops, and the design is intended to support payments even when there is no internet connection.
