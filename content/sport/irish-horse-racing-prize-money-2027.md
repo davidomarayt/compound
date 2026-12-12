@@ -3,7 +3,6 @@ title: "Irish Horse Racing Prize Money to Reach €78.6 Million in 2027"
 seo_title: "Irish Horse Racing Prize Money 2027: €78.6m Budget Explained"
 slug: "irish-horse-racing-prize-money-2027"
 pillar: "sport"
-sport_category: "horse-racing"
 canonical_path: "/sport/horse-racing/irish-horse-racing-prize-money-2027/"
 publication_status: "published"
 draft: false
