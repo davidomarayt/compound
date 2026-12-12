@@ -2,7 +2,7 @@
   "date": "2026-12-12",
   "timezone": "Europe/Dublin",
   "run_type": "pia_content_growth",
-  "status": "canonical_update_prepared_pending_ci_deployment",
+  "status": "canonical_update_blocked_source_numbering_and_ci",
   "action": "update_existing_canonical_pia_guide_and_launch_tracker_no_new_article",
   "topic_fingerprint": "pia-seanad-revenue-identity-and-one-account-opening-checks-2026-12-12",
   "canonical_url": "https://compound.ie/wealth/personal-investment-account-ireland/",
@@ -48,21 +48,22 @@
     "image": "Existing pinned CC BY 4.0 Leinster House photograph retained; no new image required.",
     "adsense": "content/site.yml unchanged; adsense.enabled remains true and club_ad_free remains true.",
     "consent_cmp": "No template or consent changes.",
-    "independent_editorial_qa": "Pending GitHub checks and diff review.",
-    "build_tests": "Pending CI.",
+    "independent_editorial_qa": "Blocked: the 8 December Seanad identity-check amendment is described as recommendation No. 6 in the available report quoting the official debate record, whereas PR text labels it recommendation No. 1. Recommendation No. 11 transfer-failure wording also needs direct primary-text confirmation. No merge authorised until corrected.",
+    "build_tests": "CI run 48956872063 failed: three PIA-specific test failures (milestone mutation index stale; two legislative editorial assertions missing) plus two unrelated existing failures (single-H1 and happiness related-tools tests).",
     "test_changes": "Updated regression assertions for the new dated Seanad milestone and tracker checked date; no tests disabled."
   },
   "deployment": {
     "status": "not_deployed",
-    "canonical_html": "pending",
+    "canonical_html": "live page fetched; remains old 26 November tracker wording and does not contain 12 December changes",
     "cover_social_images": "existing image metadata retained; live verification pending",
-    "ads_loader_slots_cmp": "not independently verified in this run"
+    "ads_loader_slots_cmp": "not independently verified"
   },
   "remaining_steps": [
-    "Run PIA-specific tests and full repository CI/static build on PR head.",
-    "Review final diff and merge only after required checks pass.",
-    "Verify GitHub Pages site build/deploy, then fetch the public canonical guide and PIA Centre HTML; confirm new recommendation passage, canonical and image/social metadata.",
-    "Verify rendered AdSense loader/slots and consent markup against adsense.enabled=true; if not verifiable, report as blocked."
+    "Verify the exact identity-check amendment number and text against the Oireachtas Seanad debate record and Cream List; available report attributes it to Government recommendation No. 6, not recommendation No. 1.",
+    "Verify recommendation No. 11 transfer-failure wording against the primary record or remove it pending confirmation.",
+    "Correct the three PIA-specific CI failures without weakening validation; establish whether the two unrelated failures are present on the base branch.",
+    "Rerun all required PR checks and independent editorial review; do not merge until mandatory checks pass.",
+    "After merge and GitHub Pages deployment, fetch the canonical guide and PIA Centre HTML and verify the source-backed new passage, canonical, pinned image/social metadata and rendered AdSense/CMP behaviour."
   ],
   "also_updated": [
     "https://compound.ie/pia/#pia-launch-tracker"
@@ -74,5 +75,15 @@
     "docs/pia-launch-tracker.md",
     "tests/test_pia_launch_tracker.py",
     "monitoring/pia-content-growth/2026-12-12.json"
-  ]
+  ],
+  "review_on_2026_12_12": {
+    "reviewed_at": "2026-12-12T09:23:29Z",
+    "finding": "PR #501 is not merge-ready. Identity-check recommendation numbering conflicts with accessible report quoting the Seanad debate. Full CI failed with 5 tests: 3 PIA-specific, 2 unrelated. Public /pia/ and complete guide still show the 26 November tracker status; no update is live.",
+    "source_urls": [
+      "https://www.daildex.com/ga/news/finance-no-2-bill-certified-money-bill-2026-committee-and-remaining-stages-2026",
+      "https://www.revenue.ie/en/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx",
+      "https://compound.ie/pia/",
+      "https://compound.ie/wealth/personal-investment-account-ireland/"
+    ]
+  }
 }
