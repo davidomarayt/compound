@@ -7,10 +7,10 @@ sport_category: "mma"
 canonical_path: "/sport/mma/how-much-ufc-fighters-get-paid/"
 publication_status: "published"
 date: "2026-12-06"
-research_checked: "2026-12-07"
+research_checked: "2026-12-12"
 editorial_review_status: "pending"
-summary: "The UFC announced $100,000 (≈ €92,584) performance and fight bonuses in 2026. See how contracted pay differs from public bonus announcements and what expenses can mean for a fighter’s income."
-meta_description: "The UFC announced $100,000 performance and fight bonuses in 2026. See how contracted pay differs from public bonus announcements and what expenses can mean for a fighter’s income."
+summary: "The UFC has introduced a $150,000-per-fighter annual Fight of the Year award for 2026, alongside its event bonuses. See how public awards differ from private fight contracts."
+meta_description: "The UFC added a $150,000-per-fighter Fight of the Year award for 2026. See the confirmed public bonuses, euro equivalent and limits of what is known about fighter pay."
 tags: ["UFC","MMA","Fighter pay","Sports finance"]
 image: "/static/images/sport-covers/how-much-ufc-fighters-get-paid.jpg"
 social_image: "/static/images/sport-covers/how-much-ufc-fighters-get-paid.jpg"
@@ -21,6 +21,8 @@ require_pinned_hero: true
 sources:
 - title: "UFC — Riyadh performance bonuses, 5 December 2026"
   url: "https://www.ufc.com/news/bonus-coverage-ufc-saudi-arabia"
+- title: "MMA Junkie via Yahoo Sports — UFC announces $150,000 bonuses for 2026 Fight of the Year winners, 7 December 2026"
+  url: "https://sports.yahoo.com/mma/articles/ufc-announces-150-000-bonuses-004025531.html"
 - title: "Sherdog — individual Riyadh bonus amounts, 5 December 2026"
   url: "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-bonuses-Ian-Garry-3-more-earn-36100000-203867"
 - title: "UFC, post-UFC 324 explanation of 2026 bonus structure"
@@ -33,6 +35,8 @@ sources:
   url: "https://commons.wikimedia.org/wiki/File:UFC-Octagon-USMCPhoto.jpg"
 - title: "ECB euro foreign exchange reference rates, 4 December 2026"
   url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
+- title: "ECB euro foreign exchange reference rates, 11 December 2026"
+  url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html?date=2026-12-11"
 ---
 
 There is no single UFC fighter salary. Contracted fight pay differs by athlete, bout and agreement, and the full terms are rarely available to the public. Some contracts include guaranteed show pay and an additional amount for winning; others have different structures.
@@ -40,6 +44,14 @@ There is no single UFC fighter salary. Contracted fight pay differs by athlete, 
 **Euro equivalents:** Approximate conversions use the [ECB reference rates on 4 December 2026](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf) (€1 = USD 1.0801). Original figures remain in the reported currency; the euro amounts are rounded for comparison, not historical settlement rates or actual take-home pay.
 
 One amount we can verify is a public bonus. Following UFC 324 in January 2026, the organisation described an updated structure with $100,000 (≈ €92,584) awards for Fight or Performance of the Night recipients and $25,000 (≈ €23,146) for other qualifying finishes.
+
+## New annual Fight of the Year award
+
+UFC officials announced an additional annual award during the 5 December 2026 broadcast in Riyadh. According to MMA Junkie, the two fighters in the selected 2026 Fight of the Year will each receive **$150,000 (approximately €138,632)**, making the combined award **$300,000 (approximately €277,264)**. The award is presented with sponsor SuperFile.
+
+The promotion had not published a list of nominees or explained the selection process in the reporting available by 12 December. The candidates discussed by commentators are not official nominees. UFC 335 on 12 December is the final event on the 2026 calendar and could still affect which bout is considered.
+
+The euro equivalents in this new section use the ECB reference rate of 11 December 2026 (€1 = US$1.0820). They are rounded comparisons; the earlier worked examples in this article retain their explicitly dated 4 December rate.
 
 ## The components of fighter earnings
 
@@ -77,6 +89,6 @@ A fighter receiving an illustrative $40,000 (≈ €37,034) per bout would have 
 
 The public accounts of the UFC's parent company, TKO, provide a different perspective: they show how the business earns revenue from rights, events and commercial activity. They do not itemise individual fighter contracts. See [how much money the UFC makes](/sport/mma/how-much-money-ufc-makes/) for the corporate financial figures, and [UFC 335 fighter earnings](/sport/mma/ufc-335-fighter-payouts-oliveira-lopes/) for a current event analysis.
 
-**Checked 7 December 2026.** Bonus eligibility and amounts may vary by event. Public bonus figures and example contracts are deliberately kept separate.
+**Research updated 12 December 2026.** Bonus eligibility and amounts may vary by event. Public bonus figures, reported annual awards and example contracts are deliberately kept separate.
 
 *Cover: The UFC Octagon canvas inside an arena before an event; undated U.S. Marine Corps photograph, archival. U.S. Marine Corps / Wikimedia Commons, Public domain; resized archival photograph. [Original photo](https://commons.wikimedia.org/wiki/File:UFC-Octagon-USMCPhoto.jpg).*
