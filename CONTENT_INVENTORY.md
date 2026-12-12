@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 785
+- Published editorial articles and guides: 786
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -740,7 +740,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Workplace stress in Ireland: new study finds job design matters for wellbeing](https://compound.ie/news/workplace-stress-ireland-job-design-wellbeing-2026/)
 - [Your Commute Could Be Costing You 10 Days a Year](https://compound.ie/life/commute-time-ireland-hidden-cost/)
 
-## Sport articles and guides — 72
+## Sport articles and guides — 73
 
 - [Alex Dunne to IndyCar? What could the Irish F2 champion earn in America?](https://compound.ie/sport/formula-1/alex-dunne-indycar-earnings-prize-money-2027/)
 - [Alex Dunne wins F2: how much prize money does the 2026 champion get?](https://compound.ie/sport/formula-1/alex-dunne-f2-champion-prize-money-2026/)
@@ -797,6 +797,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [NBA Salary Cap 2026/27 Explained: Luxury Tax and the Two Aprons](https://compound.ie/sport/basketball/nba-salary-cap-2026-27-explained/)
 - [NFL Salary Cap 2026 Explained: $301.2 Million and How Contracts Work](https://compound.ie/sport/american-football/nfl-salary-cap-2026-explained/)
 - [NFL team valuations 2026: all 32 franchises ranked by estimated value](https://compound.ie/sport/american-football/nfl-team-valuations-2026/)
+- [Padel prize money 2027: how much do professional players earn?](https://compound.ie/sport/business/padel-prize-money-2027/)
 - [PDC Order of Merit Explained: Prize Money, Rankings and the 104-Week Rule](https://compound.ie/sport/darts/pdc-order-of-merit-how-it-works/)
 - [PDC Q-School 2027 Cost: Entry Fees and the Price of Becoming a Professional Darts Player](https://compound.ie/sport/darts/pdc-q-school-cost-2027/)
 - [PGA Tour Prize Money Rankings 2026: The Top 15 Earners](https://compound.ie/sport/golf/pga-tour-prize-money-rankings-2026/)

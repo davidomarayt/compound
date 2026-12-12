@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 785 published articles and guides, 69 tools,
+**Included:** 786 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -476,6 +476,7 @@ For the complete register (including 510+ company profiles), open
 - [Ozempic, Wegovy & Mounjaro: medical card cover in Ireland](https://compound.ie/health/glp1-hse-medical-card-ireland/) — **Health**
 - [Ozempic, Wegovy or Rybelsus: which semaglutide product do I have?](https://compound.ie/health/medicines/semaglutide/) — **Health**
 - [Padel in Ireland: Rules, Courts, Costs & How to Start Playing](https://compound.ie/life/padel-ireland/) — **Life**
+- [Padel prize money 2027: how much do professional players earn?](https://compound.ie/sport/business/padel-prize-money-2027/) — **Sport**
 - [Paid leave after early pregnancy loss: what employees would get, and what is not law yet](https://compound.ie/news/pregnancy-loss-leave-ireland-pay/) — **Wealth**
 - [Palmer Luckey's SLAB Project: $1B Valuation, Costs and Floating City Economics](https://compound.ie/news/palmer-luckey-slab-project-cost-valuation-floating-city/) — **Wealth**
 - [Palo Alto Networks Grew 39%, but Gross Margin Fell 6.2 Points. What Changed?](https://compound.ie/wealth/palo-alto-growth-margin-acquisitions/) — **Wealth**
