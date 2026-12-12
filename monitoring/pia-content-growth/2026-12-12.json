@@ -13,32 +13,34 @@
     "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf",
     "https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx",
     "https://www.aib.ie/make-a-plan/investments/personal-investment-account",
-    "https://personalbanking.bankofireland.com/save-and-invest/investments/personal-investment-account/",
-    "https://www.irishlife.ie/investments/personal-investment-account/",
-    "https://www.ptsb.ie/personal/investments/personal-investment-account/",
-    "https://www.zurich.ie/investments/personal-investment-account/",
-    "https://www.newireland.ie/investments/individual"
+    "https://www.newireland.ie/investments/individual",
+    "https://www.irishlife.ie/investments/pia/",
+    "https://www.ptsb.ie/saving-and-investing/investments/state-investment-account/",
+    "https://www.zurich.ie/blog/a-guide-to-irelands-new-investment-account/",
+    "https://www.newireland.ie/investments/individual-investment-account-faqs/"
   ],
   "provider_source_check": {
     "accessible": [
       "AIB",
-      "Bank of Ireland"
-    ],
-    "blocked": [
+      "Bank of Ireland",
       "Irish Life",
       "PTSB",
       "Zurich",
-      "New Ireland"
+      "New Ireland Assurance"
     ],
+    "blocked": [],
     "verified_material_provider_changes": 0,
-    "global_tracker_checked_date_advanced": false,
-    "reason": "Four provider URLs could not be independently retrieved; retained tracker checked date 2026-11-26."
+    "global_tracker_checked_date_advanced": true,
+    "checked_date": "2026-12-12",
+    "findings": "All six first-party provider pages were retrieved and reviewed. Announced product intentions/interest registration remain distinct from an open application. No provider published a complete PIA fee schedule or firm transfer-fee schedule."
   },
   "tracker": {
     "updated_milestone": "Seanad recommendations dated 2026-12-08",
     "enacted_law": "unverified",
     "conditional_target": "2027-07-01 subject to enactment and provider readiness",
-    "provider_dataset_changed": false
+    "provider_dataset_changed": false,
+    "checked_date": "2026-12-12",
+    "provider_sources_checked": 6
   },
   "qa": {
     "arithmetic": "No new numerical calculations; existing worked examples unchanged.",
