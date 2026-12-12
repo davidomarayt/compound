@@ -302,6 +302,7 @@ For the complete register (including 510+ company profiles), open
 - [Ireland Collected €137bn in Tax in 2025, and USC Was the Big Tax That Fell](https://compound.ie/news/ireland-tax-statistics-2025-usc-fell/) — **Wealth**
 - [Ireland Has 401,000 Millionaire Households. How Much Wealth Can They Actually Use?](https://compound.ie/news/irish-millionaire-households-davy-wealth-report-2026/) — **Wealth**
 - [Ireland has a new five-year sepsis strategy — here are the warning signs the HSE wants people to know](https://compound.ie/news/ireland-sepsis-strategy-warning-signs-2026/) — **Health**
+- [Ireland Has the EU’s Highest Household Electricity Prices: What Eurostat’s Data Shows](https://compound.ie/news/ireland-electricity-prices-data-centres-household-bills-2026/) — **Wealth**
 - [Ireland inflation jumps to 3.9% as energy prices rise 15.3%](https://compound.ie/news/ireland-inflation-september-2026-energy-prices/) — **Wealth**
 - [Ireland Passes 500,000 Registered Wastewater Systems: What the €12,000 Grant Covers](https://compound.ie/news/ireland-septic-tank-register-grant-cost/) — **Wealth**
 - [Ireland Plans €682m Cut in Refugee and Asylum Accommodation Spending in Budget 2027](https://compound.ie/news/ireland-migration-accommodation-682m-budget-2027/) — **Wealth**
@@ -774,7 +775,6 @@ For the complete register (including 510+ company profiles), open
 - [Why does my new perindopril pack show a different number?](https://compound.ie/health/medicines/perindopril/) — **Health**
 - [Why have I been prescribed low-dose aspirin?](https://compound.ie/health/medicines/low-dose-aspirin/) — **Health**
 - [Why HP’s printers earned more than twice as much as its PCs](https://compound.ie/wealth/hp-printing-pc-profit-mix/) — **Wealth**
-- [Why Is Electricity So Expensive in Ireland? Data Centres Face Growing Scrutiny](https://compound.ie/news/ireland-electricity-prices-data-centres-household-bills-2026/) — **Wealth**
 - [Why might my antibiotic change after a test?](https://compound.ie/health/medicines/antibiotics/) — **Health**
 - [Why Revolut’s Lithuanian credit card discount can outlast its December campaign](https://compound.ie/wealth/revolut-lithuania-credit-card-pricing/) — **Wealth**
 - [Why Some of Lilly's 2026 Deals Hit Its Adjusted EPS and Bigger Ones Did Not](https://compound.ie/wealth/lilly-deal-charges-earnings/) — **Wealth**
