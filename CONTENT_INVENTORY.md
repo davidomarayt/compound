@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 783
+- Published editorial articles and guides: 784
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -740,11 +740,12 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Workplace stress in Ireland: new study finds job design matters for wellbeing](https://compound.ie/news/workplace-stress-ireland-job-design-wellbeing-2026/)
 - [Your Commute Could Be Costing You 10 Days a Year](https://compound.ie/life/commute-time-ireland-hidden-cost/)
 
-## Sport articles and guides — 70
+## Sport articles and guides — 71
 
 - [Alex Dunne to IndyCar? What could the Irish F2 champion earn in America?](https://compound.ie/sport/formula-1/alex-dunne-indycar-earnings-prize-money-2027/)
 - [Alex Dunne wins F2: how much prize money does the 2026 champion get?](https://compound.ie/sport/formula-1/alex-dunne-f2-champion-prize-money-2026/)
 - [Anthony Cacace vs Nick Ball: Belfast fight purse, tickets and boxing economics](https://compound.ie/sport/boxing/anthony-cacace-nick-ball-fight-purse/)
+- [Anthony Joshua Beats Tyson Fury: Result, £150m Purse and Fight Finances](https://compound.ie/sport/boxing/anthony-joshua-beats-tyson-fury-result-finances/)
 - [Arsenal Received £198.1m From the Premier League in 2025/26: How the Payments Work](https://compound.ie/sport/football/arsenal-premier-league-central-payments-2025-26/)
 - [Australian Open 1 Point Slam Prize Money: Can One Point Win A$1 Million?](https://compound.ie/sport/tennis/australian-open-1-point-slam-prize-money-2027/)
 - [Australian Open Prize Money 2027: What Is Confirmed and the 2026 Benchmark](https://compound.ie/sport/tennis/australian-open-prize-money-2027/)

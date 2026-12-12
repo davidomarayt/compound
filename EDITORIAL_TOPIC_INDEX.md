@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 783 published articles and guides, 69 tools,
+**Included:** 784 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -51,6 +51,7 @@ For the complete register (including 510+ company profiles), open
 - [Anduril and HD Hyundai Built a 600-Tonne Autonomous Ship. Who Will Pay for a Fleet?](https://compound.ie/wealth/anduril-hd-hyundai-asv-alpha-navy-procurement-economics/) — **Wealth**
 - [ANT joins the Nasdaq-100 on 21 December. Its float, not its size, sets the weight](https://compound.ie/news/anthropic-nasdaq-100-inclusion-float-cap/) — **Wealth**
 - [Anthony Cacace vs Nick Ball: Belfast fight purse, tickets and boxing economics](https://compound.ie/sport/boxing/anthony-cacace-nick-ball-fight-purse/) — **Sport**
+- [Anthony Joshua Beats Tyson Fury: Result, £150m Purse and Fight Finances](https://compound.ie/sport/boxing/anthony-joshua-beats-tyson-fury-result-finances/) — **Sport**
 - [Anthropic Co-Founder to Give Shares Worth About $2.3 Billion to Nearly 20 Million Children](https://compound.ie/news/anthropic-cofounder-shares-trump-accounts-children-2026/) — **Wealth**
 - [Anthropic IPO Economics: $83 Final Price, $93.5 Billion Public Sale and Compute Commitments](https://compound.ie/wealth/anthropic-ipo-2026-prospectus-numbers-valuation/) — **Wealth**
 - [Anthropic IPO Opens at $111.50. Here’s the ANT Lock-Up Release Schedule](https://compound.ie/news/anthropic-ipo-lockup-release-schedule/) — **Wealth**
