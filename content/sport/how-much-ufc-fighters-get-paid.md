@@ -21,7 +21,9 @@ require_pinned_hero: true
 sources:
 - title: "UFC — Riyadh performance bonuses, 5 December 2026"
   url: "https://www.ufc.com/news/bonus-coverage-ufc-saudi-arabia"
-- title: "MMA Junkie via Yahoo Sports — UFC announces $150,000 bonuses for 2026 Fight of the Year winners, 7 December 2026"\n  url: "https://sports.yahoo.com/mma/articles/ufc-announces-150-000-bonuses-004025531.html"\n- title: "Sherdog — individual Riyadh bonus amounts, 5 December 2026"
+- title: "MMA Junkie via Yahoo Sports — UFC announces $150,000 bonuses for 2026 Fight of the Year winners, 7 December 2026"
+  url: "https://sports.yahoo.com/mma/articles/ufc-announces-150-000-bonuses-004025531.html"
+- title: "Sherdog — individual Riyadh bonus amounts, 5 December 2026"
   url: "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-bonuses-Ian-Garry-3-more-earn-36100000-203867"
 - title: "UFC, post-UFC 324 explanation of 2026 bonus structure"
   url: "https://www.ufc.com/news/dana-white-talks-ufc-324-first-event-paramount-referees-injury-more"
@@ -31,15 +33,25 @@ sources:
   url: "https://investor.tkogrp.com/news/news-details/2026/TKO-Reports-Third-Quarter-2026-Results/default.aspx"
 - title: "Cover photograph and licence"
   url: "https://commons.wikimedia.org/wiki/File:UFC-Octagon-USMCPhoto.jpg"
-- title: "ECB euro foreign exchange reference rates, 4 December 2026"\n  url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"\n- title: "ECB euro foreign exchange reference rates, 11 December 2026"
+- title: "ECB euro foreign exchange reference rates, 4 December 2026"
   url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
+- title: "ECB euro foreign exchange reference rates, 11 December 2026"
+  url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html?date=2026-12-11"
 ---
 
 There is no single UFC fighter salary. Contracted fight pay differs by athlete, bout and agreement, and the full terms are rarely available to the public. Some contracts include guaranteed show pay and an additional amount for winning; others have different structures.
 
 **Euro equivalents:** Approximate conversions use the [ECB reference rates on 4 December 2026](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf) (€1 = USD 1.0801). Original figures remain in the reported currency; the euro amounts are rounded for comparison, not historical settlement rates or actual take-home pay.
 
-One amount we can verify is a public bonus. Following UFC 324 in January 2026, the organisation described an updated structure with $100,000 (≈ €92,584) awards for Fight or Performance of the Night recipients and $25,000 (≈ €23,146) for other qualifying finishes.\n\n## New annual Fight of the Year award\n\nUFC officials announced an additional annual award during the 5 December 2026 broadcast in Riyadh. According to MMA Junkie, the two fighters in the selected 2026 Fight of the Year will each receive **$150,000 (approximately €138,632)**, making the combined award **$300,000 (approximately €277,264)**. The award is presented with sponsor SuperFile.\n\nThe promotion had not published a list of nominees or explained the selection process in the reporting available by 12 December. The candidates discussed by commentators are not official nominees. UFC 335 on 12 December is the final event on the 2026 calendar and could still affect which bout is considered.\n\nThe euro equivalents in this new section use the ECB reference rate of 11 December 2026 (€1 = US$1.0820). They are rounded comparisons; the earlier worked examples in this article retain their explicitly dated 4 December rate.
+One amount we can verify is a public bonus. Following UFC 324 in January 2026, the organisation described an updated structure with $100,000 (≈ €92,584) awards for Fight or Performance of the Night recipients and $25,000 (≈ €23,146) for other qualifying finishes.
+
+## New annual Fight of the Year award
+
+UFC officials announced an additional annual award during the 5 December 2026 broadcast in Riyadh. According to MMA Junkie, the two fighters in the selected 2026 Fight of the Year will each receive **$150,000 (approximately €138,632)**, making the combined award **$300,000 (approximately €277,264)**. The award is presented with sponsor SuperFile.
+
+The promotion had not published a list of nominees or explained the selection process in the reporting available by 12 December. The candidates discussed by commentators are not official nominees. UFC 335 on 12 December is the final event on the 2026 calendar and could still affect which bout is considered.
+
+The euro equivalents in this new section use the ECB reference rate of 11 December 2026 (€1 = US$1.0820). They are rounded comparisons; the earlier worked examples in this article retain their explicitly dated 4 December rate.
 
 ## The components of fighter earnings
 
