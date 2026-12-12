@@ -73,6 +73,40 @@ These can be standalone articles when there is a timely event, credible earnings
 - How Much Could an Irish Darts Player Win in 2027? — potential focus on Josh Rock and other Irish players.
 - How Much Could Alex Dunne Earn in the 2027 Racing Season?
 
+## Priority 5 — Niche and emerging sports
+
+### Padel — first niche-sport priority
+
+Padel is a strong candidate for a dedicated prize-money mini-series. Cover the professional Premier Padel circuit, FIP Tour tiers and the growing distinction between elite professional earnings and lower-tier tournament payouts.
+
+Potential articles:
+1. **Premier Padel 2027 Prize Money: How Much Do Professional Players Earn?** — explain the tour structure, prize-money distribution and how earnings differ by tournament tier.
+2. **Riyadh Season Premier Padel P1 2027 Prize Money** — event-specific payout breakdown, once the official 2027 figures are confirmed.
+3. **Qatar Major 2027 Padel Prize Money** — event-specific breakdown and comparison with other Major events, once confirmed.
+4. **How Much Do the World's Best Padel Players Earn?** — annual earnings, tournament winnings and the limits of publicly available data.
+5. **Premier Padel Finals 2027 Prize Money** — qualification, winner's share and payout structure, once announced.
+6. **FIP Gold Tournament Prize Money Explained** — compare the tier with Premier Padel events and explain what players can earn.
+7. **How Much Money Can You Make Playing Professional Padel?** — realistic earnings by level, travel costs and the difference between gross prize money and take-home income.
+8. **Premier Padel vs FIP Tour: Which Tournaments Pay the Most?** — a clear comparison of event tiers and published prize funds.
+9. **Padel Prize Money in 2027: The Complete Tournament Calendar and Payout Guide** — maintain as a regularly updated hub when the official calendar and prize funds are available.
+
+Research leads from December 2026:
+- Early 2027 calendar listings referenced a Riyadh P1 and Qatar Major with substantial advertised prize funds. Treat these as provisional until confirmed by FIP/Premier Padel or the event organiser.
+- Historical Premier Padel payout rules provide useful context, but must not be presented as the 2027 payout schedule.
+- FIP Tour tiers and FIP Beyond senior/amateur events may support separate explainers; clearly distinguish professional tour prize money from amateur and senior competition rewards.
+
+### Other niche sports to consider
+
+- **Pickleball:** 2027 professional tour prize-money changes, highest-paid players and tournament-by-tournament earnings. The APP Tour has announced expansion and increased professional prize money; obtain the exact 2027 figures before writing a payout article.
+- **Disc golf:** Disc Golf Pro Tour season earnings, major event payouts and how touring professionals make a living.
+- **Strongman:** World's Strongest Man prize money and earnings across major strongman competitions.
+- **Surfing:** World Surf League Championship Tour prize money and event payouts.
+- **Competitive climbing:** World Cup and World Championship prize money, sponsorship and athlete earnings.
+- **Triathlon:** Ironman World Championship and major series prize money.
+- **Professional pool:** World Nineball Tour and major tournament payouts.
+
+**Niche-sport priority order:** Padel first; pickleball second; then strongman, disc golf, surfing, triathlon, climbing and professional pool. Reassess based on search demand, official prize-money transparency and event-calendar opportunities.
+
 ## Suggested editorial calendar
 
 | Planning month | Candidate coverage |
