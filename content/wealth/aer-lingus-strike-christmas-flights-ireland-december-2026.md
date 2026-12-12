@@ -35,8 +35,6 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Aer_Lingus.A320.Dublin.JPG"
 ---
 
-# Could Aer Lingus flights be disrupted at Christmas?
-
 Aer Lingus passengers travelling in the run-up to Christmas are facing the possibility of disruption as unions and the airline remain in dispute over planned job cuts and compulsory redundancies.
 
 **No strike has been called and Aer Lingus has not announced Christmas flight cancellations because of this dispute.** However, more than 2,000 members of the Fórsa trade union are voting on industrial action, up to and including strike action. The ballot closes next week, and the union says the first possible date for action would be 22 December.
