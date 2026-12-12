@@ -1,0 +1,95 @@
+{
+  "company": "Birkenstock Holding plc",
+  "ticker": "BIRK",
+  "story_fingerprint": "birkenstock-fy2026-us-inventory-leverage",
+  "thesis": "Birkenstock's 15% constant-currency FY2026 growth was broad, but lower reported gross margin, elevated US Boston Taupe inventory, slower FY2027 guidance and buyback-related leverage make execution the next test.",
+  "article_path": "content/wealth/birkenstock-us-inventory-buybacks-margin.md",
+  "canonical_url": "https://compound.ie/wealth/birkenstock-us-inventory-buybacks-margin/",
+  "publication_date": "2026-12-11",
+  "status": "prepared_pending_ci",
+  "source_checks": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1977102/000119312526492602/birk-ex99_1.htm",
+      "document": "FY2026 results release, Exhibit 99.1",
+      "issuer": "Birkenstock Holding plc, NYSE BIRK",
+      "period": "FY ended 2026-09-30; Q4 ended 2026-09-30",
+      "currency_units": "EUR thousands in audited financial statements; EUR millions in release",
+      "verified_claims": [
+        "Revenue €2.350bn +12% reported, +15% constant currency",
+        "Gross margin 57.2%, down 190bp; adjusted GM 57.8% includes €11m tariff refunds",
+        "Net profit €326.5m, down 6%; adjusted EBITDA €728m",
+        "CFO €427m, capex ~€113m",
+        "Net leverage 2.2x vs 1.5x; buybacks €661m; shares outstanding 184m to165m",
+        "FY2027 revenue growth guidance 5-6% constant currency; Americas flat; APAC low-to-mid twenties",
+        "Management said US Boston Taupe inventory elevated and US market more promotional",
+        "Management characterised the US softness as a temporary market and execution issue, not a change in underlying business potential."
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1977102/000119312526492602/birk_earnings_release_6-.htm",
+      "document": "Form 6-K",
+      "accession": "0001193125-26-492602",
+      "filed": "2026-12-10",
+      "verified_claims": [
+        "Issuer identity and Exhibit 99.1 incorporation"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1977102/000119312526492598/birk-20260930.htm",
+      "document": "FY2026 Form 20-F",
+      "accession": "0001193125-26-492598",
+      "period": "Year ended 2026-09-30",
+      "verified_claims": [
+        "IFRS financial statements; operating profit €573.044m vs €549.544m; net finance costs €108.139m vs €79.564m; net profit €326.521m vs €348.327m"
+      ]
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "Shares outstanding reduction",
+      "evidence": "(184m - 165m) / 184m = 10.33%, using rounded company-reported counts."
+    },
+    {
+      "claim": "Net profit decline",
+      "evidence": "(€326.521m / €348.327m) - 1 = -6.26%, consistent with company rounded -6%."
+    },
+    {
+      "claim": "Gross margin movement",
+      "evidence": "Company reports 57.2% vs 59.1%, a 190bp decline."
+    }
+  ],
+  "duplication_checks": {
+    "editorial_topic_index": "No Birkenstock FY2026 US inventory/buyback article found.",
+    "content_inventory": "No maintained Birkenstock stock profile or same-intent article found; no profile URL invented.",
+    "recent_prs": "Recent and open PRs checked; no overlapping Birkenstock analysis found.",
+    "other_workflows": "Open PR #493 covers OpenAI, Anthropic and Databricks; no Birkenstock overlap."
+  },
+  "image_provenance": {
+    "source": "https://commons.wikimedia.org/wiki/File:Birkenstock_Sandals.jpg",
+    "direct_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Birkenstock_Sandals.jpg",
+    "photographer": "Tony Alter",
+    "license": "CC BY 2.0",
+    "captured": "2011-05-21",
+    "alt": "Archival photograph of Birkenstock sandals worn outdoors; not a current product range.",
+    "status": "source_and_license_verified; download_and_render_pending_CI",
+    "modification": "Downloaded from the original Wikimedia Commons file and cropped/resized to 1600x900 (16:9) for the Compound cover and social preview; this modification is disclosed in the on-page credit.",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "checks": {
+    "editorial": "passed_initial_review",
+    "source_fact_check": "passed",
+    "duplication": "passed",
+    "image_metadata": "passed; pinned download pending",
+    "production_build": "pending",
+    "exact_head_ci": "pending",
+    "live_page": "pending",
+    "social_image": "pending",
+    "sitemap_catalogue": "pending",
+    "ads_loader_slots": "pending"
+  },
+  "publication": {
+    "status": "not_published",
+    "live_url": null,
+    "verified_at": null
+  }
+}
