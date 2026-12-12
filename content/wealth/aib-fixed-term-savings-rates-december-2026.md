@@ -5,21 +5,17 @@ slug: aib-fixed-term-savings-rates-december-2026
 canonical_path: /news/aib-fixed-term-savings-rates-december-2026/
 pillar: wealth
 date: 2026-12-12
-research_checked: 2026-12-12
 publication_status: published
-editorial_review_status: pending
 draft: false
-author: Compound Research
 summary: "AIB is increasing its six-month, one-year and two-year fixed-term deposit rates from 16 December. We explain the new returns, the minimum deposit, the absence of a published maximum and what €5,000 to €50,000 could earn."
 meta_description: "AIB raises fixed-term savings rates from 16 December 2026. See the new 2.5% two-year AER, example returns after DIRT, deposit limits and DGS protection."
 tags: [news, savings, aib, ireland, personal-finance, deposits]
 related_tools: [dirt-calculator, compound-interest-calculator, emergency-fund-calculator]
-hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/f/f4/AIB_Bank_Centre.JPG"
-hero_image_alt: "The AIB Bank Centre in Dublin, photographed in February 2010."
-hero_image_credit: "DubhEire / Wikimedia Commons; CC0 1.0. Archival photograph taken 17 February 2010."
-hero_image_source: "https://commons.wikimedia.org/wiki/File:AIB_Bank_Centre.JPG"
+hero_image_url: "https://commons.wikimedia.org/wiki/Special:FilePath/AIB_Trade_Centre.jpg?width=1280"
+hero_image_alt: "AIB Trade Centre in Dublin Docklands, photographed on 11 March 2016."
+hero_image_credit: "Dublinprojekt / Wikimedia Commons, CC BY-SA 4.0 (photographed 11 March 2016)."
+hero_image_source: "https://commons.wikimedia.org/wiki/File:AIB_Trade_Centre.jpg"
 require_pinned_hero: true
-social: {"enabled": false}
 sources:
   - title: "AIB: Changes to Fixed Term Deposit Interest Rates on 16 December 2026"
     url: "https://www.aib.ie/our-products/savings-and-deposits/retail-deposits-rate-changes"
@@ -33,7 +29,11 @@ sources:
     url: "https://www.revenue.ie/en/additional-incomes/dirt/what-dirt-rate-is-applicable.aspx"
   - title: "Deposit Guarantee Scheme: Compensation limits"
     url: "https://www.depositguarantee.ie/en/compensation-process/calculation-of-compensation"
+  - title: "Wikimedia Commons: AIB Trade Centre, Dublin Docklands, CC BY-SA 4.0"
+    url: "https://commons.wikimedia.org/wiki/File:AIB_Trade_Centre.jpg"
 ---
+
+*Cover: AIB Trade Centre, Dublin Docklands, photographed by Dublinprojekt on 11 March 2016 ([CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:AIB_Trade_Centre.jpg)). Archival image, not a photograph of the December 2026 rate announcement.*
 
 AIB is increasing the interest rates on its six-month, one-year and two-year fixed-term deposit accounts from **16 December 2026**. The new two-year account offers a **2.50% AER** and a **5.06% gross return over the full two-year term**.
 
@@ -66,7 +66,7 @@ The table below applies AIB's published 5.06% gross return at maturity to differ
 | €25,000 | €1,265.00 | €847.55 |
 | €50,000 | €2,530.00 | €1,695.10 |
 
-These are illustrations based on the published gross return at maturity and the standard 33% DIRT rate. They assume the rate and tax treatment remain as stated and exclude any PRSI that may apply to an individual's interest income. Actual amounts can vary with the account's payment and tax arrangements.
+These are approximate illustrations based on AIB’s published gross return at maturity and the standard 33% DIRT rate. They apply DIRT to the total gross interest as a simple comparison; the actual net amount can vary slightly with the timing of interest payments and tax deductions.
 
 For example, a €10,000 deposit would generate €506 in gross interest over the two-year term. After 33% DIRT (€166.98), the illustrative net interest would be €339.02. The original €10,000 deposit is returned separately at maturity.
 
@@ -150,6 +150,6 @@ No. Existing deposits keep the rate agreed when they were opened or reinvested u
 
 ### Is the 5.06% return after tax?
 
-No. It is the gross return over the full two-year term. DIRT is deducted from taxable deposit interest. At the standard 33% DIRT rate, the illustrative net interest is 3.3902% of the original deposit over the full term, before any PRSI that may apply.
+No. It is the gross return over the full two-year term. DIRT is deducted from taxable deposit interest. At the standard 33% DIRT rate, the illustrative net interest is 3.3902% of the original deposit over the full term, after an illustrative 33% DIRT deduction.
 
 *This article is for general information only and is not personal financial or tax advice. AIB rates and product terms can change. Check the bank's current terms before opening an account. Research checked 12 December 2026.*
