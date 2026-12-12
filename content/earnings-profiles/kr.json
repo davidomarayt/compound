@@ -2,37 +2,33 @@
   "cik": 56873,
   "company": "Kroger",
   "latest": {
-    "fy": 2026,
+    "accession": "0001104659-26-136547",
+    "filed": "2026-12-11",
+    "form": "10-Q",
     "fp": "Q3",
-    "period_end": "2026-11-07",
-    "filed": "2026-12-03",
-    "form": "8-K",
-    "accession": "0001104659-26-134087",
-    "source": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
-    "notes": [
-      "Third quarter of fiscal 2026 (quarter ended 7 November 2026) figures are from Kroger's 3 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the Form 10-Q had not been filed when this was added.",
-      "Revenue is total sales. Net income is net earnings attributable to The Kroger Co.; diluted EPS is GAAP. The prior-year third quarter was a GAAP loss (net loss of $1,320 million, $2.02 per diluted share). Kroger's adjusted EPS of $1.23 is not used here."
-    ],
+    "fy": 2026,
     "metrics": {
-      "revenue": {
-        "current": 34874000000,
-        "prior_year": 33859000000,
-        "unit": "USD",
-        "tag": "SEC Exhibit reported GAAP revenue"
+      "diluted_eps": {
+        "current": 1.11,
+        "prior_year": -2.02,
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares"
       },
       "net_income": {
         "current": 662000000,
         "prior_year": -1320000000,
-        "unit": "USD",
-        "tag": "SEC Exhibit reported GAAP net_income"
+        "tag": "NetIncomeLoss",
+        "unit": "USD"
       },
-      "diluted_eps": {
-        "current": 1.11,
-        "prior_year": -2.02,
-        "unit": "USD/shares",
-        "tag": "SEC Exhibit reported GAAP diluted_eps"
+      "revenue": {
+        "current": 34874000000,
+        "prior_year": 33859000000,
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD"
       }
-    }
+    },
+    "period_end": "2026-11-07",
+    "source": "https://www.sec.gov/Archives/edgar/data/56873/000110465926136547/kr-20261107x10q.htm"
   },
   "periods": [
     {
@@ -94,40 +90,36 @@
       "source": "https://www.sec.gov/Archives/edgar/data/56873/000110465926108926/kr-20260815x10q.htm"
     },
     {
-      "fy": 2026,
+      "accession": "0001104659-26-136547",
+      "filed": "2026-12-11",
+      "form": "10-Q",
       "fp": "Q3",
-      "period_end": "2026-11-07",
-      "filed": "2026-12-03",
-      "form": "8-K",
-      "accession": "0001104659-26-134087",
-      "source": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
-      "notes": [
-        "Third quarter of fiscal 2026 (quarter ended 7 November 2026) figures are from Kroger's 3 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the Form 10-Q had not been filed when this was added.",
-        "Revenue is total sales. Net income is net earnings attributable to The Kroger Co.; diluted EPS is GAAP. The prior-year third quarter was a GAAP loss (net loss of $1,320 million, $2.02 per diluted share). Kroger's adjusted EPS of $1.23 is not used here."
-      ],
+      "fy": 2026,
       "metrics": {
-        "revenue": {
-          "current": 34874000000,
-          "prior_year": 33859000000,
-          "unit": "USD",
-          "tag": "SEC Exhibit reported GAAP revenue"
+        "diluted_eps": {
+          "current": 1.11,
+          "prior_year": -2.02,
+          "tag": "EarningsPerShareDiluted",
+          "unit": "USD/shares"
         },
         "net_income": {
           "current": 662000000,
           "prior_year": -1320000000,
-          "unit": "USD",
-          "tag": "SEC Exhibit reported GAAP net_income"
+          "tag": "NetIncomeLoss",
+          "unit": "USD"
         },
-        "diluted_eps": {
-          "current": 1.11,
-          "prior_year": -2.02,
-          "unit": "USD/shares",
-          "tag": "SEC Exhibit reported GAAP diluted_eps"
+        "revenue": {
+          "current": 34874000000,
+          "prior_year": 33859000000,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD"
         }
-      }
+      },
+      "period_end": "2026-11-07",
+      "source": "https://www.sec.gov/Archives/edgar/data/56873/000110465926136547/kr-20261107x10q.htm"
     }
   ],
   "source_type": "US SEC XBRL; no analyst estimates",
   "ticker": "KR",
-  "updated": "2026-12-07"
+  "updated": "2026-12-12"
 }
