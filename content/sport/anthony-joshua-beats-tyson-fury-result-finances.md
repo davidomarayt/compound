@@ -8,7 +8,7 @@ canonical_path: "/sport/boxing/anthony-joshua-beats-tyson-fury-result-finances/"
 publication_status: "published"
 date: "2026-12-12"
 research_checked: "2026-12-12"
-editorial_review_status: "pending"
+editorial_review_status: "reviewed"
 summary: "Anthony Joshua beat Tyson Fury by majority decision in Cardiff to win the vacant WBA heavyweight title. The reported £150m combined purse, estimated £75m payday each, Netflix model and ticket economics explained."
 meta_description: "Anthony Joshua beat Tyson Fury on points in Cardiff. See the 116-112 scorecards, reported £150m purse, estimated £75m each and the fight's Netflix finances."
 tags: ["news","boxing","anthony-joshua","tyson-fury","fight-purse","boxing-finance","netflix"]
