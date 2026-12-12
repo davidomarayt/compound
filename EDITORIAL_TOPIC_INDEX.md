@@ -1,6 +1,6 @@
 # Compound.ie — Quick Editorial Topic Index
 
-Updated: 2026-12-11 | Automatically rebuilt from published source
+Updated: 2026-12-12 | Automatically rebuilt from published source
 
 **Before recommending a new article:** search this page by keyword, synonym,
 and reader question. An existing article or tool may already cover the idea.
@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 779 published articles and guides, 69 tools,
+**Included:** 780 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -529,6 +529,7 @@ For the complete register (including 510+ company profiles), open
 - [Robinhood Hits Record Revenue as Prediction Markets Overtake Crypto—but Earnings Fall](https://compound.ie/wealth/robinhood-earnings-prediction-markets-profit/) — **Wealth**
 - [RSUs & Share Options Tax in Ireland: How the Tax Works](https://compound.ie/wealth/rsu-share-options-tax-ireland/) — **Wealth**
 - [Rural House Planning Permission Ireland: One-Off Houses & Local Need](https://compound.ie/wealth/rural-one-off-house-planning-ireland/) — **Wealth**
+- [Ryanair Data Breach: 500,000 Customers Affected After Payment Provider Cyberattack](https://compound.ie/news/ryanair-data-breach-500000-customers/) — **Wealth**
 - [SAIC raised profit guidance. Does a 0.8 book-to-bill ratio limit the growth case?](https://compound.ie/wealth/saic-bookings-margin-growth/) — **Wealth**
 - [Sale Agreed in Ireland: Survey, Valuation and Property Checks](https://compound.ie/wealth/sale-agreed-survey-valuation-ireland/) — **Wealth**
 - [Salesforce’s EPS rose while net profit fell. What did the $25bn buyback change?](https://compound.ie/wealth/salesforce-buyback-eps-debt/) — **Wealth**

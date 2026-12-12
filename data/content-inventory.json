@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-11",
+  "snapshot_date": "2026-12-12",
   "source": "Compound.ie GitHub publishing files",
   "sections": {
     "articles": [
@@ -9973,6 +9973,25 @@
           "local-need",
           "self-build",
           "ireland"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Ryanair Data Breach: 500,000 Customers Affected After Payment Provider Cyberattack",
+        "url": "/news/ryanair-data-breach-500000-customers/",
+        "source": "content/wealth/ryanair-data-breach-500000-customers.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ryanair-data-breach-500000-customers",
+        "date": "2026-12-12",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "news",
+          "company-news",
+          "ryanair",
+          "cybersecurity",
+          "data-breach"
         ],
         "status": "published"
       },
