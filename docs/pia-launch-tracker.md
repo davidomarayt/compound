@@ -25,3 +25,12 @@ On each daily run, examine **the tracker source file** and official Oireachtas B
 - Provider statements: https://compound.ie/pia/providers/
 
 The launch tracker is updated by verified editorial changes, not by a direct live Revenue API or a promise that updates arrive instantly.
+
+## Additional primary evidence verified 12 December 2026
+
+- Seanad recommendations to Dáil-passed Finance (No. 2) Bill 2026, No. 98b, dated 8 December 2026: https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/seanad/6/amendment/creamList/eng/b98b26d-cl.pdf
+- Recommendation 1 proposes name, permanent address including Eircode, PPSN and date of birth collection, pre-opening Revenue submission and notification confirming identity and one-account eligibility. Recommendation 11 proposes a Revenue notification where a requested provider transfer does not proceed to a transfer response. These are Seanad recommendations, not enacted law.
+- Dáil-passed Bill No. 98b (25 November 2026): https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf
+- Revenue's 7 October 2026 notice continues to make the 1 July 2027 target subject to enactment: https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx
+- Six named provider pages were retrieved on 12 December: AIB, Bank of Ireland, Irish Life, PTSB, Zurich and New Ireland Assurance. No complete fee schedule or open application process was verified.
+- The tracker global `checked` date is 12 December 2026 because Revenue, Oireachtas and all six provider source pages were inspected. Do not treat this as an enacted-law or provider-launch milestone.

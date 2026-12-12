@@ -14,11 +14,11 @@ SOURCE = Path(__file__).resolve().parents[1] / "content" / "pia-launch-tracker.y
 def test_pia_launch_dataset_has_cited_and_nonmisleading_milestones():
     data = load_pia_launch_tracker(SOURCE)
     assert data is not None
-    assert data["checked"] == "2026-11-26"
+    assert data["checked"] == "2026-12-12"
     assert data["target_date"] == "2027-07-01"
-    assert len(data["milestones"]) == 9
+    assert len(data["milestones"]) == 10
     assert [m["state"] for m in data["milestones"]] == [
-        "confirmed", "confirmed", "confirmed", "confirmed", "confirmed", "confirmed", "unverified", "unverified", "target"
+        "confirmed", "confirmed", "confirmed", "confirmed", "confirmed", "confirmed", "confirmed", "unverified", "unverified", "target"
     ]
     assert all(m["source_url"].startswith("https://") for m in data["milestones"])
     amended = data["milestones"][3]
@@ -36,7 +36,14 @@ def test_pia_launch_dataset_has_cited_and_nonmisleading_milestones():
     assert passed["date"] == "2026-11-25"
     assert "not enactment" in passed["summary"].lower()
     assert "oireachtas.ie/en/debates/debate/dail/2026-11-25/" in passed["source_url"]
-    assert data["milestones"][6]["id"] == "enacted-law"
+    seanad = data["milestones"][6]
+    assert seanad["id"] == "seanad-recommendations"
+    assert seanad["date"] == "2026-12-08"
+    assert "recommendations are not enacted law" in seanad["summary"].lower()
+    assert "Eircode" in seanad["summary"]
+    assert "data.oireachtas.ie" in seanad["source_url"]
+    assert data["milestones"][7]["id"] == "enacted-law"
+    assert data["milestones"][7]["state"] == "unverified"
     assert "subject to" in data["milestones"][-1]["summary"].lower()
 
 
@@ -50,7 +57,7 @@ def test_pia_launch_tracker_visible_on_original_canonical(settings):
     assert 'id="pia-launch-tracker"' in hub
     assert 'href="#pia-launch-tracker"' in hub
     assert "PIA Ireland launch tracker" in hub
-    assert "2026-11-26" in hub
+    assert "2026-12-12" in hub
     assert "Dáil passes the Finance Bill" in hub
     assert "Dáil Report Stage begins; account amendments agreed" in hub
     assert '<time datetime="2027-07-01">1 July 2027</time>' in hub
@@ -58,6 +65,8 @@ def test_pia_launch_tracker_visible_on_original_canonical(settings):
     assert "Revenue technical forum notice" in hub
     assert "Oireachtas Bill 98/2026" in hub
     assert "Committee-amended Finance Bill text published" in hub
+    assert "Seanad makes Revenue verification recommendations for PIA opening" in hub
+    assert "8 December 2026" in hub
     assert "12 November 2026" in hub
     assert "/pia/providers/" in hub
     assert "not real-time government data" in hub
