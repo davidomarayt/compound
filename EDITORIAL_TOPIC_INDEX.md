@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 784 published articles and guides, 69 tools,
+**Included:** 785 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -323,6 +323,7 @@ For the complete register (including 510+ company profiles), open
 - [Irish Energy Bills: How to Check If You Are Paying the Loyalty Penalty](https://compound.ie/news/irish-energy-bills-loyalty-penalty-switching-december-2026/) — **Wealth**
 - [Irish energy prices fell in November. Why are they still 15.7% above last year?](https://compound.ie/news/irish-inflation-november-2026/) — **Wealth**
 - [Irish EV Buyers Put Running Costs First — and Home Charging Matters More](https://compound.ie/news/irish-ev-running-costs-home-charging-2026/) — **Wealth**
+- [Irish Horse Racing Prize Money to Reach €78.6 Million in 2027](https://compound.ie/sport/horse-racing/irish-horse-racing-prize-money-2027/) — **Sport**
 - [Irish house prices are estimated to be 17% overvalued — what does that actually mean for buyers?](https://compound.ie/news/irish-house-prices-overvalued-17-percent-2026/) — **Wealth**
 - [Irish House Prices Rose 4.7%: What the New €400,000 Median Means](https://compound.ie/news/irish-house-prices-september-2026/) — **Wealth**
 - [Irish Household Wealth Hits €1.43 Trillion. Who Owns It?](https://compound.ie/news/irish-household-wealth-q2-2026-distribution/) — **Wealth**
