@@ -11,7 +11,7 @@ summary: "AIB is increasing its six-month, one-year and two-year fixed-term depo
 meta_description: "AIB raises fixed-term savings rates from 16 December 2026. See the new 2.5% two-year AER, example returns after DIRT, deposit limits and DGS protection."
 tags: [news, savings, aib, ireland, personal-finance, deposits]
 related_tools: [dirt-calculator, compound-interest-calculator, emergency-fund-calculator]
-hero_image_url: "https://commons.wikimedia.org/wiki/Special:FilePath/AIB_Trade_Centre.jpg?width=1280"
+hero_image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/AIB_Trade_Centre.jpg/1280px-AIB_Trade_Centre.jpg"
 hero_image_alt: "AIB Trade Centre in Dublin Docklands, photographed on 11 March 2016."
 hero_image_credit: "Dublinprojekt / Wikimedia Commons, CC BY-SA 4.0 (photographed 11 March 2016)."
 hero_image_source: "https://commons.wikimedia.org/wiki/File:AIB_Trade_Centre.jpg"
