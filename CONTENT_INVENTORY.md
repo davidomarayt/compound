@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 786
+- Published editorial articles and guides: 787
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -120,7 +120,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 586
+## Wealth articles and guides — 587
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -426,6 +426,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [November fuel prices fall slightly, but Irish public EV charging rises sharply](https://compound.ie/news/irish-fuel-prices-november-2026-ev-charging/)
 - [Nvidia Creates National Security Committee: What It Means for NVDA Stock](https://compound.ie/news/nvidia-national-security-export-control-committee-2026/)
 - [Nvidia Faces Fresh Huang Allegation: What the Governance Risk Means for Investors](https://compound.ie/news/nvidia-huang-governance-investor-risk/)
+- [Nvidia Has Guaranteed Up to $118bn of AI Infrastructure. What It Means for Investors](https://compound.ie/wealth/nvidia-118bn-ai-infrastructure-guarantees/)
 - [Nvidia Q3 Earnings: $115.8bn Sales, but Lower Q4 Margins Ahead](https://compound.ie/news/nvidia-q3-fy2027-earnings-numbers/)
 - [Nvidia Stock Guide: AI Chips, CUDA, Margins and Valuation](https://compound.ie/wealth/nvidia-ai-gpu-margins-2026/)
 - [Nvidia's 75% gross margin: how much room is there for competition?](https://compound.ie/wealth/nvidia-gross-margin-ai-demand/)
