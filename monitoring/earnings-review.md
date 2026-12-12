@@ -1,10 +1,10 @@
 # Compound company review queue
 
-Checked: 2026-12-11
+Checked: 2026-12-12
 
 - 502 saved profiles checked against structural and issuer rules.
-- 337 existing company articles; 232 mapped to monitored issuers.
-- 336 pending review items; 12 recorded decisions.
+- 338 existing company articles; 233 mapped to monitored issuers.
+- 337 pending review items; 12 recorded decisions.
 
 This is a review queue, not a claim that every figure or source has been independently verified.
 The existing SEC monitor updates company datasets. This job never edits or publishes articles.
@@ -970,6 +970,16 @@ Newer filing than the article review date; assess whether claims or outlook need
 Files: `content/wealth/ibm-earnings-software-growth-cash-flow.md`, `content/earnings-profiles/ibm.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/ibm-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-22
+
+### KR · article_review · medium
+
+ID: `95bbab037ad717d08fb21d14`
+
+Newer filing than the article review date; assess whether claims or outlook need updating.
+
+Files: `content/wealth/kroger-digital-growth-grocery-recovery.md`, `content/earnings-profiles/kr.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/56873/000110465926136547/kr-20261107x10q.htm · Q3 FY2026 · period end 2026-11-07 · filed 2026-12-11
 
 ### LLY · article_review · medium
 
@@ -2307,16 +2317,6 @@ Files: `content/wealth/ceo-profile-henrique-braun.md`, `content/earnings-profile
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/21344/000162828026067844/ko-20261002.htm · Q3 FY2026 · period end 2026-10-02 · filed 2026-10-28
 
-### KR · article_review · low
-
-ID: `290df13b38e7be4689a39e26`
-
-Baseline consistency review of this article against the saved company results and its original sources.
-
-Files: `content/wealth/kroger-digital-growth-grocery-recovery.md`, `content/earnings-profiles/kr.json`
-
-Saved evidence: https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm · Q3 FY2026 · period end 2026-11-07 · filed 2026-12-03
-
 ### LLY · article_review · low
 
 ID: `1a295c965d62a83f2db785f6`
@@ -2626,6 +2626,16 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/ceo-profile-bill-mcdermott.md`, `content/earnings-profiles/now.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1373715/000137371526000096/now-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-28
+
+### NVDA · article_review · low
+
+ID: `199494a5f34d5a74954667d5`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/nvidia-118bn-ai-infrastructure-guarantees.md`, `content/earnings-profiles/nvda.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-12-09
 
 ### OKTA · article_review · low
 
