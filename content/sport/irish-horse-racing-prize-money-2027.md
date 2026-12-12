@@ -12,8 +12,10 @@ editorial_review_status: "pending"
 summary: "Horse Racing Ireland plans to increase prize money by €4 million to €78.6 million in 2027. Here is what the increase means, how it is funded and what else is changing across Irish racing."
 meta_description: "Irish horse racing prize money will rise by €4m to €78.6m in 2027. See the 2027 HRI budget, state funding, 396 fixtures and planned changes."
 tags: ["news","sport-finance","horse-racing","ireland","prize-money","horse-racing-ireland","2027-budget"]
-hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Irish_horse_racing.jpg"
-hero_image_alt: "Horse racing in Ireland; illustrative image."
+hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/3/3e/IMG_Curragh_Racecourse_from_the_Curragh.jpg"
+hero_image_alt: "The Curragh racecourse in County Kildare, one of Ireland's principal horse-racing venues."
+hero_image_credit: "Sarah777 / Wikimedia Commons (public domain)"
+hero_image_source: "https://commons.wikimedia.org/wiki/File:IMG_Curragh_Racecourse_from_the_Curragh.jpg"
 sources:
 - title: "Horse Racing Ireland 2027 investment programme"
   url: "https://www.hri.ie/"
