@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-12",
+  "timezone": "Europe/Dublin",
+  "run_type": "pia_content_growth",
+  "status": "canonical_update_prepared_pending_ci_deployment",
+  "action": "update_existing_canonical_pia_guide_and_launch_tracker_no_new_article",
+  "topic_fingerprint": "pia-seanad-revenue-identity-and-one-account-opening-checks-2026-12-12",
+  "canonical_url": "https://compound.ie/wealth/personal-investment-account-ireland/",
+  "proposed_change": "Update the existing PIA guide and /pia/#pia-launch-tracker with the 8 December Seanad recommendations to Dáil-passed Bill 98b: applicant name, permanent address including Eircode, PPSN and DOB; provider sends details to Revenue before opening; Revenue confirms identity and one-account eligibility; provider cannot open before notification. Also record recommendation to notify Revenue if a requested transfer does not proceed to a transfer response. Clearly label all as recommendations, not enacted law.",
+  "new_article_created": false,
+  "source_urls": [
+    "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/seanad/6/amendment/creamList/eng/b98b26d-cl.pdf",
+    "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf",
+    "https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx",
+    "https://www.aib.ie/make-a-plan/investments/personal-investment-account",
+    "https://personalbanking.bankofireland.com/save-and-invest/investments/personal-investment-account/",
+    "https://www.irishlife.ie/investments/personal-investment-account/",
+    "https://www.ptsb.ie/personal/investments/personal-investment-account/",
+    "https://www.zurich.ie/investments/personal-investment-account/",
+    "https://www.newireland.ie/investments/individual"
+  ],
+  "provider_source_check": {
+    "accessible": [
+      "AIB",
+      "Bank of Ireland"
+    ],
+    "blocked": [
+      "Irish Life",
+      "PTSB",
+      "Zurich",
+      "New Ireland"
+    ],
+    "verified_material_provider_changes": 0,
+    "global_tracker_checked_date_advanced": false,
+    "reason": "Four provider URLs could not be independently retrieved; retained tracker checked date 2026-11-26."
+  },
+  "tracker": {
+    "updated_milestone": "Seanad recommendations dated 2026-12-08",
+    "enacted_law": "unverified",
+    "conditional_target": "2027-07-01 subject to enactment and provider readiness",
+    "provider_dataset_changed": false
+  },
+  "qa": {
+    "arithmetic": "No new numerical calculations; existing worked examples unchanged.",
+    "sources": "Primary Seanad Cream List and Dáil-passed Bill cross-checked.",
+    "image": "Existing pinned CC BY 4.0 Leinster House photograph retained; no new image required.",
+    "adsense": "content/site.yml unchanged; adsense.enabled remains true and club_ad_free remains true.",
+    "consent_cmp": "No template or consent changes.",
+    "independent_editorial_qa": "Pending GitHub checks and diff review.",
+    "build_tests": "Pending CI."
+  },
+  "deployment": {
+    "status": "not_deployed",
+    "canonical_html": "pending",
+    "cover_social_images": "existing image metadata retained; live verification pending",
+    "ads_loader_slots_cmp": "not independently verified in this run"
+  },
+  "remaining_steps": [
+    "Run PIA-specific tests and full repository CI/static build on PR head.",
+    "Review final diff and merge only after required checks pass.",
+    "Verify GitHub Pages site build/deploy, then fetch the public canonical guide and PIA Centre HTML; confirm new recommendation passage, canonical and image/social metadata.",
+    "Verify rendered AdSense loader/slots and consent markup against adsense.enabled=true; if not verifiable, report as blocked."
+  ]
+}
