@@ -2,15 +2,15 @@
 slug: ireland-electricity-prices-data-centres-household-bills-2026
 canonical_path: /news/ireland-electricity-prices-data-centres-household-bills-2026/
 pillars: wealth
-date: '2026-12-11'
+date: '2026-12-12'
 publication_status: published
-research_checked: '2026-12-11'
+research_checked: '2026-12-12'
 editorial_review_status: pending
 author: Compound Research
-title: 'Why Is Electricity So Expensive in Ireland? Data Centres Face Growing Scrutiny'
-seo_title: 'Why Is Electricity So Expensive in Ireland? Data Centres Explained'
-summary: 'Ireland has Europe’s highest household electricity prices, while data centres now account for 23% of national electricity consumption. We examine the latest figures, the debate over household bills and what consumers can do.'
-meta_description: 'Why is electricity so expensive in Ireland? Data centres use 23% of electricity. See the latest CSO price figures, the €715m estimate and what it means for household bills.'
+title: 'Ireland Has the EU’s Highest Household Electricity Prices: What Eurostat’s Data Shows'
+seo_title: 'Ireland Has the EU’s Highest Electricity Prices | Eurostat 2026'
+summary: 'Eurostat puts Ireland first in the EU for household electricity prices in the first half of 2026, at 38.71c per kWh including taxes. We explain the figures, the data-centre debate and what households can do.'
+meta_description: 'Eurostat says Ireland had the EU’s highest household electricity price in H1 2026: 38.71c/kWh including taxes, 37% above the EU average. See the ranking and context.'
 tags:
   - wealth
   - news
@@ -30,6 +30,10 @@ related_tools:
   - electricity-cost-calculator
   - solar-payback-calculator
 sources:
+  - title: 'Eurostat — Electricity price statistics, household consumers, first half of 2026; dataset nrg_pc_204. Published/updated 30 October 2026; checked 12 December 2026.'
+    url: 'https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Electricity_price_statistics'
+  - title: 'Eurostat — Household electricity prices ease in first half of 2026, 30 October 2026.'
+    url: 'https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261030-2'
   - title: 'The Guardian — Ireland has the most expensive household electricity in Europe. Experts blame datacentres, 11 December 2026.'
     url: 'https://www.theguardian.com/world/2026/dec/11/ireland-expensive-household-electricity-europe-datacentres'
   - title: 'Central Statistics Office — Focus on Household Energy Costs, November 2026, published 10 December 2026.'
@@ -72,6 +76,31 @@ The issue matters to households because electricity is a major recurring cost, b
 The Central Statistics Office (CSO) says data centres accounted for **23% of Ireland’s metered electricity consumption in 2025**, compared with just 5% in 2015. A report published on 11 December by *The Guardian* says Ireland has the highest household electricity prices in Europe and examines whether the expansion of data centres is adding to the pressure on consumers.
 
 There is an important qualification: the size of the effect on household bills is disputed. Campaigners and the Government do not agree on how much data centres have added to electricity costs.
+
+## Eurostat: Ireland had the EU’s highest household electricity price in H1 2026
+
+Eurostat’s household electricity price statistics confirm that Ireland was the most expensive EU country in the first half of 2026. The published price was **€0.3871 per kWh (38.71 cent)**, including taxes, levies and VAT.
+
+That was ahead of Germany at €0.3618 and Belgium at €0.3575. The EU-27 weighted average was €0.2832 per kWh.
+
+| Country / comparison | Household electricity price, H1 2026 |
+|---|---:|
+| Ireland | **€0.3871/kWh** |
+| Germany | €0.3618/kWh |
+| Belgium | €0.3575/kWh |
+| EU-27 weighted average | €0.2832/kWh |
+
+Ireland’s figure was approximately **37% above the EU average**. Put another way, a household using 1,000 kWh at the Eurostat benchmark price would face an energy-price equivalent of €387.10 in Ireland, compared with €283.20 at the EU average. This is a simple unit-price illustration, not a complete annual bill comparison; standing charges and household usage patterns are not included.
+
+Eurostat defines the household comparison as medium-sized consumers using **2,500 to 5,000 kWh a year**. The figures include taxes, levies and VAT, and come from dataset **nrg_pc_204**. The EU figure is a weighted average using the latest available 2024 household electricity-consumption data.
+
+The comparison is for the **first half of 2026**, not a live supplier quote or a forecast for every household. Actual bills vary with consumption, tariff type, standing charges, discounts and supplier. Eurostat’s national average also does not mean every Irish customer pays 38.71 cent for each unit.
+
+Eurostat separately reported that Irish household electricity prices increased by **19.8% compared with the first half of 2025**. Across the EU, the average price fell by 2.2% compared with the second half of 2025, to €0.28 per kWh.
+
+The figures establish Ireland’s position in the EU price ranking. They do not, on their own, explain why prices are high or identify how much of the difference is caused by data centres, wholesale energy costs, network charges, taxes or supplier pricing. Those questions require separate evidence.
+
+Source: [Eurostat — Electricity price statistics](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Electricity_price_statistics) and [Eurostat’s 30 October 2026 release](https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261030-2).
 
 ## Why is electricity so expensive in Ireland?
 
