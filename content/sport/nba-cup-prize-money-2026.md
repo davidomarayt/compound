@@ -32,7 +32,7 @@ sources:
   url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html?date=2026-11-11"
 ---
 
-The **Boston Celtics won the 2026 Emirates NBA Cup**, beating the San Antonio Spurs 94–84 in the championship game at Hinkle Fieldhouse on 11 December. The title also carries a player allocation of **$604,985 (approximately €559,134)** for each fully eligible member of the winning team, according to payout figures published by the Dallas Mavericks before the knockout rounds.
+The **Boston Celtics won the 2026 Emirates NBA Cup**, beating the San Antonio Spurs 94–84 in the championship game at Hinkle Fieldhouse on 11 December. The title also carries a player allocation of **$604,985 (approximately €559,136)** for each fully eligible member of the winning team, according to payout figures published by the Dallas Mavericks before the knockout rounds.
 
 Jayson Tatum was named tournament MVP. The prize allocation is separate from a player's normal NBA salary and is subject to the applicable roster and contract eligibility rules.
 
@@ -57,13 +57,13 @@ The championship game does not count towards either team's regular-season record
 
 ## How much more does the champion receive?
 
-The difference between the champion's allocation and the runner-up amount is **$362,991 (approximately €335,480)** per fully eligible player. The champion allocation is 2.5 times the runner-up allocation.
+The difference between the champion's allocation and the runner-up amount is **$362,991 (approximately €335,482)** per fully eligible player. The champion allocation is 2.5 times the runner-up allocation.
 
 Two-way contract players receive half of the applicable amount. Eligibility and roster status matter, so it would be incorrect to assume every individual associated with a team receives the full champion award.
 
 ## What could the winning roster receive?
 
-If 15 players were each eligible for the full winning amount, the arithmetic would produce **$9,074,775 (approximately €8.39m)** across those players. This is an illustrative calculation, not a statement of the actual number of eligible Celtics players or the final amount paid to the roster.
+If 15 players were each eligible for the full winning amount, the arithmetic would produce **$9,074,775 (approximately €8.39m; €8,387,038 using the full rounded calculation)** across those players. This is an illustrative calculation, not a statement of the actual number of eligible Celtics players or the final amount paid to the roster.
 
 The same distinction applies to the runner-up. The published per-player allocation should not be multiplied by an assumed roster size and presented as a confirmed team payment.
 
@@ -75,7 +75,7 @@ The same tournament award can represent a very different share of a player's ord
 |---:|---:|
 | $750,000 (≈ €693,161) | 80.7% |
 | $5,000,000 (≈ €4.62m) | 12.1% |
-| $40,000,000 (≈ €36.97m) | 1.5% |
+| $40,000,000 (≈ €36,968,577) | 1.5% |
 
 These comparisons use gross illustrative amounts before any applicable taxes, agent arrangements or other deductions. They are not take-home-pay estimates.
 
