@@ -1103,6 +1103,7 @@ def load_site_config(content_dir: Path) -> dict:
 def _env(settings: Settings) -> Environment:
     env = Environment(loader=FileSystemLoader(str(HERE / "templates")), autoescape=select_autoescape(["html"]))
     env.filters["long_date"] = long_date
+    env.filters["tag_slug"] = tag_slug
     site_cfg = load_site_config(settings.content_dir)
     audit_mode = os.environ.get("COMPOUND_AUDIT_MODE", "").lower() in {"1", "true", "yes"}
     adsense_cfg = site_cfg["adsense"]
@@ -1129,6 +1130,15 @@ def _env(settings: Settings) -> Environment:
 def _write(path: Path, html: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(html, encoding="utf-8")
+
+
+def tag_slug(tag: object) -> str:
+    """URL path segment for a tag: lower-case, whitespace collapsed to hyphens.
+
+    Front matter mixes ``house deposit`` and ``house-deposit`` (and ``Ireland``);
+    raw values produced hrefs containing spaces and duplicate tag pages.
+    """
+    return re.sub(r"\s+", "-", str(tag).strip()).lower()
 
 
 def _redirect_html(target: str, site_base_url: str = "") -> str:
@@ -1943,6 +1953,7 @@ def build_site(settings: Settings) -> dict:
         complete_fee_count=pia_tracker["complete_fee_count"]))
 
     tag_map: dict[str, list[Article]] = {}
+    legacy_tag_dirs: set[str] = set()
     for a in articles:
         is_automated_earnings = "automated-earnings" in a.tags
         # A broad investment-fee calculator does not belong in the middle of
@@ -1994,10 +2005,21 @@ def build_site(settings: Settings) -> dict:
         # bookmarks and external links cannot produce a 404.
         if a.slug == "live-to-100" and a.url == "/live-to-100/":
             _write(out / "health" / "live-to-100" / "index.html", _redirect_html(a.url))
+        article_tag_slugs: set[str] = set()
         for t in a.tags:
-            tag_map.setdefault(t, []).append(a)
+            slug = tag_slug(t)
+            if slug not in article_tag_slugs:
+                article_tag_slugs.add(slug)
+                tag_map.setdefault(slug, []).append(a)
+            if t != slug:
+                legacy_tag_dirs.add(t)
     for t, arts in tag_map.items():
         _write(out / "tag" / t / "index.html", env.get_template("tag.html").render(tag=t, articles=arts, title=f"#{t}", ads_allowed=False))
+    # Keep previously published raw-tag URLs (e.g. /tag/house deposit/) alive
+    # as noindex redirects to the normalised tag page.
+    for t in sorted(legacy_tag_dirs):
+        if not (out / "tag" / t / "index.html").exists():
+            _write(out / "tag" / t / "index.html", _redirect_html(f"/tag/{tag_slug(t)}/", settings.site_base_url))
 
     for pg in pages:
         _write(out / pg.url.strip("/") / "index.html", env.get_template("page.html").render(
