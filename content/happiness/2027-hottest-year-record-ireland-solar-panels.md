@@ -11,9 +11,6 @@ summary: "The Met Office says 2027 is very likely to be the hottest year globall
 meta_description: "2027 is forecast to be the hottest year globally. What does the Met Office prediction mean for Ireland, solar panels, electricity generation and payback?"
 tags: [news, climate, ireland, solar, solar-panels, renewable-energy, home-energy, electricity]
 news_image_query: "rooftop solar panels on Irish home in bright winter daylight renewable energy"
-related_tools:
-  - solar-payback-calculator
-  - solar-ev-battery-optimiser
 sources:
   - title: "UK Met Office: 2027 — Heading for a global temperature record (10 December 2026)"
     url: https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record
