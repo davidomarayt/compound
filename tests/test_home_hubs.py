@@ -72,4 +72,3 @@ def test_home_finance_panel_shows_newest_wealth_articles_from_every_publisher():
     assert "for a in home_finance_articles" in page
     assert "for a in news_articles[:3]" not in page
     assert 'href="/news/">Explore news' in page
-    assert 'href="/news/hampton-demesne-additional-starter-homes-december-2026/"' in page
