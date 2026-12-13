@@ -7,10 +7,10 @@ sport_category: "mma"
 canonical_path: "/sport/mma/how-much-ufc-fighters-get-paid/"
 publication_status: "published"
 date: "2026-12-06"
-research_checked: "2026-12-12"
+research_checked: "2026-12-13"
 editorial_review_status: "pending"
-summary: "The UFC has introduced a $150,000-per-fighter annual Fight of the Year award for 2026, alongside its event bonuses. See how public awards differ from private fight contracts."
-meta_description: "The UFC added a $150,000-per-fighter Fight of the Year award for 2026. See the confirmed public bonuses, euro equivalent and limits of what is known about fighter pay."
+summary: "The UFC added its final 2026 event bonuses on 13 December: four fighters received $100,000 each after UFC 335, at an event with a $10.69m announced live gate."
+meta_description: "UFC fighter pay explained: confirmed 2026 bonuses, UFC 335 payouts, announced live gate, euro equivalents and what remains private."
 tags: ["UFC","MMA","Fighter pay","Sports finance"]
 image: "/static/images/sport-covers/how-much-ufc-fighters-get-paid.jpg"
 social_image: "/static/images/sport-covers/how-much-ufc-fighters-get-paid.jpg"
@@ -19,7 +19,7 @@ image_credit: "U.S. Marine Corps / Wikimedia Commons, Public domain; resized arc
 image_source: "https://commons.wikimedia.org/wiki/File:UFC-Octagon-USMCPhoto.jpg"
 require_pinned_hero: true
 sources:
-- title: "UFC — Riyadh performance bonuses, 5 December 2026"
+- title: "UFC — UFC 335 bonus winners, 13 December 2026"\n  url: "https://www.ufc.com/news/bonus-coverage-ufc-335-oliveira-vs-lopes"\n- title: "UFC Brasil — UFC 335: four fighters receive US$100,000 bonuses, 13 December 2026"\n  url: "https://www.ufc.com.br/news/diego-lopes-alex-poatan-recebem-bonus-performance-noite-ufc-335"\n- title: "UFC — UFC 335 announced live gate and attendance, 13 December 2026"
   url: "https://www.ufc.com/news/bonus-coverage-ufc-saudi-arabia"
 - title: "MMA Junkie via Yahoo Sports — UFC announces $150,000 bonuses for 2026 Fight of the Year winners, 7 December 2026"
   url: "https://sports.yahoo.com/mma/articles/ufc-announces-150-000-bonuses-004025531.html"
@@ -89,6 +89,20 @@ A fighter receiving an illustrative $40,000 (≈ €37,034) per bout would have 
 
 The public accounts of the UFC's parent company, TKO, provide a different perspective: they show how the business earns revenue from rights, events and commercial activity. They do not itemise individual fighter contracts. See [how much money the UFC makes](/sport/mma/how-much-money-ufc-makes/) for the corporate financial figures, and [UFC 335 fighter earnings](/sport/mma/ufc-335-fighter-payouts-oliveira-lopes/) for a current event analysis.
 
-**Research updated 12 December 2026.** Bonus eligibility and amounts may vary by event. Public bonus figures, reported annual awards and example contracts are deliberately kept separate.
+## UFC 335: four fighters collect $100,000 bonuses
+
+The UFC's final event of 2026 produced four additional disclosed bonuses. Diego Lopes and Alex Pereira each received a **$100,000 Performance of the Night award** after their victories, while John Yannis and Malcolm Wellmaker shared Fight of the Night and also received **$100,000 each**. The four awards therefore total **$400,000 (approximately €369,686)**.
+
+| UFC 335 award | Recipients | Each fighter | Approx. euro equivalent |
+|---|---|---:|---:|
+| Performance of the Night | Diego Lopes; Alex Pereira | $100,000 | €92,421 |
+| Fight of the Night | John Yannis; Malcolm Wellmaker | $100,000 | €92,421 |
+| **Four disclosed awards** | **Four fighters** | **$400,000 total** | **€369,686 total** |
+
+The UFC's event report also announced a **$10,693,990 live gate (approximately €9.88 million)** and attendance of 19,728. The live gate is gross ticket revenue announced by the promotion; it is not event profit, and it does not reveal the event's full costs or the UFC's net receipts.
+
+The euro comparisons use the ECB reference rate published on **11 December 2026**, €1 = US$1.0820. Dollar amounts are divided by 1.0820 and rounded to the nearest euro. The bonus amounts are confirmed public awards, not the fighters' full contractual pay.
+
+**Research updated 13 December 2026.** Bonus eligibility and amounts may vary by event. Public bonus figures, reported annual awards and example contracts are deliberately kept separate.
 
 *Cover: The UFC Octagon canvas inside an arena before an event; undated U.S. Marine Corps photograph, archival. U.S. Marine Corps / Wikimedia Commons, Public domain; resized archival photograph. [Original photo](https://commons.wikimedia.org/wiki/File:UFC-Octagon-USMCPhoto.jpg).*
