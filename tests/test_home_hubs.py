@@ -18,7 +18,8 @@ def test_homepage_preserves_editorial_identity_and_promotes_four_hubs():
         assert f'href="{route}"' in page
     for hub in ("wealth", "insurance", "pia", "stocks"):
         assert page.count(f'data-home-hub="{hub}"') == 2
-    assert 'Finance &amp; Investing' in page
+    assert '<h2><span aria-hidden="true">●</span> News</h2>' in page
+    assert 'aria-label="News"' in page
     assert '/solar/get-quotes/' not in page
     assert 'Popular tools' in page
     assert 'Research. Invest. Build.' in page
@@ -70,4 +71,5 @@ def test_home_finance_panel_shows_newest_wealth_articles_from_every_publisher():
     page = HOME.read_text(encoding="utf-8")
     assert "for a in home_finance_articles" in page
     assert "for a in news_articles[:3]" not in page
-    assert 'href="/finance/">Explore finance' in page
+    assert 'href="/news/">Explore news' in page
+    assert 'href="/news/hampton-demesne-additional-starter-homes-december-2026/"' in page
