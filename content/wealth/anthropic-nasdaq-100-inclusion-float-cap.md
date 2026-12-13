@@ -1,18 +1,18 @@
 ---
-title: "ANT joins the Nasdaq-100 on 21 December. Its float, not its size, sets the weight"
-seo_title: "Anthropic Joins Nasdaq-100: ANT Float Cap and Lock-Up Timing"
+title: "Anthropic to Join Nasdaq-100 as CoreWeave Is Dropped in December Reshuffle"
+seo_title: "Anthropic Joins Nasdaq-100: CoreWeave Among Five Stocks Removed"
 slug: anthropic-nasdaq-100-inclusion-float-cap
 pillar: wealth
 canonical_path: /news/anthropic-nasdaq-100-inclusion-float-cap/
 publication_status: published
 date: '2026-12-08'
-research_checked: '2026-12-08'
+research_checked: '2026-12-13'
 editorial_review_status: pending
 author: Compound Research
 social:
   enabled: false
-summary: Anthropic enters the Nasdaq-100 before the open on 21 December. Nasdaq's 3x float cap means ANT's index weight is tied to how many shares can actually trade, so the lock-up calendar matters more than the headline valuation.
-meta_description: Anthropic (ANT) joins the Nasdaq-100 on 21 December under fast-entry rules. See how Nasdaq's 3x float cap and the lock-up calendar shape ANT's index weight.
+summary: Nasdaq has confirmed Anthropic will enter the Nasdaq-100 on 21 December, while CoreWeave and four other companies leave. Here is what the reshuffle means for index funds and Irish investors.
+meta_description: Anthropic joins the Nasdaq-100 on 21 December as CoreWeave exits. See all five additions and removals, why the reshuffle matters and what Irish ETF investors should know.
 tags:
 - news
 - finance
@@ -34,6 +34,10 @@ image_alt: "The Nasdaq Tower in Times Square, New York, photographed on 12 May 2
 image_credit: "Nielsoncaetanosalmeron via Wikimedia Commons, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Archival photograph from 12 May 2026, resized and cropped."
 image_source: https://commons.wikimedia.org/wiki/File:Nasdaq_Tower_May_2026.jpg
 sources:
+- title: Nasdaq — Annual reconstitution of the Nasdaq-100 Index, 11 December 2026
+  url: https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html
+- title: Reuters — Anthropic to join tech heavyweights in Nasdaq-100 on December 21, 12 December 2026
+  url: https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/
 - title: Nasdaq — Anthropic, PBC to join the Nasdaq-100 Index, 3 December 2026
   url: https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual
 - title: Nasdaq Global Indexes — 2026 Nasdaq-100 methodology changes FAQ (fast entry, 3x float cap, lock-ups)
@@ -44,53 +48,63 @@ sources:
   url: https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm
 ---
 
-<p>Nasdaq said on 3 December that <a href="/stocks/ant/">Anthropic (ANT)</a> will join the Nasdaq-100 before the market opens on Monday, 21 December, as part of the index's annual December reconstitution. It is going in under the fast-entry rules Nasdaq adopted this year for very large new listings. Nasdaq says more than 200 investment products track the index, with over $800 billion in assets. <a href="https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual">Nasdaq release, 3 December 2026</a></p>
+<p><a href="/stocks/ant/">Anthropic (ANT)</a> will join the Nasdaq-100 before the US market opens on Monday, 21 December, in a reshuffle that also removes AI cloud-computing company CoreWeave. Nasdaq confirmed the full list of additions and departures on 11 December, completing its annual reconstitution announcement.</p>
 
-<p>The obvious reading is that index funds must now buy ANT in proportion to Anthropic's size. Nasdaq's rules work differently for a company like this one, though. Only a small share of Anthropic's stock trades freely, and since May the Nasdaq-100 has capped a low-float company's weight at three times the value of that float. For ANT, the index weight will depend on how many shares can actually trade, not on the company's full valuation. That ties index demand to the lock-up calendar.</p>
+<p>The changes put the maker of Claude among the 100 largest eligible non-financial companies listed on Nasdaq. They also mean funds that track the index will have to adjust their portfolios around the new membership. For Irish investors holding Nasdaq-100 ETFs, the change happens inside the fund: investors do not need to buy or sell anything themselves simply because the index changes.</p>
 
-## What Nasdaq has and has not said
+## All five companies joining and leaving the Nasdaq-100
 
-<p>The release confirms the date, the fast-entry route and the size of the tracking market. It does not say which company ANT replaces, what share count or float Nasdaq will use, or what weight ANT will carry. The full reconstitution results are due after the close on Friday, 11 December. Until then, any precise weight or dollar figure for fund buying is an estimate by someone other than Nasdaq.</p>
+<p>Anthropic is one of five additions. General Motors, Hilton Worldwide, Kimberly-Clark and Medline will also enter the index. The five companies leaving are Alnylam Pharmaceuticals, CoreWeave, DexCom, Microchip Technology and Old Dominion Freight Line.</p>
 
-<p>Nasdaq's methodology FAQ explains the general rules. Fast-entry candidates must rank in the top 40 by market value. For ranking, Nasdaq counts listed and unlisted shares together. For weighting, it uses listed market value and applies a cap: a company's weight is the lesser of its listed market value or three times the market value of its free float. Once float rises above one-third of listed shares, the cap stops binding. <a href="https://indexes.nasdaqomx.com/docs/2026_NDX_Changes_FAQ.pdf">Nasdaq-100 2026 changes FAQ, sections 1–3</a></p>
+<div class="table-wrap" style="max-width:100%;overflow-x:auto" tabindex="0" role="region" aria-label="Nasdaq-100 December 2026 additions and removals"><table style="min-width:420px"><thead><tr><th scope="col">Joining on 21 December</th><th scope="col">Leaving on 21 December</th></tr></thead><tbody><tr><td>Anthropic (ANT)</td><td>Alnylam Pharmaceuticals (ALNY)</td></tr><tr><td>General Motors (GM)</td><td>CoreWeave (CRWV)</td></tr><tr><td>Hilton Worldwide (HLT)</td><td>DexCom (DXCM)</td></tr><tr><td>Kimberly-Clark (KMB)</td><td>Microchip Technology (MCHP)</td></tr><tr><td>Medline (MDLN)</td><td>Old Dominion Freight Line (ODFL)</td></tr></tbody></table></div>
 
-## Why the cap almost certainly applies to ANT
+<p>Nasdaq said the revised membership will take effect before the market opens on 21 December. The announcement does not mean CoreWeave is leaving the stock market: it is being removed from this particular index, while its shares remain listed and trade under the CRWV ticker. The same distinction applies to the other departing companies.</p>
 
-<p>Anthropic's Class A shares are the only class listed on Nasdaq. The final prospectus put Class A shares outstanding after the offering at <strong>7,730,103,996</strong> if the underwriters exercised their option in full, which the closing 8-K confirms they did. Class N shares, about 5.64 billion of them, are not listed and convert to Class A only on qualifying transfers. <a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm">Final prospectus</a> · <a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm">Closing 8-K</a></p>
+<p><a href="https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html">Nasdaq's full reconstitution announcement, published 11 December</a>, lists all ten changes.</p>
 
-<p>The completed public offering was 1.127 billion Class A shares. On its own, that is about 14.6% of listed Class A stock. The lock-up schedule also allowed up to 315 million Class A shares held by eligible employees, directors and others to be resold from the first trading day. Adding all of those gives about 1.44 billion shares, or 18.7% of listed Class A stock.</p>
+## Why Anthropic is entering so soon after its IPO
 
-<p>These are Compound's ceiling calculations from the filings, not Nasdaq's float figure. Nasdaq decides free float itself, and its FAQ says it can exclude shares held by insiders, strategic investors and others whose shares are not generally available for trading. But both figures sit well below the one-third threshold. On these numbers, ANT would enter at roughly 44% to 56% of its listed market value, not the full amount.</p>
+<p>Anthropic began trading on Nasdaq in November under the ticker ANT. Its rapid entry is possible under Nasdaq's fast-entry provisions for newly listed companies that meet the index's eligibility tests. Nasdaq first confirmed Anthropic's inclusion on 3 December, before publishing the complete annual reshuffle eight days later.</p>
 
-<div class="table-wrap" style="max-width:100%;overflow-x:auto" tabindex="0" role="region" aria-label="Illustrative ANT float and the Nasdaq-100 cap"><table style="min-width:480px"><caption>Illustrative ANT float against the 3x cap · Compound calculation from SEC filings</caption><thead><tr><th scope="col">Float assumption</th><th scope="col">Class A shares</th><th scope="col">Share of listed Class A</th><th scope="col">3x cap as share of listed value</th></tr></thead><tbody><tr><th scope="row">IPO shares only</th><td>1.127bn</td><td>14.6%</td><td>43.7%</td></tr><tr><th scope="row">IPO plus first-day lock-up release</th><td>1.442bn</td><td>18.7%</td><td>56.0%</td></tr><tr><th scope="row">Float needed for full weight</th><td>2.577bn</td><td>33.3%</td><td>100%</td></tr></tbody></table></div>
+<p>The Nasdaq-100 tracks 100 of the largest non-financial companies listed on the Nasdaq exchange. Nasdaq says more than 200 investment products track the index, with more than $800 billion in assets. That creates a substantial pool of investment products whose managers use the index as a benchmark or seek to replicate it.</p>
 
-<p class="note">Listed Class A shares of 7,730,103,996 from the final prospectus, with the underwriters' option exercised. The first-day release is an eligibility ceiling, not a count of shares sold. Nasdaq's own float determination may be lower. Not investment advice.</p>
+## What the change means for index funds and ETFs
 
-## The 15 December unlock arrives too late to count
+<p>Funds that replicate the Nasdaq-100 must reflect the new constituents and remove holdings that are no longer in the index. That can create buying demand for newly added shares and selling activity in departing constituents as managers rebalance. The exact trades, timing and quantities vary by fund and its approach to tracking the benchmark.</p>
 
-<p>The next lock-up tranche, up to 303 million shares, becomes eligible for resale on 15 December. Of that, 174 million are Class A and 129 million are Class N, which would become Class A only if transferred in a qualifying sale. <a href="/news/anthropic-ipo-lockup-release-schedule/">Compound's ANT lock-up schedule</a></p>
+<p>It is important not to confuse the total assets in Nasdaq-100 tracking products with the amount that will flow into Anthropic. The index announcement does not publish a precise ANT weight or a dollar figure for fund purchases. Those depend on the index's final weighting calculations, the amount of stock Nasdaq treats as freely available to trade, and the assets and replication methods of individual funds.</p>
 
-<p>Nasdaq's FAQ is explicit that it "does not anticipate future events". Lock-up expiries and scheduled releases are not reflected in float until they have happened and are supported by share data, and float changes are only made at quarterly reviews, not between them. So even if the 15 December shares reach the market, they should not raise ANT's weight on 21 December. Any increase would wait for a later quarterly review. <a href="https://indexes.nasdaqomx.com/docs/2026_NDX_Changes_FAQ.pdf">Nasdaq-100 FAQ, sections 3.4 and 3.7</a></p>
+<p>For Irish investors, Nasdaq-100 exposure is commonly accessed through UCITS ETFs listed in Europe. The index change is reflected in the fund's underlying portfolio; it does not change the ETF's legal structure or guarantee a particular return. Investors should check the factsheet and holdings published by their own fund provider rather than assume every product has identical exposure or tracking behaviour.</p>
 
-<p>That creates a pattern investors can follow. Each large unlock can add to the float. At the next quarterly review, a bigger float can lift ANT's weight, which means index funds buy more. The largest releases in the prospectus are tied to Anthropic's 2026 annual results (up to 1.7 billion shares) and to its first-quarter 2027 results or the 180-day deadline (up to 3 billion shares). Those are the dates when ANT's float could plausibly cross the one-third line.</p>
+## Why ANT's free float still matters
 
-## What a weight means in dollars
+<p>Anthropic's index weight is not necessarily determined by its full market value alone. Nasdaq's methodology includes a cap for companies with a relatively small free float: the weight used in the index can be limited to three times the market value of the shares considered available for public trading. This is particularly relevant for newly listed companies where a large proportion of shares may remain subject to lock-ups or be held by insiders and strategic investors.</p>
 
-<p>Nasdaq's own worked example shows the scale. A hypothetical company with a $1 trillion market value and a 6% float would be weighted at $180 billion, three times its float. In March 2026 that equated to about 1% of the index. If tracking products held $600 billion, that would mean about $6 billion of buying, or 10% of the available float.</p>
+<p>Nasdaq's methodology FAQ explains that fast-entry eligibility and index weighting are separate calculations. A company can qualify for inclusion based on its overall market value, while its eventual weight is constrained by the amount of stock Nasdaq counts as free float. Nasdaq also says it does not build anticipated future lock-up releases into the current float calculation.</p>
 
-<p>Using Nasdaq's current figure of over $800 billion tracking the index, each percentage point of index weight equals roughly $8 billion of passive buying. That is a rule of thumb, not a forecast for ANT. Actual demand depends on the share price on the reference date, the float Nasdaq accepts, how much tracking money is fully replicating rather than sampling, and how much buying happened in advance.</p>
+<p>Compound's earlier analysis of Anthropic's IPO filings estimated that the public offering and the first-day eligible resale shares represented less than one-fifth of listed Class A shares. Those figures are calculations from the prospectus, not Nasdaq's official float determination. The official weight should be taken from Nasdaq's index data, not inferred from Anthropic's headline valuation.</p>
 
-## What this does and does not change for Anthropic
+<p>The next scheduled lock-up release is therefore worth watching, but it should not be treated as an automatic increase in ANT's weight on 21 December. Nasdaq's methodology updates float at specified review points and uses shares actually eligible and available under its rules.</p>
 
-<p>Index buying moves shares between investors. Anthropic does not receive money when a fund buys ANT on the market, and inclusion does not change its revenue, costs or the cash raised in the November offering. What it changes is who holds the stock and how much steady demand exists from funds that must own it.</p>
+## Why CoreWeave's removal is notable
 
-<p>The useful lesson for ANT holders is about timing. The headline valuation decides whether Anthropic qualifies for the index. The float, and therefore the lock-up calendar, decides how much the index buys. Watch Nasdaq's 11 December announcement for the share and float numbers it actually uses, and then each quarterly review after the big 2027 unlocks.</p>
+<p>CoreWeave joined the Nasdaq-100 earlier in 2026, so its removal in the December reconstitution makes the latest reshuffle a relatively short period of index membership for the AI infrastructure company. It remains a listed business and continues to operate in the market for cloud computing capacity used by AI developers.</p>
+
+<p>Anthropic and CoreWeave also have a commercial relationship, but the index decision is separate from that relationship. Nasdaq's announcement concerns benchmark membership; it does not announce a change to any customer, infrastructure or commercial agreement between the companies.</p>
+
+## What happens next
+
+<p>The new Nasdaq-100 membership takes effect before the US market opens on Monday, 21 December 2026. Investors can follow the change through Nasdaq's index notices and the dated holdings files published by their ETF providers. Those records will show how each fund implements the new constituent list and the weights it holds after the rebalance.</p>
+
+<p>For Anthropic, inclusion is a significant milestone in its transition from a newly listed AI company to a constituent of a widely followed US equity benchmark. But index membership is not a verdict on the company's valuation or future performance. It can affect the shareholder base and create index-related trading, while the underlying investment case still depends on Anthropic's business, financial results, competition and ability to turn AI demand into sustainable returns.</p>
+
+<p><em>This article is for information only and is not investment advice.</em></p>
 
 <section class="sources" aria-label="Related coverage">
 
 ## More Anthropic coverage
 
 <ul><li><a href="/stocks/ant/">Anthropic (ANT) stock profile</a></li>
-<li><a href="/news/anthropic-ipo-lockup-release-schedule/">All 23 ANT lock-up tranches and their dates</a></li>
-<li><a href="/news/anthropic-ipo-pricing-nasdaq/">How Anthropic priced its IPO at $83</a></li></ul>
+<li><a href="/news/anthropic-ipo-lockup-release-schedule/">ANT IPO lock-up release schedule</a></li>
+<li><a href="/news/anthropic-ipo-pricing-nasdaq/">Anthropic IPO: offer price and first trading session</a></li></ul>
 </section>
