@@ -19,7 +19,11 @@ image_credit: "U.S. Marine Corps / Wikimedia Commons, Public domain; resized arc
 image_source: "https://commons.wikimedia.org/wiki/File:UFC-Octagon-USMCPhoto.jpg"
 require_pinned_hero: true
 sources:
-- title: "UFC — UFC 335 bonus winners, 13 December 2026"\n  url: "https://www.ufc.com/news/bonus-coverage-ufc-335-oliveira-vs-lopes"\n- title: "UFC Brasil — UFC 335: four fighters receive US$100,000 bonuses, 13 December 2026"\n  url: "https://www.ufc.com.br/news/diego-lopes-alex-poatan-recebem-bonus-performance-noite-ufc-335"\n- title: "UFC — UFC 335 announced live gate and attendance, 13 December 2026"
+- title: "UFC — UFC 335 bonuses and live gate, 13 December 2026"
+  url: "https://www.ufc.com/news/bonus-coverage-ufc-335-oliveira-vs-lopes"
+- title: "UFC Brasil — UFC 335: four fighters receive US$100,000 bonuses, 13 December 2026"
+  url: "https://www.ufc.com.br/news/diego-lopes-alex-poatan-recebem-bonus-performance-noite-ufc-335"
+- title: "UFC — Riyadh performance bonuses, 5 December 2026"
   url: "https://www.ufc.com/news/bonus-coverage-ufc-saudi-arabia"
 - title: "MMA Junkie via Yahoo Sports — UFC announces $150,000 bonuses for 2026 Fight of the Year winners, 7 December 2026"
   url: "https://sports.yahoo.com/mma/articles/ufc-announces-150-000-bonuses-004025531.html"
