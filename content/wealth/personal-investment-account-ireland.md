@@ -31,7 +31,7 @@ related_tools:
   - regular-savings-calculator
 sources:
   - title: "Houses of the Oireachtas: Seanad debate record, Finance (No. 2) Bill 2026, Committee and Remaining Stages, 8 December 2026. The Seanad completed its stages and returned the Bill to the Dáil; the Government moved an amendment proposing pre-opening Revenue identity and one-account eligibility checks. These are proposed changes, not enacted law. Checked 13 December 2026."
-    url: https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/seanad/6/amendment/creamList/eng/b98b26d-cl.pdf
+    url: https://data.oireachtas.ie/akn/ie/debateRecord/seanad/2026-12-08/debate/mul%40/main.xml
   - title: "Houses of the Oireachtas: Dáil-passed Finance (No. 2) Bill 2026, section 31, proposed sections 747Q(6)–(9), 747S and 747T. Provider tax collection, reporting dates and account-holder statements; checked 4 December 2026. Proposed rules, not enacted law."
     url: https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf#page=87
   - title: "Houses of the Oireachtas: Seanad Order Paper dated 3 December 2026, printed p. 1341; Committee Stage listed for 8 December. Checked 6 December 2026; schedule only, not a confirmed stage outcome."
