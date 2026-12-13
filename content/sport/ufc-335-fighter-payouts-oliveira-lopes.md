@@ -26,7 +26,7 @@ sources:
 - title: "Heavy — UFC 335 post-fight bonus awards, 13 December 2026"
   url: "https://heavy.com/sports/ufc/ufc-335-bonuses-revealed-final-event/"
 - title: "MMA Junkie — UFC 335 bonuses, 13 December 2026"
-  url: "https://www.mmajunkie.com/news/ufc-335-bonuses-main-co-main-close-down-year-with-100k-each"
+  url: "https://www.aol.com/articles/ufc-335-bonuses-main-co-062202000.html"
 - title: "UFCalendar — UFC 335 purse estimates and methodology"
   url: "https://www.ufcalendar.com/blog/ufc-335-purses-salaries-oliveira-pereira-lopes"
 - title: "UFCalendar — UFC 335 payout estimates by fighter"
