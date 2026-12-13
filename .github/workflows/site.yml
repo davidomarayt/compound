@@ -372,7 +372,9 @@ jobs:
           grep -Fq '/static/home-hubs.js?v=2' public/index.html
           test "$(grep -o 'class="home-hub-card"' public/index.html | wc -l)" -eq 4
           test "$(grep -o 'data-home-hub="' public/index.html | wc -l)" -eq 8
-          grep -Fq 'Finance &amp; Investing' public/index.html
+          grep -Fq 'aria-label="News"' public/index.html
+          grep -Fq 'href="/news/">Explore news' public/index.html
+          grep -Fq '/news/hampton-demesne-additional-starter-homes-december-2026/' public/index.html
           grep -Fq 'Research. Invest. Build.' public/index.html
           grep -Fq 'finance-desk-grid' public/index.html
           for slug in wealth compound-interest-calculator insurance pia stocks wealth/earnings wealth/how-to-start-investing-in-ireland health-insurance-cost-comparison-calculator; do
