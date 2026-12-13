@@ -1,6 +1,6 @@
 # Compound.ie — Master Content and Title Register
 
-Snapshot: 2026-12-12 | Source: publishing branch
+Snapshot: 2026-12-13 | Source: publishing branch
 
 PURPOSE: Check this register before creating a new article, guide or calculator. Search by exact title, keyword, synonym and reader intent. If the topic is already answered, update its canonical page instead of publishing an SEO duplicate.
 
@@ -146,7 +146,6 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [An Post now lets you send small tracked parcels from 2,600 postboxes](https://compound.ie/news/an-post-postbox-drop-off-small-parcels-2026/)
 - [Analog Devices Plans to More Than Double Capital Spending. Can Cash Returns Keep Pace?](https://compound.ie/wealth/analog-devices-capex-cash-returns/)
 - [Anduril and HD Hyundai Built a 600-Tonne Autonomous Ship. Who Will Pay for a Fleet?](https://compound.ie/wealth/anduril-hd-hyundai-asv-alpha-navy-procurement-economics/)
-- [ANT joins the Nasdaq-100 on 21 December. Its float, not its size, sets the weight](https://compound.ie/news/anthropic-nasdaq-100-inclusion-float-cap/)
 - [Anthropic Co-Founder to Give Shares Worth About $2.3 Billion to Nearly 20 Million Children](https://compound.ie/news/anthropic-cofounder-shares-trump-accounts-children-2026/)
 - [Anthropic IPO Economics: $83 Final Price, $93.5 Billion Public Sale and Compute Commitments](https://compound.ie/wealth/anthropic-ipo-2026-prospectus-numbers-valuation/)
 - [Anthropic IPO Opens at $111.50. Here’s the ANT Lock-Up Release Schedule](https://compound.ie/news/anthropic-ipo-lockup-release-schedule/)
@@ -155,6 +154,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Anthropic Opens Its Internal Risk Review: How Investors Can Assess the Disclosure](https://compound.ie/wealth/anthropic-risk-review-disclosure-governance/)
 - [Anthropic Rebuilt Its Messages API in Rust: What a 70% CPU Cut Does, and Does Not, Mean for ANT](https://compound.ie/wealth/anthropic-messages-api-rust-migration-serving-cost-economics/)
 - [Anthropic retired Claude Sonnet 4.5 yesterday. Why the cheaper replacement is not a third cheaper](https://compound.ie/wealth/anthropic-sonnet-4-5-retirement-migration-economics/)
+- [Anthropic to Join Nasdaq-100 as CoreWeave Is Dropped in December Reshuffle](https://compound.ie/news/anthropic-nasdaq-100-inclusion-float-cap/)
 - [Anthropic Wants Claude to Work During Meetings. Will That Reduce the Follow-Up?](https://compound.ie/wealth/anthropic-claude-meetings-live-work-enterprise-economics/)
 - [Anthropic's Always-On Agent Blueprint: The Hidden Costs Are Permissions and Recovery](https://compound.ie/wealth/anthropic-always-on-agents-business-case-permissions-cost/)
 - [Anthropic's Anvil Found AI Safeguard Gaps Faster Than Human Testers. What Is That Worth?](https://compound.ie/wealth/anthropic-anvil-automated-red-teaming-safety-economics/)

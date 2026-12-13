@@ -1,6 +1,6 @@
 # Compound.ie — Quick Editorial Topic Index
 
-Updated: 2026-12-12 | Automatically rebuilt from published source
+Updated: 2026-12-13 | Automatically rebuilt from published source
 
 **Before recommending a new article:** search this page by keyword, synonym,
 and reader question. An existing article or tool may already cover the idea.
@@ -49,7 +49,6 @@ For the complete register (including 510+ company profiles), open
 - [An Post now lets you send small tracked parcels from 2,600 postboxes](https://compound.ie/news/an-post-postbox-drop-off-small-parcels-2026/) — **Wealth**
 - [Analog Devices Plans to More Than Double Capital Spending. Can Cash Returns Keep Pace?](https://compound.ie/wealth/analog-devices-capex-cash-returns/) — **Wealth**
 - [Anduril and HD Hyundai Built a 600-Tonne Autonomous Ship. Who Will Pay for a Fleet?](https://compound.ie/wealth/anduril-hd-hyundai-asv-alpha-navy-procurement-economics/) — **Wealth**
-- [ANT joins the Nasdaq-100 on 21 December. Its float, not its size, sets the weight](https://compound.ie/news/anthropic-nasdaq-100-inclusion-float-cap/) — **Wealth**
 - [Anthony Cacace vs Nick Ball: Belfast fight purse, tickets and boxing economics](https://compound.ie/sport/boxing/anthony-cacace-nick-ball-fight-purse/) — **Sport**
 - [Anthony Joshua Beats Tyson Fury: Result, £150m Purse and Fight Finances](https://compound.ie/sport/boxing/anthony-joshua-beats-tyson-fury-result-finances/) — **Sport**
 - [Anthropic Co-Founder to Give Shares Worth About $2.3 Billion to Nearly 20 Million Children](https://compound.ie/news/anthropic-cofounder-shares-trump-accounts-children-2026/) — **Wealth**
@@ -60,6 +59,7 @@ For the complete register (including 510+ company profiles), open
 - [Anthropic Opens Its Internal Risk Review: How Investors Can Assess the Disclosure](https://compound.ie/wealth/anthropic-risk-review-disclosure-governance/) — **Wealth**
 - [Anthropic Rebuilt Its Messages API in Rust: What a 70% CPU Cut Does, and Does Not, Mean for ANT](https://compound.ie/wealth/anthropic-messages-api-rust-migration-serving-cost-economics/) — **Wealth**
 - [Anthropic retired Claude Sonnet 4.5 yesterday. Why the cheaper replacement is not a third cheaper](https://compound.ie/wealth/anthropic-sonnet-4-5-retirement-migration-economics/) — **Wealth**
+- [Anthropic to Join Nasdaq-100 as CoreWeave Is Dropped in December Reshuffle](https://compound.ie/news/anthropic-nasdaq-100-inclusion-float-cap/) — **Wealth**
 - [Anthropic Wants Claude to Work During Meetings. Will That Reduce the Follow-Up?](https://compound.ie/wealth/anthropic-claude-meetings-live-work-enterprise-economics/) — **Wealth**
 - [Anthropic's Always-On Agent Blueprint: The Hidden Costs Are Permissions and Recovery](https://compound.ie/wealth/anthropic-always-on-agents-business-case-permissions-cost/) — **Wealth**
 - [Anthropic's Anvil Found AI Safeguard Gaps Faster Than Human Testers. What Is That Worth?](https://compound.ie/wealth/anthropic-anvil-automated-red-teaming-safety-economics/) — **Wealth**
