@@ -26,10 +26,13 @@ On each daily run, examine **the tracker source file** and official Oireachtas B
 
 The launch tracker is updated by verified editorial changes, not by a direct live Revenue API or a promise that updates arrive instantly.
 
-## Additional primary evidence verified 12 December 2026
+## Additional primary evidence verified 13 December 2026
 
-- Seanad recommendations to Dáil-passed Finance (No. 2) Bill 2026, No. 98b, dated 8 December 2026: https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/seanad/6/amendment/creamList/eng/b98b26d-cl.pdf
-- Recommendation 1 proposes name, permanent address including Eircode, PPSN and date of birth collection, pre-opening Revenue submission and notification confirming identity and one-account eligibility. Recommendation 11 proposes a Revenue notification where a requested provider transfer does not proceed to a transfer response. These are Seanad recommendations, not enacted law.
+- Official Seanad debate record, Finance (No. 2) Bill 2026, Committee and Remaining Stages, 8 December 2026: https://data.oireachtas.ie/akn/ie/debateRecord/seanad/2026-12-08/debate/mul%40/main.xml
+- The Seanad completed Committee and Remaining Stages and agreed by 26 votes to 8 that the certified Money Bill be returned to the Dáil. Record this as a completed parliamentary stage only; it is not enactment, commencement or provider launch.
+- Seanad Cream List dated 8 December 2026, containing 29 recommendations to Dáil-passed Bill No. 98b: https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/seanad/6/amendment/creamList/eng/b98b26d-cl.pdf
+- During the Seanad debate, the Government moved an amendment proposing that a qualifying provider collect the applicant’s name, permanent address including Eircode, PPSN and date of birth, submit those details to Revenue before opening, and receive Revenue notification before opening the account. Treat this as a proposed amendment, not enacted law. Avoid assigning a recommendation number in editorial copy: the numbered Cream List and the debate's recommendation numbering are distinct contexts.
+- Do not publish the separate transfer-failure notification claim unless its exact text is independently verified against the primary amendment/debate record. The current guide does not make that claim.
 - Dáil-passed Bill No. 98b (25 November 2026): https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf
 - Revenue's 7 October 2026 notice continues to make the 1 July 2027 target subject to enactment: https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx
 - Six named provider pages were retrieved on 12 December: AIB, Bank of Ireland, Irish Life, PTSB, Zurich and New Ireland Assurance. No complete fee schedule or open application process was verified.
