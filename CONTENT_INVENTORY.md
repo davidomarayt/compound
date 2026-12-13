@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 787
+- Published editorial articles and guides: 788
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -120,7 +120,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 587
+## Wealth articles and guides — 588
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -248,6 +248,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Do you actually need a battery with solar panels in Ireland?](https://compound.ie/wealth/solar-panels-vs-battery-ireland/)
 - [Docusign’s IAM shift is accelerating. How much is new growth?](https://compound.ie/wealth/docusign-iam-arr-incremental-growth/)
 - [Dollar General’s tariff boost faded. Why did operating profit still rise 12%?](https://compound.ie/wealth/dollar-general-tariff-margin-recovery/)
+- [Dublin to Inspect 450,000 Properties as New Derelict Property Tax Approaches](https://compound.ie/news/dublin-450000-property-derelict-tax-inspections/)
 - [Duke Energy Is Spending $12.6 Billion Before the New Load Arrives. Who Funds the Gap?](https://compound.ie/wealth/duke-energy-capital-spending-load-growth/)
 - [Dycom’s record backlog is not yet turning into cash](https://compound.ie/wealth/dycom-receivables-cash-conversion/)
 - [East- and West-Facing Solar Panels in Ireland: Are They Worth It?](https://compound.ie/wealth/east-west-facing-solar-panels-ireland/)
