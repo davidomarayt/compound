@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-13",
+  "timezone": "Europe/Dublin",
+  "series": "mag8",
+  "ticker": "META",
+  "company": "Meta Platforms, Inc.",
+  "status": "held_for_image_verification",
+  "publication_state": "not_published",
+  "new_articles_published": 0,
+  "canonical_updates_published": 0,
+  "selection": "The last verified sequence in the published ledgers has Tesla on 4 December and Meta on 5 December; Tesla was considered first but its latest dedicated analysis already covers the Q3 warranty-reserve filing. Meta was the next company with a distinct supportable question. The 10–12 December audit PRs remain open research/hold records, not verified live publications, and were not counted as published. The 18 November Lilly override does not apply.",
+  "story_fingerprint": "META-2026Q3-uncommenced-lease-obligations-contractual-commitments-escrow-restricted-cash",
+  "proposed_angle": "Meta's AI infrastructure commitments are expanding faster than the headline capex number suggests: compare the disclosed stock of uncommenced leases and other contractual commitments with the cash and marketable securities actually available, while explaining the separate $10.80bn escrow restriction. The thesis is about duration, flexibility and liquidity—not treating commitments as debt or adding overlapping categories.",
+  "duplicate_checks": {
+    "indexes": ["EDITORIAL_TOPIC_INDEX.md", "CONTENT_INVENTORY.md", "data/content-inventory.json"],
+    "related_articles_read": [
+      "content/wealth/meta-advertising-ai-spending-earnings.md",
+      "content/wealth/meta-class-c-pause-funding.md",
+      "content/wealth/meta-advertising-growth-ai-cash-flow.md",
+      "content/wealth/meta-research-costs-headcount.md"
+    ],
+    "finding": "Existing Meta work covers Q3 earnings/cash flow, financing and Class C timing, advertising economics, and R&D/headcount. The proposed detailed comparison of uncommenced lease obligations, total contractual commitments, cash/marketable securities and escrowed funds is distinct, but should cross-link rather than repeat the earnings recap.",
+    "open_work": "Reviewed open audit PRs #497 and #505 plus recent repository PR activity. Neither contains a Meta article. The latest published topic index is dated 13 December."
+  },
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+      "type": "Form 10-Q",
+      "period_end": "2026-09-30",
+      "filing_date": "2026-10-22",
+      "sections": ["Condensed consolidated balance sheets", "Cash flow statement", "Note 4 restricted cash equivalents", "Note 10 commitments and contingencies", "MD&A liquidity and capital resources"]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026050705/meta-20260630.htm",
+      "type": "Form 10-Q",
+      "period_end": "2026-06-30",
+      "filing_date": "2026-07-30",
+      "sections": ["Note 9 leases and contractual commitments", "Liquidity and capital resources"]
+    },
+    {
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/",
+      "type": "Issuer Q3 2026 results release",
+      "published": "2026-10-21",
+      "sections": ["Q3 financial highlights", "Capital expenditure outlook", "Q4 revenue guidance"]
+    }
+  ],
+  "claim_checks": [
+    "Q3 10-Q: operating and finance leases not yet commenced were approximately $355.73bn at 30 September 2026, covering data centres, energy-related infrastructure, colocation and network infrastructure, with commencement from the remainder of 2026 through 2036 and lease terms from over one year to 30 years.",
+    "Q2 10-Q: comparable uncommenced lease obligations were approximately $278.99bn at 30 June 2026. Difference is $76.74bn, or approximately 27.5% of the Q2 balance. This is a balance comparison, not a measure of newly signed contracts; commencements, additions, modifications and other movements can affect it.",
+    "Q3 10-Q: non-cancelable contractual commitments were $454.52bn at 30 September 2026, with $45.85bn due in 2026 and $121.41bn due in 2027. Q2 comparator was $349.31bn; difference $105.21bn, approximately 30.1%. These commitment disclosures must not be added to uncommenced leases without establishing whether categories overlap.",
+    "Q3 10-Q: cash and cash equivalents $11.222bn plus marketable securities $71.227bn = $82.449bn, reported in MD&A as $82.45bn. Restricted cash equivalents are separate and must not be represented as unrestricted liquidity.",
+    "Q3 10-Q Note 4: restricted cash equivalents $12.83bn included $10.80bn of money market funds held for escrow requirements under multi-year infrastructure purchase agreements; restricted from general corporate use and expected to be released between 2028 and 2030 upon satisfying underlying purchase obligations.",
+    "Q3 10-Q cash flow: nine-month operating cash flow $96.873bn; net cash used in investing activities $114.309bn. Capital expenditure including finance-lease principal in MD&A was $85.82bn. Do not equate total investing cash outflow with capex.",
+    "Q3 results release: Q3 revenue $64.601bn (+26% year over year), operating income $12.988bn, and Q3 capex including finance-lease principal $34.91bn. Company guidance: 2026 capex including finance-lease principal $135–145bn. Guidance is not a reported result.",
+    "Q3 10-Q reports $84.00bn aggregate principal amount of notes outstanding; future interest payments are separately disclosed. Do not treat all commitments as funded debt or assert a solvency concern."
+  ],
+  "calculations": {
+    "uncommenced_lease_balance_increase_usd_bn": 76.74,
+    "uncommenced_lease_balance_increase_pct": 27.5063622356,
+    "contractual_commitment_balance_increase_usd_bn": 105.21,
+    "contractual_commitment_balance_increase_pct": 30.1210191475,
+    "cash_plus_marketable_securities_usd_bn": 82.449
+  },
+  "image": {
+    "candidate_source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Facebook_campus_in_Menlo_Park,_September_2019.JPG",
+    "creator": "Pi.1415926535",
+    "capture_date": "2019-09-17",
+    "license": "CC BY-SA 3.0 (also offered under GFDL 1.2+)",
+    "candidate_subject": "Archival aerial view of Meta/Facebook's Menlo Park campus; it is not a data-centre photograph and must be captioned accurately.",
+    "qa": "Source page, author, date and licence verified. Original file link opened and visually inspected. Runtime download failed, so image bytes, local asset, responsive crops and rendered social image could not be validated. Publication held; no substitute image used."
+  },
+  "editorial_qa": {
+    "status": "research_pass_image_gate_failed",
+    "human_reviewed": false,
+    "notes": "Primary periods, units and calculations checked. Important classification caveats recorded. No article drafted or published pending actual image asset verification and full article/build QA."
+  },
+  "ads": "AGENTS.md and site configuration were not changed. Standard site ad policy remains governed by content/site.yml; this run did not alter the master switch or consent controls.",
+  "social_posting": false,
+  "paid_llm_api": false,
+  "verified_live": false,
+  "outcome": "No article or canonical update published. Research retained as a held audit because the authentic image candidate could not be downloaded and crop-tested."
+}
