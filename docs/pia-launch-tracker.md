@@ -25,3 +25,15 @@ On each daily run, examine **the tracker source file** and official Oireachtas B
 - Provider statements: https://compound.ie/pia/providers/
 
 The launch tracker is updated by verified editorial changes, not by a direct live Revenue API or a promise that updates arrive instantly.
+
+## Additional primary evidence verified 13 December 2026
+
+- Official Seanad debate record, Finance (No. 2) Bill 2026, Committee and Remaining Stages, 8 December 2026: https://data.oireachtas.ie/akn/ie/debateRecord/seanad/2026-12-08/debate/mul%40/main.xml
+- The Seanad completed Committee and Remaining Stages and agreed by 26 votes to 8 that the certified Money Bill be returned to the Dáil. Record this as a completed parliamentary stage only; it is not enactment, commencement or provider launch.
+- Seanad Cream List dated 8 December 2026, containing 29 recommendations to Dáil-passed Bill No. 98b: https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/seanad/6/amendment/creamList/eng/b98b26d-cl.pdf
+- During the Seanad debate, the Government moved an amendment proposing that a qualifying provider collect the applicant’s name, permanent address including Eircode, PPSN and date of birth, submit those details to Revenue before opening, and receive Revenue notification before opening the account. Treat this as a proposed amendment, not enacted law. Avoid assigning a recommendation number in editorial copy until the Cream List numbering and the debate's floor numbering have been reconciled directly against both primary records.
+- Do not publish the separate transfer-failure notification claim unless its exact text is independently verified against the primary amendment/debate record. The current guide does not make that claim.
+- Dáil-passed Bill No. 98b (25 November 2026): https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf
+- Revenue's 7 October 2026 notice continues to make the 1 July 2027 target subject to enactment: https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx
+- Six named provider pages were retrieved on 12 December: AIB, Bank of Ireland, Irish Life, PTSB, Zurich and New Ireland Assurance. No complete fee schedule or open application process was verified.
+- The tracker global `checked` date is 12 December 2026 because Revenue, Oireachtas and all six provider source pages were inspected. Do not treat this as an enacted-law or provider-launch milestone.
