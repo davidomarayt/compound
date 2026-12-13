@@ -63,20 +63,20 @@ The total column adds the modelled show and win payments to confirmed awards whe
 | John Yannis | Win | ~$46,000 | $100,000 official Fight of the Night award | **~$146,000** |
 | Malcolm Wellmaker | Loss | ~$41,000 | $100,000 official Fight of the Night award | **~$141,000** |
 | King Green | Loss | ~$133,000 | — | **~$133,000** |
-| Junior Tafa | Win | ~$102,000 after modelled weight adjustment | $25,000 modelled finish incentive | **~$107,000** |
+| Junior Tafa | Win | ~$82,000 after modelled weight adjustment | No finish bonus (ineligible after weight miss) | **~$82,000** |
 | Chase Hooper | No contest | ~$100,000 | — | **~$100,000** |
 | Charles Johnson | Loss | ~$83,000 | — | **~$83,000** |
-| Cody Haddon | Win | ~$48,000 | $25,000 modelled finish incentive | **~$73,000** |
-| Damian Pinas | Win | ~$46,000 | $25,000 modelled finish incentive | **~$71,000** |
+| Cody Haddon | Win | ~$48,000 | $25,000 finish bonus | **~$73,000** |
+| Damian Pinas | Win | ~$46,000 | $25,000 finish bonus | **~$71,000** |
 | Kyler Phillips | Loss | ~$70,000 | — | **~$70,000** |
-| Michelle Montague | Win | ~$52,000 | — | **~$52,000** |
+| Michelle Montague | Win | ~$52,000 | $25,000 finish bonus | **~$77,000** |
 | Ethyn Ewing | Win | ~$56,000 | — | **~$56,000** |
 | Chris Gutierrez | Loss | ~$76,000 | — | **~$76,000** |
 | Chris Padilla | No contest | ~$41,000 | — | **~$41,000** |
 | Jacqueline Cavalcanti | Loss | ~$47,000 | — | **~$47,000** |
 | Shanelle Dyer | Loss | ~$19,000 | — | **~$19,000** |
 
-*The estimated totals are rounded and are not official UFC purse disclosures. The modelled $25,000 finish incentives are distinct from the UFC's confirmed $100,000 post-fight awards. They should not be treated as independently confirmed payments to every fighter. The table follows the published UFCalendar model for its estimates and adjustments.*
+*The estimated show and win payments are rounded model figures, not official UFC purse disclosures. The three $25,000 finish bonuses for Pinas, Haddon and Montague were reported after the event. Tafa was ineligible for a finish bonus after missing weight; the model applies a 40% transfer of his show money to his opponent.*
 
 ## Who made the most money at UFC 335?
 
@@ -101,7 +101,7 @@ The UFC confirmed four $100,000 awards after the event:
 
 The Fight of the Night award went to both Yannis and Wellmaker, even though Yannis won their bout by split decision. Lopes earned his award for stopping Oliveira in the main event, while Pereira was recognised for his knockout of Pavlovich.
 
-MMA Junkie also reported three additional $25,000 finish incentives for fighters whose finishes did not receive one of the main awards. These smaller incentives are not the same as the four confirmed $100,000 awards. The published UFCalendar model includes $25,000 finish amounts for Pinas, Haddon and Tafa; because the UFC's public bonus announcement does not provide a complete individual purse ledger, these modelled extras are kept separate from the confirmed-award column.
+MMA Junkie also reported three additional $25,000 finish incentives for fighters whose finishes did not receive one of the main awards. These smaller incentives are not the same as the four confirmed $100,000 awards. MMA Junkie reported the three $25,000 finish bonuses went to Pinas, Haddon and Montague. Junior Tafa also scored a knockout, but was ineligible for a finish award after the bout was moved to a catchweight following his weight miss. His estimated total therefore includes the modelled transfer of 40% of his show money to his opponent, but no finish bonus.
 
 ## Why did Alex Pereira finish above Charles Oliveira?
 
