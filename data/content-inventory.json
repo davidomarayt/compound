@@ -2315,24 +2315,6 @@
         "status": "published"
       },
       {
-        "title": "Christmas borrowing in Ireland: what a €691 balance means for January",
-        "url": "/news/christmas-spending-ireland-2026/",
-        "source": "content/wealth/christmas-spending-ireland-2026.md",
-        "kind": "Editorial article / guide",
-        "category": "Wealth",
-        "slug": "christmas-spending-ireland-2026",
-        "date": "2026-11-30",
-        "reviewed": "",
-        "tags": [
-          "news",
-          "ireland",
-          "personal-finance",
-          "christmas",
-          "borrowing"
-        ],
-        "status": "published"
-      },
-      {
         "title": "Christmas late trains start on 3 December. Night Luas starts on 11 December.",
         "url": "/news/christmas-late-night-transport-dublin-2026/",
         "source": "content/wealth/christmas-late-night-transport-dublin-2026.md",
@@ -8436,6 +8418,25 @@
           "company-research",
           "stock-okta",
           "okta"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "One in Five Irish Shoppers Plan to Borrow for Christmas: What a €691 Balance Means for January",
+        "url": "/news/christmas-spending-ireland-2026/",
+        "source": "content/wealth/christmas-spending-ireland-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "christmas-spending-ireland-2026",
+        "date": "2026-11-30",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "personal-finance",
+          "christmas",
+          "borrowing",
+          "household-debt"
         ],
         "status": "published"
       },

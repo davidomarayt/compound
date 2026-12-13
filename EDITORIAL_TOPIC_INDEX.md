@@ -132,7 +132,6 @@ For the complete register (including 510+ company profiles), open
 - [Cheniere’s $30-per-share cash-flow target needs more than a new LNG train](https://compound.ie/wealth/cheniere-sabine-pass-expansion-cash-flow-per-share/) — **Wealth**
 - [Children’s paracetamol: which strength and measuring syringe do I have?](https://compound.ie/health/medicines/paracetamol-for-children/) — **Health**
 - [Christmas Bonus 2026: Who Qualifies, When It Is Paid and How Much You Get](https://compound.ie/news/christmas-bonus-ireland-2026/) — **Wealth**
-- [Christmas borrowing in Ireland: what a €691 balance means for January](https://compound.ie/news/christmas-spending-ireland-2026/) — **Wealth**
 - [Christmas late trains start on 3 December. Night Luas starts on 11 December.](https://compound.ie/news/christmas-late-night-transport-dublin-2026/) — **Wealth**
 - [Cigna’s Pharmacy Revenue Rose 9% While Profit Fell 22%. Can $3 Billion Fix the Margin?](https://compound.ie/wealth/cigna-pharmacy-margin-modernization/) — **Wealth**
 - [Cisco’s AI Growth Comes With a $21.9 Billion Supply Commitment. Is the Risk Worth It?](https://compound.ie/wealth/cisco-ai-network-supply-commitments/) — **Wealth**
@@ -451,6 +450,7 @@ For the complete register (including 510+ company profiles), open
 - [Oestrogen HRT: what changes between a patch, gel, spray and tablet?](https://compound.ie/health/medicines/oestrogen-tablets-patches-gel-spray/) — **Health**
 - [Oil Prices Fall More Than 5%: Could Petrol and Diesel Get Cheaper in Ireland?](https://compound.ie/news/oil-prices-fall-december-2026-petrol-diesel-ireland/) — **Wealth**
 - [Okta’s operating profit more than quadrupled. What explains the increase?](https://compound.ie/wealth/okta-operating-profit-stock-compensation/) — **Wealth**
+- [One in Five Irish Shoppers Plan to Borrow for Christmas: What a €691 Balance Means for January](https://compound.ie/news/christmas-spending-ireland-2026/) — **Wealth**
 - [One in Four Irish Pupils Used Back-to-School Support: What Families Can Check](https://compound.ie/news/irish-school-family-supports-cso-2026/) — **Wealth**
 - [One in Seven Irish Adults Now Receive Financial Help From Family](https://compound.ie/news/family-financial-support-ireland-2026/) — **Wealth**
 - [onsemi's Margins Are Recovering. How Much Is AI Doing?](https://compound.ie/wealth/onsemi-margin-recovery-ai-data-centre/) — **Wealth**
