@@ -24,7 +24,7 @@
       "company": "ASML Holding",
       "official_source": "https://www.asml.com/en/investors/financial-results",
       "regulatory": "SEC verified issuer: ASML HOLDING NV (937966)",
-      "official_source_status": "Unavailable; retry next run: HTTP Error 403: Forbidden"
+      "official_source_status": "Unavailable; retry next run: HTTP Error 404: Not Found"
     },
     "005930-ks": {
       "company": "Samsung Electronics",
