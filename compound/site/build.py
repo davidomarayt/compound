@@ -1198,7 +1198,7 @@ def select_latest_finance_articles(articles: list, limit: int = 4) -> list:
     """
     eligible = (
         article for article in articles
-        if article.pillar == "wealth" and "automated-earnings" not in article.tags
+        if article.pillar == "wealth" and "automated-earnings" not in article.tags and "news" not in article.tags
     )
     return sorted(eligible, key=lambda article: (article.date, article.slug), reverse=True)[:limit]
 
