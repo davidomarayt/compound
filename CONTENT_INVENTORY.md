@@ -813,7 +813,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Super Bowl 2027 Prize Money: How Much Will Winning and Losing Players Get?](https://compound.ie/sport/american-football/super-bowl-2027-player-prize-money/)
 - [Tennis prize money rankings 2026: ATP and WTA highest earners](https://compound.ie/sport/tennis/tennis-prize-money-rankings-2026/)
 - [Tyson Fury vs Anthony Joshua Prize Money: What Is Confirmed About the Fight Purse?](https://compound.ie/sport/boxing/tyson-fury-anthony-joshua-fight-purse/)
-- [UFC 335 Fighter Payouts: What We Know About Oliveira vs Lopes Earnings](https://compound.ie/sport/mma/ufc-335-fighter-payouts-oliveira-lopes/)
+- [UFC 335 Prize Money: How Much Did Each Fighter Earn?](https://compound.ie/sport/mma/ufc-335-fighter-payouts-oliveira-lopes/)
 - [Visa Enters Professional Cycling With Red Bull–BORA–hansgrohe Deal](https://compound.ie/sport/business/visa-red-bull-bora-hansgrohe-sponsorship-2027/)
 - [What Were Ireland’s Biggest Sports Search Trends in 2026? Google’s Top 10 Revealed](https://compound.ie/sport/football/most-searched-sports-ireland-2026/)
 - [World Darts Championship 2027: Irish players, fixtures and prize money](https://compound.ie/sport/darts/irish-players-world-darts-championship-2027-fixtures-prize-money/)
