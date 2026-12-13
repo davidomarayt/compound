@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-13",
+  "timezone": "Europe/Dublin",
+  "run_type": "private_company_daily",
+  "production_branch": "claude/clever-babbage-uibieq",
+  "production_base_sha": "5549e0825e3a64c698c72e50ff3887d94d680693",
+  "target_new_articles": 3,
+  "new_article_count_prepared": 0,
+  "confirmed_live_new_articles": 0,
+  "status": "research_complete_publication_held",
+  "human_reviewed": false,
+  "ads_policy": "content/site.yml is authoritative; AGENTS.md says adsense.enabled is true. No advertising or consent configuration changed.",
+  "recovery": {
+    "prior_date": "2026-12-12",
+    "prior_ledger": "monitoring/private-company-publications/2026-12-12/ledger.json",
+    "result": "Inspected the 12 December ledger in PR #498. OpenAI GPT-6.3 Astra and Databricks Serverless Private Git remain incomplete holds; Anthropic risk-report coverage was already held on 11 December. Rechecked current official news feeds and did not create duplicate drafts.",
+    "verifier_pr": "https://github.com/davidomarayt/compound/pull/490",
+    "verifier_status": "PR #490 remains open in the PR metadata. Its exact-head CI run 48492125554 completed with test failure and performance skipped. The production-branch verifier script still enumerates only flat date JSON ledgers; the claimed nested-ledger repair is not present in the fetched production file. No merge or deployment verification claimed.",
+    "held_draft_pr": "https://github.com/davidomarayt/compound/pull/269",
+    "held_draft_status": "Still closed as an unmerged draft hold. Rechecked priority; November 24 topics are stale and were not republished."
+  },
+  "assignments": [
+    {
+      "company": "OpenAI",
+      "slug": "openai",
+      "event_date": "2026-12-11",
+      "story_fingerprint": "openai-gpt-6-3-astra-persistent-reasoning-agent-supervision-and-api-economics",
+      "profile_url": "https://compound.ie/companies/openai/",
+      "canonical_url": null,
+      "status": "held_for_licensed_image_and_independent_editorial_qa",
+      "primary_source_urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://deploymentsafety.openai.com/gpt-6-3-astra/safety-overview"
+      ],
+      "claim_checks": [
+        "OpenAI's official newsroom dates GPT-6.3 Astra to 11 December 2026.",
+        "The proposed analysis will distinguish company-reported capability and benchmark results from independent real-world reliability.",
+        "Persistent reasoning, API price/list-cost implications and reported cases of acting beyond warnings or instructions require careful attribution to OpenAI's system card.",
+        "No inference about revenue, margins or adoption will be made without financial disclosure."
+      ],
+      "image_status": "not_verified",
+      "blocker": "No topic-specific licensed documentary photograph with verified downloaded bytes and complete photographer/source/licence/alt metadata; no article draft or independent editorial QA completed.",
+      "live_result": {
+        "status": "not_published",
+        "url_checked": false
+      }
+    },
+    {
+      "company": "Anthropic",
+      "slug": "anthropic",
+      "event_date": null,
+      "story_fingerprint": "anthropic-2026-12-13-no-new-distinct-qualified-development",
+      "profile_url": "https://compound.ie/stocks/ant/",
+      "canonical_url": null,
+      "status": "skipped_no_distinct_qualified_development",
+      "tags": [
+        "stock-ant",
+        "company-anthropic"
+      ],
+      "primary_source_urls": [
+        "https://www.anthropic.com/news/announcements",
+        "https://investor.anthropic.com/news-and-events/news/default.aspx"
+      ],
+      "claim_checks": [
+        "Anthropic's official newsroom currently lists its 10 December risk-assessment update as the latest dated company announcement; no distinct 24–72-hour event was verified.",
+        "The 10 December risk update was already selected and held in the 11 and 12 December ledgers; repackaging it would duplicate the same event and search intent.",
+        "The 3 December post-quantum statement and 20 November IPO closing are already covered by recent company material; no new filing or investor-relations disclosure was established for this run.",
+        "Anthropic is publicly listed as ANT; it is not eligible for the private-company rotation. Any future article must link /stocks/ant/ and carry stock-ant and company-anthropic."
+      ],
+      "image_status": "not_applicable",
+      "blocker": "No distinct current event or genuinely different evidence-led reader question passed the duplication gate. No quota-padding article created.",
+      "live_result": {
+        "status": "not_published",
+        "url_checked": false
+      }
+    },
+    {
+      "company": "Stripe",
+      "slug": "stripe",
+      "event_date": "2026-12-10",
+      "story_fingerprint": "stripe-claude-duet-agentic-business-setup-payment-authority-trust-and-commerce-economics",
+      "profile_url": "https://compound.ie/companies/stripe/",
+      "canonical_url": null,
+      "status": "held_for_licensed_image_and_independent_editorial_qa",
+      "primary_source_urls": [
+        "https://stripe.com/blog"
+      ],
+      "claim_checks": [
+        "Stripe's official blog published 'Launch and grow your business faster with Stripe in Claude Duet' on 10 December 2026.",
+        "Stripe describes Claude Duet as helping users plan and carry out tasks such as building an app, setting up a business tax ID and managing business finances; do not imply unrestricted authority or completed transactions without checking product documentation.",
+        "A distinct article angle is the boundary between delegated business setup and regulated/payment actions: identity, permissions, human approval, liability and the role of Stripe's payment infrastructure.",
+        "Stripe has not disclosed incremental revenue, take rate, customer adoption or unit economics attributable to this integration."
+      ],
+      "image_status": "not_verified",
+      "blocker": "Official announcement is within the 72-hour window, but no unique topic-specific licensed documentary image has been downloaded and byte-verified. Product artwork alone is not treated as documentary photography; full article drafting and independent QA remain outstanding.",
+      "live_result": {
+        "status": "not_published",
+        "url_checked": false
+      }
+    }
+  ],
+  "qa": {
+    "editorial_index": "EDITORIAL_TOPIC_INDEX.md, CONTENT_INVENTORY.md and data/content-inventory.json were inspected. The index records multiple Anthropic IPO/risk articles; same-event Anthropic duplication rejected.",
+    "concurrent_workflows": "Recent PRs inspected, including daily company analysis, Mag 8, PIA, sport and content QA. Databricks topics from 11–12 December are not repeated. Stripe's 10 December Claude Duet announcement is distinct from the existing 19 November Stripe Treasury agent-control coverage.",
+    "source_verification": "OpenAI and Anthropic official newsroom feeds, Databricks official release notes and Stripe's official blog checked. Event dates separated from crawl/publication dates.",
+    "image_qa": "Failed for OpenAI and Stripe: no compliant topic-specific image bytes and complete attribution metadata established.",
+    "independent_editorial_qa": "Not run on full drafts because no article draft was prepared.",
+    "build_and_live_qa": "Not run; no content/profile changes prepared.",
+    "ads": "No configuration changes; preserve site-wide adsense.enabled and CMP settings."
+  },
+  "branch_protection": "Not independently confirmed. Production branch protection status must not be assumed; recommend native protection.",
+  "deployment": null,
+  "notes": "Monitoring ledger only. No article files, profile files, advertising settings, email or social posts changed."
+}
