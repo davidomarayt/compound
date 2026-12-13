@@ -71,7 +71,7 @@ milestones:
     date_label: '8 December 2026'
     summary: 'During Seanad consideration, the Government moved an amendment proposing that a qualifying provider collect the applicant’s name, permanent address including Eircode, PPSN and date of birth, submit those details to Revenue before opening, and receive Revenue notification before opening the account. This is a proposed amendment, not enacted law.'
     source_label: 'Oireachtas: Seanad debate record and recommendations'
-    source_url: 'https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/seanad/6/amendment/creamList/eng/b98b26d-cl.pdf'
+    source_url: 'https://data.oireachtas.ie/akn/ie/debateRecord/seanad/2026-12-08/debate/mul%40/main.xml'
   - id: enacted-law
     title: 'Final law and commencement'
     state: unverified
