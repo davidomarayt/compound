@@ -1190,7 +1190,7 @@ def related(article: Article, all_articles: list[Article], n: int = 3) -> list[A
     return selected
 
 
-def select_latest_finance_articles(articles: list, limit: int = 3) -> list:
+def select_latest_finance_articles(articles: list, limit: int = 4) -> list:
     """Display the newest Wealth articles, regardless of their publishing workflow.
 
     Include news and company research; exclude archived per-quarter earnings pages.
