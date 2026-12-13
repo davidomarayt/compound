@@ -15,9 +15,9 @@ meta_description: "One in five Irish shoppers plan to borrow for Christmas 2026,
 tags: ["news", "ireland", "personal-finance", "christmas", "borrowing", "household-debt"]
 image: "/static/images/evergreen/christmas-spending-ireland-2026.jpg"
 social_image: "/static/images/evergreen/christmas-spending-ireland-2026.jpg"
-image_alt: "Christmas shoppers walking along Henry Street in Dublin, photographed on 13 December 2010."
-image_credit: "Eric Jones / Geograph Britain and Ireland via Wikimedia Commons, CC BY-SA 2.0. Archival photograph taken 13 December 2010; cropped and resized for publication."
-image_source: "https://commons.wikimedia.org/wiki/File:Christmas_Shoppers_in_Henry_Street_-_geograph.org.uk_-_2199344.jpg"
+image_alt: "Christmas shopping in Dublin in December 2016."
+image_credit: "Giuseppe Milo, Xmas shopping – Dublin, Ireland / Flickr via Wikimedia Commons. CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Archival photograph, 17 December 2016. Resized for publication."
+image_source: "https://commons.wikimedia.org/wiki/File:Xmas_shopping_-_Dublin,_Ireland_-_Color_street_photography_(31553960042).jpg"
 require_pinned_hero: true
 related_tools: ["savings-goal-calculator", "loan-repayment-calculator"]
 sources:
