@@ -6,7 +6,7 @@
 <meta property="og:type" content="website"><meta property="og:title" content="Irish Research Funding Tracker | Compound"><meta property="og:description" content="Who gets Irish and EU research money: universities, companies and regions, charted from official open data."><meta property="og:url" content="{{ site_url }}{{ hub.url }}"><meta name="twitter:card" content="summary">
 <script type="application/ld+json">{{ schema|tojson }}</script>
 {% endblock %}
-{% block post_styles %}<link rel="stylesheet" href="/static/funding.css?v=2">{% endblock %}
+{% block post_styles %}<link rel="stylesheet" href="/static/funding.css?v=3">{% endblock %}
 {% block content %}
 <nav class="breadcrumbs fd-breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Research funding</span></nav>
 <article class="fd-page">
@@ -62,7 +62,7 @@
 <h3>By funding programme</h3>
 <div class="fd-bars" role="list">{% for b in hub.ri.top_programmes %}<div class="fd-bar-row" role="listitem"><span class="fd-bar-name">{{ b.name }}</span><span class="fd-bar-track" aria-hidden="true"><span style="width:{{ b.pct }}%" title="{{ b.name }}: {{ b.money }}, {{ b.awards }} awards"></span></span><span class="fd-bar-value">{{ b.money }} <span class="fd-soft">· {{ b.awards }}</span></span></div>{% endfor %}</div>
 <h3>The ten largest awards</h3>
-<div class="fd-table-wrap"><table class="fd-table"><thead><tr><th scope="col">Project</th><th scope="col">Institution</th><th scope="col">Programme</th><th scope="col" class="num">Committed</th></tr></thead><tbody>{% for a in hub.ri.largest %}<tr><th scope="row">{{ a.title or "Untitled in source" }}</th><td>{{ a.body }}</td><td>{{ a.programme }}</td><td class="num">{{ a.money }}</td></tr>{% endfor %}</tbody></table></div>
+<div class="fd-table-wrap"><table class="fd-table"><thead><tr><th scope="col">Project</th><th scope="col">Institution</th><th scope="col">Programme</th><th scope="col" class="num">Committed</th></tr></thead><tbody>{% for a in hub.ri.largest %}<tr><th scope="row">{% if a.url %}<a href="{{ a.url }}">{{ a.title or "Untitled in source" }}</a>{% else %}{{ a.title or "Untitled in source" }}{% endif %}</th><td>{{ a.body }}</td><td>{{ a.programme }}</td><td class="num">{{ a.money }}</td></tr>{% endfor %}</tbody></table></div>
 <p class="fd-note">Figures are commitments over the life of each award, not payments, and the number after each amount is the count of awards. The file also holds {{ hub.ri.negatives|length }} negative entries totalling {{ hub.ri.negative_money }}, which the source does not explain; they are listed separately and left out of these totals. <a href="{{ hub.ri_url }}">Browse every award →</a></p></section>
 
 <section class="fd-section" id="agriculture"><h2>Department of Agriculture research awards</h2>

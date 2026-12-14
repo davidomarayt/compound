@@ -270,13 +270,115 @@ def dafm(src):
             "call_years": sorted({int(r["Call Year"]) for r in rows}), "by_body": fmt(by_body), "by_programme": fmt(by_programme)}
 
 
+SCHEMES = {
+    "RIA": "Research and Innovation Action", "IA": "Innovation Action", "CSA": "Coordination and Support Action",
+    "HORIZON-RIA": "Research and Innovation Action", "HORIZON-IA": "Innovation Action", "HORIZON-CSA": "Coordination and Support Action",
+    "HORIZON-JU-RIA": "Joint Undertaking Research and Innovation Action", "HORIZON-JU-IA": "Joint Undertaking Innovation Action",
+    "HORIZON-JU-CSA": "Joint Undertaking Coordination and Support Action",
+    "HORIZON-ERC": "European Research Council grant", "HORIZON-ERC-SYG": "European Research Council Synergy Grant",
+    "HORIZON-ERC-POC": "European Research Council Proof of Concept grant",
+    "ERC-STG": "European Research Council Starting Grant", "ERC-COG": "European Research Council Consolidator Grant",
+    "ERC-ADG": "European Research Council Advanced Grant", "ERC-POC": "European Research Council Proof of Concept grant",
+    "ERC-SG": "European Research Council Starting Grant", "ERC-AG": "European Research Council Advanced Grant",
+    "HORIZON-TMA-MSCA-DN": "Marie Sklodowska-Curie Doctoral Network", "HORIZON-TMA-MSCA-PF-EF": "Marie Sklodowska-Curie Postdoctoral Fellowship",
+    "HORIZON-TMA-MSCA-PF-GF": "Marie Sklodowska-Curie Postdoctoral Fellowship (Global)",
+    "HORIZON-TMA-MSCA-SE": "Marie Sklodowska-Curie Staff Exchange", "MSCA-ITN": "Marie Sklodowska-Curie Innovative Training Network",
+    "MSCA-RISE": "Marie Sklodowska-Curie Research and Innovation Staff Exchange",
+    "ERC-SyG": "European Research Council Synergy Grant", "MSCA-IF": "Marie Sklodowska-Curie Individual Fellowship",
+    "MSCA-IF-EF-ST": "Marie Sklodowska-Curie Individual Fellowship", "MSCA-ITN-ETN": "Marie Sklodowska-Curie Innovative Training Network",
+    "MSCA-ITN-EJD": "Marie Sklodowska-Curie Innovative Training Network (joint doctorate)",
+    "MSCA-COFUND": "Marie Sklodowska-Curie co-funded programme", "HORIZON-TMA-MSCA-Cofund-P": "Marie Sklodowska-Curie co-funded programme",
+    "HORIZON-TMA-MSCA-Cofund-D": "Marie Sklodowska-Curie co-funded programme",
+    "HORIZON-TMA-MSCA-DN-JD": "Marie Sklodowska-Curie Doctoral Network (joint doctorate)",
+    "SME-1": "SME Instrument Phase 1", "SME-2": "SME Instrument Phase 2", "CP": "Collaborative Project", "CP-FP": "Collaborative Project",
+}
+COUNTRY_EXTRA = {"US": "United States", "CA": "Canada", "AU": "Australia", "JP": "Japan", "KR": "South Korea", "CN": "China",
+                 "IN": "India", "BR": "Brazil", "ZA": "South Africa", "UA": "Ukraine", "NZ": "New Zealand", "SG": "Singapore",
+                 "MX": "Mexico", "AR": "Argentina", "CL": "Chile", "KE": "Kenya", "NG": "Nigeria", "EG": "Egypt", "MA": "Morocco",
+                 "TN": "Tunisia", "AL": "Albania", "MK": "North Macedonia", "BA": "Bosnia and Herzegovina", "ME": "Montenegro",
+                 "MD": "Moldova", "GE": "Georgia", "AM": "Armenia", "XK": "Kosovo", "UG": "Uganda", "TZ": "Tanzania", "GH": "Ghana",
+                 "ET": "Ethiopia", "SN": "Senegal", "RW": "Rwanda", "TH": "Thailand", "VN": "Vietnam", "ID": "Indonesia", "PK": "Pakistan"}
+LOWER = {"OF", "AND", "THE", "FOR", "IN", "AN", "UM", "NA", "DE", "LA", "LE", "DU", "DES", "DI", "DEL", "DELLA", "DER", "DAS", "VAN",
+         "VON", "ET", "Y", "E", "EN", "ZU", "A", "AL", "DO", "DA", "DOS", "LES", "EL", "UND", "SUR", "POUR", "OU"}
+
+
+def display_name(name: str) -> str:
+    """Readable form of a legal name: canonical institution names where known, otherwise tidy case."""
+    label, _ = canon(name)
+    if label:
+        return label
+    name = name.strip()
+    if name != name.upper():
+        return name
+    out = []
+    for i, w in enumerate(name.split()):
+        bare = re.sub(r"[^A-Za-z]", "", w)
+        if i and bare in LOWER:
+            out.append(w.lower())
+        elif len(bare) >= 2 and not re.search(r"[AEIOUY]", bare) or bare in {"TNO", "VTT", "DLR", "CSIC", "INRIA", "CEA", "AIT", "ETH", "EPFL", "KTH", "SINTEF", "IBM", "TU", "UCL", "UK", "EU", "AG", "GMBH", "SA", "SL", "BV", "NV", "AB", "AS", "OY", "SRL", "SPA", "SAS", "CNR", "INSERM", "IMEC", "KIT", "DTU", "NTNU", "VU", "UZH"}:
+            out.append(w)
+        else:
+            out.append(w.capitalize() if "'" not in w else w[0] + w[1:].lower())
+    return " ".join(out)
+
+
+def eu_projects(src, wanted):
+    """Full detail for each (programme label, project id) in `wanted`, from the CORDIS bulk files."""
+    out = {}
+    for key, label, period, filename in FRAMEWORKS:
+        ids = {pid for prog, pid in wanted if prog == label}
+        if not ids:
+            continue
+        zf = zipfile.ZipFile(src / filename)
+        projects = {p["id"]: p for p in read_csv(zf, "project.csv") if p["id"] in ids}
+        partners = collections.defaultdict(list)
+        for o in read_csv(zf, "organization.csv"):
+            if o["projectID"] in ids:
+                partners[o["projectID"]].append(o)
+        topics = collections.defaultdict(list)
+        for t in read_csv(zf, "topics.csv"):
+            if t["projectID"] in ids:
+                topics[t["projectID"]].append({"code": t["topic"].strip(), "title": t["title"].strip()})
+        fields = collections.defaultdict(list)
+        for v in read_csv(zf, "euroSciVoc.csv"):
+            if v["projectID"] in ids:
+                top = v["euroSciVocPath"].split("/")[0].strip()
+                if top and top not in fields[v["projectID"]]:
+                    fields[v["projectID"]].append(top)
+        for pid, p in projects.items():
+            rows = []
+            for o in sorted(partners[pid], key=lambda o: int(o["order"] or 999)):
+                ec = num(o["ecContribution"])
+                rows.append({"name": display_name(o["name"]), "country": o["country"],
+                             "role": o["role"], "type": ORG_TYPES.get(o["activityType"], "Other"),
+                             "eur": None if ec is None else round(ec)})
+            scheme = (p.get("fundingScheme") or "").strip()
+            out[f"{label}|{pid}"] = {
+                "id": pid, "programme": label, "acronym": p["acronym"].strip(), "title": " ".join(p["title"].split()),
+                "status": {"SIGNED": "Ongoing", "CLOSED": "Completed", "TERMINATED": "Terminated"}.get(p["status"], p["status"].title()),
+                "start": p["startDate"], "end": p["endDate"], "signed": p.get("ecSignatureDate", ""),
+                "total_cost": None if num(p["totalCost"]) is None else round(num(p["totalCost"])),
+                "ec_max": None if num(p["ecMaxContribution"]) is None else round(num(p["ecMaxContribution"])),
+                "scheme_code": scheme, "scheme": SCHEMES.get(scheme, ""), "call": (p.get("masterCall") or "").strip(),
+                "topics": topics[pid][:3], "fields": fields[pid][:4], "partners": rows,
+                "doi": (p.get("grantDoi") or "").strip()}
+    return out
+
+
 def main():
     src, checked = Path(sys.argv[1]), sys.argv[2]
-    data = {"checked": checked, "eu": cordis(src), "research_ireland": research_ireland(src), "dafm": dafm(src)}
-    out = Path(__file__).resolve().parents[1] / "content" / "funding" / "data.json"
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
-    print(out, out.stat().st_size)
+    eu = cordis(src)
+    data = {"checked": checked, "eu": eu, "research_ireland": research_ireland(src), "dafm": dafm(src)}
+    root = Path(__file__).resolve().parents[1] / "content" / "funding"
+    root.mkdir(parents=True, exist_ok=True)
+    wanted = {(t["programme"], t["id"]) for i in eu["institutions"] for t in i["top_projects"]}
+    projects = eu_projects(src, wanted)
+    if len(projects) != len(wanted):
+        raise ValueError(f"Missing CORDIS projects: {sorted(wanted - {(p['programme'], p['id']) for p in projects.values()})[:5]}")
+    for name, payload in (("data.json", data), ("projects.json", {"checked": checked, "eu": projects})):
+        path = root / name
+        path.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+        print(path, path.stat().st_size)
 
 
 if __name__ == "__main__":

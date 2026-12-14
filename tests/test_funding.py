@@ -4,7 +4,8 @@ import re
 
 from compound.config import load_settings
 from compound.site import build
-from compound.site.funding import EU_URL, HUB_URL, RI_URL, eur, funding_schema, institution_answer, load_funding
+from compound.site.funding import (EU_URL, HUB_URL, RI_URL, eu_project_answer, eur, funding_schema, institution_answer,
+                                  load_funding, ri_award_answer)
 
 
 def _hub():
@@ -67,3 +68,30 @@ def test_institution_pages_render_and_reconcile():
         assert html.count("<h1>") == 1 and "FAQPage" in html and f'{settings.site_base_url}{inst["url"]}' in html
         for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
             json.loads(block)
+
+
+def test_project_pages_render_and_link():
+    settings, hub = _hub()
+    env = build._env(settings)
+    eu, ri = hub["eu_projects"], hub["ri_awards"]
+    urls = [p["url"] for p in (*eu.values(), *ri.values())]
+    assert len(eu) >= 100 and len(ri) >= 100 and len(set(urls)) == len(urls)
+    for inst in hub["institution_pages"]:
+        assert all(t["page_url"] in urls for t in inst["top_projects"])
+        assert all(a["url"] in urls for a in inst["ri_awards"])
+    assert all(a["url"] in urls for a in hub["ri"]["largest"])
+    for kind, tpl, answer in ((eu, "funding_project_eu.html", eu_project_answer), (ri, "funding_project_ri.html", ri_award_answer)):
+        for p in kind.values():
+            html = env.get_template(tpl).render(
+                title=p["title"], pillar="wealth", hub=hub, proj=p, answer=answer(p), description=answer(p, short=True),
+                schema=funding_schema(hub, settings.site_base_url, p["url"], p["title"], p["faqs"], dataset=False))
+            assert html.count("<h1>") == 1 and "FAQPage" in html and f'{settings.site_base_url}{p["url"]}' in html
+            for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
+                json.loads(block)
+
+
+def test_project_data_has_no_abstracts_or_people():
+    settings, _ = _hub()
+    raw = json.loads((settings.content_dir / "funding" / "projects.json").read_text(encoding="utf-8"))["eu"]
+    banned = {"objective", "teaser", "abstract", "contactPerson", "principalInvestigator"}
+    assert all(not banned & set(p) for p in raw.values())

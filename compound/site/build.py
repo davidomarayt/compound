@@ -41,7 +41,7 @@ from compound.site.earnings_seo import PRIORITY as EARNINGS_SEO_PRIORITY, ORDER 
 PILLARS = ["health", "wealth", "happiness", "sport"]
 PILLAR_LABELS = {"wealth": "Wealth", "health": "Health", "happiness": "Life", "sport": "Sport"}
 PILLAR_PUBLIC_SLUGS = {"wealth": "wealth", "health": "health", "happiness": "life", "sport": "sport"}
-from compound.site.funding import EU_URL as FUNDING_EU_URL, HUB_URL as FUNDING_URL, RI_URL as FUNDING_RI_URL, eur as funding_eur, funding_schema, institution_answer, load_funding
+from compound.site.funding import EU_URL as FUNDING_EU_URL, HUB_URL as FUNDING_URL, RI_URL as FUNDING_RI_URL, eur as funding_eur, eu_project_answer, funding_schema, institution_answer, load_funding, ri_award_answer
 from compound.site.prize_money import HUB_URL as PRIZE_MONEY_URL, event_faqs, load_prize_money
 from compound.site.sport import (SPORT_CATEGORIES, SPORT_CATEGORY_BY_SLUG, SPORT_FINANCE_TAGS,
                                  sport_article_url, sport_category_for)
@@ -1313,7 +1313,7 @@ def build_site(settings: Settings) -> dict:
             raise ValueError(f"Prize money routes conflict with existing pages: {sorted(conflict)}")
         reserved.update(prize_urls)
     if funding:
-        funding_urls = {FUNDING_URL, FUNDING_EU_URL, FUNDING_RI_URL, *(i["url"] for i in funding["institution_pages"])}
+        funding_urls = {FUNDING_URL, FUNDING_EU_URL, FUNDING_RI_URL, *(i["url"] for i in funding["institution_pages"]), *(x["url"] for x in funding["eu_projects"].values()), *(x["url"] for x in funding["ri_awards"].values())}
         if conflict := funding_urls.intersection(reserved | {pg.url for pg in pages}):
             raise ValueError(f"Funding routes conflict with existing pages: {sorted(conflict)}")
         reserved.update(funding_urls)
@@ -1980,6 +1980,12 @@ def build_site(settings: Settings) -> dict:
                 title=f'{inst["name"]} research funding', pillar="wealth", hub=funding, inst=inst,
                 answer=institution_answer(inst), description=institution_answer(inst, short=True),
                 schema=funding_schema(funding, settings.site_base_url, inst["url"], f'{inst["name"]} research funding', inst["faqs"])))
+        for kind, tpl, answer in (("eu_projects", "funding_project_eu.html", eu_project_answer), ("ri_awards", "funding_project_ri.html", ri_award_answer)):
+            for proj in funding[kind].values():
+                _write(out / proj["url"].strip("/") / "index.html", env.get_template(tpl).render(
+                    title=proj["title"], pillar="wealth", hub=funding, proj=proj,
+                    answer=answer(proj), description=answer(proj, short=True),
+                    schema=funding_schema(funding, settings.site_base_url, proj["url"], proj["title"], proj["faqs"], dataset=False)))
     for p in PILLARS:
         if p == "sport":
             _write(out / "sport" / "index.html", env.get_template("sport_hub.html").render(
@@ -2479,7 +2485,7 @@ def build_site(settings: Settings) -> dict:
         sitemap_entries.extend((settings.site_base_url + s["url"], prize_money["checked"]) for s in prize_money["sports"])
         sitemap_entries.extend((settings.site_base_url + e["url"], e["checked"]) for e in prize_money["events"])
     if funding:
-        sitemap_entries.extend((settings.site_base_url + url, funding["checked"]) for url in (FUNDING_URL, FUNDING_EU_URL, FUNDING_RI_URL, *(i["url"] for i in funding["institution_pages"])))
+        sitemap_entries.extend((settings.site_base_url + url, funding["checked"]) for url in (FUNDING_URL, FUNDING_EU_URL, FUNDING_RI_URL, *(i["url"] for i in funding["institution_pages"]), *(x["url"] for x in funding["eu_projects"].values()), *(x["url"] for x in funding["ri_awards"].values())))
     if conditions:
         sitemap_entries.append((settings.site_base_url + CONDITIONS_URL, conditions["checked"]))
         sitemap_entries.extend(
