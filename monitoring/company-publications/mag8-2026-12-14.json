@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-14",
+  "timezone": "Europe/Dublin",
+  "series": "mag8",
+  "company": "Microsoft Corporation",
+  "ticker": "MSFT",
+  "status": "pr_open",
+  "new_articles_published": 0,
+  "canonical_updates_published": 0,
+  "article_path": "content/wealth/microsoft-openai-revenue-receivables-stake.md",
+  "canonical_url": "https://compound.ie/wealth/microsoft-openai-revenue-receivables-stake/",
+  "article_sha256": "88eb94cc0994c138058091b2f4d4162fe7f3c003838bd4e10687d227321515a7",
+  "story_fingerprint": "MSFT-2026-Q1FY27-OpenAI-related-party-revenue-receivable-equity-method-GAAP-vs-adjusted",
+  "selection": "Microsoft was least recently featured in the published Mag 8 sequence (2 Dec); holds on 11-13 Dec (open audit PRs 497, 505, 513) were not counted as publications. 14 Dec morning/afternoon company batch (Wealthfront, Planet Labs) and private-company run distinct. No other Mag 8 or legacy Mag 7 record for 14 Dec.",
+  "duplicate_checks": [
+    "Existing Microsoft pages (backlog timing, AI capex cash flow, EPS/share count, Xbox, Essex power, stock guide) do not mention OpenAI related-party revenue, receivables or equity-method result.",
+    "Open PRs inspected; none concerns Microsoft/OpenAI financial analysis."
+  ],
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+    "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast"
+  ],
+  "claim_checks": [
+    "10-Q Note 1: ~24% as-converted interest; Q3 revenue from OpenAI arrangements incl. revenue-sharing $10.0bn; AR $7.2bn (30 Sep) vs $6.0bn (30 Jun); funding commitments $13.0bn, $12.0bn funded.",
+    "Balance sheet: AR $62,084m (30 Sep) vs $80,876m (30 Jun); revenue $92,279m. Ratios 10.84%, 11.60%, 7.42%; 7.2/10.0x92=66 days; 62.084/92.279x92=62 days (Compound calculations).",
+    "Release/10-Q non-GAAP table: OpenAI pre-tax gain $272m vs loss $4,061m; after-tax +207 vs -3,086; NI 36,629 vs 27,747 (+32%); adjusted 36,422 vs 30,833 (+18%); EPS 4.92/4.89 vs 3.72/4.13; swing 3,293.",
+    "Not claimed: OpenAI revenue is Azure-only; receivable overdue/impaired; September 2025 OpenAI receivable (not disclosed)."
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_Microsoft_West_Campus_August_2009.jpg",
+    "creator": "Jelson25",
+    "license": "Public domain (author release)",
+    "capture_date": "2009-08-03",
+    "archival": true,
+    "qa": "1920px download cropped to 1600x900 and inspected; Microsoft Redmond west campus; not previously used in repo."
+  },
+  "editorial_qa": {
+    "human_reviewed": false,
+    "tests": "internal links, single H1, social dimensions passed locally"
+  },
+  "publication_state": "pr_open",
+  "verified_live": false
+}
