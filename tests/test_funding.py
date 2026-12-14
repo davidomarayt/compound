@@ -75,11 +75,11 @@ def test_project_pages_render_and_link():
     env = build._env(settings)
     eu, ri = hub["eu_projects"], hub["ri_awards"]
     urls = [p["url"] for p in (*eu.values(), *ri.values())]
-    assert len(eu) >= 100 and len(ri) >= 100 and len(set(urls)) == len(urls)
+    assert len(eu) >= 100 and len(ri) == len(hub["ri"]["awards"]) >= 1000 and len(set(urls)) == len(urls)
     for inst in hub["institution_pages"]:
         assert all(t["page_url"] in urls for t in inst["top_projects"])
         assert all(a["url"] in urls for a in inst["ri_awards"])
-    assert all(a["url"] in urls for a in hub["ri"]["largest"])
+    assert all(a["url"] in urls for a in hub["ri"]["awards"])
     for kind, tpl, answer in ((eu, "funding_project_eu.html", eu_project_answer), (ri, "funding_project_ri.html", ri_award_answer)):
         for p in kind.values():
             html = env.get_template(tpl).render(

@@ -240,7 +240,7 @@ def eu_project_faqs(p: dict) -> list[tuple[str, str]]:
 
 
 def ri_award_pages(ri: dict, institution_pages: list[dict]) -> dict:
-    """One page per Research Ireland award shown on an institution page. Only fields in the published file are used."""
+    """One page per Research Ireland award in the commitments file. Only fields in the published file are used."""
     inst_url = {p["name"]: p["url"] for p in institution_pages}
     by_programme: dict = {}
     for a in ri["awards"]:
@@ -248,12 +248,7 @@ def ri_award_pages(ri: dict, institution_pages: list[dict]) -> dict:
     related: dict = {}
     for n in ri["negatives"]:
         related.setdefault(n["id"].split("(N)")[0].strip(), []).append(n)
-    selected = {}
-    for inst in institution_pages:
-        for a in inst["ri_awards"]:
-            selected[a["id"]] = a
-    for a in sorted(ri["awards"], key=lambda x: -x["eur"])[:10]:
-        selected.setdefault(a["id"], a)
+    selected = {a["id"]: a for a in ri["awards"]}
     pages = {}
     for aid, a in selected.items():
         siblings = by_programme[a["programme"]]
@@ -288,9 +283,10 @@ def ri_award_faqs(p: dict) -> list[tuple[str, str]]:
     faqs.append(("Is that the amount paid out?",
                  "No. It is the amount committed over the life of the award, as published by Research Ireland. It is not a record of payments, "
                  "and it covers every cost the award supports, not a single person's income."))
-    faqs.append(("How does it compare with similar awards?",
-                 f"It is the {_ordinal(p['rank'])} of {p['prog_count']} awards in the {p['programme']} programme in the file. "
-                 f"The median award in that programme is {p['prog_median']}."))
+    if p["prog_count"] > 1:
+        faqs.append(("How does it compare with similar awards?",
+                     f"It is the {_ordinal(p['rank'])} of {p['prog_count']} awards in the {p['programme']} programme in the file. "
+                     f"The median award in that programme is {p['prog_median']}."))
     if p["negatives"]:
         n = p["negatives"][0]
         faqs.append(("Why does the source list a negative amount for this project?",
