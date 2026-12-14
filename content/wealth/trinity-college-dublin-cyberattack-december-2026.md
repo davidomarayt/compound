@@ -13,7 +13,7 @@ author: "Compound Research"
 summary: "Trinity College Dublin says it has contained an external cybersecurity incident that disrupted university systems over the weekend. Exams are proceeding, most key services have returned and the university says there is no evidence that data was compromised."
 meta_description: "Trinity College Dublin cyberattack update: find out what systems were affected, whether student data was compromised, which services are restored and if December exams are going ahead."
 tags: ["news","ireland","education","cybersecurity","cyberattack","Trinity College Dublin","students"]
-news_image_query: "Trinity College Dublin historic Front Square campus exterior Ireland"
+news_image_query: "Trinity College Dublin Front Square campus exterior university buildings Dublin Ireland"
 sources:
   - title: "Trinity College Dublin — official cybersecurity incident update, updated 14 December 2026"
     url: "https://www.tcd.ie/news_events/articles/2026/update-service/"
