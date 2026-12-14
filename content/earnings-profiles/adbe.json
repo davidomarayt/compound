@@ -2,33 +2,37 @@
   "cik": 796343,
   "company": "Adobe Inc.",
   "latest": {
-    "accession": "0000796343-26-000156",
-    "filed": "2026-09-22",
-    "form": "10-Q",
-    "fp": "Q3",
     "fy": 2026,
+    "fp": "FY",
+    "period_end": "2026-11-27",
+    "filed": "2026-12-09",
+    "form": "8-K",
+    "accession": "0000796343-26-000177",
+    "source": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
+    "notes": [
+      "Fiscal 2026 figures are from Adobe's 9 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the audited Form 10-K has not yet been filed.",
+      "Fourth-quarter revenue was $6,866 million (prior year $6,194 million), GAAP net income $1,865 million (prior year $1,856 million) and GAAP diluted EPS $4.80 (prior year $4.45). GAAP figures only; non-GAAP measures are not used."
+    ],
     "metrics": {
-      "diluted_eps": {
-        "current": 4.62,
-        "prior_year": 4.18,
-        "tag": "EarningsPerShareDiluted",
-        "unit": "USD/shares"
+      "revenue": {
+        "current": 26642000000,
+        "prior_year": 23769000000,
+        "unit": "USD",
+        "tag": "SEC Exhibit reported GAAP revenue"
       },
       "net_income": {
-        "current": 1827000000,
-        "prior_year": 1772000000,
-        "tag": "NetIncomeLoss",
-        "unit": "USD"
+        "current": 7293000000,
+        "prior_year": 7130000000,
+        "unit": "USD",
+        "tag": "SEC Exhibit reported GAAP net_income"
       },
-      "revenue": {
-        "current": 6760000000,
-        "prior_year": 5988000000,
-        "tag": "Revenues",
-        "unit": "USD"
+      "diluted_eps": {
+        "current": 18.27,
+        "prior_year": 16.7,
+        "unit": "USD/shares",
+        "tag": "SEC Exhibit reported GAAP diluted_eps"
       }
-    },
-    "period_end": "2026-08-28",
-    "source": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm"
+    }
   },
   "periods": [
     {
@@ -117,9 +121,42 @@
       },
       "period_end": "2026-08-28",
       "source": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm"
+    },
+    {
+      "fy": 2026,
+      "fp": "FY",
+      "period_end": "2026-11-27",
+      "filed": "2026-12-09",
+      "form": "8-K",
+      "accession": "0000796343-26-000177",
+      "source": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
+      "notes": [
+        "Fiscal 2026 figures are from Adobe's 9 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the audited Form 10-K has not yet been filed.",
+        "Fourth-quarter revenue was $6,866 million (prior year $6,194 million), GAAP net income $1,865 million (prior year $1,856 million) and GAAP diluted EPS $4.80 (prior year $4.45). GAAP figures only; non-GAAP measures are not used."
+      ],
+      "metrics": {
+        "revenue": {
+          "current": 26642000000,
+          "prior_year": 23769000000,
+          "unit": "USD",
+          "tag": "SEC Exhibit reported GAAP revenue"
+        },
+        "net_income": {
+          "current": 7293000000,
+          "prior_year": 7130000000,
+          "unit": "USD",
+          "tag": "SEC Exhibit reported GAAP net_income"
+        },
+        "diluted_eps": {
+          "current": 18.27,
+          "prior_year": 16.7,
+          "unit": "USD/shares",
+          "tag": "SEC Exhibit reported GAAP diluted_eps"
+        }
+      }
     }
   ],
   "source_type": "US SEC XBRL; no analyst estimates",
   "ticker": "ADBE",
-  "updated": "2026-10-15"
+  "updated": "2026-12-14"
 }
