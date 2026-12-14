@@ -1,0 +1,81 @@
+{
+  "story_fingerprint": "067c0e4f5704546a2a31c39e",
+  "story_key": "PL-2026-10-31-planet-labs-defence-contract-cash-funding",
+  "date": "2026-12-14",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "Planet Labs PBC",
+  "ticker": "PL",
+  "thesis": "Planet's 32% growth and EUR450.8m European defence deal sit against negative nine-month free cash flow, rising capex and a cash pile funded by warrant exercises and ATM share sales; the deal's payment timing decides whether it funds its own Pelican capacity.",
+  "status": "published",
+  "publication_state": "live_verified",
+  "publication_kind": "new_analysis",
+  "authorization": "Publisher authorised daily company analysis routine (merge and deploy without routine approval).",
+  "article_path": "content/wealth/planet-labs-defence-contract-cash-funding.md",
+  "canonical_url": "https://compound.ie/wealth/planet-labs-defence-contract-cash-funding/",
+  "profile_url": null,
+  "pull_request": "https://github.com/davidomarayt/compound/pull/520",
+  "merge_commit": "5327b671055b005d8ca70a6a25b669782f5d8247",
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm",
+    "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493236/pl-20261031.htm",
+    "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+  ],
+  "claim_checks": [
+    "Issuer Planet Labs PBC, CIK 1836833; 8-K 0001193125-26-493171 and 10-Q 0001193125-26-493236, both 10 Dec 2026, quarter ended 31 Oct 2026 (fiscal Q3 2027).",
+    "Revenue 107.070m vs 81.254m (+32%); 9M 317.272m vs 220.905m. GAAP gross margin 58% vs 57%. Net loss 16.827m vs 59.185m (prior incl. 43.473m warrant FV charge). Adj EBITDA 9.253m vs 5.616m. SBC 15.958m.",
+    "Guidance (management): FY27 revenue 30-435m, adj EBITDA 3-28m, capex 00-115m; Q4 adj EBITDA -6m.",
+    "9M OCF 27.106m vs 113.713m; deferred revenue change +17.755m vs +96.623m; PP&E 72.514m + software 5.347m; FCF -50.755m; adj FCF -34.725m excl. 16.030m litigation.",
+    "Cash+ST investments 784.6m (224.197+560.403) vs 640.1m at 31 Jan (229.441+410.649). Financing: warrants 107.801m, ATM gross 122.398m (3,782,460 shares; none in Q3), withholding taxes -30.492m, net 205.451m. ATM programme up to .5bn (June 2026). 60m 0.50% convertible notes due 2030.",
+    "Weighted shares 365.4m vs 309.2m (+18%).",
+    "EUR450.8m contract Nov 2026: dedicated tasking on Pelican; fixed due dates; ratable revenue over several years (10-Q). Not in backlog 78.1m / RPO 15.4m. ECB rate 11 Dec 2026 USD 1.0820 -> ~88m (~63% of backlog).",
+    "Concentration: Q3 two customers 17% and 10% of revenue; 24% and 10% of receivables.",
+    "Suncatcher: Planet launched first demo satellite for Google's Project Suncatcher in September (release)."
+  ],
+  "direct_source_inspection": {
+    "status": "completed",
+    "date": "2026-12-14",
+    "method": "Earnings exhibit and Form 10-Q downloaded from SEC EDGAR and read directly; figures recomputed."
+  },
+  "deduplication": {
+    "status": "checked",
+    "finding": "No existing Compound article, stock profile or in-progress workflow covers Planet Labs PBC; no company ledger entries since 9 Dec; manual 14 Dec commits checked."
+  },
+  "candidate_review": [
+    "Selected Wealthfront: platform assets +8% but revenue +1% due to cash-to-investment mix shift (0.55% vs 0.22% fee rates); rate sensitivity, costs, buybacks vs dilution.",
+    "Selected Planet Labs: 32% growth and EUR450.8m defence deal versus negative nine-month FCF and a cash pile funded by warrant exercises and ATM sales.",
+    "Screened from SEC current 10-Q/10-K feed 8-11 Dec: Navan, RH, Urban Outfitters, Ciena (10-K), Applied Materials (10-K). Ciena/AMAT set aside for sector rotation after Marvell, Credo, ADI; Urban Outfitters/RH after heavy retail coverage; Navan not reviewed in depth.",
+    "Target reduced to 2: David hand-published a Manchester United Q1 2026/27 results analysis (company analysis) on 14 Dec; he also published several non-company articles that day.",
+    "Run resumed at ~14:00 Dublin after the 07:43 scheduled run was cut off by an API error."
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Planet_Labs_satellite_launch_from_ISS.jpg",
+    "license": "Public domain (NASA, PD-USGov)",
+    "photographer": "NASA Expedition 38 crew (ISS038-E-045009)",
+    "capture_date": "2014-02",
+    "note": "Archival photo of Planet Dove CubeSats deploying from ISS; labelled archival, not Pelican.",
+    "asset_path": "compound/site/static/images/evergreen/planet-labs-defence-contract-cash-funding.jpg",
+    "dimensions": [
+      1600,
+      900
+    ],
+    "sha256": "87e084b9e95ca3aea23647ae49e1540ea6916779bfa6c7998652845297f7bf27",
+    "final_asset_visually_inspected": true,
+    "rendered_cover_verified": true,
+    "rendered_social_verified": true
+  },
+  "editorial_review_status": "pending",
+  "live_verification": {
+    "date": "2026-12-14",
+    "time_utc": "15:08",
+    "site_run": "https://github.com/davidomarayt/compound/actions/runs/49312800064",
+    "site_run_conclusion": "success",
+    "note": "Deploy run for 5327b67 was cancelled by later pushes; run 49312800064 (head 51fbf7cc, includes the merge) succeeded.",
+    "canonical_http": 200,
+    "cover_rendered": true,
+    "og_image": "https://compound.ie/static/discover/planet-labs-defence-contract-cash-funding-16x9.webp",
+    "og_image_http": 200,
+    "og_image_visually_inspected": true,
+    "ad_loader_present": true
+  }
+}

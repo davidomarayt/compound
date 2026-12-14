@@ -1,0 +1,81 @@
+{
+  "story_fingerprint": "6dd3a1cf437d10f05e2de024",
+  "story_key": "WLTH-2026-10-31-wealthfront-cash-fees-investment-mix",
+  "date": "2026-12-14",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "Wealthfront Corporation",
+  "ticker": "WLTH",
+  "thesis": "Wealthfront's platform assets rose 8% but revenue only 1% because client money moved from its 0.55% cash account to 0.22% investment products; Fed hikes help cash fees but depend on policy, costs rose 16% (adjusted) and buybacks have not offset vesting dilution.",
+  "status": "published",
+  "publication_state": "live_verified",
+  "publication_kind": "new_analysis",
+  "authorization": "Publisher authorised daily company analysis routine (merge and deploy without routine approval).",
+  "article_path": "content/wealth/wealthfront-cash-fees-investment-mix.md",
+  "canonical_url": "https://compound.ie/wealth/wealthfront-cash-fees-investment-mix/",
+  "profile_url": null,
+  "pull_request": "https://github.com/davidomarayt/compound/pull/520",
+  "merge_commit": "5327b671055b005d8ca70a6a25b669782f5d8247",
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1524566/000162828026077077/q327earningsrelease.htm",
+    "https://www.sec.gov/Archives/edgar/data/1524566/000162828026078648/wlth-20261031.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  ],
+  "claim_checks": [
+    "Issuer Wealthfront Corp, CIK 1524566; 8-K 0001628280-26-077077 (3 Dec 2026) and 10-Q 0001628280-26-078648 (11 Dec 2026), quarter ended 31 Oct 2026 (fiscal Q3 2027). IPO completed 15 Dec 2025 (10-Q).",
+    "Revenue 93.956m vs 93.220m (+1%); cash management 62.792m vs 68.812m (-9%); investment products 30.504m vs 24.182m (+26%).",
+    "Avg cash assets 45.178bn vs 46.795bn; avg investment assets 54.652bn vs 43.703bn; fee rates 0.55% vs 0.58% cash, 0.22% investments; platform assets 100.669bn vs 92.821bn (+8%).",
+    "Net deposits 1.726bn: cash 642m (+49%), investments 1.084bn (-5%). Funded clients 1.547m (+12%), accounts 2.017m (+13%).",
+    "Compound calcs: bn shift costs ~0.33% = ~.3m/yr; 0.01pt on 5.2bn = ~.5m/yr; revenue/avg assets ~0.41% -> ~0.38%; cash share of revenue ~74% -> ~67%.",
+    "GAAP opex 75.652m vs 61.784m (+22%); SBC 13.444m vs 8.086m; adjusted opex 62.208m (+16%); pre-tax 21.587m vs 34.745m (-38%); tax benefit 6.166m; net income 27.753m vs 30.901m; adj EBITDA 36.691m vs 43.813m, margin 39% vs 47%.",
+    "OCF 44.764m; adj FCF 44.377m; corporate cash 473.076m; no long-term debt.",
+    "Buybacks 9M: 9.1m shares at .29, 4.1m; authorization raised by 50m on 20 Oct to 50m; 65.9m remaining; post-quarter 1.43m shares for 4.5m. Shares outstanding 156.03m vs 150.31m at 31 Jan; options 13.50m, RSUs 13.77m outstanding; unrecognised RSU expense 5.8m over ~2.6 years; diluted weighted shares 173.53m.",
+    "FOMC 9 Dec 2026 raised target range 25bp to 4-4.25% (verified on federalreserve.gov). 10-Q cites a 25bp hike in Sept 2026."
+  ],
+  "direct_source_inspection": {
+    "status": "completed",
+    "date": "2026-12-14",
+    "method": "Earnings exhibit and Form 10-Q downloaded from SEC EDGAR and read directly; figures recomputed."
+  },
+  "deduplication": {
+    "status": "checked",
+    "finding": "No existing Compound article, stock profile or in-progress workflow covers Wealthfront Corporation; no company ledger entries since 9 Dec; manual 14 Dec commits checked."
+  },
+  "candidate_review": [
+    "Selected Wealthfront: platform assets +8% but revenue +1% due to cash-to-investment mix shift (0.55% vs 0.22% fee rates); rate sensitivity, costs, buybacks vs dilution.",
+    "Selected Planet Labs: 32% growth and EUR450.8m defence deal versus negative nine-month FCF and a cash pile funded by warrant exercises and ATM sales.",
+    "Screened from SEC current 10-Q/10-K feed 8-11 Dec: Navan, RH, Urban Outfitters, Ciena (10-K), Applied Materials (10-K). Ciena/AMAT set aside for sector rotation after Marvell, Credo, ADI; Urban Outfitters/RH after heavy retail coverage; Navan not reviewed in depth.",
+    "Target reduced to 2: David hand-published a Manchester United Q1 2026/27 results analysis (company analysis) on 14 Dec; he also published several non-company articles that day.",
+    "Run resumed at ~14:00 Dublin after the 07:43 scheduled run was cut off by an API error."
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:FOMC_01302024_vetted_9681_(53499605577).jpg",
+    "license": "Public domain (work of the Board of Governors of the Federal Reserve System; FlickreviewR reviewed)",
+    "photographer": "Federal Reserve Board",
+    "capture_date": "2024-01-30",
+    "note": "Illustrative archival: thesis is US rate exposure; labelled archival.",
+    "asset_path": "compound/site/static/images/evergreen/wealthfront-cash-fees-investment-mix.jpg",
+    "dimensions": [
+      1600,
+      900
+    ],
+    "sha256": "73521b6a226a39219ebaedd64cb5e871cbb0b6252501b6371ac32719bc7ff28d",
+    "final_asset_visually_inspected": true,
+    "rendered_cover_verified": true,
+    "rendered_social_verified": true
+  },
+  "editorial_review_status": "pending",
+  "live_verification": {
+    "date": "2026-12-14",
+    "time_utc": "15:08",
+    "site_run": "https://github.com/davidomarayt/compound/actions/runs/49312800064",
+    "site_run_conclusion": "success",
+    "note": "Deploy run for 5327b67 was cancelled by later pushes; run 49312800064 (head 51fbf7cc, includes the merge) succeeded.",
+    "canonical_http": 200,
+    "cover_rendered": true,
+    "og_image": "https://compound.ie/static/discover/wealthfront-cash-fees-investment-mix-16x9.webp",
+    "og_image_http": 200,
+    "og_image_visually_inspected": true,
+    "ad_loader_present": true
+  }
+}
