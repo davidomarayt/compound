@@ -16,6 +16,18 @@
     - {label: "Super Bowl loser", amount: 113000}
   notes:
     - Amounts are per fully eligible player. Players who were on a roster for part of the season may receive less.
+    - The history chart shows the per-player payment for winning the Super Bowl, from the pay scale in the players collective bargaining agreement.
+  history:
+    - {year: "2020 season", winner: 130000, basis: official}
+    - {year: "2021 season", winner: 150000, basis: official}
+    - {year: "2022 season", winner: 157000, basis: official}
+    - {year: "2023 season", winner: 164000, basis: official}
+    - {year: "2024 season", winner: 171000, basis: official}
+    - {year: "2025 season", winner: 178000, basis: official}
+    - {year: "2026 season", winner: 188000, basis: official}
+  history_sources:
+    - {title: "NFL collective bargaining agreement, Article 37 Section 2 (postseason pay scale, 2020 to 2030)", url: "https://overthecap.com/collective-bargaining-agreement/article/37/section/2"}
+    - {title: "Salary Sport, NFL playoff pay by season (cross-check)", url: "https://salarysport.com/american-football/nfl/playoff-pay/"}
   sources:
     - {title: "NFL, Super Bowl LXI event information", url: "https://www.nfl.com/news/super-bowl-lxi-event-info-overview"}
     - {title: "Over The Cap, collective bargaining agreement Article 37, Section 2", url: "https://overthecap.com/collective-bargaining-agreement/article/37/section/2"}

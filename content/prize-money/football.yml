@@ -23,6 +23,18 @@
     - {label: "Quarter-final", amount: 477000}
     - {label: "Semi-final", amount: 1060000, loser: 530000}
     - {label: "Final", amount: 2120000, loser: 1060000}
+  history:
+    - {year: "2021/22", winner: 1800000, champion: "Liverpool", basis: official}
+    - {year: "2022/23", winner: 2000000, champion: "Manchester City", basis: official}
+    - {year: "2023/24", winner: 2000000, champion: "Manchester United", basis: official}
+    - {year: "2024/25", winner: 2000000, champion: "Crystal Palace", basis: official}
+    - {year: "2026/27", winner: 2120000, basis: official}
+  history_sources:
+    - {title: "The FA, Emirates FA Cup prize fund 2021-22", url: "https://www.thefa.com/-/media/thefacom-new/files/competitions/2021-22/emirates-fa-cup/the-emirates-fa-cup---prize-fund.ashx"}
+    - {title: "The FA, Emirates FA Cup prize fund 2022-23", url: "https://www.thefa.com/-/media/thefacom-new/files/competitions/2022-23/emirates-fa-cup/the-emirates-fa-cup---prize-fund.ashx"}
+    - {title: "The FA, Emirates FA Cup prize fund 2023-24", url: "https://www.thefa.com/-/media/thefacom-new/files/competitions/2023-24/efac/the-emirates-fa-cup---prize-fund.ashx"}
+    - {title: "The FA, Emirates FA Cup prize fund 2024-25", url: "https://www.thefa.com/-/media/thefacom-new/files/competitions/2024-25/efac/the-emirates-fa-cup---prize-fund.ashx"}
+    - {title: "The FA, FA Cup prize fund 2026-27", url: "https://www.thefa.com/-/media/thefacom-new/files/competitions/2026-27/accepted-exemptions-and-prize-fund/the-emirates-fa-cup---prize-fund.ashx"}
   sources:
     - {title: "The FA, 2026/27 FA Cup prize fund", url: "https://www.thefa.com/competitions/thefacup/prize-fund"}
   related:

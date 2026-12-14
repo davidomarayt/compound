@@ -37,3 +37,11 @@ def test_pages_render_with_structured_data():
             assert html.count("<h1>") == 1 and ev["top_money"] in html
             for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
                 json.loads(block)
+
+
+def test_headline_prize_is_the_largest_row():
+    _, hub = _hub()
+    by_url = {e["url"]: e for e in hub["events"]}
+    assert by_url["/sport/prize-money/football/fa-cup/"]["top_money"] == "£2,120,000"
+    assert by_url["/sport/prize-money/american-football/nfl-playoffs-super-bowl/"]["top_money"] == "$188,000"
+    assert by_url["/sport/prize-money/american-football/nfl-playoffs-super-bowl/"]["top_label"] == "Super Bowl winner"
