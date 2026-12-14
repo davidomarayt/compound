@@ -33,9 +33,9 @@ hero_image_source: https://commons.wikimedia.org/wiki/File:Google_Dublin.jpg
 sources:
 - title: "Revenue — Corporation Tax: 2025 payments and 2024 returns, published 7 May 2026"
   url: https://www.revenue.ie/en/corporate/documents/research/ct-analysis-2026.pdf
-- title: Central Bank of Ireland — Financial Stability Review 2026: II
+- title: "Central Bank of Ireland — Financial Stability Review 2026: II"
   url: https://edit.centralbank.ie/docs/default-source/publications/financial-stability-review/financial-stability/financial-stability-review-2026-ii.pdf
-- title: Central Bank of Ireland — A concentrated tax base and rising expenditure: fiscal risks in Ireland's medium-term outlook, June 2026
+- title: "Central Bank of Ireland — A concentrated tax base and rising expenditure: fiscal risks in Ireland's medium-term outlook, June 2026"
   url: https://edit.centralbank.ie/docs/default-source/publications/quarterly-bulletins/quarterly-bulletin-signed-articles/a-concentrated-tax-base-and-rising-expenditure-fiscal-risks-in-irelands-medium-term-outlook.pdf
 - title: Irish Fiscal Advisory Council — Corporation tax concentration coverage, reported by The Irish Times, 19 February 2026
   url: https://www.irishtimes.com/business/economy/2026/02/19/three-multinational-companies-paid-close-to-50-of-states-corporate-tax-in-2024/
