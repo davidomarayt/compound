@@ -90,6 +90,9 @@ def load_prize_money(content, article_urls):
                 "rate": rates[cur], "checked": raw["checked"].isoformat(),
                 "history": [{**h, "money": money(h["total"], cur), "euro": euro(h["total"], cur, rates),
                              "winner_money": money(h["winner"], cur) if h.get("winner") else "",
+                             "total_short": compact(h["total"], cur),
+                             "winner_short": compact(h["winner"], cur) if h.get("winner") else "",
+                             "champion_lines": [c.strip() for c in (h.get("champion") or "").split(" / ") if c.strip()],
                              "basis": h.get("basis", "official")}
                             for h in raw.get("history") or []],
                 "history_sources": raw.get("history_sources") or [],
@@ -123,10 +126,7 @@ def load_prize_money(content, article_urls):
         if e["url"] in seen:
             raise ValueError(f"Duplicate prize money page: {e['url']}")
         seen.add(e["url"])
-    all_growth = [dict(g, color=sp_color) for i, sp in enumerate(sports) for sp_color in [PALETTE[i % len(PALETTE)]]
-                  for g in growth_series(sp["events"])]
-    hub_chart = growth_chart(all_growth, "Prize money growth by event, first verified year = 100")
-    return {"growth": all_growth, "chart": hub_chart, "sports": sports, "events": events, "checked": config["checked"].isoformat(),
+    return {"sports": sports, "events": events, "checked": config["checked"].isoformat(),
             "rates": rates, "rate_source": config["rate_source"], "url": HUB_URL}
 
 
@@ -149,41 +149,70 @@ def event_faqs(e: dict) -> list[tuple[str, str]]:
 PALETTE = ["#214b38", "#9a4f37", "#755436", "#715e88", "#2f6a50", "#b08a2e", "#3b6a8f", "#8a3b5c"]
 
 
+MIN_CHART_YEARS = 4
+
+
+def _nice_step(raw: float) -> float:
+    import math
+    mag = 10 ** math.floor(math.log10(raw))
+    for m in (1, 2, 2.5, 5, 10):
+        if raw <= m * mag:
+            return m * mag
+    return 10 * mag
+
+
 def bar_chart(event: dict) -> str:
-    """Server-rendered SVG: total prize money by year, with the winner's prize when verified."""
+    """Server-rendered SVG line chart: a point for every verified year (total, plus winner's prize when verified).
+
+    Needs at least MIN_CHART_YEARS verified years; otherwise the table is shown on its own.
+    """
     pts = [h for h in event["history"] if h.get("total")]
-    if len(pts) < 2:
+    if len(pts) < MIN_CHART_YEARS:
         return ""
     cur = event["currency"]
-    w, h, left, bottom, top = 640, 300, 56, 34, 18
-    mx = max(p["total"] for p in pts)
-    inner_w, inner_h = w - left - 8, h - bottom - top
-    slot = inner_w / len(pts)
-    bw = min(64, slot * 0.6)
+    w, h, left, right, top, bottom = 480, 300, 52, 16, 28, 40
+    raw_max = max(p["total"] for p in pts)
+    step = _nice_step(raw_max / 4)
+    mx = step * (int(raw_max / step) + 1)
+    ticks = [step * k for k in range(int(mx / step) + 1)]
+    iw, ih = w - left - right, h - top - bottom
+    n = len(pts)
+    xs = [left + iw * (i / (n - 1)) for i in range(n)]
+    yv = lambda v: top + ih * (1 - v / mx)
+    short = n > 6
+    sym0 = SYMBOLS[cur] + "0"
     out = [f'<svg class="pm-chart" viewBox="0 0 {w} {h}" role="img" aria-labelledby="pmc-t pmc-d" preserveAspectRatio="xMidYMid meet">',
-           f'<title id="pmc-t">{event["name"]} total prize money by year</title>',
+           f'<title id="pmc-t">{event["name"]} prize money by year</title>',
            f'<desc id="pmc-d">Total prize money in {cur}: ' + "; ".join(f'{p["year"]} {p["money"]}' for p in pts) + ".</desc>"]
-    for frac in (0, .5, 1):
-        y = top + inner_h * (1 - frac)
-        out.append(f'<line x1="{left}" x2="{w - 8}" y1="{y:.1f}" y2="{y:.1f}" class="pm-grid-line"/>'
-                   f'<text x="{left - 6}" y="{y + 4:.1f}" text-anchor="end" class="pm-axis">{compact(mx * frac, cur)}</text>')
-    for i, p in enumerate(pts):
-        bh = inner_h * p["total"] / mx
-        rep = " pm-reported" if p.get("basis") == "reported" else ""
-        x = left + slot * i + (slot - bw) / 2
-        out.append(f'<rect x="{x:.1f}" y="{top + inner_h - bh:.1f}" width="{bw:.1f}" height="{bh:.1f}" rx="3" class="pm-bar-total{rep}"/>'
-                   f'<text x="{x + bw / 2:.1f}" y="{top + inner_h - bh - 6:.1f}" text-anchor="middle" class="pm-val">{compact(p["total"], cur)}</text>'
-                   f'<text x="{x + bw / 2:.1f}" y="{h - 12}" text-anchor="middle" class="pm-axis">{p["year"]}</text>')
-        if p.get("winner"):
-            wh = inner_h * p["winner"] / mx
-            out.append(f'<rect x="{x:.1f}" y="{top + inner_h - wh:.1f}" width="{bw:.1f}" height="{wh:.1f}" rx="3" class="pm-bar-winner"/>')
+    for tv in ticks:
+        y = top + ih * (1 - tv / mx)
+        out.append(f'<line x1="{left}" x2="{w - right}" y1="{y:.1f}" y2="{y:.1f}" class="pm-grid-line"/>'
+                   f'<text x="{left - 8}" y="{y + 4:.1f}" text-anchor="end" class="pm-axis">{compact(tv, cur) if tv else sym0}</text>')
+    line = " ".join(f"{x:.1f},{yv(p['total']):.1f}" for x, p in zip(xs, pts))
+    out.append(f'<polygon points="{xs[0]:.1f},{top + ih:.1f} {line} {xs[-1]:.1f},{top + ih:.1f}" class="pm-area"/>')
+    out.append(f'<polyline points="{line}" class="pm-line-total"/>')
+    win = [(x, p) for x, p in zip(xs, pts) if p.get("winner")]
+    if len(win) >= 2:
+        out.append('<polyline points="' + " ".join(f"{x:.1f},{yv(p['winner']):.1f}" for x, p in win) + '" class="pm-line-winner"/>')
+    top_i = max(range(n), key=lambda i: pts[i]["total"])
+    for i, (x, p) in enumerate(zip(xs, pts)):
+        rep = p.get("basis") == "reported"
+        out.append(f'<circle cx="{x:.1f}" cy="{yv(p["total"]):.1f}" r="4.5" class="pm-dot{" pm-dot-rep" if rep else ""}"><title>{p["year"]}{": " + p["champion"] if p.get("champion") else ""}, total {p["money"]} ({"reported" if rep else "organiser"})</title></circle>')
+        if p.get("winner") and len(win) >= 2:
+            out.append(f'<circle cx="{x:.1f}" cy="{yv(p["winner"]):.1f}" r="3.5" class="pm-dot-w"><title>{p["year"]} winner: {p["winner_money"]}</title></circle>')
+        if i in (0, n - 1, top_i):
+            anchor = "start" if i == 0 else ("end" if i == n - 1 else "middle")
+            out.append(f'<text x="{x:.1f}" y="{yv(p["total"]) - 10:.1f}" text-anchor="{anchor}" class="pm-val">{compact(p["total"], cur)}</text>')
+        if not short or i % 2 == (n - 1) % 2:
+            label = f"\u2019{str(p['year'])[2:4]}" if short else str(p["year"])
+            out.append(f'<text x="{x:.1f}" y="{h - 14}" text-anchor="middle" class="pm-axis">{label}</text>')
     out.append("</svg>")
     return "".join(out)
 
 
 def growth_chart(series: list[dict], title: str) -> str:
     """Server-rendered SVG lines of growth (year-one total = 100). series: [{name, color, points:[(year,total)]}]."""
-    series = [s for s in series if len(s["points"]) >= 2]
+    series = [s for s in series if len(s["points"]) >= MIN_CHART_YEARS]
     if not series:
         return ""
     years = sorted({int(str(y)[:4]) for s in series for y, _ in s["points"]})
@@ -212,7 +241,7 @@ def growth_series(events: list[dict], start: int = 0) -> list[dict]:
     out = []
     for i, e in enumerate(events):
         pts = [(int(str(h["year"])[:4]), h["total"]) for h in e["history"] if h.get("total")]
-        if len(pts) >= 2:
+        if len(pts) >= MIN_CHART_YEARS:
             out.append({"name": e["name"], "url": e["url"], "color": PALETTE[(start + i) % len(PALETTE)], "points": pts,
                         "growth": f'{(pts[-1][1] / pts[0][1] - 1) * 100:+.0f}%', "span": f"{pts[0][0]}–{pts[-1][0]}"})
     return out
