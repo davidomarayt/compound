@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 796
+- Published editorial articles and guides: 798
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -120,7 +120,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 593
+## Wealth articles and guides — 595
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -479,6 +479,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [PIA Lump Sum vs Monthly Investing: What Happens to €12,000?](https://compound.ie/wealth/pia-lump-sum-vs-monthly-investing/)
 - [PIA vs State Savings in Ireland: What Is the Difference?](https://compound.ie/wealth/pia-vs-state-savings-ireland/)
 - [PIAs for Couples in Ireland: Joint Accounts, €24,000 Limits and Tax Examples](https://compound.ie/wealth/pia-for-couples-ireland/)
+- [Planet Labs just signed a €450m defence deal. Who is paying for the satellites?](https://compound.ie/wealth/planet-labs-defence-contract-cash-funding/)
 - [Planning Appeals Ireland: Deadline, Fees and How the Process Works](https://compound.ie/wealth/planning-appeal-ireland/)
 - [Planning Application Process Ireland: Timeline, Fees and What Happens Next](https://compound.ie/wealth/planning-application-process-ireland/)
 - [Planning Objections & Submissions in Ireland: How to Comment on an Application](https://compound.ie/wealth/planning-objections-submissions-ireland/)
@@ -573,6 +574,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Was Cloudflare Hacked? What the December 2026 Security Claims Really Mean](https://compound.ie/news/cloudflare-hack-rumours-december-2026/)
 - [Was Tesla's Cybertruck a Failure? The Numbers Behind the Wind-Down](https://compound.ie/news/tesla-cybertruck-success-failure-numbers/)
 - [Wealth for a 100-Year Life: Money, Housing and Choices in Ireland](https://compound.ie/wealth/wealth-for-a-100-year-life/)
+- [Wealthfront's assets grew 8% but revenue rose 1%. Can a rate hike close the gap?](https://compound.ie/wealth/wealthfront-cash-fees-investment-mix/)
 - [WeRide Says One Robotaxi Market Has Positive Unit Economics. Can the Whole Business Follow?](https://compound.ie/wealth/weride-robotaxi-unit-economics/)
 - [Western Digital Earnings: The AI Storage Boom Is Turning Into Cash](https://compound.ie/wealth/western-digital-earnings-ai-storage-cash-flow/)
 - [What did Lilly gain by accepting a lower Mounjaro price in China?](https://compound.ie/wealth/lilly-mounjaro-china-reimbursement/)

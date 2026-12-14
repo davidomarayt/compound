@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 796 published articles and guides, 69 tools,
+**Included:** 798 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -506,6 +506,7 @@ For the complete register (including 510+ company profiles), open
 - [PIA vs State Savings in Ireland: What Is the Difference?](https://compound.ie/wealth/pia-vs-state-savings-ireland/) — **Wealth**
 - [PIAs for Couples in Ireland: Joint Accounts, €24,000 Limits and Tax Examples](https://compound.ie/wealth/pia-for-couples-ireland/) — **Wealth**
 - [Pickleball in Ireland: How to Play, Rules, Clubs & Where to Start](https://compound.ie/life/pickleball-ireland/) — **Life**
+- [Planet Labs just signed a €450m defence deal. Who is paying for the satellites?](https://compound.ie/wealth/planet-labs-defence-contract-cash-funding/) — **Wealth**
 - [Planning Appeals Ireland: Deadline, Fees and How the Process Works](https://compound.ie/wealth/planning-appeal-ireland/) — **Wealth**
 - [Planning Application Process Ireland: Timeline, Fees and What Happens Next](https://compound.ie/wealth/planning-application-process-ireland/) — **Wealth**
 - [Planning Objections & Submissions in Ireland: How to Comment on an Application](https://compound.ie/wealth/planning-objections-submissions-ireland/) — **Wealth**
@@ -633,6 +634,7 @@ For the complete register (including 510+ company profiles), open
 - [Was Cloudflare Hacked? What the December 2026 Security Claims Really Mean](https://compound.ie/news/cloudflare-hack-rumours-december-2026/) — **Wealth**
 - [Was Tesla's Cybertruck a Failure? The Numbers Behind the Wind-Down](https://compound.ie/news/tesla-cybertruck-success-failure-numbers/) — **Wealth**
 - [Wealth for a 100-Year Life: Money, Housing and Choices in Ireland](https://compound.ie/wealth/wealth-for-a-100-year-life/) — **Wealth**
+- [Wealthfront's assets grew 8% but revenue rose 1%. Can a rate hike close the gap?](https://compound.ie/wealth/wealthfront-cash-fees-investment-mix/) — **Wealth**
 - [Wegovy tablets coming to Ireland on 1 January 2027: price, eligibility and HSE funding](https://compound.ie/news/wegovy-tablet-ireland-january-2027-launch/) — **Health**
 - [WeRide Says One Robotaxi Market Has Positive Unit Economics. Can the Whole Business Follow?](https://compound.ie/wealth/weride-robotaxi-unit-economics/) — **Wealth**
 - [Western Digital Earnings: The AI Storage Boom Is Turning Into Cash](https://compound.ie/wealth/western-digital-earnings-ai-storage-cash-flow/) — **Wealth**
