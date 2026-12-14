@@ -6,7 +6,7 @@
 <meta property="og:type" content="website"><meta property="og:title" content="{{ proj.acronym }}: {{ proj.title }} | Compound"><meta property="og:description" content="{{ description }}"><meta property="og:url" content="{{ site_url }}{{ proj.url }}"><meta name="twitter:card" content="summary">
 <script type="application/ld+json">{{ schema|tojson }}</script>
 {% endblock %}
-{% block post_styles %}<link rel="stylesheet" href="/static/funding.css?v=3">{% endblock %}
+{% block post_styles %}<link rel="stylesheet" href="/static/funding.css?v=4">{% endblock %}
 {% block content %}
 <nav class="breadcrumbs fd-breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="{{ hub.url }}">Research funding</a>{% if proj.institutions %}<span aria-hidden="true">/</span><a href="{{ proj.institutions[0].url }}">{{ proj.institutions[0].name }}</a>{% endif %}<span aria-hidden="true">/</span><span>{{ proj.acronym }}</span></nav>
 <article class="fd-page">

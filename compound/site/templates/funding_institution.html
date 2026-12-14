@@ -6,7 +6,7 @@
 <meta property="og:type" content="website"><meta property="og:title" content="{{ inst.name }} research funding | Compound"><meta property="og:description" content="{{ description }}"><meta property="og:url" content="{{ site_url }}{{ inst.url }}"><meta name="twitter:card" content="summary">
 <script type="application/ld+json">{{ schema|tojson }}</script>
 {% endblock %}
-{% block post_styles %}<link rel="stylesheet" href="/static/funding.css?v=3">{% endblock %}
+{% block post_styles %}<link rel="stylesheet" href="/static/funding.css?v=4">{% endblock %}
 {% block content %}
 <nav class="breadcrumbs fd-breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="{{ hub.url }}">Research funding</a><span aria-hidden="true">/</span><span>{{ inst.name }}</span></nav>
 <article class="fd-page">
@@ -30,7 +30,7 @@
 <details class="fd-details"><summary>Show the figures as a table</summary><div class="fd-table-wrap"><table class="fd-table"><thead><tr><th scope="col">Project start year</th><th scope="col" class="num">EU contribution</th></tr></thead><tbody>{% for y in inst.years %}<tr><th scope="row">{{ y.year }}</th><td class="num">{{ y.eur|eur }}</td></tr>{% endfor %}</tbody></table></div></details>
 <p class="fd-note">Each project's full amount is counted in its start year, though it is paid over several years. 2025 onwards is left out because those grants are still being signed. Not adjusted for inflation.</p></section>{% endif %}
 <section class="fd-section" id="projects"><h2>{{ inst.short or inst.name }}'s largest EU research grants</h2>
-<div class="fd-table-wrap"><table class="fd-table"><thead><tr><th scope="col">Project</th><th scope="col">Programme</th><th scope="col">Start</th><th scope="col">Role</th><th scope="col" class="num">EU contribution to {{ inst.short or inst.name }}</th></tr></thead><tbody>{% for t in inst.top_projects %}<tr><th scope="row"><a href="{{ t.page_url }}">{{ t.acronym }}</a><span class="fd-id">{{ t.title }}</span></th><td>{{ t.programme }}</td><td>{{ t.start or "–" }}</td><td>{{ "Coordinator" if t.role == "coordinator" else "Partner" }}</td><td class="num">{{ t.money }}</td></tr>{% endfor %}</tbody></table></div>
+<div class="fd-table-wrap"><table class="fd-table"><thead><tr><th scope="col">Project</th><th scope="col">Programme</th><th scope="col">Start</th><th scope="col">Role</th><th scope="col" class="num">EU contribution to {{ inst.short or inst.name }}</th></tr></thead><tbody>{% for t in inst.top_projects %}<tr><th scope="row"><a href="{{ t.page_url }}" class="fd-rowlink">{{ t.acronym }}<span class="fd-id">{{ t.title }}</span></a></th><td>{{ t.programme }}</td><td>{{ t.start or "–" }}</td><td>{{ "Coordinator" if t.role == "coordinator" else "Partner" }}</td><td class="num">{{ t.money }}</td></tr>{% endfor %}</tbody></table></div>
 <p class="fd-note">Each project name opens its own page, with the consortium and a link to the official CORDIS record.</p></section>
 {% elif inst.ri %}<section class="fd-section"><h2>EU research funding</h2><p class="fd-lede">CORDIS publishes no separate EU contribution under this name, so no EU figure is shown here.</p></section>{% endif %}
 {% if inst.ri %}
