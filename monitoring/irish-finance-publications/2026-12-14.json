@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-14",
+  "timezone": "Europe/Dublin",
+  "edition": "morning",
+  "news_search_cutoff": "2026-12-14T14:05:00+00:00",
+  "maximum_new_articles": 3,
+  "selected_new_articles": 3,
+  "confirmed_live_new_articles": 3,
+  "canonical_updates": 1,
+  "unused_slots": 0,
+  "status": "published_verified_live",
+  "resume_note": "The scheduled 08:47 UTC run was cut off by a usage limit before doing any work; the auto-resume at about 14:02 UTC started fresh and found no existing 14 December Irish finance articles or ledger.",
+  "source_review": {
+    "required_files_checked": [
+      "AGENTS.md",
+      "EDITORIAL_TOPIC_INDEX.md",
+      "CONTENT_INVENTORY.md",
+      "data/content-inventory.json"
+    ],
+    "concurrency_checked": [
+      "open PRs #507, #513, #516",
+      "past 14 days of news-tagged posts",
+      "Irish finance, PIA, company and private-company ledgers"
+    ],
+    "excluded": [
+      "ECB rate decision due Thursday 17 December: a preview would be speculation; better covered on the day",
+      "Land Acquisition Fund €60m top-up: no direct household-money effect",
+      "Child benefit for children abroad (FOI figures): low reader value, no change in rules",
+      "WEF Global Saving and Investing Report: published 9 December, older than 48 hours with no new material update",
+      "Monzo $500m raise: corporate funding news, no change for Irish customers",
+      "Base-branch verify-live failure on an unrelated Nvidia earnings page assertion predates this run and did not block deploys"
+    ]
+  },
+  "canonical_updates_detail": [
+    {
+      "source_path": "content/wealth/oil-prices-fall-december-2026-petrol-diesel-ireland.md",
+      "canonical_url": "https://compound.ie/news/oil-prices-fall-december-2026-petrol-diesel-ireland/",
+      "change": "Added a dated 14 December update note with the AA December averages, linking to the new December fuel article"
+    }
+  ],
+  "articles": [
+    {
+      "fingerprint": "20261214-rsa-driving-test-nct-retest-fees-2027",
+      "action": "new_article",
+      "source_path": "content/wealth/driving-test-nct-retest-fees-january-2027.md",
+      "canonical_url": "https://compound.ie/news/driving-test-nct-retest-fees-january-2027/",
+      "status": "published_verified_live",
+      "human_reviewed": false,
+      "verified_live": true,
+      "primary_sources": [
+        "https://www.rsa.ie/news-events/news/details/2026/12/14/rsa-announces-revised-driving-test-and-nct-retest-fees-from-1-january-2027",
+        "https://www.ncts.ie/faq/"
+      ],
+      "claim_checks": [
+        "RSA notice 14 Dec 2026: driving test €85->€90; categories C/C1/C1E/CE/D/D1/D1E/DE €120->€125; Driver CPC practical €32->€37; NCT retest €40->€45; retest no-show €16->€18; effective 1 January 2027; approved by Minister for Transport and Minister of State.",
+        "RSA: new driving test fees apply to applications submitted on or after 1 January 2027.",
+        "NCTS FAQ: full test €60; visual retests free; retest booked within 21 days and completed within 30 days; €24 late cancellation/no-show of full test.",
+        "Arithmetic: 5/85=5.9%, 5/120=4.2%, 5/32=15.6%, 5/40=12.5%, 2/16=12.5%; fail + machine retest €100 -> €105."
+      ],
+      "duplication_check": "No existing driving test or NCT fee page in EDITORIAL_TOPIC_INDEX or inventory",
+      "cover": {
+        "source": "https://www.geograph.org.uk/photo/2653189",
+        "creator": "Kenneth Allen",
+        "licence": "CC BY-SA 2.0",
+        "capture_date": "2011-10-14",
+        "verified_subject": "Driving test centre, Plantation Road, Monaghan",
+        "archival_disclosure": true,
+        "attribution_in_article": true
+      },
+      "release_checks": {
+        "pull_request": "https://github.com/davidomarayt/compound/pull/521",
+        "pr_head_sha": "b73195cdd1724c431271105498aba11461ac741e",
+        "pr_ci_test": "success",
+        "pr_ci_performance": "success",
+        "merge_sha": "80301ecf1da639e179cdbfdf9a193089a02c9899",
+        "pages_runs_superseded": [
+          49307260653,
+          49309560684
+        ],
+        "pages_run_id_deployed": 49312800064,
+        "pages_deployed_head": "51fbf7c (includes merge 80301ec)",
+        "pages_deploy_job": "success",
+        "direct_live_fetch": "200",
+        "canonical_verified": true,
+        "og_and_twitter_image_verified": "1200x675 discover webp rendered from the pinned licensed photo",
+        "rendered_adsense_loader": true
+      }
+    },
+    {
+      "fingerprint": "20261214-aa-fuel-prices-december-2026-excise",
+      "action": "new_article",
+      "source_path": "content/wealth/irish-fuel-prices-december-2026-excise.md",
+      "canonical_url": "https://compound.ie/news/irish-fuel-prices-december-2026-excise/",
+      "status": "published_verified_live",
+      "human_reviewed": false,
+      "verified_live": true,
+      "primary_sources": [
+        "https://www.theaa.ie/aa-membership/fuel-prices/",
+        "https://www.theaa.ie/wp-content/uploads/2026/11/AA_Fuel_Prices_Latest-2026Nov.pdf",
+        "https://www.revenue.ie/en/tax-professionals/tdm/excise/excise-duty-rates/energy-excise-duty-rates.pdf",
+        "https://www.charteredaccountants.ie/budget-updates/budget-2027/news/excise-and-miscellaneous-measures"
+      ],
+      "claim_checks": [
+        "AA December 2026: petrol 172.2c, diesel 190.99c; November 195.9c and 212.89c (AA index); falls 23.7c (12.1%) and 21.9c (10.3%).",
+        "AA: 40L petrol fill €68.88 (-€9.48), 50L diesel €95.50 (-€10.95); four fills €37.92 and €43.78.",
+        "AA index December 2025: petrol 174.0c, diesel 173.0c; YoY -1.8c and +18.0c (+10.4%); 50L x 18c x 52 = €468.",
+        "AA tax breakdown petrol 83.39c (48%), diesel 73.80c (39%); VAT check 172.2/1.23 and 190.99/1.23.",
+        "Revenue MOT: petrol €502.88/1000L reduced from €706.14; diesel €371.85 from €615.76 (reductions from 15 April 2026); gaps 20.33c and 24.39c ex VAT = 25c and 30c incl VAT, matching Chartered Accountants Ireland.",
+        "Restoration stages 28 Feb, 8 Apr, 1 May, 30 Jun 2027 (Chartered Accountants Ireland); per-stage amounts not published in sources checked.",
+        "Full restoration arithmetic: €1.97 petrol, €2.21 diesel; 40L x 25c x 52 = €520; 50L x 30c x 52 = €780."
+      ],
+      "duplication_check": "December sibling of the November AA monthly article with a distinct excise-restoration thesis; the speculative 11 December oil article now carries an update note linking to it rather than duplicating it",
+      "cover": {
+        "source": "https://www.geograph.org.uk/photo/7828972",
+        "creator": "Rossographer",
+        "licence": "CC BY-SA 2.0",
+        "capture_date": "2024-07-20",
+        "verified_subject": "Fuel pumps at Applegreen services, Castlebellingham, Co. Louth",
+        "archival_disclosure": true,
+        "attribution_in_article": true
+      },
+      "release_checks": {
+        "pull_request": "https://github.com/davidomarayt/compound/pull/521",
+        "pr_head_sha": "b73195cdd1724c431271105498aba11461ac741e",
+        "pr_ci_test": "success",
+        "pr_ci_performance": "success",
+        "merge_sha": "80301ecf1da639e179cdbfdf9a193089a02c9899",
+        "pages_runs_superseded": [
+          49307260653,
+          49309560684
+        ],
+        "pages_run_id_deployed": 49312800064,
+        "pages_deployed_head": "51fbf7c (includes merge 80301ec)",
+        "pages_deploy_job": "success",
+        "direct_live_fetch": "200",
+        "canonical_verified": true,
+        "og_and_twitter_image_verified": "1200x675 discover webp rendered from the pinned licensed photo",
+        "rendered_adsense_loader": true
+      }
+    },
+    {
+      "fingerprint": "20261214-worldpanel-christmas-dinner-cso-food-inflation",
+      "action": "new_article",
+      "source_path": "content/wealth/christmas-dinner-cost-grocery-inflation-ireland-2026.md",
+      "canonical_url": "https://compound.ie/news/christmas-dinner-cost-grocery-inflation-ireland-2026/",
+      "status": "published_verified_live",
+      "human_reviewed": false,
+      "verified_live": true,
+      "primary_sources": [
+        "https://www.rte.ie/news/business/2026/1214/1602834-worldpanel-by-numerator-christmas-dinner/",
+        "https://www.irishexaminer.com/business/companies/arid-41950177.html",
+        "https://www.cso.ie/en/releasesandpublications/ep/p-cpi/consumerpriceindexnovember2026/"
+      ],
+      "claim_checks": [
+        "Worldpanel via RTÉ/ESM/Examiner/Agriland: dinner for four €54.68, +€4.31, +8.6%; turkey 1.7kg €21.16 +4%; wine €9.87 +17.4%; potatoes 2kg €2.60 +6.3%; cauliflower +55.3%; parsnips +20.9%; cranberry +9.7%; pudding -17.6%; gravy and sprouts -3.3%; sprouts €1.43/500g (Agriland).",
+        "Back-calculated increases: turkey +€0.81, wine +€1.46, potatoes +€0.15; wine + turkey €2.27 of €4.31.",
+        "Grocery like-for-like inflation 6.7% (12 weeks to 29 Nov); sales +2.6%; trips +2.3%; ~€1.5bn December; branded +8.5% vs own label +3.1%, premium own label +5.3%; promotions 16% of spend; wine on deal +33%; busiest days 22-23 Dec.",
+        "CSO CPI Nov 2026: food & non-alc bev +0.8%, food +0.7%, wine +3.0%, household cleaning +2.0%, personal care products +4.0%, all items +4.2%, housing/energy division +10.2%, transport +8.5%.",
+        "Worldpanel original release not reachable from the container; four independent reports of the same release agree on every figure used."
+      ],
+      "duplication_check": "No existing Christmas dinner cost or Worldpanel grocery inflation page; distinct from the CCPC Christmas borrowing and November CPI articles, which it links to",
+      "cover": {
+        "source": "https://commons.wikimedia.org/wiki/File:Dunnes_Stores_Cavan_town_2026.jpg",
+        "creator": "Laurel Lodged",
+        "licence": "CC BY-SA 4.0",
+        "capture_date": "2026-05-14",
+        "verified_subject": "Entrance to Dunnes Stores, Cavan town (largest grocer in the figures)",
+        "archival_disclosure": true,
+        "attribution_in_article": true
+      },
+      "release_checks": {
+        "pull_request": "https://github.com/davidomarayt/compound/pull/521",
+        "pr_head_sha": "b73195cdd1724c431271105498aba11461ac741e",
+        "pr_ci_test": "success",
+        "pr_ci_performance": "success",
+        "merge_sha": "80301ecf1da639e179cdbfdf9a193089a02c9899",
+        "pages_runs_superseded": [
+          49307260653,
+          49309560684
+        ],
+        "pages_run_id_deployed": 49312800064,
+        "pages_deployed_head": "51fbf7c (includes merge 80301ec)",
+        "pages_deploy_job": "success",
+        "direct_live_fetch": "200",
+        "canonical_verified": true,
+        "og_and_twitter_image_verified": "1200x675 discover webp rendered from the pinned licensed photo",
+        "rendered_adsense_loader": true
+      }
+    }
+  ]
+}
