@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-14",
+  "programme": "Compound.ie PIA Content & Growth",
+  "topic_fingerprint": "pia-legal-stage-seanad-2026-12-08-dail-return-provider-revenue-opening-eligibility",
+  "sources": [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/seanad/2026-12-08/debate/mul%40/main.xml",
+    "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf",
+    "https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx",
+    "https://www.aib.ie/make-a-plan/investments/personal-investment-account",
+    "https://compound.ie/pia/",
+    "https://compound.ie/pia-calculator/"
+  ],
+  "legal_status": {
+    "terminology": "The Finance (No. 2) Bill 2026 uses the statutory term Individual Investment Account (IIA); Personal Investment Account (PIA) is the common provider/editorial label. These refer to the proposed Irish account, not the separate Personal Insolvency Arrangement.",
+    "verified_event": "Seanad Committee and Remaining Stages completed 8 December 2026; the certified Money Bill was returned to the Dáil.",
+    "proposed_not_enacted": "Government amendment proposed pre-opening Revenue identity and one-account eligibility checks. Do not describe this as enacted or in-force law.",
+    "enactment_commencement": "Not verified in this run.",
+    "launch": "Revenue's 1 July 2027 target remains conditional on enactment; no provider opening verified.",
+    "provider_fees": "No complete PIA fee schedule or open application process verified."
+  },
+  "decision": {
+    "outcome": "no_new_article",
+    "rationale": "Audited the PIA topic index and live PIA hub/calculator. Existing coverage already answers provider fees, PIA-versus-pension, couples, inflation, dividend-versus-growth, excess contributions, losses, moving abroad, death/inheritance, provider failure, mortgage deposits, State Savings and daily valuation/fee modelling. A further evergreen page would overlap without a distinct evidence-backed reader question.",
+    "canonical_update": "Existing PR #507 updates /wealth/personal-investment-account-ireland/ and /pia/#pia-launch-tracker for the 8 December Seanad stages. This occupies the current legal-update work; do not create a duplicate."
+  },
+  "status": "logged_pending_existing_pr",
+  "canonical_urls": [
+    "https://compound.ie/wealth/personal-investment-account-ireland/",
+    "https://compound.ie/pia/"
+  ],
+  "existing_pr": "https://github.com/davidomarayt/compound/pull/507",
+  "qa": {
+    "pr_checks": "Four GitHub Actions check runs on PR head 5be2b869862cac0e04065eb0025511f24290513e: two test and two performance runs, all completed successfully.",
+    "merge": "PR remains open and unmerged. Do not claim publication.",
+    "live_verification": "Live /pia/ still shows 26 November tracker status and 6 December next-evidence text; new Seanad update is not public.",
+    "calculator": "Live calculator inspected; it still labels the framework proposed and identifies its modelled daily-average and fee assumptions.",
+    "ads": "content/site.yml on publishing branch currently has adsense.enabled=true and club_ad_free=true, contrary to the run prompt's parenthetical claim that the master switch is false. No setting changed. Confirmed rendered live pages expose newsletter/ad-free messaging; loader/slot-level browser verification was not available.",
+    "build_blocker": "Open PR #516 records a production site-build failure in the news-image attachment step. This unrelated global build blocker must be resolved through normal CI; no safeguard bypass.",
+    "limitations": "Oireachtas primary debate XML and current Bill page were not retrievable directly in the web fetcher during this run; the Seanad event is corroborated by the published 8 December debate record search result and third-party parliamentary transcript. Revenue's original notice remains conditional and dates from 7 October."
+  },
+  "next_steps": [
+    "Resolve the normal CI/news-image attachment build failure recorded by PR #516.",
+    "Re-run all required checks for PR #507 at its current head and confirm branch protection.",
+    "Merge only after required checks and safeguards pass.",
+    "Verify GitHub Pages deployment and fetch the updated canonical HTML, tracker passage, pinned hero/social image, canonical metadata and rendered advertising/consent behaviour.",
+    "Re-check the Oireachtas Dáil consideration of the Seanad amendments, signed Act, commencement order and provider terms before changing legal or launch status."
+  ]
+}
