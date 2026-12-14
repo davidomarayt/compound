@@ -6,7 +6,7 @@
 <meta property="og:type" content="website"><meta property="og:title" content="Irish Research Funding Tracker | Compound"><meta property="og:description" content="Who gets Irish and EU research money: universities, companies and regions, charted from official open data."><meta property="og:url" content="{{ site_url }}{{ hub.url }}"><meta name="twitter:card" content="summary">
 <script type="application/ld+json">{{ schema|tojson }}</script>
 {% endblock %}
-{% block post_styles %}<link rel="stylesheet" href="/static/funding.css?v=1">{% endblock %}
+{% block post_styles %}<link rel="stylesheet" href="/static/funding.css?v=2">{% endblock %}
 {% block content %}
 <nav class="breadcrumbs fd-breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Research funding</span></nav>
 <article class="fd-page">
@@ -19,13 +19,13 @@
 <li class="fd-card"><span class="fd-card-label">Research Ireland awards</span><strong>{{ hub.ri.money }}</strong><span class="fd-card-sub">{{ "{:,}".format(hub.ri.awards|length) }} awards committed since 2024</span></li>
 <li class="fd-card"><span class="fd-card-label">Irish organisations funded by the EU</span><strong>{{ "{:,}".format(hub.eu.organisations|length) }}</strong><span class="fd-card-sub">universities, firms and public bodies</span></li>
 </ul>
-<nav class="fd-jump" aria-label="Browse the data"><a href="{{ hub.eu_url }}">Browse all {{ "{:,}".format(hub.eu.organisations|length) }} EU-funded organisations →</a><a href="{{ hub.ri_url }}">Browse all {{ "{:,}".format(hub.ri.awards|length) }} Research Ireland awards →</a></nav>
+<nav class="fd-jump" aria-label="Browse the data"><a href="#institutions">Funding by university →</a><a href="{{ hub.eu_url }}">Browse all {{ "{:,}".format(hub.eu.organisations|length) }} EU-funded organisations →</a><a href="{{ hub.ri_url }}">Browse all {{ "{:,}".format(hub.ri.awards|length) }} Research Ireland awards →</a></nav>
 
 <section class="fd-section" id="universities"><h2>Which Irish universities win the most EU research money?</h2>
 <p class="fd-lede">{{ hub.eu.top_institutions[0].name }} leads with {{ hub.eu.top_institutions[0].money }} across the three EU research programmes, just ahead of {{ hub.eu.top_institutions[1].name }} on {{ hub.eu.top_institutions[1].money }}.</p>
 <ul class="fd-legend" aria-label="EU programme"><li><span class="fd-key fd-fp7"></span>FP7 (2007–2013)</li><li><span class="fd-key fd-h2020"></span>Horizon 2020 (2014–2020)</li><li><span class="fd-key fd-he"></span>Horizon Europe (2021–2027, so far)</li></ul>
-<div class="fd-bars" role="list">{% for i in hub.eu.top_institutions %}<div class="fd-bar-row" role="listitem"><span class="fd-bar-name">{{ i.name }}</span><span class="fd-bar-track fd-stack" aria-hidden="true">{% for p in i.parts %}<span class="fd-{{ p.key }}" style="width:{{ p.pct }}%" title="{{ i.name }}, {{ hub.eu.frameworks[loop.index0].label }}: {{ p.money }}"></span>{% endfor %}</span><span class="fd-bar-value">{{ i.money }}</span></div>{% endfor %}</div>
-<details class="fd-details"><summary>Show the figures as a table</summary><div class="fd-table-wrap"><table class="fd-table"><thead><tr><th scope="col">Institution</th><th scope="col" class="num">FP7</th><th scope="col" class="num">Horizon 2020</th><th scope="col" class="num">Horizon Europe</th><th scope="col" class="num">Total</th></tr></thead><tbody>{% for i in hub.eu.institutions %}<tr><th scope="row">{{ i.name }}</th>{% for p in i.parts %}<td class="num">{{ p.money }}</td>{% endfor %}<td class="num">{{ i.money }}</td></tr>{% endfor %}</tbody></table></div></details>
+<div class="fd-bars" role="list">{% for i in hub.eu.top_institutions %}<div class="fd-bar-row" role="listitem"><span class="fd-bar-name"><a href="{{ i.url }}">{{ i.name }}</a></span><span class="fd-bar-track fd-stack" aria-hidden="true">{% for p in i.parts %}<span class="fd-{{ p.key }}" style="width:{{ p.pct }}%" title="{{ i.name }}, {{ hub.eu.frameworks[loop.index0].label }}: {{ p.money }}"></span>{% endfor %}</span><span class="fd-bar-value">{{ i.money }}</span></div>{% endfor %}</div>
+<details class="fd-details"><summary>Show the figures as a table</summary><div class="fd-table-wrap"><table class="fd-table"><thead><tr><th scope="col">Institution</th><th scope="col" class="num">FP7</th><th scope="col" class="num">Horizon 2020</th><th scope="col" class="num">Horizon Europe</th><th scope="col" class="num">Total</th></tr></thead><tbody>{% for i in hub.eu.institutions %}<tr><th scope="row">{% if i.url %}<a href="{{ i.url }}">{{ i.name }}</a>{% else %}{{ i.name }}{% endif %}</th>{% for p in i.parts %}<td class="num">{{ p.money }}</td>{% endfor %}<td class="num">{{ i.money }}</td></tr>{% endfor %}</tbody></table></div></details>
 <p class="fd-note">Horizon Europe is still running, so its totals will rise. Source: CORDIS.</p></section>
 
 <section class="fd-section" id="years"><h2>EU research funding to Ireland, year by year</h2>
@@ -58,7 +58,7 @@
 <section class="fd-section" id="research-ireland"><h2>Research Ireland: {{ hub.ri.money }} committed since 2024</h2>
 <p class="fd-lede">Research Ireland, the State's research funder since 2024, has published {{ "{:,}".format(hub.ri.awards|length) }} awards. The median award is {{ hub.ri.median }}, and {{ hub.ri.million_plus }} awards are €1m or more.</p>
 <h3>By institution</h3>
-<div class="fd-bars" role="list">{% for b in hub.ri.top_bodies %}<div class="fd-bar-row" role="listitem"><span class="fd-bar-name">{{ b.name }}</span><span class="fd-bar-track" aria-hidden="true"><span style="width:{{ b.pct }}%" title="{{ b.name }}: {{ b.money }}, {{ b.awards }} awards"></span></span><span class="fd-bar-value">{{ b.money }} <span class="fd-soft">· {{ b.awards }}</span></span></div>{% endfor %}</div>
+<div class="fd-bars" role="list">{% for b in hub.ri.top_bodies %}<div class="fd-bar-row" role="listitem"><span class="fd-bar-name">{% if b.url %}<a href="{{ b.url }}">{{ b.name }}</a>{% else %}{{ b.name }}{% endif %}</span><span class="fd-bar-track" aria-hidden="true"><span style="width:{{ b.pct }}%" title="{{ b.name }}: {{ b.money }}, {{ b.awards }} awards"></span></span><span class="fd-bar-value">{{ b.money }} <span class="fd-soft">· {{ b.awards }}</span></span></div>{% endfor %}</div>
 <h3>By funding programme</h3>
 <div class="fd-bars" role="list">{% for b in hub.ri.top_programmes %}<div class="fd-bar-row" role="listitem"><span class="fd-bar-name">{{ b.name }}</span><span class="fd-bar-track" aria-hidden="true"><span style="width:{{ b.pct }}%" title="{{ b.name }}: {{ b.money }}, {{ b.awards }} awards"></span></span><span class="fd-bar-value">{{ b.money }} <span class="fd-soft">· {{ b.awards }}</span></span></div>{% endfor %}</div>
 <h3>The ten largest awards</h3>
@@ -70,6 +70,11 @@
 <div class="fd-bars" role="list">{% for b in hub.dafm.top_bodies %}<div class="fd-bar-row" role="listitem"><span class="fd-bar-name">{{ b.name }}</span><span class="fd-bar-track" aria-hidden="true"><span style="width:{{ b.pct }}%" title="{{ b.name }}: {{ b.money }}, {{ b.awards }} awards"></span></span><span class="fd-bar-value">{{ b.money }} <span class="fd-soft">· {{ b.awards }}</span></span></div>{% endfor %}</div>
 <p class="fd-note">Amount awarded to projects by lead institution; partners may share it. The file has no awards for call years 2012, 2016 and 2018. Source: Department of Agriculture, Food and the Marine.</p></section>
 
+<section class="fd-section" id="institutions"><h2>Research funding by university and institution</h2>
+<p class="fd-lede">Each page shows the institution's EU funding by programme and year, its largest grants and its Research Ireland awards.</p>
+<ul class="fd-links">{% for o in hub.institution_pages %}<li><a href="{{ o.url }}">{{ o.name }} research funding</a></li>{% endfor %}</ul></section>
+<section class="fd-section" aria-labelledby="fd-faq-h"><h2 id="fd-faq-h">Frequently asked questions</h2>
+<div class="fd-faq">{% for q, a in hub.faqs %}<details{% if loop.first %} open{% endif %}><summary>{{ q }}</summary><p>{{ a }}</p></details>{% endfor %}</div></section>
 {% include "_funding_sources.html" %}
 </article>
 {% with variant="home" %}{% include "_signup.html" %}{% endwith %}

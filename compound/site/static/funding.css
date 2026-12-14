@@ -70,3 +70,9 @@
   .fd-bar-name{grid-column:1}.fd-bar-value{grid-column:2;grid-row:1}.fd-bar-track{grid-column:1/-1}
   .fd-filter input,.fd-filter select{min-width:0;width:100%}.fd-filter label{width:100%}
 }
+.fd-links{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px 24px;font-size:15.5px;line-height:1.5}
+.fd-links li{padding:8px 0;border-bottom:1px solid var(--line)}
+.fd-faq details{border-bottom:1px solid var(--line);padding:14px 0;max-width:76ch}
+.fd-faq summary{cursor:pointer;font-weight:700;font-size:16.5px;line-height:1.4}
+.fd-faq p{margin:10px 0 0;font-size:16px;line-height:1.65;color:var(--ink-2)}
+.fd-bar-name a,.fd-table tbody th a{color:inherit}
