@@ -59,6 +59,8 @@ Brent fell to around **$85 a barrel**, its lowest level since August, while US W
 
 For households and businesses in Ireland, the immediate question is whether the fall will feed through to cheaper petrol and diesel.
 
+> **Update, 14 December 2026:** AA Ireland's December survey shows petrol averaging €1.72 a litre (down 23.7c on November) and diesel €1.91 (down 21.9c). See [Petrol is 24c a litre cheaper this month. A 25c tax rise starts coming back in February](/news/irish-fuel-prices-december-2026-excise/) for the figures and the excise changes due from 28 February.
+
 It could help, but a drop in crude oil does not translate directly or immediately into the same percentage reduction at the pump.
 
 ## Why did oil prices fall by more than 5%?
