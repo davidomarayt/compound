@@ -1,0 +1,4 @@
+<a class="pm-ecard{% if not o.cover %} pm-ecard-plain{% endif %}" href="{{ o.url }}">
+  {% if o.cover %}<img src="{{ o.cover }}" alt="" width="600" height="400" loading="lazy">{% endif %}
+  <span class="pm-ecard-body"><span class="pm-ecard-sport">{{ o.sport_label }} · {{ o.edition }}</span><strong>{{ o.name }}</strong><span class="pm-ecard-fig">Winner {{ o.top_money }}</span></span>
+</a>
