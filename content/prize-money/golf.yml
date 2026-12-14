@@ -27,6 +27,20 @@
     - {label: "Missed the cut (each)", amount: 25000}
   notes:
     - Only selected positions are shown here. Positions are paid down to 50th, and ties share the combined prize money.
+  history:
+    - {year: "2017", total: 11000000, winner: 1980000, basis: reported}
+    - {year: "2018", total: 11000000, winner: 1980000, basis: reported}
+    - {year: "2019", total: 11500000, winner: 2070000, basis: reported}
+    - {year: "2020", total: 11500000, winner: 2070000, basis: reported}
+    - {year: "2021", total: 11500000, winner: 2070000, basis: reported}
+    - {year: "2022", total: 15000000, winner: 2700000, basis: reported}
+    - {year: "2023", total: 18000000, winner: 3240000, basis: reported}
+    - {year: "2024", total: 20000000, winner: 3600000, basis: reported}
+    - {year: "2025", total: 21000000, winner: 4200000, basis: reported}
+    - {year: "2026", total: 22500000, winner: 4500000, basis: reported}
+  history_sources:
+    - {title: "Golf Monthly, how the Masters purse has grown through the years (2015 to 2024)", url: "https://www.golfmonthly.com/features/the-masters-purse-just-reached-dollar20-million-heres-how-its-grown-through-the-years"}
+    - {title: "Wikipedia, Masters Tournament results table (winner's share cross-check, 2025 and 2026)", url: "https://en.wikipedia.org/wiki/Masters_Tournament"}
   sources:
     - {title: "PGA Tour, 2026 Masters purse breakdown (from the published Masters figures)", url: "https://www.pgatour.com/article/news/latest/2026/04/06/what-is-the-purse-breakdown-prize-money-masters-winner-2026-augusta-national-scheffler-mcilroy"}
   related:
@@ -61,6 +75,16 @@
     - {label: "Missed the cut (each)", amount: 10000}
   notes:
     - Only selected positions are shown here. The USGA publishes an amount for every position, and ties share the combined prize money.
+  history:
+    - {year: "2019", total: 12500000, basis: official}
+    - {year: "2024", total: 21500000, winner: 4300000, basis: reported}
+    - {year: "2025", total: 21500000, winner: 4300000, basis: reported}
+    - {year: "2026", total: 22500000, winner: 4500000, basis: official}
+  history_sources:
+    - {title: "USGA, 2019 U.S. Open purse announcement", url: "https://mediacenter.usga.org/press-releases?item=122699"}
+    - {title: "Yahoo Sports, how the US Open winner's purse has changed since 1895 (2024)", url: "https://ca.sports.yahoo.com/news/150-4-3-million-record-223007936.html"}
+    - {title: "CBS Sports, 2025 U.S. Open prize money from the $21.5 million pool", url: "https://www.cbssports.com/golf/news/2025-u-s-open-prize-money-purse-payouts-for-winner-j-j-spaun-ever-player-from-21-5-million-pool"}
+    - {title: "Golf Channel, USGA announces purse increase for 2026 US Open to $22.5 million", url: "https://www.golfchannel.com/news/usga-announces-purse-increase-for-2026-u-s-open-to-22-5-million"}
   sources:
     - {title: "PGA Tour, 2026 US Open purse breakdown (from the published USGA figures)", url: "https://www.pgatour.com/article/news/latest/2026/06/20/what-is-the-purse-breakdown-prize-money-us-open-championship-winner-2026-payouts-shinnecock-scheffler-mcilroy"}
     - {title: "Golf Channel, USGA announces purse increase for 2026 US Open to $22.5 million", url: "https://www.golfchannel.com/news/usga-announces-purse-increase-for-2026-u-s-open-to-22-5-million"}

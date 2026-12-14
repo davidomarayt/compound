@@ -89,8 +89,11 @@ def load_prize_money(content, article_urls):
                 "total_euro": euro(raw["total"], cur, rates) if raw.get("total") else "",
                 "rate": rates[cur], "checked": raw["checked"].isoformat(),
                 "history": [{**h, "money": money(h["total"], cur), "euro": euro(h["total"], cur, rates),
-                             "winner_money": money(h["winner"], cur) if h.get("winner") else ""}
+                             "winner_money": money(h["winner"], cur) if h.get("winner") else "",
+                             "basis": h.get("basis", "official")}
                             for h in raw.get("history") or []],
+                "history_sources": raw.get("history_sources") or [],
+                "has_reported": any(h.get("basis") == "reported" for h in raw.get("history") or []),
                 "has_loser": "loser" in (raw.get("columns") or []),
             }
             if event["has_loser"] is False and any(r["loser_money"] for r in rows):
@@ -166,8 +169,9 @@ def bar_chart(event: dict) -> str:
                    f'<text x="{left - 6}" y="{y + 4:.1f}" text-anchor="end" class="pm-axis">{compact(mx * frac, cur)}</text>')
     for i, p in enumerate(pts):
         bh = inner_h * p["total"] / mx
+        rep = " pm-reported" if p.get("basis") == "reported" else ""
         x = left + slot * i + (slot - bw) / 2
-        out.append(f'<rect x="{x:.1f}" y="{top + inner_h - bh:.1f}" width="{bw:.1f}" height="{bh:.1f}" rx="3" class="pm-bar-total"/>'
+        out.append(f'<rect x="{x:.1f}" y="{top + inner_h - bh:.1f}" width="{bw:.1f}" height="{bh:.1f}" rx="3" class="pm-bar-total{rep}"/>'
                    f'<text x="{x + bw / 2:.1f}" y="{top + inner_h - bh - 6:.1f}" text-anchor="middle" class="pm-val">{compact(p["total"], cur)}</text>'
                    f'<text x="{x + bw / 2:.1f}" y="{h - 12}" text-anchor="middle" class="pm-axis">{p["year"]}</text>')
         if p.get("winner"):
