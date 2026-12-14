@@ -104,3 +104,10 @@ For context on how United's income compares with other clubs, see the [Premier L
 **Is Manchester United's debt all owed to the Glazer family?** No. The published borrowing arrangements include secured notes, a bank term loan and a revolving credit facility. These reported group liabilities should not be confused with shareholders' equity or any separate obligations of individual owners.
 
 *Cover: Old Trafford photographed from the Stretford End on 6 December 2023, not a photograph of a 2026 financing event. Joris van Rooden / Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); resized and cropped under the same licence. [Original photograph](https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_4.jpg).*
+
+## Related reading
+
+- [Manchester United Q1 2026/27 Results: Champions League Revenue Rises but Loss Widens](/sport/football/manchester-united-q1-2026-27-results/)
+- [Manchester United Revenue 2026: Broadcasting Growth Hides a Sponsorship Drop](/sport/football/manchester-united-revenue-2026/)
+- [Manchester United Wage Bill: What the £302 Million Staff Cost Really Includes](/sport/football/manchester-united-wage-bill/)
+- [Manchester United Matchday Revenue: How Much Does Old Trafford Make?](/sport/football/manchester-united-matchday-revenue/)

@@ -59,3 +59,8 @@ Congress approved a county certification concept in 2026 intended to govern part
 Read the [2026 county-finances tracker](/sport/gaa/gaa-county-finances-2026/) for county-level releases, and [GAA finance](/sport/gaa/) for further updates.
 
 *Cover: Archival photograph of club hurling at Croke Park, 17 March 2007. Martin Brückner / Wikimedia Commons, CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5/); resized/cropped under the same licence. [Original photo](https://commons.wikimedia.org/wiki/File:Hurling.jpg).*
+
+## Related reading
+
+- [Do GAA Players Get Paid? Amateur Status, Expenses and Player Grants](/sport/gaa/do-gaa-players-get-paid/)
+- [GAA Season Ticket Prices 2027: Football, Hurling and Club+ Costs](/sport/gaa/gaa-season-ticket-prices-2027/)

@@ -63,3 +63,10 @@ Travel, accommodation, management arrangements, sponsorship and personal finance
 With a large tournament purse, the World Championship can significantly affect the ranking when prizes are credited and older results roll off. Read the [2027 World Championship prize-money breakdown](/sport/darts/world-darts-championship-prize-money-2027/) for announced amounts. Follow [darts finance](/sport/darts/) for more on the financial side of the sport.
 
 *Cover: Darts players Michael Smith and Luke Humphries at a press conference during the 2024 World Cup of Darts, 30 June 2024; archival still. DARTS NOW / Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0); resized archival photograph, 30 June 2024. [Original photo](https://commons.wikimedia.org/wiki/File:Michael_Smith_&_Luke_Humphries.png).*
+
+## Related reading
+
+- [World Darts Championship 2027: Irish players, fixtures and prize money](/sport/darts/irish-players-world-darts-championship-2027-fixtures-prize-money/)
+- [How Much Could Josh Rock Win at the 2027 World Darts Championship?](/sport/darts/josh-rock-world-darts-championship-prize-money-2027/)
+- [Luke Littler earnings in 2026: what his £2.95m darts ranking money means](/sport/darts/luke-littler-earnings-2026/)
+- [Premier League Darts 2027 Prize Money: £1.4m Purse and 10-Player Format](/sport/darts/premier-league-darts-prize-money-2027/)

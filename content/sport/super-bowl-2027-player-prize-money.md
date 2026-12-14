@@ -76,3 +76,9 @@ The Super Bowl generates a business ecosystem around broadcasting rights, advert
 The teams and champion have not been determined. The dates and collective-agreement schedule are the basis for this article. Follow [American football finance](/sport/american-football/) for more analysis of NFL contracts and the salary cap.
 
 *Cover: Interior of SoFi Stadium on 18 September 2022, archival photograph of the Super Bowl LXI venue. PontiacAurora / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); resized archival photograph, 18 September 2022. [Original photo](https://commons.wikimedia.org/wiki/File:SoFi_Stadium_2022.jpg).*
+
+## Related reading
+
+- [NFL Salary Cap 2026 Explained: $301.2 Million and How Contracts Work](/sport/american-football/nfl-salary-cap-2026-explained/)
+- [NFL team valuations 2026: all 32 franchises ranked by estimated value](/sport/american-football/nfl-team-valuations-2026/)
+- [How much do Charlie Smyth and Daniel Whelan earn in the NFL?](/sport/american-football/charlie-smyth-daniel-whelan-nfl-salary-contracts-2026/)

@@ -11,7 +11,7 @@ research_checked: "2026-12-06"
 editorial_review_status: "pending"
 summary: "Liverpool led English clubs in Deloitte’s 2026 Football Money League, with €836.1 million of 2024/25 revenue. Compare the top 15 English clubs and their sources of income."
 meta_description: "Liverpool led English clubs in Deloitte’s 2026 Football Money League, with €836.1 million of 2024/25 revenue. Compare the top 15 English clubs and their sources of income."
-tags: ["Premier League","Football finance","Club revenue","Deloitte"]
+tags: ["premier-league", "football-finance", "club-revenue", "deloitte"]
 image: "/static/images/sport-covers/premier-league-club-revenues-2026.jpg"
 social_image: "/static/images/sport-covers/premier-league-club-revenues-2026.jpg"
 image_alt: "Exterior of the Emirates Stadium, Arsenal's ground in London, 11 April 2016; archival photograph."
@@ -72,3 +72,9 @@ The rankings also do not measure market value. To understand why a fee paid for 
 **Data date:** the 2026 publication relates to 2024/25. Later annual reports may show different numbers and reporting periods; we do not mix those into this like-for-like ranking.
 
 *Cover: Exterior of the Emirates Stadium, Arsenal's ground in London, 11 April 2016; archival photograph. Photo2023 / Wikimedia Commons, CC0 (https://creativecommons.org/publicdomain/zero/1.0/deed.en); resized archival photograph, 11 April 2016. [Original photo](https://commons.wikimedia.org/wiki/File:Emirates_Stadium_2016.jpg).*
+
+## Related reading
+
+- [Arsenal Received £198.1m From the Premier League in 2025/26: How the Payments Work](/sport/football/arsenal-premier-league-central-payments-2025-26/)
+- [Jeff Bezos-backed consortium wins approval for £2bn Liverpool investment](/sport/football/liverpool-jeff-bezos-investment-approved-2026/)
+- [FA Cup Prize Money 2026/27: What Is a Cup Run Worth?](/sport/football/fa-cup-prize-money-2026-27/)

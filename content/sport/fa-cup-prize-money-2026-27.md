@@ -76,3 +76,10 @@ For more on club accounts and the money behind the game, see [Compound’s Footb
 Euro figures are approximate, using the [ECB reference rate for 7 December 2026](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html) of €1 = 0.83670 GBP.
 
 *Cover: Roy Keane lifts the FA Cup at Wembley after the 22 May 1999 final, in an archival photograph. Michael Cairns / Wikimedia Commons, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Original image](https://commons.wikimedia.org/wiki/File:1999_FA_Cup_Final_trophy_presentation.jpg).*
+
+## Related reading
+
+- [Premier League club revenues in 2026: which English football clubs make the most money?](/sport/football/premier-league-club-revenues-2026/)
+- [Arsenal Received £198.1m From the Premier League in 2025/26: How the Payments Work](/sport/football/arsenal-premier-league-central-payments-2025-26/)
+- [Jeff Bezos-backed consortium wins approval for £2bn Liverpool investment](/sport/football/liverpool-jeff-bezos-investment-approved-2026/)
+- [January Transfer Window 2027: How Much Can Premier League Clubs Spend?](/sport/football/january-transfer-window-2027-spending-rules/)

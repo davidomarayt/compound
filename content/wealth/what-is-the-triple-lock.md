@@ -6,7 +6,7 @@ pillar: wealth
 date: 2026-12-09
 summary: 'The triple lock is Ireland’s three-part safeguard for overseas deployments of more than 12 Defence Forces personnel: Government approval, Dáil approval and UN backing. Here is how it works, why it is changing and what the 9 December 2026 vote means.'
 meta_description: 'What is the triple lock in Ireland? Understand the three approvals needed to deploy more than 12 Irish troops overseas, why the Government wants to change it and what happens next.'
-tags: [triple lock, Ireland, Irish neutrality, Defence Forces, peacekeeping, Dáil, United Nations, Irish politics]
+tags: ["triple-lock", "ireland", "irish-neutrality", "defence-forces", "peacekeeping", "dail", "united-nations", "irish-politics"]
 related_articles:
 - triple-lock-dail-vote-ireland-december-2026
 sources:
@@ -109,6 +109,10 @@ Until those steps are completed, it is important not to describe the new rules a
 ## The triple lock in one sentence
 
 The triple lock was Ireland's three-part approval system for sending more than 12 Defence Forces personnel overseas: **the Government, the Dáil and the United Nations all had to give the required approval**. The Dáil voted on 9 December 2026 to pass legislation removing the UN Security Council mandate requirement for many peacekeeping deployments, but the Bill still has to complete the remaining stages before becoming law.
+
+## Related reading
+
+- [Ireland's Triple Lock: Dáil votes 89–76 to remove UN requirement](/news/triple-lock-dail-vote-ireland-december-2026/)
 
 ---
 

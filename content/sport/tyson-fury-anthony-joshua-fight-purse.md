@@ -75,3 +75,10 @@ The clearest answer ahead of 11 December is £75m (≈ €89.64m) apiece is the 
 Explore the [Boxing section](/sport/boxing/) for more on purses and the commercial structure of the sport.
 
 *Cover: Anthony Joshua at the London Olympic and Paralympic victory parade on 10 September 2012; archival photograph, not the forthcoming fight. Bill / Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); resized archival photograph, 10 September 2012. [Original photo](https://commons.wikimedia.org/wiki/File:Anthony_Joshua.jpg).*
+
+## Related reading
+
+- [Anthony Joshua Beats Tyson Fury: Result, £150m Purse and Fight Finances](/sport/boxing/anthony-joshua-beats-tyson-fury-result-finances/)
+- [How do professional boxers get paid? Fight purses, revenue shares and costs](/sport/boxing/how-professional-boxers-get-paid/)
+- [Anthony Cacace vs Nick Ball: Belfast fight purse, tickets and boxing economics](/sport/boxing/anthony-cacace-nick-ball-fight-purse/)
+- [Floyd Schofield vs Jose Valenzuela: WBA Sets $150,000 Minimum Purse Bid](/sport/boxing/schofield-valenzuela-wba-purse-bid-2026/)

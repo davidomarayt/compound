@@ -11,7 +11,7 @@ research_checked: "2026-12-07"
 editorial_review_status: "pending"
 summary: "The ATP Baseline pilot tops up eligible men's singles players' earnings and supports injury recovery and promising newcomers. Compare the published 2024 and 2025 thresholds and understand what is confirmed for 2026."
 meta_description: "Do professional tennis players receive a guaranteed salary? Learn how ATP Baseline top-ups, ranking bands, injury protection and newcomer advances work."
-tags: ["tennis-finance","ATP","player-earnings","explainer"]
+tags: ["tennis-finance", "atp", "player-earnings", "explainer"]
 hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/c/cc/Jesper_de_Jong_vs_Alexander_Zverev_at_the_2026_Roland_Garros_%28359%29.jpg"
 hero_image_alt: "Archival wide view of the clay court during Jesper de Jong's match against Alexander Zverev at Roland Garros, 31 May 2026."
 hero_image_credit: "Like tears in rain / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); resized and cropped under the same licence. Archival photograph, 31 May 2026."
@@ -98,3 +98,7 @@ See our [cost of being a professional tennis player guide](/sport/tennis/cost-of
 For tournament earnings, see [Australian Open prize money](/sport/tennis/australian-open-prize-money-2027/) and [2026 tennis prize-money rankings](/sport/tennis/tennis-prize-money-rankings-2026/).
 
 *Cover: archival view of the Jesper de Jong versus Alexander Zverev match at Roland Garros, 31 May 2026. Like tears in rain / Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); resized and cropped under the same licence. [Original photograph](https://commons.wikimedia.org/wiki/File:Jesper_de_Jong_vs_Alexander_Zverev_at_the_2026_Roland_Garros_(359).jpg).*
+
+## Related reading
+
+- [Australian Open 1 Point Slam Prize Money: Can One Point Win A$1 Million?](/sport/tennis/australian-open-1-point-slam-prize-money-2027/)

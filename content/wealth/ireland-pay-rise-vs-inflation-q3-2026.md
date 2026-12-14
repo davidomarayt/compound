@@ -120,3 +120,10 @@ The job vacancy rate was 1.2% at the end of Q3 2026, down 0.2 percentage points 
 *This article is general information, not personal financial advice. It uses preliminary CSO estimates published on 7 December 2026.*
 
 *Photo: Kenneth C. Zirkel / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arnotts,_Henry_Street,_Dublin.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Archival photograph taken 8 June 2024.*
+
+## Related reading
+
+- [Irish energy prices fell in November. Why are they still 15.7% above last year?](/news/irish-inflation-november-2026/)
+- [Irish Unemployment Holds at 4.7% as the Jobless Count Falls by 2,600](/news/ireland-november-unemployment-2026/)
+- [Ireland’s GDP Jumped 5.9%. Household Spending Tells a Quieter Story.](/news/ireland-gdp-household-spending-q3-2026/)
+- [Irish Household Wealth Hits €1.43 Trillion. Who Owns It?](/news/irish-household-wealth-q2-2026-distribution/)

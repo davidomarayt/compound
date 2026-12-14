@@ -63,3 +63,10 @@ Loan fees and wage sharing depend on the agreement. An obligation to buy can cha
 Follow [January 2027 transfer-window spending rules](/sport/football/january-transfer-window-2027-spending-rules/) for the domestic framework and [football finance](/sport/football/) for more analysis. Financial room under a league rule is not the same as cash available to spend.
 
 *Cover: An outdoor football pitch and running track, photographed in September 2019; illustrative archival photograph. LensEye Media / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); resized/cropped under the same licence. [Original photo](https://commons.wikimedia.org/wiki/File:Football_pitch.jpg).*
+
+## Related reading
+
+- [Premier League club revenues in 2026: which English football clubs make the most money?](/sport/football/premier-league-club-revenues-2026/)
+- [Arsenal Received £198.1m From the Premier League in 2025/26: How the Payments Work](/sport/football/arsenal-premier-league-central-payments-2025-26/)
+- [Jeff Bezos-backed consortium wins approval for £2bn Liverpool investment](/sport/football/liverpool-jeff-bezos-investment-approved-2026/)
+- [FA Cup Prize Money 2026/27: What Is a Cup Run Worth?](/sport/football/fa-cup-prize-money-2026-27/)

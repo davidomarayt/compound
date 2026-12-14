@@ -481,6 +481,12 @@ It is **what sanction follows, what survives appeal, and what this means for the
 
 Until the sanction and full written decision are published, claims that City will be relegated, stripped of titles or expelled should be treated as speculation rather than fact.
 
+## Related reading
+
+- [Manchester City challenge Premier League ruling as full financial case is published](/sport/football/manchester-city-appeal-full-premier-league-ruling-december-2026/)
+- [Manchester City and BDO: What the UK Audit Watchdog Is Examining](/sport/football/manchester-city-auditor-bdo-frc-enquiries-2026/)
+- [Manchester City's £300m Etihad Campus: Can the Expansion Pay Off?](/sport/football/manchester-city-etihad-campus-expansion-economics/)
+
 ## Sources
 
 - [Premier League — original Manchester City charge statement, 6 February 2023](https://www.premierleague.com/en/news/3045970)

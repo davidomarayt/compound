@@ -146,6 +146,13 @@ Wizz Air separately disclosed unauthorised access to several customer accounts i
 
 The reported access to payment details for 23 customers does not establish that every Jet2 customer needs to cancel a card. Customers should follow any direct notification from Jet2 or their bank, monitor transactions and contact their card issuer promptly if they identify suspicious activity.
 
+## Related reading
+
+- [Ryanair Data Breach: 500,000 Customers Affected After Payment Provider Cyberattack](/news/ryanair-data-breach-500000-customers/)
+- [Avant Money Becomes Latest Financial Institution Hit by Data Security Breach](/news/avant-money-data-security-incident-ireland-december-2026/)
+- [Trinity College Dublin cyberattack: What happened, which services are back and are exams going ahead?](/news/trinity-college-dublin-cyberattack-december-2026/)
+- [Irish credit union cyberattack: €500,000 ransom demand reported as Gardaí recover stolen data](/news/irish-credit-union-cyberattack-500000-ransom-data-recovered/)
+
 ---
 
 *This article reflects public reporting available on 12 December 2026. The investigation is ongoing, and the reported figures and details may be updated as Jet2, APEXX and relevant authorities provide further information.*

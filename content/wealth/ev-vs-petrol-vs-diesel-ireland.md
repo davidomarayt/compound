@@ -806,3 +806,9 @@ Use the [EV Charging Cost Calculator](/ev-charging-cost-calculator/) and [Fuel C
   ]
 }
 </script>
+
+## Related reading
+
+- [Oil Prices Fall More Than 5%: Could Petrol and Diesel Get Cheaper in Ireland?](/news/oil-prices-fall-december-2026-petrol-diesel-ireland/)
+- [November fuel prices fall slightly, but Irish public EV charging rises sharply](/news/irish-fuel-prices-november-2026-ev-charging/)
+- [Government considers extending petrol and diesel excise cuts into spring](/news/petrol-diesel-excise-cuts-ev-costs-ireland/)

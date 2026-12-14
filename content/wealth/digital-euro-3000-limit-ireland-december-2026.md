@@ -159,3 +159,7 @@ Basic consumer services, including holding, sending and receiving digital euros,
 No. The digital euro would be issued by the European Central Bank and backed by the Eurosystem. It would be central bank money, unlike privately issued cryptocurrencies.
 
 *Research checked 10 December 2026. The digital euro legislation remains subject to finalisation and formal endorsement. The €3,000 figure is an indication from the ECB President, not a final published individual wallet limit. Cover photograph: European Central Bank headquarters, Frankfurt, July 2020. Tobiasi0 / Wikimedia Commons, CC BY-SA 4.0.*
+
+## Related reading
+
+- [What Is the Digital Euro? Explained for Ireland](/news/what-is-the-digital-euro-ireland/)

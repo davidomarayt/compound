@@ -85,3 +85,10 @@ Try the [Mortgage Switch & Rate Change Calculator](/mortgage-switch-calculator/)
 The [CCPC switcher comparison guidance](https://www.ccpc.ie/manage-your-money/buying-a-home/about-mortgages/switching-your-mortgage) provides an independent starting point.
 
 Offers and underwriting can change. This comparison is general information, not personalised financial advice or an offer of credit. If you do not maintain your mortgage repayments, your home may be at risk.
+
+## Related reading
+
+- [AIB Raises Savings Rates from 16 December: What Can You Earn on €5,000 to €50,000?](/news/aib-fixed-term-savings-rates-december-2026/)
+- [Bank of Ireland Launches 5% Savings Account: Is KickstartSaver Worth It?](/news/bank-of-ireland-5-percent-savings-account/)
+- [Is switching your mortgage worth it in Ireland? A worked €250,000 example](/wealth/is-switching-your-mortgage-worth-it-ireland/)
+- [Central Bank of Ireland proposes 60% cut in roles requiring regulatory pre-approval](/news/central-bank-ireland-60-percent-cut-pre-approval-roles-2026/)

@@ -11,7 +11,7 @@ research_checked: "2026-12-07"
 editorial_review_status: "pending"
 summary: "Understand the difference between a boxing purse, pay-per-view income, sponsorship and take-home pay, with worked examples and the US promoter disclosure rules."
 meta_description: "Understand the difference between a boxing purse, pay-per-view income, sponsorship and take-home pay, with worked examples and the US promoter disclosure rules."
-tags: ["Boxing","Fight purse","Athlete earnings","Sports finance"]
+tags: ["boxing", "fight-purse", "athlete-earnings", "sports-finance"]
 image: "/static/images/sport-covers/how-professional-boxers-get-paid.jpg"
 social_image: "/static/images/sport-covers/how-professional-boxers-get-paid.jpg"
 image_alt: "The ring at the KSI vs Tommy Fury professional boxing bout in Manchester, 14 October 2023; archival photograph."
@@ -93,3 +93,8 @@ A hypothetical £50,000 (≈ €59,943) purse every three months would amount to
 For current examples, see the [Cacace vs Ball fight economics](/sport/boxing/anthony-cacace-nick-ball-fight-purse/) and [Fury vs Joshua purse analysis](/sport/boxing/tyson-fury-anthony-joshua-fight-purse/). The illustrations in this guide are educational and do not predict anyone's earnings.
 
 *Cover: The ring at the KSI vs Tommy Fury professional boxing bout in Manchester, 14 October 2023; archival photograph. GhaziTwaissi / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 14 October 2023. [Original photo](https://commons.wikimedia.org/wiki/File:KSI_vs_Fury_during_their_boxing_match.jpg).*
+
+## Related reading
+
+- [Anthony Joshua Beats Tyson Fury: Result, £150m Purse and Fight Finances](/sport/boxing/anthony-joshua-beats-tyson-fury-result-finances/)
+- [Floyd Schofield vs Jose Valenzuela: WBA Sets $150,000 Minimum Purse Bid](/sport/boxing/schofield-valenzuela-wba-purse-bid-2026/)

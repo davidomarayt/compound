@@ -12,7 +12,7 @@ editorial_review_status: "pending"
 author: "Compound Research"
 summary: "Trinity College Dublin says it has contained an external cybersecurity incident that disrupted university systems over the weekend. Exams are proceeding, most key services have returned and the university says there is no evidence that data was compromised."
 meta_description: "Trinity College Dublin cyberattack update: find out what systems were affected, whether student data was compromised, which services are restored and if December exams are going ahead."
-tags: ["news","ireland","education","cybersecurity","cyberattack","Trinity College Dublin","students"]
+tags: ["news", "ireland", "education", "cybersecurity", "cyberattack", "trinity-college-dublin", "students"]
 news_image_query: "Trinity College Dublin Front Square campus exterior university buildings Dublin Ireland"
 sources:
   - title: "Trinity College Dublin — official cybersecurity incident update, updated 14 December 2026"
@@ -126,3 +126,10 @@ Compound will update this report if Trinity publishes further information about 
 For related coverage, read our report on the [Irish credit union cyberattack and the recovery of stolen data](/news/irish-credit-union-cyberattack-500000-ransom-data-recovered/).
 
 *This article is based on Trinity College Dublin's official service updates and reporting available on 14 December 2026. The university's statement that there is no evidence of data compromise is attributed to Trinity and should not be read as an independent forensic finding.*
+
+## Related reading
+
+- [Ryanair Data Breach: 500,000 Customers Affected After Payment Provider Cyberattack](/news/ryanair-data-breach-500000-customers/)
+- [Jet2 Data Breach: 75,000 Customers Reportedly Affected in APEXX Incident Linked to Ryanair](/news/jet2-data-breach-75000-customers/)
+- [Avant Money Becomes Latest Financial Institution Hit by Data Security Breach](/news/avant-money-data-security-incident-ireland-december-2026/)
+- [Scammed by Bank Transfer? What Irish Banks Must Investigate Before Refusing a Refund](/news/irish-bank-transfer-scam-refund-review/)

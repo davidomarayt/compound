@@ -125,3 +125,10 @@ The most meaningful change in GPT-6.2 is the combination of **premium capability
 For an organisation evaluating either model, the decisive question is simple: **how much does one reliable, accepted piece of work cost, including mistakes and review?** Benchmark scores and token prices are useful starting points. They are not the complete economic answer.
 
 *Research checked 17 November 2026 against OpenAI's official launch announcement, Help Center and system card. All token-price examples are transparent calculations from published US-dollar rates, not quotations for enterprise contracts. Cover: the building that housed OpenAI's San Francisco headquarters when photographed on 15 June 2025, **archival and not an image of the November 2026 release**; Coolcaesar via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), resized for publication.*
+
+## Related reading
+
+- [OpenAI Launches GPT-6.3 Astra: New AI Model Adds Persistent Mode and Native Video Understanding](/news/gpt-6-3-astra-release-features-chatgpt-2026/)
+- [Meta Muse arrives in Ireland: What the new AI agent can actually do](/news/meta-muse-ireland-ai-agent/)
+- [Gaberil: Did an Unreleased Anthropic AI Model Invent a Secret Language?](/wealth/gaberil/)
+- [Anthropic to Join Nasdaq-100 as CoreWeave Is Dropped in December Reshuffle](/news/anthropic-nasdaq-100-inclusion-float-cap/)

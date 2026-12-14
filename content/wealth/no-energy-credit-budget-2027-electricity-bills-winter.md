@@ -175,3 +175,10 @@ For standard homeowners, the ordinary solar PV grant is **up to €1,800**, subj
 This winter, the reliable way to understand your own energy bill is to calculate your actual consumption and tariff costs — and only then consider the savings available from efficiency improvements or solar PV.
 
 **Next step:** [Check your electricity running costs](/electricity-cost-calculator/) or [test solar payback before requesting quotes](/solar-payback-calculator/).
+
+## Related reading
+
+- [Ireland Has the EU’s Highest Household Electricity Prices: What Eurostat’s Data Shows](/news/ireland-electricity-prices-data-centres-household-bills-2026/)
+- [Irish Energy Bills: How to Check If You Are Paying the Loyalty Penalty](/news/irish-energy-bills-loyalty-penalty-switching-december-2026/)
+- [Yuno Energy Freezes Winter Prices for 100,000 Customers — But Bills Have Already Risen](/news/yuno-energy-price-freeze-winter-2026-2027/)
+- [Can't Pay an Energy Bill? Ireland's Winter Protections and Repayment Rules](/news/energy-bill-arrears-ireland-cant-pay/)

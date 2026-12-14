@@ -556,3 +556,9 @@ To get started in Ireland, you do not need a premium racket, a membership or a c
 If you are interested in similar sports, read Compound's [Pickleball in Ireland: Complete Beginner's Guide](/life/pickleball-ireland/) or its report on [how people in Ireland exercise](/news/how-ireland-exercises-most-popular-sports-2025/).
 
 *Sources and editorial approach: court dimensions, serving, scoring and wall rules are based on the FIP rulebook effective 1 January 2026; Irish club discovery comes from Padel Federation Ireland and venue operators; price examples are explicitly dated and are not live booking quotes. The article is independent of the clubs, manufacturers and organisations referenced.*
+
+## Related reading
+
+- [Padel prize money 2027: how much do professional players earn?](/sport/business/padel-prize-money-2027/)
+- [Snooker Masters 2027 Prize Money: What Does the Winner Get?](/sport/business/snooker-masters-prize-money-2027/)
+- [How Much Money Does Women’s Sport Generate? The $3 Billion 2026 Forecast](/sport/business/womens-sport-revenue-2026/)

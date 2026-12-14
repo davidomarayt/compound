@@ -104,3 +104,10 @@ The PDC's 2027 rules provide for a 10-player Premier League field, with finishin
 Yes. The 16 league-night winner bonuses of £10,000 each are included in the PDC's £1.4m total.
 
 *Cover: The 3Arena in Dublin, photographed on 16 March 2025. CAPTAIN RAJU / Wikimedia Commons, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). [Original image](https://commons.wikimedia.org/wiki/File:3_Arena_%28Dublin%29_in_2025.01.jpg).*
+
+## Related reading
+
+- [World Darts Championship 2027: Irish players, fixtures and prize money](/sport/darts/irish-players-world-darts-championship-2027-fixtures-prize-money/)
+- [How Much Could Josh Rock Win at the 2027 World Darts Championship?](/sport/darts/josh-rock-world-darts-championship-prize-money-2027/)
+- [Luke Littler earnings in 2026: what his £2.95m darts ranking money means](/sport/darts/luke-littler-earnings-2026/)
+- [PDC Order of Merit Explained: Prize Money, Rankings and the 104-Week Rule](/sport/darts/pdc-order-of-merit-how-it-works/)

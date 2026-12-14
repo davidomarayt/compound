@@ -141,3 +141,8 @@ No full takeover has been announced. Regulatory clearance of a minority transact
 *Currency conversions throughout use the [ECB sterling reference rate](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-gbp.pl.html) of £0.83413 per €1 on 4 December 2026, the latest working-day rate available at the time of research. They are illustrative, rounded conversions, not the exchange rates at which historical transactions occurred.*
 
 *Cover: archival photograph of Anfield, taken 31 July 2023, not the December 2026 announcement. Photo: [Arne Müseler / arne-mueseler.com](https://www.arne-mueseler.com/) / [CC-BY-SA-3.0 Germany](https://creativecommons.org/licenses/by-sa/3.0/de/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Liverpool_anfield_road_stadium.jpg). Resized and cropped; adapted image remains under the same licence.*
+
+## Related reading
+
+- [Arsenal Received £198.1m From the Premier League in 2025/26: How the Payments Work](/sport/football/arsenal-premier-league-central-payments-2025-26/)
+- [FA Cup Prize Money 2026/27: What Is a Cup Run Worth?](/sport/football/fa-cup-prize-money-2026-27/)

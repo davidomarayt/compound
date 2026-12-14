@@ -479,3 +479,10 @@ Then test the underlying repayment separately with the [Mortgage Calculator](/mo
 ## From buying the home to managing the mortgage
 
 Switching is only one stage of the ownership lifecycle. [Buying a Home in Ireland 101](/wealth/buying-a-home-in-ireland/) covers the full process from deposit and mortgage approval through bidding, conveyancing, drawdown, closing and the first years of ownership.
+
+## Related reading
+
+- [AIB Raises Savings Rates from 16 December: What Can You Earn on €5,000 to €50,000?](/news/aib-fixed-term-savings-rates-december-2026/)
+- [Mortgage Cashback in Ireland: Is €5,000 Worth a Higher Interest Rate?](/news/irish-mortgage-cashback-switching-december-2026/)
+- [Bank of Ireland Launches 5% Savings Account: Is KickstartSaver Worth It?](/news/bank-of-ireland-5-percent-savings-account/)
+- [Central Bank of Ireland proposes 60% cut in roles requiring regulatory pre-approval](/news/central-bank-ireland-60-percent-cut-pre-approval-roles-2026/)

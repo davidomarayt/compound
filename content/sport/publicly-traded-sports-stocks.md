@@ -11,7 +11,7 @@ research_checked: "2026-12-06"
 editorial_review_status: "pending"
 summary: "Explore four listed sports-related businesses, including Manchester United, Liberty Media, TKO and Nike, and the different ways they generate revenue."
 meta_description: "Explore four listed sports-related businesses, including Manchester United, Liberty Media, TKO and Nike, and the different ways they generate revenue."
-tags: ["Sports stocks","Sports business","Investing education","Public companies"]
+tags: ["sports-stocks", "sports-business", "investing-education", "public-companies"]
 image: "/static/images/sport-covers/publicly-traded-sports-stocks.jpg"
 social_image: "/static/images/sport-covers/publicly-traded-sports-stocks.jpg"
 image_alt: "Nike World Headquarters near Beaverton, Oregon, 9 September 2017; archival photograph of a listed sports company's head office."
@@ -69,3 +69,10 @@ For an Irish investor, a US listing also creates possible currency exposure, and
 Our [Premier League club revenue comparison](/sport/football/premier-league-club-revenues-2026/) and [UFC business analysis](/sport/mma/how-much-money-ufc-makes/) explore the underlying businesses in greater detail.
 
 *Cover: Nike World Headquarters near Beaverton, Oregon, 9 September 2017; archival photograph of a listed sports company's head office. Coolcaesar / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 9 September 2017. [Original photo](https://commons.wikimedia.org/wiki/File:Nikeworldheadquarters.jpg).*
+
+## Related reading
+
+- [How do sports stadiums make money? The economics of a live venue](/sport/business/how-sports-stadiums-make-money/)
+- [Visa Enters Professional Cycling With Red Bull–BORA–hansgrohe Deal](/sport/business/visa-red-bull-bora-hansgrohe-sponsorship-2027/)
+- [How Much Money Does Women’s Sport Generate? The $3 Billion 2026 Forecast](/sport/business/womens-sport-revenue-2026/)
+- [How much is Ireland's 2027 Women's World Cup qualification worth?](/sport/football/ireland-womens-world-cup-qualification-funding-2027/)

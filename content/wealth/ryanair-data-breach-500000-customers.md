@@ -133,6 +133,13 @@ Ryanair said APEXX was no longer processing its payments pending full resolution
 
 Ryanair has said payment information was not affected. The information currently disclosed does not, by itself, establish that customers need to cancel their cards. Follow any direct advice from your bank and contact it if you notice suspicious transactions.
 
+## Related reading
+
+- [Jet2 Data Breach: 75,000 Customers Reportedly Affected in APEXX Incident Linked to Ryanair](/news/jet2-data-breach-75000-customers/)
+- [Avant Money Becomes Latest Financial Institution Hit by Data Security Breach](/news/avant-money-data-security-incident-ireland-december-2026/)
+- [Trinity College Dublin cyberattack: What happened, which services are back and are exams going ahead?](/news/trinity-college-dublin-cyberattack-december-2026/)
+- [Irish credit union cyberattack: €500,000 ransom demand reported as Gardaí recover stolen data](/news/irish-credit-union-cyberattack-500000-ransom-data-recovered/)
+
 ---
 
 *This article is based on information publicly available on 12 December 2026. The investigation is ongoing and details may change as Ryanair, APEXX and the relevant authorities release further information.*

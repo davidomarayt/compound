@@ -94,3 +94,7 @@ For Irish Defence Forces personnel, the practical impact will depend on the fina
 The political argument is unlikely to end with Wednesday's vote. Supporters see the change as a way to keep Ireland involved in international peace-support operations despite Security Council deadlock. Opponents see the removal of the formal UN requirement as a significant weakening of a safeguard that has shaped Irish deployments for more than six decades.
 
 *Photograph: Leinster House, the seat of the Oireachtas. Archival image taken on 18 October 2025; it does not depict the vote on 9 December 2026. David Kernan / Wikimedia Commons, CC BY 4.0.*
+
+## Related reading
+
+- [What Is the Triple Lock? Ireland’s Overseas Troop Deployment Rules Explained](/wealth/what-is-the-triple-lock/)

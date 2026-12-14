@@ -11,7 +11,7 @@ research_checked: "2026-12-06"
 editorial_review_status: "pending"
 summary: "Cacace defends his world title against Nick Ball in Belfast on 19 December 2026. The purse has not been publicly verified, but venue prices reveal how boxing events earn revenue."
 meta_description: "Cacace defends his world title against Nick Ball in Belfast on 19 December 2026. The purse has not been publicly verified, but venue prices reveal how boxing events earn revenue."
-tags: ["Boxing","Anthony Cacace","Nick Ball","Belfast","Fight purse"]
+tags: ["boxing", "anthony-cacace", "nick-ball", "belfast", "fight-purse"]
 hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/4/43/Belfast_waterfront.jpg"
 hero_image_alt: "The Belfast waterfront and former SSE Arena, photographed in June 2021; archival venue photograph."
 hero_image_credit: "117PXL / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); resized/cropped under the same terms."
@@ -67,3 +67,9 @@ Cacace's and Ball's actual compensation should only be reported when attributabl
 **Event details checked 6 December 2026.** The date, card and ticket availability may change before the event; no predicted result or invented purse is included.
 
 *Cover: The Belfast waterfront and former SSE Arena, photographed in June 2021; archival venue photograph. 117PXL / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); resized/cropped under the same terms. [Original photo](https://commons.wikimedia.org/wiki/File:Belfast_waterfront.jpg).*
+
+## Related reading
+
+- [Tyson Fury vs Anthony Joshua Prize Money: What Is Confirmed About the Fight Purse?](/sport/boxing/tyson-fury-anthony-joshua-fight-purse/)
+- [Anthony Joshua Beats Tyson Fury: Result, £150m Purse and Fight Finances](/sport/boxing/anthony-joshua-beats-tyson-fury-result-finances/)
+- [Floyd Schofield vs Jose Valenzuela: WBA Sets $150,000 Minimum Purse Bid](/sport/boxing/schofield-valenzuela-wba-purse-bid-2026/)

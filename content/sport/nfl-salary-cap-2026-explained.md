@@ -70,3 +70,8 @@ As the cap grows, a larger nominal player contract does not automatically repres
 See [Super Bowl 2027 player prize money](/sport/american-football/super-bowl-2027-player-prize-money/) for postseason payments and [American football finance](/sport/american-football/) for related analysis.
 
 *Cover: Aerial view of SoFi Stadium in Inglewood, California, home of the Los Angeles Rams and Chargers, 8 September 2022; archival photograph. Ron Reiring from Inland Empire of Southern California, USA / Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0); resized archival photograph, 8 September 2022. [Original photo](https://commons.wikimedia.org/wiki/File:SoFi_(52372640610).jpg).*
+
+## Related reading
+
+- [NFL team valuations 2026: all 32 franchises ranked by estimated value](/sport/american-football/nfl-team-valuations-2026/)
+- [How much do Charlie Smyth and Daniel Whelan earn in the NFL?](/sport/american-football/charlie-smyth-daniel-whelan-nfl-salary-contracts-2026/)

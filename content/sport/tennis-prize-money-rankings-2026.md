@@ -11,7 +11,7 @@ research_checked: "2026-12-06"
 editorial_review_status: "pending"
 summary: "Alexander Zverev and Elena Rybakina led the late-November 2026 ATP and WTA prize-money tables. Compare reported tournament earnings and learn how prize money differs from take-home income."
 meta_description: "Alexander Zverev and Elena Rybakina led the late-November 2026 ATP and WTA prize-money tables. Compare reported tournament earnings and learn how prize money differs from take-home income."
-tags: ["Tennis","ATP","WTA","Prize money","2026"]
+tags: ["tennis", "atp", "wta", "prize-money", "2026"]
 image: "/static/images/sport-covers/tennis-prize-money-rankings-2026.jpg"
 social_image: "/static/images/sport-covers/tennis-prize-money-rankings-2026.jpg"
 image_alt: "Jannik Sinner plays Richard Gasquet at the 2025 French Open, Roland Garros, 29 May 2025; archival photograph."
@@ -84,3 +84,8 @@ Our [cost of being a professional tennis player](/sport/tennis/cost-of-being-pro
 **Method:** we retain the dates of the published tour tables, round figures to the nearest $10,000 (≈ €9,258) and exclude external endorsement estimates. The ATP rolling report's rendered archive may show a different date from its indexed text, so its November snapshot is also compared with the separate season table. Later corrections may change these rankings.
 
 *Cover: Jannik Sinner plays Richard Gasquet at the 2025 French Open, Roland Garros, 29 May 2025; archival photograph. Like tears in rain / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 29 May 2025. [Original photo](https://commons.wikimedia.org/wiki/File:Jannik_Sinner_vs_Richard_Gasquet,_2025_Roland_Garros,_2025-05-29_(91).jpg).*
+
+## Related reading
+
+- [Australian Open 1 Point Slam Prize Money: Can One Point Win A$1 Million?](/sport/tennis/australian-open-1-point-slam-prize-money-2027/)
+- [Do Tennis Players Get a Guaranteed Salary? ATP Baseline Explained](/sport/tennis/atp-baseline-minimum-earnings/)

@@ -110,3 +110,10 @@ This is a developing investigation. The information available as of 7 December e
 For related guidance, read Compound's [Irish bank transfer scam and refund explainer](/news/irish-bank-transfer-scam-refund-review/).
 
 *Cover: archival photograph of the Central Bank of Ireland headquarters, Dublin, 8 June 2019. The Central Bank is involved in regulatory oversight of the incident; the photo does not depict the affected IT systems. Metro Centric / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Central_Bank_of_Ireland_New_HQ.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); resized and cropped.*
+
+## Related reading
+
+- [Ryanair Data Breach: 500,000 Customers Affected After Payment Provider Cyberattack](/news/ryanair-data-breach-500000-customers/)
+- [Jet2 Data Breach: 75,000 Customers Reportedly Affected in APEXX Incident Linked to Ryanair](/news/jet2-data-breach-75000-customers/)
+- [Avant Money Becomes Latest Financial Institution Hit by Data Security Breach](/news/avant-money-data-security-incident-ireland-december-2026/)
+- [Trinity College Dublin cyberattack: What happened, which services are back and are exams going ahead?](/news/trinity-college-dublin-cyberattack-december-2026/)

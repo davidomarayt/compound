@@ -125,3 +125,9 @@ No completed Saudi takeover has been confirmed as of publication on 8 December 2
 For now, the $8–10 billion figure is a reported possible valuation, not a sale price. The distinction matters equally to supporters hoping for a change of ownership and shareholders assessing the market reaction.
 
 *This article provides general financial and sporting information. Illustrative valuations are not investment recommendations.*
+
+## Related reading
+
+- [Manchester United Q1 2026/27 Results: Champions League Revenue Rises but Loss Widens](/sport/football/manchester-united-q1-2026-27-results/)
+- [Manchester United Revenue 2026: Broadcasting Growth Hides a Sponsorship Drop](/sport/football/manchester-united-revenue-2026/)
+- [Manchester United avoid Leipzig forfeit risk: what is €2.1 million in Champions League prize money worth?](/sport/football/manchester-united-rb-leipzig-forfeit-prize-money/)

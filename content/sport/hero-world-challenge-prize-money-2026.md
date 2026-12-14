@@ -107,3 +107,10 @@ An invitational offers a relatively small field with concentrated attention on f
 The final payout report confirms that Scheffler received the $1m (≈ €925,840) first prize. The Hero World Challenge is an unofficial PGA Tour event and does not award FedExCup points. Compare this event with the [2026 PGA Tour prize-money rankings](/sport/golf/pga-tour-prize-money-rankings-2026/) and explore the [Golf section](/sport/golf/) for more prize-money analysis.
 
 *Cover: Aerial view of the Albany resort and golf course, the Hero World Challenge venue in New Providence, Bahamas, taken from an aircraft on 8 May 2011; archival photograph. Oscar Flowers / Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0); resized archival photograph, 8 May 2011. [Original photo](https://commons.wikimedia.org/wiki/File:Albany,_Nassau_-_panoramio.jpg).*
+
+## Related reading
+
+- [PGA Tour Q-School 2026 Prize Money: $1.25m Purse and Payouts](/sport/golf/pga-tour-q-school-prize-money-2026/)
+- [Grant Thornton Invitational 2026 Prize Money: Full $4.1 Million Payout Table](/sport/golf/grant-thornton-invitational-prize-money-2026/)
+- [Joaquin Niemann suspended after Australian Open win: €207,180 prize and the cost of missing Dubai](/sport/golf/joaquin-niemann-dp-world-tour-suspension-prize-money/)
+- [How much does it cost to play golf in Ireland in 2027?](/sport/golf/cost-of-playing-golf-ireland-2027/)

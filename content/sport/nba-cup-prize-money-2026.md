@@ -96,3 +96,7 @@ No. The championship game does not count towards the teams' regular-season recor
 Read more on the [Basketball section](/sport/basketball/), including the [NBA salary cap guide](/sport/basketball/nba-salary-cap-2026-27-explained/).
 
 *Cover: Interior of Hinkle Fieldhouse in Indianapolis, photographed on 12 January 2008; archival view of the 2026 Cup final venue. JKBrooks85 / Wikimedia Commons, public domain; resized archival photograph, 12 January 2008. [Original photo](https://commons.wikimedia.org/wiki/File:Hinkle_panorama_inside.JPG).*
+
+## Related reading
+
+- [Highest-paid NBA players 2026/27: the top ten salaries](/sport/basketball/highest-paid-nba-players-2026-27/)

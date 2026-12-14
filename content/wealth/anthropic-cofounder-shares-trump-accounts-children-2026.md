@@ -156,3 +156,10 @@ The long-term result is uncertain. The shares may rise or fall, and the practica
 For now, the announcement represents a pledge of close to 20 million Anthropic shares, with an estimated market value of more than $2 billion. It also raises a wider question for the AI industry: as the sector grows, how much of the financial value created by artificial intelligence will be shared beyond the companies and people building it?
 
 *This article is for general information and is not investment, tax or legal advice. The reported value of the share gift is an estimate based on a dated market-price reference and may change.*
+
+## Related reading
+
+- [OpenAI Launches GPT-6.3 Astra: New AI Model Adds Persistent Mode and Native Video Understanding](/news/gpt-6-3-astra-release-features-chatgpt-2026/)
+- [OpenAI Launches GPT-6.2 Astra and Sol: The Cost of the New AI Race](/news/openai-gpt-6-2-astra-sol-pricing-performance-2026/)
+- [Meta Muse arrives in Ireland: What the new AI agent can actually do](/news/meta-muse-ireland-ai-agent/)
+- [Gaberil: Did an Unreleased Anthropic AI Model Invent a Secret Language?](/wealth/gaberil/)

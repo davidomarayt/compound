@@ -111,6 +111,10 @@ The next important developments will be whether the bill passes, how Amazon resp
 
 **The bottom line:** Amazon is threatening to rethink parts of its New York City delivery operation, not announcing a complete exit from New York. The outcome now depends on the final version of the city's delivery-worker legislation and the company's response.
 
+## Related reading
+
+- [Mamdani Calls for $8 Billion Tax Plan at 'Tax the Rich' Rally in Brooklyn](/news/zohran-mamdani-tax-the-rich-rally-kings-theatre-december-2026/)
+
 ## Sources
 
 - [Reuters: New York set to pass Amazon delivery worker bill](https://www.reuters.com/business/retail-consumer/new-york-set-pass-amazon-delivery-worker-bill-2026-12-10/)

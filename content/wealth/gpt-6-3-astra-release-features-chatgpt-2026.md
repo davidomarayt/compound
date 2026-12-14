@@ -225,6 +225,13 @@ OpenAI reports improved resistance to several jailbreak categories, but its syst
 
 Yes. OpenAI says the model can reason directly about uploaded video and audio, including movement, sound and cues that may be missed by a transcript or still image.
 
+## Related reading
+
+- [OpenAI Launches GPT-6.2 Astra and Sol: The Cost of the New AI Race](/news/openai-gpt-6-2-astra-sol-pricing-performance-2026/)
+- [Meta Muse arrives in Ireland: What the new AI agent can actually do](/news/meta-muse-ireland-ai-agent/)
+- [Gaberil: Did an Unreleased Anthropic AI Model Invent a Secret Language?](/wealth/gaberil/)
+- [Anthropic to Join Nasdaq-100 as CoreWeave Is Dropped in December Reshuffle](/news/anthropic-nasdaq-100-inclusion-float-cap/)
+
 ---
 
 *This article is based on OpenAI's launch materials and system card, alongside reporting from Reuters, Fortune and The Verge. Product availability and capabilities may change as the rollout progresses.*

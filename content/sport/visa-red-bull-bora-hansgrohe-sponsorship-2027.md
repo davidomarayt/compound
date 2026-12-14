@@ -86,3 +86,10 @@ For now, the confirmed development is strategic rather than numerical: Visa is a
 For more coverage of sponsorship, team ownership, sports media and investment, visit the [Compound Sports Business section](/sport/business/).
 
 *Cover: Red Bull–BORA–hansgrohe riders at the Tour de France team presentation in Barcelona, 2 July 2026. This archival photograph predates the Visa partnership and does not show the 2027 kit. MFonzatti / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); resized and cropped. [Original photograph](https://commons.wikimedia.org/wiki/File:TDF2026-0_43_Red_Bull_Bora_Hansgrohe.jpg).*
+
+## Related reading
+
+- [How do sports stadiums make money? The economics of a live venue](/sport/business/how-sports-stadiums-make-money/)
+- [Sports stocks: publicly traded companies behind football, F1 and live sport](/sport/business/publicly-traded-sports-stocks/)
+- [How Much Money Does Women’s Sport Generate? The $3 Billion 2026 Forecast](/sport/business/womens-sport-revenue-2026/)
+- [How much is Ireland's 2027 Women's World Cup qualification worth?](/sport/football/ireland-womens-world-cup-qualification-funding-2027/)

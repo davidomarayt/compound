@@ -65,3 +65,8 @@ Paid employment in an administrative or coaching role must also be distinguished
 The association has publicly discussed rising preparation costs and the time demanded of volunteers and players. County finances therefore need to be analysed without assuming that a larger budget means players receive professional wages. See [the cost of running a county team](/sport/gaa/cost-of-running-gaa-county-team/) and [GAA finance](/sport/gaa/).
 
 *Cover: Archival photograph of the All-Ireland club football final at Croke Park, 17 March 2011. Sheila1988 / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); resized/cropped under the same licence. [Original photo](https://commons.wikimedia.org/wiki/File:Gaelic_football_game.jpg).*
+
+## Related reading
+
+- [GAA County Finances 2026: Cork’s €16.9m Revenue and Donegal’s Surplus](/sport/gaa/gaa-county-finances-2026/)
+- [GAA Season Ticket Prices 2027: Football, Hurling and Club+ Costs](/sport/gaa/gaa-season-ticket-prices-2027/)

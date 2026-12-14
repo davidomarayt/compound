@@ -11,7 +11,7 @@ research_checked: "2026-12-06"
 editorial_review_status: "pending"
 summary: "Stephen Curry leads the 2026/27 NBA contract salary table at $62.59m (≈ €57.95m). Compare reported salaries with the league cap and median salary."
 meta_description: "Stephen Curry leads the 2026/27 NBA contract salary table at $62.59m. Compare reported salaries with the league cap and median salary."
-tags: ["NBA","Basketball","Player salaries","Salary cap"]
+tags: ["nba", "basketball", "player-salaries", "salary-cap"]
 image: "/static/images/sport-covers/highest-paid-nba-players-2026-27.jpg"
 social_image: "/static/images/sport-covers/highest-paid-nba-players-2026-27.jpg"
 image_alt: "Stephen Curry and LeBron James playing for Team USA at the Paris 2024 Olympic Games, 3 August 2024; archival photograph."
@@ -71,3 +71,7 @@ Players may receive additional endorsements, business income or bonuses, and age
 **Checked 6 December 2026.** We avoid assigning exact values to private commercial deals. Salary trackers may be updated as contracts and incentives are clarified.
 
 *Cover: Stephen Curry and LeBron James playing for Team USA at the Paris 2024 Olympic Games, 3 August 2024; archival photograph. Clément Bardot / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 3 August 2024. [Original photo](https://commons.wikimedia.org/wiki/File:Curry_and_James,_Team_USA,_Olympic_Games_2024.jpg).*
+
+## Related reading
+
+- [NBA Cup 2026 Prize Money: How Much Each Player Can Earn](/sport/basketball/nba-cup-prize-money-2026/)

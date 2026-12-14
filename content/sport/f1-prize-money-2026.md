@@ -74,3 +74,8 @@ Liberty’s full-year accounts should provide the next aggregate financial discl
 Explore the [Formula 1 finance desk](/sport/formula-1/) for more on the financial rules and economics of the sport.
 
 *Cover: Lando Norris driving the McLaren MCL39 in Singapore on 3 October 2025; archival photo, not the 2026 Abu Dhabi race. Liauzh / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); resized archival photograph, 3 October 2025. [Original photo](https://commons.wikimedia.org/wiki/File:2025_Singapore_GP_-_McLaren_-_Lando_Norris_-_FP2.jpg).*
+
+## Related reading
+
+- [F1 driver salaries 2026: how much are Formula 1 drivers reportedly paid?](/sport/formula-1/f1-driver-salaries-2026/)
+- [F1 Cost Cap 2026 and 2027 Explained: The $215 Million Team Limit](/sport/formula-1/f1-cost-cap-2026-explained/)

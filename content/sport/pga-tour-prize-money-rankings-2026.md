@@ -71,3 +71,10 @@ For an Irish reader, it is also important to keep the figures in their original 
 The [Hero World Challenge 2026 prize-money guide](/sport/golf/hero-world-challenge-prize-money-2026/) covers a separate invitational payout. Its figures should not simply be added to the official-money list. Follow [golf finance](/sport/golf/) for prize funds and player earnings. This ranking will require a new verified snapshot before being described as a final year-end table.
 
 *Cover: Archival portrait photograph of Scottie Scheffler, 16 July 2025. Aaron O’Hara / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); resized/cropped under the same licence. [Original photo](https://commons.wikimedia.org/wiki/File:Scottie_Scheffler.jpg).*
+
+## Related reading
+
+- [PGA Tour Q-School 2026 Prize Money: $1.25m Purse and Payouts](/sport/golf/pga-tour-q-school-prize-money-2026/)
+- [Grant Thornton Invitational 2026 Prize Money: Full $4.1 Million Payout Table](/sport/golf/grant-thornton-invitational-prize-money-2026/)
+- [Joaquin Niemann suspended after Australian Open win: €207,180 prize and the cost of missing Dubai](/sport/golf/joaquin-niemann-dp-world-tour-suspension-prize-money/)
+- [How much does it cost to play golf in Ireland in 2027?](/sport/golf/cost-of-playing-golf-ireland-2027/)

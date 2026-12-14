@@ -43,3 +43,10 @@ A household in that illustration saves about €3.52 against the previous month 
 Take the previous November bill and compare both the price per unit and the quantity used. On electricity bills, check the number of days charged and the standing charge as well. The national energy figure covers a mix of products and gives no specific tariff change for an individual electricity customer or motorist.
 
 The flat monthly reading for food helps explain why a household with a large transport or heating bill can see a different pattern from one whose spending is concentrated on groceries. For the statistical distinction between household budgets and national averages, see [Compound's household inflation guide](/news/personal-inflation-rate-ireland-households-2026/). To compare longer periods in purchasing-power terms, use the [Irish inflation calculator](/inflation-calculator/).
+
+## Related reading
+
+- [Average pay rose 3.7%. So did prices. Which workers actually fell behind?](/news/ireland-pay-rise-vs-inflation-q3-2026/)
+- [Irish Unemployment Holds at 4.7% as the Jobless Count Falls by 2,600](/news/ireland-november-unemployment-2026/)
+- [Ireland’s GDP Jumped 5.9%. Household Spending Tells a Quieter Story.](/news/ireland-gdp-household-spending-q3-2026/)
+- [Irish Household Wealth Hits €1.43 Trillion. Who Owns It?](/news/irish-household-wealth-q2-2026-distribution/)

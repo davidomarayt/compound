@@ -91,3 +91,10 @@ Davy models national household wealth reaching €2.6 trillion by 2035, compared
 The useful takeaway is not whether a household can call itself a millionaire. It is whether its assets and liabilities support the life it needs: paying near-term bills, withstanding unexpected expenses, and meeting long-term commitments. Total net worth is one measure of that; accessible resources are another.
 
 This article explains research and illustrative balance sheets, not personalised investment advice.
+
+## Related reading
+
+- [Average pay rose 3.7%. So did prices. Which workers actually fell behind?](/news/ireland-pay-rise-vs-inflation-q3-2026/)
+- [Irish energy prices fell in November. Why are they still 15.7% above last year?](/news/irish-inflation-november-2026/)
+- [Irish Unemployment Holds at 4.7% as the Jobless Count Falls by 2,600](/news/ireland-november-unemployment-2026/)
+- [Ireland’s GDP Jumped 5.9%. Household Spending Tells a Quieter Story.](/news/ireland-gdp-household-spending-q3-2026/)

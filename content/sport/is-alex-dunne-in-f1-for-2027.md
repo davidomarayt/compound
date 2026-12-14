@@ -62,3 +62,7 @@ Dale Coyne Racing has already put him in one of its cars. The team tested Dunne 
 In a June 2025 interview with The Irish Times, Dunne said he paid to race in F2. His father, Noel, put the cost of a seat at €2.5 million to €4 million, a general estimate. The family did not disclose its own bill. Any pay attached to a future IndyCar drive would depend on the contract. [The Dunnes on funding an F2 career](https://www.irishtimes.com/sport/2025/06/22/fast-and-furious-rise-of-alex-dunne-i-always-wanted-to-be-a-f1-driver-im-not-that-far-away/)
 
 For readers following the financial side of his championship win, Compound has a separate guide to [Alex Dunne’s F2 prize money and Irish funding](/sport/formula-1/alex-dunne-f2-champion-prize-money-2026/).
+
+## Related reading
+
+- [Alex Dunne to IndyCar? What could the Irish F2 champion earn in America?](/sport/formula-1/alex-dunne-indycar-earnings-prize-money-2027/)

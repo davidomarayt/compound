@@ -107,3 +107,10 @@ The next annual financial statements will show whether the increase recorded in 
 **Does a lower wage bill guarantee more transfer spending?** No. Cash flows, transfer commitments, football financial rules and other expenditure all matter independently.
 
 *Cover: archival photograph of Old Trafford on 5 May 2011. David Dixon / Old Trafford Football Stadium / Wikimedia Commons and Geograph, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/); resized and cropped under the same licence. [Original photograph](https://commons.wikimedia.org/wiki/File:Old_Trafford_Football_Stadium_-_geograph.org.uk_-_2398152.jpg).*
+
+## Related reading
+
+- [Manchester United Q1 2026/27 Results: Champions League Revenue Rises but Loss Widens](/sport/football/manchester-united-q1-2026-27-results/)
+- [Manchester United Revenue 2026: Broadcasting Growth Hides a Sponsorship Drop](/sport/football/manchester-united-revenue-2026/)
+- [Manchester United Matchday Revenue: How Much Does Old Trafford Make?](/sport/football/manchester-united-matchday-revenue/)
+- [Manchester United Saudi Takeover: $10 Billion Valuation as MANU Shares Jump](/sport/football/manchester-united-saudi-takeover/)

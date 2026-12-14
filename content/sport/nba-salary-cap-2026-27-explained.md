@@ -66,3 +66,7 @@ Spending above key thresholds can make a roster more expensive and difficult to 
 The practical questions are whether the club has cap room, which exceptions it can use, and what restrictions a transaction would trigger. For bonus payments separate from the cap headline, see [NBA Cup 2026 prize money](/sport/basketball/nba-cup-prize-money-2026/). More coverage is available under [basketball finance](/sport/basketball/).
 
 *Cover: Crypto.com Arena in Los Angeles during a Lakers NBA Cup game against the Oklahoma City Thunder, 29 November 2024; archival photograph. Troutfarm27 / Wikimedia Commons, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0); resized archival photograph, 29 November 2024. [Original photo](https://commons.wikimedia.org/wiki/File:Crypto.com_Arena_interior_2024.jpg).*
+
+## Related reading
+
+- [Highest-paid NBA players 2026/27: the top ten salaries](/sport/basketball/highest-paid-nba-players-2026-27/)

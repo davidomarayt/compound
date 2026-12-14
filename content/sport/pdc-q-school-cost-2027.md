@@ -86,3 +86,10 @@ A player recovering the illustrative €2,033 Q-School trip cost would need at l
 Read our [PDC Order of Merit guide](/sport/darts/pdc-order-of-merit-how-it-works/) to understand which winnings count towards rankings, and our [World Darts Championship 2027 payout table](/sport/darts/world-darts-championship-prize-money-2027/) for the difference between the sport's largest advertised prizes and the economics of entry-level participation.
 
 *Cover: Arena MK in Milton Keynes, photographed on 6 July 2020. Archival venue photograph, not the 2027 event. OZOO / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); resized. [Original photo](https://commons.wikimedia.org/wiki/File:Marshall_Arena_Milton_Keynes_6_July_2020.jpg).*
+
+## Related reading
+
+- [World Darts Championship 2027: Irish players, fixtures and prize money](/sport/darts/irish-players-world-darts-championship-2027-fixtures-prize-money/)
+- [How Much Could Josh Rock Win at the 2027 World Darts Championship?](/sport/darts/josh-rock-world-darts-championship-prize-money-2027/)
+- [Luke Littler earnings in 2026: what his £2.95m darts ranking money means](/sport/darts/luke-littler-earnings-2026/)
+- [Premier League Darts 2027 Prize Money: £1.4m Purse and 10-Player Format](/sport/darts/premier-league-darts-prize-money-2027/)

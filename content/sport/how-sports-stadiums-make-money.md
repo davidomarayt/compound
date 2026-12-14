@@ -11,7 +11,7 @@ research_checked: "2026-12-06"
 editorial_review_status: "pending"
 summary: "Ticket sales are only one part of stadium economics. Explore hospitality, sponsorship, concerts and operating costs, including a transparent worked stadium model."
 meta_description: "Ticket sales are only one part of stadium economics. Explore hospitality, sponsorship, concerts and operating costs, including a transparent worked stadium model."
-tags: ["Stadium finance","Sports business","Ticketing","Hospitality"]
+tags: ["stadium-finance", "sports-business", "ticketing", "hospitality"]
 image: "/static/images/sport-covers/how-sports-stadiums-make-money.jpg"
 social_image: "/static/images/sport-covers/how-sports-stadiums-make-money.jpg"
 image_alt: "Tottenham Hotspur Stadium and the Tottenham Experience building on High Road, London, 15 February 2019; archival photograph."
@@ -73,3 +73,10 @@ Maintenance, security, insurance, utilities, stewarding, debt service and future
 The [2026 GAA county finances analysis](/sport/gaa/gaa-county-finances-2026/) offers Irish sporting-account context, while our [NFL franchise valuation table](/sport/american-football/nfl-team-valuations-2026/) shows why venue economics also influence ownership values. For any actual venue, use the relevant entity's accounts and the terms of its operating agreements rather than the hypothetical model above.
 
 *Cover: Tottenham Hotspur Stadium and the Tottenham Experience building on High Road, London, 15 February 2019; archival photograph. Hzh / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 15 February 2019. [Original photo](https://commons.wikimedia.org/wiki/File:Tottenham_Hotspur_Stadium_with_The_Tottenham_Experience,_February_2019.jpg).*
+
+## Related reading
+
+- [Sports stocks: publicly traded companies behind football, F1 and live sport](/sport/business/publicly-traded-sports-stocks/)
+- [Visa Enters Professional Cycling With Red Bull–BORA–hansgrohe Deal](/sport/business/visa-red-bull-bora-hansgrohe-sponsorship-2027/)
+- [How Much Money Does Women’s Sport Generate? The $3 Billion 2026 Forecast](/sport/business/womens-sport-revenue-2026/)
+- [How much is Ireland's 2027 Women's World Cup qualification worth?](/sport/football/ireland-womens-world-cup-qualification-funding-2027/)

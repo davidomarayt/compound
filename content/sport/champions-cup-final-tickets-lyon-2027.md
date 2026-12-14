@@ -86,3 +86,7 @@ EPCR's FAQ distinguishes individual match tickets from the two-final package. Th
 For other rugby travel and financial guides, see [Six Nations ticket prices in Ireland](/sport/rugby/six-nations-ticket-prices-ireland-2027/) and [how the IRFU makes money](/sport/rugby/how-irfu-makes-money/).
 
 *Cover: Interior of Groupama Stadium during Lyon versus Angers football on 19 April 2019; archival photograph of the 2027 rugby finals venue. Vincenzo.togni / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); resized and cropped under the same licence. Archival photograph, 19 April 2019. [Original photo](https://commons.wikimedia.org/wiki/File:The_Groupama_Stadium_in_2019_during_an_Olympique_Lyonnais_game.jpg).*
+
+## Related reading
+
+- [How Much Do Irish Rugby Players Earn? Central Contracts Explained](/sport/rugby/irish-rugby-player-salaries-central-contracts/)

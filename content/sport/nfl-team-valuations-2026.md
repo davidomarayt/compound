@@ -11,7 +11,7 @@ research_checked: "2026-12-06"
 editorial_review_status: "pending"
 summary: "The Dallas Cowboys top Forbes’ 2026 NFL estimates at $17bn (≈ €15.74bn). Compare all 32 teams, understand enterprise value and see why these figures are not sale prices."
 meta_description: "The Dallas Cowboys top Forbes’ 2026 NFL estimates at $17bn. Compare all 32 teams, understand enterprise value and see why these figures are not sale prices."
-tags: ["NFL","Franchise valuation","Sports business","2026"]
+tags: ["nfl", "franchise-valuation", "sports-business", "2026"]
 hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/c/cd/AT%26T_Stadium_2022-08-24.jpg"
 hero_image_alt: "Interior of AT&T Stadium, home of the Dallas Cowboys, photographed on 24 August 2022."
 hero_image_credit: "edwarddallas / Wikimedia Commons, Public Domain Mark 1.0, author-declared public-domain photograph (https://creativecommons.org/publicdomain/mark/1.0/); resized/cropped under the same terms."
@@ -86,3 +86,7 @@ The [NFL salary cap guide](/sport/american-football/nfl-salary-cap-2026-explaine
 **Valuation date: 9 September 2026.** Actual transactions after that date could establish different prices.
 
 *Cover: Interior of AT&T Stadium, home of the Dallas Cowboys, photographed on 24 August 2022. edwarddallas / Wikimedia Commons, Public Domain Mark 1.0, author-declared public-domain photograph (https://creativecommons.org/publicdomain/mark/1.0/); resized/cropped under the same terms. [Original photo](https://commons.wikimedia.org/wiki/File:AT%26T_Stadium_2022-08-24.jpg).*
+
+## Related reading
+
+- [How much do Charlie Smyth and Daniel Whelan earn in the NFL?](/sport/american-football/charlie-smyth-daniel-whelan-nfl-salary-contracts-2026/)

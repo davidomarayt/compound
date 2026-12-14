@@ -99,3 +99,7 @@ Check your selected county, code, age category and ticket availability on the of
 For more on the financial structure behind the games, see our [GAA county finances comparison](/sport/gaa/gaa-county-finances-2026/) and [county team running costs analysis](/sport/gaa/cost-of-running-gaa-county-team/).
 
 *Cover: Gaelic football players and spectators at Croke Park on 5 August 2012; archival photograph. Sheila1988 / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); resized and cropped under the same licence. Archival photograph, 5 August 2012. [Original photo](https://commons.wikimedia.org/wiki/File:Gaelic_football_in_Croke_Park.jpg).*
+
+## Related reading
+
+- [Do GAA Players Get Paid? Amateur Status, Expenses and Player Grants](/sport/gaa/do-gaa-players-get-paid/)

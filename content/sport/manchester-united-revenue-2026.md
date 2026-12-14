@@ -102,3 +102,9 @@ The clearest reading of the 2025/26 accounts is that United's revenue growth was
 **Currency basis:** Sterling figures are converted using the ECB reference rate on 10 December 2026: €1 = £0.83418. Euro equivalents are calculated by dividing the reported pound amount by 0.83418 and rounding to the nearest €0.1m. The ECB rate is an illustrative reference rate, not a transaction rate.
 
 *Cover: Aerial view of Old Trafford, Manchester United's stadium, photographed on 31 July 2023; archival photograph. Arne Müseler / [arne-mueseler.com](https://www.arne-mueseler.com), Wikimedia Commons, [CC BY-SA 3.0 DE](https://creativecommons.org/licenses/by-sa/3.0/de/deed.en). [Original photograph](https://commons.wikimedia.org/wiki/File:Manchester_United_Old_Trafford.jpg).*
+
+## Related reading
+
+- [Manchester United Q1 2026/27 Results: Champions League Revenue Rises but Loss Widens](/sport/football/manchester-united-q1-2026-27-results/)
+- [Manchester United Saudi Takeover: $10 Billion Valuation as MANU Shares Jump](/sport/football/manchester-united-saudi-takeover/)
+- [Manchester United avoid Leipzig forfeit risk: what is €2.1 million in Champions League prize money worth?](/sport/football/manchester-united-rb-leipzig-forfeit-prize-money/)

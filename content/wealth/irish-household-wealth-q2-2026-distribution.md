@@ -105,3 +105,10 @@ The report is useful as a national snapshot, not as a personal financial diagnos
 A more useful personal measure is to list the assets you could realistically value, subtract all outstanding debts, and separate accessible savings from property and pension wealth. Compound's [net worth calculator](/net-worth-calculator/) can help organise that calculation.
 
 The key finding is not simply that Irish household wealth reached €1.43 trillion. It is that housing remains the dominant asset, while the wealthiest 10% still own nearly half of the total.
+
+## Related reading
+
+- [Average pay rose 3.7%. So did prices. Which workers actually fell behind?](/news/ireland-pay-rise-vs-inflation-q3-2026/)
+- [Irish energy prices fell in November. Why are they still 15.7% above last year?](/news/irish-inflation-november-2026/)
+- [Irish Unemployment Holds at 4.7% as the Jobless Count Falls by 2,600](/news/ireland-november-unemployment-2026/)
+- [Ireland’s GDP Jumped 5.9%. Household Spending Tells a Quieter Story.](/news/ireland-gdp-household-spending-q3-2026/)

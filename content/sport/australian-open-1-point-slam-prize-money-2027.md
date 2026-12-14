@@ -62,3 +62,9 @@ The 1 Point Slam is a separate Opening Week event. Read our [Australian Open pri
 Euro figures are approximate, using the [ECB reference rate for 7 December 2026](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html) of €1 = 1.64820 AUD.
 
 *Cover: Inside Rod Laver Arena during the Australian Open on 27 January 2015, in an archival photograph. Jono52795 / Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [Original image](https://commons.wikimedia.org/wiki/File:Rod_Laver_Arena_2015_Australian_Open.jpg).*
+
+## Related reading
+
+- [Tennis prize money rankings 2026: ATP and WTA highest earners](/sport/tennis/tennis-prize-money-rankings-2026/)
+- [Do Tennis Players Get a Guaranteed Salary? ATP Baseline Explained](/sport/tennis/atp-baseline-minimum-earnings/)
+- [How Much Does It Cost to Be a Professional Tennis Player?](/sport/tennis/cost-of-being-professional-tennis-player/)

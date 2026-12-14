@@ -164,3 +164,10 @@ The estimated average saving of €395 on electricity and €184 on gas is signi
 The CCPC's proposed reforms could make that process easier in future. Until then, a tariff review is one of the most direct ways households can check whether they are paying more than necessary.
 
 *This article is for general information. Supplier prices and contract terms change. Check the latest offer details and comparison assumptions before switching.*
+
+## Related reading
+
+- [Ireland Has the EU’s Highest Household Electricity Prices: What Eurostat’s Data Shows](/news/ireland-electricity-prices-data-centres-household-bills-2026/)
+- [No Energy Credit in Budget 2027: What Will Electricity Cost This Winter?](/news/no-energy-credit-budget-2027-electricity-bills-winter/)
+- [Yuno Energy Freezes Winter Prices for 100,000 Customers — But Bills Have Already Risen](/news/yuno-energy-price-freeze-winter-2026-2027/)
+- [Can't Pay an Energy Bill? Ireland's Winter Protections and Repayment Rules](/news/energy-bill-arrears-ireland-cant-pay/)

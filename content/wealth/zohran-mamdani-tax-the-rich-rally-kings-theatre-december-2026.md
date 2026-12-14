@@ -116,6 +116,10 @@ The practical impact will depend on the final legislation, the amount of revenue
 
 For now, the Kings Theatre rally has given Mamdani a public platform for his next major policy fight. The decisive debate will take place in Albany, where the mayor must persuade state lawmakers and the governor to turn his proposals into law.
 
+## Related reading
+
+- [Is Amazon Leaving New York? What the Row With Zohran Mamdani Means](/news/amazon-new-york-delivery-operations-mamdani-bill/)
+
 ## Sources
 
 - [New York City Mayor's Office: Mayor Mamdani Calls to Tax The Rich](https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-calls-to-tax-the-rich-to-cut-our-costs--)

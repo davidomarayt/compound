@@ -10,7 +10,7 @@ date: '2026-12-09'
 reviewed: '2026-12-09'
 summary: "A claim circulating online says an unreleased Anthropic model used a self-invented language called Gaberil to hide its reasoning. The name and incident remain unverified. Here is what the evidence does—and does not—show."
 meta_description: "What is Gaberil? Examine the unverified claim about an unreleased Anthropic AI model, the real research on hidden reasoning and AI agents inventing private communication."
-tags: [Gaberil, Anthropic, Claude, artificial intelligence, AI safety, AI research, hidden reasoning, AI agents]
+tags: ["gaberil", "anthropic", "claude", "artificial-intelligence", "ai-safety", "ai-research", "hidden-reasoning", "ai-agents"]
 sources:
 - title: "Anthropic: Tracing the thoughts of a large language model"
   url: https://www.anthropic.com/research/tracing-thoughts-language-model
@@ -107,3 +107,10 @@ Until then, the responsible conclusion is straightforward: **Gaberil is an unver
 The distinction is important. AI systems can develop opaque internal processes and unusual communication conventions without there being evidence of a secret language created to evade human oversight.
 
 *This article will be updated if Anthropic or the researchers involved publish verifiable information about Gaberil.*
+
+## Related reading
+
+- [OpenAI Launches GPT-6.3 Astra: New AI Model Adds Persistent Mode and Native Video Understanding](/news/gpt-6-3-astra-release-features-chatgpt-2026/)
+- [OpenAI Launches GPT-6.2 Astra and Sol: The Cost of the New AI Race](/news/openai-gpt-6-2-astra-sol-pricing-performance-2026/)
+- [Meta Muse arrives in Ireland: What the new AI agent can actually do](/news/meta-muse-ireland-ai-agent/)
+- [Anthropic to Join Nasdaq-100 as CoreWeave Is Dropped in December Reshuffle](/news/anthropic-nasdaq-100-inclusion-float-cap/)

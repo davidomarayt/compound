@@ -122,3 +122,10 @@ The Central Bank's proposed 60% reduction is a substantial change to the list of
 The consultation runs until 17 February 2027. The final shape and implementation date will depend on the regulator's review of submissions and the wider Individual Accountability Framework timetable.
 
 *This article explains proposals published by the Central Bank of Ireland as at 10 December 2026. The changes have not yet been finalised and this is general information, not legal or regulatory advice.*
+
+## Related reading
+
+- [AIB Raises Savings Rates from 16 December: What Can You Earn on €5,000 to €50,000?](/news/aib-fixed-term-savings-rates-december-2026/)
+- [Mortgage Cashback in Ireland: Is €5,000 Worth a Higher Interest Rate?](/news/irish-mortgage-cashback-switching-december-2026/)
+- [Bank of Ireland Launches 5% Savings Account: Is KickstartSaver Worth It?](/news/bank-of-ireland-5-percent-savings-account/)
+- [Is switching your mortgage worth it in Ireland? A worked €250,000 example](/wealth/is-switching-your-mortgage-worth-it-ireland/)

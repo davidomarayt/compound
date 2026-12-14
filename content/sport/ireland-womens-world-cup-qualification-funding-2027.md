@@ -73,3 +73,10 @@ These are opportunities, not guaranteed incremental revenue. Actual amounts depe
 The confirmed preparation allocation is $2.5 million (about €2,304,997). The total financial value of qualification will become clearer once FIFA issues the final prize-money and player-payment framework and the association discloses more about tournament-related revenue and costs.
 
 For now, the preparation money provides a reliable starting point, not a complete estimate of what Ireland will earn in Brazil.
+
+## Related reading
+
+- [How do sports stadiums make money? The economics of a live venue](/sport/business/how-sports-stadiums-make-money/)
+- [Sports stocks: publicly traded companies behind football, F1 and live sport](/sport/business/publicly-traded-sports-stocks/)
+- [Visa Enters Professional Cycling With Red Bull–BORA–hansgrohe Deal](/sport/business/visa-red-bull-bora-hansgrohe-sponsorship-2027/)
+- [How Much Money Does Women’s Sport Generate? The $3 Billion 2026 Forecast](/sport/business/womens-sport-revenue-2026/)

@@ -128,3 +128,10 @@ By working status, retired households average about €880,200, employed househo
 The Central Bank's figures come from the national financial accounts plus its own estimate of housing values. The distributional figures come from the ECB's experimental Distributional Wealth Accounts, which combine those accounts with survey data. Both measure wealth on paper at market values. They do not show income, and they do not show how easily wealth could be turned into cash.
 
 All per-household and threshold figures in this article are as published in the ECB dataset for Ireland, Q2 2026, rounded to the nearest €100. The growth rates are our own calculations from the same series.
+
+## Related reading
+
+- [Average pay rose 3.7%. So did prices. Which workers actually fell behind?](/news/ireland-pay-rise-vs-inflation-q3-2026/)
+- [Irish energy prices fell in November. Why are they still 15.7% above last year?](/news/irish-inflation-november-2026/)
+- [Irish Unemployment Holds at 4.7% as the Jobless Count Falls by 2,600](/news/ireland-november-unemployment-2026/)
+- [Ireland’s GDP Jumped 5.9%. Household Spending Tells a Quieter Story.](/news/ireland-gdp-household-spending-q3-2026/)

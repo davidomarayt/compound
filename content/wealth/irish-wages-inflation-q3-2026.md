@@ -6,9 +6,7 @@ canonical_path: /news/irish-wages-inflation-q3-2026/
 pillar: wealth
 date: '2026-12-09'
 research_checked: '2026-12-09'
-publication_status: published
 editorial_review_status: pending
-draft: false
 author: Compound Research
 summary: CSO figures show average weekly earnings rose 3.7% to €1,032.46 in Q3 2026, matching the annual rise in consumer prices. The sector differences are substantial.
 meta_description: Irish average weekly earnings rose 3.7% to €1,032.46 in Q3 2026, matching inflation. See hourly pay, sector differences and what the figures mean.
@@ -29,6 +27,8 @@ sources:
   url: https://www.irishtimes.com/business/2026/12/07/earnings-rise-37-with-tech-workers-best-paid-at-average-of-1700-a-week/
 - title: Central Statistics Office — Consumer Price Index
   url: https://www.cso.ie/en/statistics/prices/consumerpriceindex/
+publication_status: merged
+merged_into: "/news/ireland-pay-rise-vs-inflation-q3-2026/"
 ---
 **Average weekly earnings in Ireland rose by 3.7% in the year to the third quarter of 2026, reaching €1,032.46. Consumer prices also increased by 3.7% over the same period.** The latest figures therefore show average pay keeping pace with the headline inflation measure, rather than pulling clearly ahead of it.
 

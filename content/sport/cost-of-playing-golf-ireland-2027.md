@@ -11,7 +11,7 @@ research_checked: "2026-12-06"
 editorial_review_status: "pending"
 summary: "Compare published Irish golf club subscriptions for 2027, see worked annual budgets and calculate when membership may cost less than paying green fees."
 meta_description: "Compare published Irish golf club subscriptions for 2027, see worked annual budgets and calculate when membership may cost less than paying green fees."
-tags: ["Golf","Ireland","Membership","Personal finance"]
+tags: ["golf", "ireland", "membership", "personal-finance"]
 image: "/static/images/sport-covers/cost-of-playing-golf-ireland-2027.jpg"
 social_image: "/static/images/sport-covers/cost-of-playing-golf-ireland-2027.jpg"
 image_alt: "The clubhouse and course at Royal Dublin Golf Club, Bull Island, Dublin, 21 May 2011; archival photograph."
@@ -71,3 +71,10 @@ Do not choose solely by the price. Travel time, tee-time availability, course qu
 **Prices checked 6 December 2026.** This guide uses published examples and transparent budgeting assumptions rather than claiming a single Irish golf price.
 
 *Cover: The clubhouse and course at Royal Dublin Golf Club, Bull Island, Dublin, 21 May 2011; archival photograph. Andrew F Shinie / Wikimedia Commons, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0); resized archival photograph, 21 May 2011. [Original photo](https://commons.wikimedia.org/wiki/File:Royal_Dublin_Golf_Club_clubhouse_Geograph-2424110-by-Andrew-F-Shinie.jpg).*
+
+## Related reading
+
+- [PGA Tour Prize Money Rankings 2026: The Top 15 Earners](/sport/golf/pga-tour-prize-money-rankings-2026/)
+- [PGA Tour Q-School 2026 Prize Money: $1.25m Purse and Payouts](/sport/golf/pga-tour-q-school-prize-money-2026/)
+- [Hero World Challenge 2026 Prize Money: Full $5 Million Payout Table](/sport/golf/hero-world-challenge-prize-money-2026/)
+- [Grant Thornton Invitational 2026 Prize Money: Full $4.1 Million Payout Table](/sport/golf/grant-thornton-invitational-prize-money-2026/)

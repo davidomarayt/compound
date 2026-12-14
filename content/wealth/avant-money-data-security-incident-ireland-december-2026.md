@@ -154,3 +154,10 @@ For now, the customer notice describes a breach involving email addresses on the
 Compound will update this report if Avant Money publishes further details or if additional information about the scope of the incident becomes available.
 
 *Cover photograph: Bankinter's headquarters at Paseo de la Castellana, Madrid, photographed by Triplecaña on 30 January 2018. The image is an archival photograph of Avant Money's parent banking group, not the location of the Irish incident. Wikimedia Commons, CC BY-SA 4.0.*
+
+## Related reading
+
+- [Ryanair Data Breach: 500,000 Customers Affected After Payment Provider Cyberattack](/news/ryanair-data-breach-500000-customers/)
+- [Jet2 Data Breach: 75,000 Customers Reportedly Affected in APEXX Incident Linked to Ryanair](/news/jet2-data-breach-75000-customers/)
+- [Trinity College Dublin cyberattack: What happened, which services are back and are exams going ahead?](/news/trinity-college-dublin-cyberattack-december-2026/)
+- [Irish credit union cyberattack: €500,000 ransom demand reported as Gardaí recover stolen data](/news/irish-credit-union-cyberattack-500000-ransom-data-recovered/)

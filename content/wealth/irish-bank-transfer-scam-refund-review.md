@@ -91,3 +91,10 @@ The FSPO's service is free and it assesses whether it can deal with the complain
 The Central Bank warns that fraud victims can be targeted again by people offering to recover money for an upfront fee. Treat an unsolicited recovery offer as a fresh contact requiring verification. Do not send further money merely because the caller knows details of the first loss.
 
 For prevention, our [deposit-clone warning](/news/irish-deposit-clone-warning/) explains why finding a genuine firm's name on a register does not authenticate the person contacting you. Our [Irish payments survey analysis](/news/ecb-space-2026-ireland-cash-cards-fraud/) covers the wider pattern of fraud attempts. This new review adds a separate point: after a scam, the provider's investigation and explanation deserve scrutiny too.
+
+## Related reading
+
+- [Ryanair Data Breach: 500,000 Customers Affected After Payment Provider Cyberattack](/news/ryanair-data-breach-500000-customers/)
+- [Jet2 Data Breach: 75,000 Customers Reportedly Affected in APEXX Incident Linked to Ryanair](/news/jet2-data-breach-75000-customers/)
+- [Avant Money Becomes Latest Financial Institution Hit by Data Security Breach](/news/avant-money-data-security-incident-ireland-december-2026/)
+- [Trinity College Dublin cyberattack: What happened, which services are back and are exams going ahead?](/news/trinity-college-dublin-cyberattack-december-2026/)

@@ -154,3 +154,8 @@ For now, the fall is positive news for the outlook for fuel costs, but it is too
 Related reading: [Could diesel prices in Ireland fall? What the G7 oil release means for motorists](/news/g7-oil-release-diesel-prices-ireland/) and [November fuel prices in Ireland: petrol, diesel and public EV charging](/news/irish-fuel-prices-november-2026-ev-charging/).
 
 *Cover photograph: Quintin Soloviev, oil pumpjack in the Permian Basin, 4 March 2026, Wikimedia Commons, CC BY 4.0.*
+
+## Related reading
+
+- [EV vs Petrol vs Diesel in Ireland: Which Is Cheapest to Own?](/wealth/ev-vs-petrol-vs-diesel-ireland/)
+- [Government considers extending petrol and diesel excise cuts into spring](/news/petrol-diesel-excise-cuts-ev-costs-ireland/)

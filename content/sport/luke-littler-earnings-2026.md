@@ -11,7 +11,7 @@ research_checked: "2026-12-06"
 editorial_review_status: "pending"
 summary: "Luke Littler leads the PDC two-year ranking at £2,947,500 (≈ €3,533,622) ahead of the 2026/27 World Championship. Learn what that figure includes, and why it is not net worth or annual income."
 meta_description: "Luke Littler leads the PDC two-year ranking at £2,947,500 ahead of the 2026/27 World Championship. Learn what that figure includes, and why it is not net worth or annual income."
-tags: ["Darts","Luke Littler","Prize money","PDC"]
+tags: ["darts", "luke-littler", "prize-money", "pdc"]
 hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/0/06/Luke_Littler.png"
 hero_image_alt: "Luke Littler in a DARTS NOW interview, 22 May 2024; archival video still."
 hero_image_credit: "DARTS NOW / Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/); resized/cropped under the same terms."
@@ -67,3 +67,10 @@ Our [World Darts Championship 2027 prize-money guide](/sport/darts/world-darts-c
 **Ranking snapshot: 29 November 2026.** Earnings estimates and future tournament results are not presented as confirmed facts. Check the latest ranking table after the next qualifying event.
 
 *Cover: Luke Littler in a DARTS NOW interview, 22 May 2024; archival video still. DARTS NOW / Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/); resized/cropped under the same terms. [Original photo](https://commons.wikimedia.org/wiki/File:Luke_Littler.png).*
+
+## Related reading
+
+- [World Darts Championship 2027: Irish players, fixtures and prize money](/sport/darts/irish-players-world-darts-championship-2027-fixtures-prize-money/)
+- [How Much Could Josh Rock Win at the 2027 World Darts Championship?](/sport/darts/josh-rock-world-darts-championship-prize-money-2027/)
+- [Premier League Darts 2027 Prize Money: £1.4m Purse and 10-Player Format](/sport/darts/premier-league-darts-prize-money-2027/)
+- [PDC Q-School 2027 Cost: Entry Fees and the Price of Becoming a Professional Darts Player](/sport/darts/pdc-q-school-cost-2027/)
