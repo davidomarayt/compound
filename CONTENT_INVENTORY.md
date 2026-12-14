@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 798
+- Published editorial articles and guides: 801
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -120,7 +120,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 595
+## Wealth articles and guides — 598
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -216,6 +216,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [ChatGPT, Claude or Gemini: Which AI subscription is worth paying for in Ireland?](https://compound.ie/ai/ai-subscriptions-ireland/)
 - [Cheniere’s $30-per-share cash-flow target needs more than a new LNG train](https://compound.ie/wealth/cheniere-sabine-pass-expansion-cash-flow-per-share/)
 - [Christmas Bonus 2026: Who Qualifies, When It Is Paid and How Much You Get](https://compound.ie/news/christmas-bonus-ireland-2026/)
+- [Christmas dinner is up 8.6% to €54.68. Why does official food inflation say 0.8%?](https://compound.ie/news/christmas-dinner-cost-grocery-inflation-ireland-2026/)
 - [Christmas late trains start on 3 December. Night Luas starts on 11 December.](https://compound.ie/news/christmas-late-night-transport-dublin-2026/)
 - [Cigna’s Pharmacy Revenue Rose 9% While Profit Fell 22%. Can $3 Billion Fix the Margin?](https://compound.ie/wealth/cigna-pharmacy-margin-modernization/)
 - [Cisco’s AI Growth Comes With a $21.9 Billion Supply Commitment. Is the Risk Worth It?](https://compound.ie/wealth/cisco-ai-network-supply-commitments/)
@@ -248,6 +249,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Do you actually need a battery with solar panels in Ireland?](https://compound.ie/wealth/solar-panels-vs-battery-ireland/)
 - [Docusign’s IAM shift is accelerating. How much is new growth?](https://compound.ie/wealth/docusign-iam-arr-incremental-growth/)
 - [Dollar General’s tariff boost faded. Why did operating profit still rise 12%?](https://compound.ie/wealth/dollar-general-tariff-margin-recovery/)
+- [Driving test rises to €90 and NCT retest to €45 on 1 January: who can still pay the old fee](https://compound.ie/news/driving-test-nct-retest-fees-january-2027/)
 - [Dublin to Inspect 450,000 Properties as New Derelict Property Tax Approaches](https://compound.ie/news/dublin-450000-property-derelict-tax-inspections/)
 - [Duke Energy Is Spending $12.6 Billion Before the New Load Arrives. Who Funds the Gap?](https://compound.ie/wealth/duke-energy-capital-spending-load-growth/)
 - [Dycom’s record backlog is not yet turning into cash](https://compound.ie/wealth/dycom-receivables-cash-conversion/)
@@ -474,6 +476,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Pension vs Investing in Ireland: Which Wrapper Fits the Goal?](https://compound.ie/wealth/pension-vs-investing-ireland/)
 - [Pensions in Ireland 101: A Complete Beginner’s Guide](https://compound.ie/wealth/pensions-in-ireland/)
 - [Personal Investment Account Ireland (PIA): Complete 2027 Guide](https://compound.ie/wealth/personal-investment-account-ireland/)
+- [Petrol is 24c a litre cheaper this month. A 25c tax rise starts coming back in February](https://compound.ie/news/irish-fuel-prices-december-2026-excise/)
 - [PIA and Inflation in Ireland: What Will €100,000 Really Be Worth?](https://compound.ie/wealth/pia-inflation-purchasing-power-ireland/)
 - [PIA Dividend vs Growth Portfolio: Which Builds More Wealth?](https://compound.ie/wealth/pia-dividend-vs-growth-portfolio/)
 - [PIA Lump Sum vs Monthly Investing: What Happens to €12,000?](https://compound.ie/wealth/pia-lump-sum-vs-monthly-investing/)

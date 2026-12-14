@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 798 published articles and guides, 69 tools,
+**Included:** 801 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -132,6 +132,7 @@ For the complete register (including 510+ company profiles), open
 - [Cheniere’s $30-per-share cash-flow target needs more than a new LNG train](https://compound.ie/wealth/cheniere-sabine-pass-expansion-cash-flow-per-share/) — **Wealth**
 - [Children’s paracetamol: which strength and measuring syringe do I have?](https://compound.ie/health/medicines/paracetamol-for-children/) — **Health**
 - [Christmas Bonus 2026: Who Qualifies, When It Is Paid and How Much You Get](https://compound.ie/news/christmas-bonus-ireland-2026/) — **Wealth**
+- [Christmas dinner is up 8.6% to €54.68. Why does official food inflation say 0.8%?](https://compound.ie/news/christmas-dinner-cost-grocery-inflation-ireland-2026/) — **Wealth**
 - [Christmas late trains start on 3 December. Night Luas starts on 11 December.](https://compound.ie/news/christmas-late-night-transport-dublin-2026/) — **Wealth**
 - [Cigna’s Pharmacy Revenue Rose 9% While Profit Fell 22%. Can $3 Billion Fix the Margin?](https://compound.ie/wealth/cigna-pharmacy-margin-modernization/) — **Wealth**
 - [Cisco’s AI Growth Comes With a $21.9 Billion Supply Commitment. Is the Risk Worth It?](https://compound.ie/wealth/cisco-ai-network-supply-commitments/) — **Wealth**
@@ -171,6 +172,7 @@ For the complete register (including 510+ company profiles), open
 - [Does my codeine medicine also contain paracetamol?](https://compound.ie/health/medicines/codeine/) — **Health**
 - [Does my cold or flu medicine already contain paracetamol?](https://compound.ie/health/medicines/paracetamol/) — **Health**
 - [Dollar General’s tariff boost faded. Why did operating profit still rise 12%?](https://compound.ie/wealth/dollar-general-tariff-margin-recovery/) — **Wealth**
+- [Driving test rises to €90 and NCT retest to €45 on 1 January: who can still pay the old fee](https://compound.ie/news/driving-test-nct-retest-fees-january-2027/) — **Wealth**
 - [Dublin Theatre Festival 2026: what’s on, when it runs and how to plan a visit](https://compound.ie/news/dublin-theatre-festival-2026-guide/) — **Life**
 - [Dublin to Inspect 450,000 Properties as New Derelict Property Tax Approaches](https://compound.ie/news/dublin-450000-property-derelict-tax-inspections/) — **Wealth**
 - [Duke Energy Is Spending $12.6 Billion Before the New Load Arrives. Who Funds the Gap?](https://compound.ie/wealth/duke-energy-capital-spending-load-growth/) — **Wealth**
@@ -498,6 +500,7 @@ For the complete register (including 510+ company profiles), open
 - [Pension vs Investing in Ireland: Which Wrapper Fits the Goal?](https://compound.ie/wealth/pension-vs-investing-ireland/) — **Wealth**
 - [Pensions in Ireland 101: A Complete Beginner’s Guide](https://compound.ie/wealth/pensions-in-ireland/) — **Wealth**
 - [Personal Investment Account Ireland (PIA): Complete 2027 Guide](https://compound.ie/wealth/personal-investment-account-ireland/) — **Wealth**
+- [Petrol is 24c a litre cheaper this month. A 25c tax rise starts coming back in February](https://compound.ie/news/irish-fuel-prices-december-2026-excise/) — **Wealth**
 - [PGA Tour Prize Money Rankings 2026: The Top 15 Earners](https://compound.ie/sport/golf/pga-tour-prize-money-rankings-2026/) — **Sport**
 - [PGA Tour Q-School 2026 Prize Money: $1.25m Purse and Payouts](https://compound.ie/sport/golf/pga-tour-q-school-prize-money-2026/) — **Sport**
 - [PIA and Inflation in Ireland: What Will €100,000 Really Be Worth?](https://compound.ie/wealth/pia-inflation-purchasing-power-ireland/) — **Wealth**
