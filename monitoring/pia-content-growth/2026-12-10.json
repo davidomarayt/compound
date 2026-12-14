@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-10",
+  "timezone": "Europe/Dublin",
+  "run_type": "pia_content_growth",
+  "status": "blocked_primary_legislative_verification",
+  "action": "canonical_tracker_review_no_new_article",
+  "topic_fingerprint": "finance-no-2-bill-seanad-committee-remaining-stages-8-december-2026-investment-account-amendments",
+  "canonical_url": "https://compound.ie/pia/#pia-launch-tracker",
+  "article_source": null,
+  "source_urls": [
+    "https://data.oireachtas.ie/ie/oireachtas/parliamentaryBusiness/orderPaper/seanad/2026/2026-12-08_seanad-order-paper-tues_en.pdf#page=3",
+    "https://www.oireachtas.ie/en/debates/debate/seanad/2026-12-08/",
+    "https://api.oireachtas.ie/v1/legislation?bill_year=2026&bill_no=98",
+    "https://www.revenue.ie/en/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx",
+    "https://assets.gov.ie/static/documents/89edf30b/Finance_No._2_Bill_2026.pdf",
+    "https://www.aib.ie/make-a-plan/investments/personal-investment-account",
+    "https://personalbanking.bankofireland.com/save-and-invest/investments/personal-investment-account/",
+    "https://www.irishlife.ie/investments/pia/",
+    "https://www.ptsb.ie/saving-and-investing/investments/state-investment-account/",
+    "https://www.zurich.ie/blog/a-guide-to-irelands-new-investment-account/",
+    "https://www.newireland.ie/investments/individual-investment-account-faqs/"
+  ],
+  "proposed_change": "Update the PIA Centre launch tracker with the verified 8 December Seanad Committee and Remaining Stages outcome and any agreed amendments affecting the draft Individual Investment Account rules; reconcile the official consolidated Bill/API record and re-check provider announcements. Do not change provider fees or availability absent first-party evidence.",
+  "legal_terminology": "The Finance (No. 2) Bill 2026 uses Individual Investment Account (IIA). PIA is editorial/provider shorthand, not the statutory label. Bill provisions remain proposed until enacted and commenced.",
+  "findings": [
+    "The official 8 December Seanad Order Paper scheduled Finance (No. 2) Bill 2026 for Committee Stage.",
+    "A secondary report published 9 December describes Committee and Remaining Stages as completed on 8 December and reports a Government amendment requiring provider collection of name, Eircode address, PPS number and date of birth plus Revenue matching notification before account opening. This is not treated as verified law or an authoritative final text.",
+    "The official Oireachtas debate-record URL for 8 December could not be fetched in this run; the official legislation API current-stage record could not be reconciled through the available source results.",
+    "Revenue's 7 October notice continues to state that the 1 July 2027 opening is subject to enactment.",
+    "The current PIA Centre tracker says its sources were checked 26 November and still describes the 8 December stage as unverified. It should not be cosmetically refreshed or advanced without the primary transcript/consolidated text.",
+    "The six named provider pages and provider YAML were inspected. No verified published complete fee schedules or open application processes were identified; no provider dataset changes warranted.",
+    "The PIA vs State Savings article was published 8 December and already occupies the related comparison intent; no duplicate article proposed today.",
+    "PIA calculator, PIA Centre and PIA vs pension canonical pages were inspected. The calculator states announced headline assumptions and illustrates the draft daily-average method; pension comparison identifies proposed status and its model assumptions."
+  ],
+  "blocked_reason": "The highest-value action is a factual tracker/canonical update following the Seanad stages, but the official 8 December debate transcript and authoritative current consolidated Bill text could not be retrieved/reconciled. Secondary reporting alone is insufficient to change legal-stage claims or publish a rules article.",
+  "publication_decision": "No new article today. The strongest candidate is a source-backed explanation of the Seanad amendments to account opening/Revenue identity validation, but it is held until the official debate record and current Bill text can be verified. Existing PIA-vs-State-Savings content makes another general comparison a duplicate.",
+  "deduplication": [
+    "2026-12-07 PIA inflation/purchasing-power article",
+    "2026-12-08 PIA vs State Savings article",
+    "2026-12-09 PIA legislative research PR #486 still open",
+    "Existing PIA centre, PIA guide, PIA calculator, PIA vs pension, provider comparison and specific PIA sub-guides"
+  ],
+  "adsense": {
+    "source": "content/site.yml",
+    "enabled": true,
+    "club_ad_free": true,
+    "action": "unchanged; preserve actual repository configuration"
+  },
+  "live_verification": {
+    "status": "existing pages inspected; no page changed",
+    "checked_urls": [
+      "https://compound.ie/pia-calculator/",
+      "https://compound.ie/pia/",
+      "https://compound.ie/pia/vs-pension/"
+    ],
+    "new_content_live": false,
+    "ad_loader": "not independently verified"
+  },
+  "remaining_steps": [
+    "Fetch the official Seanad 8 December debate record and the latest official consolidated Bill/legislation API status.",
+    "Compare any final Seanad amendments affecting Part 27A against the Dáil-passed text and current tracker.",
+    "Update only supported tracker milestones and source URLs; preserve conditional commencement/launch wording.",
+    "Run PIA tests, full test suite, static build, SEO/canonical/image/ad/consent checks, exact-head CI and public HTML verification."
+  ]
+}
