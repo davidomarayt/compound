@@ -171,7 +171,7 @@ def bar_chart(event: dict) -> str:
     hist = event["history"]
     n_total = sum(1 for h in hist if h.get("total"))
     n_winner = sum(1 for h in hist if h.get("winner"))
-    key = "total" if n_total >= n_winner else "winner"
+    key = "total" if n_total >= MIN_CHART_YEARS else "winner"
     pts = [dict(h, total=h[key]) if key == "winner" else h for h in hist if h.get(key)]
     if len(pts) < MIN_CHART_YEARS:
         return ""
