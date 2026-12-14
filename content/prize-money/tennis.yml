@@ -86,3 +86,69 @@
   related:
     - {title: "Australian Open prize money 2027: what is confirmed", url: "/sport/tennis/australian-open-prize-money-2027/"}
     - {title: "Tennis prize money rankings 2026", url: "/sport/tennis/tennis-prize-money-rankings-2026/"}
+- slug: french-open
+  cover_from: tennis-prize-money-rankings-2026
+  name: French Open (Roland Garros)
+  edition: "2026"
+  currency: EUR
+  total: 61723000
+  checked: 2026-12-14
+  summary: The 2026 French Open prize fund was €61.7m, and each singles champion received €2.8m.
+  context: Roland Garros pays men and women the same amount in singles. The table shows 2026 singles prize money, which is separate from doubles and other events. The 2027 prize money has not been confirmed.
+  rows_label: Singles finishing stage
+  rows:
+    - {label: "Champion", amount: 2800000}
+    - {label: "Runner-up", amount: 1400000}
+    - {label: "Semi-finalist", amount: 750000}
+    - {label: "Quarter-finalist", amount: 470000}
+    - {label: "Fourth round", amount: 285000}
+    - {label: "Third round", amount: 187000}
+    - {label: "Second round", amount: 130000}
+    - {label: "First round", amount: 87000}
+    - {label: "Third qualifying round", amount: 48000}
+    - {label: "Second qualifying round", amount: 33000}
+    - {label: "First qualifying round", amount: 24000}
+  history:
+    - {year: "2017", total: 36000000, champion: "Rafael Nadal / Jeļena Ostapenko", basis: reported}
+    - {year: "2018", total: 39197000, champion: "Rafael Nadal / Simona Halep", basis: reported}
+    - {year: "2019", total: 42661000, champion: "Rafael Nadal / Ashleigh Barty", basis: reported}
+    - {year: "2020", total: 38000000, champion: "Rafael Nadal / Iga Świątek", basis: reported}
+    - {year: "2021", total: 34367215, champion: "Novak Djokovic / Barbora Krejčíková", basis: reported}
+    - {year: "2022", total: 43600000, champion: "Rafael Nadal / Iga Świątek", basis: reported}
+    - {year: "2023", total: 49600000, champion: "Novak Djokovic / Iga Świątek", basis: reported}
+    - {year: "2024", total: 53478000, champion: "Carlos Alcaraz / Iga Świątek", basis: reported}
+    - {year: "2025", total: 56352000, winner: 2550000, champion: "Carlos Alcaraz / Coco Gauff", basis: reported}
+    - {year: "2026", total: 61723000, winner: 2800000, champion: "Alexander Zverev / Mirra Andreeva", basis: reported}
+  history_sources:
+    - {title: "LTA, Roland Garros prize money (totals 2011 to 2026)", url: "https://www.lta.org.uk/fan-zone/grand-slam/roland-garros/prize-money/"}
+    - {title: "Tennis Companion, French Open prize money by year", url: "https://tenniscompanion.org/prize-money/french-open/"}
+    - {title: "Wikipedia, French Open singles champions", url: "https://en.wikipedia.org/wiki/List_of_French_Open_women%27s_singles_champions"}
+  sources:
+    - {title: "LTA, Roland Garros prize money 2026", url: "https://www.lta.org.uk/fan-zone/grand-slam/roland-garros/prize-money/"}
+  related:
+    - {title: "Tennis prize money rankings 2026", url: "/sport/tennis/tennis-prize-money-rankings-2026/"}
+- slug: us-open
+  name: US Open (tennis)
+  edition: "2026"
+  currency: USD
+  total: 108000000
+  checked: 2026-12-14
+  summary: The 2026 US Open had $108m in total player compensation, and each singles champion received $5.5m.
+  context: The US Open pays men and women the same amount in singles. The $108m is total player compensation, and the singles prizes are in the table. Qualifying prize money is not listed in the source we used.
+  rows_label: Singles finishing stage
+  rows:
+    - {label: "Champion", amount: 5500000}
+    - {label: "Runner-up", amount: 2800000}
+    - {label: "Semi-finalist", amount: 1450000}
+    - {label: "Quarter-finalist", amount: 780000}
+    - {label: "Fourth round", amount: 480000}
+    - {label: "Third round", amount: 290000}
+    - {label: "Second round", amount: 190000}
+    - {label: "First round", amount: 140000}
+  notes:
+    - A chart of past years is not shown yet, because we could not confirm earlier totals from two independent sources.
+  sources:
+    - {title: "LTA, US Open prize money 2026", url: "https://www.lta.org.uk/fan-zone/grand-slam/us-open/prize-money/"}
+    - {title: "Wikipedia, US Open (tennis)", url: "https://en.wikipedia.org/wiki/US_Open_(tennis)"}
+  related:
+    - {title: "Tennis prize money rankings 2026", url: "/sport/tennis/tennis-prize-money-rankings-2026/"}
