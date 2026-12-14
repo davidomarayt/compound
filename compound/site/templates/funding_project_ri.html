@@ -31,7 +31,7 @@
 <tr><th scope="row">Funder</th><td>Research Ireland</td></tr>
 </tbody></table></div></section>
 <section class="fd-section" id="context"><h2>How it compares</h2>
-<p class="fd-lede">This is the {{ proj.rank_text }} of {{ proj.prog_count }} {{ proj.programme }} awards in the Research Ireland file. The median award in that programme is {{ proj.prog_median }}, and the programme's awards total {{ proj.prog_total }}.</p>
+{% if proj.prog_count > 1 %}<p class="fd-lede">This is the {{ proj.rank_text }} of {{ proj.prog_count }} {{ proj.programme }} awards in the Research Ireland file. The median award in that programme is {{ proj.prog_median }}, and the programme's awards total {{ proj.prog_total }}.</p>{% else %}<p class="fd-lede">This is the only {{ proj.programme }} award in the Research Ireland file, so there is nothing to compare it with.</p>{% endif %}
 {% if proj.body_prog_count > 1 %}<p class="fd-lede">{{ proj.body }} holds {{ proj.body_prog_count }} awards in this programme, worth {{ proj.body_prog_total }} together.</p>{% endif %}</section>
 {% if proj.negatives %}<section class="fd-section" id="negative"><h2>A negative entry for the same project</h2>
 <p class="fd-lede">The source file lists a separate entry for this project ID{% for n in proj.negatives %}, attributed to {{ n.body }}, of {{ n.money }}{% endfor %}. The source does not explain what it represents, so we show it as published and do not net it off this award.</p></section>{% endif %}
