@@ -24,7 +24,7 @@
     "rationale": "Audited the PIA topic index and live PIA hub/calculator. Existing coverage already answers provider fees, PIA-versus-pension, couples, inflation, dividend-versus-growth, excess contributions, losses, moving abroad, death/inheritance, provider failure, mortgage deposits, State Savings and daily valuation/fee modelling. A further evergreen page would overlap without a distinct evidence-backed reader question.",
     "canonical_update": "Existing PR #507 updates /wealth/personal-investment-account-ireland/ and /pia/#pia-launch-tracker for the 8 December Seanad stages. This occupies the current legal-update work; do not create a duplicate."
   },
-  "status": "update_qa_complete_pending_merge",
+  "status": "published_update_verified_live",
   "canonical_urls": [
     "https://compound.ie/wealth/personal-investment-account-ireland/",
     "https://compound.ie/pia/"
@@ -32,8 +32,8 @@
   "existing_pr": "https://github.com/davidomarayt/compound/pull/507",
   "qa": {
     "pr_checks": "Four GitHub Actions check runs on PR head 5be2b869862cac0e04065eb0025511f24290513e: two test and two performance runs, all completed successfully.",
-    "merge": "PR remains open and unmerged. Do not claim publication.",
-    "live_verification": "Live /pia/ still shows 26 November tracker status and 6 December next-evidence text; new Seanad update is not public.",
+    "merge": "PR #507 merged 14:15 UTC (merge 65fb9fe) at head ed59733 with test and performance green.",
+    "live_verification": "site run 49312800064 (51fbf7c, includes 65fb9fe) deploy + verify-live succeeded ~15:05 UTC. Live /wealth/personal-investment-account-ireland/ shows \"Government recommendation No. 6, agreed by the Seanad\"; /pia/ tracker shows \"recommendations returned on 8 December (not in Dáil debate records...\". Canonical tags correct, og:image returns 200, AdSense loader present on both pages.",
     "calculator": "Live calculator inspected; it still labels the framework proposed and identifies its modelled daily-average and fee assumptions.",
     "ads": "content/site.yml on publishing branch currently has adsense.enabled=true and club_ad_free=true, contrary to the run prompt's parenthetical claim that the master switch is false. No setting changed. Confirmed rendered live pages expose newsletter/ad-free messaging; loader/slot-level browser verification was not available.",
     "build_blocker": "Open PR #516 records a production site-build failure in the news-image attachment step. This unrelated global build blocker must be resolved through normal CI; no safeguard bypass.",
@@ -50,5 +50,6 @@
     "Merge only after required checks and safeguards pass.",
     "Verify GitHub Pages deployment and fetch the updated canonical HTML, tracker passage, pinned hero/social image, canonical metadata and rendered advertising/consent behaviour.",
     "Re-check the Oireachtas Dáil consideration of the Seanad amendments, signed Act, commencement order and provider terms before changing legal or launch status."
-  ]
+  ],
+  "other_pia_publications_today": "PR #430 (lump-sum vs monthly PIA analysis) and #486 (9 Dec ledger) were merged by another session ~14:16 UTC, not by this run."
 }
