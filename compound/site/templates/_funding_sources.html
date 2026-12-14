@@ -1,0 +1,8 @@
+<section class="fd-section" id="sources"><h2>Sources and method</h2>
+<ul class="fd-sources">{% for s in hub.sources %}<li><a href="{{ s.url }}" rel="noopener">{{ s.title }}</a>, {{ s.publisher }}. Reused under <a href="{{ s.licence_url }}" rel="noopener">{{ s.licence }}</a>. {{ s.note }}</li>{% endfor %}</ul>
+<div class="fd-notes">
+<p><strong>What the figures are.</strong> EU figures are each Irish participant's own EU contribution as published by CORDIS. We never split a project's total budget between partners. Research Ireland and Department of Agriculture figures are award commitments, not payments made.</p>
+<p><strong>What is missing.</strong> {{ hub.eu.unknown_rows }} of {{ "{:,}".format(hub.eu.participations) }} Irish EU participations have no published amount. We count those as unknown, not zero, so EU totals are minimums. Horizon Europe runs to 2027 and is still awarding grants.</p>
+<p><strong>How we group names.</strong> Each institution is listed under its current name, and the institutes of technology are grouped under the technological university they merged into. Regions use the address registered with the funder, which is not always where the work happens. Amounts are not adjusted for inflation.</p>
+<p>All figures were calculated by Compound from the files above and last checked on {{ hub.checked_date|long_date }}. Compound has changed the layout and grouping of the data; the publishers do not endorse this page.</p>
+</div></section>
