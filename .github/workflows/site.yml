@@ -1,4 +1,5 @@
 # Builds the static site from content/ and publishes it to GitHub Pages whenever an article is
+# YAML source titles in article front matter must be quoted when they contain colon-space.
 # committed to the publishing branch. The bot's DEPLOY_COMMAND does the commit and push; this does
 # the rest. Enable once in the repo: Settings -> Pages -> Source: GitHub Actions.
 name: site
