@@ -1,0 +1,58 @@
+- slug: wimbledon
+  name: Wimbledon
+  edition: "2026"
+  currency: GBP
+  total: 64200000
+  checked: 2026-12-14
+  summary: Wimbledon's 2026 prize fund was £64.2m, and each singles champion received £3.6m.
+  context: Wimbledon pays men and women the same amount in singles. The total fund rose from £53.5m in 2025. The table shows singles prize money, which is separate from doubles and other events.
+  rows_label: Singles finishing stage
+  rows:
+    - {label: "Champion", amount: 3600000}
+    - {label: "Runner-up", amount: 1800000}
+    - {label: "Semi-finalist", amount: 900000}
+    - {label: "Quarter-finalist", amount: 480000}
+    - {label: "Fourth round", amount: 300000}
+    - {label: "Third round", amount: 185000}
+    - {label: "Second round", amount: 126000}
+    - {label: "First round", amount: 80000}
+    - {label: "Final qualifying round", amount: 50000}
+    - {label: "Second qualifying round", amount: 32000}
+    - {label: "First qualifying round", amount: 20000}
+  notes:
+    - The 2027 prize money has not been announced. It is normally confirmed shortly before The Championships begin on 28 June 2027.
+  history:
+    - {year: "2025", total: 53500000}
+    - {year: "2026", total: 64200000}
+  sources:
+    - {title: "LTA, Wimbledon prize money (2026 figures)", url: "https://www.lta.org.uk/fan-zone/grand-slam/wimbledon-championships/wimbledon-prize-money-2026/"}
+  related: []
+- slug: australian-open
+  name: Australian Open
+  edition: "2026"
+  currency: AUD
+  total: 111500000
+  checked: 2026-12-14
+  summary: The 2026 Australian Open had a record A$111.5m prize pool, and each singles champion received A$4.15m.
+  context: The Australian Open pays men and women the same amount in singles. The 2027 prize money has not been confirmed, so this is the latest official schedule.
+  rows_label: Singles finishing stage
+  rows:
+    - {label: "Champion", amount: 4150000}
+    - {label: "Runner-up", amount: 2150000}
+    - {label: "Semi-finalist", amount: 1250000}
+    - {label: "Quarter-finalist", amount: 750000}
+    - {label: "Fourth round", amount: 480000}
+    - {label: "Third round", amount: 327750}
+    - {label: "Second round", amount: 225000}
+    - {label: "First round", amount: 150000}
+    - {label: "Final qualifying round", amount: 83500}
+    - {label: "Second qualifying round", amount: 57000}
+    - {label: "First qualifying round", amount: 40500}
+  history:
+    - {year: "2025", total: 96500000}
+    - {year: "2026", total: 111500000}
+  sources:
+    - {title: "Australian Open, record A$111.5 million prize pool and payout schedule", url: "https://ausopen.com/articles/news/australian-open-announces-record-1115-million-prize-pool"}
+  related:
+    - {title: "Australian Open prize money 2027: what is confirmed", url: "/sport/tennis/australian-open-prize-money-2027/"}
+    - {title: "Tennis prize money rankings 2026", url: "/sport/tennis/tennis-prize-money-rankings-2026/"}

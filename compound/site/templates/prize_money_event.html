@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block head_title %}{{ event.title }}: full payout table | Compound Sport{% endblock %}
+{% block meta %}<meta name="description" content="{{ event.summary }} Full payouts, sources and euro equivalents.">{% endblock %}
+{% block head %}
+<link rel="canonical" href="{{ site_url }}{{ event.url }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ event.title }} | Compound Sport">
+<meta property="og:description" content="{{ event.summary }}">
+<meta property="og:url" content="{{ site_url }}{{ event.url }}">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@graph":[
+ {"@type":"WebPage","name":event.title,"url":site_url ~ event.url,"inLanguage":"en-IE","dateModified":event.checked,"description":event.summary,"isPartOf":{"@type":"CollectionPage","name":"Sport prize money","url":site_url ~ hub.url}},
+ {"@type":"BreadcrumbList","itemListElement":[
+  {"@type":"ListItem","position":1,"name":"Home","item":site_url ~ "/"},
+  {"@type":"ListItem","position":2,"name":"Sport","item":site_url ~ "/sport/"},
+  {"@type":"ListItem","position":3,"name":"Prize money","item":site_url ~ hub.url},
+  {"@type":"ListItem","position":4,"name":event.sport_label,"item":site_url ~ event.sport_url},
+  {"@type":"ListItem","position":5,"name":event.name,"item":site_url ~ event.url}]}
+]}|tojson }}</script>
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"FAQPage","mainEntity":faq_entities}|tojson }}</script>
+{% endblock %}
+{% block post_styles %}<link rel="stylesheet" href="/static/sport.css?v=2"><link rel="stylesheet" href="/static/prize-money.css?v=1">{% endblock %}
+{% block content %}
+<nav class="breadcrumbs sport-breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/sport/">Sport</a><span aria-hidden="true">/</span><a href="{{ hub.url }}">Prize money</a><span aria-hidden="true">/</span><a href="{{ event.sport_url }}">{{ event.sport_label }}</a><span aria-hidden="true">/</span><span>{{ event.name }}</span></nav>
+<article class="pm-page">
+<header class="pm-head"><p class="eyebrow">PRIZE MONEY / {{ event.sport_label|upper }}</p><h1>{{ event.title }}</h1>
+<p class="pm-answer">{{ event.summary }}</p>
+<dl class="pm-key"><div><dt>{{ event.rows[0].label }}</dt><dd>{{ event.top_money }}<small>≈ {{ event.top_euro }}</small></dd></div>{% if event.total_money %}<div><dt>Total prize money</dt><dd>{{ event.total_money }}<small>≈ {{ event.total_euro }}</small></dd></div>{% endif %}<div><dt>Last checked</dt><dd>{{ event.checked }}</dd></div></dl></header>
+<p>{{ event.context }}</p>
+<h2>{{ event.name }} prize money by {{ event.rows_label|lower }}</h2>
+<div class="pm-table-wrap"><table class="pm-table"><thead><tr><th scope="col">{{ event.rows_label }}</th>{% if event.has_loser %}<th scope="col" class="num">Winner of tie</th><th scope="col" class="num">Loser of tie</th>{% else %}<th scope="col" class="num">Prize ({{ event.currency }})</th>{% endif %}<th scope="col" class="num">Approx. euro</th></tr></thead><tbody>
+{% for r in event.rows %}<tr><th scope="row">{{ r.label }}{% if r.count and r.count > 1 %} <small>({{ r.count }} players)</small>{% endif %}</th><td class="num">{{ r.money }}</td>{% if event.has_loser %}<td class="num">{{ r.loser_money or "–" }}</td>{% endif %}<td class="num">{{ r.euro }}{% if r.loser_euro %} / {{ r.loser_euro }}{% endif %}</td></tr>{% endfor %}
+</tbody></table></div>
+<p class="pm-note">Euro amounts use the ECB reference rate of 1 euro = {{ event.rate.rate }} {{ event.currency }} on {{ event.rate.date.isoformat() }}. They are approximate, and players are paid in {{ event.currency }}. Prize money is before tax, agent fees and costs.</p>
+{% for n in event.notes or [] %}<p class="pm-note">{{ n }}</p>{% endfor %}
+{% if event.history %}<h2>{{ event.name }} total prize money over time</h2>
+<table class="pm-table"><thead><tr><th scope="col">Year</th><th scope="col" class="num">Total ({{ event.currency }})</th><th scope="col" class="num">Approx. euro</th></tr></thead><tbody>{% for h in event.history %}<tr><th scope="row">{{ h.year }}</th><td class="num">{{ h.money }}</td><td class="num">{{ h.euro }}</td></tr>{% endfor %}</tbody></table>{% endif %}
+<h2>Frequently asked questions</h2>
+{% for q, a in faqs %}<h3>{{ q }}</h3><p>{{ a }}</p>{% endfor %}
+<h2>Sources</h2>
+<ul class="pm-sources">{% for s in event.sources %}<li><a href="{{ s.url }}" rel="noopener">{{ s.title }}</a></li>{% endfor %}<li><a href="{{ hub.rate_source }}" rel="noopener">ECB euro reference exchange rates</a></li></ul>
+<p class="pm-note">Figures are as published by the organisers or governing body on the dates shown. If an organiser revises them, we update this page.</p>
+{% if event.related %}<h2>Related reading</h2><ul>{% for r in event.related %}<li><a href="{{ r.url }}">{{ r.title }}</a></li>{% endfor %}</ul>{% endif %}
+{% if siblings %}<h2>More {{ event.sport_label|lower }} prize money</h2><ul>{% for s in siblings %}<li><a href="{{ s.url }}">{{ s.title }}</a>: {{ s.summary }}</li>{% endfor %}</ul>{% endif %}
+<p><a href="{{ hub.url }}">← All sport prize money</a> · <a href="{{ event.sport_url }}">All {{ event.sport_label|lower }} prize money</a></p>
+</article>
+{% with variant="home" %}{% include "_signup.html" %}{% endwith %}
+{% endblock %}

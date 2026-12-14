@@ -41,6 +41,7 @@ from compound.site.earnings_seo import PRIORITY as EARNINGS_SEO_PRIORITY, ORDER 
 PILLARS = ["health", "wealth", "happiness", "sport"]
 PILLAR_LABELS = {"wealth": "Wealth", "health": "Health", "happiness": "Life", "sport": "Sport"}
 PILLAR_PUBLIC_SLUGS = {"wealth": "wealth", "health": "health", "happiness": "life", "sport": "sport"}
+from compound.site.prize_money import HUB_URL as PRIZE_MONEY_URL, event_faqs, load_prize_money
 from compound.site.sport import (SPORT_CATEGORIES, SPORT_CATEGORY_BY_SLUG, SPORT_FINANCE_TAGS,
                                  sport_article_url, sport_category_for)
 
@@ -1243,6 +1244,7 @@ def build_site(settings: Settings) -> dict:
     pages = load_pages(settings.content_dir)
     conditions = load_conditions(settings.content_dir, {article.url for article in articles})
     conditions_url = CONDITIONS_URL if conditions else ""
+    prize_money = load_prize_money(settings.content_dir, {article.url for article in articles})
     tools = load_tools(settings.content_dir)
     tools_by_slug = tool_catalogue(settings.content_dir, tools)
     # A source-backed snapshot; never manufacture programme-level allocations.
@@ -1302,6 +1304,11 @@ def build_site(settings: Settings) -> dict:
     if sport_routes.intersection(reserved | {pg.url for pg in pages}):
         raise ValueError("Sport category route conflicts with an existing page")
     reserved.update(sport_routes)
+    if prize_money:
+        prize_urls = {PRIZE_MONEY_URL, *(s["url"] for s in prize_money["sports"]), *(e["url"] for e in prize_money["events"])}
+        if conflict := prize_urls.intersection(reserved):
+            raise ValueError(f"Prize money routes conflict with existing pages: {sorted(conflict)}")
+        reserved.update(prize_urls)
     reserved.add(MEDICINES_HUB_URL)
     reserved.update(pg.url for pg in pages)
     if conditions:
@@ -1937,6 +1944,22 @@ def build_site(settings: Settings) -> dict:
                env.get_template("sport_category.html").render(
                    title=section["title"], pillar="sport", sport_page=True,
                    section=section, sport_sections=sport_sections))
+    if prize_money:
+        _write(out / "sport" / "prize-money" / "index.html", env.get_template("prize_money_hub.html").render(
+            title="Sport prize money database", pillar="sport", sport_page=True, hub=prize_money))
+        for sport in prize_money["sports"]:
+            _write(out / "sport" / "prize-money" / sport["slug"] / "index.html",
+                   env.get_template("prize_money_sport.html").render(
+                       title=f'{sport["label"]} prize money', pillar="sport", sport_page=True,
+                       hub=prize_money, sport=sport))
+            for ev in sport["events"]:
+                faqs = event_faqs(ev)
+                _write(out / "sport" / "prize-money" / sport["slug"] / ev["slug"] / "index.html",
+                       env.get_template("prize_money_event.html").render(
+                           title=ev["title"], pillar="sport", sport_page=True, hub=prize_money, event=ev,
+                           faqs=faqs, siblings=[o for o in sport["events"] if o is not ev],
+                           faq_entities=[{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+                                         for q, a in faqs]))
     for p in PILLARS:
         if p == "sport":
             _write(out / "sport" / "index.html", env.get_template("sport_hub.html").render(
@@ -2431,6 +2454,10 @@ def build_site(settings: Settings) -> dict:
     # Category hubs are browsable immediately; index only once they have coverage.
     sitemap_entries.extend((settings.site_base_url + section["url"], None)
                            for section in sport_sections if section["count"])
+    if prize_money:
+        sitemap_entries.append((settings.site_base_url + PRIZE_MONEY_URL, prize_money["checked"]))
+        sitemap_entries.extend((settings.site_base_url + s["url"], prize_money["checked"]) for s in prize_money["sports"])
+        sitemap_entries.extend((settings.site_base_url + e["url"], e["checked"]) for e in prize_money["events"])
     if conditions:
         sitemap_entries.append((settings.site_base_url + CONDITIONS_URL, conditions["checked"]))
         sitemap_entries.extend(

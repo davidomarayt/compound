@@ -1,0 +1,66 @@
+- slug: the-masters
+  name: The Masters
+  edition: "2026"
+  currency: USD
+  total: 22500000
+  checked: 2026-12-14
+  summary: The 2026 Masters had a record $22.5m purse, and the winner received $4.5m.
+  context: The Masters is the first major of the year and is played at Augusta National in Georgia. The purse is announced by the club and has risen each year. The figures below are the 2026 scheduled payouts by finishing position.
+  rows_label: Finishing position
+  rows:
+    - {label: "1st", amount: 4500000}
+    - {label: "2nd", amount: 2430000}
+    - {label: "3rd", amount: 1530000}
+    - {label: "4th", amount: 1080000}
+    - {label: "5th", amount: 900000}
+    - {label: "6th", amount: 810000}
+    - {label: "7th", amount: 753750}
+    - {label: "8th", amount: 697500}
+    - {label: "9th", amount: 652500}
+    - {label: "10th", amount: 607500}
+    - {label: "15th", amount: 405000}
+    - {label: "20th", amount: 292500}
+    - {label: "30th", amount: 153000}
+    - {label: "40th", amount: 96750}
+    - {label: "50th", amount: 56700}
+    - {label: "Missed the cut (each)", amount: 25000}
+  notes:
+    - Only selected positions are shown here. Positions are paid down to 50th, and ties share the combined prize money.
+  sources:
+    - {title: "PGA Tour, 2026 Masters purse breakdown (from the published Masters figures)", url: "https://www.pgatour.com/article/news/latest/2026/04/06/what-is-the-purse-breakdown-prize-money-masters-winner-2026-augusta-national-scheffler-mcilroy"}
+  related:
+    - {title: "PGA Tour prize money rankings 2026", url: "/sport/golf/pga-tour-prize-money-rankings-2026/"}
+- slug: us-open
+  name: US Open (golf)
+  edition: "2026"
+  currency: USD
+  total: 22500000
+  checked: 2026-12-14
+  summary: The 2026 US Open at Shinnecock Hills had a record $22.5m purse, and the winner received $4.5m.
+  context: The US Open is the second major of the year and is run by the USGA. The figures below are the 2026 scheduled payouts by finishing position.
+  rows_label: Finishing position
+  rows:
+    - {label: "1st", amount: 4500000}
+    - {label: "2nd", amount: 2430000}
+    - {label: "3rd", amount: 1532530}
+    - {label: "4th", amount: 1074363}
+    - {label: "5th", amount: 894841}
+    - {label: "6th", amount: 793443}
+    - {label: "7th", amount: 715320}
+    - {label: "8th", amount: 640654}
+    - {label: "9th", amount: 579815}
+    - {label: "10th", amount: 532572}
+    - {label: "15th", amount: 358812}
+    - {label: "20th", amount: 262022}
+    - {label: "30th", amount: 148410}
+    - {label: "40th", amount: 92641}
+    - {label: "50th", amount: 52773}
+    - {label: "60th", amount: 46090}
+    - {label: "Missed the cut (each)", amount: 10000}
+  notes:
+    - Only selected positions are shown here. The USGA publishes an amount for every position, and ties share the combined prize money.
+  sources:
+    - {title: "PGA Tour, 2026 US Open purse breakdown (from the published USGA figures)", url: "https://www.pgatour.com/article/news/latest/2026/06/20/what-is-the-purse-breakdown-prize-money-us-open-championship-winner-2026-payouts-shinnecock-scheffler-mcilroy"}
+    - {title: "Golf Channel, USGA announces purse increase for 2026 US Open to $22.5 million", url: "https://www.golfchannel.com/news/usga-announces-purse-increase-for-2026-u-s-open-to-22-5-million"}
+  related:
+    - {title: "PGA Tour prize money rankings 2026", url: "/sport/golf/pga-tour-prize-money-rankings-2026/"}

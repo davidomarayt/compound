@@ -1,0 +1,21 @@
+- slug: the-masters
+  name: Snooker Masters
+  edition: "2027"
+  currency: GBP
+  total: 1015000
+  checked: 2026-12-14
+  summary: The 2027 Snooker Masters champion receives £350,000, from a total prize fund of £1.015m.
+  context: The Masters is an invitational event at Alexandra Palace in London, held from 10 to 17 January 2027. The total includes a £15,000 prize for the highest break.
+  rows_label: Result
+  rows:
+    - {label: "Champion", amount: 350000, count: 1}
+    - {label: "Runner-up", amount: 140000, count: 1}
+    - {label: "Semi-final exit", amount: 75000, count: 2}
+    - {label: "Quarter-final exit", amount: 40000, count: 4}
+    - {label: "First-round exit", amount: 25000, count: 8}
+    - {label: "High break", amount: 15000, count: 1}
+  sources:
+    - {title: "World Snooker, Masters tournament page", url: "https://www.worldsnooker.com/tournaments/masters/"}
+    - {title: "World Snooker Tour, The Masters", url: "https://www.wst.tv/themasters/"}
+  related:
+    - {title: "Snooker Masters 2027 prize money", url: "/sport/business/snooker-masters-prize-money-2027/"}

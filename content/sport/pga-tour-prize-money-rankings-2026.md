@@ -78,3 +78,5 @@ The [Hero World Challenge 2026 prize-money guide](/sport/golf/hero-world-challen
 - [Grant Thornton Invitational 2026 Prize Money: Full $4.1 Million Payout Table](/sport/golf/grant-thornton-invitational-prize-money-2026/)
 - [Joaquin Niemann suspended after Australian Open win: €207,180 prize and the cost of missing Dubai](/sport/golf/joaquin-niemann-dp-world-tour-suspension-prize-money/)
 - [How much does it cost to play golf in Ireland in 2027?](/sport/golf/cost-of-playing-golf-ireland-2027/)
+- [The Masters prize money 2026](/sport/prize-money/golf/the-masters/)
+- [US Open golf prize money 2026](/sport/prize-money/golf/us-open/)
