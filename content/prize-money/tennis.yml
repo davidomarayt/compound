@@ -66,10 +66,21 @@
     - {label: "Second qualifying round", amount: 57000}
     - {label: "First qualifying round", amount: 40500}
   history:
-    - {year: "2025", total: 96500000, basis: official}
-    - {year: "2026", total: 111500000, winner: 4150000, basis: official}
+    - {year: "2017", total: 50000000, champion: "Roger Federer / Serena Williams", basis: reported}
+    - {year: "2018", total: 55000000, champion: "Roger Federer / Caroline Wozniacki", basis: reported}
+    - {year: "2019", total: 62500000, champion: "Novak Djokovic / Naomi Osaka", basis: reported}
+    - {year: "2020", total: 71000000, winner: 4120000, champion: "Novak Djokovic / Sofia Kenin", basis: reported}
+    - {year: "2021", total: 71500000, champion: "Novak Djokovic / Naomi Osaka", basis: reported}
+    - {year: "2022", total: 74000000, champion: "Rafael Nadal / Ashleigh Barty", basis: reported}
+    - {year: "2023", total: 76500000, winner: 2975000, champion: "Novak Djokovic / Aryna Sabalenka", basis: reported}
+    - {year: "2024", total: 86500000, winner: 3150000, champion: "Jannik Sinner / Aryna Sabalenka", basis: reported}
+    - {year: "2025", total: 96500000, winner: 3500000, champion: "Jannik Sinner / Madison Keys", basis: official}
+    - {year: "2026", total: 111500000, winner: 4150000, champion: "Carlos Alcaraz / Elena Rybakina", basis: official}
   history_sources:
-    - {title: "Australian Open, record A$111.5 million prize pool", url: "https://ausopen.com/articles/news/australian-open-announces-record-1115-million-prize-pool"}
+    - {title: "Australian Open, record A$111.5 million prize pool (2025 and 2026)", url: "https://ausopen.com/articles/news/australian-open-announces-record-1115-million-prize-pool"}
+    - {title: "Tennis Companion, Australian Open prize money by year", url: "https://tenniscompanion.org/prize-money/australian-open/"}
+    - {title: "Tennis Tour Calendar, Australian Open champions and prize money 2016 to 2025", url: "https://tennistourcalendar.com/australian-open-champions-and-prize-money-2016-2025/"}
+    - {title: "Wikipedia, 2026 Australian Open", url: "https://en.wikipedia.org/wiki/2026_Australian_Open"}
   sources:
     - {title: "Australian Open, record A$111.5 million prize pool and payout schedule", url: "https://ausopen.com/articles/news/australian-open-announces-record-1115-million-prize-pool"}
   related:
