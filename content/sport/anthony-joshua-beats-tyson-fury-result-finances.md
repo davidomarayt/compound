@@ -119,3 +119,9 @@ Yes. The vacant WBA "super" heavyweight title was on the line, and the victory m
 Read Compound's earlier analysis of the [Fury vs Joshua fight purse and financing](/sport/boxing/tyson-fury-anthony-joshua-fight-purse/) for the pre-fight estimates and commercial background.
 
 *Cover: Anthony Joshua at the London Olympic and Paralympic victory parade on 10 September 2012; archival photograph, not the Cardiff fight. Bill / Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); resized and cropped under the same licence. [Original photograph](https://commons.wikimedia.org/wiki/File:Anthony_Joshua.jpg).*
+
+## Related reading
+
+- [How do professional boxers get paid? Fight purses, revenue shares and costs](/sport/boxing/how-professional-boxers-get-paid/)
+- [Anthony Cacace vs Nick Ball: Belfast fight purse, tickets and boxing economics](/sport/boxing/anthony-cacace-nick-ball-fight-purse/)
+- [Floyd Schofield vs Jose Valenzuela: WBA Sets $150,000 Minimum Purse Bid](/sport/boxing/schofield-valenzuela-wba-purse-bid-2026/)

@@ -65,3 +65,9 @@ Both snooker’s Masters and the World Darts Championship take place at Alexandr
 Euro figures are approximate, using the [ECB reference rate for 7 December 2026](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html) of €1 = 0.83670 GBP.
 
 *Cover: The 2015 Masters snooker final at Alexandra Palace, photographed on 18 January 2015. Bvayb / Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Original image](https://commons.wikimedia.org/wiki/File:Masters_Snooker_Final.jpg).*
+
+## Related reading
+
+- [Padel prize money 2027: how much do professional players earn?](/sport/business/padel-prize-money-2027/)
+- [Padel in Ireland: Rules, Courts, Costs & How to Start Playing](/life/padel-ireland/)
+- [How Much Money Does Women’s Sport Generate? The $3 Billion 2026 Forecast](/sport/business/womens-sport-revenue-2026/)

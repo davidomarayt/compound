@@ -156,3 +156,7 @@ No. The modelled show and win-bonus figures are shown separately from the offici
 Read more in [Compound's MMA coverage](/sport/mma/) and our guide to [how UFC fighters get paid](/sport/mma/how-much-ufc-fighters-get-paid/).
 
 *Cover photograph: Charles Oliveira at a training gym on 5 October 2021; archival photograph, not an image from UFC 335. Renan Silva / Wikimedia Commons, Public Domain Mark. [Original photograph and reuse information](https://commons.wikimedia.org/wiki/File:Charles_Oliveira_UFC_(51605799370).jpg).*
+
+## Related reading
+
+- [How Much Money Does the UFC Make? 2026 Revenue and Margins](/sport/mma/how-much-money-ufc-makes/)

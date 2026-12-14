@@ -94,3 +94,8 @@ The key question is whether the IRFU can maintain a strong recurring result with
 For an example of supporter spending, read [Six Nations Ireland ticket prices for 2027](/sport/rugby/six-nations-ticket-prices-ireland-2027/). The [rugby finance section](/sport/rugby/) tracks the business behind the game.
 
 *Cover: Archival Ireland rugby team photograph at the Aviva Stadium, 11 February 2011. William Murphy / Wikimedia Commons, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/); resized/cropped under the same licence. [Original photo](https://commons.wikimedia.org/wiki/File:Ireland_rugby_team_at_the_Aviva_Stadium.jpg).*
+
+## Related reading
+
+- [How Much Do Irish Rugby Players Earn? Central Contracts Explained](/sport/rugby/irish-rugby-player-salaries-central-contracts/)
+- [Champions Cup Final Tickets 2027: Lyon Prices and the Cost of Going from Ireland](/sport/rugby/champions-cup-final-tickets-lyon-2027/)

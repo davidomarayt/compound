@@ -72,3 +72,10 @@ United's fixed operating expenses and financing obligations continue regardless 
 The club's official fixture listing remains the appropriate place to check match status. Today's reports indicate that the team arrived early and that the supporter group ruled out another protest at Carrington. Neither fact constitutes an official UEFA ruling on hypothetical disciplinary consequences.
 
 **The financial takeaway:** United have reportedly removed an immediate travel obstacle. The €2.1 million win bonus remains a sporting opportunity, not cash already earned. This article is a pre-match assessment, published on 8 December 2026.
+
+## Related reading
+
+- [Manchester United Q1 2026/27 Results: Champions League Revenue Rises but Loss Widens](/sport/football/manchester-united-q1-2026-27-results/)
+- [Manchester United Revenue 2026: Broadcasting Growth Hides a Sponsorship Drop](/sport/football/manchester-united-revenue-2026/)
+- [Manchester United Wage Bill: What the £302 Million Staff Cost Really Includes](/sport/football/manchester-united-wage-bill/)
+- [Manchester United Matchday Revenue: How Much Does Old Trafford Make?](/sport/football/manchester-united-matchday-revenue/)

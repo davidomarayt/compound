@@ -98,3 +98,8 @@ Other clubs have a commercial interest in a consistent financial-control system.
 Until the appeal and sanction proceedings conclude, there is no reliable basis for estimating City's final financial liability. For a comparison of the scale of football's commercial income, see [Premier League club revenues in 2026](/sport/football/premier-league-club-revenues-2026/). Our [September background explainer](/news/manchester-city-114-financial-rule-breaches-explained/) describes the original categories of charges; today's article provides the updated procedural position.
 
 *Cover: archival photograph of Manchester City and Burnley at the Etihad Stadium, 31 January 2024. Fra Casa / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Manchester_City_-_Burnley_31_Jan_2024.jpg), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/); resized and cropped. This photograph does not depict the December 2026 proceedings.*
+
+## Related reading
+
+- [Manchester City and BDO: What the UK Audit Watchdog Is Examining](/sport/football/manchester-city-auditor-bdo-frc-enquiries-2026/)
+- [Manchester City's £300m Etihad Campus: Can the Expansion Pay Off?](/sport/football/manchester-city-etihad-campus-expansion-economics/)

@@ -116,3 +116,8 @@ The rise to €78.6 million marks another increase in the financial commitment t
 The next important announcement will be the detailed race values for 2027. Those figures will show where the additional prize money is going and which races and participants stand to benefit most.
 
 *Figures reflect Horse Racing Ireland's 2027 budget announcement and published reporting available on 12 December 2026. Planned budgets and future projects may be subject to change.*
+
+## Related reading
+
+- [Leopardstown Christmas Festival 2026 Prize Money: What Do the Winners Get?](/sport/business/leopardstown-christmas-festival-prize-money-2026/)
+- [Irish Sports Funding in 2027: Where the €122 Million Sport Ireland Budget Goes](/sport/business/irish-sports-funding-2027/)

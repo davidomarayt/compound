@@ -87,3 +87,9 @@ The awards are gross amounts. Travel, caddie fees, management arrangements, othe
 For comparison with individual professional events, see our [Hero World Challenge payout guide](/sport/golf/hero-world-challenge-prize-money-2026/) and [PGA Tour season earnings rankings](/sport/golf/pga-tour-prize-money-rankings-2026/).
 
 *Cover: Nelly Korda at the Pure Silk Championship on 22 May 2019; archival photograph, not the 2026 Grant Thornton Invitational. Keith Allison / Wikimedia Commons, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/); resized and cropped under the same licence. Archival photograph, 22 May 2019. [Original photo](https://commons.wikimedia.org/wiki/File:Nelly_Korda.jpg).*
+
+## Related reading
+
+- [PGA Tour Q-School 2026 Prize Money: $1.25m Purse and Payouts](/sport/golf/pga-tour-q-school-prize-money-2026/)
+- [Joaquin Niemann suspended after Australian Open win: €207,180 prize and the cost of missing Dubai](/sport/golf/joaquin-niemann-dp-world-tour-suspension-prize-money/)
+- [How much does it cost to play golf in Ireland in 2027?](/sport/golf/cost-of-playing-golf-ireland-2027/)

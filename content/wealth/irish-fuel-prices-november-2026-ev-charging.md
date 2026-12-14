@@ -77,3 +77,8 @@ A driver who uses home or workplace electricity most of the time can have a very
 **What to do:** Look at your last two fuel or charging statements, calculate your litres or kWh per month, and apply your own supplier's current tariff rather than assuming the national average is your price. For EV owners paying to charge publicly, verify the displayed price immediately before a session.
 
 *Cover: IFP2016, archive photograph of a Maynooth petrol station, 26 December 2016, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IMAG0478TescoMaynoothPetrolStation.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Cropped for web/social display. The photograph does not show November 2026 fuel prices.*
+
+## Related reading
+
+- [Oil Prices Fall More Than 5%: Could Petrol and Diesel Get Cheaper in Ireland?](/news/oil-prices-fall-december-2026-petrol-diesel-ireland/)
+- [Government considers extending petrol and diesel excise cuts into spring](/news/petrol-diesel-excise-cuts-ev-costs-ireland/)

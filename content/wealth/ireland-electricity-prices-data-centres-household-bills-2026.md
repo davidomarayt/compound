@@ -279,3 +279,10 @@ Campaigners argue that data-centre demand has added significantly to household c
 What is clear is that Ireland needs to plan electricity generation, grid investment and new large-scale demand together. The economic benefits of data centres will be harder to sustain if households and other businesses are left carrying an unfair share of the cost.
 
 *This article is for general information. Price figures and policy positions are based on the sources listed above and should be read in the context of their publication dates and methodologies.*
+
+## Related reading
+
+- [No Energy Credit in Budget 2027: What Will Electricity Cost This Winter?](/news/no-energy-credit-budget-2027-electricity-bills-winter/)
+- [Electricity Tariffs in Ireland: Smart, Day/Night, EV & Dynamic Rates](/wealth/electricity-tariffs-ireland/)
+- [Yuno Energy Freezes Winter Prices for 100,000 Customers — But Bills Have Already Risen](/news/yuno-energy-price-freeze-winter-2026-2027/)
+- [Can't Pay an Energy Bill? Ireland's Winter Protections and Repayment Rules](/news/energy-bill-arrears-ireland-cant-pay/)

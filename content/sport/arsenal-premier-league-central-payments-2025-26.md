@@ -98,3 +98,9 @@ No. They cover central broadcast and commercial distributions from the Premier L
 No. It is revenue received, not profit. The club must meet player, staff, operating, financing and other costs.
 
 *Cover: Archival panoramic photograph of the east side of Emirates Stadium, taken on 22 August 2009. Ed g2s / Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/); resized and cropped under the same licence. [Original photograph](https://commons.wikimedia.org/wiki/File:Emirates_Stadium_-_East_side_-_Composite.jpg).*
+
+## Related reading
+
+- [Jeff Bezos-backed consortium wins approval for £2bn Liverpool investment](/sport/football/liverpool-jeff-bezos-investment-approved-2026/)
+- [FA Cup Prize Money 2026/27: What Is a Cup Run Worth?](/sport/football/fa-cup-prize-money-2026-27/)
+- [January Transfer Window 2027: How Much Can Premier League Clubs Spend?](/sport/football/january-transfer-window-2027-spending-rules/)

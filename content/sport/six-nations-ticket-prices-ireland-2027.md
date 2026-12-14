@@ -70,3 +70,9 @@ Business Plus reported that the IRFU did not expect men's Six Nations tickets to
 Follow [Rugby finance](/sport/rugby/) for more analysis of Irish rugby’s revenues, ticket costs and contracts.
 
 *Cover: Aviva Stadium in Dublin on 28 June 2016, archival view of the Ireland home venue. Alicia Fagerving / Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/); resized archival photograph, 28 June 2016. [Original photo](https://commons.wikimedia.org/wiki/File:Aviva_Stadium_Dublin.jpg).*
+
+## Related reading
+
+- [IRFU Finances 2025/26: €108m Income and a Return to Surplus](/sport/rugby/how-irfu-makes-money/)
+- [How Much Do Irish Rugby Players Earn? Central Contracts Explained](/sport/rugby/irish-rugby-player-salaries-central-contracts/)
+- [Champions Cup Final Tickets 2027: Lyon Prices and the Cost of Going from Ireland](/sport/rugby/champions-cup-final-tickets-lyon-2027/)

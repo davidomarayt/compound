@@ -89,3 +89,9 @@ The Australian Open has confirmed **A$1 million (≈ €606,722)** for the winne
 See the [Tennis finance homepage](/sport/tennis/) for more player-earnings and tournament-finance analysis.
 
 *Cover: Rod Laver Arena at Melbourne Park during an Australian Open 2023 quarter-final at dusk, 25 January 2023; archival photograph. Gracchus250 / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 25 January 2023. [Original photo](https://commons.wikimedia.org/wiki/File:Rod_Laver_Arena_Melbourne_Park_Australian_Open_2023_quarter_final_dusk.jpg).*
+
+## Related reading
+
+- [Tennis prize money rankings 2026: ATP and WTA highest earners](/sport/tennis/tennis-prize-money-rankings-2026/)
+- [Do Tennis Players Get a Guaranteed Salary? ATP Baseline Explained](/sport/tennis/atp-baseline-minimum-earnings/)
+- [How Much Does It Cost to Be a Professional Tennis Player?](/sport/tennis/cost-of-being-professional-tennis-player/)

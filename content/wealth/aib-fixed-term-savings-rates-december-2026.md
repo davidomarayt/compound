@@ -153,3 +153,9 @@ No. Existing deposits keep the rate agreed when they were opened or reinvested u
 No. It is the gross return over the full two-year term. DIRT is deducted from taxable deposit interest. At the standard 33% DIRT rate, the illustrative net interest is 3.3902% of the original deposit over the full term, after an illustrative 33% DIRT deduction.
 
 *This article is for general information only and is not personal financial or tax advice. AIB rates and product terms can change. Check the bank's current terms before opening an account. Research checked 12 December 2026.*
+
+## Related reading
+
+- [Mortgage Cashback in Ireland: Is €5,000 Worth a Higher Interest Rate?](/news/irish-mortgage-cashback-switching-december-2026/)
+- [Is switching your mortgage worth it in Ireland? A worked €250,000 example](/wealth/is-switching-your-mortgage-worth-it-ireland/)
+- [Central Bank of Ireland proposes 60% cut in roles requiring regulatory pre-approval](/news/central-bank-ireland-60-percent-cut-pre-approval-roles-2026/)

@@ -86,3 +86,10 @@ It is an aggregate measure. Changes in employment, hours and the mix of jobs can
 That distinction matters if a positive economic headline is being used to justify a larger recurring commitment. A new loan payment needs to fit the income actually available each month, with room for costs that may vary. Compound's [emergency fund calculator](/emergency-fund-calculator/) can help assess that cash buffer; it does not turn national growth into an income forecast.
 
 The next useful comparisons are the same domestic-demand and consumption measures in subsequent releases, alongside employment, earnings and prices. For now, December's accounts show a strong headline rebound and continued, more moderate domestic expansion. The household test remains the movement in actual after-tax income, essential spending and financial reserves.
+
+## Related reading
+
+- [Average pay rose 3.7%. So did prices. Which workers actually fell behind?](/news/ireland-pay-rise-vs-inflation-q3-2026/)
+- [Irish energy prices fell in November. Why are they still 15.7% above last year?](/news/irish-inflation-november-2026/)
+- [Irish Unemployment Holds at 4.7% as the Jobless Count Falls by 2,600](/news/ireland-november-unemployment-2026/)
+- [Irish Household Wealth Hits €1.43 Trillion. Who Owns It?](/news/irish-household-wealth-q2-2026-distribution/)

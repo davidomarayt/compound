@@ -67,3 +67,10 @@ Global market revenue is not the amount generated in Ireland. Irish organisation
 For further analysis, explore [Sports business](/sport/business/) and the [Compound stock directory](/stocks/).
 
 *Cover: Republic of Ireland women's football team players after a friendly against the United States in Portland, Oregon, 28 November 2012; archival photograph. Hmlarson / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 28 November 2012. [Original photo](https://commons.wikimedia.org/wiki/File:Republic_of_Ireland_national_football_team_in_Oregon_2012.jpg).*
+
+## Related reading
+
+- [Padel prize money 2027: how much do professional players earn?](/sport/business/padel-prize-money-2027/)
+- [Snooker Masters 2027 Prize Money: What Does the Winner Get?](/sport/business/snooker-masters-prize-money-2027/)
+- [Padel in Ireland: Rules, Courts, Costs & How to Start Playing](/life/padel-ireland/)
+- [How do sports stadiums make money? The economics of a live venue](/sport/business/how-sports-stadiums-make-money/)

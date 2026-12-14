@@ -68,3 +68,10 @@ World Championship prize money is part of the PDC’s rolling two-year world ran
 Euro figures are approximate, using the [ECB reference rate for 7 December 2026](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html) of €1 = 0.83670 GBP.
 
 *Cover: Josh Rock at the Grand Slam of Darts on 10 November 2024, in an archival video still. DARTS NOW / Wikimedia Commons, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). [Original image](https://commons.wikimedia.org/wiki/File:Josh_Rock_2024.png).*
+
+## Related reading
+
+- [World Darts Championship 2027: Irish players, fixtures and prize money](/sport/darts/irish-players-world-darts-championship-2027-fixtures-prize-money/)
+- [Luke Littler earnings in 2026: what his £2.95m darts ranking money means](/sport/darts/luke-littler-earnings-2026/)
+- [Premier League Darts 2027 Prize Money: £1.4m Purse and 10-Player Format](/sport/darts/premier-league-darts-prize-money-2027/)
+- [PDC Q-School 2027 Cost: Entry Fees and the Price of Becoming a Professional Darts Player](/sport/darts/pdc-q-school-cost-2027/)

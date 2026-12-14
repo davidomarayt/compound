@@ -23,6 +23,8 @@ related_tools:
 sources:
   - title: "Houses of the Oireachtas: Finance (No. 2) Bill 2026, No. 98b as passed by Dáil Éireann, 25 November 2026, section 31. Proposed Individual Investment Account rules, including contribution limits and annual valuation."
     url: https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf
+  - title: "Houses of the Oireachtas: Seanad debate record, Finance (No. 2) Bill 2026, Committee and Remaining Stages, 8 December 2026."
+    url: https://data.oireachtas.ie/akn/ie/debateRecord/seanad/2026-12-08/debate/mul%40/main.xml
   - title: "Houses of the Oireachtas: Seanad Order Paper, 3 December 2026, printed page 1341; Committee Stage listed for 8 December."
     url: https://data.oireachtas.ie/ie/oireachtas/parliamentaryBusiness/orderPaper/seanad/2026/2026-12-03_seanad-order-paper-thur_en.pdf#page=13
   - title: "Revenue: Irish Investment Account Technical Group Forum, 7 October 2026; planned opening subject to enactment."
@@ -39,7 +41,7 @@ Both approaches invest the same amount over a full calendar year. They expose yo
 
 **The short answer:** investing earlier gives your money more time in the market, but also more exposure to an early loss. Monthly investing spreads purchase prices over time. Neither approach guarantees a better result.
 
-**Status on 7 December 2026:** the account is not yet available. Section 31 of the Dáil-passed Finance (No. 2) Bill 2026 contains the proposed Individual Investment Account (IIA) framework. The Seanad Order Paper dated 3 December lists Committee Stage for 8 December. That is scheduled business, not confirmation of a completed stage or enactment. Revenue's 1 July 2027 opening target remains conditional. The examples below use the proposed rules, not a confirmed provider product.
+**Status on 14 December 2026:** the account is not yet available. Section 31 of the Finance (No. 2) Bill 2026 contains the proposed Individual Investment Account (IIA) framework. The Seanad completed its Committee and Remaining Stages on 8 December and returned the Bill to the Dáil with recommendations, so the Bill is not yet law. Revenue's 1 July 2027 opening target remains conditional. The examples below use the proposed rules, not a confirmed provider product. Our [PIA guide](/wealth/personal-investment-account-ireland/) tracks the latest legislative stage.
 
 ## Lump sum versus monthly investing: four market scenarios
 

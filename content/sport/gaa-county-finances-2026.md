@@ -122,3 +122,9 @@ A county can generate high income yet have large financing obligations; another 
 See [Compound’s GAA finance desk](/sport/gaa/) for further county and club financial analysis.
 
 *Cover: Páirc Uí Chaoimh in Cork, photographed on 28 July 2017, an archival view of the stadium. Charlesolivercork / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); resized archival photograph, 28 July 2017. [Original photo](https://commons.wikimedia.org/wiki/File:P%C3%A1irc_U%C3%AD_Chaoimh.jpg).*
+
+## Related reading
+
+- [How Much Does It Cost to Run a GAA County Team?](/sport/gaa/cost-of-running-gaa-county-team/)
+- [Do GAA Players Get Paid? Amateur Status, Expenses and Player Grants](/sport/gaa/do-gaa-players-get-paid/)
+- [GAA Season Ticket Prices 2027: Football, Hurling and Club+ Costs](/sport/gaa/gaa-season-ticket-prices-2027/)

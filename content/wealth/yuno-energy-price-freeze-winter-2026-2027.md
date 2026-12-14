@@ -78,3 +78,10 @@ For practical household comparisons, see Compound's [guide to Irish electricity 
 **The takeaway:** A price freeze provides predictability, but **the cheapest energy deal is still the one with the lowest overall annual cost for your own usage** — not simply the one promising no new increases.
 
 *Sources: [RTÉ News](https://www.rte.ie/news/business/2026/1016/1595542-yuno-energy-prices/), [Yuno Energy](https://yunoenergy.ie/announcement-may-2026), [The Journal](https://www.thejournal.ie/yuno-energy-price-freeze-7195070-Oct2026/) and the [CRU](https://www.cru.ie/about-us/news/cru-publishes-additional-winter-protections-to-help-households-manage-energy-bills-and-avoid-disconnection/).*
+
+## Related reading
+
+- [Ireland Has the EU’s Highest Household Electricity Prices: What Eurostat’s Data Shows](/news/ireland-electricity-prices-data-centres-household-bills-2026/)
+- [Irish Energy Bills: How to Check If You Are Paying the Loyalty Penalty](/news/irish-energy-bills-loyalty-penalty-switching-december-2026/)
+- [No Energy Credit in Budget 2027: What Will Electricity Cost This Winter?](/news/no-energy-credit-budget-2027-electricity-bills-winter/)
+- [Can't Pay an Energy Bill? Ireland's Winter Protections and Repayment Rules](/news/energy-bill-arrears-ireland-cant-pay/)

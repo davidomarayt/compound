@@ -106,3 +106,10 @@ The published minimum age is 16. Other account-opening requirements may apply.
 Visit the [official KickstartSaver product page](https://personalbanking.bankofireland.com/save-and-invest/savings/regular-savings-accounts/kickstartsaver/) for current terms and opening options.
 
 *This article provides general information, not personalised financial advice. Rates and tax information were checked on 25 November 2026.*
+
+## Related reading
+
+- [AIB Raises Savings Rates from 16 December: What Can You Earn on €5,000 to €50,000?](/news/aib-fixed-term-savings-rates-december-2026/)
+- [Mortgage Cashback in Ireland: Is €5,000 Worth a Higher Interest Rate?](/news/irish-mortgage-cashback-switching-december-2026/)
+- [Is switching your mortgage worth it in Ireland? A worked €250,000 example](/wealth/is-switching-your-mortgage-worth-it-ireland/)
+- [Central Bank of Ireland proposes 60% cut in roles requiring regulatory pre-approval](/news/central-bank-ireland-60-percent-cut-pre-approval-roles-2026/)

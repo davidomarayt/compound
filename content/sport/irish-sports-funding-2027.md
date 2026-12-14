@@ -108,3 +108,8 @@ Compound will distinguish announced allocations, grant awards and actual expendi
 **Is football academy funding included in the €122 million?** Yes. The published €4 million provision forms part of the current allocation.
 
 *Methodology: original calculations use the amounts in the published expenditure report. Figures are in euro as reported; no foreign exchange conversion is needed. Historical figures are presented with their original scope, rather than treated as like-for-like annual budgets.*
+
+## Related reading
+
+- [Irish Horse Racing Prize Money to Reach €78.6 Million in 2027](/sport/horse-racing/irish-horse-racing-prize-money-2027/)
+- [Leopardstown Christmas Festival 2026 Prize Money: What Do the Winners Get?](/sport/business/leopardstown-christmas-festival-prize-money-2026/)

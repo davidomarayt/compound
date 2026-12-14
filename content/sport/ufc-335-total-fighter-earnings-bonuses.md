@@ -5,7 +5,6 @@ slug: "ufc-335-total-fighter-earnings-bonuses"
 pillar: "sport"
 sport_category: "mma"
 canonical_path: "/sport/mma/ufc-335-total-fighter-earnings-bonuses/"
-publication_status: "published"
 date: "2026-12-13"
 research_checked: "2026-12-13"
 editorial_review_status: "pending"
@@ -37,6 +36,8 @@ sources:
   url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html?date=2026-12-11"
 - title: "Cover photograph and reuse information"
   url: "https://commons.wikimedia.org/wiki/File:Charles_Oliveira_UFC_(51604933891).jpg"
+publication_status: merged
+merged_into: "/sport/mma/ufc-335-fighter-payouts-oliveira-lopes/"
 ---
 
 **Alex Pereira is estimated to have finished UFC 335 with the largest overall payout once the confirmed post-fight bonus is included, at approximately $882,000 (€815,000). Charles Oliveira's estimated contracted show purse was close behind at $878,000 (€811,000), while Diego Lopes' knockout victory added a confirmed $100,000 (€92,000) award to his estimated $251,000 purse.**

@@ -366,3 +366,10 @@ The national average tells us what is happening to prices.
 Your household budget tells you what those prices are doing to you.
 
 And after a five-year period in which the overall price level has risen roughly **24.5%**, that distinction matters more than ever.
+
+## Related reading
+
+- [Average pay rose 3.7%. So did prices. Which workers actually fell behind?](/news/ireland-pay-rise-vs-inflation-q3-2026/)
+- [Irish energy prices fell in November. Why are they still 15.7% above last year?](/news/irish-inflation-november-2026/)
+- [Irish Unemployment Holds at 4.7% as the Jobless Count Falls by 2,600](/news/ireland-november-unemployment-2026/)
+- [Ireland’s GDP Jumped 5.9%. Household Spending Tells a Quieter Story.](/news/ireland-gdp-household-spending-q3-2026/)

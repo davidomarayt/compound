@@ -16,7 +16,7 @@ hero_image_alt: "Indoor padel courts at the Herman Padel Centre in Nsambya, Ugan
 hero_image_credit: "Samson Ssemakadde / Wikimedia Commons, CC0 1.0; image used under the public-domain dedication."
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Padel_court.jpg"
 require_pinned_hero: true
-tags: ["padel","prize-money","professional-sport","athlete-earnings","premier-padel","FIP","sport-finance","2027"]
+tags: ["padel", "prize-money", "professional-sport", "athlete-earnings", "premier-padel", "fip", "sport-finance", "2027"]
 sources:
 - title: "International Padel Federation — Premier Padel Rulebook, prize-money breakdown"
   url: "https://www.padelfip.com/wp-content/uploads/2025/03/Premier-Padel-Rulebook-Mens_EN-2.pdf"
@@ -151,6 +151,11 @@ Yes. The published prize amount is stated per player in the payout schedule. The
 ### Are 2027 padel prize-money figures confirmed?
 
 A complete 2027 cash-prize schedule was not available in the official announcements reviewed on 12 December 2026. The amounts in this guide are the latest published reference figures, not confirmed 2027 prizes.
+
+## Related reading
+
+- [Snooker Masters 2027 Prize Money: What Does the Winner Get?](/sport/business/snooker-masters-prize-money-2027/)
+- [How Much Money Does Women’s Sport Generate? The $3 Billion 2026 Forecast](/sport/business/womens-sport-revenue-2026/)
 
 ## Sources and methodology
 

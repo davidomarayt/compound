@@ -88,3 +88,10 @@ The matchday line is also only one part of Manchester United's balance of income
 **Is matchday revenue the same as club profit?** No. Operating costs and other financial expenses must also be considered.
 
 *Cover: Old Trafford pitch and stands during a pre-season junior football match on 6 August 2008; archival photograph. Anthony Parkes / Inside Old Trafford Football Stadium / Geograph and Wikimedia Commons, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/); resized and cropped under the same licence. Archival photograph, 6 August 2008. [Original photo](https://commons.wikimedia.org/wiki/File:Inside_Old_Trafford_Football_Stadium_-_geograph.org.uk_-_1777320.jpg).*
+
+## Related reading
+
+- [Manchester United Q1 2026/27 Results: Champions League Revenue Rises but Loss Widens](/sport/football/manchester-united-q1-2026-27-results/)
+- [Manchester United Revenue 2026: Broadcasting Growth Hides a Sponsorship Drop](/sport/football/manchester-united-revenue-2026/)
+- [Manchester United Saudi Takeover: $10 Billion Valuation as MANU Shares Jump](/sport/football/manchester-united-saudi-takeover/)
+- [Manchester United avoid Leipzig forfeit risk: what is €2.1 million in Champions League prize money worth?](/sport/football/manchester-united-rb-leipzig-forfeit-prize-money/)

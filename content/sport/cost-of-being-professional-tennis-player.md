@@ -62,3 +62,9 @@ Players may share coaches, use training bases, receive federation assistance or 
 Read [Australian Open prize money for 2027](/sport/tennis/australian-open-prize-money-2027/) and [tennis finance](/sport/tennis/) for tournament-level reporting. The key distinction throughout is gross prize money versus the money actually left after the cost of competing.
 
 *Cover: A player serves beside the ATP Challenger Tour net sign at a grass-court Challenger event, 2021; archival photograph of the tour level where many professionals start. Chris Czermak / Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0); resized archival photograph, 2021. [Original photo](https://commons.wikimedia.org/wiki/File:ATP_Challenger_Tour_Tournaments_(51748767809).jpg).*
+
+## Related reading
+
+- [Australian Open 1 Point Slam Prize Money: Can One Point Win A$1 Million?](/sport/tennis/australian-open-1-point-slam-prize-money-2027/)
+- [Tennis prize money rankings 2026: ATP and WTA highest earners](/sport/tennis/tennis-prize-money-rankings-2026/)
+- [Do Tennis Players Get a Guaranteed Salary? ATP Baseline Explained](/sport/tennis/atp-baseline-minimum-earnings/)

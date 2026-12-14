@@ -166,3 +166,8 @@ The extra seats create additional ticketing capacity, but a ticket-only calculat
 **Currency note:** Sterling figures are retained in pounds and converted approximately by dividing by 0.83490, the ECB euro reference rate for 8 December 2026. Euro amounts are rounded to two decimal places in millions or to the nearest cent for smaller ticket examples. These are illustrative comparisons, not transaction rates.
 
 *Cover photograph: Photo/Map: Arne Müseler / arne-mueseler.com / CC-BY-SA-3.0 (https://creativecommons.org/licenses/by-sa/3.0/de/deed.en). Archival aerial photograph captured 31 July 2023, before completion of the North Stand expansion and Medlock Square development. [Original photograph and licence details](https://commons.wikimedia.org/wiki/File:Manchester_city_etihad_stadium.jpg).*
+
+## Related reading
+
+- [Manchester City and BDO: What the UK Audit Watchdog Is Examining](/sport/football/manchester-city-auditor-bdo-frc-enquiries-2026/)
+- [Manchester City found guilty on 114 financial-rule charges: what the case was really about](/news/manchester-city-114-financial-rule-breaches-explained/)

@@ -93,3 +93,9 @@ For Irish golf followers, the story illustrates how the structure of the profess
 Read more on Compound's [Golf desk](/sport/golf/), including the [2026 PGA Tour prize money rankings](/sport/golf/pga-tour-prize-money-rankings-2026/) and the [Hero World Challenge payout schedule](/sport/golf/hero-world-challenge-prize-money-2026/).
 
 *Cover: archival photograph of Joaquin Niemann at the 2017 Latin America Amateur Championship, not the 2026 Australian Open. Eaf19 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Niemann_2017_LAAC_Final_Round.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); file dated 2 March 2018; resized and cropped under the same licence.*
+
+## Related reading
+
+- [PGA Tour Q-School 2026 Prize Money: $1.25m Purse and Payouts](/sport/golf/pga-tour-q-school-prize-money-2026/)
+- [Grant Thornton Invitational 2026 Prize Money: Full $4.1 Million Payout Table](/sport/golf/grant-thornton-invitational-prize-money-2026/)
+- [How much does it cost to play golf in Ireland in 2027?](/sport/golf/cost-of-playing-golf-ireland-2027/)

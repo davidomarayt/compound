@@ -60,3 +60,7 @@ It would be misleading to divide total UFC revenue by the number of events and d
 Nor does adjusted EBITDA reveal a fighter's purse. Contracts and additional compensation are distinct from the promoter's aggregate results. See [UFC 335 fighter earnings](/sport/mma/ufc-335-fighter-payouts-oliveira-lopes/) and [MMA finance](/sport/mma/) for event-specific coverage. Full-year 2026 figures were not yet verified when this analysis was prepared.
 
 *Cover: T-Mobile Arena in Las Vegas, a regular UFC event venue, at night on 23 November 2017; archival photograph. CrispyCream27 / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 23 November 2017. [Original photo](https://commons.wikimedia.org/wiki/File:T-Mobile_Arena_in_Las_Vegas.jpg).*
+
+## Related reading
+
+- [How much do UFC fighters get paid in 2026? Purses, bonuses and expenses](/sport/mma/how-much-ufc-fighters-get-paid/)

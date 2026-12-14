@@ -73,3 +73,10 @@ Clubs competing in UEFA competitions must consider the applicable UEFA framework
 We will track confirmed transfers and published financial information rather than invent a club-by-club spending allowance from rumours. For related coverage, see the [Football finance homepage](/sport/football/).
 
 *Cover: Aerial view of Stamford Bridge, Chelsea's stadium in London, 9 September 2023; archival photograph. Arne Müseler / Wikimedia Commons, CC BY-SA 3.0 de (https://creativecommons.org/licenses/by-sa/3.0/de/deed.en); resized archival photograph, 9 September 2023. [Original photo](https://commons.wikimedia.org/wiki/File:London_Stamford_Bridge.jpg).*
+
+## Related reading
+
+- [Premier League club revenues in 2026: which English football clubs make the most money?](/sport/football/premier-league-club-revenues-2026/)
+- [Arsenal Received £198.1m From the Premier League in 2025/26: How the Payments Work](/sport/football/arsenal-premier-league-central-payments-2025-26/)
+- [Jeff Bezos-backed consortium wins approval for £2bn Liverpool investment](/sport/football/liverpool-jeff-bezos-investment-approved-2026/)
+- [FA Cup Prize Money 2026/27: What Is a Cup Run Worth?](/sport/football/fa-cup-prize-money-2026-27/)

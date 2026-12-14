@@ -157,3 +157,8 @@ Yes. The updated official race decision awarded Dunne victory after Ugo Ugochukw
 Follow [Compound's Formula 1 and motorsport coverage](/sport/formula-1/) for more on the business of racing.
 
 *Cover: Alex Dunne driving his number 17 Rodin Motorsport Formula 2 car at Spielberg on 27 June 2025; archival photograph, not the 2026 Abu Dhabi finale. Lukas Raich / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); archival photograph, 27 June 2025; resized and cropped under the same licence. [Original photograph and licence](https://commons.wikimedia.org/wiki/File:FIA_F2_Austria_2025_Nr._17_Dunne.jpg).*
+
+## Related reading
+
+- [Is Alex Dunne in F1 for 2027?](/sport/formula-1/is-alex-dunne-in-f1-for-2027/)
+- [Alex Dunne to IndyCar? What could the Irish F2 champion earn in America?](/sport/formula-1/alex-dunne-indycar-earnings-prize-money-2027/)

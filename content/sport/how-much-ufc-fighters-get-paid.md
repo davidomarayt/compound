@@ -11,7 +11,7 @@ research_checked: "2026-12-13"
 editorial_review_status: "pending"
 summary: "The UFC added its final 2026 event bonuses on 13 December: four fighters received $100,000 each after UFC 335, at an event with a $10.69m announced live gate."
 meta_description: "UFC fighter pay explained: confirmed 2026 bonuses, UFC 335 payouts, announced live gate, euro equivalents and what remains private."
-tags: ["UFC","MMA","Fighter pay","Sports finance"]
+tags: ["ufc", "mma", "fighter-pay", "sports-finance"]
 image: "/static/images/sport-covers/how-much-ufc-fighters-get-paid.jpg"
 social_image: "/static/images/sport-covers/how-much-ufc-fighters-get-paid.jpg"
 image_alt: "The UFC Octagon canvas inside an arena before an event; undated U.S. Marine Corps photograph, archival."

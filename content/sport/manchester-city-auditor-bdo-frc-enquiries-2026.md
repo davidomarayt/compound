@@ -11,7 +11,7 @@ research_checked: "2026-12-10"
 editorial_review_status: "pending"
 summary: "The Financial Reporting Council is examining Manchester City's financial statements and BDO's audits after the Premier League commission said the club misled its auditor. Here is what is established, what remains open and why a clean audit opinion is not the end of the story."
 meta_description: "Why is the UK audit watchdog examining Manchester City and BDO? Understand the FRC's preliminary enquiries, the commission's findings, audit limits and what happens next."
-tags: ["news","football","football-finance","sport-finance","manchester-city","premier-league","audit","BDO","FRC","financial-reporting"]
+tags: ["news", "football", "football-finance", "sport-finance", "manchester-city", "premier-league", "audit", "bdo", "frc", "financial-reporting"]
 hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Colin_Bell_Stand%2C_Etihad_Stadium%2C_Manchester.jpg"
 hero_image_alt: "The Colin Bell Stand at Manchester City's Etihad Stadium, photographed on 25 July 2011; archival exterior view."
 hero_image_credit: "Bernard Randall / Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/); archival photograph taken 25 July 2011; resized and cropped."
@@ -127,3 +127,8 @@ No. It is the commission's finding about the combined historical effect of the a
 For more context on club revenues, transfer accounting and financial controls, visit the [Compound Football section](/sport/football/).
 
 *Cover: The Colin Bell Stand at Manchester City's Etihad Stadium, photographed on 25 July 2011; archival exterior view. Bernard Randall / Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/); resized and cropped. [Original photograph](https://commons.wikimedia.org/wiki/File:Colin_Bell_Stand,_Etihad_Stadium,_Manchester.jpg).*
+
+## Related reading
+
+- [Manchester City's £300m Etihad Campus: Can the Expansion Pay Off?](/sport/football/manchester-city-etihad-campus-expansion-economics/)
+- [Manchester City found guilty on 114 financial-rule charges: what the case was really about](/news/manchester-city-114-financial-rule-breaches-explained/)

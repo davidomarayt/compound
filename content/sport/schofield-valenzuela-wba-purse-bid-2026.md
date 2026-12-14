@@ -13,7 +13,7 @@ editorial_review_status: "pending"
 author: "Compound Research"
 summary: "The WBA has set a $150,000 minimum purse bid for Floyd Schofield's mandatory lightweight title defence against Jose Valenzuela, with the champion allocated 75% and the challenger 25%."
 meta_description: "The WBA has ordered a purse bid of at least $150,000 for Floyd Schofield vs Jose Valenzuela. See the 75/25 split, euro equivalents and deadlines."
-tags: ["boxing","boxing-finance","fight-purse","WBA","Floyd-Schofield","Jose-Valenzuela","news"]
+tags: ["boxing", "boxing-finance", "fight-purse", "wba", "floyd-schofield", "jose-valenzuela", "news"]
 hero_image_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Media_Day.jpg/960px-Media_Day.jpg"
 hero_image_alt: "Jose Valenzuela photographed at a Zuffa Boxing media day on 25 June 2026 before a different bout; archival portrait, not an image of the Schofield fight."
 hero_image_credit: "KooKooKeeKee8 / Wikimedia Commons, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); archival portrait, 25 June 2026."
@@ -92,3 +92,9 @@ The WBA order requires the bout to take place between 31 January and 17 March 20
 No. These are the minimum allocations implied by the minimum bid. A higher winning bid would produce higher gross allocations, and the final amount may also be affected by contractual deductions and taxes.
 
 *Cover: Jose Valenzuela at a Zuffa Boxing media day on 25 June 2026 before a different bout. This is an archival portrait of Valenzuela, not a photograph of the Schofield contest. KooKooKeeKee8 / Wikimedia Commons, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Original photograph and licence](https://commons.wikimedia.org/wiki/File:Media_Day.jpg).*
+
+## Related reading
+
+- [Tyson Fury vs Anthony Joshua Prize Money: What Is Confirmed About the Fight Purse?](/sport/boxing/tyson-fury-anthony-joshua-fight-purse/)
+- [Anthony Joshua Beats Tyson Fury: Result, £150m Purse and Fight Finances](/sport/boxing/anthony-joshua-beats-tyson-fury-result-finances/)
+- [Anthony Cacace vs Nick Ball: Belfast fight purse, tickets and boxing economics](/sport/boxing/anthony-cacace-nick-ball-fight-purse/)

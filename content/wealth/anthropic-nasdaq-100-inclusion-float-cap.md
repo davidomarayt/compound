@@ -108,3 +108,10 @@ sources:
 <li><a href="/news/anthropic-ipo-lockup-release-schedule/">ANT IPO lock-up release schedule</a></li>
 <li><a href="/news/anthropic-ipo-pricing-nasdaq/">Anthropic IPO: offer price and first trading session</a></li></ul>
 </section>
+
+## Related reading
+
+- [OpenAI Launches GPT-6.3 Astra: New AI Model Adds Persistent Mode and Native Video Understanding](/news/gpt-6-3-astra-release-features-chatgpt-2026/)
+- [OpenAI Launches GPT-6.2 Astra and Sol: The Cost of the New AI Race](/news/openai-gpt-6-2-astra-sol-pricing-performance-2026/)
+- [Meta Muse arrives in Ireland: What the new AI agent can actually do](/news/meta-muse-ireland-ai-agent/)
+- [Gaberil: Did an Unreleased Anthropic AI Model Invent a Secret Language?](/wealth/gaberil/)

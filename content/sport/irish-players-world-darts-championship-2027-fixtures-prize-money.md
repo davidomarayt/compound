@@ -86,3 +86,10 @@ Prize money from ranking events also matters to a player's position in the PDC r
 For a fuller explanation, see [the World Darts Championship payout guide](/sport/darts/world-darts-championship-prize-money-2027/). The next round's schedule is due to be confirmed after the opening round begins, with the final taking place on 3 January.
 
 All figures and first-round dates were checked on 8 December 2026.
+
+## Related reading
+
+- [Luke Littler earnings in 2026: what his £2.95m darts ranking money means](/sport/darts/luke-littler-earnings-2026/)
+- [PDC Order of Merit Explained: Prize Money, Rankings and the 104-Week Rule](/sport/darts/pdc-order-of-merit-how-it-works/)
+- [Premier League Darts 2027 Prize Money: £1.4m Purse and 10-Player Format](/sport/darts/premier-league-darts-prize-money-2027/)
+- [PDC Q-School 2027 Cost: Entry Fees and the Price of Becoming a Professional Darts Player](/sport/darts/pdc-q-school-cost-2027/)

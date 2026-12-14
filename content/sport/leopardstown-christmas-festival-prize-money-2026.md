@@ -80,3 +80,8 @@ When comparing published racecards, check which amount is being quoted. The **to
 See [Compound’s Sports Business coverage](/sport/business/) for more on how prize funds are distributed.
 
 *Cover: The Leopardstown Racecourse grandstand in Dublin, photographed on 1 June 2009. Sarah777 / Wikimedia Commons, [public domain](https://creativecommons.org/publicdomain/mark/1.0/). [Original image](https://commons.wikimedia.org/wiki/File:LepRacecourse.JPG).*
+
+## Related reading
+
+- [Irish Horse Racing Prize Money to Reach €78.6 Million in 2027](/sport/horse-racing/irish-horse-racing-prize-money-2027/)
+- [Irish Sports Funding in 2027: Where the €122 Million Sport Ireland Budget Goes](/sport/business/irish-sports-funding-2027/)

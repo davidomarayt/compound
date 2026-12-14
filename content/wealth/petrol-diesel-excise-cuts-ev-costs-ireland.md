@@ -95,3 +95,8 @@ The excise extension is still being considered, so the eventual timing and struc
 
 
 For the wider package of tax and cost-of-living measures still under discussion, follow the [Budget 2027 tracker](/wealth/budget-2027-what-to-watch/). To compare combustion running costs directly, use the [Fuel Cost Calculator](/fuel-cost-calculator/) alongside the EV charging tool above.
+
+## Related reading
+
+- [Oil Prices Fall More Than 5%: Could Petrol and Diesel Get Cheaper in Ireland?](/news/oil-prices-fall-december-2026-petrol-diesel-ireland/)
+- [November fuel prices fall slightly, but Irish public EV charging rises sharply](/news/irish-fuel-prices-november-2026-ev-charging/)

@@ -11,7 +11,7 @@ research_checked: "2026-12-06"
 editorial_review_status: "pending"
 summary: "Max Verstappen and Lewis Hamilton lead RacingNews365’s 2026 salary estimates. Compare reported base pay across the grid, with an explanation of what is not disclosed."
 meta_description: "Max Verstappen and Lewis Hamilton lead RacingNews365’s 2026 salary estimates. Compare reported base pay across the grid, with an explanation of what is not disclosed."
-tags: ["Formula 1","Driver salaries","Sports finance","2026"]
+tags: ["formula-1", "driver-salaries", "sports-finance", "2026"]
 image: "/static/images/sport-covers/f1-driver-salaries-2026.jpg"
 social_image: "/static/images/sport-covers/f1-driver-salaries-2026.jpg"
 image_alt: "Max Verstappen driving his Red Bull at the 2024 British Grand Prix, Silverstone, 6 July 2024; archival photograph."

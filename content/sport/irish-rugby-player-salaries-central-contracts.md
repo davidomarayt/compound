@@ -58,3 +58,8 @@ Whether an athlete qualifies depends on the individual circumstances, residency 
 Read [how the IRFU makes money](/sport/rugby/how-irfu-makes-money/) for the wider finances and [rugby finance](/sport/rugby/) for more. Without published contracts, precise player-by-player salaries remain unverified.
 
 *Cover: Ireland play Romania in a rugby international at Lansdowne Road, Dublin, 26 November 2005; archival photograph. Joe Wicklow from Wicklow, Ireland / Wikimedia Commons, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0); resized archival photograph, 26 November 2005. [Original photo](https://commons.wikimedia.org/wiki/File:Ireland_vs_Romania_rugby_match.jpg).*
+
+## Related reading
+
+- [Six Nations Ticket Prices 2027: The Cost of Watching Ireland at the Aviva](/sport/rugby/six-nations-ticket-prices-ireland-2027/)
+- [Champions Cup Final Tickets 2027: Lyon Prices and the Cost of Going from Ireland](/sport/rugby/champions-cup-final-tickets-lyon-2027/)

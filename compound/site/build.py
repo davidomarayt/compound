@@ -648,6 +648,35 @@ def load_articles(content_dir: Path) -> list[Article]:
     return arts
 
 
+def load_merged_redirects(content_dir: Path) -> list[tuple[str, str]]:
+    """Old URLs of articles folded into another article, with their targets.
+
+    A duplicate is retired with ``publication_status: merged`` and
+    ``merged_into: /target/``. It drops out of every listing and the sitemap,
+    and its old URL becomes a noindex + canonical redirect to the survivor.
+    """
+    redirects: list[tuple[str, str]] = []
+    for pillar in PILLARS:
+        d = content_dir / pillar
+        if not d.exists():
+            continue
+        for p in sorted(d.glob("*.md")):
+            meta, _ = parse_markdown_file(p)
+            if str(meta.get("publication_status") or "") != "merged":
+                continue
+            target = str(meta.get("merged_into") or "")
+            if not re.fullmatch(r"/(?:[a-z0-9]+(?:-[a-z0-9]+)*/)+", target):
+                raise ValueError(f"Merged article needs a valid merged_into path: {p}")
+            old = sport_article_url(
+                str(meta.get("pillar") or pillar), str(meta.get("slug") or p.stem),
+                str(meta.get("canonical_path") or ""), str(meta.get("sport_category") or ""),
+            )
+            if old == target:
+                raise ValueError(f"Merged article cannot redirect to itself: {p}")
+            redirects.append((old, target))
+    return redirects
+
+
 def select_sport_articles(articles: list[Article]) -> list[Article]:
     """Collect sports-finance coverage without moving established canonical URLs.
 
@@ -1337,6 +1366,11 @@ def build_site(settings: Settings) -> dict:
             shutil.rmtree(child) if child.is_dir() else child.unlink()
     out.mkdir(parents=True, exist_ok=True)
     shutil.copytree(HERE / "static", out / "static", dirs_exist_ok=True)
+    known_urls = {a.url for a in all_articles}
+    for old_url, target in load_merged_redirects(settings.content_dir):
+        if target not in known_urls:
+            raise ValueError(f"merged_into target is not a published article: {target}")
+        _write(out / old_url.strip("/") / "index.html", _redirect_html(target, settings.site_base_url))
     for article in articles:
         generate_discover_images(article, out)
 

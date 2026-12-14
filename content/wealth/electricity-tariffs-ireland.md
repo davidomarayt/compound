@@ -815,3 +815,10 @@ And for highly flexible homes, dynamic half-hourly tariffs create a new option t
 Start with your own smart-meter data.
 
 Then compare the full annual cost — not the advertisement.
+
+## Related reading
+
+- [Ireland Has the EU’s Highest Household Electricity Prices: What Eurostat’s Data Shows](/news/ireland-electricity-prices-data-centres-household-bills-2026/)
+- [Irish Energy Bills: How to Check If You Are Paying the Loyalty Penalty](/news/irish-energy-bills-loyalty-penalty-switching-december-2026/)
+- [Yuno Energy Freezes Winter Prices for 100,000 Customers — But Bills Have Already Risen](/news/yuno-energy-price-freeze-winter-2026-2027/)
+- [Can't Pay an Energy Bill? Ireland's Winter Protections and Repayment Rules](/news/energy-bill-arrears-ireland-cant-pay/)

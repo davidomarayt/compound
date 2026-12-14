@@ -74,3 +74,9 @@ American football contracts can contain guaranteed and non-guaranteed salaries, 
 The disparity in these two contracts illustrates different career stages and bargaining positions. A punter and a kicker also have different responsibilities, so comparing the amounts does not establish that one is a better player.
 
 The public financial figures are gross contractual amounts and database estimates, not personal tax records or confirmed bank receipts.
+
+## Related reading
+
+- [NFL Salary Cap 2026 Explained: $301.2 Million and How Contracts Work](/sport/american-football/nfl-salary-cap-2026-explained/)
+- [NFL team valuations 2026: all 32 franchises ranked by estimated value](/sport/american-football/nfl-team-valuations-2026/)
+- [Super Bowl 2027 Prize Money: How Much Will Winning and Losing Players Get?](/sport/american-football/super-bowl-2027-player-prize-money/)

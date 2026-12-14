@@ -97,3 +97,10 @@ Outside protected circumstances, disconnection is possible. [CRU payment-difficu
 MABS can help where the difficulty involves several debts, and the CRU guidance also identifies the Household Benefits Package and exceptional-needs support as possible avenues, subject to eligibility. Your supplier can deal with a money adviser acting for you.
 
 Once the payment plan is stable, use your actual tariff and consumption to look for avoidable costs. Compound's [electricity cost calculator](/electricity-cost-calculator/) and [tariff guide](/wealth/electricity-tariffs-ireland/) help with that separate exercise. Essential heating and medical equipment should remain part of the budget. The immediate task is a verified balance and a payment arrangement the household can sustain.
+
+## Related reading
+
+- [Ireland Has the EU’s Highest Household Electricity Prices: What Eurostat’s Data Shows](/news/ireland-electricity-prices-data-centres-household-bills-2026/)
+- [Irish Energy Bills: How to Check If You Are Paying the Loyalty Penalty](/news/irish-energy-bills-loyalty-penalty-switching-december-2026/)
+- [No Energy Credit in Budget 2027: What Will Electricity Cost This Winter?](/news/no-energy-credit-budget-2027-electricity-bills-winter/)
+- [Yuno Energy Freezes Winter Prices for 100,000 Customers — But Bills Have Already Risen](/news/yuno-energy-price-freeze-winter-2026-2027/)

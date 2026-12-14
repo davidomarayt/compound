@@ -145,6 +145,13 @@ That could save time on routine tasks. It also raises the stakes when an AI syst
 
 The best way to assess Muse is to try a simple task, check the result and pay attention to the permissions it requests. The technology is moving towards AI that can act, not just talk. Whether that is genuinely useful will depend on how reliably it performs — and how carefully users manage the access they give it.
 
+## Related reading
+
+- [OpenAI Launches GPT-6.3 Astra: New AI Model Adds Persistent Mode and Native Video Understanding](/news/gpt-6-3-astra-release-features-chatgpt-2026/)
+- [OpenAI Launches GPT-6.2 Astra and Sol: The Cost of the New AI Race](/news/openai-gpt-6-2-astra-sol-pricing-performance-2026/)
+- [Gaberil: Did an Unreleased Anthropic AI Model Invent a Secret Language?](/wealth/gaberil/)
+- [Anthropic to Join Nasdaq-100 as CoreWeave Is Dropped in December Reshuffle](/news/anthropic-nasdaq-100-inclusion-float-cap/)
+
 ## Sources
 
 - [Meta's EU launch announcement, 7 December 2026](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/)

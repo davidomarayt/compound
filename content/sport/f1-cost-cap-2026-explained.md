@@ -71,3 +71,7 @@ The set of included and excluded activities matters as much as the nominal ceili
 The FIA's formal assessment includes reporting, review, adjustments and enforcement provisions. A press estimate of a team's budget is not a compliance determination. For revenue rather than spending, read [F1 constructors' championship prize money in 2026](/sport/formula-1/f1-prize-money-2026/) and [Formula 1 finance](/sport/formula-1/).
 
 *Cover: Entrance to the Red Bull Racing factory in Milton Keynes, 6 March 2013; archival photograph of a Formula 1 team headquarters. Morio / Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0); resized archival photograph, 6 March 2013. [Original photo](https://commons.wikimedia.org/wiki/File:Red_Bull_Racing_factory_entrance.jpg).*
+
+## Related reading
+
+- [F1 driver salaries 2026: how much are Formula 1 drivers reportedly paid?](/sport/formula-1/f1-driver-salaries-2026/)

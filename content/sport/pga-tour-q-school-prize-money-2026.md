@@ -82,3 +82,10 @@ For Irish golf fans, Q-School is also a useful reminder that a professional play
 For more tournament payouts, player earnings and the cost of playing the game, see the [Compound Golf section](/sport/golf/).
 
 *Cover: An archival view of TPC at Sawgrass in Ponte Vedra Beach, Florida, photographed on 3 April 2009. The photograph is not from the 2026 Q-School event and does not claim to depict the specific Dye's Valley holes used for this tournament. Philip Larson / Wikimedia Commons, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/); resized and cropped. [Original photograph](https://commons.wikimedia.org/wiki/File:TPC_at_Sawgrass_(3424743150).jpg).*
+
+## Related reading
+
+- [PGA Tour Prize Money Rankings 2026: The Top 15 Earners](/sport/golf/pga-tour-prize-money-rankings-2026/)
+- [Hero World Challenge 2026 Prize Money: Full $5 Million Payout Table](/sport/golf/hero-world-challenge-prize-money-2026/)
+- [Grant Thornton Invitational 2026 Prize Money: Full $4.1 Million Payout Table](/sport/golf/grant-thornton-invitational-prize-money-2026/)
+- [Joaquin Niemann suspended after Australian Open win: €207,180 prize and the cost of missing Dubai](/sport/golf/joaquin-niemann-dp-world-tour-suspension-prize-money/)

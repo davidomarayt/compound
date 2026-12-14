@@ -1,8 +1,21 @@
 ---
 title: "HPRA warns of accidental HRT exposure risk to children"
-description: "The HPRA is reminding patients using oestrogen HRT gels and sprays to prevent skin-to-skin transfer, after reports of unintended exposure in children."
 date: 2026-12-09
 pillar: health
+summary: "The HPRA is reminding patients using oestrogen HRT gels and sprays to prevent skin-to-skin transfer, after reports of unintended exposure in children."
+meta_description: "The HPRA is reminding patients using oestrogen HRT gels and sprays to prevent skin-to-skin transfer, after reports of unintended exposure in children."
+tags:
+- hrt
+- menopause
+- medicines
+- hpra
+sources:
+- title: "Health Products Regulatory Authority – Drug Safety Newsletter, Edition 124 (23 November 2026)"
+  url: https://www.hpra.ie/safety-information/safety-notices/article/drug-safety-newsletter---edition-124---23-november-2026
+- title: "RTÉ News – Warnings over accidental exposure of HRT to children (9 December 2026)"
+  url: https://www.rte.ie/news/health/2026/1209/1602236-health-women-ireland/
+- title: "The Irish Times – Boys and girls experienced unexpected breast development due to accidental HRT exposure (9 December 2026)"
+  url: https://www.irishtimes.com/health/2026/12/09/boys-and-girls-experienced-unexpected-breast-development-due-to-accidental-hrt-exposure/
 ---
 
 
@@ -63,7 +76,7 @@ If accidental contact is suspected, the person using the medicine should review 
 
 No. The HPRA reminder is about using topical oestrogen safely, not about stopping HRT.
 
-HRT can be an important treatment for menopause symptoms. Anyone prescribed HRT should continue to follow their clinician’s instructions and should not stop or change treatment because of this safety reminder without first speaking to their prescriber.
+HRT can be an important treatment for menopause symptoms. Our guides explain [which menopause symptoms HRT is meant to treat](/health/medicines/hrt/) and [how oestrogen patches, gels, sprays and tablets differ](/health/medicines/oestrogen-tablets-patches-gel-spray/). Anyone prescribed HRT should continue to follow their clinician’s instructions and should not stop or change treatment because of this safety reminder without first speaking to their prescriber.
 
 For people using an estradiol gel or spray, the practical message is to follow the product leaflet, wash hands after application, keep the treated skin away from other people and cover the application site as directed.
 
@@ -76,9 +89,3 @@ The HPRA’s [Drug Safety Newsletter – Edition 124](https://www.hpra.ie/safety
 ---
 
 *This article is for general information and is not a substitute for medical advice. Patients should follow the instructions for their own medicine and contact a healthcare professional with individual concerns.*
-
-## Sources
-
-- [Health Products Regulatory Authority – Drug Safety Newsletter, Edition 124 (23 November 2026)](https://www.hpra.ie/safety-information/safety-notices/article/drug-safety-newsletter---edition-124---23-november-2026)
-- [RTÉ News – Warnings over accidental exposure of HRT to children (9 December 2026)](https://www.rte.ie/news/health/2026/1209/1602236-health-women-ireland/)
-- [The Irish Times – Boys and girls experienced unexpected breast development due to accidental HRT exposure (9 December 2026)](https://www.irishtimes.com/health/2026/12/09/boys-and-girls-experienced-unexpected-breast-development-due-to-accidental-hrt-exposure/)

@@ -114,3 +114,10 @@ Adjusted EBITDA was £27.5m (approximately €32.9m), up 2.2%. It is a non-IFRS 
 Net cash capital expenditure on intangible assets was £143.1m (approximately €171.4m) in the quarter. The figure is a cash-flow measure, not the amortisation expense.
 
 *Cover: Archival panoramic photograph of Old Trafford's pitch and Stretford End, taken on 15 December 2012. Stacey MacNaught / Flickr via Wikimedia Commons, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Original photograph and licence](https://commons.wikimedia.org/wiki/File:Old_Trafford_(interior),_Manchester_United.jpg).*
+
+## Related reading
+
+- [Manchester United Wage Bill: What the £302 Million Staff Cost Really Includes](/sport/football/manchester-united-wage-bill/)
+- [Manchester United Matchday Revenue: How Much Does Old Trafford Make?](/sport/football/manchester-united-matchday-revenue/)
+- [Manchester United Saudi Takeover: $10 Billion Valuation as MANU Shares Jump](/sport/football/manchester-united-saudi-takeover/)
+- [Manchester United avoid Leipzig forfeit risk: what is €2.1 million in Champions League prize money worth?](/sport/football/manchester-united-rb-leipzig-forfeit-prize-money/)

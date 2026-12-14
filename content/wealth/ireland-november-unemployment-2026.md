@@ -81,3 +81,10 @@ Consider this illustrative household, unrelated to the CSO sample:
 This calculation makes the assumptions visible. It is not a forecast of unemployment duration or a suggestion that every household needs the same savings target. Compound's [emergency fund calculator](/emergency-fund-calculator/) can help explore different spending assumptions; the [redundancy guide](/wealth/redundancy-ireland-statutory-ex-gratia-tax/) addresses the separate question of how a redundancy payment may be treated.
 
 The next useful evidence will be the subsequent monthly release and revisions when fuller survey data arrive. A household can update its own cash-flow plan sooner whenever paid hours, confirmed income or essential bills change.
+
+## Related reading
+
+- [Average pay rose 3.7%. So did prices. Which workers actually fell behind?](/news/ireland-pay-rise-vs-inflation-q3-2026/)
+- [Irish energy prices fell in November. Why are they still 15.7% above last year?](/news/irish-inflation-november-2026/)
+- [Ireland’s GDP Jumped 5.9%. Household Spending Tells a Quieter Story.](/news/ireland-gdp-household-spending-q3-2026/)
+- [Irish Household Wealth Hits €1.43 Trillion. Who Owns It?](/news/irish-household-wealth-q2-2026-distribution/)
