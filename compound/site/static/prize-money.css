@@ -77,3 +77,18 @@
 .pm-sw{display:inline-block;width:12px;height:12px;border-radius:3px}
 .pm-sw-total{background:var(--pitch-2)}.pm-sw-winner{background:#c9a14a}
 .pm-bar-total.pm-reported{fill:#8fb09f}.pm-sw-reported{background:#8fb09f}
+
+.pm-area{fill:var(--pitch-2);opacity:.12}
+.pm-line-total{fill:none;stroke:var(--pitch);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.pm-line-winner{fill:none;stroke:#c9a14a;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:1 0}
+.pm-dot{fill:var(--pitch);stroke:#fff;stroke-width:2}
+.pm-dot-rep{fill:#fff;stroke:var(--pitch);stroke-width:2.5}
+.pm-dot-w{fill:#c9a14a;stroke:#fff;stroke-width:1.5}
+.pm-chart .pm-axis{font-size:12px}.pm-chart .pm-val{font-size:13px}
+.pm-ring{display:inline-block;width:10px;height:10px;border:2px solid var(--pitch);border-radius:50%;background:#fff}
+.pm-hist th,.pm-hist td{padding:11px 10px}.pm-hist td small{display:block;font-size:11px;color:var(--muted)}.pm-hist sup{color:var(--news);margin-left:2px}
+@media (max-width:760px){.pm-hist{font-size:13px}.pm-hist th,.pm-hist td{padding:10px 8px}}
+.pm-hist thead th{white-space:normal;letter-spacing:.06em}
+@media (max-width:760px){.pm-hist th,.pm-hist td{padding:10px 6px}.pm-hist thead th{font-size:10px}}
+.pm-hist tbody th{min-width:0;white-space:nowrap}.pm-hist td{vertical-align:top}
+.pm-hist tbody th{vertical-align:top}

@@ -21,13 +21,25 @@
     - {label: "First qualifying round", amount: 20000}
   notes:
     - The 2027 prize money has not been announced. It is normally confirmed shortly before The Championships begin on 28 June 2027.
+    - Wimbledon was not played in 2020, so there is no 2020 figure.  history_sources:
+    - {title: "Wimbledon, official 2024 prize money schedule", url: "https://wimbledon.com/pdf/Wimbledon_Prize_Money_2024.pdf"}
+    - {title: "Wimbledon, record prize money fund for 2026", url: "https://www.wimbledon.com/en_GB/news/record-prize-money-fund-for-the-championships-2026"}
   history:
-    - {year: "2024", total: 50000000, winner: 2700000, basis: official}
-    - {year: "2025", total: 53500000, winner: 3000000, basis: reported}
-    - {year: "2026", total: 64200000, winner: 3600000, basis: official}
+    - {year: "2017", total: 31600000, winner: 2200000, champion: "Roger Federer / Garbiñe Muguruza", basis: reported}
+    - {year: "2018", total: 34000000, winner: 2250000, champion: "Novak Djokovic / Angelique Kerber", basis: reported}
+    - {year: "2019", total: 38000000, winner: 2350000, champion: "Novak Djokovic / Simona Halep", basis: reported}
+    - {year: "2021", total: 35016000, winner: 1700000, champion: "Novak Djokovic / Ashleigh Barty", basis: reported}
+    - {year: "2022", total: 40350000, winner: 2000000, champion: "Novak Djokovic / Elena Rybakina", basis: reported}
+    - {year: "2023", total: 44700000, winner: 2350000, champion: "Carlos Alcaraz / Markéta Vondroušová", basis: reported}
+    - {year: "2024", total: 50000000, winner: 2700000, champion: "Carlos Alcaraz / Barbora Krejčíková", basis: official}
+    - {year: "2025", total: 53500000, winner: 3000000, champion: "Jannik Sinner / Iga Świątek", basis: reported}
+    - {year: "2026", total: 64200000, winner: 3600000, champion: "Jannik Sinner / Linda Nosková", basis: official}
   history_sources:
     - {title: "Wimbledon, official 2024 prize money schedule", url: "https://wimbledon.com/pdf/Wimbledon_Prize_Money_2024.pdf"}
     - {title: "Wimbledon, record prize money fund for 2026", url: "https://www.wimbledon.com/en_GB/news/record-prize-money-fund-for-the-championships-2026"}
+    - {title: "Tennis Companion, Wimbledon prize money by year", url: "https://tenniscompanion.org/prize-money/wimbledon/"}
+    - {title: "Wikipedia, Wimbledon Championships prize money table", url: "https://en.wikipedia.org/wiki/Wimbledon_Championships"}
+    - {title: "Wikipedia, lists of Wimbledon singles champions", url: "https://en.wikipedia.org/wiki/List_of_Wimbledon_gentlemen%27s_singles_champions"}
   sources:
     - {title: "LTA, Wimbledon prize money (2026 figures)", url: "https://www.lta.org.uk/fan-zone/grand-slam/wimbledon-championships/wimbledon-prize-money-2026/"}
   related: []
