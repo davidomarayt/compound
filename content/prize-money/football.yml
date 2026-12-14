@@ -39,3 +39,27 @@
     - {title: "The FA, 2026/27 FA Cup prize fund", url: "https://www.thefa.com/competitions/thefacup/prize-fund"}
   related:
     - {title: "FA Cup prize money 2026/27", url: "/sport/football/fa-cup-prize-money-2026-27/"}
+- slug: champions-league
+  name: UEFA Champions League
+  edition: "2025/26"
+  currency: EUR
+  checked: 2026-12-14
+  summary: A club that wins the 2025/26 Champions League collects €25m for the final stage alone, on top of €18.62m for taking part and fixed bonuses for every win and draw earlier on.
+  context: UEFA pays fixed amounts per stage, plus a share of broadcast value that depends on ranking and past results. The table shows only the fixed stage payments, so a club's real total is higher. The winner's figure is the €18.5m paid for reaching the final plus a €6.5m winner bonus.
+  rows_label: Stage
+  columns: [winner]
+  rows:
+    - {label: "League phase participation (every club)", amount: 18620000}
+    - {label: "League phase win (each)", amount: 2100000}
+    - {label: "League phase draw (each)", amount: 700000}
+    - {label: "Knockout play-off round", amount: 1000000}
+    - {label: "Round of 16", amount: 11000000}
+    - {label: "Quarter-final", amount: 12500000}
+    - {label: "Semi-final", amount: 15000000}
+    - {label: "Final (runner-up)", amount: 18500000}
+    - {label: "Final (winner, incl. €6.5m bonus)", amount: 25000000}
+  sources:
+    - {title: "UEFA, 2025/26 club competitions distribution (equal shares €18.62m per club)", url: "https://www.uefa.com/news-media/news/028c-1a963496826a-bf40705cb183-1000--men-s-competitions/"}
+    - {title: "beIN SPORTS, UEFA confirms prize distribution for 2025/26", url: "https://www.beinsports.com/en-us/soccer/uefa-champions-league/articles/uefa-confirms-prize-distribution-for-2025-26-champions-league-2025-08-27"}
+    - {title: "Sports Illustrated, Champions League prize money", url: "https://www.si.com/soccer/champions-league-prize-money"}
+    - {title: "World Soccer Talk, Champions League prize money 2025/26", url: "https://worldsoccertalk.com/news/uefa-champions-league-prize-money-how-much-will-the-2025-26-european-champions-earn/"}
