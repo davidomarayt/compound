@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block head_title %}{{ inst.short or inst.name }} Research Funding: EU Grants and Research Ireland Awards | Compound{% endblock %}
+{% block meta %}<meta name="description" content="{{ description }}">{% endblock %}
+{% block head %}
+<link rel="canonical" href="{{ site_url }}{{ inst.url }}">
+<meta property="og:type" content="website"><meta property="og:title" content="{{ inst.name }} research funding | Compound"><meta property="og:description" content="{{ description }}"><meta property="og:url" content="{{ site_url }}{{ inst.url }}"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{{ schema|tojson }}</script>
+{% endblock %}
+{% block post_styles %}<link rel="stylesheet" href="/static/funding.css?v=2">{% endblock %}
+{% block content %}
+<nav class="breadcrumbs fd-breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="{{ hub.url }}">Research funding</a><span aria-hidden="true">/</span><span>{{ inst.name }}</span></nav>
+<article class="fd-page">
+<header class="fd-hero"><p class="fd-eyebrow">Research funding by institution</p><h1>{{ inst.display }} research funding</h1>
+<p class="fd-answer">{{ answer }}</p>
+<p class="fd-meta">Last checked {{ hub.checked_date|long_date }} · <a href="#sources">Sources and method</a></p></header>
+<ul class="fd-cards">
+{% if inst.eu_total %}<li class="fd-card fd-card-main"><span class="fd-card-label">EU research funding</span><strong>{{ inst.money }}</strong><span class="fd-card-sub">2007 to date{% if inst.rank_text %}, {{ inst.rank_text }} in Ireland{% endif %}</span></li>
+<li class="fd-card"><span class="fd-card-label">EU project participations</span><strong>{{ inst.n }}</strong><span class="fd-card-sub">{{ inst.coordinated }} as coordinator</span></li>{% endif %}
+{% if inst.ri %}<li class="fd-card{% if not inst.eu_total %} fd-card-main{% endif %}"><span class="fd-card-label">Research Ireland commitments</span><strong>{{ inst.ri.money }}</strong><span class="fd-card-sub">{{ inst.ri.awards }} awards since 2024</span></li>{% endif %}
+{% if inst.dafm %}<li class="fd-card"><span class="fd-card-label">Dept of Agriculture research awards</span><strong>{{ inst.dafm.money }}</strong><span class="fd-card-sub">{{ inst.dafm.awards }} projects led, {{ hub.dafm.years }} calls</span></li>{% endif %}
+</ul>
+{% if inst.eu_total %}
+<section class="fd-section" id="eu"><h2>How much EU research funding has {{ inst.short or inst.name }} received?</h2>
+<p class="fd-lede">{{ inst.name }} has been awarded at least {{ inst.money }} across the three EU research programmes since 2007.</p>
+<div class="fd-table-wrap"><table class="fd-table"><thead><tr><th scope="col">EU programme</th><th scope="col" class="num">EU contribution to {{ inst.short or inst.name }}</th></tr></thead><tbody>{% for p in inst.parts %}<tr><th scope="row">{{ p.label }} <span class="fd-soft">({{ p.period }})</span></th><td class="num">{{ p.money }}</td></tr>{% endfor %}<tr><th scope="row">Total</th><td class="num"><strong>{{ inst.money }}</strong></td></tr></tbody></table></div>
+<p class="fd-note">Horizon Europe is still running, so its total will rise. Amounts are this institution's own EU contribution, never a share of a project's whole budget. Source: CORDIS.</p></section>
+{% if inst.year_chart %}<section class="fd-section" id="years"><h2>{{ inst.short or inst.name }} EU funding by year</h2>
+<p class="fd-lede">Grouped by the year each project started.</p>
+<figure class="fd-figure">{{ inst.year_chart|safe }}</figure>
+<details class="fd-details"><summary>Show the figures as a table</summary><div class="fd-table-wrap"><table class="fd-table"><thead><tr><th scope="col">Project start year</th><th scope="col" class="num">EU contribution</th></tr></thead><tbody>{% for y in inst.years %}<tr><th scope="row">{{ y.year }}</th><td class="num">{{ y.eur|eur }}</td></tr>{% endfor %}</tbody></table></div></details>
+<p class="fd-note">Each project's full amount is counted in its start year, though it is paid over several years. 2025 onwards is left out because those grants are still being signed. Not adjusted for inflation.</p></section>{% endif %}
+<section class="fd-section" id="projects"><h2>{{ inst.short or inst.name }}'s largest EU research grants</h2>
+<div class="fd-table-wrap"><table class="fd-table"><thead><tr><th scope="col">Project</th><th scope="col">Programme</th><th scope="col">Start</th><th scope="col">Role</th><th scope="col" class="num">EU contribution to {{ inst.short or inst.name }}</th></tr></thead><tbody>{% for t in inst.top_projects %}<tr><th scope="row"><a href="{{ t.url }}" rel="noopener">{{ t.acronym }}</a><span class="fd-id">{{ t.title }}</span></th><td>{{ t.programme }}</td><td>{{ t.start or "–" }}</td><td>{{ "Coordinator" if t.role == "coordinator" else "Partner" }}</td><td class="num">{{ t.money }}</td></tr>{% endfor %}</tbody></table></div>
+<p class="fd-note">Project names link to the official CORDIS record.</p></section>
+{% elif inst.ri %}<section class="fd-section"><h2>EU research funding</h2><p class="fd-lede">CORDIS publishes no separate EU contribution under this name, so no EU figure is shown here.</p></section>{% endif %}
+{% if inst.ri %}
+<section class="fd-section" id="research-ireland"><h2>Research Ireland awards to {{ inst.short or inst.name }}</h2>
+<p class="fd-lede">Research Ireland has committed {{ inst.ri.money }} to {{ inst.name }} across {{ inst.ri.awards }} awards published since 2024.</p>
+<div class="fd-table-wrap"><table class="fd-table"><thead><tr><th scope="col">Funding programme</th><th scope="col" class="num">Awards</th><th scope="col" class="num">Committed</th></tr></thead><tbody>{% for p in inst.ri_programmes %}<tr><th scope="row">{{ p.name }}</th><td class="num">{{ p.awards }}</td><td class="num">{{ p.money }}</td></tr>{% endfor %}</tbody></table></div>
+<h3>Largest awards</h3>
+<div class="fd-table-wrap"><table class="fd-table"><thead><tr><th scope="col">Project</th><th scope="col">Programme</th><th scope="col">Start</th><th scope="col" class="num">Committed</th></tr></thead><tbody>{% for a in inst.ri_awards %}<tr><th scope="row">{{ a.title or "Untitled in source" }}<span class="fd-id">{{ a.id }}</span></th><td>{{ a.programme }}</td><td>{{ a.start[:4] }}</td><td class="num">{{ a.money }}</td></tr>{% endfor %}</tbody></table></div>
+<p class="fd-note">Commitments over the life of each award, not payments. <a href="{{ hub.ri_url }}">Browse every Research Ireland award →</a></p></section>{% endif %}
+{% if inst.dafm %}<section class="fd-section" id="agriculture"><h2>Department of Agriculture research awards</h2><p class="fd-lede">{{ inst.name }} led {{ inst.dafm.awards }} national research project{{ "s" if inst.dafm.awards != 1 }} funded by the Department of Agriculture, Food and the Marine in its {{ hub.dafm.years }} calls, with {{ inst.dafm.money }} awarded. Partners may share that amount.</p></section>{% endif %}
+<section class="fd-section" aria-labelledby="fd-faq-h"><h2 id="fd-faq-h">Frequently asked questions</h2>
+<div class="fd-faq">{% for q, a in inst.faqs %}<details{% if loop.first %} open{% endif %}><summary>{{ q }}</summary><p>{{ a }}</p></details>{% endfor %}</div></section>
+<section class="fd-section"><h2>Compare with other institutions</h2>
+<ul class="fd-links">{% for o in hub.institution_pages if o.slug != inst.slug %}<li><a href="{{ o.url }}">{{ o.name }}</a>{% if o.eu_total %} <span class="fd-soft">{{ o.money }} EU</span>{% endif %}</li>{% endfor %}</ul>
+<p class="fd-note"><a href="{{ hub.url }}">Back to the research funding tracker →</a></p></section>
+{% include "_funding_sources.html" %}
+</article>
+{% endblock %}

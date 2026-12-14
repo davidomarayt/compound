@@ -4,7 +4,7 @@ import re
 
 from compound.config import load_settings
 from compound.site import build
-from compound.site.funding import EU_URL, HUB_URL, RI_URL, eur, funding_schema, load_funding
+from compound.site.funding import EU_URL, HUB_URL, RI_URL, eur, funding_schema, institution_answer, load_funding
 
 
 def _hub():
@@ -48,3 +48,22 @@ def test_pages_render_with_structured_data():
             json.loads(block)
     hub_html = env.get_template("funding_hub.html").render(title="x", pillar="wealth", hub=hub, schema={})
     assert hub["eu"]["money"] in hub_html and "<svg" in hub_html
+
+
+def test_institution_pages_render_and_reconcile():
+    settings, hub = _hub()
+    env = build._env(settings)
+    pages = hub["institution_pages"]
+    assert len(pages) >= 15 and len({p["url"] for p in pages}) == len(pages)
+    for inst in pages:
+        assert inst["eu_total"] == inst["fp7"] + inst["h2020"] + inst["he"] or abs(inst["eu_total"] - inst["fp7"] - inst["h2020"] - inst["he"]) <= 2
+        assert all(t["eur"] <= inst["eu_total"] for t in inst["top_projects"])
+        if inst["ri"]:
+            assert inst["ri"]["awards"] == inst["ri_award_count"]
+        html = env.get_template("funding_institution.html").render(
+            title="x", pillar="wealth", hub=hub, inst=inst, answer=institution_answer(inst),
+            description=institution_answer(inst, short=True),
+            schema=funding_schema(hub, settings.site_base_url, inst["url"], "x", inst["faqs"]))
+        assert html.count("<h1>") == 1 and "FAQPage" in html and f'{settings.site_base_url}{inst["url"]}' in html
+        for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
+            json.loads(block)

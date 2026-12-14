@@ -115,6 +115,7 @@ def cordis(src):
     types = {}
     countries = {}
     region_unknown = 0.0
+    detail = collections.defaultdict(lambda: {"years": collections.defaultdict(float), "projects": [], "coordinated": 0})
     for key, label, period, filename in FRAMEWORKS:
         zf = zipfile.ZipFile(src / filename)
         projects = {p["id"]: p for p in read_csv(zf, "project.csv")}
@@ -143,9 +144,19 @@ def cordis(src):
                 continue
             rec[key] += ec
             type_sum[o["activityType"] or "OTH"] += ec
-            start = (projects.get(o["projectID"], {}).get("startDate") or "")[:4]
+            project = projects.get(o["projectID"], {})
+            start = (project.get("startDate") or "")[:4]
             if start:
                 years[start] += ec
+            inst_label, _ = canon(o["name"])
+            if inst_label:
+                d = detail[inst_label]
+                if start:
+                    d["years"][start] += ec
+                d["coordinated"] += o["role"] == "coordinator"
+                d["projects"].append({"id": o["projectID"], "acronym": o["projectAcronym"].strip(),
+                                      "title": " ".join((project.get("title") or "").split()), "programme": label,
+                                      "start": int(start) if start else None, "role": o["role"], "eur": round(ec)})
             if o["nutsCode"][:5] in NUTS3:
                 regions[o["nutsCode"][:5]] += ec
             else:
@@ -186,6 +197,11 @@ def cordis(src):
     institutions = [{"name": label, "slug": slug, "fp7": round(v["fp7"]), "h2020": round(v["h2020"]), "he": round(v["he"]),
                      "total": round(v["fp7"] + v["h2020"] + v["he"]), "n": v["n"]} for (label, slug), v in inst.items()]
     institutions.sort(key=lambda i: -i["total"])
+    for i in institutions:
+        d = detail[i["name"]]
+        i["coordinated"] = d["coordinated"]
+        i["years"] = [{"year": y, "eur": round(d["years"].get(str(y), 0))} for y in range(2008, 2025)]
+        i["top_projects"] = sorted(d["projects"], key=lambda p: -p["eur"])[:10]
     return {
         "frameworks": frameworks, "institutions": institutions, "organisations": out_orgs,
         "years": [{"year": int(y), "eur": round(v)} for y, v in sorted(years.items()) if 2008 <= int(y) <= 2024],
