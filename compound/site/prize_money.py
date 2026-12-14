@@ -3,7 +3,10 @@ from __future__ import annotations
 
 from urllib.parse import urlsplit
 
+import re
+
 import yaml
+from pathlib import Path
 
 HUB_URL = "/sport/prize-money/"
 SYMBOLS = {"GBP": "£", "USD": "$", "AUD": "A$", "EUR": "€"}
@@ -28,6 +31,17 @@ def euro(amount: float, currency: str, rates: dict) -> str:
 def _check_source(item: dict, where: str) -> None:
     if urlsplit(item.get("url", "")).scheme != "https" or not item.get("title"):
         raise ValueError(f"Prize money source needs a title and https URL: {where}")
+
+
+def _cover(content, article_slug: str, where: str) -> dict:
+    """Reuse the checked-in, credited cover photo of an existing article."""
+    text = (content / "sport" / f"{article_slug}.md").read_text(encoding="utf-8")
+    meta = yaml.safe_load(re.match(r"^---\s*\n(.*?)\n---\s*\n?", text, re.DOTALL).group(1))
+    image = str(meta.get("image") or "")
+    site_dir = Path(__file__).parent
+    if not image.startswith("/static/images/") or not (site_dir / image.lstrip("/")).is_file():
+        raise ValueError(f"Prize money cover must be a local image: {where}")
+    return {"cover": image, "cover_alt": meta.get("image_alt", ""), "cover_credit": meta.get("image_credit", "")}
 
 
 def load_prize_money(content, article_urls):
@@ -74,7 +88,8 @@ def load_prize_money(content, article_urls):
                 "total_compact": compact(raw["total"], cur) if raw.get("total") else "",
                 "total_euro": euro(raw["total"], cur, rates) if raw.get("total") else "",
                 "rate": rates[cur], "checked": raw["checked"].isoformat(),
-                "history": [{**h, "money": money(h["total"], cur), "euro": euro(h["total"], cur, rates)}
+                "history": [{**h, "money": money(h["total"], cur), "euro": euro(h["total"], cur, rates),
+                             "winner_money": money(h["winner"], cur) if h.get("winner") else ""}
                             for h in raw.get("history") or []],
                 "has_loser": "loser" in (raw.get("columns") or []),
             }
@@ -82,25 +97,43 @@ def load_prize_money(content, article_urls):
                 event["has_loser"] = True
             if raw.get("total") and raw["rows"][0].get("count") and "amount" in raw["rows"][0]:
                 event["winner_share"] = f"{top / raw['total'] * 100:.0f}%"
+            if raw.get("cover_from"):
+                event.update(_cover(content, raw["cover_from"], where))
+            hist = event["history"]
+            if len(hist) >= 2 and hist[-2]["total"]:
+                prev, last = hist[-2], hist[-1]
+                event["change"] = {"pct": f"{(last['total'] / prev['total'] - 1) * 100:+.1f}%".replace("+", "up ").replace("-", "down "),
+                                   "prev_year": prev["year"], "prev_money": prev["money"], "up": last["total"] >= prev["total"]}
+            event["chart"] = bar_chart(event)
+            for r in rows:
+                r["pct"] = round(r["amount"] / top * 100, 1)
             sport["events"].append(event)
             events.append(event)
         if sport["events"]:
+            lead = next((e for e in sport["events"] if e.get("cover")), None)
+            sport["cover"] = lead["cover"] if lead else ""
+            sport["growth"] = growth_series(sport["events"])
+            sport["chart"] = growth_chart(sport["growth"], f'{meta["label"]} prize money growth, first year = 100')
             sports.append(sport)
     seen = set()
     for e in events:
         if e["url"] in seen:
             raise ValueError(f"Duplicate prize money page: {e['url']}")
         seen.add(e["url"])
-    return {"sports": sports, "events": events, "checked": config["checked"].isoformat(),
+    all_growth = [dict(g, color=sp_color) for i, sp in enumerate(sports) for sp_color in [PALETTE[i % len(PALETTE)]]
+                  for g in growth_series(sp["events"])]
+    hub_chart = growth_chart(all_growth, "Prize money growth by event, first verified year = 100")
+    return {"growth": all_growth, "chart": hub_chart, "sports": sports, "events": events, "checked": config["checked"].isoformat(),
             "rates": rates, "rate_source": config["rate_source"], "url": HUB_URL}
 
 
 def event_faqs(e: dict) -> list[tuple[str, str]]:
     rate = e["rate"]
-    faqs = [(f"How much does the {e['name']} winner get in {e['edition']}?",
+    name = e["name"][4:] if e["name"].startswith("The ") else e["name"]
+    faqs = [(f"How much does the {name} winner get in {e['edition']}?",
              f"{e['rows'][0]['label']}: {e['top_money']} (about {e['top_euro']}), according to the published schedule.")]
     if e["total_money"]:
-        faqs.append((f"What is the total prize money at the {e['name']}?",
+        faqs.append((f"What is the total prize money at the {name}?",
                      f"The {e['edition']} total is {e['total_money']} (about {e['total_euro']})."))
     faqs.append(("Where do these figures come from?",
                  "From " + "; ".join(s["title"] for s in e["sources"]) + f". Last checked {e['checked']}."))
@@ -108,3 +141,74 @@ def event_faqs(e: dict) -> list[tuple[str, str]]:
                  f"We divide the {e['currency']} amount by the ECB reference rate of {rate['rate']} on {rate['date'].isoformat()}. "
                  "They are approximate and not the amounts players receive."))
     return faqs
+
+
+PALETTE = ["#214b38", "#9a4f37", "#755436", "#715e88", "#2f6a50", "#b08a2e", "#3b6a8f", "#8a3b5c"]
+
+
+def bar_chart(event: dict) -> str:
+    """Server-rendered SVG: total prize money by year, with the winner's prize when verified."""
+    pts = [h for h in event["history"] if h.get("total")]
+    if len(pts) < 2:
+        return ""
+    cur = event["currency"]
+    w, h, left, bottom, top = 640, 300, 56, 34, 18
+    mx = max(p["total"] for p in pts)
+    inner_w, inner_h = w - left - 8, h - bottom - top
+    slot = inner_w / len(pts)
+    bw = min(64, slot * 0.6)
+    out = [f'<svg class="pm-chart" viewBox="0 0 {w} {h}" role="img" aria-labelledby="pmc-t pmc-d" preserveAspectRatio="xMidYMid meet">',
+           f'<title id="pmc-t">{event["name"]} total prize money by year</title>',
+           f'<desc id="pmc-d">Total prize money in {cur}: ' + "; ".join(f'{p["year"]} {p["money"]}' for p in pts) + ".</desc>"]
+    for frac in (0, .5, 1):
+        y = top + inner_h * (1 - frac)
+        out.append(f'<line x1="{left}" x2="{w - 8}" y1="{y:.1f}" y2="{y:.1f}" class="pm-grid-line"/>'
+                   f'<text x="{left - 6}" y="{y + 4:.1f}" text-anchor="end" class="pm-axis">{compact(mx * frac, cur)}</text>')
+    for i, p in enumerate(pts):
+        bh = inner_h * p["total"] / mx
+        x = left + slot * i + (slot - bw) / 2
+        out.append(f'<rect x="{x:.1f}" y="{top + inner_h - bh:.1f}" width="{bw:.1f}" height="{bh:.1f}" rx="3" class="pm-bar-total"/>'
+                   f'<text x="{x + bw / 2:.1f}" y="{top + inner_h - bh - 6:.1f}" text-anchor="middle" class="pm-val">{compact(p["total"], cur)}</text>'
+                   f'<text x="{x + bw / 2:.1f}" y="{h - 12}" text-anchor="middle" class="pm-axis">{p["year"]}</text>')
+        if p.get("winner"):
+            wh = inner_h * p["winner"] / mx
+            out.append(f'<rect x="{x:.1f}" y="{top + inner_h - wh:.1f}" width="{bw:.1f}" height="{wh:.1f}" rx="3" class="pm-bar-winner"/>')
+    out.append("</svg>")
+    return "".join(out)
+
+
+def growth_chart(series: list[dict], title: str) -> str:
+    """Server-rendered SVG lines of growth (year-one total = 100). series: [{name, color, points:[(year,total)]}]."""
+    series = [s for s in series if len(s["points"]) >= 2]
+    if not series:
+        return ""
+    years = sorted({int(str(y)[:4]) for s in series for y, _ in s["points"]})
+    w, h, left, bottom, top, right = 640, 320, 44, 30, 16, 12
+    vals = [t / s["points"][0][1] * 100 for s in series for _, t in s["points"]]
+    lo, hi = 100, max(vals) * 1.05
+    x_of = lambda yr: left + (w - left - right) * ((yr - years[0]) / max(1, years[-1] - years[0]))
+    y_of = lambda v: top + (h - top - bottom) * (1 - (v - lo) / (hi - lo))
+    out = [f'<svg class="pm-chart" viewBox="0 0 {w} {h}" role="img" aria-label="{title}" preserveAspectRatio="xMidYMid meet"><title>{title}</title>']
+    for v in (lo, (lo + hi) / 2, hi):
+        out.append(f'<line x1="{left}" x2="{w - right}" y1="{y_of(v):.1f}" y2="{y_of(v):.1f}" class="pm-grid-line"/>'
+                   f'<text x="{left - 6}" y="{y_of(v) + 4:.1f}" text-anchor="end" class="pm-axis">{v:.0f}</text>')
+    for yr in years:
+        out.append(f'<text x="{x_of(yr):.1f}" y="{h - 8}" text-anchor="middle" class="pm-axis">{yr}</text>')
+    for s in series:
+        base = s["points"][0][1]
+        pts = " ".join(f'{x_of(int(str(y)[:4])):.1f},{y_of(t / base * 100):.1f}' for y, t in s["points"])
+        out.append(f'<polyline points="{pts}" fill="none" stroke="{s["color"]}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>')
+        ly, lt = s["points"][-1]
+        out.append(f'<circle cx="{x_of(int(str(ly)[:4])):.1f}" cy="{y_of(lt / base * 100):.1f}" r="3.5" fill="{s["color"]}"/>')
+    out.append("</svg>")
+    return "".join(out)
+
+
+def growth_series(events: list[dict], start: int = 0) -> list[dict]:
+    out = []
+    for i, e in enumerate(events):
+        pts = [(int(str(h["year"])[:4]), h["total"]) for h in e["history"] if h.get("total")]
+        if len(pts) >= 2:
+            out.append({"name": e["name"], "url": e["url"], "color": PALETTE[(start + i) % len(PALETTE)], "points": pts,
+                        "growth": f'{(pts[-1][1] / pts[0][1] - 1) * 100:+.0f}%', "span": f"{pts[0][0]}–{pts[-1][0]}"})
+    return out

@@ -23,26 +23,36 @@
 {% block content %}
 <nav class="breadcrumbs sport-breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/sport/">Sport</a><span aria-hidden="true">/</span><a href="{{ hub.url }}">Prize money</a><span aria-hidden="true">/</span><a href="{{ event.sport_url }}">{{ event.sport_label }}</a><span aria-hidden="true">/</span><span>{{ event.name }}</span></nav>
 <article class="pm-page">
-<header class="pm-head"><p class="eyebrow">PRIZE MONEY / {{ event.sport_label|upper }}</p><h1>{{ event.title }}</h1>
-<p class="pm-answer">{{ event.summary }}</p>
-<dl class="pm-key"><div><dt>{{ event.rows[0].label }}</dt><dd>{{ event.top_money }}<small>≈ {{ event.top_euro }}</small></dd></div>{% if event.total_money %}<div><dt>Total prize money</dt><dd>{{ event.total_money }}<small>≈ {{ event.total_euro }}</small></dd></div>{% endif %}<div><dt>Last checked</dt><dd>{{ event.checked }}</dd></div></dl></header>
-<p>{{ event.context }}</p>
-<h2>{{ event.name }} prize money by {{ event.rows_label|lower }}</h2>
+<header class="pm-hero{% if event.cover %} pm-hero-img{% endif %}">
+  <div class="pm-hero-copy"><p class="pm-eyebrow">Prize money · {{ event.sport_label }}</p><h1>{{ event.title }}</h1><p class="pm-answer">{{ event.summary }}</p>
+  <p class="pm-meta">Last checked {{ event.checked }} · {{ event.sources|length }} source{{ "s" if event.sources|length != 1 }}</p></div>
+  {% if event.cover %}<div class="pm-hero-media"><figure class="pm-hero-photo"><img src="{{ event.cover }}" alt="{{ event.cover_alt }}" width="1200" height="800" fetchpriority="high"></figure>{% if event.cover_credit %}<p class="pm-credit">Cover: {{ event.cover_credit }}</p>{% endif %}</div>{% endif %}
+</header>
+<ul class="pm-cards" aria-label="Key figures">
+  <li class="pm-card pm-card-main"><span class="pm-card-label">{{ event.rows[0].label }}</span><strong>{{ event.top_money }}</strong><span class="pm-card-sub">about {{ event.top_euro }}</span></li>
+  {% if event.total_money %}<li class="pm-card"><span class="pm-card-label">Total prize money</span><strong>{{ event.total_compact }}</strong><span class="pm-card-sub">about {{ event.total_euro }}</span></li>{% endif %}
+  {% if event.change %}<li class="pm-card"><span class="pm-card-label">Change on {{ event.change.prev_year }}</span><strong class="{{ 'pm-up' if event.change.up else 'pm-down' }}">{{ event.change.pct }}</strong><span class="pm-card-sub">{{ event.change.prev_year }} total {{ event.change.prev_money }}</span></li>
+  {% elif event.winner_share %}<li class="pm-card"><span class="pm-card-label">Winner's share</span><strong>{{ event.winner_share }}</strong><span class="pm-card-sub">of the total prize money</span></li>{% endif %}
+</ul>
+<section class="pm-section"><p class="pm-lede">{{ event.context }}</p></section>
+<section class="pm-section" aria-labelledby="pm-table-h">
+<h2 id="pm-table-h">Prize money by {{ event.rows_label|lower }}</h2>
 <div class="pm-table-wrap"><table class="pm-table"><thead><tr><th scope="col">{{ event.rows_label }}</th>{% if event.has_loser %}<th scope="col" class="num">Winner of tie</th><th scope="col" class="num">Loser of tie</th>{% else %}<th scope="col" class="num">Prize ({{ event.currency }})</th>{% endif %}<th scope="col" class="num">Approx. euro</th></tr></thead><tbody>
-{% for r in event.rows %}<tr><th scope="row">{{ r.label }}{% if r.count and r.count > 1 %} <small>({{ r.count }} players)</small>{% endif %}</th><td class="num">{{ r.money }}</td>{% if event.has_loser %}<td class="num">{{ r.loser_money or "–" }}</td>{% endif %}<td class="num">{{ r.euro }}{% if r.loser_euro %} / {{ r.loser_euro }}{% endif %}</td></tr>{% endfor %}
+{% for r in event.rows %}<tr{% if loop.first %} class="pm-top"{% endif %}><th scope="row">{{ r.label }}{% if r.count and r.count > 1 %}<small>{{ r.count }} players</small>{% endif %}</th><td class="num"><span class="pm-amt">{{ r.money }}</span>{% if not event.has_loser %}<span class="pm-bar" style="width:{{ r.pct }}%"></span>{% endif %}</td>{% if event.has_loser %}<td class="num">{{ r.loser_money or "–" }}</td>{% endif %}<td class="num pm-eur">{{ r.euro }}{% if r.loser_euro %} / {{ r.loser_euro }}{% endif %}</td></tr>{% endfor %}
 </tbody></table></div>
-<p class="pm-note">Euro amounts use the ECB reference rate of 1 euro = {{ event.rate.rate }} {{ event.currency }} on {{ event.rate.date.isoformat() }}. They are approximate, and players are paid in {{ event.currency }}. Prize money is before tax, agent fees and costs.</p>
-{% for n in event.notes or [] %}<p class="pm-note">{{ n }}</p>{% endfor %}
-{% if event.history %}<h2>{{ event.name }} total prize money over time</h2>
-<table class="pm-table"><thead><tr><th scope="col">Year</th><th scope="col" class="num">Total ({{ event.currency }})</th><th scope="col" class="num">Approx. euro</th></tr></thead><tbody>{% for h in event.history %}<tr><th scope="row">{{ h.year }}</th><td class="num">{{ h.money }}</td><td class="num">{{ h.euro }}</td></tr>{% endfor %}</tbody></table>{% endif %}
-<h2>Frequently asked questions</h2>
-{% for q, a in faqs %}<h3>{{ q }}</h3><p>{{ a }}</p>{% endfor %}
-<h2>Sources</h2>
-<ul class="pm-sources">{% for s in event.sources %}<li><a href="{{ s.url }}" rel="noopener">{{ s.title }}</a></li>{% endfor %}<li><a href="{{ hub.rate_source }}" rel="noopener">ECB euro reference exchange rates</a></li></ul>
-<p class="pm-note">Figures are as published by the organisers or governing body on the dates shown. If an organiser revises them, we update this page.</p>
-{% if event.related %}<h2>Related reading</h2><ul>{% for r in event.related %}<li><a href="{{ r.url }}">{{ r.title }}</a></li>{% endfor %}</ul>{% endif %}
-{% if siblings %}<h2>More {{ event.sport_label|lower }} prize money</h2><ul>{% for s in siblings %}<li><a href="{{ s.url }}">{{ s.title }}</a>: {{ s.summary }}</li>{% endfor %}</ul>{% endif %}
-<p><a href="{{ hub.url }}">← All sport prize money</a> · <a href="{{ event.sport_url }}">All {{ event.sport_label|lower }} prize money</a></p>
+<div class="pm-notes"><p>Euro amounts use the ECB reference rate of 1 euro = {{ event.rate.rate }} {{ event.currency }} on {{ event.rate.date.isoformat() }}. They are approximate, and players are paid in {{ event.currency }}. Prize money is before tax, agent fees and costs.</p>{% for n in event.notes or [] %}<p>{{ n }}</p>{% endfor %}</div>
+</section>
+{% if event.history %}<section class="pm-section"><h2>Total prize money over time</h2>
+{% if event.chart %}<figure class="pm-figure">{{ event.chart|safe }}<figcaption><span class="pm-key"><i class="pm-sw pm-sw-total"></i>Total prize money</span>{% if event.history|selectattr("winner")|list %}<span class="pm-key"><i class="pm-sw pm-sw-winner"></i>Winner's prize</span>{% endif %} in {{ event.currency }}. Only years verified against the organiser's published figures are shown.</figcaption></figure>{% endif %}
+<div class="pm-table-wrap"><table class="pm-table pm-table-small"><thead><tr><th scope="col">Year</th><th scope="col" class="num">Total ({{ event.currency }})</th>{% if event.history|selectattr("winner")|list %}<th scope="col" class="num">Winner ({{ event.currency }})</th>{% endif %}<th scope="col" class="num">Approx. euro (total)</th></tr></thead><tbody>{% for h in event.history %}<tr><th scope="row">{{ h.year }}</th><td class="num">{{ h.money }}</td>{% if event.history|selectattr("winner")|list %}<td class="num">{{ h.winner_money or "–" }}</td>{% endif %}<td class="num pm-eur">{{ h.euro }}</td></tr>{% endfor %}</tbody></table></div></section>{% endif %}
+<section class="pm-section" aria-labelledby="pm-faq-h"><h2 id="pm-faq-h">Frequently asked questions</h2>
+<div class="pm-faq">{% for q, a in faqs %}<details{% if loop.first %} open{% endif %}><summary>{{ q }}</summary><p>{{ a }}</p></details>{% endfor %}</div></section>
+<section class="pm-section pm-sources"><h2>Sources</h2>
+<ul>{% for s in event.sources %}<li><a href="{{ s.url }}" rel="noopener">{{ s.title }}</a></li>{% endfor %}<li><a href="{{ hub.rate_source }}" rel="noopener">ECB euro reference exchange rates</a></li></ul>
+<p class="pm-note">Figures are as published by the organisers or governing body on the dates shown. If an organiser revises them, we update this page.</p></section>
+{% if event.related %}<section class="pm-section"><h2>Related reading</h2><ul class="pm-links">{% for r in event.related %}<li><a href="{{ r.url }}">{{ r.title }}</a></li>{% endfor %}</ul></section>{% endif %}
+{% if more %}<section class="pm-section"><h2>More prize money</h2><div class="pm-grid">{% for o in more %}{% include "_pm_event_card.html" %}{% endfor %}</div></section>{% endif %}
+<p class="pm-back"><a href="{{ hub.url }}">← All sport prize money</a></p>
 </article>
 {% with variant="home" %}{% include "_signup.html" %}{% endwith %}
 {% endblock %}

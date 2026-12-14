@@ -32,7 +32,7 @@ def test_pages_render_with_structured_data():
         for ev in sport["events"]:
             faqs = event_faqs(ev)
             html = env.get_template("prize_money_event.html").render(
-                title=ev["title"], pillar="sport", hub=hub, event=ev, faqs=faqs, siblings=[],
+                title=ev["title"], pillar="sport", hub=hub, event=ev, faqs=faqs, more=[],
                 faq_entities=[{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs])
             assert html.count("<h1>") == 1 and ev["top_money"] in html
             for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):

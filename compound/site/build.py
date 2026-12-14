@@ -1957,7 +1957,7 @@ def build_site(settings: Settings) -> dict:
                 _write(out / "sport" / "prize-money" / sport["slug"] / ev["slug"] / "index.html",
                        env.get_template("prize_money_event.html").render(
                            title=ev["title"], pillar="sport", sport_page=True, hub=prize_money, event=ev,
-                           faqs=faqs, siblings=[o for o in sport["events"] if o is not ev],
+                           faqs=faqs, more=([o for o in sport["events"] if o is not ev] + [o for o in prize_money["events"] if o["sport"] != ev["sport"]])[:3],
                            faq_entities=[{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
                                          for q, a in faqs]))
     for p in PILLARS:
