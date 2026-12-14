@@ -79,3 +79,4 @@
 .fd-facts th{width:38%;font-weight:600;color:var(--ink-2);text-align:left}
 .fd-facts td{text-align:left}
 .fd-row-focus{background:#f6eed3}
+.fd-rowlink{text-decoration:none}.fd-rowlink:hover{text-decoration:underline}.fd-rowlink .fd-id{color:inherit;font-weight:400}
