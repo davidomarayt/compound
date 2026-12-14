@@ -41,6 +41,7 @@ from compound.site.earnings_seo import PRIORITY as EARNINGS_SEO_PRIORITY, ORDER 
 PILLARS = ["health", "wealth", "happiness", "sport"]
 PILLAR_LABELS = {"wealth": "Wealth", "health": "Health", "happiness": "Life", "sport": "Sport"}
 PILLAR_PUBLIC_SLUGS = {"wealth": "wealth", "health": "health", "happiness": "life", "sport": "sport"}
+from compound.site.funding import EU_URL as FUNDING_EU_URL, HUB_URL as FUNDING_URL, RI_URL as FUNDING_RI_URL, eur as funding_eur, funding_schema, load_funding
 from compound.site.prize_money import HUB_URL as PRIZE_MONEY_URL, event_faqs, load_prize_money
 from compound.site.sport import (SPORT_CATEGORIES, SPORT_CATEGORY_BY_SLUG, SPORT_FINANCE_TAGS,
                                  sport_article_url, sport_category_for)
@@ -1133,6 +1134,7 @@ def load_site_config(content_dir: Path) -> dict:
 def _env(settings: Settings) -> Environment:
     env = Environment(loader=FileSystemLoader(str(HERE / "templates")), autoescape=select_autoescape(["html"]))
     env.filters["long_date"] = long_date
+    env.filters["eur"] = funding_eur
     site_cfg = load_site_config(settings.content_dir)
     audit_mode = os.environ.get("COMPOUND_AUDIT_MODE", "").lower() in {"1", "true", "yes"}
     adsense_cfg = site_cfg["adsense"]
@@ -1245,6 +1247,7 @@ def build_site(settings: Settings) -> dict:
     conditions = load_conditions(settings.content_dir, {article.url for article in articles})
     conditions_url = CONDITIONS_URL if conditions else ""
     prize_money = load_prize_money(settings.content_dir, {article.url for article in articles})
+    funding = load_funding(settings.content_dir)
     tools = load_tools(settings.content_dir)
     tools_by_slug = tool_catalogue(settings.content_dir, tools)
     # A source-backed snapshot; never manufacture programme-level allocations.
@@ -1309,6 +1312,11 @@ def build_site(settings: Settings) -> dict:
         if conflict := prize_urls.intersection(reserved):
             raise ValueError(f"Prize money routes conflict with existing pages: {sorted(conflict)}")
         reserved.update(prize_urls)
+    if funding:
+        funding_urls = {FUNDING_URL, FUNDING_EU_URL, FUNDING_RI_URL}
+        if conflict := funding_urls.intersection(reserved | {pg.url for pg in pages}):
+            raise ValueError(f"Funding routes conflict with existing pages: {sorted(conflict)}")
+        reserved.update(funding_urls)
     reserved.add(MEDICINES_HUB_URL)
     reserved.update(pg.url for pg in pages)
     if conditions:
@@ -1960,6 +1968,12 @@ def build_site(settings: Settings) -> dict:
                            faqs=faqs, more=([o for o in sport["events"] if o is not ev] + [o for o in prize_money["events"] if o["sport"] != ev["sport"]])[:3],
                            faq_entities=[{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
                                          for q, a in faqs]))
+    if funding:
+        for url, template, title in ((FUNDING_URL, "funding_hub.html", "Irish research funding tracker"),
+                                     (FUNDING_EU_URL, "funding_eu.html", "EU research funding to Irish organisations"),
+                                     (FUNDING_RI_URL, "funding_ri.html", "Research Ireland awards since 2024")):
+            _write(out / url.strip("/") / "index.html", env.get_template(template).render(
+                title=title, pillar="wealth", hub=funding, schema=funding_schema(funding, settings.site_base_url, url, title)))
     for p in PILLARS:
         if p == "sport":
             _write(out / "sport" / "index.html", env.get_template("sport_hub.html").render(
@@ -2458,6 +2472,8 @@ def build_site(settings: Settings) -> dict:
         sitemap_entries.append((settings.site_base_url + PRIZE_MONEY_URL, prize_money["checked"]))
         sitemap_entries.extend((settings.site_base_url + s["url"], prize_money["checked"]) for s in prize_money["sports"])
         sitemap_entries.extend((settings.site_base_url + e["url"], e["checked"]) for e in prize_money["events"])
+    if funding:
+        sitemap_entries.extend((settings.site_base_url + url, funding["checked"]) for url in (FUNDING_URL, FUNDING_EU_URL, FUNDING_RI_URL))
     if conditions:
         sitemap_entries.append((settings.site_base_url + CONDITIONS_URL, conditions["checked"]))
         sitemap_entries.extend(
