@@ -31,7 +31,7 @@ hero_image_alt: The Google Docks office entrance in Dublin, photographed on 29 J
 hero_image_credit: Fabian.aichwald / Wikimedia Commons, CC0 1.0. Photograph taken 29 January 2024.
 hero_image_source: https://commons.wikimedia.org/wiki/File:Google_Dublin.jpg
 sources:
-- title: Revenue — Corporation Tax: 2025 payments and 2024 returns, published 7 May 2026
+- title: "Revenue — Corporation Tax: 2025 payments and 2024 returns, published 7 May 2026"
   url: https://www.revenue.ie/en/corporate/documents/research/ct-analysis-2026.pdf
 - title: Central Bank of Ireland — Financial Stability Review 2026: II
   url: https://edit.centralbank.ie/docs/default-source/publications/financial-stability-review/financial-stability/financial-stability-review-2026-ii.pdf
