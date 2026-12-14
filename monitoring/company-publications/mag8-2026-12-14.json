@@ -4,8 +4,8 @@
   "series": "mag8",
   "company": "Microsoft Corporation",
   "ticker": "MSFT",
-  "status": "pr_open",
-  "new_articles_published": 0,
+  "status": "published_verified_live",
+  "new_articles_published": 1,
   "canonical_updates_published": 0,
   "article_path": "content/wealth/microsoft-openai-revenue-receivables-stake.md",
   "canonical_url": "https://compound.ie/wealth/microsoft-openai-revenue-receivables-stake/",
@@ -38,6 +38,22 @@
     "human_reviewed": false,
     "tests": "internal links, single H1, social dimensions passed locally"
   },
-  "publication_state": "pr_open",
-  "verified_live": false
+  "publication_state": "published",
+  "verified_live": true,
+  "pull_request_url": "https://github.com/davidomarayt/compound/pull/536",
+  "live_verification": {
+    "http_status": 200,
+    "canonical": "https://compound.ie/wealth/microsoft-openai-revenue-receivables-stake/",
+    "social_url": "https://compound.ie/static/discover/microsoft-openai-revenue-receivables-stake-16x9.webp",
+    "image_http_status": 200,
+    "discovery": {
+      "/sitemap.xml": true,
+      "/finance/index.json": true,
+      "/stocks/msft/": true
+    },
+    "ads_loader_present": true,
+    "stock_profile_backlink": true,
+    "production_run": "site 49355191395 success on e13dd9f",
+    "human_reviewed": false
+  }
 }
