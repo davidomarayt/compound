@@ -13,6 +13,7 @@ HUB_URL = "/funding/"
 EU_URL = "/funding/eu-research-funding/"
 RI_URL = "/funding/research-ireland-awards/"
 INST_URL = "/funding/institutions/"
+PROJECT_URL = "/funding/projects/"
 FW_KEYS = ("fp7", "h2020", "he")
 SHORT = {"ucd": "UCD", "tcd": "TCD", "ucc": "UCC", "ul": "UL", "dcu": "DCU", "mtu": "MTU", "tus": "TUS", "atu": "ATU",
          "setu": "SETU", "dkit": "DkIT", "mic": "MIC", "dias": "DIAS"}
@@ -149,6 +150,157 @@ def line_chart(points: list[dict], title: str, uid: str) -> str:
     return "".join(out)
 
 
+COUNTRY_NAMES = {"IE": "Ireland", "DE": "Germany", "FR": "France", "ES": "Spain", "IT": "Italy", "NL": "Netherlands", "BE": "Belgium",
+                 "EL": "Greece", "SE": "Sweden", "AT": "Austria", "DK": "Denmark", "FI": "Finland", "NO": "Norway", "PT": "Portugal",
+                 "UK": "United Kingdom", "CH": "Switzerland", "IL": "Israel", "PL": "Poland", "CZ": "Czechia", "SI": "Slovenia",
+                 "CY": "Cyprus", "TR": "Türkiye", "RO": "Romania", "HU": "Hungary", "EE": "Estonia", "LU": "Luxembourg", "HR": "Croatia",
+                 "BG": "Bulgaria", "LT": "Lithuania", "LV": "Latvia", "SK": "Slovakia", "RS": "Serbia", "IS": "Iceland", "MT": "Malta",
+                 "US": "United States", "CA": "Canada", "AU": "Australia", "JP": "Japan", "KR": "South Korea", "CN": "China", "IN": "India",
+                 "BR": "Brazil", "ZA": "South Africa", "UA": "Ukraine", "NZ": "New Zealand", "SG": "Singapore", "MX": "Mexico",
+                 "AR": "Argentina", "CL": "Chile", "KE": "Kenya", "NG": "Nigeria", "EG": "Egypt", "MA": "Morocco", "TN": "Tunisia",
+                 "AL": "Albania", "MK": "North Macedonia", "BA": "Bosnia and Herzegovina", "ME": "Montenegro", "MD": "Moldova",
+                 "GE": "Georgia", "AM": "Armenia", "XK": "Kosovo", "UG": "Uganda", "TZ": "Tanzania", "GH": "Ghana", "ET": "Ethiopia",
+                 "SN": "Senegal", "RW": "Rwanda", "TH": "Thailand", "VN": "Vietnam", "ID": "Indonesia", "PK": "Pakistan"}
+
+
+def _span(start: date, end: date) -> str:
+    months = max(1, round((end - start).days / 30.44))
+    years, rest = divmod(months, 12)
+    parts = ([f"{years} year{'s' if years != 1 else ''}"] if years else []) + ([f"{rest} month{'s' if rest != 1 else ''}"] if rest else [])
+    return " ".join(parts)
+
+
+def _median(values: list[float]) -> float:
+    v = sorted(values)
+    mid = len(v) // 2
+    return v[mid] if len(v) % 2 else (v[mid - 1] + v[mid]) / 2
+
+
+def eu_project_pages(raw: dict, institution_pages: list[dict]) -> dict:
+    """One page per EU project shown on an institution page. Money is only ever each partner's own published contribution."""
+    inst_url = {p["name"]: p["url"] for p in institution_pages}
+    pages = {}
+    for key, p in raw.items():
+        slug = _slug(f'{p["id"]}-{p["acronym"]}') if p["acronym"] else p["id"]
+        partners = []
+        for r in p["partners"]:
+            partners.append({**r, "country_name": COUNTRY_NAMES.get(r["country"], r["country"]),
+                             "money": eur_full(r["eur"]) if r["eur"] is not None else "Not published",
+                             "ie": r["country"] == "IE", "url": inst_url.get(r["name"], "")})
+        ie = [r for r in partners if r["ie"]]
+        by_country: dict = {}
+        for r in partners:
+            row = by_country.setdefault(r["country"], {"code": r["country"], "name": r["country_name"], "eur": 0, "n": 0})
+            row["eur"] += r["eur"] or 0
+            row["n"] += 1
+        countries = sorted(by_country.values(), key=lambda c: -c["eur"])
+        top = max((c["eur"] for c in countries), default=0) or 1
+        for c in countries:
+            c["money"] = eur(c["eur"]) if c["eur"] else "Not published"
+            c["pct"] = round(c["eur"] / top * 100, 2)
+        start, end = date.fromisoformat(p["start"]), date.fromisoformat(p["end"])
+        ie_sum = sum(r["eur"] or 0 for r in ie)
+        coord = next((r for r in partners if r["role"] == "coordinator"), partners[0])
+        page = {**p, "key": key, "slug": slug, "url": f"{PROJECT_URL}eu/{slug}/",
+                "start_date": start, "end_date": end, "duration": _span(start, end),
+                "signed_date": date.fromisoformat(p["signed"]) if p["signed"] else None,
+                "cost_money": eur_full(p["total_cost"]) if p["total_cost"] is not None else "Not published",
+                "ec_money": eur_full(p["ec_max"]) if p["ec_max"] is not None else "Not published",
+                "eu_share": f'{p["ec_max"] / p["total_cost"] * 100:.0f}%' if p["total_cost"] and p["ec_max"] else "",
+                "partners": partners, "ie_partners": ie, "n_partners": len(partners), "n_countries": len(by_country),
+                "countries": countries[:10], "countries_more": max(0, len(countries) - 10), "coordinator": coord,
+                "ie_sum": ie_sum, "ie_money": eur_full(ie_sum), "ie_unknown": sum(1 for r in ie if r["eur"] is None),
+                "ie_pct": f"{ie_sum / p['ec_max'] * 100:.0f}%" if p["ec_max"] else "",
+                "scheme_text": p["scheme"] or p["scheme_code"],
+                "institutions": [{"name": r["name"], "url": r["url"]} for r in ie if r["url"]],
+                "cordis_url": f"https://cordis.europa.eu/project/id/{p['id']}"}
+        page["faqs"] = eu_project_faqs(page)
+        pages[(p["programme"], p["id"])] = page
+    return pages
+
+
+def eu_project_faqs(p: dict) -> list[tuple[str, str]]:
+    name = p["acronym"] or p["title"]
+    ie_names = ", ".join(dict.fromkeys(r["name"] for r in p["ie_partners"]))
+    faqs = [(f"How much EU funding does {name} receive?",
+             f"The EU's maximum contribution to the whole {name} project is {p['ec_money']}, shared between {p['n_partners']} participant{'s' if p['n_partners'] != 1 else ''} in {p['n_countries']} countr{'ies' if p['n_countries'] != 1 else 'y'}."
+             if p["ec_max"] is not None else "The EU contribution to this project is not published in the CORDIS data.")]
+    if p["ie_partners"]:
+        faqs.append((f"How much of {name}'s funding goes to Ireland?",
+                     f"{ie_names} receive{'s' if len(set(r['name'] for r in p['ie_partners'])) == 1 else ''} {p['ie_money']} of the EU contribution"
+                     + (f", about {p['ie_pct']} of the project total" if p["ie_pct"] else "") + ". "
+                     + (f"{p['ie_unknown']} Irish participant has no published amount, so this is a minimum. " if p["ie_unknown"] else "")
+                     + "This is the Irish participants' own published share, not the project's whole budget."))
+    faqs.append((f"When does {name} run?",
+                 f"From {p['start_date'].day} {p['start_date']:%B %Y} to {p['end_date'].day} {p['end_date']:%B %Y} ({p['duration']}). Its status in CORDIS is {p['status'].lower()}."))
+    faqs.append(("Where does this information come from?",
+                 "From the CORDIS database of EU-funded research projects, published as open data under CC BY 4.0. "
+                 "The project's full description is on its CORDIS record, which this page links to."))
+    return faqs
+
+
+def ri_award_pages(ri: dict, institution_pages: list[dict]) -> dict:
+    """One page per Research Ireland award shown on an institution page. Only fields in the published file are used."""
+    inst_url = {p["name"]: p["url"] for p in institution_pages}
+    by_programme: dict = {}
+    for a in ri["awards"]:
+        by_programme.setdefault(a["programme"], []).append(a)
+    related: dict = {}
+    for n in ri["negatives"]:
+        related.setdefault(n["id"].split("(N)")[0].strip(), []).append(n)
+    selected = {}
+    for inst in institution_pages:
+        for a in inst["ri_awards"]:
+            selected[a["id"]] = a
+    for a in sorted(ri["awards"], key=lambda x: -x["eur"])[:10]:
+        selected.setdefault(a["id"], a)
+    pages = {}
+    for aid, a in selected.items():
+        siblings = by_programme[a["programme"]]
+        amounts = [x["eur"] for x in siblings]
+        start, end = date.fromisoformat(a["start"]), date.fromisoformat(a["end"])
+        years = (end - start).days / 365.25
+        same = sorted((x for x in siblings if x["body"] == a["body"]), key=lambda x: -x["eur"])
+        slug = _slug(aid)
+        negs = [{"body": n["body"], "money": n["money"], "id": n["id"]} for n in related.get(aid, [])]
+        page = {**a, "slug": slug, "url": f"{PROJECT_URL}research-ireland/{slug}/", "body_url": inst_url.get(a["body"], ""),
+                "start_date": start, "end_date": end, "duration": _span(start, end),
+                "per_year": eur_full(a["eur"] / years) if years >= 1 else "",
+                "rank": 1 + sum(1 for v in amounts if v > a["eur"]), "rank_text": "", "prog_count": len(amounts),
+                "prog_median": eur_full(_median(amounts)), "prog_total": eur(sum(amounts)),
+                "body_prog_count": len(same), "body_prog_total": eur(sum(x["eur"] for x in same)),
+                "others": [x for x in same if x["id"] != aid][:8], "negatives": negs}
+        page["rank_text"] = _ordinal(page["rank"])
+        page["faqs"] = ri_award_faqs(page)
+        pages[aid] = page
+        a["url"] = page["url"]
+    for page in pages.values():
+        for x in page["others"]:
+            x["url"] = pages[x["id"]]["url"] if x["id"] in pages else ""
+    return pages
+
+
+def ri_award_faqs(p: dict) -> list[tuple[str, str]]:
+    faqs = [(f"How much is this award worth?",
+             f"Research Ireland has committed {p['money']} to {p['body']} for this {p['programme']} award, over {p['duration']} "
+             f"({p['start_date'].day} {p['start_date']:%B %Y} to {p['end_date'].day} {p['end_date']:%B %Y})."
+             + (f" That is about {p['per_year']} a year." if p["per_year"] else ""))]
+    faqs.append(("Is that the amount paid out?",
+                 "No. It is the amount committed over the life of the award, as published by Research Ireland. It is not a record of payments, "
+                 "and it covers every cost the award supports, not a single person's income."))
+    faqs.append(("How does it compare with similar awards?",
+                 f"It is the {_ordinal(p['rank'])} of {p['prog_count']} awards in the {p['programme']} programme in the file. "
+                 f"The median award in that programme is {p['prog_median']}."))
+    if p["negatives"]:
+        n = p["negatives"][0]
+        faqs.append(("Why does the source list a negative amount for this project?",
+                     f"The file has a separate entry for the same project ID, attributed to {n['body']}, of {n['money']}. "
+                     "The source does not say what it represents, so we show it as published and do not net it off this award."))
+    faqs.append(("Where does this information come from?",
+                 "From the Research Ireland grant commitments file to January 2026, published as open data under CC BY 4.0."))
+    return faqs
+
+
 def load_funding(content):
     path = content / "funding" / "data.json"
     if not path.is_file():
@@ -235,6 +387,23 @@ def load_funding(content):
     hub = _hub(data, eu, ri, dafm, institutions, top_inst, companies, types, ireland)
     hub["institution_pages"] = pages
     hub["inst_url"] = INST_URL
+    projects_path = content / "funding" / "projects.json"
+    raw_projects = json.loads(projects_path.read_text(encoding="utf-8"))["eu"] if projects_path.is_file() else {}
+    hub["eu_projects"] = eu_project_pages(raw_projects, pages)
+    hub["ri_awards"] = ri_award_pages(ri, pages)
+    for a in [*ri["awards"], *ri.get("largest", [])]:
+        a["url"] = hub["ri_awards"][a["id"]]["url"] if a["id"] in hub["ri_awards"] else ""
+    for inst in pages:
+        for t in inst["top_projects"]:
+            page = hub["eu_projects"].get((t["programme"], t["id"]))
+            if not page:
+                raise ValueError(f"No project data for {t['programme']} {t['id']}")
+            t["page_url"] = page["url"]
+    for page in hub["eu_projects"].values():
+        page["related"] = [{"acronym": t["acronym"], "url": t["page_url"], "money": t["money"], "name": inst["name"]}
+                           for inst in pages if inst["url"] in {i["url"] for i in page["institutions"]}
+                           for t in inst["top_projects"] if t["page_url"] != page["url"]][:6]
+    hub["project_url"] = PROJECT_URL
     hub["faqs"] = hub_faqs(hub)
     return hub
 
@@ -256,18 +425,19 @@ def _hub(data, eu, ri, dafm, institutions, top_inst, companies, types, ireland):
     }
 
 
-def funding_schema(hub: dict, site_url: str, url: str, title: str, faqs=None) -> dict:
-    crumbs = [("Home", "/"), ("Research funding", HUB_URL)] + ([(title, url)] if url != HUB_URL else [])
+def funding_schema(hub: dict, site_url: str, url: str, title: str, faqs=None, crumbs_extra=None, dataset: bool = True) -> dict:
+    crumbs = [("Home", "/"), ("Research funding", HUB_URL)] + (crumbs_extra or []) + ([(title, url)] if url != HUB_URL else [])
     faq_block = [{"@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}] if faqs else []
     return {"@context": "https://schema.org", "@graph": faq_block + [
         {"@type": "CollectionPage", "name": title, "url": site_url + url, "inLanguage": "en-IE", "dateModified": hub["checked"]},
-        {"@type": "Dataset", "name": title,
+        *([] if dataset else [{"@type": "WebPage", "name": title, "url": site_url + url, "inLanguage": "en-IE", "dateModified": hub["checked"]}]),
+        *([{"@type": "Dataset", "name": title,
          "description": "Research funding awarded to Irish organisations, compiled from official open data published by CORDIS, Research Ireland and the Department of Agriculture, Food and the Marine.",
          "url": site_url + url, "dateModified": hub["checked"], "isAccessibleForFree": True,
          "license": "https://creativecommons.org/licenses/by/4.0/",
          "creator": {"@type": "Organization", "name": "Compound", "url": site_url},
-         "isBasedOn": [s["url"] for s in hub["sources"]]},
+         "isBasedOn": [s["url"] for s in hub["sources"]]}] if dataset else []),
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": i + 1, "name": name, "item": site_url + path} for i, (name, path) in enumerate(crumbs)]},
     ]}
@@ -285,3 +455,20 @@ def institution_answer(i: dict, short: bool = False) -> str:
         parts.append(f"{lead} {i['ri']['money']}{tail} across {i['ri']['awards']} awards since 2024")
     text = ". ".join(parts) + "."
     return text if short else text + " Every figure is calculated from official open data and dated."
+
+
+def eu_project_answer(p: dict, short: bool = False) -> str:
+    scheme = f" ({p['scheme_text']})" if p["scheme_text"] else ""
+    text = (f"{p['acronym'] or 'This project'} is a {p['programme']} research project{scheme} running for {p['duration']}, "
+            f"from {p['start_date']:%B %Y} to {p['end_date']:%B %Y}.")
+    if p["ec_max"] is not None:
+        text += f" The EU's maximum contribution to the whole project is {p['ec_money']}, {'shared between ' + str(p['n_partners']) + ' participants in ' + str(p['n_countries']) + (' country' if p['n_countries'] == 1 else ' countries') if p['n_partners'] > 1 else 'received by its single participant'}."
+    if p["ie_partners"] and p["ie_sum"]:
+        text += f" Irish participants receive {p['ie_money']} of it."
+    return text if short else text + " Figures come from CORDIS open data."
+
+
+def ri_award_answer(p: dict, short: bool = False) -> str:
+    text = (f"Research Ireland has committed {p['money']} to {p['body']} for this {p['programme']} award, "
+            f"running {p['duration']} from {p['start_date']:%B %Y} to {p['end_date']:%B %Y}.")
+    return text if short else text + " The figure is a commitment, not a payment."

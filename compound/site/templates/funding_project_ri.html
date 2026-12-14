@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block head_title %}{{ proj.title|truncate(70, True, "…") }} | Research Ireland Award | Compound{% endblock %}
+{% block meta %}<meta name="description" content="{{ description }}">{% endblock %}
+{% block head %}
+<link rel="canonical" href="{{ site_url }}{{ proj.url }}">
+<meta property="og:type" content="website"><meta property="og:title" content="{{ proj.title }} | Compound"><meta property="og:description" content="{{ description }}"><meta property="og:url" content="{{ site_url }}{{ proj.url }}"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{{ schema|tojson }}</script>
+{% endblock %}
+{% block post_styles %}<link rel="stylesheet" href="/static/funding.css?v=3">{% endblock %}
+{% block content %}
+<nav class="breadcrumbs fd-breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="{{ hub.url }}">Research funding</a>{% if proj.body_url %}<span aria-hidden="true">/</span><a href="{{ proj.body_url }}">{{ proj.body }}</a>{% endif %}<span aria-hidden="true">/</span><span>{{ proj.id }}</span></nav>
+<article class="fd-page">
+<header class="fd-hero"><p class="fd-eyebrow">Research Ireland award · {{ proj.programme }}</p><h1>{{ proj.title or "Untitled award " ~ proj.id }}</h1>
+<p class="fd-answer">{{ answer }}</p>
+<p class="fd-meta">Award {{ proj.id }} · Last checked {{ hub.checked_date|long_date }} · <a href="#sources">Sources and method</a></p></header>
+<ul class="fd-cards">
+<li class="fd-card fd-card-main"><span class="fd-card-label">Committed by Research Ireland</span><strong>{{ proj.eur|eur }}</strong><span class="fd-card-sub">{{ proj.money }}, not a payment</span></li>
+<li class="fd-card"><span class="fd-card-label">Duration</span><strong>{{ proj.duration }}</strong><span class="fd-card-sub">{{ proj.start_date|long_date }} to {{ proj.end_date|long_date }}</span></li>
+{% if proj.per_year %}<li class="fd-card"><span class="fd-card-label">Average per year</span><strong>{{ proj.per_year }}</strong><span class="fd-card-sub">commitment divided by duration</span></li>{% endif %}
+<li class="fd-card"><span class="fd-card-label">Size in its programme</span><strong>{{ proj.rank }} of {{ proj.prog_count }}</strong><span class="fd-card-sub">by amount, {{ proj.programme }}</span></li>
+</ul>
+<section class="fd-section" id="facts"><h2>Award details</h2>
+<div class="fd-table-wrap"><table class="fd-table fd-facts"><tbody>
+<tr><th scope="row">Project</th><td>{{ proj.title or "Untitled in source" }}</td></tr>
+<tr><th scope="row">Award ID</th><td>{{ proj.id }}</td></tr>
+<tr><th scope="row">Host institution</th><td>{% if proj.body_url %}<a href="{{ proj.body_url }}">{{ proj.body }}</a>{% else %}{{ proj.body }}{% endif %}</td></tr>
+<tr><th scope="row">Funding programme</th><td>{{ proj.programme }}</td></tr>
+<tr><th scope="row">Starts</th><td>{{ proj.start_date|long_date }}</td></tr>
+<tr><th scope="row">Ends</th><td>{{ proj.end_date|long_date }}</td></tr>
+<tr><th scope="row">Amount committed</th><td>{{ proj.money }}</td></tr>
+<tr><th scope="row">Funder</th><td>Research Ireland</td></tr>
+</tbody></table></div></section>
+<section class="fd-section" id="context"><h2>How it compares</h2>
+<p class="fd-lede">This is the {{ proj.rank_text }} of {{ proj.prog_count }} {{ proj.programme }} awards in the Research Ireland file. The median award in that programme is {{ proj.prog_median }}, and the programme's awards total {{ proj.prog_total }}.</p>
+{% if proj.body_prog_count > 1 %}<p class="fd-lede">{{ proj.body }} holds {{ proj.body_prog_count }} awards in this programme, worth {{ proj.body_prog_total }} together.</p>{% endif %}</section>
+{% if proj.negatives %}<section class="fd-section" id="negative"><h2>A negative entry for the same project</h2>
+<p class="fd-lede">The source file lists a separate entry for this project ID{% for n in proj.negatives %}, attributed to {{ n.body }}, of {{ n.money }}{% endfor %}. The source does not explain what it represents, so we show it as published and do not net it off this award.</p></section>{% endif %}
+<section class="fd-section"><h2>What this figure means</h2>
+<p class="fd-lede">The amount is what Research Ireland has committed over the life of the award, as published in its open data. It is not a record of payments, and it covers every cost the award supports. It is not any one person's income. The published file also names the lead applicant; we show the project and institution only. For the full record, search for {{ proj.id }} in the <a href="https://www.researchireland.ie/funded-research/awards/" rel="noopener">Research Ireland awards database</a>.</p></section>
+{% if proj.others %}<section class="fd-section" id="others"><h2>Other {{ proj.programme }} awards at {{ proj.body }}</h2>
+<div class="fd-table-wrap"><table class="fd-table"><thead><tr><th scope="col">Project</th><th scope="col">Start</th><th scope="col" class="num">Committed</th></tr></thead><tbody>{% for o in proj.others %}<tr><th scope="row">{% if o.url %}<a href="{{ o.url }}">{{ o.title or "Untitled in source" }}</a>{% else %}{{ o.title or "Untitled in source" }}{% endif %}<span class="fd-id">{{ o.id }}</span></th><td>{{ o.start[:4] }}</td><td class="num">{{ o.money }}</td></tr>{% endfor %}</tbody></table></div></section>{% endif %}
+<section class="fd-section" aria-labelledby="fd-faq-h"><h2 id="fd-faq-h">Frequently asked questions</h2>
+<div class="fd-faq">{% for q, a in proj.faqs %}<details{% if loop.first %} open{% endif %}><summary>{{ q }}</summary><p>{{ a }}</p></details>{% endfor %}</div></section>
+<p class="fd-note">{% if proj.body_url %}<a href="{{ proj.body_url }}">All research funding for {{ proj.body }} →</a> · {% endif %}<a href="{{ hub.ri_url }}">Browse every Research Ireland award →</a></p>
+{% include "_funding_sources.html" %}
+</article>
+{% endblock %}

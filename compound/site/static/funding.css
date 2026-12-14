@@ -76,3 +76,6 @@
 .fd-faq summary{cursor:pointer;font-weight:700;font-size:16.5px;line-height:1.4}
 .fd-faq p{margin:10px 0 0;font-size:16px;line-height:1.65;color:var(--ink-2)}
 .fd-bar-name a,.fd-table tbody th a{color:inherit}
+.fd-facts th{width:38%;font-weight:600;color:var(--ink-2);text-align:left}
+.fd-facts td{text-align:left}
+.fd-row-focus{background:#f6eed3}
