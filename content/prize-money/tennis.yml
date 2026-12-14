@@ -22,8 +22,12 @@
   notes:
     - The 2027 prize money has not been announced. It is normally confirmed shortly before The Championships begin on 28 June 2027.
   history:
-    - {year: "2025", total: 53500000}
-    - {year: "2026", total: 64200000, winner: 3600000}
+    - {year: "2024", total: 50000000, winner: 2700000, basis: official}
+    - {year: "2025", total: 53500000, winner: 3000000, basis: reported}
+    - {year: "2026", total: 64200000, winner: 3600000, basis: official}
+  history_sources:
+    - {title: "Wimbledon, official 2024 prize money schedule", url: "https://wimbledon.com/pdf/Wimbledon_Prize_Money_2024.pdf"}
+    - {title: "Wimbledon, record prize money fund for 2026", url: "https://www.wimbledon.com/en_GB/news/record-prize-money-fund-for-the-championships-2026"}
   sources:
     - {title: "LTA, Wimbledon prize money (2026 figures)", url: "https://www.lta.org.uk/fan-zone/grand-slam/wimbledon-championships/wimbledon-prize-money-2026/"}
   related: []
@@ -50,8 +54,10 @@
     - {label: "Second qualifying round", amount: 57000}
     - {label: "First qualifying round", amount: 40500}
   history:
-    - {year: "2025", total: 96500000}
-    - {year: "2026", total: 111500000, winner: 4150000}
+    - {year: "2025", total: 96500000, basis: official}
+    - {year: "2026", total: 111500000, winner: 4150000, basis: official}
+  history_sources:
+    - {title: "Australian Open, record A$111.5 million prize pool", url: "https://ausopen.com/articles/news/australian-open-announces-record-1115-million-prize-pool"}
   sources:
     - {title: "Australian Open, record A$111.5 million prize pool and payout schedule", url: "https://ausopen.com/articles/news/australian-open-announces-record-1115-million-prize-pool"}
   related:

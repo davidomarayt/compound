@@ -76,3 +76,4 @@
 .pm-key{display:inline-flex;align-items:center;gap:6px}
 .pm-sw{display:inline-block;width:12px;height:12px;border-radius:3px}
 .pm-sw-total{background:var(--pitch-2)}.pm-sw-winner{background:#c9a14a}
+.pm-bar-total.pm-reported{fill:#8fb09f}.pm-sw-reported{background:#8fb09f}
