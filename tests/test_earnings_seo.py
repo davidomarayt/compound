@@ -92,13 +92,13 @@ def test_full_year_report_not_turned_into_a_fake_q4():
 
 def test_oracle_profile_uses_sec_verified_fy2027_label():
     report = load_company_report(ROOT / "content", "ORCL")
-    assert report["latest_label"] == "FY2027 Q1"
+    assert report["latest_label"] == "FY2027 Q2"
     label = fiscal_period_display(report)
-    assert label["display"] == "Q1 FY2027"
-    assert label["title_calendar"] == " (August 2026)"
+    assert label["display"] == "Q2 FY2027"
+    assert label["title_calendar"] == " (November 2026)"
     output = build_earnings_seo({"symbol": "ORCL"}, report)
-    assert "Oracle Q1 FY2027 Earnings (August 2026)" in output["title"]
-    assert "Quarter ended 31 August 2026" in output["period_subtitle"]
+    assert "Oracle Q2 FY2027 Earnings (November 2026)" in output["title"]
+    assert "Quarter ended 30 November 2026" in output["period_subtitle"]
 
 
 def test_same_calendar_and_fiscal_year_does_not_repeat_year_in_title():

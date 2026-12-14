@@ -2,33 +2,37 @@
   "cik": 1730168,
   "company": "Broadcom",
   "latest": {
-    "accession": "0001730168-26-000080",
-    "filed": "2026-09-10",
-    "form": "10-Q",
-    "fp": "Q3",
     "fy": 2026,
+    "fp": "FY",
+    "period_end": "2026-11-01",
+    "filed": "2026-12-09",
+    "form": "8-K",
+    "accession": "0001730168-26-000089",
+    "source": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+    "notes": [
+      "Fiscal 2026 (year ended 1 November 2026) figures are from Broadcom's 9 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the audited Form 10-K has not yet been filed.",
+      "Fourth-quarter revenue was $35,442 million (prior year $18,015 million), GAAP net income $15,719 million (prior year $8,518 million) and GAAP diluted EPS $3.22 (prior year $1.74). GAAP figures only; non-GAAP measures are not used."
+    ],
     "metrics": {
-      "diluted_eps": {
-        "current": 2.68,
-        "prior_year": 0.85,
-        "tag": "us-gaap:EarningsPerShareDiluted",
-        "unit": "USD/shares"
+      "revenue": {
+        "current": 106531000000,
+        "prior_year": 63887000000,
+        "unit": "USD",
+        "tag": "SEC Exhibit reported GAAP revenue"
       },
       "net_income": {
-        "current": 13088000000,
-        "prior_year": 4140000000,
-        "tag": "us-gaap:ProfitLoss",
-        "unit": "USD"
+        "current": 45466000000,
+        "prior_year": 23126000000,
+        "unit": "USD",
+        "tag": "SEC Exhibit reported GAAP net_income"
       },
-      "revenue": {
-        "current": 29591000000,
-        "prior_year": 15952000000,
-        "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
-        "unit": "USD"
+      "diluted_eps": {
+        "current": 9.31,
+        "prior_year": 4.77,
+        "unit": "USD/shares",
+        "tag": "SEC Exhibit reported GAAP diluted_eps"
       }
-    },
-    "period_end": "2026-08-02",
-    "source": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
+    }
   },
   "periods": [
     {
@@ -117,9 +121,42 @@
       },
       "period_end": "2026-08-02",
       "source": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
+    },
+    {
+      "fy": 2026,
+      "fp": "FY",
+      "period_end": "2026-11-01",
+      "filed": "2026-12-09",
+      "form": "8-K",
+      "accession": "0001730168-26-000089",
+      "source": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+      "notes": [
+        "Fiscal 2026 (year ended 1 November 2026) figures are from Broadcom's 9 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the audited Form 10-K has not yet been filed.",
+        "Fourth-quarter revenue was $35,442 million (prior year $18,015 million), GAAP net income $15,719 million (prior year $8,518 million) and GAAP diluted EPS $3.22 (prior year $1.74). GAAP figures only; non-GAAP measures are not used."
+      ],
+      "metrics": {
+        "revenue": {
+          "current": 106531000000,
+          "prior_year": 63887000000,
+          "unit": "USD",
+          "tag": "SEC Exhibit reported GAAP revenue"
+        },
+        "net_income": {
+          "current": 45466000000,
+          "prior_year": 23126000000,
+          "unit": "USD",
+          "tag": "SEC Exhibit reported GAAP net_income"
+        },
+        "diluted_eps": {
+          "current": 9.31,
+          "prior_year": 4.77,
+          "unit": "USD/shares",
+          "tag": "SEC Exhibit reported GAAP diluted_eps"
+        }
+      }
     }
   ],
   "source_type": "US SEC XBRL; no analyst estimates",
   "ticker": "AVGO",
-  "updated": "2026-11-07"
+  "updated": "2026-12-14"
 }
