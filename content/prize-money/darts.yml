@@ -17,6 +17,22 @@
     - {label: "Third-round losers", amount: 35000, count: 16}
     - {label: "Second-round losers", amount: 25000, count: 32}
     - {label: "First-round losers", amount: 15000, count: 64}
+  history:
+    - {year: "2017", total: 1650000, winner: 350000, champion: "Michael van Gerwen", basis: reported}
+    - {year: "2018", total: 1800000, winner: 400000, champion: "Rob Cross", basis: reported}
+    - {year: "2019", total: 2500000, winner: 500000, champion: "Michael van Gerwen", basis: reported}
+    - {year: "2020", winner: 500000, champion: "Peter Wright", basis: reported}
+    - {year: "2021", winner: 500000, champion: "Gerwyn Price", basis: reported}
+    - {year: "2022", winner: 500000, champion: "Peter Wright", basis: reported}
+    - {year: "2023", winner: 500000, champion: "Michael Smith", basis: reported}
+    - {year: "2024", winner: 500000, champion: "Luke Humphries", basis: reported}
+    - {year: "2025", winner: 500000, champion: "Luke Littler", basis: reported}
+    - {year: "2026", total: 5000000, winner: 1000000, champion: "Luke Littler", basis: official}
+  history_sources:
+    - {title: "PDC, 2026/27 World Darts Championship field and prize fund", url: "https://help.pdc.tv/news/2026/november/30/2026-27-paddy-power-world-darts-championship-field-confirmed/"}
+    - {title: "ESPN, World Darts Championship prize money and all-time stats", url: "https://zyzjpl2.pages.dev/darts/story/_/id/46554316/what-pdc-world-darts-championship-2025-2026-prize-money-all-stats-luke-littler-nine-darter"}
+    - {title: "Salary Sport, PDC World Championship prize money", url: "https://salarysport.com/darts/pdc-world-championship/prize-money/"}
+    - {title: "Wikipedia, PDC World Darts Championship", url: "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship"}
   sources:
     - {title: "PDC, 2026/27 World Darts Championship field and prize fund", url: "https://help.pdc.tv/news/2026/november/30/2026-27-paddy-power-world-darts-championship-field-confirmed/"}
     - {title: "PDC, ranking rules and prize fund breakdowns", url: "https://tickets.pdc.tv/rankings/pdc-rankings-rules"}
