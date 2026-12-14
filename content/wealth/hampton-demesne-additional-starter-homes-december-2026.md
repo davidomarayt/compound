@@ -22,10 +22,10 @@ tags:
 - affordable-purchase
 - fingal
 - balbriggan
-hero_image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Balbriggan_-_aerial_-_2025-08-16_01.jpg/1280px-Balbriggan_-_aerial_-_2025-08-16_01.jpg
-hero_image_alt: An aerial view of Balbriggan harbour and town on 16 August 2025. Archival location photograph, not a view of the homes offered at Hampton Demesne.
-hero_image_credit: 瑞丽江的河水 / Wikimedia Commons. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Archival photograph, 16 August 2025. Resized and cropped for display under the same licence.
-hero_image_source: https://commons.wikimedia.org/wiki/File:Balbriggan_-_aerial_-_2025-08-16_01.jpg
+hero_image_url: https://lda.ie/uploads/images/_affordableImage/Hampton_Exterior-CGI-Crop-02.jpg
+hero_image_alt: Official architectural CGI of the contemporary two-storey homes planned at Hampton Demesne, Balbriggan.
+hero_image_credit: Land Development Agency (LDA). Official Hampton Demesne development CGI; used as an illustrative image.
+hero_image_source: https://lda.ie/homes/lda-affordable-purchase/hampton-demesne
 sources:
 - title: 'Starter Home Supports: listing publication date and coming-soon status, checked 2 December 2026'
   url: https://newstarterhomes.ie/
@@ -41,11 +41,6 @@ sources:
   url: https://newstarterhomes.ie/starter-home-purchase/faq/
 - title: 'Revenue: Help to Buy qualifying property, including full open market value'
   url: https://www.revenue.ie/en/property/help-to-buy-incentive/what-type-of-property-qualifies.aspx
-image: /static/images/evergreen/hampton-demesne-additional-starter-homes-december-2026.jpg
-image_alt: An aerial view of Balbriggan harbour and town on 16 August 2025. Archival location photograph, not a view of the homes offered at Hampton Demesne.
-image_credit: 瑞丽江的河水 / Wikimedia Commons. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Archival photograph, 16 August 2025. Resized and cropped for display under the same licence.
-image_source: https://commons.wikimedia.org/wiki/File:Balbriggan_-_aerial_-_2025-08-16_01.jpg
-social_image: /static/images/evergreen/hampton-demesne-additional-starter-homes-december-2026.jpg
 ---
 Applications for **15 additional Starter Homes at Hampton Demesne in Balbriggan** are scheduled to open at **noon on Wednesday 2 December**. The [official listing, added on 1 December](https://newstarterhomes.ie/), advertises a starting price of €370,000. For a household considering an application, the useful comparison is between that buyer price, the home's market value and the council's equity share.
 
@@ -97,4 +92,4 @@ Eligible applications are prioritised by submission time and date, with househol
 
 Then test the mortgage payment against normal household spending and a higher-rate scenario using the [mortgage calculator](/mortgage-calculator/). Our [buying-a-home budget guide](/wealth/buying-home-budget-deposit-ireland/) covers the wider cash plan, while the [first-time-buyer supports guide](/wealth/first-time-buyer-supports-ireland/#compare-buying-routes) compares council affordable purchase with other routes. Use the actual council offer when refining the numbers.
 
-*Cover: Balbriggan harbour and town, photographed on 16 August 2025 by 瑞丽江的河水, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Balbriggan_-_aerial_-_2025-08-16_01.jpg). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); resized and cropped for display under the same licence. This archival location photograph does not show the homes offered at Hampton Demesne.*
+*Cover: Official Hampton Demesne architectural CGI, supplied by the [Land Development Agency](https://lda.ie/homes/lda-affordable-purchase/hampton-demesne). The image is an illustration of the development, not a photograph of completed homes.*

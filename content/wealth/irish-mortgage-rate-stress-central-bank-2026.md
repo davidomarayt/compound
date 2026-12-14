@@ -26,7 +26,7 @@ hero_image_credit: Metro Centric / Wikimedia Commons, CC BY 2.0. Photograph take
 hero_image_source: https://commons.wikimedia.org/wiki/File:Central_Bank_of_Ireland_New_HQ.jpg
 require_pinned_hero: true
 sources:
-- title: Central Bank of Ireland — Financial Stability Review 2026:II
+- title: "Central Bank of Ireland — Financial Stability Review 2026:II"
   url: https://www.centralbank.ie/docs/default-source/publications/financial-stability-review/financial-stability/financial-stability-review-2026-ii.pdf
 - title: Central Bank of Ireland — Financial Stability Review press release, 19 November 2026
   url: https://www.centralbank.ie/news/article/press-release-central-bank-of-irelands-financial-stability-review-19-november-2026

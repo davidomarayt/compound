@@ -1,4 +1,5 @@
 # Builds the static site from content/ and publishes it to GitHub Pages whenever an article is
+# YAML source titles in article front matter must be quoted when they contain colon-space.
 # committed to the publishing branch. The bot's DEPLOY_COMMAND does the commit and push; this does
 # the rest. Enable once in the repo: Settings -> Pages -> Source: GitHub Actions.
 name: site
@@ -372,8 +373,9 @@ jobs:
           grep -Fq '/static/home-hubs.js?v=2' public/index.html
           test "$(grep -o 'class="home-hub-card"' public/index.html | wc -l)" -eq 4
           test "$(grep -o 'data-home-hub="' public/index.html | wc -l)" -eq 8
-          grep -Fq 'Finance &amp; Investing' public/index.html
-          grep -Fq 'Research. Invest. Build.' public/index.html
+          grep -Fq 'aria-label="News"' public/index.html
+          grep -Fq 'href="/news/">Explore news' public/index.html
+                    grep -Fq 'Research. Invest. Build.' public/index.html
           grep -Fq 'finance-desk-grid' public/index.html
           for slug in wealth compound-interest-calculator insurance pia stocks wealth/earnings wealth/how-to-start-investing-in-ireland health-insurance-cost-comparison-calculator; do
             test -s "public/$slug/index.html"

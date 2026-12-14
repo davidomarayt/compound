@@ -76,7 +76,10 @@ def parse(path: Path) -> tuple[dict[str, Any], str, re.Match[str]]:
     match = FRONT.match(raw)
     if not match:
         raise ValueError(f"{path} has no YAML front matter")
-    meta = yaml.safe_load(match.group(1)) or {}
+    try:
+        meta = yaml.safe_load(match.group(1)) or {}
+    except yaml.YAMLError as exc:
+        raise ValueError(f"Invalid YAML front matter in {path}: {exc}") from exc
     return meta, raw, match
 
 

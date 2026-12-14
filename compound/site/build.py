@@ -1190,15 +1190,15 @@ def related(article: Article, all_articles: list[Article], n: int = 3) -> list[A
     return selected
 
 
-def select_latest_finance_articles(articles: list, limit: int = 3) -> list:
+def select_latest_finance_articles(articles: list, limit: int = 4) -> list:
     """Display the newest Wealth articles, regardless of their publishing workflow.
 
-    Include news and company research; exclude archived per-quarter earnings pages.
+    Include Wealth and company research; exclude news-tagged and archived quarterly pages.
     The incoming collection contains published articles loaded for the live site.
     """
     eligible = (
         article for article in articles
-        if article.pillar == "wealth" and "automated-earnings" not in article.tags
+        if article.pillar == "wealth" and "automated-earnings" not in article.tags and "news" not in article.tags
     )
     return sorted(eligible, key=lambda article: (article.date, article.slug), reverse=True)[:limit]
 
