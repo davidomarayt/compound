@@ -1,6 +1,6 @@
 # Compound.ie — Master Content and Title Register
 
-Snapshot: 2026-12-13 | Source: publishing branch
+Snapshot: 2026-12-14 | Source: publishing branch
 
 PURPOSE: Check this register before creating a new article, guide or calculator. Search by exact title, keyword, synonym and reader intent. If the topic is already answered, update its canonical page instead of publishing an SEO duplicate.
 
@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 790
+- Published editorial articles and guides: 795
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -120,7 +120,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 589
+## Wealth articles and guides — 592
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -331,6 +331,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Ireland Plans €682m Cut in Refugee and Asylum Accommodation Spending in Budget 2027](https://compound.ie/news/ireland-migration-accommodation-682m-budget-2027/)
 - [Ireland Reports the Most Payment Fraud Attempts in the Euro Area, and Cash Is Getting Harder to Reach](https://compound.ie/news/ecb-space-2026-ireland-cash-cards-fraud/)
 - [Ireland's 40% tax band starts at €44,000 — how that really compares with Europe](https://compound.ie/news/ireland-40-percent-tax-rate-threshold-europe/)
+- [Ireland's Corporation Tax Windfall: 10 Companies Accounted for 56% of 2025 Receipts](https://compound.ie/news/ireland-corporation-tax-dependency-big-tech-2026/)
 - [Ireland's Triple Lock: Dáil votes 89–76 to remove UN requirement](https://compound.ie/news/triple-lock-dail-vote-ireland-december-2026/)
 - [Ireland's Typical First-Time Buyer Now Has €82,600 Income and Is 36](https://compound.ie/news/first-time-buyers-ireland-income-age-help-to-buy-2024/)
 - [Ireland's Wage Bill Reached €165.2bn — but That Is Not a 4.4% Pay Rise](https://compound.ie/news/ireland-wage-bill-2025-pay-rise-meaning/)
@@ -555,6 +556,8 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [The Typical Irish Household Is Worth €438,000, Not €724,000. Renters Average €85,000](https://compound.ie/news/irish-household-wealth-median-q2-2026/)
 - [Thermo Fisher Earnings: Stronger Growth, Better Margins—and a Cash-Flow Test](https://compound.ie/wealth/thermo-fisher-earnings-organic-growth-cash-flow/)
 - [Thousands may be due PAYE refunds — but 2022 claims expire this December](https://compound.ie/news/paye-tax-refunds-2025-unclaimed-november-2026/)
+- [Tipperary Producer Lands €3m Tesco Deal, Supporting 70 Jobs and 1,400 Dairy Farming Families](https://compound.ie/news/tipperary-producer-tesco-3m-deal/)
+- [Trinity College Dublin cyberattack: What happened, which services are back and are exams going ahead?](https://compound.ie/news/trinity-college-dublin-cyberattack-december-2026/)
 - [Two Irish couples earn €100,000. Why can their take-home pay differ by €9,556?](https://compound.ie/news/one-income-vs-two-incomes-ireland-2027/)
 - [Tyson’s Chicken Earned $1.75 Billion. Can It Carry Beef’s $1.22 Billion Loss?](https://compound.ie/wealth/tyson-chicken-beef-segment-profit/)
 - [Uber’s Audience Is Growing. Is the Platform Finally Showing Operating Leverage?](https://compound.ie/wealth/uber-audience-growth-operating-leverage/)
@@ -743,7 +746,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Workplace stress in Ireland: new study finds job design matters for wellbeing](https://compound.ie/news/workplace-stress-ireland-job-design-wellbeing-2026/)
 - [Your Commute Could Be Costing You 10 Days a Year](https://compound.ie/life/commute-time-ireland-hidden-cost/)
 
-## Sport articles and guides — 74
+## Sport articles and guides — 76
 
 - [Alex Dunne to IndyCar? What could the Irish F2 champion earn in America?](https://compound.ie/sport/formula-1/alex-dunne-indycar-earnings-prize-money-2027/)
 - [Alex Dunne wins F2: how much prize money does the 2026 champion get?](https://compound.ie/sport/formula-1/alex-dunne-f2-champion-prize-money-2026/)
@@ -756,9 +759,10 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Do GAA Players Get Paid? Amateur Status, Expenses and Player Grants](https://compound.ie/sport/gaa/do-gaa-players-get-paid/)
 - [Do Tennis Players Get a Guaranteed Salary? ATP Baseline Explained](https://compound.ie/sport/tennis/atp-baseline-minimum-earnings/)
 - [F1 Constructors’ Championship 2026 Prize Money: What Each Position Means](https://compound.ie/sport/formula-1/f1-prize-money-2026/)
-- [F1 Cost Cap 2026 Explained: The $215 Million Team Limit](https://compound.ie/sport/formula-1/f1-cost-cap-2026-explained/)
+- [F1 Cost Cap 2026 and 2027 Explained: The $215 Million Team Limit](https://compound.ie/sport/formula-1/f1-cost-cap-2026-explained/)
 - [F1 driver salaries 2026: how much are Formula 1 drivers reportedly paid?](https://compound.ie/sport/formula-1/f1-driver-salaries-2026/)
 - [FA Cup Prize Money 2026/27: What Is a Cup Run Worth?](https://compound.ie/sport/football/fa-cup-prize-money-2026-27/)
+- [Floyd Schofield vs Jose Valenzuela: WBA Sets $150,000 Minimum Purse Bid](https://compound.ie/sport/boxing/schofield-valenzuela-wba-purse-bid-2026/)
 - [GAA County Finances 2026: Cork’s €16.9m Revenue and Donegal’s Surplus](https://compound.ie/sport/gaa/gaa-county-finances-2026/)
 - [GAA Season Ticket Prices 2027: Football, Hurling and Club+ Costs](https://compound.ie/sport/gaa/gaa-season-ticket-prices-2027/)
 - [Grant Thornton Invitational 2026 Prize Money: Full $4.1 Million Payout Table](https://compound.ie/sport/golf/grant-thornton-invitational-prize-money-2026/)
@@ -793,6 +797,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Manchester City's £300m Etihad Campus: Can the Expansion Pay Off?](https://compound.ie/sport/football/manchester-city-etihad-campus-expansion-economics/)
 - [Manchester United avoid Leipzig forfeit risk: what is €2.1 million in Champions League prize money worth?](https://compound.ie/sport/football/manchester-united-rb-leipzig-forfeit-prize-money/)
 - [Manchester United Matchday Revenue: How Much Does Old Trafford Make?](https://compound.ie/sport/football/manchester-united-matchday-revenue/)
+- [Manchester United Q1 2026/27 Results: Champions League Revenue Rises but Loss Widens](https://compound.ie/sport/football/manchester-united-q1-2026-27-results/)
 - [Manchester United Revenue 2026: Broadcasting Growth Hides a Sponsorship Drop](https://compound.ie/sport/football/manchester-united-revenue-2026/)
 - [Manchester United Saudi Takeover: $10 Billion Valuation as MANU Shares Jump](https://compound.ie/sport/football/manchester-united-saudi-takeover/)
 - [Manchester United Wage Bill: What the £302 Million Staff Cost Really Includes](https://compound.ie/sport/football/manchester-united-wage-bill/)

@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-13",
+  "snapshot_date": "2026-12-14",
   "source": "Compound.ie GitHub publishing files",
   "sections": {
     "articles": [
@@ -3441,7 +3441,7 @@
         "status": "published"
       },
       {
-        "title": "F1 Cost Cap 2026 Explained: The $215 Million Team Limit",
+        "title": "F1 Cost Cap 2026 and 2027 Explained: The $215 Million Team Limit",
         "url": "/sport/formula-1/f1-cost-cap-2026-explained/",
         "source": "content/sport/f1-cost-cap-2026-explained.md",
         "kind": "Editorial article / guide",
@@ -3602,6 +3602,26 @@
           "mortgage rates",
           "cashback",
           "home buying"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Floyd Schofield vs Jose Valenzuela: WBA Sets $150,000 Minimum Purse Bid",
+        "url": "/sport/boxing/schofield-valenzuela-wba-purse-bid-2026/",
+        "source": "content/sport/schofield-valenzuela-wba-purse-bid-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Sport",
+        "slug": "schofield-valenzuela-wba-purse-bid-2026",
+        "date": "2026-12-14",
+        "reviewed": "",
+        "tags": [
+          "boxing",
+          "boxing-finance",
+          "fight-purse",
+          "WBA",
+          "Floyd-Schofield",
+          "Jose-Valenzuela",
+          "news"
         ],
         "status": "published"
       },
@@ -5708,6 +5728,29 @@
         "status": "published"
       },
       {
+        "title": "Ireland's Corporation Tax Windfall: 10 Companies Accounted for 56% of 2025 Receipts",
+        "url": "/news/ireland-corporation-tax-dependency-big-tech-2026/",
+        "source": "content/wealth/ireland-corporation-tax-dependency-big-tech-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ireland-corporation-tax-dependency-big-tech-2026",
+        "date": "2026-12-13",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "corporation-tax",
+          "big-tech",
+          "multinational-companies",
+          "public-finances",
+          "economy",
+          "apple",
+          "microsoft",
+          "pharmaceuticals"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Ireland's Triple Lock: Dáil votes 89–76 to remove UN requirement",
         "url": "/news/triple-lock-dail-vote-ireland-december-2026/",
         "source": "content/wealth/triple-lock-dail-vote-ireland-december-2026.md",
@@ -7165,6 +7208,25 @@
           "manchester-united",
           "old-trafford",
           "club-finances",
+          "original-research"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Manchester United Q1 2026/27 Results: Champions League Revenue Rises but Loss Widens",
+        "url": "/sport/football/manchester-united-q1-2026-27-results/",
+        "source": "content/sport/manchester-united-q1-2026-27-results.md",
+        "kind": "Editorial article / guide",
+        "category": "Sport",
+        "slug": "manchester-united-q1-2026-27-results",
+        "date": "2026-12-14",
+        "reviewed": "",
+        "tags": [
+          "football-finance",
+          "manchester-united",
+          "premier-league",
+          "club-finances",
+          "quarterly-results",
           "original-research"
         ],
         "status": "published"
@@ -11444,6 +11506,49 @@
         "tags": [
           "medicines",
           "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Tipperary Producer Lands €3m Tesco Deal, Supporting 70 Jobs and 1,400 Dairy Farming Families",
+        "url": "/news/tipperary-producer-tesco-3m-deal/",
+        "source": "content/wealth/tipperary-producer-tesco-3m-deal.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "tipperary-producer-tesco-3m-deal",
+        "date": "2026-12-14",
+        "reviewed": "2026-12-14",
+        "tags": [
+          "news",
+          "ireland",
+          "business",
+          "tesco",
+          "food-and-drink",
+          "manufacturing",
+          "dairy",
+          "jobs",
+          "exports",
+          "tipperary"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Trinity College Dublin cyberattack: What happened, which services are back and are exams going ahead?",
+        "url": "/news/trinity-college-dublin-cyberattack-december-2026/",
+        "source": "content/wealth/trinity-college-dublin-cyberattack-december-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "trinity-college-dublin-cyberattack-december-2026",
+        "date": "2026-12-14",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "education",
+          "cybersecurity",
+          "cyberattack",
+          "Trinity College Dublin",
+          "students"
         ],
         "status": "published"
       },
