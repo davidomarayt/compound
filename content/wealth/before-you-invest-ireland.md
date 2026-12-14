@@ -63,7 +63,7 @@ Cash has a job.
 
 Money that may be needed soon should prioritise certainty and access. Long-term money can accept more short-term volatility because it has time to recover.
 
-That distinction matters more than whether one savings account pays a few tenths of a percentage point more than another.
+That distinction matters more than whether one savings account pays a few tenths of a percentage point more than another. It is still worth checking what your cash earns: most of the recent growth in Irish household deposits sits in overnight accounts averaging 0.23% (see [what Irish households' deposits earn](/news/irish-household-deposits-october-2026/)).
 
 A useful way to divide money is by **time to use**, not by excitement:
 
