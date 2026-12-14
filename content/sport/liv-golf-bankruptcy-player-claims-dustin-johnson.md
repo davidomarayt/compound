@@ -54,18 +54,20 @@ The figures come from a list of the largest unsecured claims shared by the Finan
 
 These are the largest claims filed by individuals on the list, in the order reported:
 
-| Claimant | Claim filed (US$) | Approx. EUR | Filed |
-|---|---|---|---|
-| Dustin Johnson | $42,805,000 | ≈ €39.6m | 10 Dec 2026 |
-| Talor Gooch | $24,982,850 | ≈ €23.1m | 11 Dec 2026 |
-| Cameron Smith | $23,732,850 | ≈ €21.9m | 11 Dec 2026 |
-| Byeong Hun (Ben) An | $19,482,850 | ≈ €18.0m | 11 Dec 2026 |
-| Tom McKibbin | $17,447,356 | ≈ €16.1m | 10 Dec 2026 |
-| Bryson DeChambeau | $14,951,916.04 | ≈ €13.8m | 11 Dec 2026 |
-| Tyrrell Hatton | $14,000,000 | ≈ €12.9m | 10 Dec 2026 |
-| Michael La Sasso | $10,500,000 | ≈ €9.7m | 10 Dec 2026 |
-| Bubba Watson | $8,575,136.35 | ≈ €7.9m | 10 Dec 2026 |
-| **Total of these nine** | **$176,477,958.39** | **≈ €163.1m** | |
+| Claimant | Claim (US$) | Approx. EUR |
+|---|---:|---:|
+| Dustin Johnson | $42,805,000 | ≈ €39.6m |
+| Talor Gooch | $24,982,850 | ≈ €23.1m |
+| Cameron Smith | $23,732,850 | ≈ €21.9m |
+| Byeong Hun (Ben) An | $19,482,850 | ≈ €18.0m |
+| Tom McKibbin | $17,447,356 | ≈ €16.1m |
+| Bryson DeChambeau | $14,951,916 | ≈ €13.8m |
+| Tyrrell Hatton | $14,000,000 | ≈ €12.9m |
+| Michael La Sasso | $10,500,000 | ≈ €9.7m |
+| Bubba Watson | $8,575,136 | ≈ €7.9m |
+| **Total of these nine** | **$176,477,958** | **≈ €163.1m** |
+
+Johnson, McKibbin, Hatton, La Sasso and Watson filed on 10 December. Gooch, Smith, An and DeChambeau filed on 11 December, the final day. Amounts are rounded to the nearest dollar.
 
 Michael La Sasso is listed among individual claimants. The published list does not say whether his claim relates to a player contract.
 
