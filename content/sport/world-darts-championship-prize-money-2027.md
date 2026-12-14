@@ -86,3 +86,4 @@ Follow our [Darts finance section](/sport/darts/) for more analysis of the profe
 - [Luke Littler earnings in 2026: what his £2.95m darts ranking money means](/sport/darts/luke-littler-earnings-2026/)
 - [PDC Order of Merit Explained: Prize Money, Rankings and the 104-Week Rule](/sport/darts/pdc-order-of-merit-how-it-works/)
 - [PDC Q-School 2027 Cost: Entry Fees and the Price of Becoming a Professional Darts Player](/sport/darts/pdc-q-school-cost-2027/)
+- [World Darts Championship in the sport prize money database](/sport/prize-money/darts/world-darts-championship/)

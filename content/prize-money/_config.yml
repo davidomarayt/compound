@@ -1,0 +1,39 @@
+# Prize money database config. Euro rates are ECB reference rates (1 EUR = N currency).
+checked: 2026-12-14
+rates:
+  GBP: {rate: 0.83670, date: 2026-12-07}
+  USD: {rate: 1.0801, date: 2026-12-04}
+  AUD: {rate: 1.64820, date: 2026-12-07}
+  EUR: {rate: 1.0, date: 2026-12-14}
+rate_source: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html
+sports:
+  golf:
+    label: Golf
+    headline: Prize money for the golf majors and tour events.
+    description: Golf prize money by tournament, with the winner's cheque, the full payout ladder and the source for every figure.
+    related_category: /sport/golf/
+  tennis:
+    label: Tennis
+    headline: Grand Slam prize money, round by round.
+    description: Tennis prize money for the Grand Slams, with singles payouts for every round and the source for every figure.
+    related_category: /sport/tennis/
+  football:
+    label: Football
+    headline: Cup prize money in football.
+    description: Football prize money by competition, with the payout for each round and the source for every figure.
+    related_category: /sport/football/
+  darts:
+    label: Darts
+    headline: PDC prize funds and payouts.
+    description: Darts prize money for the biggest PDC events, with payouts by finishing position and the source for every figure.
+    related_category: /sport/darts/
+  snooker:
+    label: Snooker
+    headline: Snooker prize money by round.
+    description: Snooker prize money for the major ranking and invitational events, with the payout for every round.
+    related_category: /sport/
+  american-football:
+    label: American football
+    headline: NFL playoff and Super Bowl pay.
+    description: What NFL players are paid for each playoff round and the Super Bowl, with the source for every figure.
+    related_category: /sport/american-football/

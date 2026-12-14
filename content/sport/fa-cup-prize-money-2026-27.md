@@ -83,3 +83,4 @@ Euro figures are approximate, using the [ECB reference rate for 7 December 2026]
 - [Arsenal Received £198.1m From the Premier League in 2025/26: How the Payments Work](/sport/football/arsenal-premier-league-central-payments-2025-26/)
 - [Jeff Bezos-backed consortium wins approval for £2bn Liverpool investment](/sport/football/liverpool-jeff-bezos-investment-approved-2026/)
 - [January Transfer Window 2027: How Much Can Premier League Clubs Spend?](/sport/football/january-transfer-window-2027-spending-rules/)
+- [FA Cup prize money in the sport prize money database](/sport/prize-money/football/fa-cup/)

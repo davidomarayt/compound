@@ -1,0 +1,14 @@
+.pm-page{max-width:880px;margin:0 auto;padding:0 1rem 2rem}
+.pm-head h1{margin:.2em 0}
+.pm-answer{font-size:1.15rem;line-height:1.5}
+.pm-key{display:flex;flex-wrap:wrap;gap:1rem 2rem;margin:1rem 0}
+.pm-key div{min-width:8rem}.pm-key dt{font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;opacity:.7}
+.pm-key dd{margin:0;font-size:1.4rem;font-weight:700}.pm-key small{display:block;font-size:.8rem;font-weight:400;opacity:.7}
+.pm-table-wrap{overflow-x:auto}
+.pm-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.pm-table th,.pm-table td{padding:.55rem .6rem;border-bottom:1px solid rgba(128,128,128,.3);text-align:left;vertical-align:top}
+.pm-table thead th{font-size:.8rem;text-transform:uppercase;letter-spacing:.04em}
+.pm-table .num{text-align:right;white-space:nowrap}
+.pm-table tbody th{font-weight:600}
+.pm-note{font-size:.88rem;opacity:.8}
+.pm-sources li{margin:.3rem 0}

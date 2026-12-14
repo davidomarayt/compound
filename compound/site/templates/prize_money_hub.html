@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block head_title %}Sport prize money database | Compound Sport{% endblock %}
+{% block meta %}<meta name="description" content="Prize money for golf, tennis, football, darts, snooker and the NFL. Winner's payouts, total prize funds and every figure sourced and dated.">{% endblock %}
+{% block head %}
+<link rel="canonical" href="{{ site_url }}{{ hub.url }}">
+<meta property="og:title" content="Sport prize money database | Compound Sport"><meta property="og:description" content="Prize money by sport and event, with the winner's payout, full payout tables and sources."><meta property="og:url" content="{{ site_url }}{{ hub.url }}"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"Sport prize money database","url":site_url ~ hub.url,"inLanguage":"en-IE","dateModified":hub.checked},{"@type":"Dataset","name":"Sport prize money by event","description":"Prize money by sport and event, with the source and edition of every figure.","url":site_url ~ hub.url,"dateModified":hub.checked,"creator":{"@type":"Organization","name":"Compound","url":site_url},"license":"https://creativecommons.org/licenses/by/4.0/","isAccessibleForFree":true},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":site_url ~ "/"},{"@type":"ListItem","position":2,"name":"Sport","item":site_url ~ "/sport/"},{"@type":"ListItem","position":3,"name":"Prize money","item":site_url ~ hub.url}]}]}|tojson }}</script>
+{% endblock %}
+{% block post_styles %}<link rel="stylesheet" href="/static/sport.css?v=2"><link rel="stylesheet" href="/static/prize-money.css?v=1">{% endblock %}
+{% block content %}
+<nav class="breadcrumbs sport-breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/sport/">Sport</a><span aria-hidden="true">/</span><span>Prize money</span></nav>
+<article class="pm-page"><header class="pm-head"><p class="eyebrow">COMPOUND SPORT</p><h1>Sport prize money database</h1>
+<p class="pm-answer">How much do the winners of golf majors, Grand Slams, cups and tours earn? Every figure here comes from the organiser or governing body, with its edition, source and the date we checked it.</p>
+<dl class="pm-key"><div><dt>Events</dt><dd>{{ hub.events|length }}</dd></div><div><dt>Sports</dt><dd>{{ hub.sports|length }}</dd></div><div><dt>Last checked</dt><dd>{{ hub.checked }}</dd></div></dl></header>
+<div class="pm-table-wrap"><table class="pm-table" id="pm-all"><thead><tr><th scope="col">Event</th><th scope="col">Sport</th><th scope="col">Edition</th><th scope="col" class="num">Winner</th><th scope="col" class="num">Total</th></tr></thead><tbody>
+{% for e in hub.events %}<tr><th scope="row"><a href="{{ e.url }}">{{ e.name }}</a></th><td><a href="{{ e.sport_url }}">{{ e.sport_label }}</a></td><td>{{ e.edition }}</td><td class="num">{{ e.top_money }}</td><td class="num">{{ e.total_money or "–" }}</td></tr>{% endfor %}
+</tbody></table></div>
+<p class="pm-note">Amounts are in the event's own currency. Each event page gives approximate euro amounts using ECB reference rates. Prize money is before tax, agent fees and costs. More events are being added.</p>
+<h2>Browse by sport</h2>
+<ul class="pm-sports">{% for s in hub.sports %}<li><a href="{{ s.url }}">{{ s.label }}</a>: {{ s.events|length }} event{{ "s" if s.events|length != 1 }}. {{ s.headline }}</li>{% endfor %}</ul>
+<h2>How we get the numbers</h2>
+<p>We use the organiser's own announcement or the governing body's published schedule wherever one exists. Every figure carries its edition and source. Where a figure has not been announced for the next edition, we show the latest confirmed one and say so rather than guessing.</p>
+</article>
+{% with variant="home" %}{% include "_signup.html" %}{% endwith %}
+{% endblock %}

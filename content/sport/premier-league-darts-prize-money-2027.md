@@ -111,3 +111,4 @@ Yes. The 16 league-night winner bonuses of £10,000 each are included in the PDC
 - [How Much Could Josh Rock Win at the 2027 World Darts Championship?](/sport/darts/josh-rock-world-darts-championship-prize-money-2027/)
 - [Luke Littler earnings in 2026: what his £2.95m darts ranking money means](/sport/darts/luke-littler-earnings-2026/)
 - [PDC Order of Merit Explained: Prize Money, Rankings and the 104-Week Rule](/sport/darts/pdc-order-of-merit-how-it-works/)
+- [Premier League Darts in the sport prize money database](/sport/prize-money/darts/premier-league-darts/)

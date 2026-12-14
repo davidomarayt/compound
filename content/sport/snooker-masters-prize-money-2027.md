@@ -71,3 +71,4 @@ Euro figures are approximate, using the [ECB reference rate for 7 December 2026]
 - [Padel prize money 2027: how much do professional players earn?](/sport/business/padel-prize-money-2027/)
 - [Padel in Ireland: Rules, Courts, Costs & How to Start Playing](/life/padel-ireland/)
 - [How Much Money Does Women’s Sport Generate? The $3 Billion 2026 Forecast](/sport/business/womens-sport-revenue-2026/)
+- [Snooker Masters in the sport prize money database](/sport/prize-money/snooker/the-masters/)

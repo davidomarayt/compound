@@ -3,4 +3,5 @@
   {% for category in sport_sections %}
   <a href="{{ category.url }}" {% if section is defined and section.slug == category.slug %}aria-current="page"{% endif %}>{{ category.label }}</a>
   {% endfor %}
+  <a href="/sport/prize-money/">Prize money</a>
 </nav>

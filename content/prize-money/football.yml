@@ -1,0 +1,28 @@
+- slug: fa-cup
+  name: FA Cup
+  edition: "2026/27"
+  currency: GBP
+  checked: 2026-12-14
+  summary: The 2026/27 FA Cup winner receives £2.12m for winning the final, and the losing finalist receives £1.06m.
+  context: FA Cup prize money is paid per round, so a club's total depends on how far it goes. The table shows the fee for winning a tie and, where one is paid, for losing it.
+  rows_label: Round
+  columns: [winner, loser]
+  rows:
+    - {label: "Extra preliminary round", amount: 1125, loser: 375}
+    - {label: "Preliminary round", amount: 1444, loser: 481}
+    - {label: "First qualifying round", amount: 2250, loser: 750}
+    - {label: "Second qualifying round", amount: 3375, loser: 1125}
+    - {label: "Third qualifying round", amount: 5625, loser: 1875}
+    - {label: "Fourth qualifying round", amount: 9375, loser: 3125}
+    - {label: "First round proper", amount: 47750, loser: 15800}
+    - {label: "Second round proper", amount: 79500, loser: 21200}
+    - {label: "Third round proper", amount: 121500, loser: 26500}
+    - {label: "Fourth round proper", amount: 127000}
+    - {label: "Fifth round proper", amount: 238500}
+    - {label: "Quarter-final", amount: 477000}
+    - {label: "Semi-final", amount: 1060000, loser: 530000}
+    - {label: "Final", amount: 2120000, loser: 1060000}
+  sources:
+    - {title: "The FA, 2026/27 FA Cup prize fund", url: "https://www.thefa.com/competitions/thefacup/prize-fund"}
+  related:
+    - {title: "FA Cup prize money 2026/27", url: "/sport/football/fa-cup-prize-money-2026-27/"}

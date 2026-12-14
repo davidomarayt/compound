@@ -1,0 +1,47 @@
+- slug: world-darts-championship
+  name: PDC World Darts Championship
+  edition: "2026/27"
+  currency: GBP
+  total: 5000000
+  checked: 2026-12-14
+  summary: The 2026/27 PDC World Darts Championship has a £5m prize fund, and the champion receives £1m.
+  context: Every one of the 128 players is guaranteed at least £15,000, so even a first-round loss pays. The figures below are prize money per player.
+  rows_label: Finishing stage
+  rows:
+    - {label: "Champion", amount: 1000000, count: 1}
+    - {label: "Runner-up", amount: 400000, count: 1}
+    - {label: "Semi-final losers", amount: 200000, count: 2}
+    - {label: "Quarter-final losers", amount: 100000, count: 4}
+    - {label: "Fourth-round losers", amount: 60000, count: 8}
+    - {label: "Third-round losers", amount: 35000, count: 16}
+    - {label: "Second-round losers", amount: 25000, count: 32}
+    - {label: "First-round losers", amount: 15000, count: 64}
+  sources:
+    - {title: "PDC, 2026/27 World Darts Championship field and prize fund", url: "https://help.pdc.tv/news/2026/november/30/2026-27-paddy-power-world-darts-championship-field-confirmed/"}
+    - {title: "PDC, ranking rules and prize fund breakdowns", url: "https://tickets.pdc.tv/rankings/pdc-rankings-rules"}
+  related:
+    - {title: "World Darts Championship 2027 prize money", url: "/sport/darts/world-darts-championship-prize-money-2027/"}
+- slug: premier-league-darts
+  name: Premier League Darts
+  edition: "2027"
+  currency: GBP
+  total: 1400000
+  checked: 2026-12-14
+  summary: The 2027 Premier League Darts prize fund is £1.4m, and the winner receives £350,000.
+  context: The total includes £10,000 for each of the 16 league-night winners, and the season finishing awards. The 2027 season includes nights in Belfast and Dublin.
+  rows_label: Finishing position or award
+  rows:
+    - {label: "Winner", amount: 350000}
+    - {label: "Runner-up", amount: 175000}
+    - {label: "Semi-finalists (each)", amount: 110000, count: 2}
+    - {label: "Fifth", amount: 95000}
+    - {label: "Sixth", amount: 90000}
+    - {label: "Seventh", amount: 85000}
+    - {label: "Eighth", amount: 80000}
+    - {label: "Ninth", amount: 75000}
+    - {label: "Tenth", amount: 70000}
+    - {label: "Night winner (each of 16 nights)", amount: 10000, count: 16}
+  sources:
+    - {title: "PDC, 2027 rankings rules and prize-fund breakdown (10 December 2026)", url: "https://ui.pdc.tv/news/2026/december/10/2027-pdc-rankings-rules-confirmed/"}
+  related:
+    - {title: "Premier League Darts 2027 prize money", url: "/sport/darts/premier-league-darts-prize-money-2027/"}

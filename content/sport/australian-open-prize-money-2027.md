@@ -95,3 +95,4 @@ See the [Tennis finance homepage](/sport/tennis/) for more player-earnings and t
 - [Tennis prize money rankings 2026: ATP and WTA highest earners](/sport/tennis/tennis-prize-money-rankings-2026/)
 - [Do Tennis Players Get a Guaranteed Salary? ATP Baseline Explained](/sport/tennis/atp-baseline-minimum-earnings/)
 - [How Much Does It Cost to Be a Professional Tennis Player?](/sport/tennis/cost-of-being-professional-tennis-player/)
+- [Australian Open prize money table, all rounds](/sport/prize-money/tennis/australian-open/)

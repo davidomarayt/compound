@@ -1,0 +1,22 @@
+- slug: nfl-playoffs-super-bowl
+  name: NFL playoffs and Super Bowl (player pay)
+  edition: "2026 season"
+  currency: USD
+  checked: 2026-12-14
+  summary: For the 2026 NFL season, each Super Bowl winner is paid $188,000 and each loser $113,000, per eligible player.
+  context: The NFL does not have a prize fund like a tournament. Under the players' collective bargaining agreement, each player on a team receives a fixed postseason payment for each round, and it is paid on top of salary.
+  rows_label: Round or result
+  rows:
+    - {label: "Wild card (division winner)", amount: 64500}
+    - {label: "Wild card (other)", amount: 59500}
+    - {label: "Divisional playoff", amount: 64500}
+    - {label: "Conference championship", amount: 87000}
+    - {label: "Super Bowl winner", amount: 188000}
+    - {label: "Super Bowl loser", amount: 113000}
+  notes:
+    - Amounts are per fully eligible player. Players who were on a roster for part of the season may receive less.
+  sources:
+    - {title: "NFL, Super Bowl LXI event information", url: "https://www.nfl.com/news/super-bowl-lxi-event-info-overview"}
+    - {title: "Over The Cap, collective bargaining agreement Article 37, Section 2", url: "https://overthecap.com/collective-bargaining-agreement/article/37/section/2"}
+  related:
+    - {title: "Super Bowl 2027 player prize money", url: "/sport/american-football/super-bowl-2027-player-prize-money/"}
