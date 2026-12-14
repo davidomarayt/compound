@@ -78,12 +78,13 @@ def load_prize_money(content, article_urls):
                 rows.append({**row, "money": money(row["amount"], cur), "euro": euro(row["amount"], cur, rates),
                              "loser_money": money(row["loser"], cur) if row.get("loser") else "",
                              "loser_euro": euro(row["loser"], cur, rates) if row.get("loser") else ""})
-            top = raw["rows"][0]["amount"]
+            top_row = max(rows, key=lambda r: r["amount"])
+            top = top_row["amount"]
             event = {
                 **raw, "sport": slug, "sport_label": meta["label"], "rows": rows,
                 "url": f"{HUB_URL}{slug}/{raw['slug']}/", "sport_url": sport["url"],
                 "title": f"{raw['name']} prize money {raw['edition']}",
-                "top_money": money(top, cur), "top_euro": euro(top, cur, rates),
+                "top_money": money(top, cur), "top_euro": euro(top, cur, rates), "top_label": top_row["label"],
                 "total_money": money(raw["total"], cur) if raw.get("total") else "",
                 "total_compact": compact(raw["total"], cur) if raw.get("total") else "",
                 "total_euro": euro(raw["total"], cur, rates) if raw.get("total") else "",
@@ -102,7 +103,7 @@ def load_prize_money(content, article_urls):
             }
             if event["has_loser"] is False and any(r["loser_money"] for r in rows):
                 event["has_loser"] = True
-            if raw.get("total") and raw["rows"][0].get("count") and "amount" in raw["rows"][0]:
+            if raw.get("total") and top_row.get("count") == 1:
                 event["winner_share"] = f"{top / raw['total'] * 100:.0f}%"
             if raw.get("cover_from"):
                 event.update(_cover(content, raw["cover_from"], where))
@@ -135,7 +136,7 @@ def event_faqs(e: dict) -> list[tuple[str, str]]:
     rate = e["rate"]
     name = e["name"][4:] if e["name"].startswith("The ") else e["name"]
     faqs = [(f"How much does the {name} winner get in {e['edition']}?",
-             f"{e['rows'][0]['label']}: {e['top_money']} (about {e['top_euro']}), according to the published schedule.")]
+             f"{e['top_label']}: {e['top_money']} (about {e['top_euro']}), according to the published schedule.")]
     if e["total_money"]:
         faqs.append((f"What is the total prize money at the {name}?",
                      f"The {e['edition']} total is {e['total_money']} (about {e['total_euro']})."))
@@ -211,7 +212,8 @@ def bar_chart(event: dict) -> str:
             out.append(f'<text x="{x:.1f}" y="{yv(p["total"]) - 10:.1f}" text-anchor="{anchor}" class="pm-val">{compact(p["total"], cur)}</text>')
         if not short or i % 2 == (n - 1) % 2:
             label = f"\u2019{str(p['year'])[2:4]}" if short else str(p["year"])
-            out.append(f'<text x="{x:.1f}" y="{h - 14}" text-anchor="middle" class="pm-axis">{label}</text>')
+            anchor = "end" if (i == n - 1 and len(label) > 4) else ("start" if (i == 0 and len(label) > 4) else "middle")
+            out.append(f'<text x="{x:.1f}" y="{h - 14}" text-anchor="{anchor}" class="pm-axis">{label}</text>')
     out.append("</svg>")
     return "".join(out)
 
