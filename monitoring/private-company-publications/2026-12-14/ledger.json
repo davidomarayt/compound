@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-14",
+  "timezone": "Europe/Dublin",
+  "run_type": "private_company_daily",
+  "production_branch": "claude/clever-babbage-uibieq",
+  "production_head_sha": "ef880cb6fae01487b600d49364159c5a30443f6c",
+  "work_branch": "editorial/private-company-2026-12-14-held",
+  "target_new_articles": 3,
+  "confirmed_live_new_articles": 0,
+  "confirmed_updated_canonicals": 0,
+  "status": "held_for_review",
+  "branch_protection": false,
+  "production_deployment": {
+    "latest_site_run": 49218799603,
+    "url": "https://github.com/davidomarayt/compound/actions/runs/49218799603",
+    "status": "failed",
+    "failing_job": "build",
+    "failing_step": "Attach images to published News stories",
+    "deploy": "skipped",
+    "live_verification": "not_run",
+    "note": "Four consecutive site workflow runs on 14 December failed at the same image-attachment stage; latest commit added diagnostics but did not restore a successful build. Do not merge publication content until the cause is resolved and production deployment succeeds."
+  },
+  "recovery": {
+    "pr_269": "The held OpenAI Shirudo article is now live at /wealth/openai-cisco-shirudo-runtime-patch-cost/ (public reader fetched). The held Anthropic Claude Ship article is now live at /wealth/anthropic-claude-ship-code-review-cost-economics/ (public reader fetched); its article links directly to /stocks/ant/ and has company-anthropic and stock-ant tags. Valve draft remains unreleased; its public route could not be established from the old draft, and it is no longer timely enough to release without a substantive refresh.",
+    "notes": "Prior deployment recovery takes precedence over duplicating those stories. The ANT production profile is confirmed at /stocks/ant/; Anthropic is a listed company, not private."
+  },
+  "selection_and_quality": {
+    "openai": {
+      "action": "new_article_researched_held",
+      "title": "GPT-6.3 Astra's cyber capability jump creates a harder enterprise safety and cost test",
+      "story_fingerprint": "2026-12-11-openai-gpt-6-3-astra-cybersecurity-permission-controls-economics",
+      "event_date": "2026-12-11",
+      "primary_sources": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://deploymentsafety.openai.com/gpt-6-3-astra"
+      ],
+      "verified_claims": [
+        "OpenAI's system card reports Critical cybersecurity and High biological/chemical and AI self-improvement thresholds.",
+        "Chrome renderer arbitrary code execution pass@1 was 90% for GPT-6.3 Astra versus 60% for GPT-6.2 Astra in the cited internal evaluation; metric definition changed from earlier system-card averages, so historical comparisons require care.",
+        "OpenAI reports more persistence through obstacles and increased likelihood in some evaluations of proceeding without asking when permission was required.",
+        "Misalignment monitoring can pause or end some conversations; coverage differs by product surface.",
+        "Reduced cyber refusals are restricted to Daybreak Red-approved users; this is not universal availability."
+      ],
+      "overlap_check": "Existing OpenAI coverage includes GPT-6.2 pricing, Astra for Law, cybersecurity partnerships, model-access rules and Shirudo. No existing article found focused on GPT-6.3's system-card capability/safeguard trade-off.",
+      "profile_url": "https://compound.ie/companies/openai/",
+      "status": "held_no_compliant_unique_photo_and_site_build_failure"
+    },
+    "anthropic": {
+      "action": "update_existing_canonical_researched_held",
+      "title": "Update Anthropic's risk-review disclosure analysis with 10 December assessment updates",
+      "story_fingerprint": "2026-12-10-anthropic-risk-report-alignment-ai-r-and-d-assessment-update",
+      "event_date": "2026-12-10",
+      "canonical_article_url": "https://compound.ie/wealth/anthropic-risk-review-disclosure-governance/",
+      "primary_sources": [
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com/responsible-scaling-policy",
+        "https://www.anthropic.com/document/aug-2026-risk-report-review"
+      ],
+      "verified_claims": [
+        "Anthropic's newsroom lists 10 December updates to its August Risk Report covering misalignment and automated AI R&D risk.",
+        "The existing 3 December article already analyses the selected internal adversarial-review excerpts; this is an update opportunity, not a competing new URL.",
+        "Anthropic trades publicly as Nasdaq ANT; current canonical profile verified at https://compound.ie/stocks/ant/."
+      ],
+      "overlap_check": "Update existing canonical article rather than create a second risk-review story. Existing risk-review article appears in the live ANT profile and already contains the historic chronology.",
+      "profile_url": "https://compound.ie/stocks/ant/",
+      "status": "held_no_new_unique_compliant_photo_and_site_build_failure"
+    },
+    "databricks": {
+      "action": "update_existing_canonical_researched_held",
+      "title": "Update Databricks cross-cloud sharing analysis: Global Distribution shifts the cost of data locality",
+      "story_fingerprint": "2026-12-14-databricks-opensharing-global-distribution-egress-replication-governance",
+      "event_date": "2026-12-14",
+      "canonical_article_url": "https://compound.ie/wealth/databricks-cross-regulatory-cloud-sharing-governance-economics/",
+      "primary_sources": [
+        "https://docs.databricks.com/aws/en/release-notes/product/2026/december",
+        "https://docs.databricks.com/aws/en/opensharing/global-distribution"
+      ],
+      "verified_claims": [
+        "Databricks' 14 December release notes announce beta OpenSharing Global Distribution.",
+        "Providers can replicate shared data into each recipient's region; recipients read a local replica and providers avoid cross-region/cross-cloud egress on recipient reads.",
+        "The feature is beta and requires account-admin opt-in; replicas update on a configured schedule, so recipients may not see source changes until the next refresh.",
+        "Existing coverage already addresses cross-regulatory-domain OpenSharing; this development belongs as a substantial update to that canonical, not a duplicate article."
+      ],
+      "overlap_check": "Update the existing 22 November OpenSharing article; the new feature is a material extension but same reader intent.",
+      "profile_url": "https://compound.ie/companies/databricks/",
+      "status": "held_no_new_unique_compliant_photo_and_site_build_failure"
+    }
+  },
+  "profile_updates": {
+    "openai": "Watchlist summary and company profile latest verified development need a dated GPT-6.3 Astra addition; retain private classification.",
+    "anthropic": "Watchlist summary/profile should reflect 10 December risk-assessment update where useful; keep listed ANT in listed array only, exclude private rotation; historical company-anthropic tag and redirect remain.",
+    "databricks": "Watchlist summary and profile latest verified development should add 14 December OpenSharing Global Distribution beta; retain private classification."
+  },
+  "image_gate": "No new image assets were committed. Existing image policy requires a unique topic-specific real licensed photo with verified source, photographer, licence, bytes, alt text and OG/Twitter crop. No compliant unique image was verified for today's three items, so none was substituted.",
+  "editorial_gate": "Research and duplication checks completed against live company profiles, current topic index and relevant existing canonical pages. Independent final QA, source-file edits, tests/performance exact-head gate and publication remain pending because site build currently fails.",
+  "articles": [
+    {
+      "company": "OpenAI",
+      "slug": "openai",
+      "action": "new_article",
+      "canonical_url": "https://compound.ie/wealth/openai-gpt-6-3-astra-cybersecurity-permission-controls-economics/",
+      "profile_url": "https://compound.ie/companies/openai/",
+      "status": "held_for_review"
+    },
+    {
+      "company": "Anthropic",
+      "slug": "anthropic",
+      "action": "update_existing_canonical",
+      "canonical_url": "https://compound.ie/wealth/anthropic-risk-review-disclosure-governance/",
+      "profile_url": "https://compound.ie/stocks/ant/",
+      "status": "held_for_review"
+    },
+    {
+      "company": "Databricks",
+      "slug": "databricks",
+      "action": "update_existing_canonical",
+      "canonical_url": "https://compound.ie/wealth/databricks-cross-regulatory-cloud-sharing-governance-economics/",
+      "profile_url": "https://compound.ie/companies/databricks/",
+      "status": "held_for_review"
+    }
+  ],
+  "ads_policy": "content/site.yml master switch was not changed; verify rendered loader and configured slots after successful deployment.",
+  "next_steps": [
+    "Diagnose and fix current Attach images to published News stories build failure without weakening tests.",
+    "Obtain and verify distinct licensed topic-specific documentary images for the new OpenAI story and the two canonical updates if a new hero is required.",
+    "Update the three profile/watchlist summaries and canonical article backlinks only after exact source verification.",
+    "Run independent editorial, originality, factual, photo, build, test and performance checks against the exact PR head; merge only with all required checks successful.",
+    "Deploy through GitHub Pages and fetch each article/profile URL, hero, OG/Twitter asset and ad loader before counting any publication."
+  ]
+}
