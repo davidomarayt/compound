@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 801
+- Published editorial articles and guides: 799
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -16,7 +16,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - Main hubs: 25
 - Public-company directory profiles: 515
 - Private-company directory profiles: 12
-- Draft or unpublished editorial files: 0
+- Draft or unpublished editorial files: 2
 
 ## Health articles and guides — 99
 
@@ -120,7 +120,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 598
+## Wealth articles and guides — 597
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -356,7 +356,6 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Irish savers added €8.2bn in a year. Most of it went where banks pay 0.23%](https://compound.ie/news/irish-household-deposits-october-2026/)
 - [Irish Tolls Rise in January 2027: M50 Up, Port Tunnel €15, M3 Cars Spared](https://compound.ie/news/ireland-toll-increases-2027/)
 - [Irish Unemployment Holds at 4.7% as the Jobless Count Falls by 2,600](https://compound.ie/news/ireland-november-unemployment-2026/)
-- [Irish Wages Rose 3.7% — Exactly Matching Inflation. What Does That Mean for Your Pay?](https://compound.ie/news/irish-wages-inflation-q3-2026/)
 - [Is a PIA Protected If the Provider Fails?](https://compound.ie/wealth/pia-provider-failure-protection-ireland/)
 - [Is Amazon Leaving New York? What the Row With Zohran Mamdani Means](https://compound.ie/news/amazon-new-york-delivery-operations-mamdani-bill/)
 - [Is Claude Sabotaging ML Research? What Anthropic Actually Limits, and Why It Matters for ANT](https://compound.ie/wealth/anthropic-claude-ml-research-limits-sabotage-claims-customer-trust/)
@@ -752,7 +751,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Workplace stress in Ireland: new study finds job design matters for wellbeing](https://compound.ie/news/workplace-stress-ireland-job-design-wellbeing-2026/)
 - [Your Commute Could Be Costing You 10 Days a Year](https://compound.ie/life/commute-time-ireland-hidden-cost/)
 
-## Sport articles and guides — 76
+## Sport articles and guides — 75
 
 - [Alex Dunne to IndyCar? What could the Irish F2 champion earn in America?](https://compound.ie/sport/formula-1/alex-dunne-indycar-earnings-prize-money-2027/)
 - [Alex Dunne wins F2: how much prize money does the 2026 champion get?](https://compound.ie/sport/formula-1/alex-dunne-f2-champion-prize-money-2026/)
@@ -825,7 +824,6 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Tennis prize money rankings 2026: ATP and WTA highest earners](https://compound.ie/sport/tennis/tennis-prize-money-rankings-2026/)
 - [Tyson Fury vs Anthony Joshua Prize Money: What Is Confirmed About the Fight Purse?](https://compound.ie/sport/boxing/tyson-fury-anthony-joshua-fight-purse/)
 - [UFC 335 Prize Money: How Much Did Each Fighter Earn?](https://compound.ie/sport/mma/ufc-335-fighter-payouts-oliveira-lopes/)
-- [UFC 335 Total Fighter Earnings: Estimated Payouts Including Bonuses](https://compound.ie/sport/mma/ufc-335-total-fighter-earnings-bonuses/)
 - [Visa Enters Professional Cycling With Red Bull–BORA–hansgrohe Deal](https://compound.ie/sport/business/visa-red-bull-bora-hansgrohe-sponsorship-2027/)
 - [What Were Ireland’s Biggest Sports Search Trends in 2026? Google’s Top 10 Revealed](https://compound.ie/sport/football/most-searched-sports-ireland-2026/)
 - [World Darts Championship 2027: Irish players, fixtures and prize money](https://compound.ie/sport/darts/irish-players-world-darts-championship-2027-fixtures-prize-money/)
@@ -1613,6 +1611,13 @@ These are generated directory profiles, not individually written evergreen artic
 - [Revolut Private Company Research](https://compound.ie/companies/revolut/)
 - [Stripe Private Company Research](https://compound.ie/companies/stripe/)
 - [Valve Private Company Research](https://compound.ie/companies/valve/)
+
+## Draft / unpublished content — 2
+
+Excluded from the published count.
+
+- Irish Wages Rose 3.7% — Exactly Matching Inflation. What Does That Mean for Your Pay? | content/wealth/irish-wages-inflation-q3-2026.md
+- UFC 335 Total Fighter Earnings: Estimated Payouts Including Bonuses | content/sport/ufc-335-total-fighter-earnings-bonuses.md
 
 ## Duplicate-prevention procedure
 
