@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 799 published articles and guides, 69 tools,
+**Included:** 800 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -372,6 +372,7 @@ For the complete register (including 510+ company profiles), open
 - [Lilly’s METiS deal: read beyond the $1.1 billion headline](https://compound.ie/wealth/eli-lilly-metis-drug-delivery-deal/) — **Wealth**
 - [Liraglutide and Saxenda: which product have I been prescribed?](https://compound.ie/health/medicines/liraglutide/) — **Health**
 - [Lithium blood tests: why does the time of my last dose matter?](https://compound.ie/health/medicines/lithium/) — **Health**
+- [LIV Golf bankruptcy: Dustin Johnson claims $42.8m as players file for unpaid contracts](https://compound.ie/sport/golf/liv-golf-bankruptcy-player-claims-dustin-johnson/) — **Sport**
 - [Live Nation’s Crowds Are Growing. Which Segment Carries the Economics?](https://compound.ie/wealth/live-nation-attendance-segment-economics/) — **Wealth**
 - [Live to 100: What a 100-Year Life Would Really Mean in Ireland](https://compound.ie/live-to-100/) — **Health**
 - [Local Property Tax Ireland 2026–2030: Bands, Rates & How Much You’ll Pay](https://compound.ie/wealth/local-property-tax-ireland/) — **Wealth**
