@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 800
+- Published editorial articles and guides: 801
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -120,7 +120,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 597
+## Wealth articles and guides — 598
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -418,6 +418,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [MyFutureFund vs a private pension in Ireland: how auto-enrolment compares](https://compound.ie/wealth/myfuturefund-vs-private-pension-ireland/)
 - [Netflix Earnings: Profit Rises, but the Growth Story Gets Harder](https://compound.ie/wealth/netflix-earnings-growth-advertising-outlook/)
 - [Neuralink's LINK Pivotal Trial: FDA Approval Opens the Road to Market, Not the Market Itself](https://compound.ie/wealth/neuralink-link-pivotal-trial-fda-approval-commercial-path/)
+- [New Euro Banknotes: Rivers and Birds Design Chosen](https://compound.ie/news/new-euro-banknotes-rivers-and-birds-design/)
 - [New Irish Credit Rules Start 20 November: What Changes for BNPL and Loans](https://compound.ie/news/ireland-consumer-credit-bnpl-rules-november-2026/)
 - [New Irish Family-Law Forms Apply Today: What Changes for Financial Disclosure](https://compound.ie/news/ireland-family-law-forms-affidavit-means-2026/)
 - [New Tenants in Ireland Are Paying €4,860 More a Year Than Existing Tenants](https://compound.ie/news/ireland-rent-index-q2-2026-new-existing-tenancies/)
