@@ -1,5 +1,5 @@
 ---
-title: "Irish Sports Funding in 2027: Where the €122 Million Sport Ireland Budget Goes"
+title: "Irish Sports Funding 2027: €164.9m Sport Ireland Allocation"
 seo_title: "Irish Sports Funding 2027: €164.9m Sport Ireland Allocation"
 slug: "irish-sports-funding-2027"
 pillar: "sport"
@@ -32,20 +32,20 @@ sources:
   url: "https://commons.wikimedia.org/wiki/File:Sheephill_Sport_Ireland_National_Indoor_Arena_2021_b.jpg"
 ---
 
-Ireland's Budget 2027 expenditure report sets aside **€122 million in current funding for Sport Ireland**, alongside other commitments for sporting infrastructure and international events. The figure is important for understanding the economics of Irish sport, but it does not represent every euro of public expenditure on sport.
+Ireland's Budget 2027 allocation for Sport Ireland is **€164.872 million**: €121.872 million in current funding and €43 million in capital funding. The wider sports programme exceeds €302 million, but that broader figure has a different scope and should not be added to the Sport Ireland allocation.
 
-This guide separates the confirmed allocations from calculations and explains which figures can — and cannot — be added together. The underlying data come from the Government's Budget 2027 expenditure report and its 2026 programme progress report, checked on 7 December 2026.
+This guide separates confirmed allocations from calculations and explains which figures can — and cannot — be added together. The underlying data come from the Government's Budget 2027 expenditure report, Dáil statements and a written parliamentary answer, checked on 15 December 2026.
 
 ## Irish sports funding: the 2027 allocations
 
 | Allocation or commitment | 2027 amount | How to read the figure |
 |---|---:|---|
-| Sport Ireland current funding | €122m | Overall current allocation |
+| Sport Ireland current funding | €121.872m | Current programme funding; rounded to €122m in the Budget report |\n| Sport Ireland capital funding | €43m | Capital provision |\n| **Total Sport Ireland allocation** | **€164.872m** | Current plus capital |
 | League of Ireland football academies | €4m | Included in the €122m |
 | Hurling and camogie academy initiative | €1m | Ring-fenced within the €122m |
 | Additional funding for intercounty Gaelic games players | €1m | Additional provision within the €122m; not total player funding |
 | Ryder Cup 2027 and UEFA EURO 2028 | Just under €22m | Combined event-related allocation; not a separate amount for each event |
-| National Sports Campus development | No individual amount specified here | Capital projects, not the current Sport Ireland budget |
+| Large-Scale Sport Infrastructure Fund | €39m | Capital funding; reconcile programme lines before adding to totals |\n| National Sports Campus development | €3.4m | Separately identified capital provision; check overlap before summing |
 
 Source: [Budget 2027 Expenditure Report, Part II, printed page 74](https://assets.gov.ie/static/documents/ddc6ec17/Part_II.pdf#page=36). These are budget allocations and commitments, rather than audited outturns or a complete breakdown of sports expenditure.
 
