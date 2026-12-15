@@ -14,7 +14,8 @@
     "https://www.ptsb.ie/saving-and-investing/investments/state-investment-account/",
     "https://www.zurich.ie/blog/a-guide-to-irelands-new-investment-account/",
     "https://www.newireland.ie/investments/individual-investment-account/",
-    "https://www.revenue.ie/en/jobs-and-pensions/pension/private/chargeable-excess-tax.aspx"
+    "https://www.revenue.ie/en/jobs-and-pensions/pension/private/chargeable-excess-tax.aspx",
+    "https://www.zurich.ie/blog/a-guide-to-budget-2027/"
   ],
   "legal_status": {
     "statutory_term": "Individual Investment Account (IIA), proposed in section 31 of Finance (No. 2) Bill 2026 as passed by Dáil (Bill 98b); PIA is provider/editorial shorthand.",
@@ -22,7 +23,7 @@
     "cash": "Proposed 747L(2)(f) permits specified cash categories (income/profits/gains, disposal proceeds, unapplied contributions and prescribed amounts). The separate transfer provisions permit the transfer of an existing account cash balance to the receiving provider; this is not a general unrestricted cash category. Proposed 747L(2)(h) prohibits interest accruing on cash balances.",
     "valuation": "Proposed daily market value expressly includes eligible investments and cash at close of business; proposed 747Q averages relevant daily values and charges 1% on the positive excess above €50,000.",
     "launch": "Revenue's 1 July 2027 target remains conditional on enactment.",
-    "providers": "Checked AIB, Bank of Ireland, Irish Life, PTSB, Zurich and New Ireland first-party pages/search results; none showed a complete PIA fee schedule or an open application. No provider cash interest schedule found."
+    "providers": "Checked AIB, Bank of Ireland, Irish Life, PTSB, Zurich and New Ireland first-party pages. No complete PIA fee schedules or open applications found. Zurich's 7 October 2026 Budget 2027 guide states cash may be held temporarily pending investment with no return paid; this is a provider explanation, not a full term sheet. No complete provider cash-handling schedule found."
   },
   "decision": {
     "outcome": "new_article_proposed",
