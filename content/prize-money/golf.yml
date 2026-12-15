@@ -198,3 +198,43 @@
     - {title: "CBS News Philadelphia, 2026 PGA Championship purse", url: "https://www.cbsnews.com/philadelphia/news/pga-championship-purse-million/"}
   related:
     - {title: "PGA Tour prize money rankings 2026", url: "/sport/golf/pga-tour-prize-money-rankings-2026/"}
+- slug: pnc-championship
+  cover_from: cost-of-playing-golf-ireland-2027
+  name: PNC Championship
+  edition: "2026"
+  currency: USD
+  total: 1085000
+  checked: 2026-12-15
+  summary: The 2026 PNC Championship has a $1.085m purse split between 20 two-person teams, and the winning team receives $200,000.
+  context: The PNC Championship is a 36-hole team event at the Ritz-Carlton Golf Club in Orlando, Florida. Each team pairs a major or Players Championship winner with a family member. Padraig Harrington plays with his son Paddy. The figures below are the payouts per team, not per player.
+  rows_label: Team finishing position
+  rows:
+    - {label: "1st", amount: 200000}
+    - {label: "2nd", amount: 80000}
+    - {label: "3rd", amount: 57250}
+    - {label: "4th", amount: 50000}
+    - {label: "5th", amount: 49000}
+    - {label: "6th", amount: 48000}
+    - {label: "7th", amount: 47000}
+    - {label: "8th", amount: 46000}
+    - {label: "9th", amount: 45000}
+    - {label: "10th", amount: 44500}
+    - {label: "11th", amount: 44000}
+    - {label: "12th", amount: 43500}
+    - {label: "13th", amount: 43000}
+    - {label: "14th", amount: 42500}
+    - {label: "15th", amount: 42000}
+    - {label: "16th", amount: 41500}
+    - {label: "17th", amount: 41000}
+    - {label: "18th", amount: 40500}
+    - {label: "19th", amount: 40250}
+    - {label: "20th", amount: 40000}
+  notes:
+    - Amounts are per team, shared between the professional and the family member. Every one of the 20 teams is paid.
+    - The purse for 2026 is as reported by Golfweek and GolfMagic. The same $1.085m purse and payout ladder were published for the 2022 event, but earlier years are not shown here because their purses were not checked for this table.
+  sources:
+    - {title: "Golfweek via Yahoo Sports, 2026 PNC Championship payouts and purse", url: "https://sports.yahoo.com/golf/articles/2026-pnc-championship-payouts-purse-180046884.html"}
+    - {title: "GolfMagic, PNC Championship confirms 20-team line-up", url: "https://www.golfmagic.com/tour/pga-tour/pnc-championship-confirms-20-team-line-tiger-woods-and-charlie-sit-out"}
+    - {title: "PGA Tour, 2026 PNC Championship", url: "https://www.pgatour.com/pgatour-champions/tournaments/2026/pnc-championship/S2026600"}
+  related:
+    - {title: "PNC Championship 2026 prize money: $1.085m purse, payout for every team", url: "/sport/golf/pnc-championship-prize-money-2026/"}
