@@ -1,0 +1,64 @@
+{
+  "story_fingerprint": "6b2641521e4f4f793ac51d32",
+  "story_key": "MTN-2026-10-31-pass-sales-guidance-net-debt",
+  "date": "2026-12-15",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "Vail Resorts, Inc.",
+  "ticker": "MTN",
+  "thesis": "Vail reaffirmed fiscal 2027 guidance although North American pass days sold are down ~9% and deferred revenue is 10% lower; guidance relies on in-season lift ticket recapture while net debt is 3.9x EBITDA and dividends plus capex absorb most of EBITDA.",
+  "status": "published",
+  "publication_state": "live_verified",
+  "publication_kind": "new_analysis",
+  "authorization": "Publisher authorised daily company analysis routine (merge and deploy without routine approval).",
+  "article_path": "content/wealth/vail-resorts-pass-sales-guidance-debt.md",
+  "canonical_url": "https://compound.ie/wealth/vail-resorts-pass-sales-guidance-debt/",
+  "profile_url": null,
+  "pull_request": "https://github.com/davidomarayt/compound/pull/551",
+  "merge_commit": "399547316fe83107b0558df659b6093494de2788",
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/812011/000081201126000180/a20261031pressrelease.htm",
+    "https://www.sec.gov/Archives/edgar/data/812011/000081201126000181/mtn-20261031.htm"
+  ],
+  "claim_checks": [
+    "Issuer Vail Resorts (CIK 812011); 8-K 0000812011-26-000180 and 10-Q 0000812011-26-000181 filed 9 Dec 2026, quarter ended 31 Oct 2026 (fiscal Q1 2027).",
+    "Pass sales through 7 Dec vs 5 Dec 2025: days sold ~-9%, dollars ~-5% (incl. taxes, FX-adjusted), units ~-12%. Compound calc 0.95/0.88 = +8% dollars per unit.",
+    "Guidance reaffirmed: net income 158-233m; Resort Reported EBITDA 805-865m incl ~14m one-time costs; assumptions per release.",
+    "Deferred revenue (short-term) 833.1m vs 927.3m (-10.2%); net debt 2,818.866m vs 2,591.577m (+8.8%); 3.9x TTM Total Reported EBITDA; cash 269.299m + CDs 36.365m vs 581.465m.",
+    "OCF 254.424m vs 315.943m (-61.5m; pass/product sales and receivables -87.5m). Variable-rate debt ~1.4bn; 100bp = 14.1m; interest expense net 52.895m vs 51.287m; 2.9bn of 3.1bn debt due FY2030+.",
+    "Dividend 79.3m paid in quarter, 2.22/share declared; x4 = ~317.2m; 2027 capex plan 244-249m (core 222-227m).",
+    "Resort net revenue 275.899m vs 270.949m (+1.8%); lodging 91.551m vs 85.710m (+6.8%); lift 46.461m vs 49.643m (-6.4%); Australia snowfall ~85% lower."
+  ],
+  "direct_source_inspection": {
+    "status": "completed",
+    "date": "2026-12-15",
+    "method": "Form 10-Q and earnings exhibit downloaded from SEC EDGAR and read directly; figures recomputed."
+  },
+  "deduplication": {
+    "status": "checked",
+    "finding": "No existing Compound article or in-progress workflow covers this company; not in company ledgers since 1 Dec; no manual company article on 15 Dec."
+  },
+  "candidate_review": [
+    "Selected Casey's, Vail Resorts, Lululemon (sector rotation: convenience retail, leisure, apparel).",
+    "Chewy: verified (10-Q 9 Dec: $600m buybacks in 39 weeks vs $377.7m FCF, $600m term loan, $1.25bn new authorisation, $200m BC Partners block repurchase at $24) but set aside: no licensed Chewy photograph on Wikimedia Commons; candidate for a later run.",
+    "Screened from SEC 8-K item 2.02 search 8-14 Dec: Academy Sports, AeroVironment, Broadridge, SailPoint, GameStop, Petco, Core & Main, Korn Ferry, Thor, Campbell's. Not reviewed in depth.",
+    "Excluded as recently covered: Costco, Ciena, Planet Labs, Wealthfront, Credo, HealthEquity, Argan."
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Sunrise_on_the_Mountain_(6882236114).jpg",
+    "license": "CC BY 2.0 (Flickr-reviewed on Commons)",
+    "photographer": "Zach Dischner",
+    "capture_date": "2012-02-10",
+    "note": "Archival photo from the top of Vail Mountain.",
+    "asset_path": "compound/site/static/images/evergreen/vail-resorts-pass-sales-guidance-debt.jpg",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  "live_verification": {
+    "date": "2026-12-15",
+    "site_run": "https://github.com/davidomarayt/compound/actions/runs/49494029778",
+    "checks": "canonical URL 200, og:image 200 (discover webp), AdSense loader present; site build, deploy, verify-live, mobile-audit passed; no stock profile exists for MTN"
+  }
+}

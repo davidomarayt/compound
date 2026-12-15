@@ -1,0 +1,64 @@
+{
+  "story_fingerprint": "ad82809d2647393a6b7a7d96",
+  "story_key": "LULU-2026-11-01-tariff-refund-margin-buybacks",
+  "date": "2026-12-15",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "lululemon athletica inc.",
+  "ticker": "LULU",
+  "thesis": "Lululemon's 150bp gross margin gain is entirely the 360bp from $85.5m IEEPA tariff refunds; underlying margins and EPS fell, Americas sales fell 16%, and nine-month buybacks of $978m were 2.8x free cash flow.",
+  "status": "published",
+  "publication_state": "live_verified",
+  "publication_kind": "new_analysis",
+  "authorization": "Publisher authorised daily company analysis routine (merge and deploy without routine approval).",
+  "article_path": "content/wealth/lululemon-tariff-refunds-margin-buybacks.md",
+  "canonical_url": "https://compound.ie/wealth/lululemon-tariff-refunds-margin-buybacks/",
+  "profile_url": "https://compound.ie/stocks/lulu/",
+  "pull_request": "https://github.com/davidomarayt/compound/pull/551",
+  "merge_commit": "399547316fe83107b0558df659b6093494de2788",
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/lulu-20261101xex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000150/lulu-20261101.htm"
+  ],
+  "claim_checks": [
+    "Issuer lululemon athletica inc. (CIK 1397187); 8-K 0001397187-26-000149 and 10-Q 0001397187-26-000150 filed 8 Dec 2026, quarter ended 1 Nov 2026 (fiscal Q3 2026).",
+    "Revenue 2,343.394m vs 2,565.920m (-9%); Americas 1,448.236 vs 1,733.382 (-16%); China 519.686 vs 465.362 (+12%, +5% constant); RoW 375.472 vs 367.176 (+2%); comps -13%, Americas -19%.",
+    "GM 57.1% vs 55.6% incl. 360bp from 85.5m IEEPA refunds (+3.8m interest in other income); 9M refunds 219.9m. Compound: ex-refund GM (1,338.193-85.5)/2,343.394 = 53.5%; op margin 11.4%-3.6% = 7.8%; EPS 1.74-0.56 = 1.18 vs 2.59 (-54%).",
+    "Op income 266.183m vs 435.886m (-39%); SG&A 1,070.139m vs 988.254m (+8.3%), 45.7% vs 38.5% of revenue.",
+    "9M: OCF 775.480m vs 459.606m; capex 429.738m vs 497.602m; FCF 345.742m vs -37.996m; repurchases 977.950m vs 906.580m (2.83x FCF); cash 1,159.872m vs 1,807.202m at 1 Feb; no revolver borrowings.",
+    "Buybacks 7.5m shares 9M (~$130 avg); 1.2m shares 131.3m post quarter to 2 Dec (~$109); $1.0bn increase 2 Dec, ~1.3bn remaining. Inventory 1,994.1m vs 1,997.8m, units -6%.",
+    "Outlook: FY revenue 10.260-10.360bn (-7% to -8%); Q4 3.030-3.130bn (-14% to -17%); FY EPS 9.34-9.59 incl 1.43 refunds -> ex 7.91-8.16; footwear exit charges 30-35m in Q4."
+  ],
+  "direct_source_inspection": {
+    "status": "completed",
+    "date": "2026-12-15",
+    "method": "Form 10-Q and earnings exhibit downloaded from SEC EDGAR and read directly; figures recomputed."
+  },
+  "deduplication": {
+    "status": "checked",
+    "finding": "No existing Compound article or in-progress workflow covers this company; not in company ledgers since 1 Dec; no manual company article on 15 Dec."
+  },
+  "candidate_review": [
+    "Selected Casey's, Vail Resorts, Lululemon (sector rotation: convenience retail, leisure, apparel).",
+    "Chewy: verified (10-Q 9 Dec: $600m buybacks in 39 weeks vs $377.7m FCF, $600m term loan, $1.25bn new authorisation, $200m BC Partners block repurchase at $24) but set aside: no licensed Chewy photograph on Wikimedia Commons; candidate for a later run.",
+    "Screened from SEC 8-K item 2.02 search 8-14 Dec: Academy Sports, AeroVironment, Broadridge, SailPoint, GameStop, Petco, Core & Main, Korn Ferry, Thor, Campbell's. Not reviewed in depth.",
+    "Excluded as recently covered: Costco, Ciena, Planet Labs, Wealthfront, Credo, HealthEquity, Argan."
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:01a.Lululemon.1461P.NW.WDC.19November2012_(8203095159).jpg",
+    "license": "CC BY-SA 2.0 (FlickreviewR reviewed on Commons)",
+    "photographer": "Elvert Barnes",
+    "capture_date": "2012-11-19",
+    "note": "Archival store photo, labelled as 2012.",
+    "asset_path": "compound/site/static/images/evergreen/lululemon-tariff-refunds-margin-buybacks.jpg",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  "live_verification": {
+    "date": "2026-12-15",
+    "site_run": "https://github.com/davidomarayt/compound/actions/runs/49494029778",
+    "checks": "canonical URL 200, og:image 200 (discover webp), AdSense loader present; site build, deploy, verify-live, mobile-audit passed; stock-page backlink needed the ticker tag, added in the ledger PR (backlink verified after its deploy)"
+  }
+}

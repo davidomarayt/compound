@@ -13,7 +13,7 @@ author: Compound Research
 social: {enabled: false}
 summary: Casey's raised its fiscal 2027 EBITDA outlook after revenue jumped 30.5%. But most of that jump is fuel prices, and fuel profit per gallon supplied about half of the first-half gross profit gain. We separate the store business from the fuel margin.
 meta_description: Casey's revenue rose 30.5% on fuel prices, and fuel margin supplied about half of first-half gross profit growth. We separate store strength from fuel luck.
-tags: [wealth, stocks, company-research, stock-casy, caseys-general-stores, retail, convenience-stores, fuel, margins]
+tags: [wealth, stocks, company-research, casy, stock-casy, caseys-general-stores, retail, convenience-stores, fuel, margins]
 image: /static/images/evergreen/caseys-fuel-margin-inside-store-profit.jpg
 social_image: /static/images/evergreen/caseys-fuel-margin-inside-store-profit.jpg
 image_alt: A Casey's General Store petrol station and convenience store in Eagle Grove, Iowa, with the red Casey's sign and a fuel price display. Photograph taken on 30 April 2025; the pump price shown is from that day, not a current price.
