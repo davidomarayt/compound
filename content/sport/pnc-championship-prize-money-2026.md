@@ -12,11 +12,10 @@ editorial_review_status: "pending"
 summary: "The 2026 PNC Championship pays $1.085m (≈ €1.00m) across 20 teams, and the winning team takes $200,000 (≈ €185,168). Padraig Harrington plays with his son Paddy."
 meta_description: "How much do teams win at the 2026 PNC Championship? $1.085m purse, $200,000 to the winners, and the payout for all 20 teams in dollars and euros."
 tags: ["news","golf","golf-finance","pnc-championship","prize-money","padraig-harrington"]
-image: "/static/images/sport-covers/cost-of-playing-golf-ireland-2027.jpg"
-social_image: "/static/images/sport-covers/cost-of-playing-golf-ireland-2027.jpg"
-image_alt: "The clubhouse and course at Royal Dublin Golf Club, Bull Island, Dublin, 21 May 2011; archival photograph, not taken at the PNC Championship."
-image_credit: "Andrew F Shinie / Wikimedia Commons, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0); resized archival photograph, 21 May 2011."
-image_source: "https://commons.wikimedia.org/wiki/File:Royal_Dublin_Golf_Club_clubhouse_Geograph-2424110-by-Andrew-F-Shinie.jpg"
+hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/9/99/P%C3%A1draig_Harrington%2C_Open_2007.jpg"
+hero_image_alt: "Padraig Harrington at the 2007 Open Championship on 17 July 2007; archival photograph, not taken at the PNC Championship."
+hero_image_credit: "SN#1 (Steven Newton) / Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0); archival photograph, 17 July 2007; resized and cropped under the same licence."
+hero_image_source: "https://commons.wikimedia.org/wiki/File:P%C3%A1draig_Harrington,_Open_2007.jpg"
 require_pinned_hero: true
 sources:
 - title: "Golfweek via Yahoo Sports — 2026 PNC Championship payouts and purse, 15 December 2026"
@@ -34,7 +33,7 @@ sources:
 - title: "ECB euro foreign exchange reference rates, 4 December 2026"
   url: "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261204.pdf"
 - title: "Cover photograph and licence"
-  url: "https://commons.wikimedia.org/wiki/File:Royal_Dublin_Golf_Club_clubhouse_Geograph-2424110-by-Andrew-F-Shinie.jpg"
+  url: "https://commons.wikimedia.org/wiki/File:P%C3%A1draig_Harrington,_Open_2007.jpg"
 ---
 
 **The winning team at the 2026 PNC Championship takes home $200,000 (≈ €185,168)** from a total purse of $1.085m (≈ €1.00m), according to [Golfweek's payout report](https://sports.yahoo.com/golf/articles/2026-pnc-championship-payouts-purse-180046884.html). All 20 teams are paid, and the last-placed team still receives $40,000 (≈ €37,034). The event is played at the Ritz-Carlton Golf Club in Orlando, Florida, with the two scoring rounds on 19 and 20 December.
@@ -126,4 +125,4 @@ See the full figures in the [golf prize money database](/sport/prize-money/golf/
 - [PGA Tour prize money rankings 2026](/sport/golf/pga-tour-prize-money-rankings-2026/)
 - [How much does it cost to play golf in Ireland in 2027?](/sport/golf/cost-of-playing-golf-ireland-2027/)
 
-*Cover: The clubhouse and course at Royal Dublin Golf Club, Bull Island, Dublin, 21 May 2011; archival photograph, not taken at the PNC Championship. Andrew F Shinie / Wikimedia Commons, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0); resized archival photograph.*
+*Cover: Padraig Harrington at the 2007 Open Championship on 17 July 2007; archival photograph, not taken at the PNC Championship. SN#1 (Steven Newton) / Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0); resized and cropped.*
