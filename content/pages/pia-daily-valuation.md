@@ -22,10 +22,10 @@ For the second account, multiply each balance by its number of days, add the two
 
 ## What if the account opens during the year?
 
-Use the days the account was open. Under the Bill as introduced, the denominator is the number of relevant days. Adding zero balances for the months before opening would artificially lower the average. For example, an account worth €10,000 on each of its first 60 open days averages €10,000 and falls below the threshold.
+Use the days the account was open. Under the Dáil-passed Bill No. 98b, the denominator is the number of relevant days. Adding zero balances for the months before opening would artificially lower the average. For example, an account worth €10,000 on each of its first 60 open days averages €10,000 and falls below the threshold.
 
 ## How to read a projection
 
 A projection has to estimate future balances. A provider calculating an actual charge would have daily records. Use the [PIA calculator](/pia-calculator/) to explore contributions and returns. If you have a provider statement, look for the period covered, the average valuation and the separate lines for tax and fees.
 
-[Source: Finance (No. 2) Bill 2026 as introduced, section 26, proposed sections 747H and 747Q](https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/initiated/b9826d.pdf#page=53).
+[Source: Finance (No. 2) Bill 2026, No. 98b as passed by the Dáil, section 31, proposed sections 747H and 747Q](https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf).
