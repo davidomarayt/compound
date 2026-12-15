@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-14",
+  "snapshot_date": "2026-12-15",
   "source": "Compound.ie GitHub publishing files",
   "sections": {
     "articles": [
@@ -748,6 +748,26 @@
           "trump-accounts",
           "child-savings",
           "investing"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Anthropic Delays Its Next Big Training Run to January. What ANT Investors Should Watch",
+        "url": "/wealth/anthropic-pretraining-delay-january-ant-release-cadence/",
+        "source": "content/wealth/anthropic-pretraining-delay-january-ant-release-cadence.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "anthropic-pretraining-delay-january-ant-release-cadence",
+        "date": "2026-12-15",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "company-anthropic",
+          "stock-ant",
+          "anthropic",
+          "artificial-intelligence",
+          "corporate-governance"
         ],
         "status": "published"
       },
@@ -8121,6 +8141,26 @@
         "status": "published"
       },
       {
+        "title": "Neuralink's Robotic Arm Now Learns From Home Use. The Registered Study Is Still Tiny",
+        "url": "/wealth/neuralink-robotic-arm-home-use-continuous-learning-convoy/",
+        "source": "content/wealth/neuralink-robotic-arm-home-use-continuous-learning-convoy.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "neuralink-robotic-arm-home-use-continuous-learning-convoy",
+        "date": "2026-12-15",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "private-company",
+          "company-research",
+          "company-neuralink",
+          "neuralink",
+          "medical-devices",
+          "brain-computer-interface"
+        ],
+        "status": "published"
+      },
+      {
         "title": "New Euro Banknotes: Rivers and Birds Design Chosen",
         "url": "/news/new-euro-banknotes-rivers-and-birds-design/",
         "source": "content/wealth/new-euro-banknotes-rivers-and-birds-design.md",
@@ -8858,6 +8898,26 @@
           "compute",
           "enterprise-ai",
           "regulation"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "OpenAI's 24-Hour Persistent Reasoning Caps the Clock, Not the Bill",
+        "url": "/wealth/openai-persistent-reasoning-24-hour-deadline-token-cost/",
+        "source": "content/wealth/openai-persistent-reasoning-24-hour-deadline-token-cost.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "openai-persistent-reasoning-24-hour-deadline-token-cost",
+        "date": "2026-12-15",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "private-company",
+          "company-openai",
+          "openai",
+          "artificial-intelligence",
+          "enterprise-software"
         ],
         "status": "published"
       },

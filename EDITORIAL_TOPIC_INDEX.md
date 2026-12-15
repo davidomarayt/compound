@@ -1,6 +1,6 @@
 # Compound.ie — Quick Editorial Topic Index
 
-Updated: 2026-12-14 | Automatically rebuilt from published source
+Updated: 2026-12-15 | Automatically rebuilt from published source
 
 **Before recommending a new article:** search this page by keyword, synonym,
 and reader question. An existing article or tool may already cover the idea.
@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 802 published articles and guides, 69 tools,
+**Included:** 805 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -52,6 +52,7 @@ For the complete register (including 510+ company profiles), open
 - [Anthony Cacace vs Nick Ball: Belfast fight purse, tickets and boxing economics](https://compound.ie/sport/boxing/anthony-cacace-nick-ball-fight-purse/) — **Sport**
 - [Anthony Joshua Beats Tyson Fury: Result, £150m Purse and Fight Finances](https://compound.ie/sport/boxing/anthony-joshua-beats-tyson-fury-result-finances/) — **Sport**
 - [Anthropic Co-Founder to Give Shares Worth About $2.3 Billion to Nearly 20 Million Children](https://compound.ie/news/anthropic-cofounder-shares-trump-accounts-children-2026/) — **Wealth**
+- [Anthropic Delays Its Next Big Training Run to January. What ANT Investors Should Watch](https://compound.ie/wealth/anthropic-pretraining-delay-january-ant-release-cadence/) — **Wealth**
 - [Anthropic IPO Economics: $83 Final Price, $93.5 Billion Public Sale and Compute Commitments](https://compound.ie/wealth/anthropic-ipo-2026-prospectus-numbers-valuation/) — **Wealth**
 - [Anthropic IPO Opens at $111.50. Here’s the ANT Lock-Up Release Schedule](https://compound.ie/news/anthropic-ipo-lockup-release-schedule/) — **Wealth**
 - [Anthropic IPO: $83 Offer, $111.50 Opening and $97.17 First Close](https://compound.ie/news/anthropic-ipo-pricing-nasdaq/) — **Wealth**
@@ -434,6 +435,7 @@ For the complete register (including 510+ company profiles), open
 - [NBA Salary Cap 2026/27 Explained: Luxury Tax and the Two Aprons](https://compound.ie/sport/basketball/nba-salary-cap-2026-27-explained/) — **Sport**
 - [Netflix Earnings: Profit Rises, but the Growth Story Gets Harder](https://compound.ie/wealth/netflix-earnings-growth-advertising-outlook/) — **Wealth**
 - [Neuralink's LINK Pivotal Trial: FDA Approval Opens the Road to Market, Not the Market Itself](https://compound.ie/wealth/neuralink-link-pivotal-trial-fda-approval-commercial-path/) — **Wealth**
+- [Neuralink's Robotic Arm Now Learns From Home Use. The Registered Study Is Still Tiny](https://compound.ie/wealth/neuralink-robotic-arm-home-use-continuous-learning-convoy/) — **Wealth**
 - [New Euro Banknotes: Rivers and Birds Design Chosen](https://compound.ie/news/new-euro-banknotes-rivers-and-birds-design/) — **Wealth**
 - [New Irish Credit Rules Start 20 November: What Changes for BNPL and Loans](https://compound.ie/news/ireland-consumer-credit-bnpl-rules-november-2026/) — **Wealth**
 - [New Irish Family-Law Forms Apply Today: What Changes for Financial Disclosure](https://compound.ie/news/ireland-family-law-forms-affidavit-means-2026/) — **Wealth**
@@ -471,6 +473,7 @@ For the complete register (including 510+ company profiles), open
 - [OpenAI switched off Agent Builder and Evals. Fine-tuning is next](https://compound.ie/wealth/openai-developer-platform-shutdowns-fine-tuning/) — **Wealth**
 - [OpenAI Tested AI on 100 Real Lab Tasks. The Hard Problem Is Knowing When Not to Trust It](https://compound.ie/wealth/openai-biobasicsbench-wet-lab-ai-evidence-reliability/) — **Wealth**
 - [OpenAI Wants a Shared AI Capability Meter. Could It Change the Economics of the Model Race?](https://compound.ie/wealth/openai-perplexity-ai-safety-thresholds-business-economics/) — **Wealth**
+- [OpenAI's 24-Hour Persistent Reasoning Caps the Clock, Not the Bill](https://compound.ie/wealth/openai-persistent-reasoning-24-hour-deadline-token-cost/) — **Wealth**
 - [OpenAI's Accounting Plugin: Can AI Reconcile the Books Without Creating New Errors?](https://compound.ie/wealth/openai-accounting-plugin-bookkeeping-controls-economics/) — **Wealth**
 - [OpenAI's Astra for Law Leads a Legal AI Benchmark. Why Does It Still Miss Four in Five Tasks?](https://compound.ie/wealth/openai-astra-law-legal-benchmark-reliability-economics/) — **Wealth**
 - [OpenAI's ChatGPT Wallet Can Complete a Purchase. Can Merchants Trust the Checkout?](https://compound.ie/wealth/openai-chatgpt-wallet-agentic-checkout-economics/) — **Wealth**
