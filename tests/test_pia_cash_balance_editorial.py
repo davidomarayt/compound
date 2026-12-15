@@ -1,0 +1,34 @@
+from pathlib import Path
+
+ARTICLE = Path(__file__).resolve().parents[1] / "content/wealth/pia-cash-balance-interest-ireland.md"
+
+
+def test_pia_cash_article_uses_current_bill_and_proposed_status():
+    text = ARTICLE.read_text(encoding="utf-8")
+    assert "Bill No. 98b" in text
+    assert "not enacted law" in text
+    assert "no interest" in text.lower()
+    assert "daily market value" in text
+    assert "16 December" in text
+    assert "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf" in text
+    assert "https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx" in text
+
+
+def test_pia_cash_daily_average_examples_are_arithmetically_correct():
+    first = (60_000 * 90 + 45_000 * 275) / 365
+    second = (60_000 * 275 + 45_000 * 90) / 365
+    assert round(first, 2) == 48_698.63
+    assert round(second, 2) == 56_301.37
+    assert round((second - 50_000) * 0.01, 2) == 63.01
+    assert round((60_000 - 50_000) * 0.01, 2) == 100.00
+
+
+def test_pia_cash_article_has_pinned_licensed_image_and_internal_links():
+    text = ARTICLE.read_text(encoding="utf-8")
+    assert "require_pinned_hero: true" in text
+    assert "CC BY-SA 4.0" in text
+    assert "hero_image_source:" in text
+    assert "social_image:" in text
+    assert "/pia-calculator/" in text
+    assert "/pia/daily-valuation/" in text
+    assert "/wealth/personal-investment-account-ireland/" in text
