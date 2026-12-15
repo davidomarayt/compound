@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-15",
+  "timezone": "Europe/Dublin",
+  "programme": "Compound.ie PIA Content & Growth",
+  "topic_fingerprint": "pia-cash-balance-no-interest-daily-average-charge-cash-counts-2026-12-15",
+  "source_urls": [
+    "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf",
+    "https://data.oireachtas.ie/ie/oireachtas/committee/dail/34/business_committee_dail_eireann/reports/2026/2026-12-11_report-of-the-business-committee-for-15-17-december-2026_en.pdf",
+    "https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx",
+    "https://commons.wikimedia.org/wiki/File:Euro_coins_in_wallet.jpg",
+    "https://www.aib.ie/make-a-plan/investments/personal-investment-account",
+    "https://personalbanking.bankofireland.com/save-and-invest/investments/personal-investment-account/",
+    "https://www.irishlife.ie/investments/pia/",
+    "https://www.ptsb.ie/saving-and-investing/investments/state-investment-account/",
+    "https://www.zurich.ie/blog/a-guide-to-irelands-new-investment-account/",
+    "https://www.newireland.ie/investments/individual-investment-account/"
+  ],
+  "legal_status": {
+    "statutory_term": "Individual Investment Account (IIA), proposed in section 31 of Finance (No. 2) Bill 2026 as passed by Dáil (Bill 98b); PIA is provider/editorial shorthand.",
+    "status": "Dáil passed 25 November; Seanad completed stages and returned recommendations 8 December; Dáil consideration of Seanad recommendations scheduled for 16 December in Business Committee report published 11 December. As at 15 December no later outcome verified. Not enacted law.",
+    "cash": "Proposed 747L(2)(f) permits specified cash categories (income/profits/gains, disposal proceeds, unapplied contributions, transfer-pending amounts and prescribed amounts). Proposed 747L(2)(h) prohibits interest accruing on cash balances.",
+    "valuation": "Proposed daily market value expressly includes eligible investments and cash at close of business; proposed 747Q averages relevant daily values and charges 1% on the positive excess above €50,000.",
+    "launch": "Revenue's 1 July 2027 target remains conditional on enactment.",
+    "providers": "Checked AIB, Bank of Ireland, Irish Life, PTSB, Zurich and New Ireland first-party pages/search results; none showed a complete PIA fee schedule or an open application. No provider cash interest schedule found."
+  },
+  "decision": {
+    "outcome": "new_article_proposed",
+    "reader_question": "Does cash in an Irish PIA earn interest, and can it still count towards the proposed annual charge?",
+    "thesis": "The Dáil-passed draft prohibits interest on cash balances while including cash in daily market value, so uninvested cash is operationally permitted only in specified categories and is not equivalent to a savings account.",
+    "deduplication": "Inventory and recent PIA guides/articles checked. Existing daily valuation guide mentions cash in the calculation but does not explain the separate no-interest rule or the practical implications of cash waiting inside the account. New distinct long-tail intent."
+  },
+  "proposed_change": "Publish one substantive PIA article at /wealth/pia-cash-balance-interest-ireland/; add inbound links from the canonical PIA guide and daily-valuation guide. No launch-tracker milestone change because the 16 December Dáil item is scheduled business only, not a completed stage.",
+  "canonical_url": "https://compound.ie/wealth/pia-cash-balance-interest-ireland/",
+  "status": "open_pr_ci_and_production_verification_pending",
+  "new_article_created": true,
+  "qa": {
+    "arithmetic": "Checked: 60,000 for 90 days + 45,000 for 275 days averages 48,698.63; reverse duration averages 56,301.37 and 1% of excess is 63.01. Constant 60,000 gives 100.00.",
+    "editorial": "Draft distinguishes permitted cash categories from unrestricted cash holdings; no-interest and cash-in-daily-value statements tied to Bill 98b; all rules labelled proposed; Dáil schedule explicitly described as scheduled, not completed.",
+    "image": "Euro coins in wallet by Santeri Viinamäki, 20 July 2016, Wikimedia Commons CC BY-SA 4.0; source and licence verified. Unique PIA hero path; no AI or unrelated stock.",
+    "ads": "content/site.yml unchanged. Actual master switch read as enabled=true and club_ad_free=true on production branch; prompt's false parenthetical conflicts with repository. No ad/CMP configuration altered.",
+    "calculator": "Live /pia-calculator/ fetched; current page labels framework proposed and calculator projections illustrative.",
+    "tracker": "No material completed legislative/provider change on 15 December. Dáil consideration is scheduled for 16 December; tracker and provider data left unchanged; global checked date not cosmetically advanced."
+  },
+  "production_verification": {
+    "status": "pending",
+    "publishing_branch": "claude/clever-babbage-uibieq",
+    "work_branch": "pia/2026-12-15-cash-balance-interest",
+    "base_sha": "f7d0649d4bb3ab07de0e31efa74f67014250e015",
+    "pages_workflow": "15 December run 49484297704 succeeded on production branch before this PR",
+    "live_html": "pending merge/deploy",
+    "hero_social": "pending merge/deploy",
+    "ads_cmp": "pending live verification"
+  },
+  "remaining_steps": [
+    "Run full GitHub Actions tests and static build on exact PR head; no test disabling or bypass.",
+    "Independently review article rendering, pinned hero, social metadata, internal links and arithmetic.",
+    "Merge only if all required checks and safeguards pass.",
+    "Verify GitHub Pages deployment, canonical HTML, hero and OG/Twitter image, ad loader/slots and consent behaviour.",
+    "Update this ledger with the actual deployment and live verification result."
+  ]
+}
