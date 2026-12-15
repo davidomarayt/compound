@@ -147,6 +147,7 @@ The ECB says the first denominations are **expected to enter circulation in the 
 - **Nothing changes now.** You do not need to swap, deposit or spend any notes. The ECB says banknotes from previous series retain their value and continue to circulate alongside the new series.
 - **No new notes for years.** The earliest notes are expected in the early 2030s, so there is no date to plan around yet.
 - **Beware of scams.** The notes do not exist yet. Anyone offering to "exchange" your current notes for new ones is not offering something the ECB has announced.
+- **Curious about the birds?** See [the birds behind the new euro notes](/wealth/the-birds-behind-the-new-euro-notes/) for population numbers, migration routes and photos of the real birds.
 - **A bank note is not the digital euro.** These are physical notes. The digital euro is a separate project; see [what the digital euro is and what it means for Ireland](/news/what-is-the-digital-euro-ireland/).
 
 ## Image credit and terms
