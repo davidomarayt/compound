@@ -59,6 +59,6 @@
   "live_verification": {
     "date": "2026-12-15",
     "site_run": "https://github.com/davidomarayt/compound/actions/runs/49494029778",
-    "checks": "canonical URL 200, og:image 200 (discover webp), AdSense loader present; site build, deploy, verify-live, mobile-audit passed; profile link present"
+    "checks": "canonical URL 200, og:image 200 (discover webp), AdSense loader present; site build, deploy, verify-live, mobile-audit passed; stock-page backlink needed the ticker tag, added in the ledger PR (backlink verified after its deploy)"
   }
 }

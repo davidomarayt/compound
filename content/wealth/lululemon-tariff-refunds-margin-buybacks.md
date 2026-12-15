@@ -13,7 +13,7 @@ author: Compound Research
 social: {enabled: false}
 summary: Lululemon's gross margin rose 150 basis points to 57.1%, but US tariff refunds added 360 basis points. Without them margin fell, Americas sales dropped 16%, and the company spent $978 million on buybacks in nine months, almost three times its free cash flow.
 meta_description: Lululemon's gross margin rose to 57.1% only because of $85.5m in tariff refunds. We strip them out and test Americas sales, cash flow and the $978m of buybacks.
-tags: [wealth, stocks, company-research, stock-lulu, lululemon, retail, apparel, tariffs, buybacks]
+tags: [wealth, stocks, company-research, lulu, stock-lulu, lululemon, retail, apparel, tariffs, buybacks]
 image: /static/images/evergreen/lululemon-tariff-refunds-margin-buybacks.jpg
 social_image: /static/images/evergreen/lululemon-tariff-refunds-margin-buybacks.jpg
 image_alt: The entrance of a lululemon athletica store at 1461 P Street NW in Washington, DC, with the company's red logo above the door and clothing on mannequins in the windows. Archival photograph taken on 19 November 2012, not a current store.
