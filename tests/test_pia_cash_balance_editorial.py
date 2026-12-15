@@ -28,7 +28,19 @@ def test_pia_cash_article_has_pinned_licensed_image_and_internal_links():
     assert "require_pinned_hero: true" in text
     assert "CC BY-SA 4.0" in text
     assert "hero_image_source:" in text
-    assert "social_image:" in text
+    assert "image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Euro_coins_in_wallet.jpg/1280px-Euro_coins_in_wallet.jpg" in text
+    assert "social_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Euro_coins_in_wallet.jpg/1280px-Euro_coins_in_wallet.jpg" in text
     assert "/pia-calculator/" in text
     assert "/pia/daily-valuation/" in text
     assert "/wealth/personal-investment-account-ireland/" in text
+
+
+def test_pia_vs_pension_canonical_uses_current_bill_version_and_stage():
+    page = ARTICLE.parents[1] / "pages" / "pia-vs-pension.md"
+    text = page.read_text(encoding="utf-8")
+    assert "No. 98b" in text
+    assert "section 31" in text
+    assert "16 December" in text
+    assert "No. 98a" not in text
+    assert "section 27" not in text
+    assert "/wealth/pia-cash-balance-interest-ireland/" in text
