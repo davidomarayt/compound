@@ -75,9 +75,7 @@ For the first example: 1% × (€60,000 − €50,000) = **€100**. The calcula
 
 Now consider an account with €60,000 for 90 days and €45,000 for the other 275 days. Its average is:
 
-[
-rac{(€60,000 	imes 90)+(€45,000 	imes 275)}{365}=€48,698.63
-]
+Average daily value = (€60,000 × 90 days + €45,000 × 275 days) ÷ 365 = €17,775,000 ÷ 365 = **€48,698.63**
 
 That is below €50,000, so the illustrative annual charge is zero. Reverse the time spent at each balance — €60,000 for 275 days and €45,000 for 90 days — and the average becomes €56,301.37. The proposed charge would then be about **€63.01**.
 
