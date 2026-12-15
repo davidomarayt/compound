@@ -53,7 +53,8 @@
     "pages_workflow": "15 December run 49484297704 succeeded on production branch before this PR",
     "live_html": "pending merge/deploy",
     "hero_social": "pending merge/deploy",
-    "ads_cmp": "pending live verification"
+    "ads_cmp": "pending live verification",
+    "previous_release_recovery": "PR #507 merged 14 December and its unique updated passage is publicly visible on /pia/ and the canonical PIA guide; old-cache uncertainty resolved."
   },
   "remaining_steps": [
     "Run full GitHub Actions tests and static build on exact PR head; no test disabling or bypass.",
@@ -67,7 +68,24 @@
     "https://compound.ie/pia/daily-valuation/",
     "https://compound.ie/wealth/personal-investment-account-ireland/",
     "https://compound.ie/pia/vs-pension/",
-    "https://compound.ie/pia-calculator/"
+    "https://compound.ie/pia-calculator/",
+    "https://compound.ie/pia/"
   ],
-  "pension_review": "Revenue's current chargeable-excess-tax guidance continues to show the already legislated Standard Fund Threshold phase-in: €2.2m for 2026, €2.4m for 2027, €2.6m for 2028 and €2.8m for 2029. No new pension rule change requiring a separate PIA-vs-pension model update was identified on 15 December."
+  "pension_review": "Revenue's current chargeable-excess-tax guidance continues to show the already legislated Standard Fund Threshold phase-in: €2.2m for 2026, €2.4m for 2027, €2.6m for 2028 and €2.8m for 2029. No new pension rule change requiring a separate PIA-vs-pension model update was identified on 15 December.",
+  "previous_release_recovery": {
+    "pr": 507,
+    "merged_at": "2026-12-14",
+    "status": "merged_and_live_verified",
+    "live_checks": [
+      {
+        "url": "https://compound.ie/pia/",
+        "fingerprint": "Current Position states the Seanad completed Committee and Remaining Stages on 8 December and returned the Bill to the Dáil; Revenue identity and one-account recommendations are labelled recommendations, not enacted law."
+      },
+      {
+        "url": "https://compound.ie/wealth/personal-investment-account-ireland/",
+        "fingerprint": "Visible Bill No. 98b / section 31 reference and 8 December Seanad stage; legislative update states recommendations remain un-enacted."
+      }
+    ],
+    "remaining": "No further recovery action required for PR #507. The separate daily-valuation and calculator pages still have stale pre-98b references and are addressed in PR #553."
+  }
 }
