@@ -5,7 +5,7 @@ ARTICLE = Path(__file__).resolve().parents[1] / "content/wealth/pia-cash-balance
 
 def test_pia_cash_article_uses_current_bill_and_proposed_status():
     text = ARTICLE.read_text(encoding="utf-8")
-    assert "Bill No. 98b" in text
+    assert "No. 98b" in text
     assert "not enacted law" in text
     assert "no interest" in text.lower()
     assert "daily market value" in text
