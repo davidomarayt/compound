@@ -96,6 +96,8 @@ Comparing investments with State-backed fixed-term savings? Read [PIA vs State S
 
 **Planning regular contributions?** Compare [PIA lump sum versus monthly investing](/wealth/pia-lump-sum-vs-monthly-investing/), with worked €12,000 examples for rising and falling markets and the proposed daily-average account charge.
 
+**Holding cash while you wait to invest or transfer?** Read [what happens to cash inside a PIA](/wealth/pia-cash-balance-interest-ireland/): the Dáil-passed draft says it earns no interest but still counts in the proposed daily-value calculation.
+
 Budget 2027 set the headline numbers: the account is planned to open from **1 July 2027**, contributions will be capped at **€12,000 a year**, there will be **no minimum contribution**, and an annual **1% PIA tax** will apply only to the portion of the relevant account value above **€50,000**.
 
 The account is intended to hold investments such as **shares, bonds, investment funds and ETFs** under one simpler tax framework. The Department of Finance roadmap also says the normal retail-investment tax regime, including **eight-year deemed disposal**, will not apply inside the account.
