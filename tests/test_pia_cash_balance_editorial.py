@@ -46,3 +46,17 @@ def test_pia_vs_pension_canonical_uses_current_bill_version_and_stage():
     assert "No. 98a" not in text
     assert "section 27" not in text
     assert "/wealth/pia-cash-balance-interest-ireland/" in text
+
+
+def test_pia_calculator_guidance_uses_current_bill_and_discloses_cash_model_limit():
+    root = ARTICLE.parents[2]
+    guide = (root / "content" / "tool-guides" / "pia-calculator.md").read_text(encoding="utf-8")
+    tools = (root / "content" / "tools.yml").read_text(encoding="utf-8")
+    assert "No. 98b" in guide
+    assert "section 31" in guide
+    assert "/wealth/pia-cash-balance-interest-ireland/" in guide
+    assert "as introduced" not in guide
+    entry = tools.split("slug: pia-calculator", 1)[1].split("\n  - slug:", 1)[0]
+    assert "updated: 2026-12-15" in entry
+    assert "Dáil-passed Bill No. 98b" in entry
+    assert "separate idle-cash allocation" in entry
