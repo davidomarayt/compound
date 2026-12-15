@@ -2005,6 +2005,7 @@ def build_site(settings: Settings) -> dict:
                                      (FUNDING_RI_URL, "funding_ri.html", "Research Ireland awards since 2024")):
             _write(out / url.strip("/") / "index.html", env.get_template(template).render(
                 title=title, pillar="wealth", hub=funding,
+                funding_articles=sorted((a for a in articles if "research-funding" in a.tags and a.publication_status == "published"), key=lambda a: a.slug),
                 schema=funding_schema(funding, settings.site_base_url, url, title, funding["faqs"] if url == FUNDING_URL else None)))
         for inst in funding["institution_pages"]:
             _write(out / inst["url"].strip("/") / "index.html", env.get_template("funding_institution.html").render(
