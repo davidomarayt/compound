@@ -18,7 +18,7 @@
   "legal_status": {
     "statutory_term": "Individual Investment Account (IIA), proposed in section 31 of Finance (No. 2) Bill 2026 as passed by Dáil (Bill 98b); PIA is provider/editorial shorthand.",
     "status": "Dáil passed 25 November; Seanad completed stages and returned recommendations 8 December; Dáil consideration of Seanad recommendations scheduled for 16 December in Business Committee report published 11 December. As at 15 December no later outcome verified. Not enacted law.",
-    "cash": "Proposed 747L(2)(f) permits specified cash categories (income/profits/gains, disposal proceeds, unapplied contributions, transfer-pending amounts and prescribed amounts). Proposed 747L(2)(h) prohibits interest accruing on cash balances.",
+    "cash": "Proposed 747L(2)(f) permits specified cash categories (income/profits/gains, disposal proceeds, unapplied contributions and prescribed amounts). The separate transfer provisions permit the transfer of an existing account cash balance to the receiving provider; this is not a general unrestricted cash category. Proposed 747L(2)(h) prohibits interest accruing on cash balances.",
     "valuation": "Proposed daily market value expressly includes eligible investments and cash at close of business; proposed 747Q averages relevant daily values and charges 1% on the positive excess above €50,000.",
     "launch": "Revenue's 1 July 2027 target remains conditional on enactment.",
     "providers": "Checked AIB, Bank of Ireland, Irish Life, PTSB, Zurich and New Ireland first-party pages/search results; none showed a complete PIA fee schedule or an open application. No provider cash interest schedule found."
@@ -35,7 +35,7 @@
   "new_article_created": true,
   "qa": {
     "arithmetic": "Checked: 60,000 for 90 days + 45,000 for 275 days averages 48,698.63; reverse duration averages 56,301.37 and 1% of excess is 63.01. Constant 60,000 gives 100.00.",
-    "editorial": "Draft distinguishes permitted cash categories from unrestricted cash holdings; no-interest and cash-in-daily-value statements tied to Bill 98b; all rules labelled proposed; Dáil schedule explicitly described as scheduled, not completed.",
+    "editorial": "Draft distinguishes permitted cash categories from unrestricted cash holdings and distinguishes formal provider-transfer cash handling from the 747L asset categories; no-interest and cash-in-daily-value statements tied to Bill 98b; all rules labelled proposed; Dáil schedule explicitly described as scheduled, not completed.",
     "image": "Euro coins in wallet by Santeri Viinamäki, 20 July 2016, Wikimedia Commons CC BY-SA 4.0; source and licence verified. Unique PIA hero path; no AI or unrelated stock.",
     "ads": "content/site.yml unchanged. Actual master switch read as enabled=true and club_ad_free=true on production branch; prompt's false parenthetical conflicts with repository. No ad/CMP configuration altered.",
     "calculator": "Live /pia-calculator/ fetched; current page labels framework proposed and calculator projections illustrative.",
