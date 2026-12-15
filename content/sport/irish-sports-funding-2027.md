@@ -26,6 +26,8 @@ sources:
   url: "https://prelive.oireachtas.ie/en/debates/debate/dail/2026-10-07/20/"
 - title: "Houses of the Oireachtas — Budget Statement 2027, Sport Ireland current funding, 6 October 2026"
   url: "https://prelive.oireachtas.ie/en/debates/debate/dail/2026-10-06/3/"
+- title: "Parliamentary answer PQ 71839/26 — Sport Ireland 2027 current and capital funding, 13 October 2026"
+  url: "https://voterconnect.ie/proceedings/dail/2026-10-13/pq-71839-26"
 - title: "Cover photograph and licence"
   url: "https://commons.wikimedia.org/wiki/File:Sheephill_Sport_Ireland_National_Indoor_Arena_2021_b.jpg"
 ---
@@ -124,7 +126,7 @@ The headline **€122 million** is the rounded current-funding figure, not the f
 | **Total Sport Ireland allocation** | **€164.872m** | Current plus capital |
 | Wider sports programme | Just over €302m | Broader departmental sports allocation, not an additional Sport Ireland grant |
 
-The Minister separately identified **€39 million for the Large-Scale Sport Infrastructure Fund** and €3.4 million for the National Sports Campus, including the national velodrome, badminton centre and cricket centre. These are capital elements of the wider allocation; do not add them again to the €164.872 million Sport Ireland total.
+The Minister also separately identified **€39 million for the Large-Scale Sport Infrastructure Fund** and €3.4 million for the National Sports Campus, including the national velodrome, badminton centre and cricket centre. These sit within the wider sports capital picture. The budget documents present programme and capital lines at different levels, so they should not be added to the Sport Ireland headline without reconciling the detailed estimates and checking for overlap.
 
 The current-funding commitments include €4 million for League of Ireland academies, €1 million for the Hurling and Camogie Academy initiative and €1 million additional funding for intercounty Gaelic games players. The Government also identified a €500,000 ring-fenced allocation for the IRFU's work on women's and girls' rugby development.
 
