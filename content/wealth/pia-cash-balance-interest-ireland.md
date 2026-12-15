@@ -36,6 +36,8 @@ sources:
     url: https://data.oireachtas.ie/ie/oireachtas/committee/dail/34/business_committee_dail_eireann/reports/2026/2026-12-11_report-of-the-business-committee-for-15-17-december-2026_en.pdf
   - title: "Revenue: Irish Investment Account Technical Group Forum, published 7 October 2026. The 1 July 2027 opening target is subject to enactment."
     url: https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx
+  - title: "Zurich Ireland: Budget 2027 guide, published 7 October 2026. Zurich says cash may only be held temporarily pending investment, with no return paid on cash; this is Zurich's explanation of the proposal, not a full product term sheet."
+    url: https://www.zurich.ie/blog/a-guide-to-budget-2027/
   - title: "Wikimedia Commons: Euro coins in wallet, photograph by Santeri Viinamäki, 20 July 2016, CC BY-SA 4.0."
     url: https://commons.wikimedia.org/wiki/File:Euro_coins_in_wallet.jpg
 ---
@@ -52,7 +54,7 @@ The Dáil-passed text does not treat every possible cash holding as an unrestric
 
 That means cash may arise for ordinary operational reasons: a contribution has arrived but has not yet been invested; an investment has been sold; income or gains have been credited; or a transfer is being processed. The precise permitted categories and operational treatment will depend on the final law and regulations.
 
-The same proposed section says **no interest shall be paid, credited or otherwise allowed to accrue on cash standing to the credit of the account**. It is therefore unsafe to assume that a provider will pay a deposit-like rate on uninvested cash. No provider-specific cash interest terms have been established by the public product information checked for this article.
+The same proposed section says **no interest shall be paid, credited or otherwise allowed to accrue on cash standing to the credit of the account**. It is therefore unsafe to assume that a provider will pay a deposit-like rate on uninvested cash. Zurich's 7 October 2026 Budget 2027 guide also says cash may be held only temporarily pending investment, with no return paid on cash. That is Zurich's published explanation of the proposal, not a complete provider fee schedule or final product term sheet.
 
 ## Does cash count towards the €50,000 threshold?
 
