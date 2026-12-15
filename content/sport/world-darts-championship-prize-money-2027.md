@@ -29,7 +29,7 @@ sources:
 - title: "PDC — 2027 rankings rules and 2027/28 prize fund breakdowns, 10 December 2026"
   url: "https://live.pdc.tv/news/2026/december/10/2027-pdc-rankings-rules-confirmed/"
 - title: "ECB euro reference rates, 14 December 2026 (EUR/GBP 0.83538)"
-  url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html?date=2026-10-27"
+  url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html?date=2026-12-14"
 - title: "Cover photograph and licence"
   url: "https://commons.wikimedia.org/wiki/File:Alexandra_Palace_(23798491929).jpg"
 - title: "ECB euro foreign exchange reference rates, 7 December 2026"
