@@ -31,7 +31,7 @@ def test_pages_render_with_structured_data():
     settings, hub = _hub()
     hub["checked_date"] = date.fromisoformat(hub["checked"])
     env = build._env(settings)
-    env.filters.update(usd=build.people_usd, usd_m=build.people_usd_m, shares=build.people_shares, fy_label=build.people_fy_label)
+    env.filters.update(usd=build.people_usd, usd_m=build.people_usd_m, shares=build.people_shares, pct=build.people_pct, fy_label=build.people_fy_label)
     html = env.get_template("people_hub.html").render(title="x", pillar="wealth", hub=hub,
         schema=people_schema(hub, settings.site_base_url, "/people/", "x", hub["faqs"]))
     assert html.count("<h1>") == 1 and hub["people"][0]["name"] in html
@@ -54,3 +54,18 @@ def test_insider_data_is_traceable_and_consistent():
         for r in ins["sales"]:
             assert r["shares"] > 0 and r["price"] > 0 and r["url"].startswith("https://www.sec.gov/Archives/")
         assert abs(ins["sold_shares"] - sum(r["shares"] for r in ins["sales"])) < 1e-6
+
+
+def test_pay_vs_performance_page():
+    settings, hub = _hub()
+    hub["checked_date"] = date.fromisoformat(hub["checked"])
+    pvp = hub["pvp"]
+    assert pvp["count"] >= 30 and "<svg" in pvp["chart"]
+    assert all(p["pay_change"] > 0 > p["tsr1y"] for p in pvp["pay_up_shares_down"])
+    env = build._env(settings)
+    env.filters.update(usd=build.people_usd, usd_m=build.people_usd_m, shares=build.people_shares, pct=build.people_pct, fy_label=build.people_fy_label)
+    html = env.get_template("people_pvp.html").render(title="x", pillar="wealth", hub=hub,
+        schema=people_schema(hub, settings.site_base_url, pvp["url"], "x", pvp["faqs"]))
+    assert html.count("<h1>") == 1 and "FAQPage" in html
+    for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
+        json.loads(block)

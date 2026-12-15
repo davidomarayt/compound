@@ -6,7 +6,7 @@
 <meta property="og:type" content="website"><meta property="og:title" content="{{ person.title }} | Compound"><meta property="og:description" content="{{ person.description }}"><meta property="og:url" content="{{ site_url }}{{ person.url }}"><meta name="twitter:card" content="summary">
 <script type="application/ld+json">{{ schema|tojson }}</script>
 {% endblock %}
-{% block post_styles %}<link rel="stylesheet" href="/static/funding.css?v=4"><link rel="stylesheet" href="/static/people.css?v=1">{% endblock %}
+{% block post_styles %}<link rel="stylesheet" href="/static/funding.css?v=4"><link rel="stylesheet" href="/static/people.css?v=2">{% endblock %}
 {% block content %}
 <nav class="breadcrumbs fd-breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="{{ hub.url }}">CEO pay</a><span aria-hidden="true">/</span><span>{{ person.name }}</span></nav>
 <article class="fd-page">
@@ -29,6 +29,7 @@
 </tbody></table></div>
 <p class="fd-note">A dash means the filing's breakdown was not read for that year; the total is always the filed figure. Stock and option awards are valued on the day they are granted. "Actually paid" is the SEC's accounting measure that re-values stock as the share price moves. It is not take-home pay.</p></section>
 {% if person.latest.tsr100 is not none %}<section class="fd-section" id="performance"><h2>{{ person.name }}'s pay and {{ person.company }}'s share price</h2>
+{% if person.tsr1y is not none %}<p class="fd-lede">In the year ended {{ person.latest.fy_end|fy_label }}, {{ person.company }}'s shareholders got a return of {{ person.tsr1y|pct }}{% if person.pay_change is not none %}, while {{ person.name }}'s reported pay {{ "rose" if person.pay_change > 0 else "fell" }} {{ person.pay_change|abs|round|int }}%{% endif %}. <a href="{{ hub.pvp.url }}">Compare all CEOs' pay against performance →</a></p>{% endif %}
 <div class="fd-table-wrap"><table class="fd-table"><thead><tr><th scope="col">Year ended</th><th scope="col" class="num">CEO total pay</th><th scope="col" class="num">Value of $100 invested</th></tr></thead><tbody>{% for y in person.years|reverse if y.tsr100 is not none %}<tr><th scope="row">{{ y.fy_end|fy_label }}</th><td class="num">{{ y.total|usd }}</td><td class="num">${{ "{:,.2f}".format(y.tsr100) }}</td></tr>{% endfor %}</tbody></table></div>
 <p class="fd-note">The right-hand column is the company's own total shareholder return from its pay-versus-performance table: what $100 invested at the start of its five-year window was worth at each year end, with dividends reinvested.</p></section>{% endif %}
 {% if person.insider %}<section class="fd-section" id="shares"><h2>{{ person.name }}'s {{ person.company }} shares and sales</h2>
