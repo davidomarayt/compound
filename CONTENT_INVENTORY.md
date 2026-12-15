@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 808
+- Published editorial articles and guides: 809
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -120,7 +120,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 605
+## Wealth articles and guides — 606
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -250,6 +250,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Do Solar Panels Work in Winter in Ireland? Monthly Output and Savings](https://compound.ie/wealth/solar-panels-winter-ireland/)
 - [Do you actually need a battery with solar panels in Ireland?](https://compound.ie/wealth/solar-panels-vs-battery-ireland/)
 - [Docusign’s IAM shift is accelerating. How much is new growth?](https://compound.ie/wealth/docusign-iam-arr-incremental-growth/)
+- [Does Cash in an Irish PIA Earn Interest — and Can It Still Be Taxed?](https://compound.ie/wealth/pia-cash-balance-interest-ireland/)
 - [Dollar General’s tariff boost faded. Why did operating profit still rise 12%?](https://compound.ie/wealth/dollar-general-tariff-margin-recovery/)
 - [Driving test rises to €90 and NCT retest to €45 on 1 January: who can still pay the old fee](https://compound.ie/news/driving-test-nct-retest-fees-january-2027/)
 - [Dublin to Inspect 450,000 Properties as New Derelict Property Tax Approaches](https://compound.ie/news/dublin-450000-property-derelict-tax-inspections/)

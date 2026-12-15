@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 808 published articles and guides, 69 tools,
+**Included:** 809 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -171,6 +171,7 @@ For the complete register (including 510+ company profiles), open
 - [Do Tennis Players Get a Guaranteed Salary? ATP Baseline Explained](https://compound.ie/sport/tennis/atp-baseline-minimum-earnings/) — **Sport**
 - [Do you actually need a battery with solar panels in Ireland?](https://compound.ie/wealth/solar-panels-vs-battery-ireland/) — **Wealth**
 - [Docusign’s IAM shift is accelerating. How much is new growth?](https://compound.ie/wealth/docusign-iam-arr-incremental-growth/) — **Wealth**
+- [Does Cash in an Irish PIA Earn Interest — and Can It Still Be Taxed?](https://compound.ie/wealth/pia-cash-balance-interest-ireland/) — **Wealth**
 - [Does my codeine medicine also contain paracetamol?](https://compound.ie/health/medicines/codeine/) — **Health**
 - [Does my cold or flu medicine already contain paracetamol?](https://compound.ie/health/medicines/paracetamol/) — **Health**
 - [Dollar General’s tariff boost faded. Why did operating profit still rise 12%?](https://compound.ie/wealth/dollar-general-tariff-margin-recovery/) — **Wealth**
