@@ -80,6 +80,16 @@ A few things stand out:
 - **Two of the six are declining in Europe.** BirdLife's figures show the kingfisher and the avocet both decreasing, while the stork and the gannet are increasing.
 - **All six are rated "Least Concern" in Europe** by BirdLife, so none is at immediate risk of extinction.
 
+## Where in Europe the birds live
+
+The notes will circulate in the euro area, but the birds belong to the whole continent. BirdLife's country-by-country data, which we have for two of the six birds, show how widely they are spread:
+
+- **Kingfisher:** France has the most, at 15,000 to 30,000 pairs (16% of Europe's total), then Russia (12%), Ukraine (10%), Germany (9,500 to 15,000 pairs, 9%) and Portugal (9%). BirdLife's EU-wide assessment, which still counted the UK, holds about 68% of all European kingfishers.
+- **Wallcreeper:** a mountain specialist. Turkey has 46% of Europe's pairs, Italy 14%, Spain 8% and Switzerland 6%. Germany has only 80 to 120 pairs, and Poland just 3 to 5.
+- **Stork, gannet, bee-eater and avocet:** these are covered by the Europe-wide totals in the table. The stork's two migration routes pass through the Strait of Gibraltar and over the Bosphorus, and the gannet's big colonies include sites in Scotland, Wales, Ireland and Iceland, plus smaller ones off the Channel Islands and Brittany.
+
+No single country dominates the set, which fits the ECB's idea of resilience in diversity.
+
 ## €5: the wallcreeper
 
 ![Front of the €5 note in the ECB's selected design proposal H, showing a wallcreeper in flight over a snow-capped mountain landscape. Design proposal, not an issued banknote.](/static/images/euro-banknotes/euro-5-front-design-h.jpg)
@@ -88,7 +98,7 @@ A few things stand out:
 
 The ECB's description of the €5 is "mountain spring; wallcreeper next to a mountain landscape". The reverse shows the European Parliament.
 
-**How many:** BirdLife estimates 26,300 to 96,900 adult wallcreepers in Europe, with a best estimate of 48,800. That is roughly 13,100 to 48,500 breeding pairs. Italy has the largest share of any country, with 2,000 to 6,000 pairs reported, followed by Spain (1,600 to 2,200) and Switzerland (1,000 to 2,500).
+**How many:** BirdLife estimates 26,300 to 96,900 adult wallcreepers in Europe, with a best estimate of 48,800. That is roughly 13,100 to 48,500 breeding pairs. Turkey holds the largest share, at 5,000 to 25,000 pairs (46% of Europe's total). Within the EU, Italy has the most, with 2,000 to 6,000 pairs (14%), followed by Spain (1,600 to 2,200) and then Switzerland (1,000 to 2,500), which is outside the EU.
 
 **Where it goes:** the wallcreeper is an "altitudinal migrant". According to the British Trust for Ornithology (BTO), it spends the summer on high mountain rock faces and moves to lower ground in winter, where it can be found searching the walls of tall buildings for insects. Its breeding range runs from Portugal and Spain east to China. Now and then one strays far from home: the BTO lists only 12 records in Britain, the first in Norfolk in 1792.
 
