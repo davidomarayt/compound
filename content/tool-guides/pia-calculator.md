@@ -54,7 +54,7 @@ The headline assumptions are:
 - eligible investments are expected to include listed shares, listed bonds, suitable retail funds and ETFs;
 - crypto-assets and derivatives are excluded under the proposed framework.
 
-The account is not yet available. The Finance (No. 2) Bill 2026, as introduced, proposes averaging the daily closing values over the days the account is open. The legislation may change before enactment, and the calculator does not have real historical daily account records.
+As at 15 December 2026, the account is not yet available. Finance (No. 2) Bill 2026, No. 98b, as passed by the Dáil on 25 November, proposes averaging daily closing values over the days the account is open. It includes cash as well as investments in the daily value and says no interest may be paid or accrue on a cash balance. The Seanad completed its stages on 8 December and returned recommendations to the Dáil; consideration is scheduled for 16 December. The Bill is not enacted law, and the calculator does not have real historical daily account records.
 
 When the final legislation and Revenue guidance are published, Compound will update this tool where necessary.
 
@@ -82,7 +82,7 @@ For broader long-term growth modelling outside the PIA-specific tax system, use 
 
 ## How the calculator estimates average account value
 
-The Finance (No. 2) Bill 2026, as introduced, specifies a **daily closing-value average** over the relevant days the account was open. Cash and investments held inside the PIA count towards the valuation. See [how daily valuation changes the charge](/pia/daily-valuation/) and the [Bill as introduced, section 26](https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/initiated/b9826d.pdf#page=53).
+The Dáil-passed Finance (No. 2) Bill 2026, No. 98b, section 31, proposed sections 747H, 747L and 747Q, specifies a **daily closing-value average** over the relevant days the account was open. Cash and investments held inside the PIA count towards the valuation, while proposed section 747L(2)(h) says no interest may accrue on a cash balance. See [how daily valuation changes the charge](/pia/daily-valuation/), [what happens to cash inside a PIA](/wealth/pia-cash-balance-interest-ireland/) and the [Dáil-passed Bill, section 31](https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf).
 
 For a future projection, real daily balances do not exist. Compound therefore models a **365-day full year**, smooth daily investment returns and provider fees, and equal contributions at 12 modelled month ends. It averages all 365 modelled daily closing balances rather than just 12 snapshots. The displayed tax is 1% of the excess of this average over €50,000.
 
@@ -362,7 +362,7 @@ It does not model irregular market returns, intra-year withdrawals, contribution
 
 The most important limitation is the **average account valuation method**.
 
-The Finance (No. 2) Bill 2026, as introduced, sets out daily closing values. Compound projects 365 illustrative daily balances per full year; real daily market movements and the applicable statutory period can produce a different result.
+The Dáil-passed Finance (No. 2) Bill 2026, No. 98b, sets out daily closing values. Compound projects 365 illustrative daily balances per full year; real daily market movements and the applicable statutory period can produce a different result. The calculator applies one smooth return assumption to the modelled balance and does not separately model an idle-cash allocation or interest on cash.
 
 Once enacted, the legislation and Revenue guidance should take precedence over this calculator.
 

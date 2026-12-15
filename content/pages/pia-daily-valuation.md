@@ -3,9 +3,11 @@ title: "How Ireland’s proposed PIA tax uses daily account values"
 canonical_path: /pia/daily-valuation/
 meta_description: "Calculate the proposed Irish investment account tax from daily balances. Two portfolios finish at €60,000 but produce different tax estimates."
 ---
-[PIA Centre](/pia/) · Checked 7 November 2026 against the Bill as introduced on 19 October. Final rules and provider terms may change.
+[PIA Centre](/pia/) · Updated 15 December 2026 against Finance (No. 2) Bill 2026, No. 98b, as passed by the Dáil. The proposed rules are not enacted law; later Seanad recommendations are still for Dáil consideration. Final rules and provider terms may change.
 
 Two accounts can both finish the year at **€60,000** and owe different amounts under the October Finance Bill. The proposed calculation uses the average closing value on the days the account was open. Cash in the account counts alongside investments.
+
+The Dáil-passed Bill No. 98b also says that no interest may be paid or accrue on a cash balance. Cash is therefore included in the proposed tax valuation without being treated as an interest-paying savings balance. See our [guide to cash inside a PIA](/wealth/pia-cash-balance-interest-ireland/) for the permitted cash categories and worked examples.
 
 ## Same closing balance, different tax
 
@@ -20,10 +22,10 @@ For the second account, multiply each balance by its number of days, add the two
 
 ## What if the account opens during the year?
 
-Use the days the account was open. Under the Bill as introduced, the denominator is the number of relevant days. Adding zero balances for the months before opening would artificially lower the average. For example, an account worth €10,000 on each of its first 60 open days averages €10,000 and falls below the threshold.
+Use the days the account was open. Under the Dáil-passed Bill No. 98b, the denominator is the number of relevant days. Adding zero balances for the months before opening would artificially lower the average. For example, an account worth €10,000 on each of its first 60 open days averages €10,000 and falls below the threshold.
 
 ## How to read a projection
 
 A projection has to estimate future balances. A provider calculating an actual charge would have daily records. Use the [PIA calculator](/pia-calculator/) to explore contributions and returns. If you have a provider statement, look for the period covered, the average valuation and the separate lines for tax and fees.
 
-[Source: Finance (No. 2) Bill 2026 as introduced, section 26, proposed sections 747H and 747Q](https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/initiated/b9826d.pdf#page=53).
+[Source: Finance (No. 2) Bill 2026, No. 98b as passed by the Dáil, section 31, proposed sections 747H and 747Q](https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf).
