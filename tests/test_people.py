@@ -31,7 +31,7 @@ def test_pages_render_with_structured_data():
     settings, hub = _hub()
     hub["checked_date"] = date.fromisoformat(hub["checked"])
     env = build._env(settings)
-    env.filters.update(usd=build.people_usd, usd_m=build.people_usd_m, fy_label=build.people_fy_label)
+    env.filters.update(usd=build.people_usd, usd_m=build.people_usd_m, shares=build.people_shares, fy_label=build.people_fy_label)
     html = env.get_template("people_hub.html").render(title="x", pillar="wealth", hub=hub,
         schema=people_schema(hub, settings.site_base_url, "/people/", "x", hub["faqs"]))
     assert html.count("<h1>") == 1 and hub["people"][0]["name"] in html
@@ -41,3 +41,16 @@ def test_pages_render_with_structured_data():
         assert page.count("<h1>") == 1 and "FAQPage" in page and p["proxy"]["url"] in page
         for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', page, re.S):
             json.loads(block)
+
+
+def test_insider_data_is_traceable_and_consistent():
+    settings, hub = _hub()
+    withs = [p for p in hub["people"] if p["insider"]]
+    assert len(withs) >= 30
+    for p in withs:
+        ins = p["insider"]
+        for h in ins["holdings"]:
+            assert h["shares"] > 0 and h["url"].startswith("https://www.sec.gov/Archives/")
+        for r in ins["sales"]:
+            assert r["shares"] > 0 and r["price"] > 0 and r["url"].startswith("https://www.sec.gov/Archives/")
+        assert abs(ins["sold_shares"] - sum(r["shares"] for r in ins["sales"])) < 1e-6
