@@ -95,3 +95,9 @@ def test_project_data_has_no_abstracts_or_people():
     raw = json.loads((settings.content_dir / "funding" / "projects.json").read_text(encoding="utf-8"))["eu"]
     banned = {"objective", "teaser", "abstract", "contactPerson", "principalInvestigator"}
     assert all(not banned & set(p) for p in raw.values())
+
+
+def test_ri_award_meta_descriptions_are_unique():
+    _, hub = _hub()
+    descs = [ri_award_answer(p, short=True) for p in hub["ri_awards"].values()]
+    assert len(set(descs)) == len(descs)

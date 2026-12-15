@@ -467,4 +467,6 @@ def eu_project_answer(p: dict, short: bool = False) -> str:
 def ri_award_answer(p: dict, short: bool = False) -> str:
     text = (f"Research Ireland has committed {p['money']} to {p['body']} for this {p['programme']} award, "
             f"running {p['duration']} from {p['start_date']:%B %Y} to {p['end_date']:%B %Y}.")
-    return text if short else text + " The figure is a commitment, not a payment."
+    if short:
+        return f"{text} Award reference {p['id']}."
+    return text + " The figure is a commitment, not a payment."
