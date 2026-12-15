@@ -40,7 +40,7 @@ sources:
 
 **Manchester City have renewed their challenge to an independent commission's findings of serious financial-rule breaches after the Premier League published the detailed decision on Sunday, 6 December 2026.** The dispute concerns arrangements which, according to the commission's findings summarised by the league in September, inflated reported revenue and reduced reported costs by more than £900 million (approximately €1.08 billion) across nine seasons.
 
-City deny wrongdoing and say the evidence now available publicly supports their appeal. The club lodged that appeal on 1 October. The Premier League expects the appeal decision in the new year, with sanctions to be considered separately. No points deduction, fine, relegation or removal of titles has been announced in this case as of 7 December.
+City deny wrongdoing and say the evidence now available publicly supports their appeal. The club lodged that appeal on 1 October. The Premier League expects the appeal decision in the new year, with sanctions to be considered separately. No points deduction, fine, relegation or removal of titles had been announced in this case as of 15 December 2026.
 
 ## What has changed with the Manchester City case?
 
