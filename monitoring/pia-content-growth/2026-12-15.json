@@ -13,7 +13,8 @@
     "https://www.irishlife.ie/investments/pia/",
     "https://www.ptsb.ie/saving-and-investing/investments/state-investment-account/",
     "https://www.zurich.ie/blog/a-guide-to-irelands-new-investment-account/",
-    "https://www.newireland.ie/investments/individual-investment-account/"
+    "https://www.newireland.ie/investments/individual-investment-account/",
+    "https://www.revenue.ie/en/jobs-and-pensions/pension/private/chargeable-excess-tax.aspx"
   ],
   "legal_status": {
     "statutory_term": "Individual Investment Account (IIA), proposed in section 31 of Finance (No. 2) Bill 2026 as passed by Dáil (Bill 98b); PIA is provider/editorial shorthand.",
@@ -27,9 +28,10 @@
     "outcome": "new_article_proposed",
     "reader_question": "Does cash in an Irish PIA earn interest, and can it still count towards the proposed annual charge?",
     "thesis": "The Dáil-passed draft prohibits interest on cash balances while including cash in daily market value, so uninvested cash is operationally permitted only in specified categories and is not equivalent to a savings account.",
-    "deduplication": "Inventory and recent PIA guides/articles checked. Existing daily valuation guide mentions cash in the calculation but does not explain the separate no-interest rule or the practical implications of cash waiting inside the account. New distinct long-tail intent."
+    "deduplication": "Inventory and recent PIA guides/articles checked. Existing daily valuation guide mentions cash in the calculation but does not explain the separate no-interest rule or the practical implications of cash waiting inside the account. New distinct long-tail intent.",
+    "canonical_update": "Updated /pia/vs-pension/ to replace superseded Bill 98a/section 27 references with Dáil-passed Bill 98b/section 31, the 8 December Seanad stage and the scheduled 16 December Dáil consideration; linked the new cash guide."
   },
-  "proposed_change": "Publish one substantive PIA article at /wealth/pia-cash-balance-interest-ireland/; add inbound links from the canonical PIA guide and daily-valuation guide. No launch-tracker milestone change because the 16 December Dáil item is scheduled business only, not a completed stage.",
+  "proposed_change": "Publish one distinct PIA article at /wealth/pia-cash-balance-interest-ireland/; update /pia/daily-valuation/ for the Dáil-passed no-interest cash provision; add inbound links from the canonical PIA guide and PIA-vs-pension comparison; refresh /pia/vs-pension/ legal citations from Bill 98a/section 27 to Bill 98b/section 31 and the latest parliamentary stage.",
   "canonical_url": "https://compound.ie/wealth/pia-cash-balance-interest-ireland/",
   "status": "open_pr_ci_and_production_verification_pending",
   "new_article_created": true,
@@ -57,5 +59,12 @@
     "Merge only if all required checks and safeguards pass.",
     "Verify GitHub Pages deployment, canonical HTML, hero and OG/Twitter image, ad loader/slots and consent behaviour.",
     "Update this ledger with the actual deployment and live verification result."
-  ]
+  ],
+  "canonical_urls": [
+    "https://compound.ie/wealth/pia-cash-balance-interest-ireland/",
+    "https://compound.ie/pia/daily-valuation/",
+    "https://compound.ie/wealth/personal-investment-account-ireland/",
+    "https://compound.ie/pia/vs-pension/"
+  ],
+  "pension_review": "Revenue's current chargeable-excess-tax guidance continues to show the already legislated Standard Fund Threshold phase-in: €2.2m for 2026, €2.4m for 2027, €2.6m for 2028 and €2.8m for 2029. No new pension rule change requiring a separate PIA-vs-pension model update was identified on 15 December."
 }
