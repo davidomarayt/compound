@@ -114,11 +114,53 @@ def person_faqs(p: dict, checked: str) -> list[tuple[str, str]]:
                     f"Total reported pay {direction} from {usd_m(a['total'])} in the year ended {fy_label(a['fy_end'])} to {usd_m(b['total'])} "
                     f"in the year ended {when}, a change of {abs(change)}%. Large swings usually come from the timing of stock awards, not from changes in salary."))
     out.append((f"Is this {name}'s net worth?",
-                f"No. This page covers pay reported in {co}'s proxy statement. It does not show shareholdings, share sales or net worth, "
-                f"which are separate figures and are not estimated here."))
+                f"No. This page shows pay from {co}'s proxy statement and, where available, shares and sales from SEC Form 4 filings. "
+                f"It does not estimate net worth: that needs the value of every asset, which filings do not give."))
     out.append((f"Where do these figures come from?",
                 f"From {co}'s proxy statement filed with the US Securities and Exchange Commission on {fy_label(p['proxy']['filed'])}. "
                 f"Each figure was checked against the filing. Last checked {fy_label(checked)}."))
+    return out
+
+
+def shares(v: float) -> str:
+    return f"{v:,.0f}"
+
+
+def insider_summary(raw: dict) -> dict | None:
+    """Totals and sorted rows from the Form 4 data. Everything is a sum or product of filed numbers."""
+    if not raw or not raw.get("filings_read"):
+        return None
+    sales = sorted(raw["sales"], key=lambda r: r["date"], reverse=True)
+    for r in sales:
+        r["value"] = r["shares"] * r["price"]
+    holdings = [h for h in raw["holdings"] if h["shares"] > 0]
+    by_sec: dict[str, float] = {}
+    for h in holdings:
+        by_sec[h["security"]] = by_sec.get(h["security"], 0) + h["shares"]
+    return {"window_start": raw["window_start"], "filings_read": raw["filings_read"], "holdings": holdings,
+            "totals": sorted(by_sec.items(), key=lambda kv: -kv[1]), "sales": sales,
+            "sold_shares": sum(r["shares"] for r in sales), "sold_value": sum(r["value"] for r in sales),
+            "plan_sales": sum(1 for r in sales if r["plan_10b5_1"]),
+            "as_of": max((h["filed"] for h in raw["holdings"]), default=None)}
+
+
+def insider_faqs(p: dict) -> list[tuple[str, str]]:
+    ins, name, co = p["insider"], p["name"], p["company"]
+    out = []
+    if ins["totals"]:
+        sec, n = ins["totals"][0]
+        out.append((f"How many {co} shares does {name} own?",
+                    f"{co}'s Form 4 filings to the SEC show {shares(n)} shares of {sec.lower()} across the holdings listed on this page, "
+                    f"including shares held through trusts and other entities. This adds up only the holdings that appear in filings since {fy_label(ins['window_start'])}, "
+                    f"so it can leave out a holding that has not changed in that time."))
+    if ins["sales"]:
+        out.append((f"Has {name} sold {co} shares?",
+                    f"Yes. Filings since {fy_label(ins['window_start'])} show {len(ins['sales'])} open-market sales totalling {shares(ins['sold_shares'])} shares, "
+                    f"worth about {usd_m(ins['sold_value'])} at the prices reported ({ins['plan_sales']} of them under a pre-arranged 10b5-1 trading plan)."))
+    else:
+        out.append((f"Has {name} sold {co} shares?",
+                    f"No open-market sales appear in the {ins['filings_read']} Form 4 filings read since {fy_label(ins['window_start'])}. "
+                    f"Shares given away, transferred between trusts or withheld for tax are not sales and are not counted."))
     return out
 
 
@@ -147,6 +189,8 @@ def load_people(content, articles, stock_urls: set[str], profile_urls: set[str])
         return None
     pay = json.loads(pay_path.read_text(encoding="utf-8"))
     checked = pay["checked"]
+    ins_path = folder / "insider.json"
+    insider_raw = json.loads(ins_path.read_text(encoding="utf-8")) if ins_path.is_file() else {}
     roster = yaml.safe_load(roster_path.read_text(encoding="utf-8"))
     by_tag: dict[str, list] = {}
     for a in articles:
@@ -171,7 +215,10 @@ def load_people(content, articles, stock_urls: set[str], profile_urls: set[str])
         # columns of the pay breakdown that exist for at least one verified year
         p["cols"] = [(k, label) for k, label in SECTIONS if any(y["sct"] and y["sct"].get(k) is not None for y in years)]
         p["chart"] = bar_chart(years, f"{r['name']} total reported pay by fiscal year", r["slug"]) if len(years) > 1 else ""
+        p["insider"] = insider_summary(insider_raw.get(r["slug"]))
         p["faqs"] = person_faqs(p, checked)
+        if p["insider"]:
+            p["faqs"][-2:-2] = insider_faqs(p)
         lat = p["latest"]
         p["answer"] = (f"{r['name']}'s total pay as {r['company']}'s chief executive was {usd_m(lat['total'])} ({usd(lat['total'])}) "
                        f"in the fiscal year ended {fy_label(lat['fy_end'])}, according to {r['company']}'s proxy statement filed with the SEC on {fy_label(rec['proxy']['filed'])}.")

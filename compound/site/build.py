@@ -42,7 +42,7 @@ PILLARS = ["health", "wealth", "happiness", "sport"]
 PILLAR_LABELS = {"wealth": "Wealth", "health": "Health", "happiness": "Life", "sport": "Sport"}
 PILLAR_PUBLIC_SLUGS = {"wealth": "wealth", "health": "health", "happiness": "life", "sport": "sport"}
 from compound.site.funding import EU_URL as FUNDING_EU_URL, HUB_URL as FUNDING_URL, RI_URL as FUNDING_RI_URL, eur as funding_eur, eu_project_answer, funding_schema, institution_answer, load_funding, ri_award_answer
-from compound.site.people import HUB_URL as PEOPLE_URL, fy_label as people_fy_label, load_people, people_schema, usd as people_usd, usd_m as people_usd_m
+from compound.site.people import HUB_URL as PEOPLE_URL, fy_label as people_fy_label, load_people, people_schema, usd as people_usd, usd_m as people_usd_m, shares as people_shares
 from compound.site.prize_money import HUB_URL as PRIZE_MONEY_URL, event_faqs, load_prize_money
 from compound.site.sport import (SPORT_CATEGORIES, SPORT_CATEGORY_BY_SLUG, SPORT_FINANCE_TAGS,
                                  sport_article_url, sport_category_for)
@@ -1141,6 +1141,7 @@ def _env(settings: Settings) -> Environment:
     env.globals.setdefault("people_pay_slugs", set())
     env.filters["usd"] = people_usd
     env.filters["usd_m"] = people_usd_m
+    env.filters["shares"] = people_shares
     env.filters["fy_label"] = people_fy_label
     site_cfg = load_site_config(settings.content_dir)
     audit_mode = os.environ.get("COMPOUND_AUDIT_MODE", "").lower() in {"1", "true", "yes"}
