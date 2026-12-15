@@ -100,7 +100,7 @@ The PDC's 2027 ranking rules, published on **10 December 2026**, also set out th
 | First-round losers | £15,000 | €17,956 |
 | **Total prize fund** | **£5,000,000** | **≈ €5,985,302** |
 
-The 2027/28 schedule is a separate future edition; it does not change the payouts for the 2026/27 championship currently under way. The PDC's rules also confirm the £1.4 million 2027 Premier League prize fund, including £10,000 for each nightly winner.
+The 2027/28 schedule is a separate future edition; it does not change the payouts for the 2026/27 championship currently under way. The PDC's rules also confirm the 2027 Premier League prize fund of **£1.4 million (≈ €1,675,884)**, including **£10,000 (≈ €11,971)** for each nightly winner.
 
 **Euro conversion:** Approximate equivalents divide sterling by the ECB's 14 December 2026 reference rate of €1 = £0.83538 and round to the nearest euro. The ECB rate is illustrative, not a transaction rate or a prediction of what players will receive after tax and expenses.
 
