@@ -1,0 +1,11 @@
+/* CEO pay pages: builds on funding.css (fd-*) */
+.pp-bars{width:100%;height:auto;max-width:720px}
+.pp-grid{stroke:var(--line);stroke-width:1}
+.pp-axis{font-size:11px;fill:var(--muted)}
+.pp-axis-sub{font-size:10px}
+.pp-bar{fill:var(--fd-bar,#755436)}
+.pp-value{font-size:12px;font-weight:700;fill:var(--ink)}
+.pp-rank{font-variant-numeric:tabular-nums;color:var(--muted);width:2.5em}
+.pp-links{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.pp-links a{display:inline-block;padding:10px 14px;border:1px solid var(--ink);border-radius:6px;font-weight:700;text-decoration:none;color:var(--ink)}
+.pp-links a:hover,.pp-links a:focus-visible{background:var(--ink);color:#fff}

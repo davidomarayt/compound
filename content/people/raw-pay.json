@@ -1,0 +1,3248 @@
+{
+ "AAPL": {
+  "cik": 320193,
+  "proxy": {
+   "accession": "0001308179-26-000008",
+   "doc": "aapl014016-def14a.htm",
+   "filed": "2026-01-08",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000130817926000008/aapl014016-def14a.htm"
+  },
+  "rows": [
+   {
+    "cap": 311845801,
+    "fy_end": "2021-09-25",
+    "member": "",
+    "name": "",
+    "total": 98734394,
+    "tsr100": 131.69
+   },
+   {
+    "cap": 128833021,
+    "fy_end": "2022-09-24",
+    "member": "",
+    "name": "",
+    "total": 99420097,
+    "tsr100": 135.59
+   },
+   {
+    "cap": 106643588,
+    "fy_end": "2023-09-30",
+    "member": "",
+    "name": "",
+    "total": 63209845,
+    "tsr100": 155.24
+   },
+   {
+    "cap": 168980568,
+    "fy_end": "2024-09-28",
+    "member": "",
+    "name": "",
+    "total": 74609802,
+    "tsr100": 207.59
+   },
+   {
+    "cap": 108423733,
+    "fy_end": "2025-09-27",
+    "member": "",
+    "name": "",
+    "total": 74294811,
+    "tsr100": 233.88
+   }
+  ]
+ },
+ "ABNB": {
+  "cik": 1559720,
+  "proxy": {
+   "accession": "0001193125-26-175062",
+   "doc": "d936646ddef14a.htm",
+   "filed": "2026-04-24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312526175062/d936646ddef14a.htm"
+  },
+  "rows": [
+   {
+    "cap": 301440152,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "",
+    "total": 132152,
+    "tsr100": 113.41
+   },
+   {
+    "cap": -585324767,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "",
+    "total": 311233,
+    "tsr100": 58.24
+   },
+   {
+    "cap": 303463125,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "",
+    "total": 295125,
+    "tsr100": 92.74
+   },
+   {
+    "cap": 5310326,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "",
+    "total": 186326,
+    "tsr100": 89.52
+   },
+   {
+    "cap": -89229878,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "",
+    "total": 242122,
+    "tsr100": 92.45
+   }
+  ]
+ },
+ "ADBE": {
+  "cik": 796343,
+  "proxy": {
+   "accession": "0000796343-26-000043",
+   "doc": "adbe-20260227.htm",
+   "filed": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000043/adbe-20260227.htm"
+  },
+  "rows": [
+   {
+    "cap": 104746141,
+    "fy_end": "2021-12-03",
+    "member": "",
+    "name": "",
+    "total": 36128725,
+    "tsr100": 129.24
+   },
+   {
+    "cap": -95281472,
+    "fy_end": "2022-12-02",
+    "member": "",
+    "name": "",
+    "total": 31600311,
+    "tsr100": 71.6
+   },
+   {
+    "cap": 127736069,
+    "fy_end": "2023-12-01",
+    "member": "",
+    "name": "",
+    "total": 44932578,
+    "tsr100": 128.39
+   },
+   {
+    "cap": 10104834,
+    "fy_end": "2024-11-29",
+    "member": "",
+    "name": "",
+    "total": 52390182,
+    "tsr100": 108.15
+   },
+   {
+    "cap": -17392652,
+    "fy_end": "2025-11-28",
+    "member": "",
+    "name": "",
+    "total": 51173935,
+    "tsr100": 67.11
+   }
+  ]
+ },
+ "AMD": {
+  "cik": 2488,
+  "proxy": {
+   "accession": "0001193125-26-129057",
+   "doc": "d85856ddef14a.htm",
+   "filed": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526129057/d85856ddef14a.htm"
+  },
+  "rows": [
+   {
+    "cap": 188407046,
+    "fy_end": "2021-12-25",
+    "member": "",
+    "name": "Lisa Su",
+    "total": 29498107,
+    "tsr100": 317.0
+   },
+   {
+    "cap": -160142075,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "Lisa Su",
+    "total": 30219921,
+    "tsr100": 140.0
+   },
+   {
+    "cap": 189834854,
+    "fy_end": "2023-12-30",
+    "member": "",
+    "name": "Lisa Su",
+    "total": 30348281,
+    "tsr100": 319.0
+   },
+   {
+    "cap": -18654655,
+    "fy_end": "2024-12-28",
+    "member": "",
+    "name": "Lisa Su",
+    "total": 30996392,
+    "tsr100": 271.0
+   },
+   {
+    "cap": 146727337,
+    "fy_end": "2025-12-28",
+    "member": "",
+    "name": "Lisa Su",
+    "total": 55161779,
+    "tsr100": 234.0
+   }
+  ]
+ },
+ "AMZN": {
+  "cik": 1018724,
+  "proxy": {
+   "accession": "0001104659-26-041026",
+   "doc": "tm261382-1_def14a.htm",
+   "filed": "2026-04-09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm"
+  },
+  "rows": []
+ },
+ "AVGO": {
+  "cik": 1730168,
+  "proxy": {
+   "accession": "0001193125-26-085691",
+   "doc": "d49254ddef14a.htm",
+   "filed": "2026-03-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526085691/d49254ddef14a.htm"
+  },
+  "rows": [
+   {
+    "cap": 84000000,
+    "fy_end": "2021-10-31",
+    "member": "",
+    "name": "",
+    "total": 60703627,
+    "tsr100": 156.83
+   },
+   {
+    "cap": 50000000,
+    "fy_end": "2022-10-30",
+    "member": "",
+    "name": "",
+    "total": 60606971,
+    "tsr100": 143.7
+   },
+   {
+    "cap": 768000000,
+    "fy_end": "2023-10-29",
+    "member": "",
+    "name": "",
+    "total": 161826161,
+    "tsr100": 261.58
+   },
+   {
+    "cap": 1150000000,
+    "fy_end": "2024-11-03",
+    "member": "",
+    "name": "",
+    "total": 2634542,
+    "tsr100": 535.1
+   },
+   {
+    "cap": 2267505200,
+    "fy_end": "2025-11-02",
+    "member": "",
+    "name": "",
+    "total": 205278006,
+    "tsr100": 1182.35
+   }
+  ]
+ },
+ "BA": {
+  "cik": 12927,
+  "proxy": {
+   "accession": "0001193125-26-096787",
+   "doc": "d39411ddef14a.htm",
+   "filed": "2026-03-06",
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312526096787/d39411ddef14a.htm"
+  },
+  "rows": [
+   {
+    "cap": 17795369,
+    "fy_end": "2021-12-31",
+    "member": "ba:DavidCalhounMember",
+    "name": "David Calhoun",
+    "total": 21167410,
+    "tsr100": 94.0
+   },
+   {
+    "cap": 15203730,
+    "fy_end": "2022-12-31",
+    "member": "ba:DavidCalhounMember",
+    "name": "David Calhoun",
+    "total": 22597178,
+    "tsr100": 89.0
+   },
+   {
+    "cap": 44395006,
+    "fy_end": "2023-12-31",
+    "member": "ba:DavidCalhounMember",
+    "name": "David Calhoun",
+    "total": 32770519,
+    "tsr100": 122.0
+   },
+   {
+    "cap": -23875735,
+    "fy_end": "2024-12-31",
+    "member": "ba:DavidCalhounMember",
+    "name": "David Calhoun",
+    "total": 15050812,
+    "tsr100": 83.0
+   },
+   {
+    "cap": 19904513,
+    "fy_end": "2024-12-31",
+    "member": "ba:RobertKOrtbergMember",
+    "name": "RobertKOrtberg",
+    "total": 18388629,
+    "tsr100": 83.0
+   },
+   {
+    "cap": 31921725,
+    "fy_end": "2025-12-31",
+    "member": "ba:RobertKOrtbergMember",
+    "name": "RobertKOrtberg",
+    "total": 23581389,
+    "tsr100": 101.0
+   }
+  ]
+ },
+ "BAC": {
+  "cik": 70858,
+  "proxy": {
+   "accession": "0001193125-26-118929",
+   "doc": "d43888ddef14a.htm",
+   "filed": "2026-03-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/70858/000119312526118929/d43888ddef14a.htm"
+  },
+  "rows": [
+   {
+    "cap": 49888896,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "",
+    "total": 23729169,
+    "tsr100": 150.0
+   },
+   {
+    "cap": 11009642,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "",
+    "total": 30177503,
+    "tsr100": 114.0
+   },
+   {
+    "cap": 32139080,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "",
+    "total": 28571192,
+    "tsr100": 119.0
+   },
+   {
+    "cap": 47777368,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "",
+    "total": 28738702,
+    "tsr100": 160.0
+   },
+   {
+    "cap": 53507725,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "",
+    "total": 33711521,
+    "tsr100": 205.0
+   }
+  ]
+ },
+ "BLK": {
+  "cik": 2012383,
+  "proxy": {
+   "accession": "0001308179-26-000262",
+   "doc": "ny-20260410.htm",
+   "filed": "2026-04-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/2012383/000130817926000262/ny-20260410.htm"
+  },
+  "rows": [
+   {
+    "cap": 65321174,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "",
+    "total": 32587335,
+    "tsr100": 129.39
+   },
+   {
+    "cap": -5793787,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "",
+    "total": 32726109,
+    "tsr100": 121.4
+   },
+   {
+    "cap": 26855065,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "",
+    "total": 26939474,
+    "tsr100": 156.96
+   },
+   {
+    "cap": 56483706,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "",
+    "total": 30768546,
+    "tsr100": 167.24
+   },
+   {
+    "cap": 55823885,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "",
+    "total": 37749569
+   }
+  ]
+ },
+ "BRK-B": {
+  "cik": 1067983,
+  "proxy": {
+   "accession": "0001193125-26-106253",
+   "doc": "d882687ddef14a.htm",
+   "filed": "2026-03-13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526106253/d882687ddef14a.htm"
+  },
+  "rows": [
+   {
+    "cap": 373204,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "",
+    "total": 373204,
+    "tsr100": 129.57
+   },
+   {
+    "cap": 401589,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "",
+    "total": 401589,
+    "tsr100": 134.76
+   },
+   {
+    "cap": 413595,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "",
+    "total": 413595,
+    "tsr100": 156.01
+   },
+   {
+    "cap": 405111,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "",
+    "total": 405111,
+    "tsr100": 195.77
+   },
+   {
+    "cap": 389488,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "",
+    "total": 389488,
+    "tsr100": 217.0
+   }
+  ]
+ },
+ "C": {
+  "cik": 831001,
+  "proxy": {
+   "accession": "0001206774-26-000185",
+   "doc": "citi4583461-def14a.htm",
+   "filed": "2026-04-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000120677426000185/citi4583461-def14a.htm"
+  },
+  "rows": [
+   {
+    "cap": 22536411,
+    "fy_end": "2021-12-31",
+    "member": "C:JaneFraserMember",
+    "name": "Mr. Corbat",
+    "total": 20541324,
+    "tsr100": 101.0
+   },
+   {
+    "cap": 19942191,
+    "fy_end": "2021-12-31",
+    "member": "C:MikeCorbatMember",
+    "name": "Mr. Corbat",
+    "total": 14054614,
+    "tsr100": 101.0
+   },
+   {
+    "cap": 15950982,
+    "fy_end": "2022-12-31",
+    "member": "C:JaneFraserMember",
+    "name": "Mr. Corbat",
+    "total": 22064065,
+    "tsr100": 78.67
+   },
+   {
+    "cap": 20716290,
+    "fy_end": "2023-12-31",
+    "member": "C:JaneFraserMember",
+    "name": "Mr. Corbat",
+    "total": 25458313,
+    "tsr100": 93.57
+   },
+   {
+    "cap": 36936338,
+    "fy_end": "2024-12-31",
+    "member": "C:JaneFraserMember",
+    "name": "Mr. Corbat",
+    "total": 31127500,
+    "tsr100": 132.85
+   },
+   {
+    "cap": 144786188,
+    "fy_end": "2025-12-31",
+    "member": "C:JaneFraserMember",
+    "name": "Mr. Corbat",
+    "total": 95757800,
+    "tsr100": 226.34
+   }
+  ]
+ },
+ "CMCSA": {
+  "cik": 1166691,
+  "proxy": {
+   "accession": "0001193125-26-177138",
+   "doc": "cmcsa-20260424.htm",
+   "filed": "2026-04-24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1166691/000119312526177138/cmcsa-20260424.htm"
+  },
+  "rows": [
+   {
+    "cap": 31854876,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "",
+    "total": 33978581,
+    "tsr100": 97.78
+   },
+   {
+    "cap": -4091854,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "",
+    "total": 32069850,
+    "tsr100": 69.73
+   },
+   {
+    "cap": 71202103,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "",
+    "total": 35473666,
+    "tsr100": 89.99
+   },
+   {
+    "cap": -1594783,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "",
+    "total": 33861622,
+    "tsr100": 79.33
+   },
+   {
+    "cap": 13692402,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "",
+    "total": 35148413,
+    "tsr100": 65.57
+   }
+  ]
+ },
+ "CMG": {
+  "cik": 1058090,
+  "proxy": {
+   "accession": "0001140361-26-017294",
+   "doc": "ny20063214x1_def14a.htm",
+   "filed": "2026-04-28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000114036126017294/ny20063214x1_def14a.htm"
+  },
+  "rows": []
+ },
+ "COIN": {
+  "cik": 1679788,
+  "proxy": {
+   "accession": "0001679788-26-000045",
+   "doc": "coin-20260424.htm",
+   "filed": "2026-04-24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000045/coin-20260424.htm"
+  },
+  "rows": [
+   {
+    "cap": 2118756064,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "",
+    "total": 3267027,
+    "tsr100": 77.0
+   },
+   {
+    "cap": -1362073553,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "",
+    "total": 7465350,
+    "tsr100": 11.0
+   },
+   {
+    "cap": 680876182,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "",
+    "total": 4704800,
+    "tsr100": 53.0
+   },
+   {
+    "cap": 523635090,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "",
+    "total": 7235090,
+    "tsr100": 76.0
+   },
+   {
+    "cap": 37243000,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "",
+    "total": 9713000,
+    "tsr100": 69.0
+   }
+  ]
+ },
+ "COST": {
+  "cik": 909832,
+  "proxy": {
+   "accession": "0000909832-26-000176",
+   "doc": "cost-20261209.htm",
+   "filed": "2026-12-09",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000176/cost-20261209.htm"
+  },
+  "rows": [
+   {
+    "cap": 11868875,
+    "fy_end": "2022-08-28",
+    "member": "cost:W.CraigJelinekMember",
+    "name": "W. Craig Jelinek",
+    "total": 9905070,
+    "tsr100": 118.85
+   },
+   {
+    "cap": 18733773,
+    "fy_end": "2023-09-03",
+    "member": "cost:W.CraigJelinekMember",
+    "name": "W. Craig Jelinek",
+    "total": 16870623,
+    "tsr100": 122.55
+   },
+   {
+    "cap": 18702319,
+    "fy_end": "2024-09-01",
+    "member": "cost:RonM.VachrisMember",
+    "name": "Ron M. Vachris",
+    "total": 12229741,
+    "tsr100": 206.75
+   },
+   {
+    "cap": 29445370,
+    "fy_end": "2024-09-01",
+    "member": "cost:W.CraigJelinekMember",
+    "name": "W. Craig Jelinek",
+    "total": 16049870,
+    "tsr100": 206.75
+   },
+   {
+    "cap": 15633675,
+    "fy_end": "2025-08-31",
+    "member": "cost:RonM.VachrisMember",
+    "name": "Ron M. Vachris",
+    "total": 13932597,
+    "tsr100": 219.67
+   },
+   {
+    "cap": 15479525,
+    "fy_end": "2026-08-30",
+    "member": "cost:RonM.VachrisMember",
+    "name": "Ron M. Vachris",
+    "total": 14915361,
+    "tsr100": 221.45
+   }
+  ]
+ },
+ "CRM": {
+  "cik": 1108524,
+  "proxy": {
+   "accession": "0001108524-26-000085",
+   "doc": "crm-20260416.htm",
+   "filed": "2026-04-16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000085/crm-20260416.htm"
+  },
+  "rows": [
+   {
+    "cap": 31528547,
+    "fy_end": "2022-01-31",
+    "member": "crm:BretTaylorMember",
+    "name": "BretTaylor",
+    "total": 22794415,
+    "tsr100": 103.13
+   },
+   {
+    "cap": 25056235,
+    "fy_end": "2022-01-31",
+    "member": "crm:MarcBenioffMember",
+    "name": "MarcBenioff",
+    "total": 28602112,
+    "tsr100": 103.13
+   },
+   {
+    "cap": -72220776,
+    "fy_end": "2023-01-31",
+    "member": "crm:BretTaylorMember",
+    "name": "BretTaylor",
+    "total": 26792798,
+    "tsr100": 74.47
+   },
+   {
+    "cap": -15648986,
+    "fy_end": "2023-01-31",
+    "member": "crm:MarcBenioffMember",
+    "name": "MarcBenioff",
+    "total": 29868893,
+    "tsr100": 74.47
+   },
+   {
+    "cap": 100570098,
+    "fy_end": "2024-01-31",
+    "member": "crm:MarcBenioffMember",
+    "name": "MarcBenioff",
+    "total": 39642173,
+    "tsr100": 124.62
+   },
+   {
+    "cap": 87075724,
+    "fy_end": "2025-01-31",
+    "member": "crm:MarcBenioffMember",
+    "name": "MarcBenioff",
+    "total": 55074656,
+    "tsr100": 151.49
+   },
+   {
+    "cap": -49207128,
+    "fy_end": "2026-01-31",
+    "member": "",
+    "name": "",
+    "total": 49379252,
+    "tsr100": 94.12
+   },
+   {
+    "cap": -49207128,
+    "fy_end": "2026-01-31",
+    "member": "crm:MarcBenioffMember",
+    "name": "MarcBenioff",
+    "total": 49379252,
+    "tsr100": 94.12
+   }
+  ]
+ },
+ "CRWD": {
+  "cik": 1535527,
+  "proxy": {
+   "accession": "0001104659-26-055599",
+   "doc": "tm2532333-4_def14a.htm",
+   "filed": "2026-05-05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926055599/tm2532333-4_def14a.htm"
+  },
+  "rows": []
+ },
+ "CSCO": {
+  "cik": 858877,
+  "proxy": {
+   "accession": "0001308179-26-000439",
+   "doc": "csco-20261029.htm",
+   "filed": "2026-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000130817926000439/csco-20261029.htm"
+  },
+  "rows": [
+   {
+    "cap": 6127283,
+    "fy_end": "2022-07-30",
+    "member": "",
+    "name": "",
+    "total": 29283936,
+    "tsr100": 84.33
+   },
+   {
+    "cap": 74562431,
+    "fy_end": "2023-07-29",
+    "member": "",
+    "name": "",
+    "total": 31843708,
+    "tsr100": 99.97
+   },
+   {
+    "cap": 16581418,
+    "fy_end": "2024-07-27",
+    "member": "",
+    "name": "",
+    "total": 39202654,
+    "tsr100": 94.85
+   },
+   {
+    "cap": 94076610,
+    "fy_end": "2025-07-26",
+    "member": "",
+    "name": "",
+    "total": 52838751,
+    "tsr100": 139.84
+   },
+   {
+    "cap": 132209757,
+    "fy_end": "2026-07-25",
+    "member": "",
+    "name": "",
+    "total": 48527813,
+    "tsr100": 237.22
+   }
+  ]
+ },
+ "CVS": {
+  "cik": 64803,
+  "proxy": {
+   "accession": "0001308179-26-000201",
+   "doc": "cvs014969-def14a.htm",
+   "filed": "2026-04-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000130817926000201/cvs014969-def14a.htm"
+  },
+  "rows": [
+   {
+    "cap": 52818429,
+    "fy_end": "2021-01-31",
+    "member": "cvs:LarryJMerloMember",
+    "name": "Karen S. Lynch",
+    "total": 3784072
+   },
+   {
+    "cap": 66324077,
+    "fy_end": "2021-12-31",
+    "member": "cvs:KarenSLynchMember",
+    "name": "Karen S. Lynch",
+    "total": 20388412,
+    "tsr100": 154.87
+   },
+   {
+    "cap": 23768152,
+    "fy_end": "2022-12-31",
+    "member": "cvs:KarenSLynchMember",
+    "name": "Karen S. Lynch",
+    "total": 21317055,
+    "tsr100": 143.08
+   },
+   {
+    "cap": 7497241,
+    "fy_end": "2023-12-31",
+    "member": "cvs:KarenSLynchMember",
+    "name": "Karen S. Lynch",
+    "total": 21615034,
+    "tsr100": 125.14
+   },
+   {
+    "cap": -15063925,
+    "fy_end": "2024-10-17",
+    "member": "cvs:KarenSLynchMember",
+    "name": "Karen S. Lynch",
+    "total": 23431466
+   },
+   {
+    "cap": 4812998,
+    "fy_end": "2024-12-31",
+    "member": "cvs:JDavidJoynerMember",
+    "name": "Karen S. Lynch",
+    "total": 17808792,
+    "tsr100": 74.14
+   },
+   {
+    "cap": 50482415,
+    "fy_end": "2025-12-31",
+    "member": "cvs:JDavidJoynerMember",
+    "name": "Karen S. Lynch",
+    "total": 21214084,
+    "tsr100": 136.61
+   }
+  ]
+ },
+ "CVX": {
+  "cik": 93410,
+  "proxy": {
+   "accession": "0001193125-26-145617",
+   "doc": "d77994ddef14a.htm",
+   "filed": "2026-04-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000119312526145617/d77994ddef14a.htm"
+  },
+  "rows": [
+   {
+    "cap": 54351572,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "",
+    "total": 22610285,
+    "tsr100": 146.0
+   },
+   {
+    "cap": 87365079,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "",
+    "total": 24192742,
+    "tsr100": 231.0
+   },
+   {
+    "cap": -23775565,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "",
+    "total": 27385655,
+    "tsr100": 199.0
+   },
+   {
+    "cap": 32819290,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "",
+    "total": 32716940,
+    "tsr100": 202.0
+   },
+   {
+    "cap": 17696603,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "",
+    "total": 26828240,
+    "tsr100": 222.0
+   }
+  ]
+ },
+ "DAL": {
+  "cik": 27904,
+  "proxy": {
+   "accession": "0001308179-26-000345",
+   "doc": "dal014970-def14a.htm",
+   "filed": "2026-04-24",
+   "url": "https://www.sec.gov/Archives/edgar/data/27904/000130817926000345/dal014970-def14a.htm"
+  },
+  "rows": [
+   {
+    "cap": 11616466,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "",
+    "total": 12360420,
+    "tsr100": 97.0
+   },
+   {
+    "cap": 7613922,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "",
+    "total": 9606387,
+    "tsr100": 82.0
+   },
+   {
+    "cap": 39811315,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "",
+    "total": 34214328,
+    "tsr100": 101.0
+   },
+   {
+    "cap": 56429052,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "",
+    "total": 27117069,
+    "tsr100": 152.0
+   },
+   {
+    "cap": 105500600,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "",
+    "total": 19222401,
+    "tsr100": 177.0
+   }
+  ]
+ },
+ "DASH": {
+  "cik": 1792789,
+  "proxy": {
+   "accession": "0001792789-26-000018",
+   "doc": "dash-20260420.htm",
+   "filed": "2026-04-20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000018/dash-20260420.htm"
+  },
+  "rows": [
+   {
+    "cap": -35818623,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "",
+    "total": 300297,
+    "tsr100": 104.0
+   },
+   {
+    "cap": -686374575,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "",
+    "total": 300065,
+    "tsr100": 34.0
+   },
+   {
+    "cap": 244015195,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "",
+    "total": 316275,
+    "tsr100": 69.0
+   },
+   {
+    "cap": 313764318,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "",
+    "total": 318518,
+    "tsr100": 118.0
+   },
+   {
+    "cap": 238464732,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "",
+    "total": 431864,
+    "tsr100": 159.0
+   }
+  ]
+ },
+ "DELL": {
+  "cik": 1571996,
+  "proxy": {
+   "accession": "0001193125-26-226734",
+   "doc": "d132444ddef14a.htm",
+   "filed": "2026-05-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526226734/d132444ddef14a.htm"
+  },
+  "rows": [
+   {
+    "cap": 3467347,
+    "fy_end": "2022-01-28",
+    "member": "",
+    "name": "",
+    "total": 3467347,
+    "tsr100": 152.52
+   },
+   {
+    "cap": 2809352,
+    "fy_end": "2023-02-03",
+    "member": "",
+    "name": "",
+    "total": 2809352,
+    "tsr100": 118.27
+   },
+   {
+    "cap": 3030405,
+    "fy_end": "2024-02-02",
+    "member": "",
+    "name": "",
+    "total": 3030405,
+    "tsr100": 247.98
+   },
+   {
+    "cap": 3092256,
+    "fy_end": "2025-01-31",
+    "member": "",
+    "name": "",
+    "total": 3092256,
+    "tsr100": 302.09
+   },
+   {
+    "cap": 3382209,
+    "fy_end": "2026-01-30",
+    "member": "",
+    "name": "",
+    "total": 3382209,
+    "tsr100": 339.99
+   }
+  ]
+ },
+ "DIS": {
+  "cik": 1744489,
+  "proxy": {
+   "accession": "0001744489-26-000013",
+   "doc": "dis-20260122.htm",
+   "filed": "2026-01-22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000013/dis-20260122.htm"
+  },
+  "rows": [
+   {
+    "cap": 41482221,
+    "fy_end": "2021-10-02",
+    "member": "dis:MrChapekMember",
+    "name": "Mr. Chapek",
+    "total": 32464293,
+    "tsr100": 143.62
+   },
+   {
+    "cap": 2102205,
+    "fy_end": "2022-10-01",
+    "member": "dis:MrChapekMember",
+    "name": "Mr. Chapek",
+    "total": 24183003,
+    "tsr100": 76.97
+   },
+   {
+    "cap": 6153457,
+    "fy_end": "2023-09-30",
+    "member": "dis:MrChapekMember",
+    "name": "Mr. Chapek",
+    "total": 9940392,
+    "tsr100": 66.14
+   },
+   {
+    "cap": 21754776,
+    "fy_end": "2023-09-30",
+    "member": "dis:MrIgerMember",
+    "name": "Mr. Chapek",
+    "total": 31587166,
+    "tsr100": 66.14
+   },
+   {
+    "cap": 40704301,
+    "fy_end": "2024-09-28",
+    "member": "dis:MrIgerMember",
+    "name": "Mr. Chapek",
+    "total": 41114015,
+    "tsr100": 78.96
+   },
+   {
+    "cap": 63461475,
+    "fy_end": "2025-09-27",
+    "member": "dis:MrIgerMember",
+    "name": "Mr. Chapek",
+    "total": 45842574,
+    "tsr100": 94.13
+   }
+  ]
+ },
+ "F": {
+  "cik": 37996,
+  "proxy": {
+   "accession": "0001552781-26-000164",
+   "doc": "e26003_f-def14a.htm",
+   "filed": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/37996/000155278126000164/e26003_f-def14a.htm"
+  },
+  "rows": [
+   {
+    "cap": 73772804,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "James D. Farley, Jr.",
+    "total": 22813174,
+    "tsr100": 237.0
+   },
+   {
+    "cap": -14879370,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "James D. Farley, Jr.",
+    "total": 20996146,
+    "tsr100": 137.0
+   },
+   {
+    "cap": 29358700,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "James D. Farley, Jr.",
+    "total": 26470033,
+    "tsr100": 159.0
+   },
+   {
+    "cap": 14223664,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "James D. Farley, Jr.",
+    "total": 24861866,
+    "tsr100": 138.0
+   },
+   {
+    "cap": 49214346,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "James D. Farley, Jr.",
+    "total": 27519558,
+    "tsr100": 197.0
+   },
+   {
+    "cap": 49214346,
+    "fy_end": "2025-12-31",
+    "member": "ecd:PeoMember",
+    "name": "James D. Farley, Jr.",
+    "total": 27519558,
+    "tsr100": 197.0
+   }
+  ]
+ },
+ "GE": {
+  "cik": 40545,
+  "proxy": {
+   "accession": "0000040545-26-000018",
+   "doc": "ge-20260312.htm",
+   "filed": "2026-03-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000018/ge-20260312.htm"
+  },
+  "rows": [
+   {
+    "cap": 21302944,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "H. Lawrence Culp, Jr.",
+    "total": 22663449,
+    "tsr100": 110.0
+   },
+   {
+    "cap": -23798500,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "H. Lawrence Culp, Jr.",
+    "total": 8198024,
+    "tsr100": 98.0
+   },
+   {
+    "cap": 182548275,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "H. Lawrence Culp, Jr.",
+    "total": 14698285,
+    "tsr100": 191.0
+   },
+   {
+    "cap": 284666600,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "H. Lawrence Culp, Jr.",
+    "total": 88954586,
+    "tsr100": 316.0
+   },
+   {
+    "cap": 213466111,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "H. Lawrence Culp, Jr.",
+    "total": 45616160,
+    "tsr100": 586.0
+   }
+  ]
+ },
+ "GM": {
+  "cik": 1467858,
+  "proxy": {
+   "accession": "0001467858-26-000022",
+   "doc": "gm-20260420.htm",
+   "filed": "2026-04-20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000022/gm-20260420.htm"
+  },
+  "rows": [
+   {
+    "cap": 76096506,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "",
+    "total": 29136780,
+    "tsr100": 141.0
+   },
+   {
+    "cap": -16991516,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "",
+    "total": 28979570,
+    "tsr100": 81.0
+   },
+   {
+    "cap": 21715743,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "",
+    "total": 27847405,
+    "tsr100": 88.0
+   },
+   {
+    "cap": 65519064,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "",
+    "total": 29496637,
+    "tsr100": 131.0
+   },
+   {
+    "cap": 87783000,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "",
+    "total": 29895868,
+    "tsr100": 202.0
+   }
+  ]
+ },
+ "GOOGL": {
+  "cik": 1652044,
+  "proxy": {
+   "accession": "0001308179-26-000342",
+   "doc": "goog-20260424.htm",
+   "filed": "2026-04-24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm"
+  },
+  "rows": [
+   {
+    "cap": 267277583,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "",
+    "total": 6322599,
+    "tsr100": 165.17
+   },
+   {
+    "cap": 115820786,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "",
+    "total": 225985145,
+    "tsr100": 101.3
+   },
+   {
+    "cap": 235105454,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "",
+    "total": 8802824,
+    "tsr100": 160.89
+   },
+   {
+    "cap": 215748120,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "",
+    "total": 10800694,
+    "tsr100": 218.2
+   },
+   {
+    "cap": 213903156,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "",
+    "total": 10906079,
+    "tsr100": 360.95
+   }
+  ]
+ },
+ "GS": {
+  "cik": 886982,
+  "proxy": {
+   "accession": "0001193125-26-117433",
+   "doc": "gs-20260319.htm",
+   "filed": "2026-03-20",
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312526117433/gs-20260319.htm"
+  },
+  "rows": [
+   {
+    "cap": 97365822,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "Mr. Solomon",
+    "total": 40682451,
+    "tsr100": 148.0
+   },
+   {
+    "cap": 27305561,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "Mr. Solomon",
+    "total": 32165331,
+    "tsr100": 136.0
+   },
+   {
+    "cap": 12679678,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "Mr. Solomon",
+    "total": 27003260,
+    "tsr100": 158.0
+   },
+   {
+    "cap": 119993627,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "Mr. Solomon",
+    "total": 31290110,
+    "tsr100": 240.0
+   },
+   {
+    "cap": 309806309,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "Mr. Solomon",
+    "total": 118891684,
+    "tsr100": 375.0
+   }
+  ]
+ },
+ "HAS": {
+  "cik": 46080,
+  "proxy": {
+   "accession": "0001193125-26-160426",
+   "doc": "d36474ddef14a.htm",
+   "filed": "2026-04-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/46080/000119312526160426/d36474ddef14a.htm"
+  },
+  "rows": [
+   {
+    "cap": 29079175,
+    "fy_end": "2021-12-31",
+    "member": "has:GoldnerMember",
+    "name": "Goldner",
+    "total": 23714681,
+    "tsr100": 108.11
+   },
+   {
+    "cap": 3198778,
+    "fy_end": "2021-12-31",
+    "member": "has:StoddartMember",
+    "name": "Stoddart",
+    "total": 3130233,
+    "tsr100": 108.11
+   },
+   {
+    "cap": 3460022,
+    "fy_end": "2022-12-31",
+    "member": "has:CocksMember",
+    "name": "Cocks",
+    "total": 9443047,
+    "tsr100": 66.55
+   },
+   {
+    "cap": -574022,
+    "fy_end": "2022-12-31",
+    "member": "has:StoddartMember",
+    "name": "Stoddart",
+    "total": 270000,
+    "tsr100": 66.55
+   },
+   {
+    "cap": 14122972,
+    "fy_end": "2023-12-31",
+    "member": "has:CocksMember",
+    "name": "Cocks",
+    "total": 15110869,
+    "tsr100": 61.41
+   },
+   {
+    "cap": 16242609,
+    "fy_end": "2024-12-29",
+    "member": "has:CocksMember",
+    "name": "Cocks",
+    "total": 16841413,
+    "tsr100": 71.48
+   },
+   {
+    "cap": 35332347,
+    "fy_end": "2025-12-28",
+    "member": "has:CocksMember",
+    "name": "Cocks",
+    "total": 18672521,
+    "tsr100": 108.23
+   }
+  ]
+ },
+ "HD": {
+  "cik": 354950,
+  "proxy": {
+   "accession": "0000354950-26-000090",
+   "doc": "hd-20260406.htm",
+   "filed": "2026-04-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000090/hd-20260406.htm"
+  },
+  "rows": [
+   {
+    "cap": 51702946,
+    "fy_end": "2022-01-30",
+    "member": "hd:CraigAMenearMember",
+    "name": "CraigAMenear",
+    "total": 13059751,
+    "tsr100": 168.0
+   },
+   {
+    "cap": -2905659,
+    "fy_end": "2023-01-29",
+    "member": "hd:CraigAMenearMember",
+    "name": "CraigAMenear",
+    "total": 9020862,
+    "tsr100": 148.8
+   },
+   {
+    "cap": 7501985,
+    "fy_end": "2023-01-29",
+    "member": "hd:TedDeckerMember",
+    "name": "TedDecker",
+    "total": 14619789,
+    "tsr100": 148.8
+   },
+   {
+    "cap": 18272399,
+    "fy_end": "2024-01-28",
+    "member": "hd:TedDeckerMember",
+    "name": "TedDecker",
+    "total": 14419252,
+    "tsr100": 171.6
+   },
+   {
+    "cap": 20017546,
+    "fy_end": "2025-02-02",
+    "member": "hd:TedDeckerMember",
+    "name": "TedDecker",
+    "total": 15574678,
+    "tsr100": 203.8
+   },
+   {
+    "cap": 12120694,
+    "fy_end": "2026-02-01",
+    "member": "hd:TedDeckerMember",
+    "name": "TedDecker",
+    "total": 16191127,
+    "tsr100": 156.3
+   }
+  ]
+ },
+ "HOOD": {
+  "cik": 1783879,
+  "proxy": {
+   "accession": "0001783879-26-000053",
+   "doc": "hood-20260422.htm",
+   "filed": "2026-04-22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000053/hood-20260422.htm"
+  },
+  "rows": [
+   {
+    "cap": 175168894,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "",
+    "total": 796124647,
+    "tsr100": 51.01
+   },
+   {
+    "cap": -40020404,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "",
+    "total": 1297529,
+    "tsr100": 23.38
+   },
+   {
+    "cap": -6729202,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "",
+    "total": 2438338,
+    "tsr100": 36.59
+   },
+   {
+    "cap": 91877214,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "",
+    "total": 2137451,
+    "tsr100": 107.01
+   },
+   {
+    "cap": 1020806245,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "",
+    "total": 3004978,
+    "tsr100": 324.81
+   }
+  ]
+ },
+ "IBM": {
+  "cik": 51143,
+  "proxy": {
+   "accession": "0000051143-26-000025",
+   "doc": "ibm-20260306.htm",
+   "filed": "2026-03-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000025/ibm-20260306.htm"
+  },
+  "rows": [
+   {
+    "cap": 23798901,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "",
+    "total": 17550959,
+    "tsr100": 117.0
+   },
+   {
+    "cap": 23935007,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "",
+    "total": 16580075,
+    "tsr100": 129.0
+   },
+   {
+    "cap": 32769352,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "",
+    "total": 20398426,
+    "tsr100": 157.0
+   },
+   {
+    "cap": 57111357,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "",
+    "total": 25143682,
+    "tsr100": 219.0
+   },
+   {
+    "cap": 83586950,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "",
+    "total": 37989685,
+    "tsr100": 303.0
+   }
+  ]
+ },
+ "INTC": {
+  "cik": 50863,
+  "proxy": {
+   "accession": "0000050863-26-000061",
+   "doc": "proxy2026.htm",
+   "filed": "2026-03-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000061/proxy2026.htm"
+  },
+  "rows": []
+ },
+ "JNJ": {
+  "cik": 200406,
+  "proxy": {
+   "accession": "0000200406-26-000063",
+   "doc": "jnj-20260309.htm",
+   "filed": "2026-03-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000063/jnj-20260309.htm"
+  },
+  "rows": [
+   {
+    "cap": 39418762,
+    "fy_end": "2022-01-02",
+    "member": "",
+    "name": "J. Duato",
+    "total": 26741959,
+    "tsr100": 111.4
+   },
+   {
+    "cap": 18910984,
+    "fy_end": "2023-01-01",
+    "member": "",
+    "name": "J. Duato",
+    "total": 13099487,
+    "tsr100": 118.08
+   },
+   {
+    "cap": 13839320,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "J. Duato",
+    "total": 28397240,
+    "tsr100": 107.93
+   },
+   {
+    "cap": 16980925,
+    "fy_end": "2024-12-29",
+    "member": "",
+    "name": "J. Duato",
+    "total": 24302360,
+    "tsr100": 102.75
+   },
+   {
+    "cap": 68275237,
+    "fy_end": "2025-12-28",
+    "member": "",
+    "name": "J. Duato",
+    "total": 32758111,
+    "tsr100": 151.55
+   }
+  ]
+ },
+ "JPM": {
+  "cik": 19617,
+  "proxy": {
+   "accession": "0000019617-26-000096",
+   "doc": "jpm-20260402.htm",
+   "filed": "2026-04-06",
+   "url": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000096/jpm-20260402.htm"
+  },
+  "rows": [
+   {
+    "cap": 131255455,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "James Dimon",
+    "total": 85159860,
+    "tsr100": 127.73
+   },
+   {
+    "cap": 38222111,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "James Dimon",
+    "total": 35610013,
+    "tsr100": 111.64
+   },
+   {
+    "cap": 104594286,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "James Dimon",
+    "total": 35960259,
+    "tsr100": 145.96
+   },
+   {
+    "cap": 226833211,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "James Dimon",
+    "total": 37683462,
+    "tsr100": 210.58
+   },
+   {
+    "cap": 246827058,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "James Dimon",
+    "total": 40632724,
+    "tsr100": 289.18
+   }
+  ]
+ },
+ "KO": {
+  "cik": 21344,
+  "proxy": {
+   "accession": "0001104659-26-028215",
+   "doc": "ko-20260429xdef14a.htm",
+   "filed": "2026-03-16",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000110465926028215/ko-20260429xdef14a.htm"
+  },
+  "rows": [
+   {
+    "cap": 60511538,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "",
+    "total": 24883878,
+    "tsr100": 111.0
+   },
+   {
+    "cap": 54495284,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "",
+    "total": 22822519,
+    "tsr100": 123.0
+   },
+   {
+    "cap": 19275773,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "",
+    "total": 24742908,
+    "tsr100": 118.0
+   },
+   {
+    "cap": 40592982,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "",
+    "total": 28002284,
+    "tsr100": 128.0
+   },
+   {
+    "cap": 61649669,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "",
+    "total": 31208165,
+    "tsr100": 148.0
+   }
+  ]
+ },
+ "LLY": {
+  "cik": 59478,
+  "proxy": {
+   "accession": "0000059478-26-000029",
+   "doc": "lly-20260317.htm",
+   "filed": "2026-03-20",
+   "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000029/lly-20260317.htm"
+  },
+  "rows": [
+   {
+    "cap": 75705116,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "Mr. Ricks",
+    "total": 21509985,
+    "tsr100": 166.08
+   },
+   {
+    "cap": 64088705,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "Mr. Ricks",
+    "total": 21398135,
+    "tsr100": 222.94
+   },
+   {
+    "cap": 120865280,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "Mr. Ricks",
+    "total": 26565732,
+    "tsr100": 358.72
+   },
+   {
+    "cap": 80583515,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "Mr. Ricks",
+    "total": 29242926,
+    "tsr100": 478.17
+   },
+   {
+    "cap": 75185008,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "Mr. Ricks",
+    "total": 36698337,
+    "tsr100": 670.56
+   }
+  ]
+ },
+ "LOW": {
+  "cik": 60667,
+  "proxy": {
+   "accession": "0000060667-26-000056",
+   "doc": "low-20260415.htm",
+   "filed": "2026-04-16",
+   "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000056/low-20260415.htm"
+  },
+  "rows": [
+   {
+    "cap": 61282315,
+    "fy_end": "2022-01-28",
+    "member": "",
+    "name": "",
+    "total": 17871716,
+    "tsr100": 142.82
+   },
+   {
+    "cap": 13650690,
+    "fy_end": "2023-02-03",
+    "member": "",
+    "name": "",
+    "total": 17472005,
+    "tsr100": 133.91
+   },
+   {
+    "cap": 6164094,
+    "fy_end": "2024-02-02",
+    "member": "",
+    "name": "",
+    "total": 18162272,
+    "tsr100": 138.95
+   },
+   {
+    "cap": 26169758,
+    "fy_end": "2025-01-31",
+    "member": "",
+    "name": "",
+    "total": 20164912,
+    "tsr100": 167.67
+   },
+   {
+    "cap": 24847325,
+    "fy_end": "2026-01-30",
+    "member": "",
+    "name": "",
+    "total": 21581889,
+    "tsr100": 175.63
+   }
+  ]
+ },
+ "MCD": {
+  "cik": 63908,
+  "proxy": {
+   "accession": "0001193125-26-145548",
+   "doc": "mcd-20260407.htm",
+   "filed": "2026-04-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000119312526145548/mcd-20260407.htm"
+  },
+  "rows": [
+   {
+    "cap": 40175283,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "",
+    "total": 20028132,
+    "tsr100": 128.0
+   },
+   {
+    "cap": 29572322,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "",
+    "total": 17770514,
+    "tsr100": 128.0
+   },
+   {
+    "cap": 36852582,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "",
+    "total": 19155001,
+    "tsr100": 148.0
+   },
+   {
+    "cap": 12729663,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "",
+    "total": 18195263,
+    "tsr100": 148.0
+   },
+   {
+    "cap": 17916531,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "",
+    "total": 20574525,
+    "tsr100": 160.0
+   }
+  ]
+ },
+ "META": {
+  "cik": 1326801,
+  "proxy": {
+   "accession": "0001628280-26-025532",
+   "doc": "meta-20260416.htm",
+   "filed": "2026-04-16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm"
+  },
+  "rows": [
+   {
+    "cap": 26823061,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "",
+    "total": 26823061,
+    "tsr100": 123.13
+   },
+   {
+    "cap": 27110418,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "",
+    "total": 27110418,
+    "tsr100": 44.05
+   },
+   {
+    "cap": 24399968,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "",
+    "total": 24399968,
+    "tsr100": 129.58
+   },
+   {
+    "cap": 27219874,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "",
+    "total": 27219874,
+    "tsr100": 215.16
+   },
+   {
+    "cap": 25125904,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "",
+    "total": 25125904,
+    "tsr100": 243.32
+   }
+  ]
+ },
+ "MRNA": {
+  "cik": 1682852,
+  "proxy": {
+   "accession": "0001308179-26-000081",
+   "doc": "mrna-20260316.htm",
+   "filed": "2026-03-16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000130817926000081/mrna-20260316.htm"
+  },
+  "rows": [
+   {
+    "cap": 793044894,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "",
+    "total": 18155739,
+    "tsr100": 243.0
+   },
+   {
+    "cap": -306219630,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "",
+    "total": 19363648,
+    "tsr100": 172.0
+   },
+   {
+    "cap": -155552174,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "",
+    "total": 17068514,
+    "tsr100": 95.0
+   },
+   {
+    "cap": 5775548,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "",
+    "total": 19876180,
+    "tsr100": 40.0
+   },
+   {
+    "cap": 15803141,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "",
+    "total": 19932217,
+    "tsr100": 28.0
+   }
+  ]
+ },
+ "MS": {
+  "cik": 895421,
+  "proxy": {
+   "accession": "0001140361-26-012975",
+   "doc": "ny20058185x1_def14a.htm",
+   "filed": "2026-04-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000114036126012975/ny20058185x1_def14a.htm"
+  },
+  "rows": []
+ },
+ "MSFT": {
+  "cik": 789019,
+  "proxy": {
+   "accession": "0001193125-26-427849",
+   "doc": "d61756ddef14a.htm",
+   "filed": "2026-10-21",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/d61756ddef14a.htm"
+  },
+  "rows": [
+   {
+    "cap": 56936384,
+    "fy_end": "2022-06-30",
+    "member": "",
+    "name": "",
+    "total": 54946310,
+    "tsr100": 96.0
+   },
+   {
+    "cap": 93155708,
+    "fy_end": "2023-06-30",
+    "member": "",
+    "name": "",
+    "total": 48512537,
+    "tsr100": 128.0
+   },
+   {
+    "cap": 171304590,
+    "fy_end": "2024-06-30",
+    "member": "",
+    "name": "",
+    "total": 79106183,
+    "tsr100": 169.0
+   },
+   {
+    "cap": 131138799,
+    "fy_end": "2025-06-30",
+    "member": "",
+    "name": "",
+    "total": 96496790,
+    "tsr100": 190.0
+   },
+   {
+    "cap": 30083543,
+    "fy_end": "2026-06-30",
+    "member": "",
+    "name": "",
+    "total": 90628977,
+    "tsr100": 143.0
+   }
+  ]
+ },
+ "NFLX": {
+  "cik": 1065280,
+  "proxy": {
+   "accession": "0001193125-26-159286",
+   "doc": "d20613ddef14a.htm",
+   "filed": "2026-04-16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312526159286/d20613ddef14a.htm"
+  },
+  "rows": [
+   {
+    "cap": 40823725,
+    "fy_end": "2021-12-31",
+    "member": "nflx:ReedHastingsMember",
+    "name": "ReedHastings",
+    "total": 40823725,
+    "tsr100": 111.41
+   },
+   {
+    "cap": 38232164,
+    "fy_end": "2021-12-31",
+    "member": "nflx:TedSarandosMember",
+    "name": "Ted Sarandos",
+    "total": 38232164,
+    "tsr100": 111.41
+   },
+   {
+    "cap": 51073237,
+    "fy_end": "2022-12-31",
+    "member": "nflx:ReedHastingsMember",
+    "name": "ReedHastings",
+    "total": 51073237,
+    "tsr100": 54.53
+   },
+   {
+    "cap": 50299296,
+    "fy_end": "2022-12-31",
+    "member": "nflx:TedSarandosMember",
+    "name": "Ted Sarandos",
+    "total": 50299296,
+    "tsr100": 54.53
+   },
+   {
+    "cap": 46723963,
+    "fy_end": "2023-12-31",
+    "member": "nflx:GregPetersMember",
+    "name": "Greg Peters",
+    "total": 40117124,
+    "tsr100": 90.04
+   },
+   {
+    "cap": 13536949,
+    "fy_end": "2023-12-31",
+    "member": "nflx:ReedHastingsMember",
+    "name": "ReedHastings",
+    "total": 11290411,
+    "tsr100": 90.04
+   },
+   {
+    "cap": 57780177,
+    "fy_end": "2023-12-31",
+    "member": "nflx:TedSarandosMember",
+    "name": "Ted Sarandos",
+    "total": 49834936,
+    "tsr100": 90.04
+   },
+   {
+    "cap": 112547114,
+    "fy_end": "2024-12-31",
+    "member": "nflx:GregPetersMember",
+    "name": "Greg Peters",
+    "total": 60272574,
+    "tsr100": 164.84
+   },
+   {
+    "cap": 117146823,
+    "fy_end": "2024-12-31",
+    "member": "nflx:TedSarandosMember",
+    "name": "Ted Sarandos",
+    "total": 61922397,
+    "tsr100": 164.84
+   },
+   {
+    "cap": 54837252,
+    "fy_end": "2025-12-31",
+    "member": "nflx:GregPetersMember",
+    "name": "Greg Peters",
+    "total": 53187307,
+    "tsr100": 173.4
+   },
+   {
+    "cap": 55552263,
+    "fy_end": "2025-12-31",
+    "member": "nflx:TedSarandosMember",
+    "name": "Ted Sarandos",
+    "total": 53905972,
+    "tsr100": 173.4
+   }
+  ]
+ },
+ "NKE": {
+  "cik": 320187,
+  "proxy": {
+   "accession": "0000320187-26-000089",
+   "doc": "nke-20260715.htm",
+   "filed": "2026-07-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000089/nke-20260715.htm"
+  },
+  "rows": [
+   {
+    "cap": 19617425,
+    "fy_end": "2022-05-31",
+    "member": "nke:JohnDonahoeIIMember",
+    "name": "John Donahoe II",
+    "total": 28838060,
+    "tsr100": 122.26
+   },
+   {
+    "cap": 29391856,
+    "fy_end": "2023-05-31",
+    "member": "nke:JohnDonahoeIIMember",
+    "name": "John Donahoe II",
+    "total": 32789885,
+    "tsr100": 109.51
+   },
+   {
+    "cap": 13158408,
+    "fy_end": "2024-05-31",
+    "member": "nke:JohnDonahoeIIMember",
+    "name": "John Donahoe II",
+    "total": 29184701,
+    "tsr100": 100.23
+   },
+   {
+    "cap": 17010238,
+    "fy_end": "2025-05-31",
+    "member": "nke:ElliottHillMember",
+    "name": "Elliott Hill",
+    "total": 26018068,
+    "tsr100": 65.09
+   },
+   {
+    "cap": -10924243,
+    "fy_end": "2025-05-31",
+    "member": "nke:JohnDonahoeIIMember",
+    "name": "John Donahoe II",
+    "total": 28442712,
+    "tsr100": 65.09
+   },
+   {
+    "cap": 19275855,
+    "fy_end": "2026-05-31",
+    "member": "",
+    "name": "Elliott Hill",
+    "total": 36340876,
+    "tsr100": 36.47
+   },
+   {
+    "cap": 19275855,
+    "fy_end": "2026-05-31",
+    "member": "nke:ElliottHillMember",
+    "name": "Elliott Hill",
+    "total": 36340876,
+    "tsr100": 36.47
+   }
+  ]
+ },
+ "NOW": {
+  "cik": 1373715,
+  "proxy": {
+   "accession": "0001373715-26-000039",
+   "doc": "now-20260406.htm",
+   "filed": "2026-04-06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000039/now-20260406.htm"
+  },
+  "rows": [
+   {
+    "cap": 136180680,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "",
+    "total": 165802037,
+    "tsr100": 118.0
+   },
+   {
+    "cap": -76345721,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "",
+    "total": 38502528,
+    "tsr100": 71.0
+   },
+   {
+    "cap": 184779698,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "",
+    "total": 37606244,
+    "tsr100": 128.0
+   },
+   {
+    "cap": 201991660,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "",
+    "total": 37558118,
+    "tsr100": 193.0
+   },
+   {
+    "cap": -83286935,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "",
+    "total": 51550957,
+    "tsr100": 139.0
+   }
+  ]
+ },
+ "NVDA": {
+  "cik": 1045810,
+  "proxy": {
+   "accession": "0001045810-26-000036",
+   "doc": "nvda-20260512.htm",
+   "filed": "2026-05-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm"
+  },
+  "rows": [
+   {
+    "cap": 105543768,
+    "fy_end": "2022-01-30",
+    "member": "",
+    "name": "",
+    "total": 23737661,
+    "tsr100": 175.98
+   },
+   {
+    "cap": -4118947,
+    "fy_end": "2023-01-29",
+    "member": "",
+    "name": "",
+    "total": 21356924,
+    "tsr100": 157.05
+   },
+   {
+    "cap": 234132305,
+    "fy_end": "2024-01-28",
+    "member": "",
+    "name": "",
+    "total": 34167902,
+    "tsr100": 470.88
+   },
+   {
+    "cap": 344188027,
+    "fy_end": "2025-01-26",
+    "member": "",
+    "name": "",
+    "total": 49866251,
+    "tsr100": 1100.69
+   },
+   {
+    "cap": 162180936,
+    "fy_end": "2026-01-25",
+    "member": "",
+    "name": "",
+    "total": 36343830,
+    "tsr100": 1445.67
+   }
+  ]
+ },
+ "ORCL": {
+  "cik": 1341439,
+  "proxy": {
+   "accession": "0001193125-26-402816",
+   "doc": "orcl-20260925.htm",
+   "filed": "2026-09-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm"
+  },
+  "rows": [
+   {
+    "cap": 139242032,
+    "fy_end": "2022-05-31",
+    "member": "orcl:SafraACatzMember",
+    "name": "Messrs. Magouyrk and Sicilia",
+    "total": 138192032,
+    "tsr100": 37.95
+   },
+   {
+    "cap": 304050680,
+    "fy_end": "2023-05-31",
+    "member": "orcl:SafraACatzMember",
+    "name": "Messrs. Magouyrk and Sicilia",
+    "total": 5250680,
+    "tsr100": 106.8
+   },
+   {
+    "cap": 94264234,
+    "fy_end": "2024-05-31",
+    "member": "orcl:SafraACatzMember",
+    "name": "Messrs. Magouyrk and Sicilia",
+    "total": 6464234,
+    "tsr100": 132.03
+   },
+   {
+    "cap": 461805673,
+    "fy_end": "2025-05-31",
+    "member": "orcl:SafraACatzMember",
+    "name": "Messrs. Magouyrk and Sicilia",
+    "total": 1113417,
+    "tsr100": 231.5
+   },
+   {
+    "cap": 413038464,
+    "fy_end": "2026-05-31",
+    "member": "orcl:ClaytonMMagouyrkMember",
+    "name": "Messrs. Magouyrk and Sicilia",
+    "total": 627472419,
+    "tsr100": 206.82
+   },
+   {
+    "cap": 193783100,
+    "fy_end": "2026-05-31",
+    "member": "orcl:MichaelDSiciliaMember",
+    "name": "Messrs. Magouyrk and Sicilia",
+    "total": 256606752,
+    "tsr100": 206.82
+   },
+   {
+    "cap": 256974411,
+    "fy_end": "2026-05-31",
+    "member": "orcl:SafraACatzMember",
+    "name": "Messrs. Magouyrk and Sicilia",
+    "total": 10141063,
+    "tsr100": 206.82
+   }
+  ]
+ },
+ "PANW": {
+  "cik": 1327567,
+  "proxy": {
+   "accession": "0001308179-26-000432",
+   "doc": "panw-20261027.htm",
+   "filed": "2026-10-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000130817926000432/panw-20261027.htm"
+  },
+  "rows": [
+   {
+    "cap": 208514831,
+    "fy_end": "2022-07-31",
+    "member": "",
+    "name": "",
+    "total": 10410477,
+    "tsr100": 125.07
+   },
+   {
+    "cap": 266368755,
+    "fy_end": "2023-07-31",
+    "member": "",
+    "name": "",
+    "total": 151425203,
+    "tsr100": 187.92
+   },
+   {
+    "cap": 105275811,
+    "fy_end": "2024-07-31",
+    "member": "",
+    "name": "",
+    "total": 58036875,
+    "tsr100": 244.13
+   },
+   {
+    "cap": 267474290,
+    "fy_end": "2025-07-31",
+    "member": "",
+    "name": "",
+    "total": 99736336,
+    "tsr100": 261.02
+   },
+   {
+    "cap": 813879588,
+    "fy_end": "2026-07-31",
+    "member": "",
+    "name": "",
+    "total": 80270519,
+    "tsr100": 498.93
+   }
+  ]
+ },
+ "PEP": {
+  "cik": 77476,
+  "proxy": {
+   "accession": "0001308179-26-000169",
+   "doc": "pep015012_def14a.htm",
+   "filed": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/77476/000130817926000169/pep015012_def14a.htm"
+  },
+  "rows": [
+   {
+    "cap": 42875825,
+    "fy_end": "2021-12-25",
+    "member": "",
+    "name": "",
+    "total": 25506607,
+    "tsr100": 120.54
+   },
+   {
+    "cap": 39459410,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "",
+    "total": 28388228,
+    "tsr100": 128.69
+   },
+   {
+    "cap": 36541470,
+    "fy_end": "2023-12-30",
+    "member": "",
+    "name": "",
+    "total": 33906212,
+    "tsr100": 124.44
+   },
+   {
+    "cap": 12937279,
+    "fy_end": "2024-12-28",
+    "member": "",
+    "name": "",
+    "total": 28814759,
+    "tsr100": 114.99
+   },
+   {
+    "cap": 1401981,
+    "fy_end": "2025-12-27",
+    "member": "",
+    "name": "",
+    "total": 23903545,
+    "tsr100": 112.86
+   }
+  ]
+ },
+ "PFE": {
+  "cik": 78003,
+  "proxy": {
+   "accession": "0000078003-26-000033",
+   "doc": "pfe-20260312.htm",
+   "filed": "2026-03-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000033/pfe-20260312.htm"
+  },
+  "rows": [
+   {
+    "cap": 115175594,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "Bourla",
+    "total": 24353219,
+    "tsr100": 167.0
+   },
+   {
+    "cap": 5662152,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "Bourla",
+    "total": 33017453,
+    "tsr100": 149.0
+   },
+   {
+    "cap": -62146536,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "Bourla",
+    "total": 21562064,
+    "tsr100": 88.0
+   },
+   {
+    "cap": 38522253,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "Bourla",
+    "total": 24648727,
+    "tsr100": 86.0
+   },
+   {
+    "cap": 33705501,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "Bourla",
+    "total": 27585301,
+    "tsr100": 86.0
+   }
+  ]
+ },
+ "PLTR": {
+  "cik": 1321655,
+  "proxy": {
+   "accession": "0001321655-26-000019",
+   "doc": "pltr-20260423.htm",
+   "filed": "2026-04-24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm"
+  },
+  "rows": [
+   {
+    "cap": -894125580,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "",
+    "total": 4483614,
+    "tsr100": 77.32
+   },
+   {
+    "cap": -1709637930,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "",
+    "total": 5492603,
+    "tsr100": 27.26
+   },
+   {
+    "cap": 1099624082,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "",
+    "total": 3498197,
+    "tsr100": 72.91
+   },
+   {
+    "cap": 6792542595,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "",
+    "total": 4630170,
+    "tsr100": 321.15
+   },
+   {
+    "cap": 11094359597,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "",
+    "total": 8623000,
+    "tsr100": 754.78
+   }
+  ]
+ },
+ "QCOM": {
+  "cik": 804328,
+  "proxy": {
+   "accession": "0001104659-26-005781",
+   "doc": "tm2528704-1_def14a.htm",
+   "filed": "2026-01-22",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000110465926005781/tm2528704-1_def14a.htm"
+  },
+  "rows": []
+ },
+ "RDDT": {
+  "cik": 1713445,
+  "proxy": {
+   "accession": "0001713445-26-000060",
+   "doc": "rddt-20260423.htm",
+   "filed": "2026-04-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000060/rddt-20260423.htm"
+  },
+  "rows": [
+   {
+    "cap": 861753126,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "",
+    "total": 2613869,
+    "tsr100": 324.03
+   },
+   {
+    "cap": 307430831,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "",
+    "total": 3101009,
+    "tsr100": 455.73
+   }
+  ]
+ },
+ "SBUX": {
+  "cik": 829224,
+  "proxy": {
+   "accession": "0001213900-26-007780",
+   "doc": "ea0270973-01.htm",
+   "filed": "2026-01-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000121390026007780/ea0270973-01.htm"
+  },
+  "rows": []
+ },
+ "SPGI": {
+  "cik": 64040,
+  "proxy": {
+   "accession": "0001104659-26-037380",
+   "doc": "tm261443-1_def14a.htm",
+   "filed": "2026-03-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/64040/000110465926037380/tm261443-1_def14a.htm"
+  },
+  "rows": []
+ },
+ "TGT": {
+  "cik": 27419,
+  "proxy": {
+   "accession": "0001628280-26-027508",
+   "doc": "tgt-20260426.htm",
+   "filed": "2026-04-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000162828026027508/tgt-20260426.htm"
+  },
+  "rows": [
+   {
+    "cap": 57790597,
+    "fy_end": "2022-01-29",
+    "member": "",
+    "name": "",
+    "total": 19758766,
+    "tsr100": 203.29
+   },
+   {
+    "cap": -9622361,
+    "fy_end": "2023-01-28",
+    "member": "",
+    "name": "",
+    "total": 17664896,
+    "tsr100": 160.71
+   },
+   {
+    "cap": 10755085,
+    "fy_end": "2024-02-03",
+    "member": "",
+    "name": "",
+    "total": 19203353,
+    "tsr100": 143.24
+   },
+   {
+    "cap": 18625674,
+    "fy_end": "2025-02-01",
+    "member": "",
+    "name": "",
+    "total": 20407603,
+    "tsr100": 139.81
+   },
+   {
+    "cap": 7813021,
+    "fy_end": "2026-01-31",
+    "member": "",
+    "name": "",
+    "total": 21830088,
+    "tsr100": 66.89
+   }
+  ]
+ },
+ "TKO": {
+  "cik": 1973266,
+  "proxy": {
+   "accession": "0001193125-26-173833",
+   "doc": "d913980ddef14a.htm",
+   "filed": "2026-04-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973266/000119312526173833/d913980ddef14a.htm"
+  },
+  "rows": [
+   {
+    "cap": 57000000,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "",
+    "total": 64912560,
+    "tsr100": 82.19
+   },
+   {
+    "cap": 41000000,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "",
+    "total": 18129271,
+    "tsr100": 143.18
+   },
+   {
+    "cap": 102000000,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "",
+    "total": 67361782,
+    "tsr100": 213.23
+   }
+  ]
+ },
+ "TSLA": {
+  "cik": 1318605,
+  "proxy": {
+   "accession": "0001104659-26-116700",
+   "doc": "tm267596-1_def14a.htm",
+   "filed": "2026-10-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm"
+  },
+  "rows": []
+ },
+ "TTWO": {
+  "cik": 946581,
+  "proxy": {
+   "accession": "0001628280-26-049813",
+   "doc": "ttwo-20260727.htm",
+   "filed": "2026-07-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000162828026049813/ttwo-20260727.htm"
+  },
+  "rows": [
+   {
+    "cap": 142996,
+    "fy_end": "2022-03-31",
+    "member": "",
+    "name": "",
+    "total": 142996,
+    "tsr100": 87.0
+   },
+   {
+    "cap": 115015,
+    "fy_end": "2023-03-31",
+    "member": "",
+    "name": "",
+    "total": 115015,
+    "tsr100": 68.0
+   },
+   {
+    "cap": 274074,
+    "fy_end": "2024-03-31",
+    "member": "",
+    "name": "",
+    "total": 274074,
+    "tsr100": 84.0
+   },
+   {
+    "cap": 106457,
+    "fy_end": "2025-03-31",
+    "member": "",
+    "name": "",
+    "total": 106457,
+    "tsr100": 117.0
+   },
+   {
+    "cap": 403019,
+    "fy_end": "2026-03-31",
+    "member": "",
+    "name": "",
+    "total": 403019,
+    "tsr100": 112.0
+   }
+  ]
+ },
+ "UAL": {
+  "cik": 100517,
+  "proxy": {
+   "accession": "0001104659-26-040467",
+   "doc": "tmb-20260519xdef14a.htm",
+   "filed": "2026-04-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/100517/000110465926040467/tmb-20260519xdef14a.htm"
+  },
+  "rows": [
+   {
+    "cap": 11099444,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "",
+    "total": 9845064,
+    "tsr100": 101.23
+   },
+   {
+    "cap": 9915781,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "",
+    "total": 9796602,
+    "tsr100": 87.17
+   },
+   {
+    "cap": 23055816,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "",
+    "total": 18573299,
+    "tsr100": 95.4
+   },
+   {
+    "cap": 96724681,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "",
+    "total": 33924988,
+    "tsr100": 224.51
+   },
+   {
+    "cap": 45643992,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "",
+    "total": 32282253,
+    "tsr100": 258.54
+   }
+  ]
+ },
+ "UBER": {
+  "cik": 1543151,
+  "proxy": {
+   "accession": "0001308179-26-000125",
+   "doc": "uber014597-def14a.htm",
+   "filed": "2026-03-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1543151/000130817926000125/uber014597-def14a.htm"
+  },
+  "rows": [
+   {
+    "cap": 4212154,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "",
+    "total": 19937818,
+    "tsr100": 82.22
+   },
+   {
+    "cap": -8946037,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "",
+    "total": 24276977,
+    "tsr100": 48.49
+   },
+   {
+    "cap": 109669788,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "",
+    "total": 24248209,
+    "tsr100": 120.73
+   },
+   {
+    "cap": 74251272,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "",
+    "total": 39408629,
+    "tsr100": 118.27
+   },
+   {
+    "cap": 66651137,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "",
+    "total": 35595826,
+    "tsr100": 160.22
+   }
+  ]
+ },
+ "UNH": {
+  "cik": 731766,
+  "proxy": {
+   "accession": "0001104659-26-046125",
+   "doc": "tm261387-6_def14a.htm",
+   "filed": "2026-04-21",
+   "url": "https://www.sec.gov/Archives/edgar/data/731766/000110465926046125/tm261387-6_def14a.htm"
+  },
+  "rows": []
+ },
+ "VZ": {
+  "cik": 732712,
+  "proxy": {
+   "accession": "0001308179-26-000210",
+   "doc": "vz014688_def14a.htm",
+   "filed": "2026-04-06",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000130817926000210/vz014688_def14a.htm"
+  },
+  "rows": [
+   {
+    "cap": 0,
+    "fy_end": "2021-12-31",
+    "member": "VZ:SchulmanMember",
+    "name": "Mr. Vestberg",
+    "total": 0,
+    "tsr100": 92.47
+   },
+   {
+    "cap": 10522628,
+    "fy_end": "2021-12-31",
+    "member": "VZ:VestbergMember",
+    "name": "Mr. Vestberg",
+    "total": 20342871,
+    "tsr100": 92.47
+   },
+   {
+    "cap": 0,
+    "fy_end": "2022-12-31",
+    "member": "VZ:SchulmanMember",
+    "name": "Mr. Vestberg",
+    "total": 0,
+    "tsr100": 73.97
+   },
+   {
+    "cap": 9173486,
+    "fy_end": "2022-12-31",
+    "member": "VZ:VestbergMember",
+    "name": "Mr. Vestberg",
+    "total": 19832750,
+    "tsr100": 73.97
+   },
+   {
+    "cap": 0,
+    "fy_end": "2023-12-31",
+    "member": "VZ:SchulmanMember",
+    "name": "Mr. Vestberg",
+    "total": 0,
+    "tsr100": 76.01
+   },
+   {
+    "cap": 17840203,
+    "fy_end": "2023-12-31",
+    "member": "VZ:VestbergMember",
+    "name": "Mr. Vestberg",
+    "total": 24129317,
+    "tsr100": 76.01
+   },
+   {
+    "cap": 0,
+    "fy_end": "2024-12-31",
+    "member": "VZ:SchulmanMember",
+    "name": "Mr. Vestberg",
+    "total": 0,
+    "tsr100": 86.02
+   },
+   {
+    "cap": 24752482,
+    "fy_end": "2024-12-31",
+    "member": "VZ:VestbergMember",
+    "name": "Mr. Vestberg",
+    "total": 24160024,
+    "tsr100": 86.02
+   },
+   {
+    "cap": 30782479,
+    "fy_end": "2025-10-03",
+    "member": "VZ:VestbergMember",
+    "name": "Mr. Vestberg",
+    "total": 31175022
+   },
+   {
+    "cap": 34137740,
+    "fy_end": "2025-12-31",
+    "member": "VZ:SchulmanMember",
+    "name": "Mr. Vestberg",
+    "total": 34311016,
+    "tsr100": 93.65
+   },
+   {
+    "cap": 30782479,
+    "fy_end": "2025-12-31",
+    "member": "VZ:VestbergMember",
+    "name": "Mr. Vestberg",
+    "total": 31175022,
+    "tsr100": 93.65
+   }
+  ]
+ },
+ "WFC": {
+  "cik": 72971,
+  "proxy": {
+   "accession": "0000072971-26-000200",
+   "doc": "wfc-20260318.htm",
+   "filed": "2026-03-18",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000200/wfc-20260318.htm"
+  },
+  "rows": [
+   {
+    "cap": 46809640,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "",
+    "total": 21350906,
+    "tsr100": 161.0
+   },
+   {
+    "cap": 15956505,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "",
+    "total": 24642526,
+    "tsr100": 142.0
+   },
+   {
+    "cap": 36448161,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "",
+    "total": 25966198,
+    "tsr100": 174.0
+   },
+   {
+    "cap": 70403899,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "",
+    "total": 30313559,
+    "tsr100": 256.0
+   },
+   {
+    "cap": 136245977,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "",
+    "total": 94522642,
+    "tsr100": 347.0
+   }
+  ]
+ },
+ "WMT": {
+  "cik": 104169,
+  "proxy": {
+   "accession": "0001193125-26-173673",
+   "doc": "wmt-20260423.htm",
+   "filed": "2026-04-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/wmt-20260423.htm"
+  },
+  "rows": [
+   {
+    "cap": 31528037,
+    "fy_end": "2022-01-31",
+    "member": "",
+    "name": "",
+    "total": 25670673,
+    "tsr100": 101.1
+   },
+   {
+    "cap": 30987575,
+    "fy_end": "2023-01-31",
+    "member": "",
+    "name": "",
+    "total": 25306714,
+    "tsr100": 105.67
+   },
+   {
+    "cap": 47471296,
+    "fy_end": "2024-01-31",
+    "member": "",
+    "name": "",
+    "total": 26968924,
+    "tsr100": 123.22
+   },
+   {
+    "cap": 101500051,
+    "fy_end": "2025-01-31",
+    "member": "",
+    "name": "",
+    "total": 27408854,
+    "tsr100": 222.2
+   },
+   {
+    "cap": 36488421,
+    "fy_end": "2026-01-31",
+    "member": "",
+    "name": "",
+    "total": 29240930,
+    "tsr100": 272.28
+   }
+  ]
+ },
+ "XYZ": {
+  "cik": 1512673,
+  "proxy": {
+   "accession": "0001628280-26-027203",
+   "doc": "sq-20260423.htm",
+   "filed": "2026-04-24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1512673/000162828026027203/sq-20260423.htm"
+  },
+  "rows": [
+   {
+    "cap": 3,
+    "fy_end": "2021-12-31",
+    "member": "",
+    "name": "",
+    "total": 3,
+    "tsr100": 74.21
+   },
+   {
+    "cap": 3,
+    "fy_end": "2022-12-31",
+    "member": "",
+    "name": "",
+    "total": 3,
+    "tsr100": 28.87
+   },
+   {
+    "cap": 3,
+    "fy_end": "2023-12-31",
+    "member": "",
+    "name": "",
+    "total": 3,
+    "tsr100": 35.54
+   },
+   {
+    "cap": 3,
+    "fy_end": "2024-12-31",
+    "member": "",
+    "name": "",
+    "total": 3,
+    "tsr100": 39.05
+   },
+   {
+    "cap": 3,
+    "fy_end": "2025-12-31",
+    "member": "",
+    "name": "",
+    "total": 3,
+    "tsr100": 29.91
+   }
+  ]
+ }
+}

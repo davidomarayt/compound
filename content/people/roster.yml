@@ -1,0 +1,156 @@
+- slug: albert-bourla
+  name: Albert Bourla
+  company: Pfizer
+  ticker: PFE
+- slug: alex-karp
+  name: Alex Karp
+  company: Palantir
+  ticker: PLTR
+- slug: ari-emanuel
+  name: Ari Emanuel
+  company: TKO Group
+  ticker: TKO
+- slug: bill-mcdermott
+  name: Bill McDermott
+  company: ServiceNow
+  ticker: NOW
+- slug: brian-armstrong
+  name: Brian Armstrong
+  company: Coinbase
+  ticker: COIN
+- slug: brian-chesky
+  name: Brian Chesky
+  company: Airbnb
+  ticker: ABNB
+- slug: brian-moynihan
+  name: Brian Moynihan
+  company: Bank of America
+  ticker: BAC
+- slug: brian-roberts
+  name: Brian Roberts
+  company: Comcast
+  ticker: CMCSA
+- slug: charlie-scharf
+  name: Charlie Scharf
+  company: Wells Fargo
+  ticker: WFC
+- slug: chris-cocks
+  name: Chris Cocks
+  company: Hasbro
+  ticker: HAS
+- slug: chris-kempczinski
+  name: Chris Kempczinski
+  company: McDonald's
+  ticker: MCD
+- slug: dara-khosrowshahi
+  name: Dara Khosrowshahi
+  company: Uber
+  ticker: UBER
+- slug: david-ricks
+  name: David Ricks
+  company: Eli Lilly
+  ticker: LLY
+- slug: david-solomon
+  name: David Solomon
+  company: Goldman Sachs
+  ticker: GS
+- slug: ed-bastian
+  name: Ed Bastian
+  company: Delta Air Lines
+  ticker: DAL
+- slug: elliott-hill
+  name: Elliott Hill
+  company: Nike
+  ticker: NKE
+- slug: greg-peters
+  name: Greg Peters
+  company: Netflix
+  ticker: NFLX
+- slug: hock-tan
+  name: Hock Tan
+  company: Broadcom
+  ticker: AVGO
+- slug: jamie-dimon
+  name: Jamie Dimon
+  company: JPMorgan Chase
+  ticker: JPM
+- slug: jensen-huang
+  name: Jensen Huang
+  company: Nvidia
+  ticker: NVDA
+- slug: jim-farley
+  name: Jim Farley
+  company: Ford
+  ticker: F
+- slug: joaquin-duato
+  name: Joaquin Duato
+  company: Johnson & Johnson
+  ticker: JNJ
+- slug: kelly-ortberg
+  name: Kelly Ortberg
+  company: Boeing
+  ticker: BA
+- slug: larry-culp
+  name: Larry Culp
+  company: GE Aerospace
+  ticker: GE
+- slug: larry-fink
+  name: Larry Fink
+  company: BlackRock
+  ticker: BLK
+- slug: lisa-su
+  name: Lisa Su
+  company: AMD
+  ticker: AMD
+- slug: marc-benioff
+  name: Marc Benioff
+  company: Salesforce
+  ticker: CRM
+- slug: mark-zuckerberg
+  name: Mark Zuckerberg
+  company: Meta Platforms
+  ticker: META
+- slug: michael-dell
+  name: Michael Dell
+  company: Dell Technologies
+  ticker: DELL
+- slug: mike-wirth
+  name: Mike Wirth
+  company: Chevron
+  ticker: CVX
+- slug: nikesh-arora
+  name: Nikesh Arora
+  company: Palo Alto Networks
+  ticker: PANW
+- slug: ron-vachris
+  name: Ron Vachris
+  company: Costco
+  ticker: COST
+- slug: satya-nadella
+  name: Satya Nadella
+  company: Microsoft
+  ticker: MSFT
+- slug: stephane-bancel
+  name: Stéphane Bancel
+  company: Moderna
+  ticker: MRNA
+- slug: steve-huffman
+  name: Steve Huffman
+  company: Reddit
+  ticker: RDDT
+- slug: sundar-pichai
+  name: Sundar Pichai
+  company: Alphabet
+  ticker: GOOGL
+- slug: ted-sarandos
+  name: Ted Sarandos
+  company: Netflix
+  ticker: NFLX
+- slug: tony-xu
+  name: Tony Xu
+  company: DoorDash
+  ticker: DASH
+- slug: vlad-tenev
+  name: Vlad Tenev
+  company: Robinhood
+  ticker: HOOD

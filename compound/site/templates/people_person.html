@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block head_title %}{{ person.title }} | Compound{% endblock %}
+{% block meta %}<meta name="description" content="{{ person.description }}">{% endblock %}
+{% block head %}
+<link rel="canonical" href="{{ site_url }}{{ person.url }}">
+<meta property="og:type" content="website"><meta property="og:title" content="{{ person.title }} | Compound"><meta property="og:description" content="{{ person.description }}"><meta property="og:url" content="{{ site_url }}{{ person.url }}"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{{ schema|tojson }}</script>
+{% endblock %}
+{% block post_styles %}<link rel="stylesheet" href="/static/funding.css?v=4"><link rel="stylesheet" href="/static/people.css?v=1">{% endblock %}
+{% block content %}
+<nav class="breadcrumbs fd-breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="{{ hub.url }}">CEO pay</a><span aria-hidden="true">/</span><span>{{ person.name }}</span></nav>
+<article class="fd-page">
+<header class="fd-hero"><p class="fd-eyebrow">{{ person.company }} CEO pay</p><h1>{{ person.name }} salary and pay</h1>
+<p class="fd-answer">{{ person.answer }}</p>
+<p class="fd-meta">Last checked {{ hub.checked_date|long_date }} · <a href="#sources">Sources and method</a></p></header>
+<ul class="fd-cards">
+<li class="fd-card fd-card-main"><span class="fd-card-label">Total reported pay</span><strong>{{ person.latest.total|usd_m }}</strong><span class="fd-card-sub">year ended {{ person.latest.fy_end|fy_label }}</span></li>
+{% if person.latest.sct and person.latest.sct.salary is not none %}<li class="fd-card"><span class="fd-card-label">Base salary</span><strong>{{ person.latest.sct.salary|usd_m }}</strong><span class="fd-card-sub">same year</span></li>{% endif %}
+{% if person.latest.sct and person.latest.sct.stock %}<li class="fd-card"><span class="fd-card-label">Stock awards</span><strong>{{ person.latest.sct.stock|usd_m }}</strong><span class="fd-card-sub">valued at grant date</span></li>{% endif %}
+<li class="fd-card"><span class="fd-card-label">Rank in this list</span><strong>{{ person.rank }} of {{ hub.count }}</strong><span class="fd-card-sub">by latest reported pay</span></li>
+</ul>
+{% if person.chart %}<section class="fd-section" id="history"><h2>{{ person.name }}'s pay by year</h2>
+<p class="fd-lede">Total reported pay in each fiscal year we could verify against {{ person.company }}'s filing.</p>
+<figure class="fd-figure">{{ person.chart|safe }}</figure>
+<p class="fd-note">Large swings usually come from the timing of stock awards, which are counted in the year they are granted. Not adjusted for inflation.</p></section>{% endif %}
+<section class="fd-section" id="breakdown"><h2>What is {{ person.name }} paid, year by year?</h2>
+<div class="fd-table-wrap"><table class="fd-table"><thead><tr><th scope="col">Year ended</th>{% for k, label in person.cols %}<th scope="col" class="num">{{ label }}</th>{% endfor %}<th scope="col" class="num">Total</th><th scope="col" class="num">Actually paid (SEC measure)</th></tr></thead><tbody>
+{% for y in person.years|reverse %}<tr><th scope="row">{{ y.fy_end|fy_label }}</th>{% for k, label in person.cols %}<td class="num">{% if y.sct and y.sct.get(k) is not none %}{{ y.sct[k]|usd }}{% else %}–{% endif %}</td>{% endfor %}<td class="num"><strong>{{ y.total|usd }}</strong></td><td class="num">{% if y.cap is not none %}{{ y.cap|usd }}{% else %}–{% endif %}</td></tr>{% endfor %}
+</tbody></table></div>
+<p class="fd-note">A dash means the filing's breakdown was not read for that year; the total is always the filed figure. Stock and option awards are valued on the day they are granted. "Actually paid" is the SEC's accounting measure that re-values stock as the share price moves. It is not take-home pay.</p></section>
+{% if person.latest.tsr100 is not none %}<section class="fd-section" id="performance"><h2>{{ person.name }}'s pay and {{ person.company }}'s share price</h2>
+<div class="fd-table-wrap"><table class="fd-table"><thead><tr><th scope="col">Year ended</th><th scope="col" class="num">CEO total pay</th><th scope="col" class="num">Value of $100 invested</th></tr></thead><tbody>{% for y in person.years|reverse if y.tsr100 is not none %}<tr><th scope="row">{{ y.fy_end|fy_label }}</th><td class="num">{{ y.total|usd }}</td><td class="num">${{ "{:,.2f}".format(y.tsr100) }}</td></tr>{% endfor %}</tbody></table></div>
+<p class="fd-note">The right-hand column is the company's own total shareholder return from its pay-versus-performance table: what $100 invested at the start of its five-year window was worth at each year end, with dividends reinvested.</p></section>{% endif %}
+<section class="fd-section" aria-labelledby="fd-faq-h"><h2 id="fd-faq-h">Frequently asked questions</h2>
+<div class="fd-faq">{% for q, a in person.faqs %}<details{% if loop.first %} open{% endif %}><summary>{{ q }}</summary><p>{{ a }}</p></details>{% endfor %}</div></section>
+<section class="fd-section"><h2>More on {{ person.company }}</h2>
+<ul class="pp-links">{% if person.profile_url %}<li><a href="{{ person.profile_url }}">Who is {{ person.name }}? Profile</a></li>{% endif %}{% if person.stock_url %}<li><a href="{{ person.stock_url }}">{{ person.company }} stock and earnings</a></li>{% endif %}<li><a href="{{ hub.url }}">All CEO pay</a></li></ul>
+{% if person.related %}<h3>Related reading</h3><ul class="fd-links">{% for a in person.related %}<li><a href="{{ a.url }}">{{ a.title }}</a></li>{% endfor %}</ul>{% endif %}</section>
+<section class="fd-section" id="sources"><h2>Sources and method</h2>
+<ul class="fd-sources"><li><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={{ person.cik }}&type=DEF+14A" rel="noopener">{{ person.company }} proxy statement (form DEF 14A)</a>, filed {{ person.proxy.filed|fy_label }}, <a href="{{ person.proxy.url }}" rel="noopener">filing document</a>. Published by the US Securities and Exchange Commission.</li></ul>
+<div class="fd-notes"><p><strong>What is checked.</strong> Totals come from the filing's pay-versus-performance table. Each was matched to {{ person.name }} by name in the filing or against the Summary Compensation Table row, and the breakdown is shown only where its columns add up to the total (to within $2 of rounding). Years that could not be verified are left out, not estimated.</p>
+<p><strong>What is not here.</strong> Shareholdings, share sales and net worth are not shown and are never estimated. Figures are in US dollars as filed.</p></div></section>
+</article>
+{% endblock %}

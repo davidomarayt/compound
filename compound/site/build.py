@@ -42,6 +42,7 @@ PILLARS = ["health", "wealth", "happiness", "sport"]
 PILLAR_LABELS = {"wealth": "Wealth", "health": "Health", "happiness": "Life", "sport": "Sport"}
 PILLAR_PUBLIC_SLUGS = {"wealth": "wealth", "health": "health", "happiness": "life", "sport": "sport"}
 from compound.site.funding import EU_URL as FUNDING_EU_URL, HUB_URL as FUNDING_URL, RI_URL as FUNDING_RI_URL, eur as funding_eur, eu_project_answer, funding_schema, institution_answer, load_funding, ri_award_answer
+from compound.site.people import HUB_URL as PEOPLE_URL, fy_label as people_fy_label, load_people, people_schema, usd as people_usd, usd_m as people_usd_m
 from compound.site.prize_money import HUB_URL as PRIZE_MONEY_URL, event_faqs, load_prize_money
 from compound.site.sport import (SPORT_CATEGORIES, SPORT_CATEGORY_BY_SLUG, SPORT_FINANCE_TAGS,
                                  sport_article_url, sport_category_for)
@@ -1137,6 +1138,10 @@ def _env(settings: Settings) -> Environment:
     env = Environment(loader=FileSystemLoader(str(HERE / "templates")), autoescape=select_autoescape(["html"]))
     env.filters["long_date"] = long_date
     env.filters["eur"] = funding_eur
+    env.globals.setdefault("people_pay_slugs", set())
+    env.filters["usd"] = people_usd
+    env.filters["usd_m"] = people_usd_m
+    env.filters["fy_label"] = people_fy_label
     site_cfg = load_site_config(settings.content_dir)
     audit_mode = os.environ.get("COMPOUND_AUDIT_MODE", "").lower() in {"1", "true", "yes"}
     adsense_cfg = site_cfg["adsense"]
@@ -1615,6 +1620,16 @@ def build_site(settings: Settings) -> dict:
     # Apply reviewed company names at display time, even when a third-party
     # constituent feed has supplied reversed names or share-class suffixes.
     registry_members = normalise_company_names(earnings_registry["members"])
+    people = load_people(
+        settings.content_dir, articles,
+        {f'/stocks/{c["symbol"].lower()}/' for c in registry_members},
+        {a.url for a in ceo_profiles})
+    env.globals["people_pay_slugs"] = {x["slug"] for x in people["people"]} if people else set()
+    if people:
+        people["checked_date"] = date.fromisoformat(people["checked"])
+        people_urls = {PEOPLE_URL, *(x["url"] for x in people["people"])}
+        if conflict := people_urls.intersection(seen_urls | reserved):
+            raise ValueError(f"CEO pay routes conflict with existing pages: {sorted(conflict)}")
     active_earnings_companies = sorted(
         (c for c in registry_members if c.get("active")),
         key=lambda c: (c["name"].casefold(), c["symbol"]),
@@ -1970,6 +1985,14 @@ def build_site(settings: Settings) -> dict:
                            faqs=faqs, more=([o for o in sport["events"] if o is not ev] + [o for o in prize_money["events"] if o["sport"] != ev["sport"]])[:3],
                            faq_entities=[{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
                                          for q, a in faqs]))
+    if people:
+        _write(out / "people" / "index.html", env.get_template("people_hub.html").render(
+            title="CEO pay", pillar="wealth", hub=people,
+            schema=people_schema(people, settings.site_base_url, PEOPLE_URL, "CEO pay: highest-paid chief executives", people["faqs"])))
+        for person in people["people"]:
+            _write(out / "people" / person["slug"] / "index.html", env.get_template("people_person.html").render(
+                title=person["title"], pillar="wealth", hub=people, person=person,
+                schema=people_schema(people, settings.site_base_url, person["url"], person["title"], person["faqs"], person)))
     if funding:
         for url, template, title in ((FUNDING_URL, "funding_hub.html", "Irish research funding tracker"),
                                      (FUNDING_EU_URL, "funding_eu.html", "EU research funding to Irish organisations"),
@@ -2486,6 +2509,8 @@ def build_site(settings: Settings) -> dict:
         sitemap_entries.append((settings.site_base_url + PRIZE_MONEY_URL, prize_money["checked"]))
         sitemap_entries.extend((settings.site_base_url + s["url"], prize_money["checked"]) for s in prize_money["sports"])
         sitemap_entries.extend((settings.site_base_url + e["url"], e["checked"]) for e in prize_money["events"])
+    if people:
+        sitemap_entries.extend((settings.site_base_url + u, people["checked"]) for u in (PEOPLE_URL, *(x["url"] for x in people["people"])))
     if funding:
         sitemap_entries.extend((settings.site_base_url + url, funding["checked"]) for url in (FUNDING_URL, FUNDING_EU_URL, FUNDING_RI_URL, *(i["url"] for i in funding["institution_pages"]), *(x["url"] for x in funding["eu_projects"].values()), *(x["url"] for x in funding["ri_awards"].values())))
     if conditions:
