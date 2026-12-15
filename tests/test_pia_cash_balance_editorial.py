@@ -60,3 +60,13 @@ def test_pia_calculator_guidance_uses_current_bill_and_discloses_cash_model_limi
     assert "updated: 2026-12-15" in entry
     assert "Dáil-passed Bill No. 98b" in entry
     assert "separate idle-cash allocation" in entry
+
+
+def test_pia_daily_valuation_canonical_uses_dail_passed_bill():
+    page = ARTICLE.parents[1] / "pages" / "pia-daily-valuation.md"
+    text = page.read_text(encoding="utf-8")
+    assert "No. 98b" in text
+    assert "section 31" in text
+    assert "no interest may be paid or accrue on a cash balance" in text
+    assert "Bill as introduced" not in text
+    assert "section 26" not in text
