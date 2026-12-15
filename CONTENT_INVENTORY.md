@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 809
+- Published editorial articles and guides: 810
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -120,7 +120,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 606
+## Wealth articles and guides — 607
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -618,6 +618,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Who is Aravind Srinivas?](https://compound.ie/stocks/profile/aravind-srinivas/)
 - [Who is Ari Emanuel?](https://compound.ie/stocks/profile/ari-emanuel/)
 - [Who is Arvind Krishna?](https://compound.ie/stocks/profile/arvind-krishna/)
+- [Who Is at the G20 2026 in Miami? Every Leader, and Who Stayed Away](https://compound.ie/news/who-is-at-g20-2026-miami-leaders-list/)
 - [Who is Bill Ackman?](https://compound.ie/stocks/profile/bill-ackman/)
 - [Who is Bill McDermott?](https://compound.ie/stocks/profile/bill-mcdermott/)
 - [Who is Brian Armstrong?](https://compound.ie/stocks/profile/brian-armstrong/)

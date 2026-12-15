@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 809 published articles and guides, 69 tools,
+**Included:** 810 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -695,6 +695,7 @@ For the complete register (including 510+ company profiles), open
 - [Who is Aravind Srinivas?](https://compound.ie/stocks/profile/aravind-srinivas/) — **Wealth**
 - [Who is Ari Emanuel?](https://compound.ie/stocks/profile/ari-emanuel/) — **Wealth**
 - [Who is Arvind Krishna?](https://compound.ie/stocks/profile/arvind-krishna/) — **Wealth**
+- [Who Is at the G20 2026 in Miami? Every Leader, and Who Stayed Away](https://compound.ie/news/who-is-at-g20-2026-miami-leaders-list/) — **Wealth**
 - [Who is Bill Ackman?](https://compound.ie/stocks/profile/bill-ackman/) — **Wealth**
 - [Who is Bill McDermott?](https://compound.ie/stocks/profile/bill-mcdermott/) — **Wealth**
 - [Who is Brian Armstrong?](https://compound.ie/stocks/profile/brian-armstrong/) — **Wealth**
