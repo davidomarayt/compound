@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-15",
+  "timezone": "Europe/Dublin",
+  "series": "mag8",
+  "company": "NVIDIA Corporation",
+  "ticker": "NVDA",
+  "status": "published_verified_live",
+  "new_articles_published": 1,
+  "canonical_updates_published": 0,
+  "article_path": "content/wealth/nvidia-executive-pay-reset-retention-awards.md",
+  "canonical_url": "https://compound.ie/wealth/nvidia-executive-pay-reset-retention-awards/",
+  "story_fingerprint": "NVDA-2026-12-08K-Huang-1-dollar-salary-forfeited-189m-retention-RSUs-80m-vs-10Q-SBC",
+  "selection": "Least recently featured with a distinct story (NVDA 3 Dec; AMZN updated 9 Dec). Morning batch 15 Dec (Casey's, Vail, Lululemon) distinct. No other Mag 8 record for 15 Dec.",
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm"
+  ],
+  "claim_checks": [
+    "8-K: Huang forfeited ~$189m unvested awards (max achievement, 11 Nov close); $1 salary, no cash incentive, no new equity through FY2028; retention RSUs $15m x4 (Kress, Parker, Shoquist, Teter) plus Kress $20m RSU and $250,000 cash; vest quarterly over two years from 8 Dec.",
+    "10-Q: SBC Q3 $2,088m vs $1,655m (+26%); 9M $6,042m vs $4,753m (+27%); unearned SBC $19.1bn over 2.6 yrs; revenue $115,844m. Compound ratios: 80/2088=3.8%; 10/2088=0.48%; 189/19100=0.99%; 80/189=42%."
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nvidiaheadquarters.jpg",
+    "creator": "Coolcaesar",
+    "license": "CC BY-SA 3.0",
+    "capture_date": "2008-04-19",
+    "archival": true
+  },
+  "editorial_qa": {
+    "human_reviewed": false,
+    "tests": "internal links and social dimensions passed locally"
+  },
+  "pr": 563,
+  "live_verification": {
+    "checked_utc": "2026-12-15T18:25",
+    "url_http": 200,
+    "og_image": "https://compound.ie/static/discover/nvidia-executive-pay-reset-retention-awards-16x9.webp (200 image/webp)",
+    "stock_profile_backlink": true,
+    "in_sitemap": true,
+    "ads_loader_present": true,
+    "site_run": 49611571814
+  },
+  "article_sha256": "5d80df3ff09cef2ef1b9b1a0bfba6d17b70e28a45c883d7567d866a2b602f1c1"
+}
