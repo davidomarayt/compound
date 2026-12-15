@@ -1,6 +1,6 @@
 ---
 title: "Palmer Luckey's SLAB Project: $1B Valuation, Costs and Floating City Economics"
-seo_title: "Palmer Luckey SLAB Project: $1B Valuation & Cost"
+seo_title: "Palmer Luckey's SLAB: What It Is, $1B Valuation & Cost"
 slug: palmer-luckey-slab-project-cost-valuation-floating-city
 canonical_path: /news/palmer-luckey-slab-project-cost-valuation-floating-city/
 pillar: wealth
@@ -8,7 +8,7 @@ draft: false
 publication_status: published
 date: 2026-11-18
 summary: "Palmer Luckey says SLAB was valued at $1 billion in 2017. We separate that valuation from its unknown construction budget and model the cost of an offshore industrial city."
-meta_description: "Palmer Luckey's SLAB explained: its claimed $1bn valuation, unknown construction costs, potential revenue, offshore laws and floating-city business model."
+meta_description: "What is Palmer Luckey's SLAB? The floating industrial city project, its claimed $1bn valuation, unknown construction cost and how the business could earn."
 tags: [news, palmer-luckey, slab, seasteading, floating-city, offshore, industrial-infrastructure, venture-capital, finance, valuation, investing, american-industry]
 image: /static/images/news/palmer-luckey-slab-project-concept.webp
 social_image: /static/images/news/palmer-luckey-slab-project-concept.webp

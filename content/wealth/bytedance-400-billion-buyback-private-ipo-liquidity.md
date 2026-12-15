@@ -1,6 +1,6 @@
 ---
 title: "ByteDance's Reported $400 Billion Buyback Is a Liquidity Deal, Not an IPO"
-seo_title: "ByteDance $400B Valuation: $6B Buyback and IPO Timing Explained"
+seo_title: "ByteDance IPO Timing: What the $400B Buyback Really Means"
 slug: bytedance-400-billion-buyback-private-ipo-liquidity
 pillar: wealth
 canonical_path: /wealth/bytedance-400-billion-buyback-private-ipo-liquidity/

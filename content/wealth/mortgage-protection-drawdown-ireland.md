@@ -148,7 +148,9 @@ Market price includes land and location value.
 
 Buildings insurance is based on reinstatement/rebuild cost.
 
-Use an appropriate current rebuild-cost basis rather than simply insuring for the purchase price.
+Use an appropriate current rebuild-cost basis rather than simply insuring for the purchase price. Our [home insurance rebuild cost calculator](/home-insurance-rebuild-cost-calculator/) shows how to estimate it from floor area and a rebuilding rate.
+
+Separately, mortgage protection only covers the loan if you die. Compare it with wider family cover in our [life insurance guide for Ireland](/wealth/life-insurance-ireland/).
 
 ## The valuation must still be valid
 

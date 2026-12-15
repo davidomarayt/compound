@@ -87,7 +87,7 @@ Arrange:
 - bins;
 - water-related private services where applicable;
 - alarm monitoring;
-- home insurance details.
+- home insurance details (see how to work out [how much to insure your house for](/home-insurance-rebuild-cost-calculator/)).
 
 Photograph meter readings with timestamps.
 

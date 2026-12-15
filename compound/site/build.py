@@ -383,6 +383,7 @@ class Page:
     hero_image_alt: str = ""
     hero_image_credit: str = ""
     hero_image_source: str = ""
+    seo_title: str = ""
 
     @property
     def is_claims_page(self) -> bool:
@@ -706,6 +707,7 @@ def load_pages(content_dir: Path) -> list[Page]:
             body_html=render_markdown(body),
             canonical_path=canonical_path,
             meta_description=str(meta.get("meta_description") or ""),
+            seo_title=str(meta.get("seo_title") or ""),
             sources_checked=_as_date(meta["sources_checked"]) if meta.get("sources_checked") else None,
             hero_image_url=str(meta.get("hero_image_url") or ""),
             hero_image_alt=str(meta.get("hero_image_alt") or ""),

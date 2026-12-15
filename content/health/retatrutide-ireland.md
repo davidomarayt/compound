@@ -1,6 +1,6 @@
 ---
 title: 'Retatrutide in Ireland: approval, Phase 3 results and side effects'
-seo_title: 'Retatrutide Ireland: Approval, Results & Side Effects'
+seo_title: 'Retatrutide Ireland: Not Approved, Price, Trial Results'
 slug: retatrutide-ireland
 pillar: health
 draft: false
@@ -9,7 +9,7 @@ date: 2026-09-24
 research_checked: 2026-12-07
 editorial_review_status: pending
 summary: 'Retatrutide is not approved in Ireland. Lilly’s new head-to-head TRIUMPH-5 study reports 25.7% average weight loss versus 20.3% with tirzepatide at 80 weeks under continued-treatment assumptions. Read the approval status, trial evidence and safety findings.'
-meta_description: 'Is retatrutide approved in Ireland? Learn what Phase 3 trials found, why two weight-loss figures are quoted, the side effects and how it compares with Mounjaro.'
+meta_description: 'Is retatrutide available in Ireland? Not yet: it is unapproved, with no official Irish price. See Phase 3 results, side effects and the Mounjaro comparison.'
 tags: [retatrutide, glp-1, mounjaro, wegovy, ozempic, obesity, weight-loss, medicines, ireland]
 hero_image_url: https://images.pexels.com/photos/7659869/pexels-photo-7659869.jpeg?auto=compress&cs=tinysrgb&w=1600
 hero_image_alt: 'A clinician holding a clipboard during a patient consultation.'
