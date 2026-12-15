@@ -1,10 +1,10 @@
 # Compound company review queue
 
-Checked: 2026-12-12
+Checked: 2026-12-15
 
 - 502 saved profiles checked against structural and issuer rules.
-- 338 existing company articles; 233 mapped to monitored issuers.
-- 337 pending review items; 12 recorded decisions.
+- 341 existing company articles; 234 mapped to monitored issuers.
+- 340 pending review items; 12 recorded decisions.
 
 This is a review queue, not a claim that every figure or source has been independently verified.
 The existing SEC monitor updates company datasets. This job never edits or publishes articles.
@@ -74,6 +74,14 @@ ID: `157a7bc43afea04ffeedb0da`
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
 
 Files: `content/wealth/ies-data-center-growth-acquisition-cash.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `15cf26796948a565c5f00ed6`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/planet-labs-defence-contract-cash-funding.md`
 
 ### UNMAPPED · article_mapping · medium
 
@@ -725,6 +733,14 @@ Files: `content/wealth/ceo-profile-peter-beck.md`
 
 ### UNMAPPED · article_mapping · medium
 
+ID: `d9203f80acc37a775464c0e8`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/wealthfront-cash-fees-investment-mix.md`
+
+### UNMAPPED · article_mapping · medium
+
 ID: `db2f004713638d126726a1ff`
 
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
@@ -871,6 +887,16 @@ Files: `content/wealth/apple-iphone-services-profit-2026.md`, `content/earnings-
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm · FY FY2026 · period end 2026-09-26 · filed 2026-11-03
 
+### ADBE · article_review · medium
+
+ID: `6eec66291c91ff2ccc5e4979`
+
+Newer filing than the article review date; assess whether claims or outlook need updating.
+
+Files: `content/wealth/ceo-profile-anil-chakravarthy.md`, `content/earnings-profiles/adbe.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm · FY FY2026 · period end 2026-11-27 · filed 2026-12-09
+
 ### AMD · article_review · medium
 
 ID: `ab370a13d46bf7d7b0a17490`
@@ -901,6 +927,16 @@ Files: `content/wealth/ai-infrastructure-earnings.md`, `content/earnings-profile
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1596532/000159653226000254/anet-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-04
 
+### AVGO · article_review · medium
+
+ID: `50e1315412b1a159c076b189`
+
+Newer filing than the article review date; assess whether claims or outlook need updating.
+
+Files: `content/wealth/ceo-profile-hock-tan.md`, `content/earnings-profiles/avgo.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm · FY FY2026 · period end 2026-11-01 · filed 2026-12-09
+
 ### BBY · article_review · medium
 
 ID: `135a48a9cdcd8c769081e98c`
@@ -930,6 +966,16 @@ Newer filing than the article review date; assess whether claims or outlook need
 Files: `content/wealth/coopercompanies-eps-tax-benefit-operating-profit.md`, `content/earnings-profiles/coo.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/711404/000162828026078440/coo-20261031.htm · FY FY2026 · period end 2026-10-31 · filed 2026-12-10
+
+### COST · article_review · medium
+
+ID: `ae85ab51142ff6f90fee66ee`
+
+Newer filing than the article review date; assess whether claims or outlook need updating.
+
+Files: `content/wealth/ceo-profile-ron-vachris.md`, `content/earnings-profiles/cost.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm · Q1 FY2027 · period end 2026-11-22 · filed 2026-12-10
 
 ### DELL · article_review · medium
 
@@ -1150,6 +1196,16 @@ Newer filing than the article review date; assess whether claims or outlook need
 Files: `content/wealth/nvidia-gross-margin-ai-demand.md`, `content/earnings-profiles/nvda.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-12-09
+
+### ORCL · article_review · medium
+
+ID: `c70fbe6d9bc2b9ebec24aac5`
+
+Newer filing than the article review date; assess whether claims or outlook need updating.
+
+Files: `content/wealth/ceo-profile-clay-magouyrk.md`, `content/earnings-profiles/orcl.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm · Q2 FY2027 · period end 2026-11-30 · filed 2026-12-14
 
 ### SBUX · article_review · medium
 
@@ -1376,16 +1432,6 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/airbnb-bookings-free-cash-flow.md`, `content/earnings-profiles/abnb.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/abnb-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-05
-
-### ADBE · article_review · low
-
-ID: `4660dad4a5681689155ea1b3`
-
-Baseline consistency review of this article against the saved company results and its original sources.
-
-Files: `content/wealth/ceo-profile-anil-chakravarthy.md`, `content/earnings-profiles/adbe.json`
-
-Saved evidence: https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm · Q3 FY2026 · period end 2026-08-28 · filed 2026-09-22
 
 ### ADI · article_review · low
 
@@ -1657,16 +1703,6 @@ Files: `content/wealth/aptiv-post-spin-segment-quality.md`, `content/earnings-pr
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1521332/000152133226000075/aptv-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-03
 
-### AVGO · article_review · low
-
-ID: `dee3d86bc0eadc1bf83f3c91`
-
-Baseline consistency review of this article against the saved company results and its original sources.
-
-Files: `content/wealth/ceo-profile-hock-tan.md`, `content/earnings-profiles/avgo.json`
-
-Saved evidence: https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm · Q3 FY2026 · period end 2026-08-02 · filed 2026-09-10
-
 ### AXON · article_review · low
 
 ID: `480671f259a5f23c3324aba5`
@@ -1826,16 +1862,6 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/conocophillips-cash-flow-shareholder-returns.md`, `content/earnings-profiles/cop.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1163165/000116316526000045/cop-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-05
-
-### COST · article_review · low
-
-ID: `04c7984951d4cf94bd7991a4`
-
-Baseline consistency review of this article against the saved company results and its original sources.
-
-Files: `content/wealth/ceo-profile-ron-vachris.md`, `content/earnings-profiles/cost.json`
-
-Saved evidence: https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm · FY FY2026 · period end 2026-08-30 · filed 2026-10-07
 
 ### CRM · article_review · low
 
@@ -2509,6 +2535,16 @@ Saved evidence: https://www.sec.gov/Archives/edgar/data/895421/00008954212600029
 
 ### MSFT · article_review · low
 
+ID: `199e73cee9f17c8c35d56925`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/openai-gpt-6-2-astra-sol-pricing-performance-2026.md`, `content/earnings-profiles/msft.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm · Q1 FY2027 · period end 2026-09-30 · filed 2026-10-28
+
+### MSFT · article_review · low
+
 ID: `26bf53c09ee26bbdf3a9a663`
 
 Baseline consistency review of this article against the saved company results and its original sources.
@@ -2529,11 +2565,11 @@ Saved evidence: https://www.sec.gov/Archives/edgar/data/789019/00011931252643613
 
 ### MSFT · article_review · low
 
-ID: `3e6c282c0fd85b798a7b29ab`
+ID: `63ca99a3061ca44122e6659c`
 
 Baseline consistency review of this article against the saved company results and its original sources.
 
-Files: `content/wealth/openai-gpt-6-2-astra-sol-pricing-performance-2026.md`, `content/earnings-profiles/msft.json`
+Files: `content/wealth/microsoft-openai-revenue-receivables-stake.md`, `content/earnings-profiles/msft.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm · Q1 FY2027 · period end 2026-09-30 · filed 2026-10-28
 
@@ -2656,16 +2692,6 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/onsemi-margin-recovery-ai-data-centre.md`, `content/earnings-profiles/on.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1097864/000109786426000021/on-20261002.htm · Q3 FY2026 · period end 2026-10-02 · filed 2026-11-02
-
-### ORCL · article_review · low
-
-ID: `23c76c8a962750a8beb1e248`
-
-Baseline consistency review of this article against the saved company results and its original sources.
-
-Files: `content/wealth/ceo-profile-clay-magouyrk.md`, `content/earnings-profiles/orcl.json`
-
-Saved evidence: https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm · Q1 FY2027 · period end 2026-08-31 · filed 2026-09-11
 
 ### PANW · article_review · low
 
