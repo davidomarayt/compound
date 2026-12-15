@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 813 published articles and guides, 69 tools,
+**Included:** 819 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -101,6 +101,7 @@ For the complete register (including 510+ company profiles), open
 - [Blue Origin Has Qualified a New Glenn Valve Fix. The Hard Part Is Returning to Flight.](https://compound.ie/wealth/blue-origin-new-glenn-valve-fix-launch-economics/) — **Wealth**
 - [Blue Origin Raises Over $10 Billion at a $140 Billion-Plus Valuation: Can Jeff Bezos Challenge SpaceX?](https://compound.ie/news/blue-origin-10-billion-funding-140-billion-valuation/) — **Wealth**
 - [Boeing Is Generating Cash Again. Is the Recovery Durable?](https://compound.ie/wealth/boeing-cash-flow-commercial-airplanes-losses/) — **Wealth**
+- [Brexit in the data: how UK partners faded from Irish EU research, then came back](https://compound.ie/wealth/uk-partners-irish-eu-research-brexit/) — **Wealth**
 - [Brown-Forman’s cash flow improved as capital spending fell. Demand still needs to recover](https://compound.ie/wealth/brown-forman-cash-flow-capital-spending/) — **Wealth**
 - [Budget 2027 gives health €29.1bn. So why aren’t Mounjaro and Wegovy funded for obesity?](https://compound.ie/news/budget-2027-obesity-mounjaro-wegovy-ireland/) — **Health**
 - [Budget 2027 Ireland: The Key Changes to Tax, Rent, Childcare, Pensions and Energy](https://compound.ie/wealth/budget-2027-what-to-watch/) — **Wealth**
@@ -176,6 +177,7 @@ For the complete register (including 510+ company profiles), open
 - [Does my cold or flu medicine already contain paracetamol?](https://compound.ie/health/medicines/paracetamol/) — **Health**
 - [Dollar General’s tariff boost faded. Why did operating profit still rise 12%?](https://compound.ie/wealth/dollar-general-tariff-margin-recovery/) — **Wealth**
 - [Driving test rises to €90 and NCT retest to €45 on 1 January: who can still pay the old fee](https://compound.ie/news/driving-test-nct-retest-fees-january-2027/) — **Wealth**
+- [Dublin gets half of Ireland's EU research money. The Midlands gets 0.3%](https://compound.ie/wealth/eu-research-funding-irish-regions/) — **Wealth**
 - [Dublin Theatre Festival 2026: what’s on, when it runs and how to plan a visit](https://compound.ie/news/dublin-theatre-festival-2026-guide/) — **Life**
 - [Dublin to Inspect 450,000 Properties as New Derelict Property Tax Approaches](https://compound.ie/news/dublin-450000-property-derelict-tax-inspections/) — **Wealth**
 - [Duke Energy Is Spending $12.6 Billion Before the New Load Arrives. Who Funds the Gap?](https://compound.ie/wealth/duke-energy-capital-spending-load-growth/) — **Wealth**
@@ -348,6 +350,7 @@ For the complete register (including 510+ company profiles), open
 - [Is Alex Dunne in F1 for 2027?](https://compound.ie/sport/formula-1/is-alex-dunne-in-f1-for-2027/) — **Sport**
 - [Is Amazon Leaving New York? What the Row With Zohran Mamdani Means](https://compound.ie/news/amazon-new-york-delivery-operations-mamdani-bill/) — **Wealth**
 - [Is Claude Sabotaging ML Research? What Anthropic Actually Limits, and Why It Matters for ANT](https://compound.ie/wealth/anthropic-claude-ml-research-limits-sabotage-claims-customer-trust/) — **Wealth**
+- [Is Ireland winning its share of EU research money?](https://compound.ie/wealth/ireland-eu-research-funding-per-head/) — **Wealth**
 - [Is it financially worth returning to work after having children in Ireland?](https://compound.ie/wealth/returning-to-work-childcare-costs-ireland/) — **Wealth**
 - [Is orforglipron (Foundayo) available in Ireland?](https://compound.ie/health/medicines/orforglipron/) — **Health**
 - [Is switching your mortgage worth it in Ireland? A worked €250,000 example](https://compound.ie/wealth/is-switching-your-mortgage-worth-it-ireland/) — **Wealth**
@@ -544,6 +547,7 @@ For the complete register (including 510+ company profiles), open
 - [Rent Tax Credit in Ireland: Who Can Claim It and How](https://compound.ie/wealth/rent-tax-credit-ireland-who-can-claim/) — **Wealth**
 - [Rent took 28.5% of disposable income in Fingal on the CSO’s 2024 measure](https://compound.ie/news/irish-rent-burden-cso-fingal-2024/) — **Wealth**
 - [Rent-a-Room Relief 2027: Will the €16,000 Limit Require Two Rooms?](https://compound.ie/news/rent-a-room-relief-20000-budget-2027/) — **Wealth**
+- [Research Ireland's first awards: €250m, and most grants are small](https://compound.ie/wealth/research-ireland-grants-first-two-years/) — **Wealth**
 - [Retatrutide beats Zepbound in Phase 3 trial: Lilly reports 25.7% average weight loss](https://compound.ie/news/retatrutide-vs-zepbound-triumph-5-results/) — **Health**
 - [Retatrutide in Ireland: approval, Phase 3 results and side effects](https://compound.ie/health/retatrutide-ireland/) — **Health**
 - [Retention Planning Permission Ireland: Costs, Risks and What Happens If It Is Refused](https://compound.ie/wealth/retention-planning-permission-ireland/) — **Wealth**
@@ -683,6 +687,7 @@ For the complete register (including 510+ company profiles), open
 - [Where did Tesla’s gross-profit growth come from? Start with services](https://compound.ie/wealth/tesla-services-gross-profit/) — **Wealth**
 - [Which antacid am I taking for heartburn?](https://compound.ie/health/medicines/antacids/) — **Health**
 - [Which details help a pharmacist advise me about laxatives?](https://compound.ie/health/medicines/laxatives/) — **Health**
+- [Which Irish university wins the most EU research money?](https://compound.ie/wealth/irish-universities-eu-research-funding/) — **Wealth**
 - [Which kind of steroid medicine am I using?](https://compound.ie/health/medicines/steroids/) — **Health**
 - [Which menopause symptoms is my HRT meant to treat?](https://compound.ie/health/medicines/hrt/) — **Health**
 - [Which of my inhalers is for relief and which is for regular use?](https://compound.ie/health/medicines/bronchodilators/) — **Health**
@@ -792,6 +797,7 @@ For the complete register (including 510+ company profiles), open
 - [Who is Ynon Kreiz?](https://compound.ie/stocks/profile/ynon-kreiz/) — **Wealth**
 - [Who keeps the profit on an AI rack? AMD, Arista and Supermicro report](https://compound.ie/wealth/ai-infrastructure-earnings/) — **Wealth**
 - [Who Would Pay for Palmer Luckey’s SLAB? The First Customer Could Decide](https://compound.ie/news/palmer-luckey-slab-first-customer-financing/) — **Wealth**
+- [Why a €55m EU project can mean €1m for its Irish lead](https://compound.ie/wealth/eu-research-project-budgets-irish-share/) — **Wealth**
 - [Why am I taking esomeprazole, and what should I review?](https://compound.ie/health/medicines/esomeprazole/) — **Health**
 - [Why am I taking folic acid, and which instructions apply?](https://compound.ie/health/medicines/folic-acid/) — **Health**
 - [Why am I taking pantoprazole if I have no heartburn?](https://compound.ie/health/medicines/pantoprazole/) — **Health**

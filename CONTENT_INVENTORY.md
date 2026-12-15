@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 813
+- Published editorial articles and guides: 819
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -120,7 +120,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 610
+## Wealth articles and guides — 616
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -192,6 +192,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Blue Origin Has Qualified a New Glenn Valve Fix. The Hard Part Is Returning to Flight.](https://compound.ie/wealth/blue-origin-new-glenn-valve-fix-launch-economics/)
 - [Blue Origin Raises Over $10 Billion at a $140 Billion-Plus Valuation: Can Jeff Bezos Challenge SpaceX?](https://compound.ie/news/blue-origin-10-billion-funding-140-billion-valuation/)
 - [Boeing Is Generating Cash Again. Is the Recovery Durable?](https://compound.ie/wealth/boeing-cash-flow-commercial-airplanes-losses/)
+- [Brexit in the data: how UK partners faded from Irish EU research, then came back](https://compound.ie/wealth/uk-partners-irish-eu-research-brexit/)
 - [Brown-Forman’s cash flow improved as capital spending fell. Demand still needs to recover](https://compound.ie/wealth/brown-forman-cash-flow-capital-spending/)
 - [Budget 2027 Ireland: The Key Changes to Tax, Rent, Childcare, Pensions and Energy](https://compound.ie/wealth/budget-2027-what-to-watch/)
 - [Budget 2027: Up to €2bn Reportedly Set Aside for a New Public-Sector Pay Deal](https://compound.ie/news/budget-2027-public-sector-pay-deal-2bn/)
@@ -253,6 +254,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Does Cash in an Irish PIA Earn Interest — and Can It Still Be Taxed?](https://compound.ie/wealth/pia-cash-balance-interest-ireland/)
 - [Dollar General’s tariff boost faded. Why did operating profit still rise 12%?](https://compound.ie/wealth/dollar-general-tariff-margin-recovery/)
 - [Driving test rises to €90 and NCT retest to €45 on 1 January: who can still pay the old fee](https://compound.ie/news/driving-test-nct-retest-fees-january-2027/)
+- [Dublin gets half of Ireland's EU research money. The Midlands gets 0.3%](https://compound.ie/wealth/eu-research-funding-irish-regions/)
 - [Dublin to Inspect 450,000 Properties as New Derelict Property Tax Approaches](https://compound.ie/news/dublin-450000-property-derelict-tax-inspections/)
 - [Duke Energy Is Spending $12.6 Billion Before the New Load Arrives. Who Funds the Gap?](https://compound.ie/wealth/duke-energy-capital-spending-load-growth/)
 - [Dycom’s record backlog is not yet turning into cash](https://compound.ie/wealth/dycom-receivables-cash-conversion/)
@@ -363,6 +365,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Is a PIA Protected If the Provider Fails?](https://compound.ie/wealth/pia-provider-failure-protection-ireland/)
 - [Is Amazon Leaving New York? What the Row With Zohran Mamdani Means](https://compound.ie/news/amazon-new-york-delivery-operations-mamdani-bill/)
 - [Is Claude Sabotaging ML Research? What Anthropic Actually Limits, and Why It Matters for ANT](https://compound.ie/wealth/anthropic-claude-ml-research-limits-sabotage-claims-customer-trust/)
+- [Is Ireland winning its share of EU research money?](https://compound.ie/wealth/ireland-eu-research-funding-per-head/)
 - [Is it financially worth returning to work after having children in Ireland?](https://compound.ie/wealth/returning-to-work-childcare-costs-ireland/)
 - [Is switching your mortgage worth it in Ireland? A worked €250,000 example](https://compound.ie/wealth/is-switching-your-mortgage-worth-it-ireland/)
 - [Jacobs Has a Record Backlog. Is Cash Keeping Up With It?](https://compound.ie/wealth/jacobs-backlog-cash-conversion-debt/)
@@ -510,6 +513,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Rent Tax Credit in Ireland: Who Can Claim It and How](https://compound.ie/wealth/rent-tax-credit-ireland-who-can-claim/)
 - [Rent took 28.5% of disposable income in Fingal on the CSO’s 2024 measure](https://compound.ie/news/irish-rent-burden-cso-fingal-2024/)
 - [Rent-a-Room Relief 2027: Will the €16,000 Limit Require Two Rooms?](https://compound.ie/news/rent-a-room-relief-20000-budget-2027/)
+- [Research Ireland's first awards: €250m, and most grants are small](https://compound.ie/wealth/research-ireland-grants-first-two-years/)
 - [Retention Planning Permission Ireland: Costs, Risks and What Happens If It Is Refused](https://compound.ie/wealth/retention-planning-permission-ireland/)
 - [Retire at 61 or Work Until 66? The Five-Year Pension Gap in Ireland](https://compound.ie/news/retire-at-61-ireland-five-year-pension-gap/)
 - [Revolut Faces a Year of Italian Supervision. What Does That Mean for Its Growth?](https://compound.ie/wealth/revolut-italy-judicial-supervision-aml-growth-costs/)
@@ -610,6 +614,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [When will Google Cloud’s $561 billion order book turn into sales?](https://compound.ie/wealth/alphabet-cloud-backlog/)
 - [Where Burlington Found Its Extra $226 Million in Sales](https://compound.ie/wealth/burlington-store-growth-inventory/)
 - [Where did Tesla’s gross-profit growth come from? Start with services](https://compound.ie/wealth/tesla-services-gross-profit/)
+- [Which Irish university wins the most EU research money?](https://compound.ie/wealth/irish-universities-eu-research-funding/)
 - [Who carries the risk on Waymo’s $5 billion loan?](https://compound.ie/wealth/alphabet-waymo-term-loan/)
 - [Who is Abigail Johnson?](https://compound.ie/stocks/profile/abigail-johnson/)
 - [Who is Albert Bourla?](https://compound.ie/stocks/profile/albert-bourla/)
@@ -715,6 +720,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Who is Ynon Kreiz?](https://compound.ie/stocks/profile/ynon-kreiz/)
 - [Who keeps the profit on an AI rack? AMD, Arista and Supermicro report](https://compound.ie/wealth/ai-infrastructure-earnings/)
 - [Who Would Pay for Palmer Luckey’s SLAB? The First Customer Could Decide](https://compound.ie/news/palmer-luckey-slab-first-customer-financing/)
+- [Why a €55m EU project can mean €1m for its Irish lead](https://compound.ie/wealth/eu-research-project-budgets-irish-share/)
 - [Why CrossLab earns almost half of Agilent’s segment profit](https://compound.ie/wealth/agilent-crosslab-share-of-operating-profit/)
 - [Why HP’s printers earned more than twice as much as its PCs](https://compound.ie/wealth/hp-printing-pc-profit-mix/)
 - [Why Revolut’s Lithuanian credit card discount can outlast its December campaign](https://compound.ie/wealth/revolut-lithuania-credit-card-pricing/)
