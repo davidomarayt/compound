@@ -1,0 +1,64 @@
+{
+  "story_fingerprint": "f9b8ee8ea0edf0c8565a87da",
+  "story_key": "CASY-2026-10-31-fuel-margin-vs-inside-profit",
+  "date": "2026-12-15",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "Casey's General Stores, Inc.",
+  "ticker": "CASY",
+  "thesis": "About half of Casey's first-half gross profit growth came from a 4.4-cent rise in fuel margin that management calls historically high, while revenue growth of 30.5% mostly reflects fuel prices.",
+  "status": "published",
+  "publication_state": "live_verified",
+  "publication_kind": "new_analysis",
+  "authorization": "Publisher authorised daily company analysis routine (merge and deploy without routine approval).",
+  "article_path": "content/wealth/caseys-fuel-margin-inside-store-profit.md",
+  "canonical_url": "https://compound.ie/wealth/caseys-fuel-margin-inside-store-profit/",
+  "profile_url": "https://compound.ie/stocks/casy/",
+  "pull_request": "https://github.com/davidomarayt/compound/pull/551",
+  "merge_commit": "399547316fe83107b0558df659b6093494de2788",
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/726958/000072695826000093/q2fy2027earningspressrelea.htm",
+    "https://www.sec.gov/Archives/edgar/data/726958/000072695826000094/casy-20261031.htm"
+  ],
+  "claim_checks": [
+    "Issuer Casey's General Stores (CIK 726958); 8-K 0000726958-26-000093 and 10-Q 0000726958-26-000094 filed 8 Dec 2026, quarter ended 31 Oct 2026 (fiscal Q2 2027).",
+    "Q2 revenue 5,879.075m vs 4,506.084m (+30.5%); fuel revenue 3,913.147m vs 2,687.289m (+45.6%); avg retail price per gallon +43.0%; gallons 923.182m vs 906.652m (+1.8%); same-store gallons -1.4%.",
+    "H1 gross profit (revenue less COGS ex D&A): inside 1,501.755 vs 1,408.889 (+92.866); fuel 848.660 vs 750.920 (+97.740); total 2,428.566 vs 2,234.132 (+194.434, matches 10-Q). Fuel = 50.3% of increase.",
+    "Fuel margin H1 45.7c vs 41.3c; Q2 43.5c vs 41.6c. Compound calc: 4.4c x 1,857.394m gal = ~81.7m. 1c on 923.2m gal = 9.2m.",
+    "Opex Q2 753.676m vs 711.587m (+5.9%, +42.089m); card fees 87.999m vs 71.493m (+16.506m, +23.1%, 39% of opex rise).",
+    "EBITDA Q2 435.696m vs 410.099m (+6.2%); H1 920.779m vs 824.369m (+11.7%). Outlook: EBITDA +10-12%, inside SSS 3-4.5%, SSG -2% to flat, ~140 stores, capex ~800m, opex +5-7%.",
+    "Cash 584m, availability 839m, liquidity ~1.4bn; Q2 repurchases 50.3m; 922m authorisation left; H1 PP&E and acquisitions 483.086m vs 368.554m; OCF 755.679m vs 719.486m."
+  ],
+  "direct_source_inspection": {
+    "status": "completed",
+    "date": "2026-12-15",
+    "method": "Form 10-Q and earnings exhibit downloaded from SEC EDGAR and read directly; figures recomputed."
+  },
+  "deduplication": {
+    "status": "checked",
+    "finding": "No existing Compound article or in-progress workflow covers this company; not in company ledgers since 1 Dec; no manual company article on 15 Dec."
+  },
+  "candidate_review": [
+    "Selected Casey's, Vail Resorts, Lululemon (sector rotation: convenience retail, leisure, apparel).",
+    "Chewy: verified (10-Q 9 Dec: $600m buybacks in 39 weeks vs $377.7m FCF, $600m term loan, $1.25bn new authorisation, $200m BC Partners block repurchase at $24) but set aside: no licensed Chewy photograph on Wikimedia Commons; candidate for a later run.",
+    "Screened from SEC 8-K item 2.02 search 8-14 Dec: Academy Sports, AeroVironment, Broadridge, SailPoint, GameStop, Petco, Core & Main, Korn Ferry, Thor, Campbell's. Not reviewed in depth.",
+    "Excluded as recently covered: Costco, Ciena, Planet Labs, Wealthfront, Credo, HealthEquity, Argan."
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Casey%27s_General_Store_-_Eagle_Grove_-_Iowa_(54490545741).jpg",
+    "license": "CC BY 2.0 (Flickr-reviewed on Commons)",
+    "photographer": "Tony Webster",
+    "capture_date": "2025-04-30",
+    "note": "Archival; pump price in photo labelled as from that day.",
+    "asset_path": "compound/site/static/images/evergreen/caseys-fuel-margin-inside-store-profit.jpg",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  "live_verification": {
+    "date": "2026-12-15",
+    "site_run": "https://github.com/davidomarayt/compound/actions/runs/49494029778",
+    "checks": "canonical URL 200, og:image 200 (discover webp), AdSense loader present; site build, deploy, verify-live, mobile-audit passed; profile link present"
+  }
+}
