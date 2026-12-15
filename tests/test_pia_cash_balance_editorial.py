@@ -12,6 +12,8 @@ def test_pia_cash_article_uses_current_bill_and_proposed_status():
     assert "16 December" in text
     assert "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf" in text
     assert "https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx" in text
+    assert "Zurich's 7 October 2026 Budget 2027 guide" in text
+    assert "https://www.zurich.ie/blog/a-guide-to-budget-2027/" in text
 
 
 def test_pia_cash_daily_average_examples_are_arithmetically_correct():
