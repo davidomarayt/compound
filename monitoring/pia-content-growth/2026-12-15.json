@@ -29,7 +29,7 @@
     "outcome": "new_article_proposed",
     "reader_question": "Does cash in an Irish PIA earn interest, and can it still count towards the proposed annual charge?",
     "thesis": "The Dáil-passed draft prohibits interest on cash balances while including cash in daily market value, so uninvested cash is operationally permitted only in specified categories and is not equivalent to a savings account.",
-    "deduplication": "Inventory and recent PIA guides/articles checked. Existing daily valuation guide mentions cash in the calculation but does not explain the separate no-interest rule or the practical implications of cash waiting inside the account. New distinct long-tail intent.",
+    "deduplication": "Reviewed EDITORIAL_TOPIC_INDEX.md, CONTENT_INVENTORY.md, data/content-inventory.json, the PIA guide/calculator and all 29 prior date-ledgers from 16 November through 14 December. No prior article or ledger covers the distinct question of cash earning no interest while remaining included in the proposed daily-value calculation. The 9 December transfer article and 4 December cash-shortfall article cover different rules. Open PR search showed no other pending PIA article/update; PR #507 was already merged and its public update was verified. One new article occupies the 15 December slot.",
     "canonical_update": "Updated /pia/vs-pension/ to replace superseded Bill 98a/section 27 references with Dáil-passed Bill 98b/section 31, the 8 December Seanad stage and the scheduled 16 December Dáil consideration; linked the new cash guide.",
     "calculator_update": "Updated the PIA calculator metadata date to 15 December 2026 and replaced stale Bill-as-introduced / section 26 references in its embedded guide with Bill 98b / section 31. Added the cash-interest rule and a direct link to the new cash guide. The calculator's smooth-return model does not separately model idle cash; this limitation is now explicit."
   },
@@ -87,5 +87,12 @@
       }
     ],
     "remaining": "No further recovery action required for PR #507. The separate daily-valuation and calculator pages still have stale pre-98b references and are addressed in PR #553."
+  },
+  "deduplication_review": {
+    "ledger_files_reviewed": 29,
+    "period": "2026-11-16 to 2026-12-14",
+    "overlapping_cash_topic": false,
+    "other_open_pia_pr": false,
+    "prior_pr_507": "merged and live verified"
   }
 }
