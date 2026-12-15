@@ -73,6 +73,7 @@
 <section class="fd-section" id="institutions"><h2>Research funding by university and institution</h2>
 <p class="fd-lede">Each page shows the institution's EU funding by programme and year, its largest grants and its Research Ireland awards.</p>
 <ul class="fd-links">{% for o in hub.institution_pages %}<li><a href="{{ o.url }}">{{ o.name }} research funding</a></li>{% endfor %}</ul></section>
+{% if funding_articles %}<section class="fd-section" id="analysis"><h2>Analysis from this data</h2><ul class="fd-links">{% for a in funding_articles %}<li><a href="{{ a.url }}">{{ a.title }}</a></li>{% endfor %}</ul></section>{% endif %}
 <section class="fd-section" aria-labelledby="fd-faq-h"><h2 id="fd-faq-h">Frequently asked questions</h2>
 <div class="fd-faq">{% for q, a in hub.faqs %}<details{% if loop.first %} open{% endif %}><summary>{{ q }}</summary><p>{{ a }}</p></details>{% endfor %}</div></section>
 {% include "_funding_sources.html" %}
