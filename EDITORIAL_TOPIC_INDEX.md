@@ -339,7 +339,7 @@ For the complete register (including 510+ company profiles), open
 - [Irish milk prices set to fall 18.1% as fertiliser costs rise, CSO estimates](https://compound.ie/news/irish-farm-prices-2026-milk-fertiliser-cso/) — **Wealth**
 - [Irish pyrite scheme closes to applications on 30 November: what to finish today](https://compound.ie/news/pyrite-scheme-closing-date/) — **Wealth**
 - [Irish savers added €8.2bn in a year. Most of it went where banks pay 0.23%](https://compound.ie/news/irish-household-deposits-october-2026/) — **Wealth**
-- [Irish Sports Funding in 2027: Where the €122 Million Sport Ireland Budget Goes](https://compound.ie/sport/business/irish-sports-funding-2027/) — **Sport**
+- [Irish Sports Funding 2027: €164.9m Sport Ireland Allocation](https://compound.ie/sport/business/irish-sports-funding-2027/) — **Sport**
 - [Irish Tolls Rise in January 2027: M50 Up, Port Tunnel €15, M3 Cars Spared](https://compound.ie/news/ireland-toll-increases-2027/) — **Wealth**
 - [Irish Unemployment Holds at 4.7% as the Jobless Count Falls by 2,600](https://compound.ie/news/ireland-november-unemployment-2026/) — **Wealth**
 - [Is a PIA Protected If the Provider Fails?](https://compound.ie/wealth/pia-provider-failure-protection-ireland/) — **Wealth**

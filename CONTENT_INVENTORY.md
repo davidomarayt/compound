@@ -798,7 +798,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [How to watch Real Betis vs Como in Ireland: TV channel, kick-off time and free live stream](https://compound.ie/sport/football/real-betis-vs-como-how-to-watch-ireland/)
 - [IRFU Finances 2025/26: €108m Income and a Return to Surplus](https://compound.ie/sport/rugby/how-irfu-makes-money/)
 - [Irish Horse Racing Prize Money to Reach €78.6 Million in 2027](https://compound.ie/sport/horse-racing/irish-horse-racing-prize-money-2027/)
-- [Irish Sports Funding in 2027: Where the €122 Million Sport Ireland Budget Goes](https://compound.ie/sport/business/irish-sports-funding-2027/)
+- [Irish Sports Funding 2027: €164.9m Sport Ireland Allocation](https://compound.ie/sport/business/irish-sports-funding-2027/)
 - [Is Alex Dunne in F1 for 2027?](https://compound.ie/sport/formula-1/is-alex-dunne-in-f1-for-2027/)
 - [January Transfer Window 2027: How Much Can Premier League Clubs Spend?](https://compound.ie/sport/football/january-transfer-window-2027-spending-rules/)
 - [Jeff Bezos-backed consortium wins approval for £2bn Liverpool investment](https://compound.ie/sport/football/liverpool-jeff-bezos-investment-approved-2026/)
