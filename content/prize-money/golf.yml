@@ -26,9 +26,7 @@
     - {label: "50th", amount: 56700}
     - {label: "Missed the cut (each)", amount: 25000}
   notes:
-    - Only selected positions are shown here. Positions are paid down to 50th, and ties share the combined prize money.  history_sources:
-    - {title: "Golf Monthly, how the Masters purse has grown through the years (2015 to 2024)", url: "https://www.golfmonthly.com/features/the-masters-purse-just-reached-dollar20-million-heres-how-its-grown-through-the-years"}
-    - {title: "Wikipedia, Masters Tournament results table (winner's share cross-check, 2025 and 2026)", url: "https://en.wikipedia.org/wiki/Masters_Tournament"}
+    - Only selected positions are shown here. Positions are paid down to 50th, and ties share the combined prize money.
   history:
     - {year: "2017", total: 11000000, winner: 1980000, champion: "Sergio Garcia", basis: reported}
     - {year: "2018", total: 11000000, winner: 1980000, champion: "Patrick Reed", basis: reported}
@@ -77,11 +75,7 @@
     - {label: "60th", amount: 46090}
     - {label: "Missed the cut (each)", amount: 10000}
   notes:
-    - Only selected positions are shown here. The USGA publishes an amount for every position, and ties share the combined prize money.  history_sources:
-    - {title: "USGA, 2019 U.S. Open purse announcement", url: "https://mediacenter.usga.org/press-releases?item=122699"}
-    - {title: "Yahoo Sports, how the US Open winner's purse has changed since 1895 (2024)", url: "https://ca.sports.yahoo.com/news/150-4-3-million-record-223007936.html"}
-    - {title: "CBS Sports, 2025 U.S. Open prize money from the $21.5 million pool", url: "https://www.cbssports.com/golf/news/2025-u-s-open-prize-money-purse-payouts-for-winner-j-j-spaun-ever-player-from-21-5-million-pool"}
-    - {title: "Golf Channel, USGA announces purse increase for 2026 US Open to $22.5 million", url: "https://www.golfchannel.com/news/usga-announces-purse-increase-for-2026-u-s-open-to-22-5-million"}
+    - Only selected positions are shown here. The USGA publishes an amount for every position, and ties share the combined prize money.
   history:
     - {year: "2017", total: 12000000, winner: 2160000, champion: "Brooks Koepka", basis: reported}
     - {year: "2018", total: 12000000, winner: 2160000, champion: "Brooks Koepka", basis: reported}
@@ -151,3 +145,56 @@
     - {title: "CBS Sports, 2026 Open purse, prize money and payouts", url: "https://www.cbssports.com/golf/news/open-2026-purse-prize-money-payouts-winner-share/"}
     - {title: "National Club Golfer, The Open prize money", url: "https://www.nationalclubgolfer.com/tour/the-open/the-open-championship-prize-money/"}
   related: []
+
+- slug: pga-championship
+  name: PGA Championship
+  edition: "2026"
+  currency: USD
+  total: 20500000
+  checked: 2026-12-15
+  summary: The 2026 PGA Championship had a record $20.5m purse, and the winner, Aaron Rai, received $3.69m.
+  context: The PGA Championship is the second major of the year, played in May. The PGA of America sets the purse, and the winner takes 18% of it. The figures below are the 2026 payouts by finishing position at Aronimink Golf Club.
+  rows_label: Finishing position
+  rows:
+    - {label: "1st", amount: 3690000}
+    - {label: "2nd", amount: 2214000}
+    - {label: "3rd", amount: 1394000}
+    - {label: "4th", amount: 984000}
+    - {label: "5th", amount: 820000}
+    - {label: "6th", amount: 727600}
+    - {label: "7th", amount: 681050}
+    - {label: "8th", amount: 636400}
+    - {label: "9th", amount: 593700}
+    - {label: "10th", amount: 553000}
+    - {label: "15th", amount: 378340}
+    - {label: "20th", amount: 252230}
+    - {label: "30th", amount: 121750}
+    - {label: "40th", amount: 75180}
+    - {label: "50th", amount: 47540}
+    - {label: "60th", amount: 30460}
+    - {label: "70th", amount: 25690}
+  notes:
+    - Only selected positions are shown here. Ties share the combined prize money, which is why tied players receive an average figure.
+    - Purse totals for 2017, 2019 and 2020 are left out because only one source gives them. The winner's prize is shown for every year.
+  history:
+    - {year: "2017", winner: 1890000, champion: "Justin Thomas", basis: reported}
+    - {year: "2018", total: 11000000, winner: 1980000, champion: "Brooks Koepka", basis: reported}
+    - {year: "2019", winner: 1980000, champion: "Brooks Koepka", basis: reported}
+    - {year: "2020", winner: 1980000, champion: "Collin Morikawa", basis: reported}
+    - {year: "2021", total: 12000000, winner: 2160000, champion: "Phil Mickelson", basis: reported}
+    - {year: "2022", total: 15000000, winner: 2700000, champion: "Justin Thomas", basis: reported}
+    - {year: "2023", total: 17500000, winner: 3150000, champion: "Brooks Koepka", basis: reported}
+    - {year: "2024", total: 18500000, winner: 3330000, champion: "Xander Schauffele", basis: reported}
+    - {year: "2025", total: 19000000, winner: 3420000, champion: "Scottie Scheffler", basis: reported}
+    - {year: "2026", total: 20500000, winner: 3690000, champion: "Aaron Rai", basis: reported}
+  history_sources:
+    - {title: "National Club Golfer, PGA Championship prize money by year", url: "https://www.nationalclubgolfer.com/tour/prize-money-pga-championship"}
+    - {title: "Wikipedia, PGA Championship winners and winner's shares", url: "https://en.wikipedia.org/wiki/PGA_Championship"}
+    - {title: "GolfMagic, PGA Championship prize money (2018 and 2021 to 2024 purses)", url: "https://www.golfmagic.com/tour/us-pga/pga-championship-prize-money-how-much-xander-schauffele-others-won"}
+    - {title: "CBS Sports, 2025 PGA Championship prize money from the $19 million pool", url: "https://www.cbssports.com/golf/news/2025-pga-championship-prize-money-purse-payouts-winnings-for-each-golfer-from-record-19-million-pool"}
+    - {title: "NBC Sports, 2026 PGA Championship payout", url: "https://www.nbcsports.com/golf/news/2026-pga-championship-payout-for-aaron-rai-and-field"}
+  sources:
+    - {title: "Golf.com, 2026 PGA Championship purse and payout breakdown", url: "https://golf.com/news/pga-money-total-purse-payout-breakdown-2026/"}
+    - {title: "CBS News Philadelphia, 2026 PGA Championship purse", url: "https://www.cbsnews.com/philadelphia/news/pga-championship-purse-million/"}
+  related:
+    - {title: "PGA Tour prize money rankings 2026", url: "/sport/golf/pga-tour-prize-money-rankings-2026/"}
