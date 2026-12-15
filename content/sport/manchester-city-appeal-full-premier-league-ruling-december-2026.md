@@ -7,10 +7,10 @@ sport_category: "football"
 canonical_path: "/sport/football/manchester-city-appeal-full-premier-league-ruling-december-2026/"
 publication_status: "published"
 date: "2026-12-07"
-research_checked: "2026-12-07"
+research_checked: "2026-12-15"
 editorial_review_status: "pending"
-summary: "Manchester City dispute the independent commission's findings after the Premier League published its detailed decision on 6 December. The case concerns more than £900m (approximately €1.08bn) in revenue and cost adjustments; an appeal decision is expected in 2027."
-meta_description: "Manchester City respond to the full Premier League ruling. What the £900m financial case means, the Abu Dhabi sponsorship dispute, appeal timeline and potential sanctions."
+summary: "Manchester City began its appeal hearing on 14 December 2026 against the independent commission’s findings. The five-day process is due to conclude before Christmas, with a decision expected in 2027."
+meta_description: "Manchester City’s appeal hearing began on 14 December 2026. Understand the 114 financial-rule findings, the five-day appeal timetable, expected decision and separate sanctions process."
 tags: ["news","football","football-finance","sport-finance","manchester-city","premier-league","financial-fair-play","sponsorship","appeal"]
 hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Manchester_City_-_Burnley_31_Jan_2024.jpg"
 hero_image_alt: "Archival photograph of Manchester City and Burnley lined up on the Etihad Stadium pitch before their Premier League match on 31 January 2024."
@@ -30,6 +30,10 @@ sources:
   url: "https://www.nbcsports.com/soccer/news/full-958-page-decision-on-manchester-city-guilty-verdict-released-key-findings-details-on-next-steps"
 - title: "ECB — sterling reference rate, 4 December 2026"
   url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-gbp.et.html"
+- title: "Sky Sports — Manchester City appeal process and timetable, 14 December 2026"
+  url: "https://www.skysports.com/football/news/13593377/man-city-premier-league-charges-appeal-process-punishment-hearing-and-what-happens-now-after-guilty-verdict"
+- title: "Reuters — Manchester City appeal hearing begins, 14 December 2026"
+  url: "https://www.reuters.com/sports/soccer/man-citys-appeal-against-114-financial-rule-breaches-gets-under-way-2026-12-14/"
 - title: "Cover photograph and CC0 licence"
   url: "https://commons.wikimedia.org/wiki/File:Manchester_City_-_Burnley_31_Jan_2024.jpg"
 ---
@@ -99,6 +103,25 @@ Until the appeal and sanction proceedings conclude, there is no reliable basis f
 
 *Cover: archival photograph of Manchester City and Burnley at the Etihad Stadium, 31 January 2024. Fra Casa / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Manchester_City_-_Burnley_31_Jan_2024.jpg), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/); resized and cropped. This photograph does not depict the December 2026 proceedings.*
 
+## The appeal hearing has started: what happens next?
+
+Manchester City's appeal hearing began in London on **14 December 2026** before a new three-member independent appeal board. Reuters reported that the hearing is expected to last up to five days. Sky Sports says the Premier League's fast-track timetable requires the hearing to finish by **24 December 2026**.
+
+The appeal is not a new trial of every issue from the original commission hearing. City are challenging the findings and the way the commission assessed the evidence. The club denies wrongdoing and argues that disputed sponsorship funding came from Abu Dhabi government sources rather than its owner. The original commission rejected City's explanation; that finding remains contested while the appeal is pending.
+
+| Procedural stage | Position as at 15 December 2026 |
+|---|---|
+| Appeal hearing began | 14 December 2026 |
+| Expected hearing limit | Up to five days |
+| Required completion date reported by Sky Sports | By 24 December 2026 |
+| Appeal decision | Within 30 days after the hearing ends, subject to the Christmas period |
+| Any sanctions | A separate process after the appeal; no sanction has yet been set |
+
+The appeal board's decision will determine whether the original findings stand, are changed or are overturned. If the findings are upheld, a separate commission would consider sanctions. That later process could itself be contested. A points deduction, fine or other sporting consequence should therefore not be treated as certain or priced into a financial forecast today.
+
+For supporters and rival clubs, the immediate financial issue is uncertainty: potential sanctions could affect future league position, European qualification and commercial income, but the scale and timing cannot responsibly be quantified before the appeal outcome and any separate sanction decision.
+
+*Procedural update checked 15 December 2026. Reporting on the hearing timetable is attributed to Reuters and Sky Sports; the appeal remains ongoing.*
 ## Related reading
 
 - [Manchester City and BDO: What the UK Audit Watchdog Is Examining](/sport/football/manchester-city-auditor-bdo-frc-enquiries-2026/)
