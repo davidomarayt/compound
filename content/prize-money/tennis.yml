@@ -152,3 +152,24 @@
     - {title: "Wikipedia, US Open (tennis)", url: "https://en.wikipedia.org/wiki/US_Open_(tennis)"}
   related:
     - {title: "Tennis prize money rankings 2026", url: "/sport/tennis/tennis-prize-money-rankings-2026/"}
+- slug: atp-finals
+  name: ATP Finals
+  edition: "2026"
+  currency: USD
+  total: 15750000
+  checked: 2026-12-15
+  summary: The 2026 ATP Finals in Turin had a record $15.75m prize pool, and a champion who wins every match can earn up to $5.171m.
+  context: The ATP Finals is the season-ending event for the top eight singles players. Prize money is paid per match rather than by finishing position, so what a player earns depends on how many round-robin matches they win. The top figure applies only to a player who wins every match including the final.
+  rows_label: Singles payment
+  rows:
+    - {label: "Undefeated champion (maximum)", amount: 5171000}
+    - {label: "Final win", amount: 2412000}
+    - {label: "Round-robin win (each)", amount: 405000}
+    - {label: "Participation fee (three matches)", amount: 338000}
+    - {label: "Participation fee (two matches)", amount: 253000}
+    - {label: "Participation fee (one match)", amount: 169000}
+  notes:
+    - Doubles teams are paid separately, with an undefeated champion team earning $959,300.
+  sources:
+    - {title: "ATP Tour, 2026 Nitto ATP Finals prize money", url: "https://www.atptour.com/en/news/nitto-atp-finals-2026-prize-money"}
+    - {title: "Tennis Nerd, 2026 ATP Finals prize money confirmed", url: "https://www.tennisnerd.net/?p=70591"}
