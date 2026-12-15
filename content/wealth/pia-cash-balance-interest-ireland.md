@@ -24,11 +24,11 @@ hero_image_alt: Euro coins held in a wallet, photographed on 20 July 2016
 hero_image_credit: Santeri Viinamäki via Wikimedia Commons, CC BY-SA 4.0. Archival photograph taken 20 July 2016; resized, no endorsement implied.
 hero_image_source: https://commons.wikimedia.org/wiki/File:Euro_coins_in_wallet.jpg
 require_pinned_hero: true
-image: /static/images/evergreen/pia-cash-balance-interest-ireland.jpg
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Euro_coins_in_wallet.jpg/1280px-Euro_coins_in_wallet.jpg
 image_alt: Euro coins held in a wallet, photographed on 20 July 2016
 image_credit: Santeri Viinamäki via Wikimedia Commons, CC BY-SA 4.0. Archival photograph taken 20 July 2016; resized, no endorsement implied.
 image_source: https://commons.wikimedia.org/wiki/File:Euro_coins_in_wallet.jpg
-social_image: /static/images/evergreen/pia-cash-balance-interest-ireland.jpg
+social_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Euro_coins_in_wallet.jpg/1280px-Euro_coins_in_wallet.jpg
 sources:
   - title: "Houses of the Oireachtas: Finance (No. 2) Bill 2026, No. 98b as passed by Dáil Éireann on 25 November 2026, section 31, proposed Part 27A sections 747L and 747Q. Cash permitted within specified categories, no interest on cash balances, daily market value includes cash, and proposed 1% charge above €50,000."
     url: https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf
