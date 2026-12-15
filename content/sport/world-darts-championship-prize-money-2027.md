@@ -7,7 +7,7 @@ sport_category: "darts"
 canonical_path: "/sport/darts/world-darts-championship-prize-money-2027/"
 publication_status: "published"
 date: "2026-12-06"
-research_checked: "2026-12-08"
+research_checked: "2026-12-15"
 editorial_review_status: "pending"
 summary: "The 2026/27 PDC World Championship runs from 11 December to 3 January. The winner receives £1 million (≈ €1.2m); compare the confirmed payout at every finishing stage."
 meta_description: "The 2026/27 PDC World Championship runs from 11 December to 3 January. The winner receives £1 million; compare the confirmed payout at every finishing stage."
@@ -26,13 +26,17 @@ sources:
   url: "https://w.pdc.tv/wcfaq"
 - title: "PDC official draw and calendar"
   url: "https://images.gc.pdcservices.co.uk/b45ec910-edaa-11f1-98e0-078e6c18a398.pdf"
+- title: "PDC — 2027 rankings rules and 2027/28 prize fund breakdowns, 10 December 2026"
+  url: "https://live.pdc.tv/news/2026/december/10/2027-pdc-rankings-rules-confirmed/"
+- title: "ECB euro reference rates, 14 December 2026 (EUR/GBP 0.83538)"
+  url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html?date=2026-10-27"
 - title: "Cover photograph and licence"
   url: "https://commons.wikimedia.org/wiki/File:Alexandra_Palace_(23798491929).jpg"
 - title: "ECB euro foreign exchange reference rates, 7 December 2026"
   url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
 ---
 
-The **2026/27 World Darts Championship offers £5 million (≈ €5.98m) in prize money, with £1 million (≈ €1.2m) going to the champion**. The PDC’s main event takes place at Alexandra Palace from 11 December 2026 to 3 January 2027. It has a 128-player field.
+The **2026/27 World Darts Championship offers £5 million (≈ €5.98m) in prize money, with £1 million (≈ €1.2m) going to the champion**. The PDC’s current event takes place at Alexandra Palace from 11 December 2026 to 3 January 2027. It has a 128-player field. On 10 December, the PDC also confirmed the prize-fund schedule for the 2027/28 edition.
 
 **Euro equivalents:** Approximate conversions use the [ECB reference rates on 7 December 2026](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html) (€1 = GBP 0.83670). Original figures remain in the reported currency; the euro amounts are rounded for comparison, not historical settlement rates or actual take-home pay.
 
@@ -80,6 +84,27 @@ Follow our [Darts finance section](/sport/darts/) for more analysis of the profe
 
 *Cover: Alexandra Palace during the 2016 PDC World Darts Championship; archival photograph dated 2 January 2016. dom fellowes / Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); resized archival photograph, 2 January 2016. [Original photo](https://commons.wikimedia.org/wiki/File:Alexandra_Palace_(23798491929).jpg).*
 
+## 2027/28 World Championship: PDC confirms the next £5 million prize fund
+
+The PDC's 2027 ranking rules, published on **10 December 2026**, also set out the prize-fund breakdown for the **2027/28 Paddy Power World Darts Championship**. The next edition retains a £5 million total fund and a £1 million winner's prize.
+
+| Finishing stage | Prize per player | Approximate euro equivalent |
+|---|---:|---:|
+| Champion | £1,000,000 | €1,197,060 |
+| Runner-up | £400,000 | €478,824 |
+| Semi-finalists | £200,000 | €239,412 |
+| Quarter-finalists | £100,000 | €119,706 |
+| Fourth-round losers | £60,000 | €71,824 |
+| Third-round losers | £35,000 | €41,897 |
+| Second-round losers | £25,000 | €29,927 |
+| First-round losers | £15,000 | €17,956 |
+| **Total prize fund** | **£5,000,000** | **≈ €5,985,302** |
+
+The 2027/28 schedule is a separate future edition; it does not change the payouts for the 2026/27 championship currently under way. The PDC's rules also confirm the £1.4 million 2027 Premier League prize fund, including £10,000 for each nightly winner.
+
+**Euro conversion:** Approximate equivalents divide sterling by the ECB's 14 December 2026 reference rate of €1 = £0.83538 and round to the nearest euro. The ECB rate is illustrative, not a transaction rate or a prediction of what players will receive after tax and expenses.
+
+*Source: PDC 2027 rankings rules, published 10 December 2026; ECB euro reference rates, 14 December 2026.*
 ## Related reading
 
 - [World Darts Championship 2027: Irish players, fixtures and prize money](/sport/darts/irish-players-world-darts-championship-2027-fixtures-prize-money/)
