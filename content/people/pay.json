@@ -1,0 +1,2135 @@
+{
+ "checked": "2026-12-15",
+ "people": {
+  "albert-bourla": {
+   "cik": 78003,
+   "proxy": {
+    "accession": "0000078003-26-000033",
+    "doc": "pfe-20260312.htm",
+    "filed": "2026-03-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000033/pfe-20260312.htm"
+   },
+   "ticker": "PFE",
+   "years": [
+    {
+     "cap": 115175594,
+     "check": "officer named in the PvP table",
+     "fy_end": "2021-12-31",
+     "sct": null,
+     "total": 24353219,
+     "tsr100": 167.0
+    },
+    {
+     "cap": 5662152,
+     "check": "officer named in the PvP table",
+     "fy_end": "2022-12-31",
+     "sct": null,
+     "total": 33017453,
+     "tsr100": 149.0
+    },
+    {
+     "cap": -62146536,
+     "check": "officer named in the PvP table",
+     "fy_end": "2023-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 0,
+      "option": 8761683,
+      "other": 2259254,
+      "pension": 8440,
+      "salary": 1787500,
+      "stock": 8745187
+     },
+     "total": 21562064,
+     "tsr100": 88.0
+    },
+    {
+     "cap": 38522253,
+     "check": "officer named in the PvP table",
+     "fy_end": "2024-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 7020000,
+      "option": 9993969,
+      "other": 996064,
+      "pension": 0,
+      "salary": 1800000,
+      "stock": 4838694
+     },
+     "total": 24648727,
+     "tsr100": 86.0
+    },
+    {
+     "cap": 33705501,
+     "check": "officer named in the PvP table",
+     "fy_end": "2025-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 5400000,
+      "option": 8998141,
+      "other": 1940441,
+      "pension": 4014,
+      "salary": 1800000,
+      "stock": 9442705
+     },
+     "total": 27585301,
+     "tsr100": 86.0
+    }
+   ]
+  },
+  "alex-karp": {
+   "cik": 1321655,
+   "proxy": {
+    "accession": "0001321655-26-000019",
+    "doc": "pltr-20260423.htm",
+    "filed": "2026-04-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm"
+   },
+   "ticker": "PLTR",
+   "years": [
+    {
+     "cap": 1099624082,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2023-12-31",
+     "sct": {
+      "option": 0,
+      "other": 2396560,
+      "salary": 1101637,
+      "stock": 0
+     },
+     "total": 3498197,
+     "tsr100": 72.91
+    },
+    {
+     "cap": 11094359597,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2025-12-31",
+     "sct": {
+      "option": 0,
+      "other": 7521363,
+      "salary": 1101637,
+      "stock": 0
+     },
+     "total": 8623000,
+     "tsr100": 754.78
+    }
+   ]
+  },
+  "ari-emanuel": {
+   "cik": 1973266,
+   "proxy": {
+    "accession": "0001193125-26-173833",
+    "doc": "d913980ddef14a.htm",
+    "filed": "2026-04-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/1973266/000119312526173833/d913980ddef14a.htm"
+   },
+   "ticker": "TKO",
+   "years": [
+    {
+     "cap": 57000000,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2023-12-31",
+     "sct": {
+      "bonus": 24000000,
+      "incentive": 0,
+      "other": 928,
+      "salary": 911538,
+      "stock": 40000094
+     },
+     "total": 64912560,
+     "tsr100": 82.19
+    },
+    {
+     "cap": 41000000,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2024-12-31",
+     "sct": {
+      "bonus": 4290000,
+      "incentive": 8210000,
+      "other": 125407,
+      "salary": 3000000,
+      "stock": 2503864
+     },
+     "total": 18129271,
+     "tsr100": 143.18
+    },
+    {
+     "cap": 102000000,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2025-12-31",
+     "sct": {
+      "bonus": 11880000,
+      "incentive": 8120000,
+      "other": 379103,
+      "salary": 3000000,
+      "stock": 43982679
+     },
+     "total": 67361782,
+     "tsr100": 213.23
+    }
+   ]
+  },
+  "bill-mcdermott": {
+   "cik": 1373715,
+   "proxy": {
+    "accession": "0001373715-26-000039",
+    "doc": "now-20260406.htm",
+    "filed": "2026-04-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000039/now-20260406.htm"
+   },
+   "ticker": "NOW",
+   "years": [
+    {
+     "cap": 184779698,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2023-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 3152642,
+      "other": 351088,
+      "salary": 1325000,
+      "stock": 32777514
+     },
+     "total": 37606244,
+     "tsr100": 128.0
+    },
+    {
+     "cap": 201991660,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2024-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 2681100,
+      "other": 2066751,
+      "salary": 1350000,
+      "stock": 31460267
+     },
+     "total": 37558118,
+     "tsr100": 193.0
+    },
+    {
+     "cap": -83286935,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2025-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 3522375,
+      "other": 3030264,
+      "salary": 1516667,
+      "stock": 43481651
+     },
+     "total": 51550957,
+     "tsr100": 139.0
+    }
+   ]
+  },
+  "brian-armstrong": {
+   "cik": 1679788,
+   "proxy": {
+    "accession": "0001679788-26-000045",
+    "doc": "coin-20260424.htm",
+    "filed": "2026-04-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000045/coin-20260424.htm"
+   },
+   "ticker": "COIN",
+   "years": [
+    {
+     "cap": 680876182,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2023-12-31",
+     "sct": {
+      "bonus": 0,
+      "option": 0,
+      "other": 3704800,
+      "salary": 1000000,
+      "stock": 0
+     },
+     "total": 4704800,
+     "tsr100": 53.0
+    },
+    {
+     "cap": 523635090,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2024-12-31",
+     "sct": {
+      "bonus": 0,
+      "option": 0,
+      "other": 6235090,
+      "salary": 1000000,
+      "stock": 0
+     },
+     "total": 7235090,
+     "tsr100": 76.0
+    },
+    {
+     "cap": 37243000,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2025-12-31",
+     "sct": {
+      "bonus": 0,
+      "option": 0,
+      "other": 8713000,
+      "salary": 1000000,
+      "stock": 0
+     },
+     "total": 9713000,
+     "tsr100": 69.0
+    }
+   ]
+  },
+  "brian-chesky": {
+   "cik": 1559720,
+   "proxy": {
+    "accession": "0001193125-26-175062",
+    "doc": "d936646ddef14a.htm",
+    "filed": "2026-04-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312526175062/d936646ddef14a.htm"
+   },
+   "ticker": "ABNB",
+   "years": [
+    {
+     "cap": 5310326,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2024-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 0,
+      "option": 0,
+      "other": 186325,
+      "salary": 1,
+      "stock": 0
+     },
+     "total": 186326,
+     "tsr100": 89.52
+    },
+    {
+     "cap": -89229878,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2025-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 0,
+      "option": 0,
+      "other": 242121,
+      "salary": 1,
+      "stock": 0
+     },
+     "total": 242122,
+     "tsr100": 92.45
+    }
+   ]
+  },
+  "brian-moynihan": {
+   "cik": 70858,
+   "proxy": {
+    "accession": "0001193125-26-118929",
+    "doc": "d43888ddef14a.htm",
+    "filed": "2026-03-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/70858/000119312526118929/d43888ddef14a.htm"
+   },
+   "ticker": "BAC",
+   "years": [
+    {
+     "cap": 32139080,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2023-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 0,
+      "other": 387390,
+      "pension": 955726,
+      "salary": 1500000,
+      "stock": 25728076
+     },
+     "total": 28571192,
+     "tsr100": 119.0
+    },
+    {
+     "cap": 47777368,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2024-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 0,
+      "other": 583090,
+      "pension": 935198,
+      "salary": 1500000,
+      "stock": 25720414
+     },
+     "total": 28738702,
+     "tsr100": 160.0
+    },
+    {
+     "cap": 53507725,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2025-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 0,
+      "other": 571793,
+      "pension": 972981,
+      "salary": 1500000,
+      "stock": 30666747
+     },
+     "total": 33711521,
+     "tsr100": 205.0
+    }
+   ]
+  },
+  "brian-roberts": {
+   "cik": 1166691,
+   "proxy": {
+    "accession": "0001193125-26-177138",
+    "doc": "cmcsa-20260424.htm",
+    "filed": "2026-04-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1166691/000119312526177138/cmcsa-20260424.htm"
+   },
+   "ticker": "CMCSA",
+   "years": [
+    {
+     "cap": 71202103,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2023-12-31",
+     "sct": {
+      "incentive": 8550000,
+      "option": 9200027,
+      "other": 199049,
+      "salary": 2500000,
+      "stock": 15024591
+     },
+     "total": 35473666,
+     "tsr100": 89.99
+    },
+    {
+     "cap": -1594783,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2024-12-31",
+     "sct": {
+      "incentive": 7500002,
+      "option": 5750038,
+      "other": 200483,
+      "salary": 2500001,
+      "stock": 17911098
+     },
+     "total": 33861622,
+     "tsr100": 79.33
+    },
+    {
+     "cap": 13692402,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2025-12-31",
+     "sct": {
+      "incentive": 8583175,
+      "option": 0,
+      "other": 491200,
+      "salary": 2600962,
+      "stock": 23473076
+     },
+     "total": 35148413,
+     "tsr100": 65.57
+    }
+   ]
+  },
+  "charlie-scharf": {
+   "cik": 72971,
+   "proxy": {
+    "accession": "0000072971-26-000200",
+    "doc": "wfc-20260318.htm",
+    "filed": "2026-03-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000200/wfc-20260318.htm"
+   },
+   "ticker": "WFC",
+   "years": [
+    {
+     "cap": 136245977,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2025-12-31",
+     "sct": {
+      "bonus": 9375000,
+      "incentive": 0,
+      "option": 29988820,
+      "other": 720544,
+      "salary": 2500000,
+      "stock": 51938278
+     },
+     "total": 94522642,
+     "tsr100": 347.0
+    }
+   ]
+  },
+  "chris-cocks": {
+   "cik": 46080,
+   "proxy": {
+    "accession": "0001193125-26-160426",
+    "doc": "d36474ddef14a.htm",
+    "filed": "2026-04-17",
+    "url": "https://www.sec.gov/Archives/edgar/data/46080/000119312526160426/d36474ddef14a.htm"
+   },
+   "ticker": "HAS",
+   "years": [
+    {
+     "cap": 3460022,
+     "check": "officer named in the PvP table",
+     "fy_end": "2022-12-31",
+     "sct": null,
+     "total": 9443047,
+     "tsr100": 66.55
+    },
+    {
+     "cap": 14122972,
+     "check": "officer named in the PvP table",
+     "fy_end": "2023-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 1944000,
+      "option": 3086034,
+      "other": 705815,
+      "pension": 0,
+      "salary": 1500000,
+      "stock": 7875020
+     },
+     "total": 15110869,
+     "tsr100": 61.41
+    },
+    {
+     "cap": 16242609,
+     "check": "officer named in the PvP table",
+     "fy_end": "2024-12-29",
+     "sct": {
+      "bonus": 0,
+      "incentive": 4429688,
+      "option": 0,
+      "other": 411701,
+      "pension": 0,
+      "salary": 1500000,
+      "stock": 10500024
+     },
+     "total": 16841413,
+     "tsr100": 71.48
+    },
+    {
+     "cap": 35332347,
+     "check": "officer named in the PvP table",
+     "fy_end": "2025-12-28",
+     "sct": {
+      "bonus": 0,
+      "incentive": 6000000,
+      "option": 0,
+      "other": 672422,
+      "pension": 0,
+      "salary": 1500000,
+      "stock": 10500099
+     },
+     "total": 18672521,
+     "tsr100": 108.23
+    }
+   ]
+  },
+  "chris-kempczinski": {
+   "cik": 63908,
+   "proxy": {
+    "accession": "0001193125-26-145548",
+    "doc": "mcd-20260407.htm",
+    "filed": "2026-04-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/63908/000119312526145548/mcd-20260407.htm"
+   },
+   "ticker": "MCD",
+   "years": [
+    {
+     "cap": 36852582,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2023-12-31",
+     "sct": {
+      "incentive": 4027620,
+      "option": 6500043,
+      "other": 709657,
+      "salary": 1417500,
+      "stock": 6500181
+     },
+     "total": 19155001,
+     "tsr100": 148.0
+    },
+    {
+     "cap": 12729663,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2024-12-31",
+     "sct": {
+      "incentive": 854670,
+      "option": 7500052,
+      "other": 811228,
+      "salary": 1529167,
+      "stock": 7500146
+     },
+     "total": 18195263,
+     "tsr100": 148.0
+    },
+    {
+     "cap": 17916531,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2025-12-31",
+     "sct": {
+      "incentive": 2367160,
+      "option": 8000066,
+      "other": 657084,
+      "salary": 1550000,
+      "stock": 8000215
+     },
+     "total": 20574525,
+     "tsr100": 160.0
+    }
+   ]
+  },
+  "dara-khosrowshahi": {
+   "cik": 1543151,
+   "proxy": {
+    "accession": "0001308179-26-000125",
+    "doc": "uber014597-def14a.htm",
+    "filed": "2026-03-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/1543151/000130817926000125/uber014597-def14a.htm"
+   },
+   "ticker": "UBER",
+   "years": [
+    {
+     "cap": 74251272,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2024-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 2878200,
+      "option": 7902378,
+      "other": 973960,
+      "salary": 1000000,
+      "stock": 26654091
+     },
+     "total": 39408629,
+     "tsr100": 118.27
+    },
+    {
+     "cap": 66651137,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2025-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 2838660,
+      "option": 7373189,
+      "other": 554547,
+      "salary": 1083333,
+      "stock": 23746098
+     },
+     "total": 35595826,
+     "tsr100": 160.22
+    }
+   ]
+  },
+  "david-ricks": {
+   "cik": 59478,
+   "proxy": {
+    "accession": "0000059478-26-000029",
+    "doc": "lly-20260317.htm",
+    "filed": "2026-03-20",
+    "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000029/lly-20260317.htm"
+   },
+   "ticker": "LLY",
+   "years": [
+    {
+     "cap": 75705116,
+     "check": "officer named in the PvP table",
+     "fy_end": "2021-12-31",
+     "sct": null,
+     "total": 21509985,
+     "tsr100": 166.08
+    },
+    {
+     "cap": 64088705,
+     "check": "officer named in the PvP table",
+     "fy_end": "2022-12-31",
+     "sct": null,
+     "total": 21398135,
+     "tsr100": 222.94
+    },
+    {
+     "cap": 120865280,
+     "check": "officer named in the PvP table",
+     "fy_end": "2023-12-31",
+     "sct": null,
+     "total": 26565732,
+     "tsr100": 358.72
+    },
+    {
+     "cap": 80583515,
+     "check": "officer named in the PvP table",
+     "fy_end": "2024-12-31",
+     "sct": null,
+     "total": 29242926,
+     "tsr100": 478.17
+    },
+    {
+     "cap": 75185008,
+     "check": "officer named in the PvP table",
+     "fy_end": "2025-12-31",
+     "sct": null,
+     "total": 36698337,
+     "tsr100": 670.56
+    }
+   ]
+  },
+  "david-solomon": {
+   "cik": 886982,
+   "proxy": {
+    "accession": "0001193125-26-117433",
+    "doc": "gs-20260319.htm",
+    "filed": "2026-03-20",
+    "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312526117433/gs-20260319.htm"
+   },
+   "ticker": "GS",
+   "years": [
+    {
+     "cap": 97365822,
+     "check": "officer named in the PvP table",
+     "fy_end": "2021-12-31",
+     "sct": null,
+     "total": 40682451,
+     "tsr100": 148.0
+    },
+    {
+     "cap": 27305561,
+     "check": "officer named in the PvP table",
+     "fy_end": "2022-12-31",
+     "sct": null,
+     "total": 32165331,
+     "tsr100": 136.0
+    },
+    {
+     "cap": 12679678,
+     "check": "officer named in the PvP table",
+     "fy_end": "2023-12-31",
+     "sct": null,
+     "total": 27003260,
+     "tsr100": 158.0
+    },
+    {
+     "cap": 119993627,
+     "check": "officer named in the PvP table",
+     "fy_end": "2024-12-31",
+     "sct": null,
+     "total": 31290110,
+     "tsr100": 240.0
+    },
+    {
+     "cap": 309806309,
+     "check": "officer named in the PvP table",
+     "fy_end": "2025-12-31",
+     "sct": null,
+     "total": 118891684,
+     "tsr100": 375.0
+    }
+   ]
+  },
+  "ed-bastian": {
+   "cik": 27904,
+   "proxy": {
+    "accession": "0001308179-26-000345",
+    "doc": "dal014970-def14a.htm",
+    "filed": "2026-04-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/27904/000130817926000345/dal014970-def14a.htm"
+   },
+   "ticker": "DAL",
+   "years": [
+    {
+     "cap": 39811315,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2023-12-31",
+     "sct": {
+      "bonus": 9600000,
+      "incentive": 6292865,
+      "option": 0,
+      "other": 371183,
+      "pension": 0,
+      "salary": 950000,
+      "stock": 17000280
+     },
+     "total": 34214328,
+     "tsr100": 101.0
+    },
+    {
+     "cap": 56429052,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2024-12-31",
+     "sct": {
+      "bonus": 8500000,
+      "incentive": 6295983,
+      "option": 0,
+      "other": 368188,
+      "pension": 0,
+      "salary": 991250,
+      "stock": 10961648
+     },
+     "total": 27117069,
+     "tsr100": 152.0
+    },
+    {
+     "cap": 105500600,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2025-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 5846040,
+      "option": 0,
+      "other": 379630,
+      "pension": 0,
+      "salary": 1082500,
+      "stock": 11914231
+     },
+     "total": 19222401,
+     "tsr100": 177.0
+    }
+   ]
+  },
+  "elliott-hill": {
+   "cik": 320187,
+   "proxy": {
+    "accession": "0000320187-26-000089",
+    "doc": "nke-20260715.htm",
+    "filed": "2026-07-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000089/nke-20260715.htm"
+   },
+   "ticker": "NKE",
+   "years": [
+    {
+     "cap": 17010238,
+     "check": "officer named in the PvP table",
+     "fy_end": "2025-05-31",
+     "sct": {
+      "bonus": 4000000,
+      "incentive": 0,
+      "option": 5832678,
+      "other": 345574,
+      "salary": 951923,
+      "stock": 14887893
+     },
+     "total": 26018068,
+     "tsr100": 65.09
+    },
+    {
+     "cap": 19275855,
+     "check": "officer named in the PvP table",
+     "fy_end": "2026-05-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 2220000,
+      "option": 3967113,
+      "other": 515965,
+      "salary": 1500000,
+      "stock": 28137798
+     },
+     "total": 36340876,
+     "tsr100": 36.47
+    }
+   ]
+  },
+  "greg-peters": {
+   "cik": 1065280,
+   "proxy": {
+    "accession": "0001193125-26-159286",
+    "doc": "d20613ddef14a.htm",
+    "filed": "2026-04-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312526159286/d20613ddef14a.htm"
+   },
+   "ticker": "NFLX",
+   "years": [
+    {
+     "cap": 46723963,
+     "check": "officer named in the PvP table",
+     "fy_end": "2023-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 13938549,
+      "option": 22667588,
+      "other": 620602,
+      "salary": 2890385,
+      "stock": 0
+     },
+     "total": 40117124,
+     "tsr100": 90.04
+    },
+    {
+     "cap": 112547114,
+     "check": "officer named in the PvP table",
+     "fy_end": "2024-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 12000000,
+      "option": 1951611,
+      "other": 613091,
+      "salary": 3000000,
+      "stock": 42707872
+     },
+     "total": 60272574,
+     "tsr100": 164.84
+    },
+    {
+     "cap": 54837252,
+     "check": "officer named in the PvP table",
+     "fy_end": "2025-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 7053958,
+      "option": 0,
+      "other": 1734925,
+      "salary": 3000000,
+      "stock": 41398424
+     },
+     "total": 53187307,
+     "tsr100": 173.4
+    }
+   ]
+  },
+  "hock-tan": {
+   "cik": 1730168,
+   "proxy": {
+    "accession": "0001193125-26-085691",
+    "doc": "d49254ddef14a.htm",
+    "filed": "2026-03-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526085691/d49254ddef14a.htm"
+   },
+   "ticker": "AVGO",
+   "years": [
+    {
+     "cap": 768000000,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2023-10-29",
+     "sct": {
+      "incentive": 0,
+      "other": 86161,
+      "salary": 1200000,
+      "stock": 160540000
+     },
+     "total": 161826161,
+     "tsr100": 261.58
+    },
+    {
+     "cap": 1150000000,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2024-11-03",
+     "sct": {
+      "incentive": 0,
+      "other": 1408168,
+      "salary": 1226374,
+      "stock": 0
+     },
+     "total": 2634542,
+     "tsr100": 535.1
+    },
+    {
+     "cap": 2267505200,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2025-11-02",
+     "sct": {
+      "incentive": 0,
+      "other": 1726926,
+      "salary": 1200000,
+      "stock": 202351080
+     },
+     "total": 205278006,
+     "tsr100": 1182.35
+    }
+   ]
+  },
+  "jamie-dimon": {
+   "cik": 19617,
+   "proxy": {
+    "accession": "0000019617-26-000096",
+    "doc": "jpm-20260402.htm",
+    "filed": "2026-04-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000096/jpm-20260402.htm"
+   },
+   "ticker": "JPM",
+   "years": [
+    {
+     "cap": 131255455,
+     "check": "officer named in the PvP table",
+     "fy_end": "2021-12-31",
+     "sct": null,
+     "total": 85159860,
+     "tsr100": 127.73
+    },
+    {
+     "cap": 38222111,
+     "check": "officer named in the PvP table",
+     "fy_end": "2022-12-31",
+     "sct": null,
+     "total": 35610013,
+     "tsr100": 111.64
+    },
+    {
+     "cap": 104594286,
+     "check": "officer named in the PvP table",
+     "fy_end": "2023-12-31",
+     "sct": {
+      "bonus": 5000000,
+      "other": 1420074,
+      "pension": 40185,
+      "salary": 1500000,
+      "stock": 28000000
+     },
+     "total": 35960259,
+     "tsr100": 145.96
+    },
+    {
+     "cap": 226833211,
+     "check": "officer named in the PvP table",
+     "fy_end": "2024-12-31",
+     "sct": {
+      "bonus": 5000000,
+      "other": 1632636,
+      "pension": 50826,
+      "salary": 1500000,
+      "stock": 29500000
+     },
+     "total": 37683462,
+     "tsr100": 210.58
+    },
+    {
+     "cap": 246827058,
+     "check": "officer named in the PvP table",
+     "fy_end": "2025-12-31",
+     "sct": null,
+     "total": 40632724,
+     "tsr100": 289.18
+    }
+   ]
+  },
+  "jensen-huang": {
+   "cik": 1045810,
+   "proxy": {
+    "accession": "0001045810-26-000036",
+    "doc": "nvda-20260512.htm",
+    "filed": "2026-05-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm"
+   },
+   "ticker": "NVDA",
+   "years": [
+    {
+     "cap": 234132305,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2024-01-28",
+     "sct": {
+      "incentive": 4000000,
+      "other": 2494973,
+      "salary": 996514,
+      "stock": 26676415
+     },
+     "total": 34167902,
+     "tsr100": 470.88
+    },
+    {
+     "cap": 344188027,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2025-01-26",
+     "sct": {
+      "incentive": 6000000,
+      "other": 3568746,
+      "salary": 1486199,
+      "stock": 38811306
+     },
+     "total": 49866251,
+     "tsr100": 1100.69
+    },
+    {
+     "cap": 162180936,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2026-01-25",
+     "sct": {
+      "incentive": 6000000,
+      "other": 4045691,
+      "salary": 1497627,
+      "stock": 24800511
+     },
+     "total": 36343830,
+     "tsr100": 1445.67
+    }
+   ]
+  },
+  "jim-farley": {
+   "cik": 37996,
+   "proxy": {
+    "accession": "0001552781-26-000164",
+    "doc": "e26003_f-def14a.htm",
+    "filed": "2026-03-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/37996/000155278126000164/e26003_f-def14a.htm"
+   },
+   "ticker": "F",
+   "years": [
+    {
+     "cap": 73772804,
+     "check": "officer named in the PvP table",
+     "fy_end": "2021-12-31",
+     "sct": null,
+     "total": 22813174,
+     "tsr100": 237.0
+    },
+    {
+     "cap": -14879370,
+     "check": "officer named in the PvP table",
+     "fy_end": "2022-12-31",
+     "sct": null,
+     "total": 20996146,
+     "tsr100": 137.0
+    },
+    {
+     "cap": 29358700,
+     "check": "officer named in the PvP table",
+     "fy_end": "2023-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 1700000,
+      "option": 0,
+      "other": 2041198,
+      "pension": 0,
+      "salary": 20329795,
+      "stock": 2399040
+     },
+     "total": 26470033,
+     "tsr100": 159.0
+    },
+    {
+     "cap": 14223664,
+     "check": "officer named in the PvP table",
+     "fy_end": "2024-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 1700000,
+      "option": 0,
+      "other": 897680,
+      "pension": 0,
+      "salary": 20645446,
+      "stock": 1618740
+     },
+     "total": 24861866,
+     "tsr100": 138.0
+    },
+    {
+     "cap": 49214346,
+     "check": "officer named in the PvP table",
+     "fy_end": "2025-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 1700000,
+      "option": 0,
+      "other": 1205249,
+      "pension": 0,
+      "salary": 18868309,
+      "stock": 5746000
+     },
+     "total": 27519558,
+     "tsr100": 197.0
+    }
+   ]
+  },
+  "joaquin-duato": {
+   "cik": 200406,
+   "proxy": {
+    "accession": "0000200406-26-000063",
+    "doc": "jnj-20260309.htm",
+    "filed": "2026-03-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000063/jnj-20260309.htm"
+   },
+   "ticker": "JNJ",
+   "years": [
+    {
+     "cap": 39418762,
+     "check": "officer named in the PvP table",
+     "fy_end": "2022-01-02",
+     "sct": null,
+     "total": 26741959,
+     "tsr100": 111.4
+    },
+    {
+     "cap": 18910984,
+     "check": "officer named in the PvP table",
+     "fy_end": "2023-01-01",
+     "sct": null,
+     "total": 13099487,
+     "tsr100": 118.08
+    },
+    {
+     "cap": 13839320,
+     "check": "officer named in the PvP table",
+     "fy_end": "2023-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 4378500,
+      "option": 4796990,
+      "other": 241992,
+      "pension": 6213000,
+      "salary": 1584615,
+      "stock": 11182143
+     },
+     "total": 28397240,
+     "tsr100": 107.93
+    },
+    {
+     "cap": 16980925,
+     "check": "officer named in the PvP table",
+     "fy_end": "2024-12-29",
+     "sct": {
+      "bonus": 0,
+      "incentive": 3981050,
+      "option": 4919991,
+      "other": 320160,
+      "pension": 2694000,
+      "salary": 1600000,
+      "stock": 10787159
+     },
+     "total": 24302360,
+     "tsr100": 102.75
+    },
+    {
+     "cap": 68275237,
+     "check": "officer named in the PvP table",
+     "fy_end": "2025-12-28",
+     "sct": {
+      "bonus": 0,
+      "incentive": 4298700,
+      "option": 5927995,
+      "other": 601231,
+      "pension": 5301237,
+      "salary": 1600000,
+      "stock": 15028948
+     },
+     "total": 32758111,
+     "tsr100": 151.55
+    }
+   ]
+  },
+  "kelly-ortberg": {
+   "cik": 12927,
+   "proxy": {
+    "accession": "0001193125-26-096787",
+    "doc": "d39411ddef14a.htm",
+    "filed": "2026-03-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312526096787/d39411ddef14a.htm"
+   },
+   "ticker": "BA",
+   "years": [
+    {
+     "cap": 19904513,
+     "check": "officer named in the PvP table",
+     "fy_end": "2024-12-31",
+     "sct": {
+      "bonus": 1250000,
+      "incentive": 0,
+      "option": 7999946,
+      "other": 613783,
+      "pension": 0,
+      "salary": 525000,
+      "stock": 7999900
+     },
+     "total": 18388629,
+     "tsr100": 83.0
+    },
+    {
+     "cap": 31921725,
+     "check": "officer named in the PvP table",
+     "fy_end": "2025-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 3930000,
+      "option": 9624959,
+      "other": 651612,
+      "pension": 0,
+      "salary": 1500000,
+      "stock": 7874818
+     },
+     "total": 23581389,
+     "tsr100": 101.0
+    }
+   ]
+  },
+  "larry-culp": {
+   "cik": 40545,
+   "proxy": {
+    "accession": "0000040545-26-000018",
+    "doc": "ge-20260312.htm",
+    "filed": "2026-03-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000018/ge-20260312.htm"
+   },
+   "ticker": "GE",
+   "years": [
+    {
+     "cap": 21302944,
+     "check": "officer named in the PvP table",
+     "fy_end": "2021-12-31",
+     "sct": null,
+     "total": 22663449,
+     "tsr100": 110.0
+    },
+    {
+     "cap": -23798500,
+     "check": "officer named in the PvP table",
+     "fy_end": "2022-12-31",
+     "sct": null,
+     "total": 8198024,
+     "tsr100": 98.0
+    },
+    {
+     "cap": 182548275,
+     "check": "officer named in the PvP table",
+     "fy_end": "2023-12-31",
+     "sct": null,
+     "total": 14698285,
+     "tsr100": 191.0
+    },
+    {
+     "cap": 284666600,
+     "check": "officer named in the PvP table",
+     "fy_end": "2024-12-31",
+     "sct": null,
+     "total": 88954586,
+     "tsr100": 316.0
+    },
+    {
+     "cap": 213466111,
+     "check": "officer named in the PvP table",
+     "fy_end": "2025-12-31",
+     "sct": null,
+     "total": 45616160,
+     "tsr100": 586.0
+    }
+   ]
+  },
+  "larry-fink": {
+   "cik": 2012383,
+   "proxy": {
+    "accession": "0001308179-26-000262",
+    "doc": "ny-20260410.htm",
+    "filed": "2026-04-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/2012383/000130817926000262/ny-20260410.htm"
+   },
+   "ticker": "BLK",
+   "years": [
+    {
+     "cap": 26855065,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2023-12-31",
+     "sct": {
+      "bonus": 7900000,
+      "option": 0,
+      "other": 1089500,
+      "salary": 1500000,
+      "stock": 16449974
+     },
+     "total": 26939474,
+     "tsr100": 156.96
+    },
+    {
+     "cap": 56483706,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2024-12-31",
+     "sct": {
+      "bonus": 10567500,
+      "option": 0,
+      "other": 550943,
+      "salary": 1500000,
+      "stock": 18150103
+     },
+     "total": 30768546,
+     "tsr100": 167.24
+    },
+    {
+     "cap": 55823885,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2025-12-31",
+     "sct": {
+      "bonus": 10567500,
+      "option": 0,
+      "other": 1081885,
+      "salary": 1500000,
+      "stock": 24600184
+     },
+     "total": 37749569,
+     "tsr100": null
+    }
+   ]
+  },
+  "lisa-su": {
+   "cik": 2488,
+   "proxy": {
+    "accession": "0001193125-26-129057",
+    "doc": "d85856ddef14a.htm",
+    "filed": "2026-03-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526129057/d85856ddef14a.htm"
+   },
+   "ticker": "AMD",
+   "years": [
+    {
+     "cap": 188407046,
+     "check": "officer named in the PvP table",
+     "fy_end": "2021-12-25",
+     "sct": null,
+     "total": 29498107,
+     "tsr100": 317.0
+    },
+    {
+     "cap": -160142075,
+     "check": "officer named in the PvP table",
+     "fy_end": "2022-12-31",
+     "sct": null,
+     "total": 30219921,
+     "tsr100": 140.0
+    },
+    {
+     "cap": 189834854,
+     "check": "officer named in the PvP table",
+     "fy_end": "2023-12-30",
+     "sct": null,
+     "total": 30348281,
+     "tsr100": 319.0
+    },
+    {
+     "cap": -18654655,
+     "check": "officer named in the PvP table",
+     "fy_end": "2024-12-28",
+     "sct": {
+      "bonus": 0,
+      "incentive": 1776120,
+      "option": 6234410,
+      "other": 56478,
+      "salary": 1230000,
+      "stock": 21699384
+     },
+     "total": 30996392,
+     "tsr100": 271.0
+    },
+    {
+     "cap": 146727337,
+     "check": "officer named in the PvP table",
+     "fy_end": "2025-12-28",
+     "sct": {
+      "bonus": 0,
+      "incentive": 3125430,
+      "option": 8951513,
+      "other": 124188,
+      "salary": 1291258,
+      "stock": 41669390
+     },
+     "total": 55161779,
+     "tsr100": 234.0
+    }
+   ]
+  },
+  "marc-benioff": {
+   "cik": 1108524,
+   "proxy": {
+    "accession": "0001108524-26-000085",
+    "doc": "crm-20260416.htm",
+    "filed": "2026-04-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000085/crm-20260416.htm"
+   },
+   "ticker": "CRM",
+   "years": [
+    {
+     "cap": 25056235,
+     "check": "officer named in the PvP table",
+     "fy_end": "2022-01-31",
+     "sct": null,
+     "total": 28602112,
+     "tsr100": 103.13
+    },
+    {
+     "cap": -15648986,
+     "check": "officer named in the PvP table",
+     "fy_end": "2023-01-31",
+     "sct": null,
+     "total": 29868893,
+     "tsr100": 74.47
+    },
+    {
+     "cap": 100570098,
+     "check": "officer named in the PvP table",
+     "fy_end": "2024-01-31",
+     "sct": {
+      "bonus": 2500,
+      "incentive": 3100000,
+      "option": 14000033,
+      "other": 4651350,
+      "salary": 1550000,
+      "stock": 16338290
+     },
+     "total": 39642173,
+     "tsr100": 124.62
+    },
+    {
+     "cap": 87075724,
+     "check": "officer named in the PvP table",
+     "fy_end": "2025-01-31",
+     "sct": {
+      "bonus": 2500,
+      "incentive": 3487500,
+      "option": 17400069,
+      "other": 4606000,
+      "salary": 1550000,
+      "stock": 28028587
+     },
+     "total": 55074656,
+     "tsr100": 151.49
+    },
+    {
+     "cap": -49207128,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2026-01-31",
+     "sct": {
+      "bonus": 833,
+      "incentive": 3602588,
+      "option": 10743097,
+      "other": 6217374,
+      "salary": 1550000,
+      "stock": 27265360
+     },
+     "total": 49379252,
+     "tsr100": 94.12
+    }
+   ]
+  },
+  "mark-zuckerberg": {
+   "cik": 1326801,
+   "proxy": {
+    "accession": "0001628280-26-025532",
+    "doc": "meta-20260416.htm",
+    "filed": "2026-04-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm"
+   },
+   "ticker": "META",
+   "years": [
+    {
+     "cap": 24399968,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2023-12-31",
+     "sct": {
+      "bonus": 0,
+      "other": 24399967,
+      "salary": 1,
+      "stock": 0
+     },
+     "total": 24399968,
+     "tsr100": 129.58
+    },
+    {
+     "cap": 27219874,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2024-12-31",
+     "sct": {
+      "bonus": 0,
+      "other": 27219873,
+      "salary": 1,
+      "stock": 0
+     },
+     "total": 27219874,
+     "tsr100": 215.16
+    },
+    {
+     "cap": 25125904,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2025-12-31",
+     "sct": {
+      "bonus": 0,
+      "other": 25125903,
+      "salary": 1,
+      "stock": 0
+     },
+     "total": 25125904,
+     "tsr100": 243.32
+    }
+   ]
+  },
+  "michael-dell": {
+   "cik": 1571996,
+   "proxy": {
+    "accession": "0001193125-26-226734",
+    "doc": "d132444ddef14a.htm",
+    "filed": "2026-05-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526226734/d132444ddef14a.htm"
+   },
+   "ticker": "DELL",
+   "years": [
+    {
+     "cap": 3030405,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2024-02-02",
+     "sct": {
+      "incentive": 2033000,
+      "option": 0,
+      "other": 47405,
+      "salary": 950000,
+      "stock": 0
+     },
+     "total": 3030405,
+     "tsr100": 247.98
+    },
+    {
+     "cap": 3092256,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2025-01-31",
+     "sct": {
+      "incentive": 2090000,
+      "option": 0,
+      "other": 52256,
+      "salary": 950000,
+      "stock": 0
+     },
+     "total": 3092256,
+     "tsr100": 302.09
+    },
+    {
+     "cap": 3382209,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2026-01-30",
+     "sct": {
+      "incentive": 2394000,
+      "option": 0,
+      "other": 38209,
+      "salary": 950000,
+      "stock": 0
+     },
+     "total": 3382209,
+     "tsr100": 339.99
+    }
+   ]
+  },
+  "mike-wirth": {
+   "cik": 93410,
+   "proxy": {
+    "accession": "0001193125-26-145617",
+    "doc": "d77994ddef14a.htm",
+    "filed": "2026-04-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/93410/000119312526145617/d77994ddef14a.htm"
+   },
+   "ticker": "CVX",
+   "years": [
+    {
+     "cap": -23775565,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2023-12-31",
+     "sct": {
+      "incentive": 2610000,
+      "option": 4252096,
+      "other": 1332249,
+      "pension": 3702609,
+      "salary": 1818750,
+      "stock": 13669951
+     },
+     "total": 27385655,
+     "tsr100": 199.0
+    },
+    {
+     "cap": 32819290,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2024-12-31",
+     "sct": {
+      "incentive": 3621000,
+      "option": 4373800,
+      "other": 1829136,
+      "pension": 6719876,
+      "salary": 1889583,
+      "stock": 14283545
+     },
+     "total": 32716940,
+     "tsr100": 202.0
+    },
+    {
+     "cap": 17696603,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2025-12-31",
+     "sct": {
+      "incentive": 3562500,
+      "option": 4376640,
+      "other": 2384453,
+      "pension": 1079652,
+      "salary": 1900000,
+      "stock": 13524995
+     },
+     "total": 26828240,
+     "tsr100": 222.0
+    }
+   ]
+  },
+  "nikesh-arora": {
+   "cik": 1327567,
+   "proxy": {
+    "accession": "0001308179-26-000432",
+    "doc": "panw-20261027.htm",
+    "filed": "2026-10-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/1327567/000130817926000432/panw-20261027.htm"
+   },
+   "ticker": "PANW",
+   "years": [
+    {
+     "cap": 105275811,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2024-07-31",
+     "sct": {
+      "incentive": 1200000,
+      "other": 1686522,
+      "salary": 1000000,
+      "stock": 54150353
+     },
+     "total": 58036875,
+     "tsr100": 244.13
+    },
+    {
+     "cap": 267474290,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2025-07-31",
+     "sct": {
+      "incentive": 1200000,
+      "other": 2678498,
+      "salary": 1000000,
+      "stock": 94857838
+     },
+     "total": 99736336,
+     "tsr100": 261.02
+    },
+    {
+     "cap": 813879588,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2026-07-31",
+     "sct": {
+      "incentive": 1000000,
+      "other": 2332713,
+      "salary": 1000000,
+      "stock": 75937806
+     },
+     "total": 80270519,
+     "tsr100": 498.93
+    }
+   ]
+  },
+  "ron-vachris": {
+   "cik": 909832,
+   "proxy": {
+    "accession": "0000909832-26-000176",
+    "doc": "cost-20261209.htm",
+    "filed": "2026-12-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000176/cost-20261209.htm"
+   },
+   "ticker": "COST",
+   "years": [
+    {
+     "cap": 18702319,
+     "check": "officer named in the PvP table",
+     "fy_end": "2024-09-01",
+     "sct": {
+      "bonus": 0,
+      "incentive": 434333,
+      "other": 56164,
+      "pension": 69138,
+      "salary": 1078077,
+      "stock": 10592029
+     },
+     "total": 12229741,
+     "tsr100": 206.75
+    },
+    {
+     "cap": 15633675,
+     "check": "officer named in the PvP table",
+     "fy_end": "2025-08-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 600000,
+      "other": 58631,
+      "pension": 53896,
+      "salary": 1183270,
+      "stock": 12036800
+     },
+     "total": 13932597,
+     "tsr100": 219.67
+    },
+    {
+     "cap": 15479525,
+     "check": "officer named in the PvP table",
+     "fy_end": "2026-08-30",
+     "sct": {
+      "bonus": 0,
+      "incentive": 944444,
+      "other": 59447,
+      "pension": 41705,
+      "salary": 1233077,
+      "stock": 12636688
+     },
+     "total": 14915361,
+     "tsr100": 221.45
+    }
+   ]
+  },
+  "satya-nadella": {
+   "cik": 789019,
+   "proxy": {
+    "accession": "0001193125-26-427849",
+    "doc": "d61756ddef14a.htm",
+    "filed": "2026-10-21",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/d61756ddef14a.htm"
+   },
+   "ticker": "MSFT",
+   "years": [
+    {
+     "cap": 171304590,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2024-06-30",
+     "sct": {
+      "bonus": 0,
+      "incentive": 5200000,
+      "other": 169791,
+      "salary": 2500000,
+      "stock": 71236392
+     },
+     "total": 79106183,
+     "tsr100": 169.0
+    },
+    {
+     "cap": 131138799,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2025-06-30",
+     "sct": {
+      "bonus": 0,
+      "incentive": 9555000,
+      "other": 196294,
+      "salary": 2500000,
+      "stock": 84245496
+     },
+     "total": 96496790,
+     "tsr100": 190.0
+    },
+    {
+     "cap": 30083543,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2026-06-30",
+     "sct": {
+      "bonus": 0,
+      "incentive": 10299000,
+      "other": 259203,
+      "salary": 2500000,
+      "stock": 77570774
+     },
+     "total": 90628977,
+     "tsr100": 143.0
+    }
+   ]
+  },
+  "stephane-bancel": {
+   "cik": 1682852,
+   "proxy": {
+    "accession": "0001308179-26-000081",
+    "doc": "mrna-20260316.htm",
+    "filed": "2026-03-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1682852/000130817926000081/mrna-20260316.htm"
+   },
+   "ticker": "MRNA",
+   "years": [
+    {
+     "cap": -155552174,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2023-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 1913625,
+      "option": 9387713,
+      "other": 1074520,
+      "salary": 1563462,
+      "stock": 3129194
+     },
+     "total": 17068514,
+     "tsr100": 95.0
+    },
+    {
+     "cap": 5775548,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2024-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 1965600,
+      "option": 7654752,
+      "other": 975213,
+      "salary": 1625885,
+      "stock": 7654730
+     },
+     "total": 19876180,
+     "tsr100": 40.0
+    },
+    {
+     "cap": 15803141,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2025-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 4302360,
+      "option": 6897425,
+      "other": 157238,
+      "salary": 1677739,
+      "stock": 6897455
+     },
+     "total": 19932217,
+     "tsr100": 28.0
+    }
+   ]
+  },
+  "steve-huffman": {
+   "cik": 1713445,
+   "proxy": {
+    "accession": "0001713445-26-000060",
+    "doc": "rddt-20260423.htm",
+    "filed": "2026-04-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000060/rddt-20260423.htm"
+   },
+   "ticker": "RDDT",
+   "years": [
+    {
+     "cap": 861753126,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2024-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 1546875,
+      "option": 0,
+      "other": 535840,
+      "salary": 531154,
+      "stock": 0
+     },
+     "total": 2613869,
+     "tsr100": 324.03
+    },
+    {
+     "cap": 307430831,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2025-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 1405478,
+      "option": 0,
+      "other": 1126281,
+      "salary": 569250,
+      "stock": 0
+     },
+     "total": 3101009,
+     "tsr100": 455.73
+    }
+   ]
+  },
+  "sundar-pichai": {
+   "cik": 1652044,
+   "proxy": {
+    "accession": "0001308179-26-000342",
+    "doc": "goog-20260424.htm",
+    "filed": "2026-04-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm"
+   },
+   "ticker": "GOOGL",
+   "years": [
+    {
+     "cap": 235105454,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2023-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 0,
+      "other": 6802824,
+      "salary": 2000000,
+      "stock": 0
+     },
+     "total": 8802824,
+     "tsr100": 160.89
+    },
+    {
+     "cap": 215748120,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2024-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 0,
+      "other": 8379679,
+      "salary": 2015385,
+      "stock": 405630
+     },
+     "total": 10800694,
+     "tsr100": 218.2
+    },
+    {
+     "cap": 213903156,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2025-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 0,
+      "other": 8898387,
+      "salary": 2007692,
+      "stock": 0
+     },
+     "total": 10906079,
+     "tsr100": 360.95
+    }
+   ]
+  },
+  "ted-sarandos": {
+   "cik": 1065280,
+   "proxy": {
+    "accession": "0001193125-26-159286",
+    "doc": "d20613ddef14a.htm",
+    "filed": "2026-04-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312526159286/d20613ddef14a.htm"
+   },
+   "ticker": "NFLX",
+   "years": [
+    {
+     "cap": 38232164,
+     "check": "officer named in the PvP table",
+     "fy_end": "2021-12-31",
+     "sct": null,
+     "total": 38232164,
+     "tsr100": 111.41
+    },
+    {
+     "cap": 50299296,
+     "check": "officer named in the PvP table",
+     "fy_end": "2022-12-31",
+     "sct": null,
+     "total": 50299296,
+     "tsr100": 54.53
+    },
+    {
+     "cap": 57780177,
+     "check": "officer named in the PvP table",
+     "fy_end": "2023-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 16541385,
+      "option": 28308620,
+      "other": 1984931,
+      "salary": 3000000,
+      "stock": 0
+     },
+     "total": 49834936,
+     "tsr100": 90.04
+    },
+    {
+     "cap": 117146823,
+     "check": "officer named in the PvP table",
+     "fy_end": "2024-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 12000000,
+      "option": 2253067,
+      "other": 1961458,
+      "salary": 3000000,
+      "stock": 42707872
+     },
+     "total": 61922397,
+     "tsr100": 164.84
+    },
+    {
+     "cap": 55552263,
+     "check": "officer named in the PvP table",
+     "fy_end": "2025-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 7053958,
+      "option": 0,
+      "other": 2453590,
+      "salary": 3000000,
+      "stock": 41398424
+     },
+     "total": 53905972,
+     "tsr100": 173.4
+    }
+   ]
+  },
+  "tony-xu": {
+   "cik": 1792789,
+   "proxy": {
+    "accession": "0001792789-26-000018",
+    "doc": "dash-20260420.htm",
+    "filed": "2026-04-20",
+    "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000018/dash-20260420.htm"
+   },
+   "ticker": "DASH",
+   "years": [
+    {
+     "cap": 244015195,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2023-12-31",
+     "sct": {
+      "other": 16275,
+      "salary": 300000,
+      "stock": 0
+     },
+     "total": 316275,
+     "tsr100": 69.0
+    },
+    {
+     "cap": 313764318,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2024-12-31",
+     "sct": {
+      "other": 18518,
+      "salary": 300000,
+      "stock": 0
+     },
+     "total": 318518,
+     "tsr100": 118.0
+    }
+   ]
+  },
+  "vlad-tenev": {
+   "cik": 1783879,
+   "proxy": {
+    "accession": "0001783879-26-000053",
+    "doc": "hood-20260422.htm",
+    "filed": "2026-04-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000053/hood-20260422.htm"
+   },
+   "ticker": "HOOD",
+   "years": [
+    {
+     "cap": -6729202,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2023-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 0,
+      "other": 2404090,
+      "salary": 34248,
+      "stock": 0
+     },
+     "total": 2438338,
+     "tsr100": 36.59
+    },
+    {
+     "cap": 91877214,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2024-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 0,
+      "other": 2103203,
+      "salary": 34248,
+      "stock": 0
+     },
+     "total": 2137451,
+     "tsr100": 107.01
+    },
+    {
+     "cap": 1020806245,
+     "check": "Summary Compensation Table row reconciles",
+     "fy_end": "2025-12-31",
+     "sct": {
+      "bonus": 0,
+      "incentive": 0,
+      "other": 2970730,
+      "salary": 34248,
+      "stock": 0
+     },
+     "total": 3004978,
+     "tsr100": 324.81
+    }
+   ]
+  }
+ }
+}
