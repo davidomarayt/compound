@@ -15,6 +15,28 @@
     - {label: "Quarter-final exit", amount: 40000, count: 4}
     - {label: "First-round exit", amount: 25000, count: 8}
     - {label: "High break", amount: 15000, count: 1}
+  notes:
+    - The 2027 figures are scheduled. Earlier years are for the tournament as played, so the 2026 line is the January 2026 edition.
+  history:
+    - {year: "2017", total: 600000, winner: 200000, champion: "Ronnie O'Sullivan", basis: reported}
+    - {year: "2018", total: 600000, winner: 200000, champion: "Mark Allen", basis: reported}
+    - {year: "2019", total: 600000, winner: 200000, champion: "Judd Trump", basis: reported}
+    - {year: "2020", total: 725000, winner: 250000, champion: "Stuart Bingham", basis: reported}
+    - {year: "2021", total: 725000, winner: 250000, champion: "Yan Bingtao", basis: reported}
+    - {year: "2022", total: 725000, winner: 250000, champion: "Neil Robertson", basis: reported}
+    - {year: "2023", total: 725000, winner: 250000, champion: "Judd Trump", basis: reported}
+    - {year: "2024", total: 725000, winner: 250000, champion: "Ronnie O'Sullivan", basis: reported}
+    - {year: "2025", total: 1015000, winner: 350000, champion: "Shaun Murphy", basis: reported}
+    - {year: "2026", total: 1015000, winner: 350000, champion: "Kyren Wilson", basis: reported}
+  history_sources:
+    - {title: "Salary Sport, Masters snooker prize money by year", url: "https://salarysport.com/snooker/masters/prize-money/"}
+    - {title: "Wikipedia, Masters (snooker) winners", url: "https://en.wikipedia.org/wiki/Masters_(snooker)"}
+    - {title: "Wikipedia, 2017 Masters (snooker)", url: "https://en.wikipedia.org/wiki/2017_Masters_(snooker)"}
+    - {title: "Wikipedia, 2019 Masters (snooker)", url: "https://en.wikipedia.org/wiki/2019_Masters_(snooker)"}
+    - {title: "Wikipedia, 2022 Masters (snooker)", url: "https://en.wikipedia.org/wiki/2022_Masters_(snooker)"}
+    - {title: "Wikipedia, 2025 Masters (snooker)", url: "https://en.wikipedia.org/wiki/2025_Masters_(snooker)"}
+    - {title: "Wikipedia, 2026 Masters (snooker)", url: "https://en.wikipedia.org/wiki/2026_Masters_(snooker)"}
+    - {title: "World Snooker Tour, Masters prize money increases to over £1 million", url: "https://www.wst.tv/news/2024/april/24/masters-prize-money-increases-to--1-million"}
   sources:
     - {title: "World Snooker, Masters tournament page", url: "https://www.worldsnooker.com/tournaments/masters/"}
     - {title: "World Snooker Tour, The Masters", url: "https://www.wst.tv/themasters/"}
