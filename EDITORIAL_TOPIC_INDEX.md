@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 811 published articles and guides, 69 tools,
+**Included:** 812 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -190,6 +190,7 @@ For the complete register (including 510+ company profiles), open
 - [Energy Affordability Plan: What Households Get Now and What Is Still a Promise](https://compound.ie/news/ireland-energy-affordability-action-plan-2026/) — **Wealth**
 - [Epic Drops Blueprints From Unreal Engine 6: Who Pays for the AI Migration?](https://compound.ie/wealth/epic-games-unreal-engine-6-blueprints-ai-conversion-economics/) — **Wealth**
 - [Escitalopram: what changes should I report in the first weeks?](https://compound.ie/health/medicines/escitalopram/) — **Health**
+- [EU Parliament votes to soften the 2035 combustion car phase-out. What actually changes?](https://compound.ie/news/eu-parliament-vote-2035-combustion-car-phase-out/) — **Wealth**
 - [EU Rwanda Deportation Centre: What Will the Return Hub Actually Cost?](https://compound.ie/news/eu-rwanda-deportation-centre-cost-2026/) — **Wealth**
 - [EV vs Petrol vs Diesel in Ireland: Which Is Cheapest to Own?](https://compound.ie/wealth/ev-vs-petrol-vs-diesel-ireland/) — **Wealth**
 - [Executor of a Will in Ireland: Duties & Responsibilities](https://compound.ie/wealth/executor-of-a-will-ireland/) — **Wealth**
