@@ -1,5 +1,7 @@
 ---
 title: "Health Insurance Cost Comparison Calculator Ireland"
+seo_title: "Compare Health Insurance Ireland: Plan Cost Calculator (Free)"
+meta_description: "Compare two Irish health insurance plans by total yearly cost: premium, hospital excess, shortfalls and outpatient refunds. Then check live plans on the HIA tool."
 ---
 <article class="it26" data-i-calculator="health">
 <header class="it26-head"><nav class="it26-crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/insurance/">Insurance</a> / <a href="/tools/">Tools</a></nav><p class="eyebrow">FREE IRISH INSURANCE CALCULATOR · UPDATED 11 OCTOBER 2026</p><h1>Health Insurance Cost Comparison Calculator Ireland</h1><p class="it26-lede">Compare two health-insurance policy scenarios using your own premiums, excesses and expected claim reimbursements—without claiming to reproduce live insurer policy data.</p><div class="it26-pills"><span>No account or registration</span><span>Inputs stay in your browser</span><span>Transparent scenario arithmetic</span></div></header>

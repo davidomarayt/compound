@@ -1,5 +1,7 @@
 ---
 title: "Home Insurance Rebuild Cost Calculator Ireland"
+seo_title: "House Rebuild Cost Calculator Ireland: How Much to Insure For"
+meta_description: "Not sure how much to insure your house for? Estimate rebuilding cost from floor area and a €/m² rate, check for underinsurance and find the SCSI rate guide."
 ---
 <article class="it26" data-i-calculator="home">
 <header class="it26-head"><nav class="it26-crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/insurance/">Insurance</a> / <a href="/tools/">Tools</a></nav><p class="eyebrow">FREE IRISH INSURANCE CALCULATOR · UPDATED 11 OCTOBER 2026</p><h1>Home Insurance Rebuild Cost Calculator Ireland</h1><p class="it26-lede">Work from floor area and a rebuilding-cost rate to estimate a buildings sum insured—then compare it with your current home insurance cover.</p><div class="it26-pills"><span>No account or registration</span><span>Inputs stay in your browser</span><span>Transparent scenario arithmetic</span></div></header>
@@ -18,6 +20,7 @@ title: "Home Insurance Rebuild Cost Calculator Ireland"
 </div>
 <div class="it26-explanation">
 <h2 id="how-much-should-you-insure-your-house-for-in-ireland">How much should you insure your house for in Ireland?</h2>
+<p><strong>Quick answer:</strong> insure your home for what it would cost to rebuild, not for what it would sell for. Multiply your floor area by a current rebuilding rate per square metre, add any costs that rate leaves out, and compare the result with the buildings sum insured on your policy schedule. The calculator above does that arithmetic. For the rate itself, use the <a href="https://scsi.ie/consumer/build/calculator/" rel="noopener">SCSI House Rebuild Calculator</a> or a professional assessment.</p>
 <p>Buildings insurance normally protects the cost of rebuilding an insured structure after an eligible event, subject to the insurer's terms. The sale price of a house can reflect land, location, scarcity and market sentiment; those are not the same as construction and reinstatement cost.</p>
 <p>The <strong>Society of Chartered Surveyors Ireland (SCSI)</strong> publishes a <a href="https://scsi.ie/consumer/build/calculator/" rel="noopener">House Rebuild Calculator and rate guide</a>. Its 2025/26 guidance gives region-specific rates for standard estate-type homes, with important exclusions. The guide was published on 4 November 2025. The rates are not designed for every dwelling.</p>
 <h3 id="how-the-arithmetic-works">How the arithmetic works</h3>
@@ -41,6 +44,12 @@ title: "Home Insurance Rebuild Cost Calculator Ireland"
 <li>Keep supporting calculations and valuations with your documents.</li>
 </ol>
 <h2 id="faq">FAQ</h2>
+<h3 id="how-do-i-calculate-the-rebuild-cost-of-my-house">How do I calculate the rebuild cost of my house?</h3>
+<p>Measure the total floor area across all storeys, choose a rebuilding rate per square metre from a published or professional source, then add costs the rate does not include, such as demolition and outbuildings. Enter those figures above, then compare the total with the buildings sum insured on your policy.</p>
+<h3 id="what-happens-if-my-home-is-underinsured">What happens if my home is underinsured?</h3>
+<p>Some policies apply an average clause, which can reduce a claim in proportion to the shortfall. Check the wording of your own policy, or ask your insurer or broker how it treats underinsurance.</p>
+<h3 id="how-often-should-i-review-my-buildings-sum-insured">How often should I review my buildings sum insured?</h3>
+<p>Review it every year, after renovations or extensions, and when construction costs change. A change in your house's market price does not tell you how its rebuilding cost has changed.</p>
 <h3 id="is-rebuilding-cost-the-same-as-a-propertys-selling-price">Is rebuilding cost the same as a property's selling price?</h3>
 <p>No. The sale price can include land and market demand, whereas buildings insurance focuses on rebuilding an insured structure.</p>
 <h3 id="can-i-use-scsi-rates-for-a-rural-oneoff-house">Can I use SCSI rates for a rural one-off house?</h3>

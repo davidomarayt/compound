@@ -1,6 +1,6 @@
 ---
 title: "State Pension in Ireland: Rates, PRSI Rules & How to Qualify"
-seo_title: "State Pension Ireland 2026: Rates, PRSI Rules & Eligibility"
+seo_title: "State Pension Ireland: 2026 & 2027 Rates, PRSI Rules & Eligibility"
 slug: state-pension-ireland
 pillar: wealth
 draft: false

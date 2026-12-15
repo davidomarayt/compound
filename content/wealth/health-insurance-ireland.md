@@ -1,6 +1,6 @@
 ---
 title: 'Health Insurance in Ireland: Costs, Cover & How to Choose a Plan'
-seo_title: 'Health Insurance Renewal Ireland 2027: Compare Plans & Costs'
+seo_title: 'Health Insurance Ireland 2027: Costs, Compare Plans & Switch'
 slug: health-insurance-ireland
 pillar: wealth
 draft: false
@@ -10,7 +10,7 @@ reviewed: 2026-11-11
 research_checked: 2026-12-06
 approved_by: David O’Mara — approved the linked renewal-comparison draft on 11 November 2026
 summary: 'A complete guide to private health insurance in Ireland: current costs, Vhi, Laya, Irish Life Health and Level Health, waiting periods, Lifetime Community Rating, tax relief, switching and how to compare plans properly.'
-meta_description: Renewing Irish health insurance in December or January 2027? Compare annual premiums, hospital cover, excesses, waiting periods and switching costs before renewing.
+meta_description: How much is health insurance in Ireland? The HIA puts the average adult premium near €1,950 a year. Compare plans, excesses and switching before you renew.
 tags:
 - health-insurance
 - private-health-insurance
@@ -82,6 +82,12 @@ social_image: /static/images/evergreen/health-insurance-ireland.jpg
 Private health insurance is one of the biggest recurring household bills in Ireland — and one of the easiest to renew without checking whether the cover still suits you.
 
 That matters more in 2026 because prices and benefits are moving at the same time.
+
+**Quick answers**
+
+- **How much is health insurance in Ireland?** The Health Insurance Authority (HIA) figures for Q2 2026 put the weighted average adult premium at about **€1,950 a year**. Your price depends on the plan, your age and who is covered.
+- **How do I compare plans?** Use the independent [HIA comparison tool](https://www.hia.ie/health-insurance-comparison) for live plans and benefits, then test your two shortlisted plans in our [Health Insurance Cost Comparison Calculator](/health-insurance-cost-comparison-calculator/).
+- **Is it worth switching?** Compare like for like on hospital access, excess and outpatient limits, not just the premium. The worked example below shows how a cheaper plan can cost more after one admission.
 
 ## Renewing health insurance in December 2026 or January 2027?
 

@@ -1,13 +1,13 @@
 ---
 title: 'How much do Wegovy, Mounjaro and Ozempic cost in Ireland?'
-seo_title: "Mounjaro, Wegovy & Ozempic Cost Ireland | Pens and Tablets"
+seo_title: "Ozempic Price Ireland: Cost of Ozempic, Wegovy & Mounjaro"
 slug: wegovy-mounjaro-ozempic-cost-ireland
 pillar: health
 date: '2026-09-14'
 reviewed: '2026-09-23'
 draft: false
 summary: 'The starting price is only part of the bill. An Irish guide to pharmacy prices, dose changes, public funding and the cost of staying on treatment.'
-meta_description: "Compare dated Irish pharmacy price examples for Mounjaro, Wegovy and Ozempic by strength, four-week costs, annual budgets and HSE reimbursement."
+meta_description: "How much is Ozempic in Ireland? Dated pharmacy price examples for Ozempic, Wegovy and Mounjaro, four-week and yearly costs, and what the HSE covers."
 tags: [glp-1, obesity, medicines, irish-healthcare]
 image: /static/images/glp1-cost-illustration.png
 image_alt: 'Editorial illustration of an unbranded capped injection pen, medicine carton, receipt and euro coins.'

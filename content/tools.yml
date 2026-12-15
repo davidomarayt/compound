@@ -1,6 +1,7 @@
 tools:
   - slug: mortgage-calculator
     title: Mortgage Calculator Ireland
+    seo_title: "Mortgage Calculator Ireland: Monthly Repayments & Total Interest"
     category: Mortgages & Home Buying
     formula: mortgage
     summary: Estimate monthly mortgage repayments, total interest and the total amount repaid over the term.
