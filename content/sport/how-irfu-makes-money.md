@@ -7,7 +7,7 @@ sport_category: "rugby"
 canonical_path: "/sport/rugby/how-irfu-makes-money/"
 publication_status: "published"
 date: "2026-12-10"
-research_checked: "2026-12-10"
+research_checked: "2026-12-15"
 editorial_review_status: "pending"
 summary: "The IRFU reported €108.4m of union income and a €1.47m surplus for 2025/26. International fixtures drove revenue, while the accounts show the costs, cash position and pressure on provincial income."
 meta_description: "IRFU 2025/26 accounts: €108.4m income, €1.47m surplus, €71.3m cash and investments, no debt and €50.8m professional game costs. See the breakdown."
@@ -24,6 +24,8 @@ sources:
   url: "https://cdn.irishrugby.ie/sites/default/files/2026-05/IRFU-Financial-Report-2024_25.pdf"
 - title: "IRFU annual reports index"
   url: "https://www.irishrugby.ie/irfu/annual-reports"
+- title: "Houses of the Oireachtas — Financial Resolution No. 8, ring-fenced IRFU women's and girls' rugby funding, 7 October 2026"
+  url: "https://prelive.oireachtas.ie/en/debates/debate/dail/2026-10-07/20/"
 - title: "Cover photograph and licence"
   url: "https://commons.wikimedia.org/wiki/File:Ireland_rugby_team_at_the_Aviva_Stadium.jpg"
 ---
@@ -95,6 +97,15 @@ For an example of supporter spending, read [Six Nations Ireland ticket prices fo
 
 *Cover: Archival Ireland rugby team photograph at the Aviva Stadium, 11 February 2011. William Murphy / Wikimedia Commons, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/); resized/cropped under the same licence. [Original photo](https://commons.wikimedia.org/wiki/File:Ireland_rugby_team_at_the_Aviva_Stadium.jpg).*
 
+## Budget 2027 adds a ring-fenced €500,000 for women's and girls' rugby
+
+The Government also announced a **€500,000 ring-fenced allocation for the IRFU** to support its work developing women's and girls' rugby across Ireland. The Minister of State outlined the provision during the Dáil debate on Budget 2027 on 7 October 2026.
+
+This is a future public-funding commitment, not income included in the IRFU's audited year ended 31 July 2026. It should therefore not be added to the €108.375 million of 2025/26 union income or treated as a confirmed cash receipt in that financial year.
+
+The funding sits alongside Sport Ireland's wider 2027 allocation and the increase in support for national governing bodies. The IRFU's audited accounts remain the right source for its historic income and expenditure; the Budget announcement describes a separate, forward-looking policy allocation.
+
+*Source: Minister of State for Sport, Dáil Éireann debate on Financial Resolution No. 8, 7 October 2026. The €500,000 is a budget allocation for the stated development purpose, not a disclosed payment to individual players.*
 ## Related reading
 
 - [How Much Do Irish Rugby Players Earn? Central Contracts Explained](/sport/rugby/irish-rugby-player-salaries-central-contracts/)
