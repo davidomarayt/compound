@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 819 published articles and guides, 69 tools,
+**Included:** 820 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -528,6 +528,7 @@ For the complete register (including 510+ company profiles), open
 - [Planning Objections & Submissions in Ireland: How to Comment on an Application](https://compound.ie/wealth/planning-objections-submissions-ireland/) — **Wealth**
 - [Planning Permission in Ireland: The Complete Guide](https://compound.ie/wealth/planning-permission-ireland/) — **Wealth**
 - [Plug-in solar in Ireland: when it could arrive and what it could save](https://compound.ie/news/plug-in-solar-ireland/) — **Wealth**
+- [PNC Championship 2026 Prize Money: $1.085m Purse and Payout for Every Team](https://compound.ie/sport/golf/pnc-championship-prize-money-2026/) — **Sport**
 - [Pregabalin: what should I record before a review?](https://compound.ie/health/medicines/pregabalin/) — **Health**
 - [Pregnancy week by week in Ireland: GP, hospital and scan schedule](https://compound.ie/health/pregnancy-week-by-week-ireland-appointments/) — **Health**
 - [Premier League club revenues in 2026: which English football clubs make the most money?](https://compound.ie/sport/football/premier-league-club-revenues-2026/) — **Sport**
