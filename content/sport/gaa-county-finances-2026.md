@@ -7,7 +7,7 @@ sport_category: "gaa"
 canonical_path: "/sport/gaa/gaa-county-finances-2026/"
 publication_status: "published"
 date: "2026-12-10"
-research_checked: "2026-12-10"
+research_checked: "2026-12-15"
 editorial_review_status: "pending"
 summary: "Cork, Donegal and Kerry provide an early look at 2026 county finances, with reported revenue, surplus, borrowing and stadium debt."
 meta_description: "Cork’s convention report and Donegal’s treasurer figures provide a first look at 2026 county finances, including revenue, profitability, cash and stadium debt."
@@ -30,6 +30,8 @@ sources:
   url: "https://www.gaa.ie/api/images/image/upload/t_q-best/prd/vbixfzsvoglf5qnvh4yf.pdf"
 - title: "GAA — 83 cent of every euro reinvested, 11 February 2026"
   url: "https://www.gaa.ie/article/gaa-reinvests-83-cent-of-every-euro-generated-into-development-of-association"
+- title: "Houses of the Oireachtas — Budget Statement 2027, intercounty Gaelic games player funding, 6 October 2026"
+  url: "https://prelive.oireachtas.ie/en/debates/debate/dail/2026-10-06/3/"
 - title: "Cover photograph and licence"
   url: "https://commons.wikimedia.org/wiki/File:P%C3%A1irc_U%C3%AD_Chaoimh.jpg"
 ---
@@ -123,6 +125,17 @@ See [Compound’s GAA finance desk](/sport/gaa/) for further county and club fin
 
 *Cover: Páirc Uí Chaoimh in Cork, photographed on 28 July 2017, an archival view of the stadium. Charlesolivercork / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); resized archival photograph, 28 July 2017. [Original photo](https://commons.wikimedia.org/wiki/File:P%C3%A1irc_U%C3%AD_Chaoimh.jpg).*
 
+## Budget 2027: an additional €1 million for intercounty Gaelic games players
+
+The Government's Budget 2027 statement includes **an additional €1 million for intercounty Gaelic games players**, alongside a separate €1 million ring-fenced for the Hurling and Camogie Academy initiative. The Minister said the player funding would support the Gaelic Players Association.
+
+These are national policy allocations for 2027, not county-board revenue, player salaries or a payment made directly to every intercounty player. The route through the relevant sporting bodies and the eventual distribution of support should be distinguished from the turnover and surplus figures in the county accounts above.
+
+The announcement adds context to the financial pressures facing counties: county boards fund teams, coaching, travel and development, while player-support policy and national grants are handled through separate structures. It should not be added to a county's reported income unless that county's own accounts record a corresponding grant.
+
+For the wider public-spending picture, see [Irish Sports Funding in 2027](/sport/business/irish-sports-funding-2027/).
+
+*Source: Government Budget Statement 2027, Dáil Éireann, 6 October 2026. This is an announced additional allocation, not a county-level audited receipt.*
 ## Related reading
 
 - [How Much Does It Cost to Run a GAA County Team?](/sport/gaa/cost-of-running-gaa-county-team/)
