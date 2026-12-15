@@ -13,6 +13,7 @@ from html import escape
 import yaml
 
 HUB_URL = "/people/"
+PVP_URL = "/people/pay-vs-performance/"
 PROFILE_PREFIX = "/stocks/profile/"
 SEC_PVP = "https://www.sec.gov/rules-regulations/2022/08/s7-2015-02"
 SECTIONS = (("salary", "Salary"), ("bonus", "Bonus"), ("stock", "Stock awards"), ("option", "Option awards"),
@@ -164,6 +165,108 @@ def insider_faqs(p: dict) -> list[tuple[str, str]]:
     return out
 
 
+def performance(years: list[dict], tsr: dict[str, float], shared: set = frozenset()) -> dict:
+    """One-year shareholder return for the latest pay year, from the filing's own $100-invested values.
+
+    return = value at this year end / value at the previous year end - 1. Both values come from the
+    same pay-versus-performance table, so they share one starting point.
+    """
+    lat = years[-1]
+    ends = sorted(tsr)
+    out = {"tsr1y": None, "tsr_from": None, "pay_change": None}
+    if lat["fy_end"] in ends:
+        i = ends.index(lat["fy_end"])
+        if i > 0 and tsr[ends[i - 1]] > 0:
+            out["tsr1y"] = round(100 * (tsr[ends[i]] / tsr[ends[i - 1]] - 1), 1)
+            out["tsr_from"] = ends[i - 1]
+    if len(years) > 1 and years[-2]["fy_end"] not in shared:  # skip a part year shared with a predecessor
+        prev = years[-2]
+        if 300 <= (date.fromisoformat(lat["fy_end"]) - date.fromisoformat(prev["fy_end"])).days <= 400:
+            out["pay_change"] = round(100 * (lat["total"] / prev["total"] - 1), 1)
+    return out
+
+
+def pct(v: float) -> str:
+    if v is None:
+        return "–"
+    return f"{v:+.1f}%" if 0 < abs(v) < 1 else f"{'+' if v > 0 else ''}{v:.0f}%"
+
+
+def scatter(people: list[dict], uid: str = "pvp") -> str:
+    """Server-rendered SVG: x = one-year shareholder return, y = total reported pay."""
+    w, h, left, right, top, bottom = 760, 440, 66, 24, 24, 52
+    xs = [p["tsr1y"] for p in people]
+    lo, hi = min(-50, (min(xs) // 25) * 25), max(50, (max(xs) // 25 + 1) * 25)
+    peak = max(p["latest"]["total"] for p in people)
+    step = _nice_step(peak / 5)
+    ymax = step * (int(peak / step) + 1)
+    iw, ih = w - left - right, h - top - bottom
+    X = lambda v: left + iw * (v - lo) / (hi - lo)
+    Y = lambda v: top + ih * (1 - v / ymax)
+    out = [f'<svg class="pp-scatter" viewBox="0 0 {w} {h}" role="img" aria-labelledby="{uid}-t {uid}-d">',
+           f'<title id="{uid}-t">CEO total pay against one-year shareholder return</title>',
+           f'<desc id="{uid}-d">' + "; ".join(f'{p["name"]} ({p["company"]}): pay {usd_m(p["latest"]["total"])}, shareholder return {pct(p["tsr1y"])}' for p in people) + ".</desc>"]
+    for k in range(int(ymax / step) + 1):
+        v = step * k
+        out.append(f'<line x1="{left}" x2="{w - right}" y1="{Y(v):.1f}" y2="{Y(v):.1f}" class="pp-grid"/>'
+                   f'<text x="{left - 8}" y="{Y(v) + 4:.1f}" text-anchor="end" class="pp-axis">{"$0" if not v else usd_short(v)}</text>')
+    v = lo
+    while v <= hi:
+        out.append(f'<line x1="{X(v):.1f}" x2="{X(v):.1f}" y1="{top}" y2="{top + ih}" class="pp-grid{" pp-zero" if v == 0 else ""}"/>'
+                   f'<text x="{X(v):.1f}" y="{top + ih + 18}" text-anchor="middle" class="pp-axis">{pct(v) if v else "0%"}</text>')
+        v += 25 if hi - lo <= 200 else 50
+    out.append(f'<text x="{left + iw / 2:.1f}" y="{h - 8}" text-anchor="middle" class="pp-axis">One-year shareholder return</text>')
+    ranked = sorted(people, key=lambda p: -p["latest"]["total"])
+    labelled = {p["slug"] for p in ranked[:6]} | {p["slug"] for p in sorted(people, key=lambda p: p["tsr1y"])[:3]} \
+        | {p["slug"] for p in sorted(people, key=lambda p: -p["tsr1y"])[:2]}
+    for p in people:
+        x, y = X(p["tsr1y"]), Y(p["latest"]["total"])
+        cls = "pp-dot pp-dot-neg" if p["tsr1y"] < 0 else "pp-dot"
+        out.append(f'<a href="{p["url"]}"><circle cx="{x:.1f}" cy="{y:.1f}" r="6" class="{cls}"><title>{escape(p["name"])}, {escape(p["company"])}: '
+                   f'{usd_m(p["latest"]["total"])}, return {pct(p["tsr1y"])}</title></circle></a>')
+        if p["slug"] in labelled:
+            anchor = "end" if x > left + iw * 0.8 else "start"
+            dx = -9 if anchor == "end" else 9
+            out.append(f'<text x="{x + dx:.1f}" y="{y + 4:.1f}" text-anchor="{anchor}" class="pp-label">{escape(p["name"].split()[-1])}</text>')
+    out.append("</svg>")
+    return "".join(out)
+
+
+def pvp_summary(people: list[dict]) -> dict:
+    rows = [p for p in people if p["tsr1y"] is not None]
+    rows.sort(key=lambda p: -p["latest"]["total"])
+    up_down = [p for p in rows if p["pay_change"] is not None and p["pay_change"] > 0 and p["tsr1y"] < 0]
+    down_up = [p for p in rows if p["pay_change"] is not None and p["pay_change"] < 0 and p["tsr1y"] > 0]
+    neg = [p for p in rows if p["tsr1y"] < 0]
+    top10 = rows[:10]
+    med = lambda vals: sorted(vals)[len(vals) // 2]
+    return {"url": PVP_URL, "rows": rows, "count": len(rows), "chart": scatter(rows) if len(rows) > 2 else "",
+            "pay_up_shares_down": up_down, "pay_down_shares_up": down_up, "negative": neg,
+            "top10_median_return": med([p["tsr1y"] for p in top10]) if top10 else None,
+            "rest_median_return": med([p["tsr1y"] for p in rows[10:]]) if len(rows) > 10 else None,
+            "best": max(rows, key=lambda p: p["tsr1y"]), "worst": min(rows, key=lambda p: p["tsr1y"])}
+
+
+def pvp_faqs(pvp: dict, checked: str) -> list[tuple[str, str]]:
+    out = [("Does CEO pay follow share price performance?",
+            f"Not closely in a single year. Of the {pvp['count']} chief executives here, {len(pvp['negative'])} ran companies whose shareholders lost money in "
+            f"the latest fiscal year, and {len(pvp['pay_up_shares_down'])} of those with two verified years got a pay rise anyway. Most pay is stock granted at the "
+            "start of a multi-year period, so it reflects what the board expects, not what happened that year.")]
+    if pvp["top10_median_return"] is not None and pvp["rest_median_return"] is not None:
+        out.append(("Do the best-paid CEOs deliver the best returns?",
+                    f"The median one-year return for the ten best-paid chief executives here was {pct(pvp['top10_median_return'])}, "
+                    f"against {pct(pvp['rest_median_return'])} for the rest. That compares single years only."))
+    out += [("How is the shareholder return worked out?",
+             "Each company's proxy statement shows what $100 invested in its shares at a fixed start date was worth at the end of each fiscal year, "
+             "with dividends reinvested. We divide the latest year-end value by the year before to get the one-year return. Some filings round the "
+             "$100 values to whole dollars, so small returns are approximate."),
+            ("Why do the years differ between companies?",
+             "Each company uses its own fiscal year. Nvidia's ends in January and Microsoft's in June, for example, so the returns cover different 12-month periods."),
+            ("Where do these figures come from?",
+             f"Pay and shareholder return both come from each company's latest proxy statement filed with the SEC. Last checked {fy_label(checked)}.")]
+    return out
+
+
 def hub_faqs(hub: dict) -> list[tuple[str, str]]:
     top = hub["people"][0]
     lo = hub["people"][-1]
@@ -189,6 +292,14 @@ def load_people(content, articles, stock_urls: set[str], profile_urls: set[str])
         return None
     pay = json.loads(pay_path.read_text(encoding="utf-8"))
     checked = pay["checked"]
+    raw_path = folder / "raw-pay.json"
+    tsr_by_ticker: dict[str, dict[str, float]] = {}
+    shared_years: dict[str, set] = {}  # fiscal years with more than one chief executive
+    if raw_path.is_file():
+        for t, rec in json.loads(raw_path.read_text(encoding="utf-8")).items():
+            tsr_by_ticker[t] = {r["fy_end"]: r["tsr100"] for r in rec["rows"] if r.get("tsr100")}
+            ends = [r["fy_end"] for r in rec["rows"] if r.get("member")]
+            shared_years[t] = {e for e in ends if ends.count(e) > 1}
     ins_path = folder / "insider.json"
     insider_raw = json.loads(ins_path.read_text(encoding="utf-8")) if ins_path.is_file() else {}
     roster = yaml.safe_load(roster_path.read_text(encoding="utf-8"))
@@ -215,6 +326,8 @@ def load_people(content, articles, stock_urls: set[str], profile_urls: set[str])
         # columns of the pay breakdown that exist for at least one verified year
         p["cols"] = [(k, label) for k, label in SECTIONS if any(y["sct"] and y["sct"].get(k) is not None for y in years)]
         p["chart"] = bar_chart(years, f"{r['name']} total reported pay by fiscal year", r["slug"]) if len(years) > 1 else ""
+        perf = performance(years, tsr_by_ticker.get(r["ticker"], {}), shared_years.get(r["ticker"], set()))
+        p.update(perf)
         p["insider"] = insider_summary(insider_raw.get(r["slug"]))
         p["faqs"] = person_faqs(p, checked)
         if p["insider"]:
@@ -233,13 +346,15 @@ def load_people(content, articles, stock_urls: set[str], profile_urls: set[str])
         p["rank"] = i
     hub = {"url": HUB_URL, "checked": checked, "people": ranked, "count": len(ranked)}
     hub["faqs"] = hub_faqs(hub)
+    hub["pvp"] = pvp_summary(ranked)
+    hub["pvp"]["faqs"] = pvp_faqs(hub["pvp"], checked) if hub["pvp"]["count"] else []
     hub["by_company"] = sorted(ranked, key=lambda p: p["company"].casefold())
     hub["median"] = sorted(p["latest"]["total"] for p in ranked)[len(ranked) // 2]
     return hub
 
 
 def people_schema(hub: dict, site_url: str, url: str, title: str, faqs=None, person: dict | None = None) -> dict:
-    crumbs = [("Home", "/"), ("CEO pay", HUB_URL)] + ([(person["name"], url)] if person else [])
+    crumbs = [("Home", "/"), ("CEO pay", HUB_URL)] + ([(person["name"], url)] if person else []) + ([(title, url)] if url == PVP_URL else [])
     graph = []
     if faqs:
         graph.append({"@type": "FAQPage", "mainEntity": [

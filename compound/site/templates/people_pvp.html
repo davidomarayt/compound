@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% set pvp = hub.pvp %}
+{% block head_title %}CEO Pay vs Performance: Are Top CEOs Worth It? | Compound{% endblock %}
+{% block meta %}<meta name="description" content="CEO pay against shareholder returns for {{ pvp.count }} US chief executives. Who got paid most, whose shareholders lost money, and who got a rise anyway. From SEC filings.">{% endblock %}
+{% block head %}
+<link rel="canonical" href="{{ site_url }}{{ pvp.url }}">
+<meta property="og:type" content="website"><meta property="og:title" content="CEO pay vs performance | Compound"><meta property="og:description" content="{{ pvp.count }} CEOs: pay against one-year shareholder return, from SEC filings."><meta property="og:url" content="{{ site_url }}{{ pvp.url }}"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{{ schema|tojson }}</script>
+{% endblock %}
+{% block post_styles %}<link rel="stylesheet" href="/static/funding.css?v=4"><link rel="stylesheet" href="/static/people.css?v=2">{% endblock %}
+{% block content %}
+<nav class="breadcrumbs fd-breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="{{ hub.url }}">CEO pay</a><span aria-hidden="true">/</span><span>Pay vs performance</span></nav>
+<article class="fd-page">
+<header class="fd-hero"><p class="fd-eyebrow">CEO pay tracker</p><h1>CEO pay vs performance</h1>
+<p class="fd-answer">{{ pvp.rows[0].name }} was the best-paid chief executive here, with {{ pvp.rows[0].latest.total|usd_m }} as {{ pvp.rows[0].company }} returned {{ pvp.rows[0].tsr1y|pct }} to shareholders. {{ pvp.negative|length }} of the {{ pvp.count }} CEOs ran companies whose shareholders lost money that year{% if pvp.pay_up_shares_down %}, and {{ pvp.pay_up_shares_down|length }} of them still got a pay rise{% endif %}. Every figure comes from the companies' own SEC filings.</p>
+<p class="fd-meta">Last checked {{ hub.checked_date|long_date }} · <a href="#method">How this is worked out</a></p></header>
+<ul class="fd-cards">
+<li class="fd-card fd-card-main"><span class="fd-card-label">Best return</span><strong>{{ pvp.best.tsr1y|pct }}</strong><span class="fd-card-sub">{{ pvp.best.company }} ({{ pvp.best.name }}, paid {{ pvp.best.latest.total|usd_m }})</span></li>
+<li class="fd-card"><span class="fd-card-label">Worst return</span><strong>{{ pvp.worst.tsr1y|pct }}</strong><span class="fd-card-sub">{{ pvp.worst.company }} ({{ pvp.worst.name }}, paid {{ pvp.worst.latest.total|usd_m }})</span></li>
+{% if pvp.top10_median_return is not none %}<li class="fd-card"><span class="fd-card-label">Median return, 10 best-paid</span><strong>{{ pvp.top10_median_return|pct }}</strong><span class="fd-card-sub">vs {{ pvp.rest_median_return|pct }} for the rest</span></li>{% endif %}
+</ul>
+{% if pvp.chart %}<section class="fd-section" id="chart"><h2>Pay against shareholder return</h2>
+<p class="fd-lede">Each dot is one chief executive: higher means more pay, further right means a better year for shareholders. Red dots are companies whose shareholders lost money.</p>
+<figure class="fd-figure">{{ pvp.chart|safe }}</figure>
+<p class="fd-note">Total reported pay for the latest fiscal year in each company's proxy statement, against that company's shareholder return over the same fiscal year. Tap a dot to open that CEO's page.</p></section>{% endif %}
+{% if pvp.pay_up_shares_down %}<section class="fd-section" id="pay-up-shares-down"><h2>Pay went up, shares went down</h2>
+<p class="fd-lede">These chief executives were paid more than the year before while their shareholders lost money.</p>
+<div class="fd-table-wrap"><table class="fd-table"><thead><tr><th scope="col">Chief executive</th><th scope="col">Company</th><th scope="col" class="num">Pay</th><th scope="col" class="num">Pay change</th><th scope="col" class="num">Shareholder return</th></tr></thead><tbody>{% for p in pvp.pay_up_shares_down %}<tr><th scope="row"><a href="{{ p.url }}">{{ p.name }}</a></th><td>{{ p.company }}</td><td class="num">{{ p.latest.total|usd_m }}</td><td class="num pp-up">{{ p.pay_change|pct }}</td><td class="num pp-down">{{ p.tsr1y|pct }}</td></tr>{% endfor %}</tbody></table></div></section>{% endif %}
+{% if pvp.pay_down_shares_up %}<section class="fd-section"><h2>Pay went down, shares went up</h2>
+<div class="fd-table-wrap"><table class="fd-table"><thead><tr><th scope="col">Chief executive</th><th scope="col">Company</th><th scope="col" class="num">Pay</th><th scope="col" class="num">Pay change</th><th scope="col" class="num">Shareholder return</th></tr></thead><tbody>{% for p in pvp.pay_down_shares_up %}<tr><th scope="row"><a href="{{ p.url }}">{{ p.name }}</a></th><td>{{ p.company }}</td><td class="num">{{ p.latest.total|usd_m }}</td><td class="num pp-down">{{ p.pay_change|pct }}</td><td class="num pp-up">{{ p.tsr1y|pct }}</td></tr>{% endfor %}</tbody></table></div>
+<p class="fd-note">A pay fall usually means a large stock award landed in the year before, not a cut for performance.</p></section>{% endif %}
+<section class="fd-section" id="table"><h2>Every CEO: pay and shareholder return</h2>
+<div class="fd-table-wrap"><table class="fd-table"><thead><tr><th scope="col">Chief executive</th><th scope="col">Company</th><th scope="col">Year ended</th><th scope="col" class="num">Total pay</th><th scope="col" class="num">Pay change</th><th scope="col" class="num">Shareholder return</th></tr></thead><tbody>{% for p in pvp.rows %}<tr><th scope="row"><a href="{{ p.url }}">{{ p.name }}</a></th><td>{{ p.company }}</td><td>{{ p.latest.fy_end|fy_label }}</td><td class="num">{{ p.latest.total|usd }}</td><td class="num">{{ p.pay_change|pct }}</td><td class="num {{ 'pp-down' if p.tsr1y < 0 else 'pp-up' }}">{{ p.tsr1y|pct }}</td></tr>{% endfor %}</tbody></table></div>
+<p class="fd-note">Sorted by total pay. A dash in pay change means the previous year could not be verified against the filing.</p></section>
+<section class="fd-section"><h2>Frequently asked questions</h2>
+<div class="fd-faq">{% for q, a in pvp.faqs %}<details{% if loop.first %} open{% endif %}><summary>{{ q }}</summary><p>{{ a }}</p></details>{% endfor %}</div></section>
+<section class="fd-section" id="method"><h2>How this is worked out</h2>
+<div class="fd-notes"><p><strong>Pay</strong> is the Summary Compensation Table total for the latest fiscal year in each company's proxy statement (SEC form DEF 14A). Stock awards are valued when granted, so one large award can dominate a year.</p>
+<p><strong>Shareholder return</strong> comes from the same filing's pay-versus-performance table, which shows what $100 invested at a fixed date was worth at each year end, with dividends reinvested. We divide the latest value by the previous year's. Some filings round those values to whole dollars, so returns near zero are approximate.</p>
+<p><strong>Limits.</strong> One year is a short window for judging pay that is mostly long-term stock. Companies' fiscal years differ. CEOs whose latest year or the year before it could not be verified are left out. <a href="{{ hub.url }}">See the full CEO pay ranking →</a></p></div></section>
+</article>
+{% endblock %}

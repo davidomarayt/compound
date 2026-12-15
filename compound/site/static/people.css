@@ -9,3 +9,10 @@
 .pp-links{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
 .pp-links a{display:inline-block;padding:10px 14px;border:1px solid var(--ink);border-radius:6px;font-weight:700;text-decoration:none;color:var(--ink)}
 .pp-links a:hover,.pp-links a:focus-visible{background:var(--ink);color:#fff}
+.pp-scatter{width:100%;height:auto;max-width:760px}
+.pp-zero{stroke:var(--ink);stroke-width:1.2}
+.pp-dot{fill:var(--fd-he,#b8860b);stroke:#fff;stroke-width:1.5}
+.pp-dot-neg{fill:#a33b2a}
+.pp-label{font-size:11.5px;font-weight:700;fill:var(--ink)}
+.pp-up{color:#1f6f43;font-weight:700}
+.pp-down{color:#a33b2a;font-weight:700}
