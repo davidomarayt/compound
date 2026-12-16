@@ -2,33 +2,37 @@
   "cik": 920760,
   "company": "Lennar",
   "latest": {
-    "accession": "0001628280-26-064557",
-    "filed": "2026-10-02",
-    "form": "10-Q",
-    "fp": "Q3",
     "fy": 2026,
+    "fp": "FY",
+    "period_end": "2026-11-30",
+    "filed": "2026-12-16",
+    "form": "8-K",
+    "accession": "0001628280-26-079770",
+    "source": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm",
+    "notes": [
+      "Fiscal 2026 (year ended 30 November 2026) figures are from Lennar's 16 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the audited Form 10-K has not yet been filed.",
+      "Fourth-quarter total revenues were $7,646.1 million (prior year $9,367.6 million), GAAP net earnings attributable to Lennar $14.0 million (prior year $490.2 million) and GAAP basic and diluted EPS $0.06 (prior year $1.93). GAAP figures only; figures excluding one-time items are not used."
+    ],
     "metrics": {
-      "diluted_eps": {
-        "current": 1.19,
-        "prior_year": 2.29,
-        "tag": "EarningsPerShareDiluted",
-        "unit": "USD/shares"
+      "revenue": {
+        "current": 30251613000,
+        "prior_year": 34186934000,
+        "unit": "USD",
+        "tag": "SEC Exhibit reported GAAP revenue"
       },
       "net_income": {
-        "current": 283876000,
-        "prior_year": 590967000,
-        "tag": "NetIncomeLoss",
-        "unit": "USD"
+        "current": 831984000,
+        "prior_year": 2078179000,
+        "unit": "USD",
+        "tag": "SEC Exhibit reported GAAP net_income"
       },
-      "revenue": {
-        "current": 8046119000,
-        "prior_year": 8810278000,
-        "tag": "Revenues",
-        "unit": "USD"
+      "diluted_eps": {
+        "current": 3.44,
+        "prior_year": 7.98,
+        "unit": "USD/shares",
+        "tag": "SEC Exhibit reported GAAP diluted_eps"
       }
-    },
-    "period_end": "2026-08-31",
-    "source": "https://www.sec.gov/Archives/edgar/data/920760/000162828026064557/len-20260831.htm"
+    }
   },
   "periods": [
     {
@@ -117,9 +121,42 @@
       },
       "period_end": "2026-08-31",
       "source": "https://www.sec.gov/Archives/edgar/data/920760/000162828026064557/len-20260831.htm"
+    },
+    {
+      "fy": 2026,
+      "fp": "FY",
+      "period_end": "2026-11-30",
+      "filed": "2026-12-16",
+      "form": "8-K",
+      "accession": "0001628280-26-079770",
+      "source": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm",
+      "notes": [
+        "Fiscal 2026 (year ended 30 November 2026) figures are from Lennar's 16 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the audited Form 10-K has not yet been filed.",
+        "Fourth-quarter total revenues were $7,646.1 million (prior year $9,367.6 million), GAAP net earnings attributable to Lennar $14.0 million (prior year $490.2 million) and GAAP basic and diluted EPS $0.06 (prior year $1.93). GAAP figures only; figures excluding one-time items are not used."
+      ],
+      "metrics": {
+        "revenue": {
+          "current": 30251613000,
+          "prior_year": 34186934000,
+          "unit": "USD",
+          "tag": "SEC Exhibit reported GAAP revenue"
+        },
+        "net_income": {
+          "current": 831984000,
+          "prior_year": 2078179000,
+          "unit": "USD",
+          "tag": "SEC Exhibit reported GAAP net_income"
+        },
+        "diluted_eps": {
+          "current": 3.44,
+          "prior_year": 7.98,
+          "unit": "USD/shares",
+          "tag": "SEC Exhibit reported GAAP diluted_eps"
+        }
+      }
     }
   ],
   "source_type": "US SEC XBRL; no analyst estimates",
   "ticker": "LEN",
-  "updated": "2026-10-10"
+  "updated": "2026-12-16"
 }
