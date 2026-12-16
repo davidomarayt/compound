@@ -60,13 +60,48 @@ def story_id(title: str) -> str:
     return hashlib.sha1(norm.encode()).hexdigest()[:12]
 
 
+CB_BLOCK = re.compile(
+    r'spotlight-title">\s*<a href="([^"]+)">\s*(.*?)\s*</a>.*?spotlight-label">\s*(\d{1,2} \w+ \d{4})',
+    re.S,
+)
+
+
+def parse_centralbank(markup: str):
+    """Central Bank of Ireland has no RSS; read its news-media page (robots allow it)."""
+    entries = []
+    for link, title, date in CB_BLOCK.findall(markup):
+        try:
+            when = dt.datetime.strptime(date, "%d %B %Y").replace(hour=12, tzinfo=dt.timezone.utc)
+        except ValueError:
+            continue
+        entries.append({"title": html.unescape(title), "link": link, "published_parsed": when.timetuple(),
+                        "summary": ""})
+    return SimpleFeed(entries)
+
+
+class SimpleFeed:
+    def __init__(self, entries):
+        self.entries = entries
+        self.status = 200
+
+
+def fetch_html(url: str):
+    import urllib.request
+    req = urllib.request.Request(url, headers={"User-Agent": AGENT})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return resp.read().decode("utf-8", "ignore")
+
+
 def scan(cfg: dict, now: dt.datetime, hours: int, parse=feedparser.parse):
     cutoff = now - dt.timedelta(hours=hours)
     items, health = [], {}
     for feed in cfg["feeds"]:
         name = feed["name"]
         try:
-            parsed = parse(feed["url"], agent=AGENT)
+            if feed.get("type") == "centralbank-html":
+                parsed = parse_centralbank(fetch_html(feed["url"]))
+            else:
+                parsed = parse(feed["url"], agent=AGENT)
         except Exception as exc:  # network errors must not stop the scan
             health[name] = f"error: {type(exc).__name__}"
             continue
@@ -88,9 +123,10 @@ def scan(cfg: dict, now: dt.datetime, hours: int, parse=feedparser.parse):
             if has_term(text, cfg.get("skip_terms", [])):
                 continue
             money = has_term(text, cfg.get("money_terms", []))
-            if not money:
-                continue
             kind = feed.get("kind", "outlet")
+            # Irish regulators publish little, and all of it is a possible lead.
+            if not money and not (kind == "official" and feed.get("region") == "IE"):
+                continue
             irish = has_term(text, cfg.get("irish_terms", []))
             score = len(money) + 2 * len(irish) + (3 if kind == "official" else 0)
             items.append({

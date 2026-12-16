@@ -1,5 +1,6 @@
 import datetime as dt
 import unittest
+from unittest import mock
 
 import feedparser
 
@@ -59,3 +60,17 @@ class ScannerTests(unittest.TestCase):
         self.assertFalse(ns.in_dublin_window(winter(23, 30)))
         summer = dt.datetime(2026, 7, 1, 22, 0, tzinfo=dt.timezone.utc)  # 23:00 Dublin
         self.assertTrue(ns.in_dublin_window(summer))
+
+
+class CentralBankTests(unittest.TestCase):
+    def test_parses_news_page_and_keeps_irish_official_items(self):
+        markup = ('<h4 class="spotlight-title"><a href="https://www.centralbank.ie/news/article/x">\n'
+                  ' Firms must do more on payment fraud\n</a></h4>'
+                  '<div class="spotlight-labels"><span class="spotlight-label">15 December 2026</span></div>')
+        feed = ns.parse_centralbank(markup)
+        self.assertEqual(len(feed.entries), 1)
+        cfg = dict(CFG, feeds=[{"name": "CB", "url": "x", "type": "centralbank-html",
+                                "kind": "official", "region": "IE"}])
+        with mock.patch.object(ns, "fetch_html", return_value=markup):
+            items, _ = ns.scan(cfg, dt.datetime(2026, 12, 16, 12, tzinfo=dt.timezone.utc), 48)
+        self.assertEqual(items[0]["title"], "Firms must do more on payment fraud")
