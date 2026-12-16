@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T20:32:18Z",
- "new_this_scan": 5,
+ "updated": "2026-12-16T20:32:43Z",
+ "new_this_scan": 0,
  "feed_health": {
   "RTE Business": "ok (50 items)",
   "RTE Ireland": "ok (50 items)",
@@ -51,7 +51,8 @@
     "shares"
    ],
    "score": 1,
-   "first_seen": "2026-12-16T20:32:18Z"
+   "first_seen": "2026-12-16T20:32:18Z",
+   "also_reported_by": []
   },
   {
    "id": "8f79cea090b9",
@@ -66,7 +67,8 @@
     "fine"
    ],
    "score": 1,
-   "first_seen": "2026-12-16T20:32:18Z"
+   "first_seen": "2026-12-16T20:32:18Z",
+   "also_reported_by": []
   },
   {
    "id": "f6304e4fce53",
@@ -81,7 +83,8 @@
     "takeover"
    ],
    "score": 1,
-   "first_seen": "2026-12-16T20:32:18Z"
+   "first_seen": "2026-12-16T20:32:18Z",
+   "also_reported_by": []
   },
   {
    "id": "cecb96ebe9e1",
@@ -96,7 +99,8 @@
     "budget"
    ],
    "score": 3,
-   "first_seen": "2026-12-16T20:32:18Z"
+   "first_seen": "2026-12-16T20:32:18Z",
+   "also_reported_by": []
   },
   {
    "id": "0556c9529041",
