@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-16",
+  "timezone": "Europe/Dublin",
+  "cap": 5,
+  "articles": [
+    {
+      "title": "Haaland to Real Madrid? What a transfer would actually cost",
+      "canonical_url": "https://compound.ie/sport/football/haaland-real-madrid-transfer-cost/",
+      "kind": "transfer-money (rumour trial, one-off requested by David)",
+      "trigger": "Spanish media reports, 15 Dec 2026 (The Objective via Foot Mercato)",
+      "sources": [
+        "https://mancity.com/news/mens/erling-haaland-10-year-manchester-city-contract-63872694",
+        "https://www.realmadrid.com/en-US/news/club/latest-news/el-real-madrid-cierra-la-temporada-2025-2026-con-los-mayores-ingresos-y-el-mayor-ebitda-de-su-historia-28-07-2026",
+        "https://documents.uefa.com/r/UEFA-Club-Licensing-and-Financial-Sustainability-Regulations-2026/G.3-Accounting-requirements-for-the-permanent-transfer-of-a-player-s-registration-Online"
+      ],
+      "pr": 587,
+      "commit": "f30d94a23eb132e48ea31fbbf486965c8e3d690c",
+      "live_verified": true,
+      "live_verified_at": "2026-12-16T10:42:00Z"
+    }
+  ],
+  "runs": [
+    {"run": "08:31 (started 09:53)", "published": 0, "note": "No shortlist story passed the checks."}
+  ]
+}
