@@ -169,7 +169,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default="config/news-scanner.yml")
     ap.add_argument("--output", default="shortlist.json")
-    ap.add_argument("--hours", type=int, default=12)
+    ap.add_argument("--hours", type=int, default=14)
     ap.add_argument("--ignore-window", action="store_true", help="scan outside 07:00-23:00 Dublin time")
     args = ap.parse_args()
 
