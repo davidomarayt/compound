@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 827 published articles and guides, 69 tools,
+**Included:** 828 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -811,6 +811,7 @@ For the complete register (including 510+ company profiles), open
 - [Why am I taking pantoprazole if I have no heartburn?](https://compound.ie/health/medicines/pantoprazole/) — **Health**
 - [Why can gout still flare while taking allopurinol?](https://compound.ie/health/medicines/allopurinol/) — **Health**
 - [Why CrossLab earns almost half of Agilent’s segment profit](https://compound.ie/wealth/agilent-crosslab-share-of-operating-profit/) — **Wealth**
+- [Why Did Fred Vasseur Leave Ferrari? His Salary, Contract and Who Replaces Him](https://compound.ie/sport/formula-1/fred-vasseur-resigns-ferrari-salary-replacement/) — **Sport**
 - [Why do I need blood tests when taking ramipril?](https://compound.ie/health/medicines/ramipril/) — **Health**
 - [Why do lercanidipine instructions mention food?](https://compound.ie/health/medicines/lercanidipine/) — **Health**
 - [Why does my new perindopril pack show a different number?](https://compound.ie/health/medicines/perindopril/) — **Health**
