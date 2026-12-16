@@ -2,8 +2,8 @@
   "checked": "2026-12-16",
   "counts": {
     "active_issuers": 500,
-    "company_articles": 348,
-    "mapped_articles": 238,
+    "company_articles": 354,
+    "mapped_articles": 243,
     "profiles_scanned": 502
   },
   "history": [
@@ -10584,6 +10584,82 @@
       "retirement_reason": "Evidence/content changed or condition cleared",
       "severity": "low",
       "status": "pending"
+    },
+    {
+      "company": "orcl",
+      "evidence": {
+        "article_reviewed": "2026-12-07",
+        "article_sources": [
+          {
+            "title": "Oracle’s co-CEO announcement",
+            "url": "https://investor.oracle.com/investor-news/news-details/2025/Oracle-Corporation-Announces-Promotion-of-Clay-Magouyrk-and-Mike-Sicilia-to-CEOs-Safra-Catz-Appointed-Executive-Vice-Chair-of-the-Board-of-Directors/default.aspx"
+          },
+          {
+            "title": "Oracle filings and results",
+            "url": "https://investor.oracle.com/financial-reporting/financial-results/default.aspx"
+          },
+          {
+            "title": "annual and quarterly filings",
+            "url": "https://investor.oracle.com/financial-reporting/sec-filings/default.aspx"
+          },
+          {
+            "title": "Original archival photograph on Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Oracle_Headquarters_Redwood_Shores.jpg"
+          },
+          {
+            "title": "Photography rights (CC BY 2.0)",
+            "url": "https://creativecommons.org/licenses/by/2.0/"
+          }
+        ],
+        "canonical_path": "/stocks/profile/clay-magouyrk/",
+        "historical_context": "Preserve original research/publication dates; distinguish historical claims from current ones.",
+        "latest_saved_result": {
+          "accession": "0001193125-26-495937",
+          "filed": "2026-12-14",
+          "form": "8-K",
+          "fp": "Q2",
+          "fy": 2027,
+          "metrics": {
+            "diluted_eps": {
+              "current": 1.58,
+              "prior_year": 2.1,
+              "tag": "SEC Exhibit reported GAAP diluted_eps",
+              "unit": "USD/shares"
+            },
+            "net_income": {
+              "current": 4958000000,
+              "prior_year": 6135000000,
+              "tag": "SEC Exhibit reported GAAP net_income",
+              "unit": "USD"
+            },
+            "revenue": {
+              "current": 22089000000,
+              "prior_year": 16058000000,
+              "tag": "SEC Exhibit reported GAAP revenue",
+              "unit": "USD"
+            }
+          },
+          "notes": [
+            "Second quarter of fiscal 2027 (three months ended 30 November 2026) figures are from Oracle's 14 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the Form 10-Q has not yet been filed.",
+            "Net income is GAAP net income ($4,877 million available to common shareholders after $81 million of preferred dividends); diluted EPS is GAAP. Oracle also reported non-GAAP EPS of $2.04, which is not used here. The prior-year quarter included a one-time gain."
+          ],
+          "period_end": "2026-11-30",
+          "source": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
+        }
+      },
+      "first_seen": "2026-12-15",
+      "id": "c70fbe6d9bc2b9ebec24aac5",
+      "kind": "article_review",
+      "last_seen": "2026-12-16",
+      "paths": [
+        "content/wealth/ceo-profile-clay-magouyrk.md",
+        "content/earnings-profiles/orcl.json"
+      ],
+      "reason": "Newer filing than the article review date; assess whether claims or outlook need updating.",
+      "retired": "2026-12-16",
+      "retirement_reason": "Evidence/content changed or condition cleared",
+      "severity": "medium",
+      "status": "pending"
     }
   ],
   "jobs": {
@@ -10977,6 +11053,56 @@
       "severity": "medium",
       "status": "pending"
     },
+    "0a2498220b08f78b42095714": {
+      "company": "ant",
+      "evidence": {
+        "article_reviewed": "2026-12-16",
+        "article_sources": [
+          {
+            "title": "Databricks — Platform release notes, December 2026 (15 December entries)",
+            "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december"
+          },
+          {
+            "title": "Databricks — Supported coding and work agents, including the supported-models table",
+            "url": "https://docs.databricks.com/aws/en/ai-gateway/coding-agent-supported-agents"
+          },
+          {
+            "title": "Databricks — Get started with coding agents (ug CLI, /model, usage limits)",
+            "url": "https://docs.databricks.com/aws/en/ai-gateway/coding-agent-quickstart"
+          },
+          {
+            "title": "Databricks — Foundation Model Serving pricing and DBU rates",
+            "url": "https://www.databricks.com/product/pricing/foundation-model-serving"
+          },
+          {
+            "title": "Anthropic — Claude API pricing",
+            "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+          },
+          {
+            "title": "OpenAI — API pricing (GPT-6.3 Astra)",
+            "url": "https://developers.openai.com/api/docs/pricing"
+          },
+          {
+            "title": "Wikimedia Commons — Databricks booth photograph, capture date and CC0 1.0 dedication",
+            "url": "https://commons.wikimedia.org/wiki/File:DatabricksBooth.jpg"
+          }
+        ],
+        "canonical_path": "/wealth/databricks-unity-gateway-claude-code-non-claude-models-cost/",
+        "historical_context": "Preserve original research/publication dates; distinguish historical claims from current ones.",
+        "latest_saved_result": {}
+      },
+      "first_seen": "2026-12-16",
+      "id": "0a2498220b08f78b42095714",
+      "kind": "article_review",
+      "last_seen": "2026-12-16",
+      "paths": [
+        "content/wealth/databricks-unity-gateway-claude-code-non-claude-models-cost.md",
+        "content/earnings-profiles/ant.json"
+      ],
+      "reason": "Baseline consistency review of this article against the saved company results and its original sources.",
+      "severity": "low",
+      "status": "pending"
+    },
     "0aeeb851b395ae68bee36238": {
       "company": "unmapped",
       "evidence": {
@@ -11137,6 +11263,64 @@
       ],
       "reason": "Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.",
       "severity": "medium",
+      "status": "pending"
+    },
+    "0cb4d943184bfe626aeeeeb3": {
+      "company": "orcl",
+      "evidence": {
+        "article_reviewed": "2026-12-16",
+        "article_sources": [
+          {
+            "title": "Oracle Form 10-Q for the quarter ended 30 November 2026, filed 15 December 2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+          },
+          {
+            "title": "Oracle Form 8-K (second-quarter fiscal 2027 results and dividends), 14 December 2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm"
+          }
+        ],
+        "canonical_path": "/wealth/oracle-prepayments-capex-equity-funding/",
+        "historical_context": "Preserve original research/publication dates; distinguish historical claims from current ones.",
+        "latest_saved_result": {
+          "accession": "0001193125-26-497485",
+          "filed": "2026-12-15",
+          "form": "10-Q",
+          "fp": "Q2",
+          "fy": 2027,
+          "metrics": {
+            "diluted_eps": {
+              "current": 1.58,
+              "prior_year": 2.1,
+              "tag": "EarningsPerShareDiluted",
+              "unit": "USD/shares"
+            },
+            "net_income": {
+              "current": 4958000000,
+              "prior_year": 6135000000,
+              "tag": "NetIncomeLoss",
+              "unit": "USD"
+            },
+            "revenue": {
+              "current": 22089000000,
+              "prior_year": 16058000000,
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "unit": "USD"
+            }
+          },
+          "period_end": "2026-11-30",
+          "source": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+        }
+      },
+      "first_seen": "2026-12-16",
+      "id": "0cb4d943184bfe626aeeeeb3",
+      "kind": "article_review",
+      "last_seen": "2026-12-16",
+      "paths": [
+        "content/wealth/oracle-prepayments-capex-equity-funding.md",
+        "content/earnings-profiles/orcl.json"
+      ],
+      "reason": "Baseline consistency review of this article against the saved company results and its original sources.",
+      "severity": "low",
       "status": "pending"
     },
     "0cdfc60df637904e7a0b4a97": {
@@ -14339,6 +14523,76 @@
       "severity": "medium",
       "status": "pending"
     },
+    "43b221c24720f0a709fc5cba": {
+      "company": "orcl",
+      "evidence": {
+        "article_reviewed": "2026-12-07",
+        "article_sources": [
+          {
+            "title": "Oracle’s co-CEO announcement",
+            "url": "https://investor.oracle.com/investor-news/news-details/2025/Oracle-Corporation-Announces-Promotion-of-Clay-Magouyrk-and-Mike-Sicilia-to-CEOs-Safra-Catz-Appointed-Executive-Vice-Chair-of-the-Board-of-Directors/default.aspx"
+          },
+          {
+            "title": "Oracle filings and results",
+            "url": "https://investor.oracle.com/financial-reporting/financial-results/default.aspx"
+          },
+          {
+            "title": "annual and quarterly filings",
+            "url": "https://investor.oracle.com/financial-reporting/sec-filings/default.aspx"
+          },
+          {
+            "title": "Original archival photograph on Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Oracle_Headquarters_Redwood_Shores.jpg"
+          },
+          {
+            "title": "Photography rights (CC BY 2.0)",
+            "url": "https://creativecommons.org/licenses/by/2.0/"
+          }
+        ],
+        "canonical_path": "/stocks/profile/clay-magouyrk/",
+        "historical_context": "Preserve original research/publication dates; distinguish historical claims from current ones.",
+        "latest_saved_result": {
+          "accession": "0001193125-26-497485",
+          "filed": "2026-12-15",
+          "form": "10-Q",
+          "fp": "Q2",
+          "fy": 2027,
+          "metrics": {
+            "diluted_eps": {
+              "current": 1.58,
+              "prior_year": 2.1,
+              "tag": "EarningsPerShareDiluted",
+              "unit": "USD/shares"
+            },
+            "net_income": {
+              "current": 4958000000,
+              "prior_year": 6135000000,
+              "tag": "NetIncomeLoss",
+              "unit": "USD"
+            },
+            "revenue": {
+              "current": 22089000000,
+              "prior_year": 16058000000,
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "unit": "USD"
+            }
+          },
+          "period_end": "2026-11-30",
+          "source": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+        }
+      },
+      "first_seen": "2026-12-16",
+      "id": "43b221c24720f0a709fc5cba",
+      "kind": "article_review",
+      "last_seen": "2026-12-16",
+      "paths": [
+        "content/wealth/ceo-profile-clay-magouyrk.md",
+        "content/earnings-profiles/orcl.json"
+      ],
+      "reason": "Newer filing than the article review date; assess whether claims or outlook need updating.",
+      "severity": "medium",
+      "status": "pending"
+    },
     "44f2c04f6bce257c1676378d": {
       "company": "tsla",
       "evidence": {
@@ -14688,6 +14942,68 @@
       "paths": [
         "content/wealth/disney-experiences-capital-spending-returns.md",
         "content/earnings-profiles/dis.json"
+      ],
+      "reason": "Baseline consistency review of this article against the saved company results and its original sources.",
+      "severity": "low",
+      "status": "pending"
+    },
+    "47c33fb20cfc5d3287ffbdf6": {
+      "company": "adbe",
+      "evidence": {
+        "article_reviewed": "2026-12-16",
+        "article_sources": [
+          {
+            "title": "Adobe fourth-quarter and FY2026 results press release (Exhibit 99.1 to Form 8-K), 9 December 2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm"
+          },
+          {
+            "title": "Adobe Form 10-Q for the quarter ended 28 August 2026, filed 22 September 2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm"
+          }
+        ],
+        "canonical_path": "/wealth/adobe-fy2027-guidance-arr-creativity-buybacks/",
+        "historical_context": "Preserve original research/publication dates; distinguish historical claims from current ones.",
+        "latest_saved_result": {
+          "accession": "0000796343-26-000177",
+          "filed": "2026-12-09",
+          "form": "8-K",
+          "fp": "FY",
+          "fy": 2026,
+          "metrics": {
+            "diluted_eps": {
+              "current": 18.27,
+              "prior_year": 16.7,
+              "tag": "SEC Exhibit reported GAAP diluted_eps",
+              "unit": "USD/shares"
+            },
+            "net_income": {
+              "current": 7293000000,
+              "prior_year": 7130000000,
+              "tag": "SEC Exhibit reported GAAP net_income",
+              "unit": "USD"
+            },
+            "revenue": {
+              "current": 26642000000,
+              "prior_year": 23769000000,
+              "tag": "SEC Exhibit reported GAAP revenue",
+              "unit": "USD"
+            }
+          },
+          "notes": [
+            "Fiscal 2026 figures are from Adobe's 9 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the audited Form 10-K has not yet been filed.",
+            "Fourth-quarter revenue was $6,866 million (prior year $6,194 million), GAAP net income $1,865 million (prior year $1,856 million) and GAAP diluted EPS $4.80 (prior year $4.45). GAAP figures only; non-GAAP measures are not used."
+          ],
+          "period_end": "2026-11-27",
+          "source": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm"
+        }
+      },
+      "first_seen": "2026-12-16",
+      "id": "47c33fb20cfc5d3287ffbdf6",
+      "kind": "article_review",
+      "last_seen": "2026-12-16",
+      "paths": [
+        "content/wealth/adobe-fy2027-guidance-arr-creativity-buybacks.md",
+        "content/earnings-profiles/adbe.json"
       ],
       "reason": "Baseline consistency review of this article against the saved company results and its original sources.",
       "severity": "low",
@@ -16430,6 +16746,22 @@
       "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/frontline-tanker-rates-dividends-fleet.md"
+      ],
+      "reason": "Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.",
+      "severity": "medium",
+      "status": "pending"
+    },
+    "5bc158ddeb228f4045881582": {
+      "company": "unmapped",
+      "evidence": {
+        "title": "OpenAI's New Video Tool Bills by the Frame. Here Is What a Minute of Footage Costs"
+      },
+      "first_seen": "2026-12-16",
+      "id": "5bc158ddeb228f4045881582",
+      "kind": "article_mapping",
+      "last_seen": "2026-12-16",
+      "paths": [
+        "content/wealth/openai-video-understanding-astra-frame-audio-token-cost.md"
       ],
       "reason": "Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.",
       "severity": "medium",
@@ -22654,6 +22986,48 @@
       "severity": "medium",
       "status": "pending"
     },
+    "b44c6a0ec2f36b484607642d": {
+      "company": "ant",
+      "evidence": {
+        "article_reviewed": "2026-12-16",
+        "article_sources": [
+          {
+            "title": "Anthropic — Policy principles for embedding independent evaluators in frontier AI companies, 15 December 2026",
+            "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+          },
+          {
+            "title": "Anthropic — An update on independent evaluators, 15 October 2026",
+            "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators"
+          },
+          {
+            "title": "Anthropic, PBC — final prospectus (424B4), filed 19 November 2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+          },
+          {
+            "title": "Anthropic — Announces closing of initial public offering, 20 November 2026",
+            "url": "https://www.anthropic.com/news/ipo-close"
+          },
+          {
+            "title": "Wikimedia Commons — photograph at Anthropic's San Francisco office, 25 October 2024, CC BY 2.0",
+            "url": "https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54099081629).jpg"
+          }
+        ],
+        "canonical_path": "/wealth/anthropic-embedded-evaluators-policy-principles-ant-oversight-cost/",
+        "historical_context": "Preserve original research/publication dates; distinguish historical claims from current ones.",
+        "latest_saved_result": {}
+      },
+      "first_seen": "2026-12-16",
+      "id": "b44c6a0ec2f36b484607642d",
+      "kind": "article_review",
+      "last_seen": "2026-12-16",
+      "paths": [
+        "content/wealth/anthropic-embedded-evaluators-policy-principles-ant-oversight-cost.md",
+        "content/earnings-profiles/ant.json"
+      ],
+      "reason": "Baseline consistency review of this article against the saved company results and its original sources.",
+      "severity": "low",
+      "status": "pending"
+    },
     "b457bc3e906bfe4a4f4888ea": {
       "company": "unmapped",
       "evidence": {
@@ -24196,80 +24570,6 @@
       "severity": "medium",
       "status": "pending"
     },
-    "c70fbe6d9bc2b9ebec24aac5": {
-      "company": "orcl",
-      "evidence": {
-        "article_reviewed": "2026-12-07",
-        "article_sources": [
-          {
-            "title": "Oracle’s co-CEO announcement",
-            "url": "https://investor.oracle.com/investor-news/news-details/2025/Oracle-Corporation-Announces-Promotion-of-Clay-Magouyrk-and-Mike-Sicilia-to-CEOs-Safra-Catz-Appointed-Executive-Vice-Chair-of-the-Board-of-Directors/default.aspx"
-          },
-          {
-            "title": "Oracle filings and results",
-            "url": "https://investor.oracle.com/financial-reporting/financial-results/default.aspx"
-          },
-          {
-            "title": "annual and quarterly filings",
-            "url": "https://investor.oracle.com/financial-reporting/sec-filings/default.aspx"
-          },
-          {
-            "title": "Original archival photograph on Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Oracle_Headquarters_Redwood_Shores.jpg"
-          },
-          {
-            "title": "Photography rights (CC BY 2.0)",
-            "url": "https://creativecommons.org/licenses/by/2.0/"
-          }
-        ],
-        "canonical_path": "/stocks/profile/clay-magouyrk/",
-        "historical_context": "Preserve original research/publication dates; distinguish historical claims from current ones.",
-        "latest_saved_result": {
-          "accession": "0001193125-26-495937",
-          "filed": "2026-12-14",
-          "form": "8-K",
-          "fp": "Q2",
-          "fy": 2027,
-          "metrics": {
-            "diluted_eps": {
-              "current": 1.58,
-              "prior_year": 2.1,
-              "tag": "SEC Exhibit reported GAAP diluted_eps",
-              "unit": "USD/shares"
-            },
-            "net_income": {
-              "current": 4958000000,
-              "prior_year": 6135000000,
-              "tag": "SEC Exhibit reported GAAP net_income",
-              "unit": "USD"
-            },
-            "revenue": {
-              "current": 22089000000,
-              "prior_year": 16058000000,
-              "tag": "SEC Exhibit reported GAAP revenue",
-              "unit": "USD"
-            }
-          },
-          "notes": [
-            "Second quarter of fiscal 2027 (three months ended 30 November 2026) figures are from Oracle's 14 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the Form 10-Q has not yet been filed.",
-            "Net income is GAAP net income ($4,877 million available to common shareholders after $81 million of preferred dividends); diluted EPS is GAAP. Oracle also reported non-GAAP EPS of $2.04, which is not used here. The prior-year quarter included a one-time gain."
-          ],
-          "period_end": "2026-11-30",
-          "source": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
-        }
-      },
-      "first_seen": "2026-12-15",
-      "id": "c70fbe6d9bc2b9ebec24aac5",
-      "kind": "article_review",
-      "last_seen": "2026-12-16",
-      "paths": [
-        "content/wealth/ceo-profile-clay-magouyrk.md",
-        "content/earnings-profiles/orcl.json"
-      ],
-      "reason": "Newer filing than the article review date; assess whether claims or outlook need updating.",
-      "severity": "medium",
-      "status": "pending"
-    },
     "c73951ab93b20a0553f3f998": {
       "company": "tko",
       "evidence": {
@@ -24657,6 +24957,68 @@
       "paths": [
         "content/wealth/ceo-profile-elliott-hill.md",
         "content/earnings-profiles/nke.json"
+      ],
+      "reason": "Baseline consistency review of this article against the saved company results and its original sources.",
+      "severity": "low",
+      "status": "pending"
+    },
+    "d575f189e521c5ed5b81cfdf": {
+      "company": "avgo",
+      "evidence": {
+        "article_reviewed": "2026-12-16",
+        "article_sources": [
+          {
+            "title": "Broadcom fourth-quarter and fiscal 2026 results press release (Exhibit 99.1 to Form 8-K), 9 December 2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+          },
+          {
+            "title": "Broadcom Form 10-Q for the quarter ended 2 August 2026, filed 10 September 2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
+          }
+        ],
+        "canonical_path": "/wealth/broadcom-ai-receivables-free-cash-flow/",
+        "historical_context": "Preserve original research/publication dates; distinguish historical claims from current ones.",
+        "latest_saved_result": {
+          "accession": "0001730168-26-000089",
+          "filed": "2026-12-09",
+          "form": "8-K",
+          "fp": "FY",
+          "fy": 2026,
+          "metrics": {
+            "diluted_eps": {
+              "current": 9.31,
+              "prior_year": 4.77,
+              "tag": "SEC Exhibit reported GAAP diluted_eps",
+              "unit": "USD/shares"
+            },
+            "net_income": {
+              "current": 45466000000,
+              "prior_year": 23126000000,
+              "tag": "SEC Exhibit reported GAAP net_income",
+              "unit": "USD"
+            },
+            "revenue": {
+              "current": 106531000000,
+              "prior_year": 63887000000,
+              "tag": "SEC Exhibit reported GAAP revenue",
+              "unit": "USD"
+            }
+          },
+          "notes": [
+            "Fiscal 2026 (year ended 1 November 2026) figures are from Broadcom's 9 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the audited Form 10-K has not yet been filed.",
+            "Fourth-quarter revenue was $35,442 million (prior year $18,015 million), GAAP net income $15,719 million (prior year $8,518 million) and GAAP diluted EPS $3.22 (prior year $1.74). GAAP figures only; non-GAAP measures are not used."
+          ],
+          "period_end": "2026-11-01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+        }
+      },
+      "first_seen": "2026-12-16",
+      "id": "d575f189e521c5ed5b81cfdf",
+      "kind": "article_review",
+      "last_seen": "2026-12-16",
+      "paths": [
+        "content/wealth/broadcom-ai-receivables-free-cash-flow.md",
+        "content/earnings-profiles/avgo.json"
       ],
       "reason": "Baseline consistency review of this article against the saved company results and its original sources.",
       "severity": "low",

@@ -3,8 +3,8 @@
 Checked: 2026-12-16
 
 - 502 saved profiles checked against structural and issuer rules.
-- 348 existing company articles; 238 mapped to monitored issuers.
-- 347 pending review items; 12 recorded decisions.
+- 354 existing company articles; 243 mapped to monitored issuers.
+- 353 pending review items; 12 recorded decisions.
 
 This is a review queue, not a claim that every figure or source has been independently verified.
 The existing SEC monitor updates company datasets. This job never edits or publishes articles.
@@ -282,6 +282,14 @@ ID: `5ba022a8269f4725b4040611`
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
 
 Files: `content/wealth/frontline-tanker-rates-dividends-fleet.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `5bc158ddeb228f4045881582`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/openai-video-understanding-astra-frame-audio-token-cost.md`
 
 ### UNMAPPED · article_mapping · medium
 
@@ -1233,13 +1241,13 @@ Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/0001045810260001
 
 ### ORCL · article_review · medium
 
-ID: `c70fbe6d9bc2b9ebec24aac5`
+ID: `43b221c24720f0a709fc5cba`
 
 Newer filing than the article review date; assess whether claims or outlook need updating.
 
 Files: `content/wealth/ceo-profile-clay-magouyrk.md`, `content/earnings-profiles/orcl.json`
 
-Saved evidence: https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm · Q2 FY2027 · period end 2026-11-30 · filed 2026-12-14
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm · Q2 FY2027 · period end 2026-11-30 · filed 2026-12-15
 
 ### SBUX · article_review · medium
 
@@ -1467,6 +1475,16 @@ Files: `content/wealth/airbnb-bookings-free-cash-flow.md`, `content/earnings-pro
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/abnb-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-05
 
+### ADBE · article_review · low
+
+ID: `47c33fb20cfc5d3287ffbdf6`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/adobe-fy2027-guidance-arr-creativity-buybacks.md`, `content/earnings-profiles/adbe.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm · FY FY2026 · period end 2026-11-27 · filed 2026-12-09
+
 ### ADI · article_review · low
 
 ID: `026add349fd5332997909358`
@@ -1593,6 +1611,14 @@ Files: `content/wealth/anthropic-claude-ship-code-review-cost-economics.md`, `co
 
 ### ANT · article_review · low
 
+ID: `0a2498220b08f78b42095714`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/databricks-unity-gateway-claude-code-non-claude-models-cost.md`, `content/earnings-profiles/ant.json`
+
+### ANT · article_review · low
+
 ID: `0b2ad80065e19606ee4007a5`
 
 Baseline consistency review of this article against the saved company results and its original sources.
@@ -1689,6 +1715,14 @@ Files: `content/wealth/anthropic-linked-billing-api-customer-pays-agent-economic
 
 ### ANT · article_review · low
 
+ID: `b44c6a0ec2f36b484607642d`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/anthropic-embedded-evaluators-policy-principles-ant-oversight-cost.md`, `content/earnings-profiles/ant.json`
+
+### ANT · article_review · low
+
 ID: `b7deb3eb4c022a830a1284eb`
 
 Baseline consistency review of this article against the saved company results and its original sources.
@@ -1744,6 +1778,16 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/aptiv-post-spin-segment-quality.md`, `content/earnings-profiles/aptv.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1521332/000152133226000075/aptv-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-03
+
+### AVGO · article_review · low
+
+ID: `d575f189e521c5ed5b81cfdf`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/broadcom-ai-receivables-free-cash-flow.md`, `content/earnings-profiles/avgo.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm · FY FY2026 · period end 2026-11-01 · filed 2026-12-09
 
 ### AXON · article_review · low
 
@@ -2754,6 +2798,16 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/onsemi-margin-recovery-ai-data-centre.md`, `content/earnings-profiles/on.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1097864/000109786426000021/on-20261002.htm · Q3 FY2026 · period end 2026-10-02 · filed 2026-11-02
+
+### ORCL · article_review · low
+
+ID: `0cb4d943184bfe626aeeeeb3`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/oracle-prepayments-capex-equity-funding.md`, `content/earnings-profiles/orcl.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm · Q2 FY2027 · period end 2026-11-30 · filed 2026-12-15
 
 ### PANW · article_review · low
 
