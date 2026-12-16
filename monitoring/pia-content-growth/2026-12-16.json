@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-16",
+  "timezone": "Europe/Dublin",
+  "programme": "Compound.ie PIA Content & Growth",
+  "topic_fingerprint": "pia-daily-legislative-provider-source-check-no-material-change-at-0902-2026-12-16",
+  "source_urls": [
+    "https://data.oireachtas.ie/ie/oireachtas/parliamentaryBusiness/other/2026-12-15_order-of-business-15-17_december_en.pdf",
+    "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_b/b98b26d.pdf",
+    "https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx",
+    "https://www.aib.ie/make-a-plan/investments/personal-investment-account",
+    "https://personalbanking.bankofireland.com/save-and-invest/investments/personal-investment-account/",
+    "https://www.irishlife.ie/investments/pia/",
+    "https://www.ptsb.ie/saving-and-investing/investments/state-investment-account/",
+    "https://www.zurich.ie/blog/a-guide-to-irelands-new-investment-account/",
+    "https://www.newireland.ie/investments/individual-investment-account/",
+    "https://compound.ie/pia/",
+    "https://compound.ie/pia-calculator/",
+    "https://compound.ie/wealth/pia-cash-balance-interest-ireland/"
+  ],
+  "legal_status": {
+    "statutory_term": "Individual Investment Account (IIA) in Finance (No. 2) Bill 2026, No. 98b; PIA remains provider/editorial shorthand.",
+    "current_stage": "At 09:02 on 16 December, Dáil consideration of Seanad recommendations was scheduled for later that day in the Order of Business published 15 December. No outcome was available at run time.",
+    "proposed_rules": "The €12,000 annual contribution limit, €50,000 average-daily-value threshold and 1% charge are provisions in the Dáil-passed Bill, still subject to the Seanad recommendations and enactment; not in-force law.",
+    "launch": "Revenue's 7 October notice makes the 1 July 2027 target subject to enactment; no provider opening confirmation verified.",
+    "providers": "Reviewed six first-party pages: AIB, Bank of Ireland, Irish Life, PTSB, Zurich and New Ireland. No actual open product or complete comparable fee schedule verified. Some provider marketing language presents the target too definitively; retain conditional wording."
+  },
+  "decision": {
+    "outcome": "no_new_article_or_tracker_update_at_run_time",
+    "reason": "The highest-value current event was scheduled Dáil consideration. Publishing before the result risks pre-empting it. Distinct alternatives checked against inventory—eligibility/Revenue checks, contributions and withdrawals, transfers, cash, fee comparison, inflation, couples, losses, inheritance and pension comparison—are already substantially covered or depend on the pending stage.",
+    "pending_today_slot": "No new article/update committed for 16 December at run time. Recheck the Dáil outcome before deciding whether a distinct update is warranted."
+  },
+  "deduplication": {
+    "checked": "EDITORIAL_TOPIC_INDEX.md, CONTENT_INVENTORY.md, data/content-inventory.json, 15 December ledger and open PR list on production branch.",
+    "recent_article": "15 December cash/no-interest article is merged and live; does not occupy 16 December's slot.",
+    "open_pia_pr": "No open PIA PR found at run time."
+  },
+  "proposed_change": "No article, canonical page, calculator or tracker change at 09:02. Recheck Dáil record after scheduled consideration. Do not advance tracker checked date cosmetically.",
+  "canonical_url": "https://compound.ie/pia/",
+  "status": "source_check_recorded_dail_outcome_pending",
+  "new_article_created": false,
+  "qa": {
+    "live_publication": "15 December article verified in public HTML with unique cash/no-interest passage, source links, CC BY-SA 4.0 photo credit and calculator/daily valuation links.",
+    "calculator": "Public calculator fetched; updated 15 December; proposed status and smooth-return/cash modelling limitations disclosed.",
+    "tracker": "Left unchanged; public tracker shows full source check dated 12 December and final-law milestone pending.",
+    "ads": "AGENTS.md and content/site.yml both say adsense.enabled=true and club_ad_free=true; article_top/article_bottom slots are blank. This contradicts the prompt's parenthetical that master switch is false. No config changed. Actual AdSense loader/CMP runtime could not be established from extracted public HTML; unverified."
+  },
+  "production_verification": {
+    "status": "previous_day_article_verified_live; today's ledger_pr_pending",
+    "publishing_branch": "claude/clever-babbage-uibieq",
+    "work_branch": "pia/2026-12-16-source-check",
+    "base_sha": "d39faf20bc63e17267b3d1aef014f6110376766b",
+    "prior_article_pr": 553,
+    "prior_article_merge_sha": "3482e6299069e85da64a08c63267a2d27d347140",
+    "ci_run": "https://github.com/davidomarayt/compound/actions/runs/49518358769",
+    "site_run": "https://github.com/davidomarayt/compound/actions/runs/49518358728",
+    "inventory_run": "https://github.com/davidomarayt/compound/actions/runs/49518358954",
+    "live_article": "https://compound.ie/wealth/pia-cash-balance-interest-ireland/",
+    "live_fingerprint": "Public HTML contains 15 December byline, Bill 98b status, no-interest provision, cash included in average daily value, worked examples and source links.",
+    "ad_runtime": "not independently verified"
+  }
+}
