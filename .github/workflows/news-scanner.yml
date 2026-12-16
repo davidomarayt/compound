@@ -8,7 +8,7 @@ name: Compound News Scanner
 
 on:
   schedule:
-    - cron: '*/30 6-22 * * *'
+    - cron: '7,37 6-22 * * *'
   workflow_dispatch:
     inputs:
       ignore_window:
