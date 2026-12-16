@@ -15,6 +15,9 @@ feeds:
   # UK outlets (only stories that affect Irish readers)
   - {name: BBC Business, url: "https://feeds.bbci.co.uk/news/business/rss.xml", kind: outlet, region: UK}
   - {name: Sky News Business, url: "https://feeds.skynews.com/feeds/rss/business.xml", kind: outlet, region: UK}
+  # Sport (only stories with a money angle pass the keyword check)
+  - {name: Sky Sports News, url: "https://www.skysports.com/rss/12040", kind: sport, region: UK}
+
   # Official sources (where the real facts are)
   - {name: ECB press, url: "https://www.ecb.europa.eu/rss/press.html", kind: official, region: EU}
   - {name: European Commission press corner, url: "https://ec.europa.eu/commission/presscorner/api/rss?language=en", kind: official, region: EU}
@@ -74,6 +77,18 @@ money_terms:
   - dividend
   - fed
   - tariff
+  - prize money
+  - transfer fee
+  - sponsorship
+  - sponsor
+  - broadcast
+  - takeover
+  - valuation
+  - salary cap
+  - contract
+  - wages
+  - purse
+  - ticket
 
 irish_terms:
   - ireland
