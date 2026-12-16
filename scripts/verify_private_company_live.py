@@ -54,20 +54,35 @@ def fetch(url: str, *, binary: bool = False) -> bytes:
     return content
 
 
+def publication_ledgers(root: Path) -> list[tuple[date, Path]]:
+    """Read both historical flat and current date-folder publication ledgers."""
+    by_date: dict[date, Path] = {}
+    paths = [(p.stem, p) for p in root.glob("20??-??-??.json")]
+    paths += [(p.parent.name, p) for p in root.glob("20??-??-??/ledger.json")]
+    for day, path in paths:
+        ledger_date = date.fromisoformat(day)
+        if ledger_date in by_date:
+            raise ValueError(f"Ambiguous publication ledgers for {day}: {by_date[ledger_date]} and {path}")
+        by_date[ledger_date] = path
+    return sorted(by_date.items())
+
+
 def verify() -> None:
-    ledgers = sorted(LEDGER_DIR.glob("20??-??-??.json"))
+    ledgers = publication_ledgers(LEDGER_DIR)
     if not ledgers:
         print("No private-company publication ledger to check")
         return
-    ledger_file = ledgers[-1]
-    ledger_date = date.fromisoformat(ledger_file.stem)
+    ledger_date, ledger_file = ledgers[-1]
     if (date.today() - ledger_date).days > 7:
         print(f"Latest private-company ledger is older than seven days: {ledger_date}; skipping")
         return
     ledger = json.loads(ledger_file.read_text(encoding="utf-8"))
+    assert isinstance(ledger.get("articles"), list), f"Missing publication article list: {ledger_file}"
+    if "date" in ledger:
+        assert ledger["date"] == ledger_date.isoformat(), f"Ledger date does not match path: {ledger_file}"
     migrated_profiles = company_profile_paths()
     count = 0
-    for story in ledger.get("articles", []):
+    for story in ledger["articles"]:
         if story.get("status") in {"blocked", "skipped", "held_for_review", "failed"}:
             continue
         url = story["canonical_url"]

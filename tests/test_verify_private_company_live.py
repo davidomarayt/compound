@@ -90,3 +90,54 @@ def test_live_verifier_respects_disabled_ads():
         verifier.check_ads(verifier.AD_LOADER, False, "test")
     with pytest.raises(AssertionError):
         verifier.check_ads('<ins class="adsbygoogle"></ins>', False, "test")
+
+
+
+def test_latest_nested_ledger_supersedes_historical_flat(tmp_path, monkeypatch, capsys):
+    monkeypatch.setattr(verifier, "LEDGER_DIR", tmp_path)
+    old = date.today() - timedelta(days=14)
+    historical = tmp_path / f"{old.isoformat()}.json"
+    historical.write_text(json.dumps({"date": old.isoformat(), "articles": []}))
+    latest = tmp_path / date.today().isoformat() / "ledger.json"
+    latest.parent.mkdir()
+    data = _data()
+    story = data["articles"][0]
+    story["action"] = "substantive_canonical_update"
+    story["live_required_fingerprint"] = "New migration target"
+    data["articles"].append({"slug": "revolut", "status": "held_for_review", "canonical_url": None})
+    latest.write_text(json.dumps(data))
+    assert verifier.publication_ledgers(tmp_path) == [(old, historical), (date.today(), latest)]
+    responses = _responses()
+    url = story["canonical_url"]
+    responses[url] += b"<p>New migration target</p>"
+    seen = []
+    def fetch(url, *, binary=False):
+        seen.append((url, binary))
+        return responses[url]
+    monkeypatch.setattr(verifier, "fetch", fetch)
+    verifier.verify()
+    assert len(seen) == 4
+    assert sum(binary for _, binary in seen) == 2
+    assert "PASS: 1 independent private-company live publication" in capsys.readouterr().out
+    responses[url] = responses[url].replace(b"New migration target", b"Old content")
+    with pytest.raises(AssertionError, match="Updated canonical content"):
+        verifier.verify()
+
+
+def test_duplicate_ledger_formats_fail_closed(tmp_path):
+    day = date.today().isoformat()
+    (tmp_path / f"{day}.json").write_text(json.dumps(_data()))
+    nested = tmp_path / day / "ledger.json"
+    nested.parent.mkdir()
+    nested.write_text(json.dumps(_data()))
+    with pytest.raises(ValueError, match="Ambiguous publication ledgers"):
+        verifier.publication_ledgers(tmp_path)
+
+
+def test_unrecognized_latest_schema_fails_instead_of_reporting_zero(tmp_path, monkeypatch):
+    monkeypatch.setattr(verifier, "LEDGER_DIR", tmp_path)
+    nested = tmp_path / date.today().isoformat() / "ledger.json"
+    nested.parent.mkdir()
+    nested.write_text(json.dumps({"assignments": []}))
+    with pytest.raises(AssertionError, match="Missing publication article list"):
+        verifier.verify()
