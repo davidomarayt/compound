@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 835 published articles and guides, 69 tools,
+**Included:** 836 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -213,6 +213,7 @@ For the complete register (including 510+ company profiles), open
 - [First-Time Buyer Supports in Ireland: Help to Buy and First Home Scheme](https://compound.ie/wealth/first-time-buyer-supports-ireland/) — **Wealth**
 - [FirstEnergy Lifted Its Capital Plan to $38 Billion. Who Funds the Extra Growth?](https://compound.ie/wealth/firstenergy-capex-equity-funding/) — **Wealth**
 - [Fixed vs Variable Mortgage in Ireland: How to Choose](https://compound.ie/wealth/fixed-vs-variable-mortgage-ireland/) — **Wealth**
+- [Flogas Price Increase January 2027: What 14% Means for Your Bill](https://compound.ie/news/flogas-price-increase-january-2027/) — **Wealth**
 - [Floyd Schofield vs Jose Valenzuela: WBA Sets $150,000 Minimum Purse Bid](https://compound.ie/sport/boxing/schofield-valenzuela-wba-purse-bid-2026/) — **Sport**
 - [Foot Locker’s sales turned positive. How far is Dick’s from breaking even on the business?](https://compound.ie/wealth/dicks-foot-locker-breakeven/) — **Wealth**
 - [Foster Care in Ireland: Weekly Allowances, Eligibility and Support](https://compound.ie/news/foster-care-allowance-ireland-2026/) — **Wealth**
