@@ -1,17 +1,17 @@
 ---
 slug: "who-is-at-g20-2026-miami-leaders-list"
-title: "Who Is at the G20 2026 in Miami? Every Leader, and Who Stayed Away"
-seo_title: "Who Is at G20 2026? Full Leaders List, Miami Doral Summit"
+title: "G20 2026 Leaders List: Who Attended the Miami Summit, and What They Signed"
+seo_title: "G20 Summit 2026 Leaders List: Who Attended in Miami"
 pillar: "wealth"
 canonical_path: "/news/who-is-at-g20-2026-miami-leaders-list/"
 date: "2026-12-15"
-research_checked: "2026-12-15"
+research_checked: "2026-12-16"
 publication_status: "published"
 editorial_review_status: "pending"
 author: "Compound Research"
 social: {"enabled": false}
-summary: "The 2026 G20 summit is at Trump National Doral Miami on 14 and 15 December. Xi, Modi, Macron, Merz, Carney and Burnham are there, Putin joins by video, Saudi Arabia's crown prince stayed home, and Ireland's Taoiseach is an invited guest."
-meta_description: "Who is at the G20 2026 summit in Miami? Leaders attending, who sent a stand-in, who is absent (Putin, Saudi crown prince, South Africa) and the Irish guest, Micheál Martin."
+summary: "The 2026 G20 summit at Trump National Doral Miami ended on 15 December with the Doral Declaration. Xi, Modi, Macron, Merz, Carney, Burnham, Lula and Erdoğan attended, Putin joined by video, Brazil declined to sign, South Africa was excluded, and Ireland endorsed the declaration as a guest."
+meta_description: "Full G20 2026 leaders list: who attended the Miami summit, who sent a stand-in, who was absent, which countries signed the Doral Declaration, and Ireland's role as a guest."
 tags: ["news", "g20", "global-economy", "trade", "geopolitics"]
 image: "/static/images/evergreen/who-is-at-g20-2026-miami-leaders-list.jpg"
 social_image: "/static/images/evergreen/who-is-at-g20-2026-miami-leaders-list.jpg"
@@ -20,6 +20,14 @@ image_credit: "Office of the President of the United States, Family photo of the
 image_source: "https://commons.wikimedia.org/wiki/File:Family_photo_of_the_2021_G-20_Rome_Summit.jpg"
 require_pinned_hero: true
 sources:
+  - title: "The White House — Doral Declaration, 15 December 2026"
+    url: "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+  - title: "Al Jazeera — Ukraine, AI, energy security dominate final day of G20 discussions, 15 December 2026"
+    url: "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions"
+  - title: "Fox News — Trump touts $625B in 'investments and purchases' as G20 summit wraps in Miami, 15 December 2026"
+    url: "https://www.foxnews.com/live-news/trump-g20-india-miami-china-december-15"
+  - title: "CBS News Miami — Miami G20 Summit: key moments and global talks, 15 December 2026"
+    url: "https://www.cbsnews.com/miami/live-updates/g20-summit-miami-doral-2026-live-updates-road-closures/"
   - title: "Al Jazeera — G20 Miami summit: who's attending, who's not and what's on the agenda, 14 December 2026"
     url: "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda"
   - title: "Anadolu Agency — World leaders arrive in Miami for 21st G20 summit in US, 13 December 2026"
@@ -32,85 +40,103 @@ sources:
     url: "https://www.latintimes.com/miami-g20-summit-xi-putin-trump-china-truce-602717"
   - title: "AOL — Will Trump profit from G20 summit? List of leaders rejecting Doral stays"
     url: "https://www.aol.com/articles/trump-profit-g20-summit-list-103537000.html"
-  - title: "Wikipedia — 2026 G20 Miami summit (participant table, expected rather than confirmed)"
+  - title: "Wikipedia — 2026 G20 Miami summit"
     url: "https://en.wikipedia.org/wiki/2026_G20_Miami_summit"
   - title: "Wikimedia Commons — Family photo of the 2021 G-20 Rome Summit, licence and attribution"
     url: "https://commons.wikimedia.org/wiki/File:Family_photo_of_the_2021_G-20_Rome_Summit.jpg"
 ---
 
-The 2026 G20 leaders' summit is being held at **Trump National Doral Miami** on **14 and 15 December 2026**, hosted by US President Donald Trump. Most of the biggest names are there in person: **Xi Jinping, Narendra Modi, Emmanuel Macron, Friedrich Merz, Mark Carney and UK Prime Minister Andy Burnham**. **Vladimir Putin** is joining by video link, and Saudi Arabia's **Crown Prince Mohammed bin Salman** cancelled his trip. Ireland's **Taoiseach, Micheál Martin**, is among the invited guests.
+The 2026 G20 leaders' summit took place at **Trump National Doral Miami** on **14 and 15 December 2026**, hosted by US President Donald Trump. It ended with the **Doral Declaration**, signed by 17 member countries plus the African Union and the EU. **Xi Jinping, Narendra Modi, Emmanuel Macron, Friedrich Merz, Mark Carney, Andy Burnham, Lula da Silva and Recep Tayyip Erdoğan** were among the leaders there in person. **Vladimir Putin** joined by video, **Brazil** attended but declined to sign, and **South Africa** was not invited. Ireland's **Taoiseach, Micheál Martin**, attended as a guest, and Ireland endorsed the declaration.
 
-This page is a running guide, so it is split into who has been confirmed in Miami by news reports, who is listed but not yet confirmed, and who is not coming. Every name comes from the sources at the bottom of the page.
+## G20 2026 leaders list: who attended in Miami
 
-## Who is at the G20 in Miami
+These leaders were reported arriving or taking part in person.
 
-These leaders have been reported arriving or taking part in person.
-
-| Country or body | Who | Note |
+| Country or body | Who attended | Signed the Doral Declaration? |
 |---|---|---|
-| United States (host) | Donald Trump, President | Hosts at Doral; reported to host a dinner at Mar-a-Lago |
-| China | Xi Jinping, President | Arrived 14 December; a Trump–Xi meeting is expected |
-| India | Narendra Modi, Prime Minister | Arrived 13 December; in the family photo |
-| France | Emmanuel Macron, President | Arrived at Doral 14 December |
-| Germany | Friedrich Merz, Chancellor | Arrived 13 December |
-| United Kingdom | Andy Burnham, Prime Minister | Arrived 13 December |
-| Canada | Mark Carney, Prime Minister | Arrived 13 December |
-| Japan | Sanae Takaichi, Prime Minister | Arrived at Doral 14 December |
-| Mexico | Claudia Sheinbaum, President | Arrived 13 December |
-| Australia | Anthony Albanese, Prime Minister | Arrived 13 December |
-| Argentina | Javier Milei, President | Reported in the room on day one |
-| South Korea | Lee Jae Myung, President | Arrived 13 December with his wife |
-| Indonesia | Prabowo Subianto, President | Arrived 12 December |
-| European Union | António Costa (Council) and Ursula von der Leyen (Commission) | Both arrived 13 December |
-| Russia | Sergey Lavrov, Foreign Minister | Leads the delegation in person in place of Putin |
+| United States (host) | Donald Trump, President | Yes |
+| China | Xi Jinping, President | Yes |
+| India | Narendra Modi, Prime Minister | Yes |
+| France | Emmanuel Macron, President | Yes |
+| Germany | Friedrich Merz, Chancellor | Yes |
+| United Kingdom | Andy Burnham, Prime Minister | Yes |
+| Canada | Mark Carney, Prime Minister | Yes |
+| Japan | Sanae Takaichi, Prime Minister | Yes |
+| Mexico | Claudia Sheinbaum, President | Yes |
+| Australia | Anthony Albanese, Prime Minister | Yes |
+| Argentina | Javier Milei, President | Yes |
+| South Korea | Lee Jae Myung, President | Yes |
+| Indonesia | Prabowo Subianto, President | Yes |
+| Türkiye | Recep Tayyip Erdoğan, President | Yes |
+| Brazil | Luiz Inácio Lula da Silva, President | **No**, Brazil declined to sign |
+| European Union | António Costa (Council) and Ursula von der Leyen (Commission) | Yes |
+| Russia | Sergey Lavrov, Foreign Minister, in person; Putin by video | Yes |
+| Saudi Arabia | Prince Khalid bin Salman, Defence Minister, in place of the crown prince | Yes |
+| Italy | Represented; we have not confirmed whether Giorgia Meloni attended in person | Yes |
+| African Union | Represented; chair Évariste Ndayishimiye was expected | Yes |
+| South Africa | Not invited | No |
 
-## Invited guests
+## G20 2026 attendees: invited guest countries
 
-The US invited 16 non-member countries. Reports name these leaders in Miami:
+The US invited non-member countries as guest observers. The final declaration lists 17 guests that joined it: **Armenia, Azerbaijan, Egypt, Finland, Ireland, Kazakhstan, Kenya, the Netherlands, Nigeria, Norway, Poland, Qatar, Singapore, Spain, the UAE, Uzbekistan and Vietnam**.
+
+Guest leaders named in reports:
 
 - **Ireland:** Micheál Martin, Taoiseach, on a three-day visit.
+- **Nigeria:** President Bola Tinubu, who arrived on 9 December.
+- **Kenya:** President William Ruto.
 - **Singapore:** Prime Minister Lawrence Wong.
 - **Azerbaijan:** President Ilham Aliyev.
 - **Uzbekistan:** President Shavkat Mirziyoyev.
-- **Kenya:** President William Ruto.
-- **Nigeria:** President Bola Tinubu, who arrived on 9 December.
-- **Vietnam:** a delegation, with a trade agreement signing expected. Reports differ on who leads it (one names President To Lam, another lists the prime minister).
+- **Norway:** Prime Minister Jonas Gahr Støre, who held talks with Lavrov on the sidelines.
+- **Vietnam:** a delegation. Reports differ on who led it.
+- **Spain:** reports conflict between Prime Minister Pedro Sánchez and Economy Minister Carlos Cuerpo. Spain is listed among the guests that joined the declaration.
 
-The full invited list is Armenia, Azerbaijan, Finland, Ireland, Kazakhstan, Kenya, the Netherlands, Nigeria, Norway, Poland, Qatar, Singapore, Spain, the UAE, Uzbekistan and Vietnam. Poland has special participant status, which Al Jazeera says the US backs towards permanent membership.
+Poland attended with special participant status, and the declaration names it as a guest country for future summits.
 
-## Listed, but not confirmed in what we could check
+## Who was not at the G20
 
-Some outlets expect these leaders, but the reports we found do not confirm they have arrived:
+- **Vladimir Putin (Russia)** took part by video link. Lavrov led the delegation in Miami.
+- **Mohammed bin Salman (Saudi Arabia)** cancelled his trip. Prince Khalid bin Salman represented Riyadh.
+- **Cyril Ramaphosa (South Africa)**: South Africa, a G20 member, was excluded. Trump announced this on 27 November 2025.
+- **Volodymyr Zelensky (Ukraine)** was not invited. Ukraine is not a G20 member.
+- **UN, IMF and World Bank leaders** were absent, which Al Jazeera described as a break from past practice.
 
-- **Italy:** Giorgia Meloni, reported by Bloomberg (via AOL) to be staying at Doral.
-- **Brazil:** Luiz Inácio Lula da Silva, listed in the same report as staying elsewhere.
-- **Turkey:** Recep Tayyip Erdoğan, with a bilateral meeting with Trump expected.
-- **African Union:** chair Évariste Ndayishimiye, listed as expected.
-- **Poland:** President Karol Nawrocki, reported as staying elsewhere.
-- **Spain:** reports conflict. One list names Prime Minister Pedro Sánchez, another says Carlos Cuerpo will attend in his place.
+## What the summit agreed: the Doral Declaration
 
-We will not list any of these as present until a report confirms it.
+The declaration, published by the White House on 15 December, is built around regulatory modernisation, energy, innovation and trade. Its main points:
 
-## Who is not there
+- **Growth:** cutting red tape, supporting small businesses, and keeping trade in energy, food, fertiliser and critical minerals flowing. It names the Strait of Hormuz, the Bab al-Mandeb and the Black Sea as routes that must stay open.
+- **Energy:** each country's right to choose its own energy mix, including fossil fuels and nuclear, plus grid investment and critical minerals supply chains.
+- **AI:** support for secure, trustworthy deployment while keeping national control over regulation. The text uses the US presidency's preferred term, "Super Intelligence".
+- **Trade:** it condemns using food as a weapon and forced labour in supply chains.
+- **Health:** it welcomes more than $2.5 billion in pledges for the Ebola response.
+- **What is missing:** there are no climate commitments, and Ukraine is not named.
 
-- **Vladimir Putin (Russia)** is taking part by videolink. Lavrov is in Miami.
-- **Mohammed bin Salman (Saudi Arabia)** cancelled his trip amid clashes with Houthi rebels. Defence Minister Prince Khalid bin Salman arrived to represent Riyadh.
-- **Cyril Ramaphosa (South Africa)**: South Africa is excluded. Trump announced this on 27 November 2025, and reports say Ramaphosa was barred.
-- **Volodymyr Zelensky (Ukraine)** was not invited.
-- **UN, IMF and World Bank leaders** are absent, which Al Jazeera describes as a departure from longstanding practice.
+Trump said G20 leaders and partners announced **$625 billion in investments and purchases** around the summit. That is his figure, and we have not seen a breakdown.
 
-## What the leaders are discussing
+Away from the declaration, Trump announced that Türkiye, Uzbekistan and Kazakhstan are joining the Trump Route for International Peace and Prosperity, the Armenia–Azerbaijan transport corridor agreed in August 2025.
 
-Per Al Jazeera, the agenda covers economic growth and reducing regulation, emerging technology including "secure and trustworthy AI", and energy security. Climate change and global development are not on it. The US-Israel war on Iran and the Russia-Ukraine war are expected to come up outside the formal agenda.
+## Who hosts the next G20?
 
-Reports mention possible side deals: a Vietnam trade agreement signing, and a signing ceremony among Armenia, Azerbaijan, Uzbekistan and Kazakhstan on a transit corridor. Al Jazeera says significant agreements with China, or trade deals with Canada or Mexico, are not expected. We have not seen any outcome confirmed yet.
+The declaration confirms the next hosts: **the United Kingdom in 2027**, South Korea in 2028, Mexico in 2029 and Saudi Arabia in 2030. The UK has said AI will top its agenda.
 
-## Ireland at the table
+## Ireland at the G20
 
-Ireland is not a G20 member, so the invitation matters. Taoiseach Micheál Martin is in Miami on a three-day visit, according to Anadolu Agency. We have not seen any Irish-specific outcome announced at the time of writing.
+Ireland is not a G20 member, so the invitation mattered. Micheál Martin travelled to Miami on a three-day visit, and Ireland is one of the 17 guest countries named as joining the Doral Declaration. We have not seen any Ireland-specific agreement announced.
+
+## Quick answers
+
+**Did Putin attend the G20 in Miami?** No. He joined by video link, and Foreign Minister Sergey Lavrov attended in person.
+
+**Was South Africa at the G20 2026?** No. The US did not invite South Africa, although it is a G20 member.
+
+**Did every country sign the declaration?** No. Brazil attended but declined to sign.
+
+**Where is the next G20 summit?** The United Kingdom holds the 2027 presidency.
 
 ## About the photo
 
 The cover image is an archival photograph from the **2021 G20 summit in Rome**. It is not from the Miami summit. We used it because we could not find a licensed photograph from Doral that we could reuse.
 
-*This page was last checked on 15 December 2026. Attendance can change while a summit is under way, and several of the reports above were published on the first day. We will update names and outcomes as confirmed reports come in.*
+*This page was last checked on 16 December 2026, after the summit ended. Attendance comes from news reports and the signatory list in the declaration. Where we could not confirm who represented a country in person, we say so.*
