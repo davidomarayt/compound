@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 834 published articles and guides, 69 tools,
+**Included:** 835 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -120,6 +120,7 @@ For the complete register (including 510+ company profiles), open
 - [Can Embecta pay down its debt while earnings fall?](https://compound.ie/wealth/embecta-debt-paydown-earnings-guidance/) — **Wealth**
 - [Can I take ibuprofen with my other medicines?](https://compound.ie/health/medicines/ibuprofen/) — **Health**
 - [Can Xbox grow again while Microsoft sells fewer consoles?](https://compound.ie/wealth/microsoft-xbox-content-recovery/) — **Wealth**
+- [Can You Live in Northern Ireland and Work in the Republic? Tax, PRSI and Childcare](https://compound.ie/wealth/live-in-northern-ireland-work-in-republic-ireland/) — **Wealth**
 - [Can't Pay an Energy Bill? Ireland's Winter Protections and Repayment Rules](https://compound.ie/news/energy-bill-arrears-ireland-cant-pay/) — **Wealth**
 - [Canva Now Lets Users Turn Off Generative AI. Could More Choice Be Good for Its Business?](https://compound.ie/wealth/canva-ai-controls-opt-out-creator-economics/) — **Wealth**
 - [Canva's $37.5 Million Rework Estimate: What It Means for an AI Software Budget](https://compound.ie/wealth/canva-rework-cost-ai-software-budget/) — **Wealth**
