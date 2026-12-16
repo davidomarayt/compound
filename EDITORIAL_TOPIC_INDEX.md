@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 831 published articles and guides, 69 tools,
+**Included:** 832 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -315,6 +315,7 @@ For the complete register (including 510+ company profiles), open
 - [Intuit’s Mailchimp Sale: Why a 65% Segment Margin Does Not Settle the Valuation](https://compound.ie/wealth/intuit-mailchimp-sale-segment-profit/) — **Wealth**
 - [Investment Fees in Ireland: The Cost That Compounds Against You](https://compound.ie/wealth/investment-fees-ireland/) — **Wealth**
 - [Investment Tax in Ireland: CGT, ETFs, Dividends and Deemed Disposal](https://compound.ie/wealth/investment-tax-ireland/) — **Wealth**
+- [Ireland Blocked From Up to €47m of Extra Fish Quota: The Money Behind the Hague Preferences Row](https://compound.ie/wealth/ireland-fishing-quota-hague-preferences-blocked-2027/) — **Wealth**
 - [Ireland Collected €137bn in Tax in 2025, and USC Was the Big Tax That Fell](https://compound.ie/news/ireland-tax-statistics-2025-usc-fell/) — **Wealth**
 - [Ireland Has 401,000 Millionaire Households. How Much Wealth Can They Actually Use?](https://compound.ie/news/irish-millionaire-households-davy-wealth-report-2026/) — **Wealth**
 - [Ireland has a new five-year sepsis strategy — here are the warning signs the HSE wants people to know](https://compound.ie/news/ireland-sepsis-strategy-warning-signs-2026/) — **Health**

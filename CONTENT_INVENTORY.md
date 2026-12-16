@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 831
+- Published editorial articles and guides: 832
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -120,7 +120,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 626
+## Wealth articles and guides — 627
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -337,6 +337,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Intuit’s Mailchimp Sale: Why a 65% Segment Margin Does Not Settle the Valuation](https://compound.ie/wealth/intuit-mailchimp-sale-segment-profit/)
 - [Investment Fees in Ireland: The Cost That Compounds Against You](https://compound.ie/wealth/investment-fees-ireland/)
 - [Investment Tax in Ireland: CGT, ETFs, Dividends and Deemed Disposal](https://compound.ie/wealth/investment-tax-ireland/)
+- [Ireland Blocked From Up to €47m of Extra Fish Quota: The Money Behind the Hague Preferences Row](https://compound.ie/wealth/ireland-fishing-quota-hague-preferences-blocked-2027/)
 - [Ireland Collected €137bn in Tax in 2025, and USC Was the Big Tax That Fell](https://compound.ie/news/ireland-tax-statistics-2025-usc-fell/)
 - [Ireland Has 401,000 Millionaire Households. How Much Wealth Can They Actually Use?](https://compound.ie/news/irish-millionaire-households-davy-wealth-report-2026/)
 - [Ireland Has the EU’s Highest Household Electricity Prices: What Eurostat’s Data Shows](https://compound.ie/news/ireland-electricity-prices-data-centres-household-bills-2026/)
