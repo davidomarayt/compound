@@ -217,6 +217,7 @@ For the complete register (including 510+ company profiles), open
 - [Fuel protests return ahead of Budget 2027 — and the next price shock could be bigger](https://compound.ie/news/fuel-protests-budget-2027-ireland/) — **Wealth**
 - [Funeral Costs in Ireland: How to Prepare for an Unexpected Bill](https://compound.ie/news/funeral-cost-financial-stress-ireland-2026/) — **Wealth**
 - [Furosemide: what should I track besides passing more urine?](https://compound.ie/health/medicines/furosemide/) — **Health**
+- [G20 2026 Leaders List: Who Attended the Miami Summit, and What They Signed](https://compound.ie/news/who-is-at-g20-2026-miami-leaders-list/) — **Wealth**
 - [GAA County Finances 2026: Cork’s €16.9m Revenue and Donegal’s Surplus](https://compound.ie/sport/gaa/gaa-county-finances-2026/) — **Sport**
 - [GAA Season Ticket Prices 2027: Football, Hurling and Club+ Costs](https://compound.ie/sport/gaa/gaa-season-ticket-prices-2027/) — **Sport**
 - [Gaberil: Did an Unreleased Anthropic AI Model Invent a Secret Language?](https://compound.ie/wealth/gaberil/) — **Wealth**
@@ -707,7 +708,6 @@ For the complete register (including 510+ company profiles), open
 - [Who is Aravind Srinivas?](https://compound.ie/stocks/profile/aravind-srinivas/) — **Wealth**
 - [Who is Ari Emanuel?](https://compound.ie/stocks/profile/ari-emanuel/) — **Wealth**
 - [Who is Arvind Krishna?](https://compound.ie/stocks/profile/arvind-krishna/) — **Wealth**
-- [Who Is at the G20 2026 in Miami? Every Leader, and Who Stayed Away](https://compound.ie/news/who-is-at-g20-2026-miami-leaders-list/) — **Wealth**
 - [Who is Bill Ackman?](https://compound.ie/stocks/profile/bill-ackman/) — **Wealth**
 - [Who is Bill McDermott?](https://compound.ie/stocks/profile/bill-mcdermott/) — **Wealth**
 - [Who is Brian Armstrong?](https://compound.ie/stocks/profile/brian-armstrong/) — **Wealth**
