@@ -55,7 +55,7 @@ We will update this page if the company or an authority says more.
 After a high-profile outage, scammers often send fake "your order is delayed" or "confirm your payment" messages. The Brown Thomas and Arnotts notice warned about exactly this after their breach. Rules of thumb:
 
 - Do not click links in unexpected texts or emails about an order.
-- Harvey Norman will not need your full card number or PIN to sort out a delay.
+- Never give card details or a PIN to someone who contacts you first about a delayed order.
 - If unsure, go to harveynorman.ie yourself or phone the store.
 
 ## Why this matters for your money
