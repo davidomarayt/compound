@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 837 published articles and guides, 69 tools,
+**Included:** 838 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -386,6 +386,7 @@ For the complete register (including 510+ company profiles), open
 - [Life for a 100-Year Life: Connection, Purpose and Ordinary Days](https://compound.ie/life/happiness-for-a-100-year-life/) — **Life**
 - [Life Insurance Ireland 2026: Costs, Cover, Policy Types and How Much You Need](https://compound.ie/wealth/life-insurance-ireland/) — **Wealth**
 - [Lilly Has Earned Its Last Jardiance Sales Milestone. What Growth Remains?](https://compound.ie/wealth/lilly-jardiance-milestone-revenue/) — **Wealth**
+- [Lilly's $30 Billion Buyback Is a Ceiling, Not a Promise. The 15% Dividend Rise Is the Real Commitment](https://compound.ie/wealth/lilly-dividend-increase-30-billion-buyback/) — **Wealth**
 - [Lilly’s $15.1 Billion Prepaid Tax Asset Is Not Spare Cash](https://compound.ie/wealth/lilly-prepaid-taxes-liquidity/) — **Wealth**
 - [Lilly’s METiS deal: read beyond the $1.1 billion headline](https://compound.ie/wealth/eli-lilly-metis-drug-delivery-deal/) — **Wealth**
 - [Liraglutide and Saxenda: which product have I been prescribed?](https://compound.ie/health/medicines/liraglutide/) — **Health**

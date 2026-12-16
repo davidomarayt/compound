@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 837
+- Published editorial articles and guides: 838
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -120,7 +120,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 630
+## Wealth articles and guides — 631
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -393,6 +393,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Li Auto Is Earning More per Car Again. Can It Sell Enough of Them?](https://compound.ie/wealth/li-auto-pricing-mix-deliveries-cash-flow/)
 - [Life Insurance Ireland 2026: Costs, Cover, Policy Types and How Much You Need](https://compound.ie/wealth/life-insurance-ireland/)
 - [Lilly Has Earned Its Last Jardiance Sales Milestone. What Growth Remains?](https://compound.ie/wealth/lilly-jardiance-milestone-revenue/)
+- [Lilly's $30 Billion Buyback Is a Ceiling, Not a Promise. The 15% Dividend Rise Is the Real Commitment](https://compound.ie/wealth/lilly-dividend-increase-30-billion-buyback/)
 - [Lilly’s $15.1 Billion Prepaid Tax Asset Is Not Spare Cash](https://compound.ie/wealth/lilly-prepaid-taxes-liquidity/)
 - [Lilly’s METiS deal: read beyond the $1.1 billion headline](https://compound.ie/wealth/eli-lilly-metis-drug-delivery-deal/)
 - [Live Nation’s Crowds Are Growing. Which Segment Carries the Economics?](https://compound.ie/wealth/live-nation-attendance-segment-economics/)
