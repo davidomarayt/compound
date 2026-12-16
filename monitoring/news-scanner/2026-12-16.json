@@ -17,9 +17,31 @@
       "commit": "f30d94a23eb132e48ea31fbbf486965c8e3d690c",
       "live_verified": true,
       "live_verified_at": "2026-12-16T10:42:00Z"
+    },
+    {
+      "title": "Will Lankshear to Manchester United? The transfer money explained",
+      "canonical_url": "https://compound.ie/sport/football/lankshear-man-united-transfer-cost/",
+      "kind": "transfer-money (rumour trial, requested by David)",
+      "trigger": "Hayters report, 15 Dec 2026 (via Sports Mole)",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1549107/000110465926110384/manu-20260630x20f.htm",
+        "https://www.morningstar.com/news/business-wire/20261119829643/manchester-united-plc-reports-first-quarter-fiscal-2027-results",
+        "https://hayters.com/spurs-confirm-striker-departure-for-fee-of-up-to-20m-with-more-exits-set-to-follow/"
+      ],
+      "pr": [
+        589,
+        590
+      ],
+      "commit": "df8c19325b5eb23951453f043538d555d7244002",
+      "live_verified": true,
+      "live_verified_at": "2026-12-16T11:30:00Z"
     }
   ],
   "runs": [
-    {"run": "08:31 (started 09:53)", "published": 0, "note": "No shortlist story passed the checks."}
+    {
+      "run": "08:31 (started 09:53)",
+      "published": 0,
+      "note": "No shortlist story passed the checks."
+    }
   ]
 }
