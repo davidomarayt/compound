@@ -3,9 +3,7 @@
 name: S&P 500 Historical Earnings Coverage
 
 on:
-  schedule:
-    # SEC-friendly batches every 15 minutes until the saved cursor reaches the end.
-    - cron: '12,27,42,57 * * * *'
+  # Schedule retired 16 Dec 2026: backfill completed 15 Oct (500 of 500 issuers). Manual dispatch only.
   push:
     branches: ['claude/clever-babbage-uibieq']
     paths:

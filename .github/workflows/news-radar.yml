@@ -1,8 +1,7 @@
 name: Compound News Radar
 
 on:
-  schedule:
-    - cron: '17 */2 * * *'
+  # Schedule retired 16 Dec 2026: the 30-minute news scanner (news-scanner.yml) replaces it.
   workflow_dispatch:
 
 permissions:

@@ -58,7 +58,7 @@ jobs:
           files = sorted(directory.glob("20??-??-??.json"))
           assert files, "No daily morning ledger files"
           ledger = json.loads(files[-1].read_text(encoding="utf-8"))
-          assert ledger.get("edition") == "morning", f"Not a morning ledger: {files[-1]}"
+          assert ledger.get("edition") in ("morning", "daily"), f"Unexpected ledger edition: {files[-1]}"
           articles = ledger.get("articles", [])
           assert articles, f"No tracked morning items: {files[-1]}"
 

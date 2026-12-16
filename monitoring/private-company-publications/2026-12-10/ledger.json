@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-10",
+  "timezone": "Europe/Dublin",
+  "run_type": "private_company_daily",
+  "production_branch": "claude/clever-babbage-uibieq",
+  "target_new_articles": 3,
+  "new_article_count_prepared": 0,
+  "confirmed_live_new_articles": 0,
+  "status": "research_complete_publication_held",
+  "human_reviewed": false,
+  "ads_policy": "content/site.yml has adsense.enabled=true; no advertising settings changed.",
+  "duplication_checks": {
+    "openai": "The 9 December OpenAI resource-use disclosure is a distinct candidate from existing OpenAI commercial demand, API pricing and infrastructure coverage. No same-intent article was found in the topic index. Candidate thesis: the disclosed per-query resource figures cannot be extrapolated to company-wide footprint or community-level impacts because the sample covers just over a quarter of inference capacity and excludes training, API traffic, construction and chip manufacturing.",
+    "anthropic": "The 9 December Unified Claude customer-managed encryption key release, IP Allowlist API beta and Security Center GA are current official product updates. The topic index already contains multiple Anthropic security, encryption and enterprise-controls articles; a new broad security roundup would risk overlap. No sufficiently narrow thesis was approved today.",
+    "databricks": "The 9 December Unity Gateway Smart Router cost-reduction disclosure is distinct from the existing Databricks coding-agent retry evaluation and cross-cloud data-sharing articles. Candidate thesis: the reported 50% internal production saving depends on workload mix, model selection, quality controls and a two-week randomized crossover study of nearly 800 engineers; it is not a general customer savings guarantee."
+  },
+  "articles": [
+    {
+      "company": "OpenAI",
+      "slug": "openai",
+      "event_date": "2026-12-09",
+      "action": "research_candidate_not_written",
+      "story_fingerprint": "openai-inference-resource-footprint-disclosure-sample-limits",
+      "profile_url": "https://compound.ie/companies/openai/",
+      "canonical_url": null,
+      "status": "held_for_review",
+      "primary_source_urls": [
+        "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+      ],
+      "claim_checks": [
+        "OpenAI says study covers just over one quarter of inference capacity; global sample for direct energy and data-centre water; indirect grid water and emissions are US-only.",
+        "OpenAI identifies omitted categories including training, API traffic, data-centre construction and chip manufacturing; it says figures are a single-month snapshot.",
+        "OpenAI reports March-to-July average electricity per query fell 27% and data-centre water per query fell 49%; those efficiency changes do not establish falling total footprint."
+      ],
+      "image_status": "blocked_not_verified",
+      "blocker": "No unique topic-specific licensed hero image with downloaded and byte-verified asset was available to this run. No generic fallback permitted.",
+      "live_result": {
+        "status": "not_published",
+        "url_checked": false
+      }
+    },
+    {
+      "company": "Anthropic",
+      "slug": "anthropic",
+      "event_date": "2026-12-09",
+      "action": "held_for_editorial_scope",
+      "story_fingerprint": "anthropic-unified-claude-customer-managed-encryption-keys-ga",
+      "profile_url": "https://compound.ie/stocks/ant/",
+      "canonical_url": null,
+      "status": "held_for_review",
+      "tags": [
+        "stock-ant",
+        "company-anthropic"
+      ],
+      "primary_source_urls": [
+        "https://claude.com/changelog",
+        "https://claude.com/changelog?product=claude-developer-platform"
+      ],
+      "claim_checks": [
+        "Official Claude changelog dated 9 December says Unified Claude now supports customer-managed encryption keys and labels the feature generally available.",
+        "The same day's IP Allowlist API remains beta; Microsoft 365 write tools roll out gradually with Always ask; these are separate features and must not be conflated."
+      ],
+      "image_status": "blocked_not_verified",
+      "blocker": "The obvious broad enterprise-security framing overlaps existing Anthropic file-check, risk-review, safeguards and encryption coverage. A narrower distinct reader question and unique compliant image require further review.",
+      "live_result": {
+        "status": "not_published",
+        "url_checked": false
+      }
+    },
+    {
+      "company": "Databricks",
+      "slug": "databricks",
+      "event_date": "2026-12-09",
+      "action": "research_candidate_not_written",
+      "story_fingerprint": "databricks-unity-gateway-smart-router-real-world-coding-agent-cost-savings",
+      "profile_url": "https://compound.ie/companies/databricks/",
+      "canonical_url": null,
+      "status": "held_for_review",
+      "primary_source_urls": [
+        "https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router"
+      ],
+      "claim_checks": [
+        "Databricks reports up to 50% lower internal coding-agent costs in a two-week randomized crossover study involving nearly 800 engineers; this is a company-reported internal result, not an independently audited customer outcome.",
+        "Databricks says 82% of internal sessions used frontier models although 12% required the most capable model; it reports fewer than 2% of sessions opted out and no measurable quality/productivity drop.",
+        "Its offline comparison reports a task success/cost trade-off across 17 models; benchmark results and internal production results must be separated."
+      ],
+      "image_status": "blocked_not_verified",
+      "blocker": "No unique topic-specific licensed hero image with downloaded and byte-verified asset was available to this run. No generic fallback permitted.",
+      "live_result": {
+        "status": "not_published",
+        "url_checked": false
+      }
+    }
+  ],
+  "production_deployment": {
+    "status": "not_attempted",
+    "url_verified": false
+  },
+  "notes": [
+    "Prior 8 December ledger inspected and records three independently verified live articles; no duplicate recovery needed.",
+    "Current production branch verified from repository metadata. PR #468 is 74 commits behind current production and was not merged.",
+    "PR #490 reapplies the verifier fix on the current production base; exact-head CI is still running. No merge attempted.",
+    "Anthropic is treated as listed ANT and links to /stocks/ant/; it is excluded from private-company rotation."
+  ]
+}
