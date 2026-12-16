@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-16",
+  "timezone": "Europe/Dublin",
+  "edition": "morning",
+  "news_search_cutoff": "2026-12-16T09:05:00+00:00",
+  "maximum_new_articles": 3,
+  "selected_new_articles": 1,
+  "confirmed_live_new_articles": 1,
+  "canonical_updates": 1,
+  "unused_slots": 2,
+  "status": "published_verified_live",
+  "source_review": {
+    "required_files_checked": ["AGENTS.md", "EDITORIAL_TOPIC_INDEX.md", "CONTENT_INVENTORY.md", "data/content-inventory.json"],
+    "concurrency_checked": ["open PRs #576, #577 (BBC levy, motor tax disc)", "merged PRs 14-16 Dec", "TV licence guide #574"],
+    "excluded": [
+      "Brown Thomas Arnotts / Yotpo customer-data breach: only secondary reporting, no primary notice or regulator guidance reachable; site already has several breach pieces",
+      "Seastone survey on unclaimed tax credits: commercial survey, no change in rules",
+      "Pub support scheme: business support, no direct household-money effect",
+      "ECB rate decision due 17 December: preview would be speculation"
+    ]
+  },
+  "articles": [
+    {
+      "fingerprint": "20261216-ccpc-fuel-price-comparison-tool",
+      "action": "new_article",
+      "source_path": "content/wealth/ireland-fuel-price-comparison-tool-ccpc-december-2026.md",
+      "canonical_url": "https://compound.ie/news/ireland-fuel-price-comparison-tool-ccpc-december-2026/",
+      "status": "published_verified_live",
+      "human_reviewed": false,
+      "verified_live": true,
+      "primary_sources": [
+        "https://www.irishtimes.com/ireland/2026/12/15/consumer-watchdog-exploring-possibility-of-system-for-people-to-compare-fuel-prices/",
+        "https://www.gov.uk/government/news/fuel-finder-for-drivers-factsheet",
+        "https://www.ccpc.ie/news-and-media/news/article/2026/04/08/ccpc-publishes-report-on-consumer-complaints-about-home-heating-oil-and-road-fuel-prices"
+      ],
+      "claim_checks": [
+        "Irish Times 15 Dec: CCPC examining a fuel price comparison tool; Cabinet briefing Wed 16 Dec; models UK, France, Germany, Austria, Italy, Australia. No CCPC statement found; written as a study, not a decision.",
+        "GOV.UK Fuel Finder factsheet 31 Mar 2026: mandatory reporting, ~90% signed up, 30-minute updates, £40/yr average household saving (government estimate).",
+        "ECB GBP reference 15 Dec 2026 0.83685: £40/0.83685 = €47.80.",
+        "Irish Times 25 Mar 2026: Merrion Rd diesel €2.09/€2.28/€2.35 (26c gap). 26c x 50L = €13.00; x52 = €676.",
+        "CCPC 8 Apr 2026: 900+ complaints from week of 2 March; no breach of law found."
+      ],
+      "duplication_check": "Distinct intent (price comparison tool) from the 14 Dec AA price/excise article, which it links to",
+      "cover": {
+        "source": "https://www.geograph.org.uk/photo/6321166",
+        "creator": "David Dixon",
+        "licence": "CC BY-SA 2.0",
+        "capture_date": "2019-08-12",
+        "verified_subject": "Applegreen service station, N21 Newcastle West, Co. Limerick",
+        "archival_disclosure": true,
+        "attribution_in_article": true
+      },
+      "release_checks": {
+        "pull_request": "https://github.com/davidomarayt/compound/pull/578",
+        "pr_ci_test": "success",
+        "pr_ci_performance": "success",
+        "merge_sha": "5999ddf06ad6b682f42dcdb37812080e47eaa580",
+        "pages_run_id_deployed": 49759095985,
+        "pages_deploy_job": "success",
+        "direct_live_fetch": "200"
+      }
+    }
+  ],
+  "canonical_updates_detail": [
+    {
+      "source_path": "content/wealth/aer-lingus-strike-christmas-flights-ireland-december-2026.md",
+      "canonical_url": "https://compound.ie/news/aer-lingus-strike-christmas-flights-ireland-december-2026/",
+      "change": "Rewritten from ballot-pending to confirmed Fórsa strike 23 Dec 5am-5pm; ballot ~98%; passenger rights from CCPC and Your Europe; sources RTÉ 16 Dec and Irish Times 15 Dec",
+      "verified_live": true,
+      "pull_request": "https://github.com/davidomarayt/compound/pull/578"
+    }
+  ]
+}
