@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Europe/Dublin",
+  "run_type": "private_company_daily",
+  "production_branch": "claude/clever-babbage-uibieq",
+  "target_new_articles": 3,
+  "new_article_count_prepared": 0,
+  "confirmed_live_new_articles": 0,
+  "status": "research_complete_publication_held",
+  "human_reviewed": false,
+  "ads_policy": "content/site.yml master adsense.enabled is true on production; no advertising settings changed.",
+  "recovery": {
+    "prior_date": "2026-12-10",
+    "prior_ledger": "monitoring/private-company-publications/2026-12-10/ledger.json",
+    "result": "Inspected. All three assignments were held and not published; no duplicate recovery or same-day article to resume.",
+    "verifier_pr": "https://github.com/davidomarayt/compound/pull/490",
+    "verifier_status": "Open. The PR's exact current head SHA and test/performance results could not be independently retrieved through the available GitHub connector in this run; no merge attempted."
+  },
+  "assignments": [
+    {
+      "company": "OpenAI",
+      "slug": "openai",
+      "event_date": "2026-12-10",
+      "action": "research_qualified_draft_not_written",
+      "story_fingerprint": "openai-cryoanalysisbench-100-cryoem-structure-reconstruction-evaluation",
+      "profile_url": "https://compound.ie/companies/openai/",
+      "canonical_url": null,
+      "status": "held_for_licensed_image_and_editorial_build",
+      "primary_source_urls": [
+        "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
+      ],
+      "claim_checks": [
+        "OpenAI's 10 December 2026 research post introduces CryoAnalysisBench, developed with Ligo Biosciences, to evaluate AI-assisted reconstruction of molecular structures from experimental cryo-electron microscopy data.",
+        "The benchmark contains 100 cryo-EM tasks; OpenAI says GPT-6.2 Astra results were comparable to expert results on some simpler structures. Do not generalise this to expert-level performance across all structures or drug discovery.",
+        "The article should examine task selection, difficulty, expert comparison and the gap between benchmark performance and validated biological or clinical outcomes; no drug-development or commercial-revenue impact is established by the announcement."
+      ],
+      "image_status": "not_verified",
+      "blocker": "No topic-specific licensed image with downloaded and byte-verified asset, photographer/source/licence metadata and pinned hero/social image was established. Article not drafted or published.",
+      "live_result": {
+        "status": "not_published",
+        "url_checked": false
+      }
+    },
+    {
+      "company": "Anthropic",
+      "slug": "anthropic",
+      "event_date": "2026-12-10",
+      "action": "research_qualified_draft_not_written",
+      "story_fingerprint": "anthropic-december-risk-update-ai-rd-uncertainty-security-and-pretraining-delay",
+      "profile_url": "https://compound.ie/stocks/ant/",
+      "canonical_url": null,
+      "status": "held_for_licensed_image_and_editorial_build",
+      "tags": [
+        "stock-ant",
+        "company-anthropic"
+      ],
+      "primary_source_urls": [
+        "https://www.anthropic.com/news/risk-report-updates"
+      ],
+      "claim_checks": [
+        "Anthropic's 10 December 2026 update revises its August Risk Report: it now assesses catastrophic misalignment risk as low, increased from its prior very-low evidence assessment, and automated AI R&D risk as uncertain rather than low.",
+        "Anthropic attributes the change partly to its newest internal model being substantially more capable, making confidence in assessments harder; it says the update is not based on a specific alignment incident.",
+        "Anthropic says it delayed pretraining of its next frontier model until January while improving model-weight security and alignment, with possible further delay; it explicitly says smaller-scale R&D, experimental pretraining and post-training continue.",
+        "The proposed 14-day waiting period before capabilities research is an experiment and was not in effect for the models covered by the risk updates.",
+        "These are company-authored risk judgements and disclosures, not independent measurements or SEC financial disclosures. Do not conflate internal model capability, model-weight theft risk and evidence of an actual security incident."
+      ],
+      "image_status": "not_verified",
+      "blocker": "No topic-specific licensed imagery was byte-verified. Any visual must avoid Dario Amodei and be directly relevant to the risk assessment or security subject. Draft not written or published.",
+      "live_result": {
+        "status": "not_published",
+        "url_checked": false
+      }
+    },
+    {
+      "company": "Databricks",
+      "slug": "databricks",
+      "event_date": "2026-12-10",
+      "action": "research_qualified_draft_not_written",
+      "story_fingerprint": "databricks-genie-financial-services-context-engines-governed-data-auditability",
+      "profile_url": "https://compound.ie/companies/databricks/",
+      "canonical_url": null,
+      "status": "held_for_licensed_image_and_editorial_build",
+      "primary_source_urls": [
+        "https://www.databricks.com/blog/genie-for-financial-services",
+        "https://docs.databricks.com/aws/en/release-notes/product/2026/december"
+      ],
+      "claim_checks": [
+        "Databricks announced Genie for Financial Services on 10 December 2026 as the first Genie for Industries offering, with five Context Engines covering credit intelligence, finance and treasury, KYC and AML, underwriting and actuarial work, and investment research.",
+        "The product maps reference industry definitions and metrics to customer-governed data in Unity Catalog; mappings require domain-expert review where confidence is insufficient.",
+        "Answers are designed to trace back to source data. The company says the agents are read-only and do not approve credit, place trades or file suspicious activity reports.",
+        "Databricks reports a benchmark with Turing in which Genie with Genie Ontology passed 91% of enterprise-data task runs, 1.6 times the strongest frontier agent's rate, using less than half the tokens. Attribute this to Databricks and do not treat it as an independently audited live-bank outcome.",
+        "The editorial question is whether governed context, traceability and human validation solve the adoption barrier for regulated financial workflows, and what remains outside the agent's remit. Partner data is optional and licensed directly; availability varies by Context Engine."
+      ],
+      "image_status": "not_verified",
+      "blocker": "No topic-specific licensed photo with verified bytes and complete credit/licence metadata was established. Article not drafted or published.",
+      "live_result": {
+        "status": "not_published",
+        "url_checked": false
+      }
+    }
+  ],
+  "production_deployment": {
+    "status": "not_attempted",
+    "url_verified": false
+  },
+  "notes": [
+    "The production publishing branch name was independently found in the repository branch index. The checked-out default-branch editorial files and company watchlist identify the same production publishing content snapshot.",
+    "content/company-watchlist.json classifies Anthropic as listed ANT and does not include Anthropic in the private list. Its historical slug remains anthropic; new profile_url is https://compound.ie/stocks/ant/.",
+    "The 10 December ledger records the earlier OpenAI resource-footprint, Anthropic encryption-key and Databricks Smart Router candidates as held. Today's three event fingerprints are distinct.",
+    "The selected private-company slot rotates to Databricks, a currently listed private entry, not Anthropic.",
+    "All three developments were published by the companies on 10 December 2026. Research sources are primary company disclosures; their claims and limitations are explicitly attributed.",
+    "No article draft, content profile update, advertising setting, email, social post or production deployment was changed in this run."
+  ]
+}

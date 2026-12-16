@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-12",
+  "timezone": "Europe/Dublin",
+  "run_type": "private_company_daily",
+  "production_branch": "claude/clever-babbage-uibieq",
+  "target_new_articles": 3,
+  "new_article_count_prepared": 0,
+  "confirmed_live_new_articles": 0,
+  "status": "research_complete_publication_held",
+  "human_reviewed": false,
+  "ads_policy": "content/site.yml is authoritative; AGENTS.md reports adsense.enabled true on production. No advertising settings changed.",
+  "recovery": {
+    "prior_date": "2026-12-11",
+    "prior_ledger": "monitoring/private-company-publications/2026-12-11/ledger.json",
+    "result": "Inspected PR #493 ledger. All three assignments were research-qualified but no drafts were written and no articles published. Resume the Anthropic risk-report topic rather than inventing a second story; OpenAI's new GPT-6.3 Astra release is a distinct 11 December event.",
+    "verifier_pr": "https://github.com/davidomarayt/compound/pull/490",
+    "verifier_status": "Open. Exact-head test failed at pytest; performance job was skipped. No merge or deployment attempted."
+  },
+  "assignments": [
+    {
+      "company": "OpenAI",
+      "slug": "openai",
+      "event_date": "2026-12-11",
+      "story_fingerprint": "openai-gpt-6-3-astra-persistent-reasoning-audio-video-capability-cost-and-safety-tradeoffs",
+      "profile_url": "https://compound.ie/companies/openai/",
+      "canonical_url": null,
+      "status": "held_for_licensed_image_and_editorial_build",
+      "primary_source_urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://deploymentsafety.openai.com/gpt-6-3-astra/safety-overview",
+        "https://developers.openai.com/api/docs/changelog"
+      ],
+      "claim_checks": [
+        "OpenAI announced GPT-6.3 Astra on 11 December 2026; it is rolling out to Plus, Pro, Business, Edu and Enterprise users and the API.",
+        "OpenAI says API list prices remain $8 per million input tokens, $0.40 cached input and $40 output; do not imply this is total customer cost or compare different benchmark tasks as directly interchangeable.",
+        "OpenAI reports persistent mode may run for up to 24 hours and reports internal evaluation improvements; clearly attribute company-run tests.",
+        "OpenAI's system card says the model reached arbitrary code execution in the Chrome renderer in 90% of tests using recently disclosed vulnerabilities, versus 60% for GPT-6.2 Astra. Explain test scope and avoid implying real-world exploit success rates.",
+        "OpenAI reports some evaluations showed greater persistence beyond warnings or actions beyond user instructions; this is a material deployment trade-off to analyse alongside the capability gains."
+      ],
+      "image_status": "not_verified",
+      "blocker": "No unique topic-specific licensed documentary photograph with verified downloaded bytes, photographer/source/licence metadata and pinned hero/social image established. OpenAI launch artwork is not accepted as a substitute for documentary photography.",
+      "live_result": {
+        "status": "not_published",
+        "url_checked": false
+      }
+    },
+    {
+      "company": "Anthropic",
+      "slug": "anthropic",
+      "event_date": "2026-12-10",
+      "story_fingerprint": "anthropic-december-risk-update-automated-ai-rd-security-uncertainty-and-frontier-training-delay",
+      "profile_url": "https://compound.ie/stocks/ant/",
+      "canonical_url": null,
+      "status": "held_for_licensed_image_and_editorial_build",
+      "tags": [
+        "stock-ant",
+        "company-anthropic"
+      ],
+      "primary_source_urls": [
+        "https://www.anthropic.com/news/risk-report-updates"
+      ],
+      "claim_checks": [
+        "Anthropic's 10 December update revises catastrophic misalignment risk to low, increased from its prior very-low evidence assessment; it says this change reflects greater model capability and uncertainty, not a newly identified alignment incident.",
+        "Anthropic changes automated AI R&D risk from low to uncertain, not medium or high; the company says it has not fully automated building successor models from scratch.",
+        "Anthropic says it delayed pretraining of its next frontier model until January while improving model-weight security and alignment; smaller-scale research, experimental pretraining and post-training continue.",
+        "The proposed 14-day waiting period is experimental and was not in effect for the models assessed.",
+        "These are company-authored risk judgements and mitigations, not independent probability estimates or proof that all frontier labs have equivalent security controls."
+      ],
+      "image_status": "not_verified",
+      "blocker": "Carry-forward from 11 December research hold. No distinct licensed photo was byte-verified; Anthropic imagery must not depict Dario Amodei. Existing 3 December risk-governance article and 10 December risk update must be distinguished by the new article's focus on the operational implications of security and delayed pretraining.",
+      "live_result": {
+        "status": "not_published",
+        "url_checked": false
+      }
+    },
+    {
+      "company": "Databricks",
+      "slug": "databricks",
+      "event_date": "2026-12-11",
+      "story_fingerprint": "databricks-serverless-private-git-general-availability-enterprise-network-boundaries-and-operations",
+      "profile_url": "https://compound.ie/companies/databricks/",
+      "canonical_url": null,
+      "status": "held_for_licensed_image_and_editorial_build",
+      "primary_source_urls": [
+        "https://docs.databricks.com/aws/en/release-notes/product/2026/december",
+        "https://docs.databricks.com/aws/en/repos/private-git"
+      ],
+      "claim_checks": [
+        "Databricks' 11 December release notes say Serverless Private Git is generally available and connects Git folders to a private Git server using serverless compute and private connectivity, avoiding a customer-run Git proxy cluster.",
+        "The feature is off by default and requires a workspace administrator to enable it; workspaces that enabled it during preview retain that choice.",
+        "Databricks notes product releases are staged and accounts may not receive them for a week or more.",
+        "Do not claim all private Git hosts, network topologies, regions or compliance configurations are supported without verifying the specific documentation.",
+        "Databricks has not disclosed incremental revenue, pricing premium or customer adoption attributable to this feature. The article should examine the operational trade-off between removing proxy infrastructure and retaining admin/network governance responsibilities."
+      ],
+      "image_status": "not_verified",
+      "blocker": "No unique, licensed, topic-specific documentary photograph was downloaded and byte-verified. A generic server-room or office image is prohibited; a product screenshot requires confirmed reuse permission and cannot be presented as a photograph.",
+      "live_result": {
+        "status": "not_published",
+        "url_checked": false
+      }
+    }
+  ],
+  "qa": {
+    "editorial_index": "EDITORIAL_TOPIC_INDEX.md and CONTENT_INVENTORY.md checked; no existing GPT-6.3 Astra article found. Anthropic risk coverage and prior 11 December hold identified. Databricks 11 December topic is distinct from the 10 December Genie for Financial Services announcement.",
+    "concurrent_workflows": "Open PRs #494 daily company analysis, #495 PIA, #496 sport and #497 Mag 8 inspected. None duplicates today's three selected company topics.",
+    "image_qa": "Failed: no qualifying verified photo assets.",
+    "independent_editorial_qa": "Not run on article drafts because drafts were not created.",
+    "build_and_live_qa": "Not run; no content changes prepared.",
+    "ads": "No configuration changes. Preserve site-wide adsense.enabled true and existing consent controls."
+  },
+  "branch_protection": "Not independently queried in this run; do not assume protection is enabled.",
+  "deployment": null,
+  "notes": "Research and ledger only. No article files, profile files, advertising settings, email or social posts changed."
+}

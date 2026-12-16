@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Europe/Dublin",
+  "series": "mag8",
+  "company": "Microsoft Corporation",
+  "ticker": "MSFT",
+  "status": "held_for_quality_gate",
+  "action": "no_publication",
+  "new_articles_published": 0,
+  "canonical_updates_published": 0,
+  "selection": "Microsoft was the least recently featured company in the eight-company sequence: MSFT 2 Dec, NVDA 3 Dec, TSLA 4 Dec, META 5 Dec, LLY 6 Dec, AAPL 7 Dec, GOOGL 8 Dec, AMZN 9 Dec. No Mag 8 or legacy Mag 7 record for 10 Dec was found. The 11 Dec morning company batch in open PR #494 covers Costco, Ciena and Birkenstock; no company or thesis overlap.",
+  "candidate_thesis": "Microsoft's Q1 FY2027 filing exposes a two-sided OpenAI relationship: $10.0bn of quarterly commercial revenue and a roughly 24% as-converted equity interest, alongside $7.2bn of receivables and $13.0bn of investment funding commitments ($12.0bn funded). This is a counterparty/concentration and cash-conversion analysis, not another backlog or capex recap.",
+  "duplicate_checks": [
+    "EDITORIAL_TOPIC_INDEX.md and CONTENT_INVENTORY.md checked. Existing Microsoft coverage includes the stock guide, $677bn backlog/revenue-timing article, AI capex/cash-flow article, EPS/share-count article, Xbox recovery and Essex power constraint. The proposed related-party revenue/receivables/funding relationship is not the central question of those pages.",
+    "Read the existing Microsoft backlog and AI capex canonical articles directly. Avoided reusing their RPO timing or capex return theses.",
+    "Open PRs for 10–11 Dec checked: #490–#496. The morning batch PR #494 covers Costco, Ciena and Birkenstock; #493 covers private-company research; #495 and #492 are PIA; #496 is sport. No MSFT or legacy Mag 7 publication found for 10 Dec.",
+    "No 11 Dec Mag 8 audit ledger existed before this run."
+  ],
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+    "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast",
+    "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1"
+  ],
+  "claim_checks": [
+    "Directly inspected Microsoft Form 10-Q for quarter ended 30 Sep 2026 (filed 28 Oct 2026), including OpenAI related-party disclosure, RPO, balance sheet and cash flow notes.",
+    "Directly inspected Microsoft FY27 Q1 results release and Q1 earnings-call transcript. Reported Q1 revenue $92.279bn; OpenAI commercial-arrangement revenue, including revenue-sharing payments, $10.0bn; OpenAI receivables $7.2bn at 30 Sep vs $6.0bn at 30 Jun; total investment funding commitments $13.0bn, of which $12.0bn funded; approximate as-converted equity interest 24%.",
+    "Independent calculations: $10.0bn / $92.279bn = 10.835% (approximately 10.8% of quarter revenue); $7.2bn / $62.084bn total accounts receivable = 11.597% (approximately 11.6%); $12.0bn / $13.0bn = 92.31% of funding commitment funded. These are Compound ratios, not company-reported KPIs.",
+    "Do not describe the $10.0bn as Azure-only revenue: the filing says commercial arrangements inclusive of revenue-sharing payments. Do not equate $7.2bn receivables with overdue or impaired debt; no such conclusion is disclosed. Do not imply the $13bn funding commitment is all incremental cash still due.",
+    "Microsoft's Q1 commercial RPO is $677bn, but the latest quarter does not disclose an updated OpenAI percentage. The prior 45% commentary is not carried forward as a current-period figure."
+  ],
+  "image": {
+    "candidate": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
+    "creator": "Coolcaesar",
+    "license": "CC BY 4.0",
+    "capture_date": "2025-06-15",
+    "note": "Potential topic-specific documentary photograph of OpenAI's then-headquarters, useful to illustrate the disclosed counterparty relationship. Not downloaded, byte-verified, or cropped in this run; therefore not approved for publication."
+  },
+  "editorial_qa": {
+    "human_reviewed": false,
+    "factual": "Primary filing, earnings release and call inspected; periods, definitions and calculations cross-checked.",
+    "originality": "Candidate thesis appears distinct from existing Microsoft backlog and AI capex articles, subject to full draft-level QA.",
+    "image": "Failed mandatory asset verification: Commons source page identified, but image bytes and rendered mobile/social crops were not inspected.",
+    "ci": "No content PR or build attempted. Open PR #494 reports repository-wide exact-head CI failures: duplicate H1 in what-is-the-digital-euro-ireland and related_tools on a happiness article; these are unrelated to this audit.",
+    "ads": "content/site.yml has adsense.enabled=true and club_ad_free=true. No settings changed. No article published, so no article ad rendering claim is made."
+  },
+  "social_posting": false,
+  "paid_llm_api": false,
+  "publication_state": "held",
+  "verified_live": false,
+  "outcome_notes": "No article or canonical update published. Candidate research is preserved, but publication is held until an authentic licensed topic-specific image is downloaded and byte-verified, mobile/social crops are inspected, and the complete article passes repository CI and editorial QA. No substitution was made."
+}

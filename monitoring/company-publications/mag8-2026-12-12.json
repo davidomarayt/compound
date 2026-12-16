@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-12",
+  "timezone": "Europe/Dublin",
+  "series": "mag8",
+  "company": "NVIDIA Corporation",
+  "ticker": "NVDA",
+  "status": "held_image_asset_not_verified",
+  "action": "no_publication",
+  "new_articles_published": 0,
+  "canonical_updates_published": 0,
+  "selection": "NVIDIA was the least recently featured company in the verified Mag 8 sequence available at this run: the 9 December Amazon ledger records NVIDIA last featured 3 December, Tesla 4 December, Meta 5 December, Eli Lilly 6 December, Apple 7 December, Alphabet 8 December and Amazon 9 December. The 11 December Microsoft run found no 10 December Mag 8 or legacy Mag 7 ledger. No 12 December Mag 8 or legacy Mag 7 audit was present before this run. The date-specific Eli Lilly override applies only to 18 November 2026.",
+  "duplicate_checks": [
+    "EDITORIAL_TOPIC_INDEX.md and CONTENT_INVENTORY.md (12 December snapshot) inspected. Existing Nvidia coverage includes the stock guide, gross-margin/competition analysis, software portability, private-investment portfolio, warranty reserve and Q3 FY2027 earnings recap. None addresses the newly disclosed $105bn SB Energy/OpenAI guarantee structure or combines it with the wider $118bn maximum gross guarantee exposure and $390bn supply commitments.",
+    "The proposed reader question is distinct: how far is NVIDIA moving from selling AI infrastructure into supporting the financing and utilisation of the infrastructure that buys and hosts its systems? This is not a repeat of the Q3 revenue/EPS recap or the existing private-investment valuation article.",
+    "Open Compound work inspected through recent PRs: #498 covers OpenAI, Anthropic and Databricks private-company research and does not contain this NVIDIA filing thesis; #497 is the 11 December Microsoft Mag 8 hold; #501 is PIA; #496 and #502 are sport; #499 and #500 are Irish news. No same-company/same-thesis 12 December publication was identified.",
+    "The 12 December morning company-research batch recorded in PR #498 covers OpenAI, Anthropic and Databricks, not NVIDIA. The 12 December sport and Irish-news batches do not overlap this investment thesis."
+  ],
+  "candidate_thesis": {
+    "working_title": "Nvidia Is Now Backstopping the AI Data-Centre Buildout. Investors Need to Price the Credit Risk",
+    "reader_question": "How much infrastructure financing risk is NVIDIA taking on to secure demand for its AI systems, and what conditions must occur before the disclosed guarantees become effective?",
+    "angle": "NVIDIA's latest 10-Q describes an unusual ecosystem strategy: it guarantees up to $105bn of defined land, power and shell obligations for an SB Energy buildout tied to 20-year OpenAI leases, while also carrying $390bn of supply/capacity commitments, $32bn of neocloud service commitments and $20bn of equity investment commitments. These figures are different contractual categories, not a single debt total. The guarantee exposure is contingent, phased and declines as rent is paid; no guarantee payments had been made as of the filing. The investor issue is whether this financing support accelerates productive capacity and protects product demand enough to justify the contingent counterparty and execution exposure."
+  },
+  "sources": [
+    {
+      "title": "NVIDIA FY2027 Q3 Form 10-Q, filed 9 December 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "checked_sections": "Notes 8-10, guarantees, commitments, customer concentration, MD&A liquidity and infrastructure risk."
+    },
+    {
+      "title": "NVIDIA FY2027 Q3 results release, 17 November 2026",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
+      "checked_sections": "Reported Q3 revenue, Data Center revenue, gross margin, cash return and outlook. Used only for operating context, not as evidence for guarantee terms."
+    },
+    {
+      "title": "NVIDIA FY2027 Q3 Supplemental Financial Information",
+      "url": "https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/Supplemental-Financial-Information-NVDA-2027-Q3.pdf",
+      "checked_sections": "Customer concentration and cash-flow tables."
+    }
+  ],
+  "claim_checks": [
+    "10-Q Note 10: maximum gross guarantee exposure at 25 October 2026 was $118.0bn: $3.5bn neocloud land/power/shell guarantees, $105.0bn SB Energy credit-support guarantees and $9.5bn power and systems credit-support guarantees. Arithmetic: 3.5 + 105.0 + 9.5 = 118.0. The $105bn SB Energy component is approximately 89.0% of the total maximum gross guarantee exposure (105 / 118).",
+    "10-Q Note 10: guarantee payments may be required if certain partners default; maximum gross exposure reduces as partners make payments to lessors over five-to-twenty-year terms. $712m escrow by neocloud partners relates to the neocloud guarantees and is not included in the maximum gross exposure. NVIDIA stated it had made no payments under guarantees to date.",
+    "10-Q Note 10 and MD&A: SB Energy guarantees are capped at $105bn for approximately 4.25GW of IT load at PORTS-Pike, Ohio, linked to 20-year OpenAI leases. Each guarantee generally becomes effective only when the relevant lease commences after the project is financed and buildings/power infrastructure are completed and commissioned. Guarantee amounts rise as nine construction phases complete; first phase originally scheduled for FY2029. Obligations are limited to defined portions of lease and power payments, not the full site cost or all tenant obligations. Exposure declines over the lease as OpenAI pays rent and guarantees terminate on specified events including satisfactory OpenAI credit rating or lease end.",
+    "10-Q Note 10: aggregate supply and capacity commitments were $390bn at 25 October 2026; $8bn of prepaid supplier assets. The table shows $69bn for the remainder of FY2027, $203bn for FY2028, $92bn for FY2029, $10bn for FY2030, $8bn for FY2031 and $8bn for FY2032 onward. The filing says some supplier agreements may be cancellable, rescheduled or adjustable before firm orders; changes may create additional costs. Do not call all $390bn immediately payable debt.",
+    "10-Q Note 10: cloud service agreements $28bn, data-centre leases not commenced $74bn, equity investment commitments $20bn and capital expenditure commitments $6bn; total commitments table $518bn. These are separate categories with distinct timing and conditions and must not be added to guarantee exposure as if all were debt or equivalent obligations.",
+    "10-Q MD&A: equity investments $114bn and equity investment commitments $20bn as of 25 October 2026; subsequent to quarter end through 7 December 2026, $11bn of new marketable and non-marketable investments were purchased or committed to. This $11bn is not all described as cash already paid.",
+    "Supplemental Financial Information: three direct customers represented 14%, 11% and 11% of Q3 FY2027 revenue; four direct customers represented 13%, 12%, 12% and 11% for the first nine months. These are direct-customer concentration figures and do not identify the ultimate end customers. Two direct customers accounted for 18% and 17% of accounts receivable at quarter end.",
+    "Q3 FY2027 release: revenue $115.8bn, Data Center revenue $107.6bn, gross margin 74.8% GAAP, Q4 FY2027 revenue outlook $130bn ±3%. These are reported results and forward guidance respectively; neither is used as a guarantee or commitment figure."
+  ],
+  "image": {
+    "candidate": "Carl Lender, Datacenter Server Racks (22370909788).jpg, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg",
+    "license": "CC BY 2.0",
+    "capture_date": "2015-11-04",
+    "creator": "Carl Lender",
+    "source_note": "Authentic archival photograph of server racks, relevant to data-centre infrastructure but not a photograph of the SB Energy site or NVIDIA equipment.",
+    "qa": "Licence, creator, capture date, dimensions and source page inspected. Original image download through the available runtime failed; image bytes, local asset integrity, mobile crop and social crop could not be verified. No image was committed and the image gate was not waived."
+  },
+  "editorial_qa": {
+    "primary_documents": "NVIDIA 10-Q, Q3 results release and supplemental financial information inspected directly. Financial categories, timing conditions and guarantee mechanics distinguished.",
+    "originality": "Potentially distinct from existing Nvidia Q3 earnings, private-investment valuation, warranty and gross-margin articles. Canonical choice still requires a final exact-text comparison before publication.",
+    "image": "Failed: candidate licence metadata verified but image bytes and crops not verified.",
+    "build_ci": "Not run; no article files or images were committed.",
+    "ads": "AGENTS.md and content/site.yml confirm adsense.enabled=true. No advertising or consent configuration changed. No article was published, so no rendered ad claim is made.",
+    "human_reviewed": false
+  },
+  "publication_state": "held_before_draft",
+  "verified_live": false,
+  "social_posting": false,
+  "paid_llm_api": false,
+  "outcome_notes": "No article or canonical update published. The original, financially substantive thesis passed initial source and duplication screening, but the mandatory licensed-image asset gate failed because the candidate image bytes could not be retrieved and validated. Preserve as a research hold; do not count as a publication or substitute an unverified/generic image."
+}
