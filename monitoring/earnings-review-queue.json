@@ -1,9 +1,9 @@
 {
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "counts": {
     "active_issuers": 500,
-    "company_articles": 341,
-    "mapped_articles": 234,
+    "company_articles": 348,
+    "mapped_articles": 238,
     "profiles_scanned": 502
   },
   "history": [
@@ -10494,6 +10494,96 @@
       "retirement_reason": "Evidence/content changed or condition cleared",
       "severity": "low",
       "status": "pending"
+    },
+    {
+      "company": "unmapped",
+      "evidence": {
+        "title": "ByteDance's Reported $400 Billion Buyback Is a Liquidity Deal, Not an IPO"
+      },
+      "first_seen": "2026-11-16",
+      "id": "7931946505c67c66d039478e",
+      "kind": "article_mapping",
+      "last_seen": "2026-12-15",
+      "paths": [
+        "content/wealth/bytedance-400-billion-buyback-private-ipo-liquidity.md"
+      ],
+      "reason": "Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.",
+      "retired": "2026-12-16",
+      "retirement_reason": "Evidence/content changed or condition cleared",
+      "severity": "medium",
+      "status": "pending"
+    },
+    {
+      "company": "hpe",
+      "evidence": {
+        "article_reviewed": "2026-12-04",
+        "article_sources": [
+          {
+            "title": "HPE fiscal Q4 2026 results, 23 November 2026",
+            "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/11/hpe-reports-fiscal-2026-fourth-quarter-results.html"
+          },
+          {
+            "title": "HPE fiscal Q4 2026 financial tables, cash-flow reconciliation and full-year statement",
+            "url": "https://www.hpe.com/content/dam/hpe/newsroom/2026/11/hpe-reports-fiscal-2026-fourth-quarter-results-financial-tables.pdf"
+          },
+          {
+            "title": "HPE Form 10-Q for the quarter ended 31 July 2026, filed 3 September 2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm"
+          },
+          {
+            "title": "HPE and AMD expanded infrastructure collaboration, 2 December 2026",
+            "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-and-amd-accelerate-open-at-scale-ai-infrastructure-solutions.html"
+          }
+        ],
+        "canonical_path": "/wealth/hpe-free-cash-flow-asset-sales/",
+        "historical_context": "Preserve original research/publication dates; distinguish historical claims from current ones.",
+        "latest_saved_result": {
+          "accession": "0001645590-26-000097",
+          "filed": "2026-11-23",
+          "form": "8-K",
+          "fp": "FY",
+          "fy": 2026,
+          "metrics": {
+            "diluted_eps": {
+              "current": 3.07,
+              "prior_year": -0.04,
+              "tag": "SEC Exhibit reported GAAP diluted_eps",
+              "unit": "USD/shares"
+            },
+            "net_income": {
+              "current": 4433000000,
+              "prior_year": 57000000,
+              "tag": "SEC Exhibit reported GAAP net_income",
+              "unit": "USD"
+            },
+            "revenue": {
+              "current": 46739000000,
+              "prior_year": 34296000000,
+              "tag": "SEC Exhibit reported GAAP revenue",
+              "unit": "USD"
+            }
+          },
+          "notes": [
+            "Fiscal 2026 (year ended 31 October 2026) figures are from HPE's 23 November 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the audited Form 10-K has not yet been filed.",
+            "Net income is net earnings attributable to HPE; diluted EPS is GAAP net earnings per share attributable to common stockholders. Fourth-quarter net revenue was $14,547 million (prior year $9,679 million) and fourth-quarter GAAP diluted EPS was $1.26 (prior year $0.11)."
+          ],
+          "period_end": "2026-10-31",
+          "source": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm"
+        }
+      },
+      "first_seen": "2026-12-04",
+      "id": "f6925491199eaf32a8ce6089",
+      "kind": "article_review",
+      "last_seen": "2026-12-15",
+      "paths": [
+        "content/wealth/hpe-free-cash-flow-asset-sales.md",
+        "content/earnings-profiles/hpe.json"
+      ],
+      "reason": "Baseline consistency review of this article against the saved company results and its original sources.",
+      "retired": "2026-12-16",
+      "retirement_reason": "Evidence/content changed or condition cleared",
+      "severity": "low",
+      "status": "pending"
     }
   ],
   "jobs": {
@@ -10546,7 +10636,7 @@
       "first_seen": "2026-11-19",
       "id": "001ebbd30c2d7d4ea17b64d4",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/tyson-chicken-beef-segment-profit.md",
         "content/earnings-profiles/tsn.json"
@@ -10588,7 +10678,7 @@
       "first_seen": "2026-11-28",
       "id": "004deb193c22e0332a27ae6e",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/anthropic-claude-ml-research-limits-sabotage-claims-customer-trust.md",
         "content/earnings-profiles/ant.json"
@@ -10634,7 +10724,7 @@
       "first_seen": "2026-11-26",
       "id": "010d92595f36b0f4d913a1c3",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/anthropic-enterprise-frontier-safeguards-monitoring-costs.md",
         "content/earnings-profiles/ant.json"
@@ -10692,7 +10782,7 @@
       "first_seen": "2026-11-28",
       "id": "026add349fd5332997909358",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/analog-devices-capex-cash-returns.md",
         "content/earnings-profiles/adi.json"
@@ -10726,7 +10816,7 @@
       "first_seen": "2026-11-25",
       "id": "033d1277ebb865b0946fa88f",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/anthropic-claude-ship-code-review-cost-economics.md",
         "content/earnings-profiles/ant.json"
@@ -10743,7 +10833,7 @@
       "first_seen": "2026-10-28",
       "id": "05d9e53f1fdf6d05053a8d15",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/molina-healthcare-earnings-medicaid-margins.md"
       ],
@@ -10796,7 +10886,7 @@
       "first_seen": "2026-11-05",
       "id": "074cc4d1aba1c3f0974087fb",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/apple-us-iphone-suppliers-manufacturing.md",
         "content/earnings-profiles/aapl.json"
@@ -10862,7 +10952,7 @@
       "first_seen": "2026-11-05",
       "id": "088b0142c253598afb4baa82",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/apple-manufacturing-purchase-commitments.md",
         "content/earnings-profiles/aapl.json"
@@ -10879,7 +10969,7 @@
       "first_seen": "2026-12-01",
       "id": "08efc4d46066e8e982d8fa9b",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/dicks-foot-locker-breakeven.md"
       ],
@@ -10895,7 +10985,7 @@
       "first_seen": "2026-11-22",
       "id": "0aeeb851b395ae68bee36238",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/magnera-cash-flow-debt-volume.md"
       ],
@@ -10928,7 +11018,7 @@
       "first_seen": "2026-11-20",
       "id": "0b2ad80065e19606ee4007a5",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/anthropic-anvil-automated-red-teaming-safety-economics.md",
         "content/earnings-profiles/ant.json"
@@ -10958,7 +11048,7 @@
       "first_seen": "2026-11-20",
       "id": "0bf066c0c7d56df2bb5bc9eb",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/anthropic-always-on-agents-business-case-permissions-cost.md",
         "content/earnings-profiles/ant.json"
@@ -11024,7 +11114,7 @@
       "first_seen": "2026-12-08",
       "id": "0c254e3c9f0da8e83c2773e6",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-jane-fraser.md",
         "content/earnings-profiles/c.json"
@@ -11041,7 +11131,7 @@
       "first_seen": "2026-12-07",
       "id": "0c2a3ac1b55d6f9e123faf23",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/michael-carrick-sacked-manchester-united-manu-stock.md"
       ],
@@ -11057,7 +11147,7 @@
       "first_seen": "2026-12-07",
       "id": "0cdfc60df637904e7a0b4a97",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/samsara-growth-cash-flow-stock-compensation.md"
       ],
@@ -11114,7 +11204,7 @@
       "first_seen": "2026-11-07",
       "id": "0ea556d5e3f87855b6b6cd07",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/zebra-automation-growth-memory-margin.md",
         "content/earnings-profiles/zbra.json"
@@ -11160,7 +11250,7 @@
       "first_seen": "2026-12-05",
       "id": "10b0296b2cc479e3ca3f0eca",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/anthropic-file-checks-enterprise-security-economics.md",
         "content/earnings-profiles/ant.json"
@@ -11222,7 +11312,7 @@
       "first_seen": "2026-11-02",
       "id": "10b556298dd35663fc4ed8ee",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/thermo-fisher-earnings-organic-growth-cash-flow.md",
         "content/earnings-profiles/tmo.json"
@@ -11239,7 +11329,7 @@
       "first_seen": "2026-12-04",
       "id": "10cea481f00d3edcd24c5ecc",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/databricks-coding-agent-retries-cost-per-task.md"
       ],
@@ -11308,7 +11398,7 @@
       "first_seen": "2026-12-08",
       "id": "11295ce62fe6194eee82712b",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-martina-cheung.md",
         "content/earnings-profiles/spgi.json"
@@ -11325,7 +11415,7 @@
       "first_seen": "2026-12-05",
       "id": "119e38934499936ebf58f536",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/docusign-iam-arr-incremental-growth.md"
       ],
@@ -11382,7 +11472,7 @@
       "first_seen": "2026-10-28",
       "id": "12374d854994476420edb231",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/honeywell-earnings-organic-growth-guidance.md",
         "content/earnings-profiles/hon.json"
@@ -11440,7 +11530,7 @@
       "first_seen": "2026-11-20",
       "id": "1256e5ce62d2aca843b4b261",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/palo-alto-growth-margin-acquisitions.md",
         "content/earnings-profiles/panw.json"
@@ -11506,7 +11596,7 @@
       "first_seen": "2026-12-08",
       "id": "131e817d0f7b93b5e9a7a39f",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-brian-moynihan.md",
         "content/earnings-profiles/bac.json"
@@ -11564,7 +11654,7 @@
       "first_seen": "2026-12-04",
       "id": "135a48a9cdcd8c769081e98c",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/best-buy-sales-growth-margin-tariff-refunds.md",
         "content/earnings-profiles/bby.json"
@@ -11626,7 +11716,7 @@
       "first_seen": "2026-12-03",
       "id": "143ebfb089e0c179b3ec05b6",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/marvell-supplier-commitments-ai-growth.md",
         "content/earnings-profiles/mrvl.json"
@@ -11643,7 +11733,7 @@
       "first_seen": "2026-11-21",
       "id": "157a7bc43afea04ffeedb0da",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ies-data-center-growth-acquisition-cash.md"
       ],
@@ -11700,7 +11790,7 @@
       "first_seen": "2026-11-22",
       "id": "15b1d68c95807c6bff73d570",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/amazon-aws-backlog-customer-funding.md",
         "content/earnings-profiles/amzn.json"
@@ -11717,7 +11807,7 @@
       "first_seen": "2026-12-15",
       "id": "15cf26796948a565c5f00ed6",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/planet-labs-defence-contract-cash-funding.md"
       ],
@@ -11782,7 +11872,7 @@
       "first_seen": "2026-10-28",
       "id": "1756912285ce69e0038e5db8",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/att-earnings-fiber-growth-dividend-cash-flow.md",
         "content/earnings-profiles/t.json"
@@ -11848,7 +11938,7 @@
       "first_seen": "2026-11-21",
       "id": "17dd36830184c629f1b53882",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/tesla-texas-polysilicon-plant-2026.md",
         "content/earnings-profiles/tsla.json"
@@ -11910,7 +12000,7 @@
       "first_seen": "2026-12-12",
       "id": "199494a5f34d5a74954667d5",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/nvidia-118bn-ai-infrastructure-guarantees.md",
         "content/earnings-profiles/nvda.json"
@@ -11976,7 +12066,7 @@
       "first_seen": "2026-12-15",
       "id": "199e73cee9f17c8c35d56925",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/openai-gpt-6-2-astra-sol-pricing-performance-2026.md",
         "content/earnings-profiles/msft.json"
@@ -12046,7 +12136,7 @@
       "first_seen": "2026-12-08",
       "id": "1a295c965d62a83f2db785f6",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-david-ricks.md",
         "content/earnings-profiles/lly.json"
@@ -12063,7 +12153,7 @@
       "first_seen": "2026-12-01",
       "id": "1a2ebe55903c23fe34276dbb",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/embecta-debt-paydown-earnings-guidance.md"
       ],
@@ -12122,7 +12212,7 @@
       "first_seen": "2026-10-29",
       "id": "1ab9cb4157b58272ba76f023",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/robinhood-earnings-prediction-markets-profit.md",
         "content/earnings-profiles/hood.json"
@@ -12188,7 +12278,7 @@
       "first_seen": "2026-12-08",
       "id": "1acd72e067a41ff7c26b1694",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-lip-bu-tan.md",
         "content/earnings-profiles/intc.json"
@@ -12258,7 +12348,7 @@
       "first_seen": "2026-12-08",
       "id": "1b7aefd35e4fb4f3213a1bb1",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-mike-wirth.md",
         "content/earnings-profiles/cvx.json"
@@ -12320,7 +12410,7 @@
       "first_seen": "2026-12-01",
       "id": "1c91a9977b0a861c97ed7ebf",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/walmart-profit-mix-capex-cash.md",
         "content/earnings-profiles/wmt.json"
@@ -12354,7 +12444,7 @@
       "first_seen": "2026-11-20",
       "id": "1e34150922976ed4b6e40552",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/anthropic-self-hosted-managed-agents-enterprise-control-economics.md",
         "content/earnings-profiles/ant.json"
@@ -12420,7 +12510,7 @@
       "first_seen": "2026-12-08",
       "id": "1e463d1e9af8939e8154f972",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-david-solomon.md",
         "content/earnings-profiles/gs.json"
@@ -12478,7 +12568,7 @@
       "first_seen": "2026-11-04",
       "id": "1e733ccacf8fb947ffd8c0d2",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/block-cash-app-lending-credit-losses.md",
         "content/earnings-profiles/xyz.json"
@@ -12495,7 +12585,7 @@
       "first_seen": "2026-11-13",
       "id": "1f1daebf430dd70026388e47",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/openai-business-agents-chatgpt-merchant-economics-2026.md"
       ],
@@ -12564,7 +12654,7 @@
       "first_seen": "2026-11-06",
       "id": "1f3f08a56c742076304e3561",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/tesla-cybertruck-success-failure-numbers.md",
         "content/earnings-profiles/tsla.json"
@@ -12581,7 +12671,7 @@
       "first_seen": "2026-11-04",
       "id": "202a13db7e6f8053b4b68322",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/shopify-merchant-sales-cash-flow.md"
       ],
@@ -12650,7 +12740,7 @@
       "first_seen": "2026-12-08",
       "id": "203ed649944dd7656517c44e",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-ari-emanuel.md",
         "content/earnings-profiles/tko.json"
@@ -12667,7 +12757,7 @@
       "first_seen": "2026-12-08",
       "id": "2056efb8d7e89160b2cd445b",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-tim-sweeney.md"
       ],
@@ -12744,7 +12834,7 @@
       "first_seen": "2026-12-08",
       "id": "20c582c8ba286263a9165b89",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-marc-benioff.md",
         "content/earnings-profiles/crm.json"
@@ -12806,7 +12896,7 @@
       "first_seen": "2026-11-07",
       "id": "2130e79722eb732f70551388",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/amazon-advertising-prime-day-timing.md",
         "content/earnings-profiles/amzn.json"
@@ -12862,7 +12952,7 @@
       "first_seen": "2026-10-31",
       "id": "2285a8cc2074cd2b9fa9ff05",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/amazon-aws-retail-economics-2026.md",
         "content/earnings-profiles/amzn.json"
@@ -12908,7 +12998,7 @@
       "first_seen": "2026-12-03",
       "id": "22ca2b9e2e97b9ff89ee2d02",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/anthropic-claude-auto-connect-enterprise-adoption.md",
         "content/earnings-profiles/ant.json"
@@ -12925,7 +13015,7 @@
       "first_seen": "2026-11-15",
       "id": "22f61eb2c07d128d93b56315",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/stripe-hsbc-tap-to-pay-bank-distribution-small-business.md"
       ],
@@ -12941,7 +13031,7 @@
       "first_seen": "2026-12-03",
       "id": "24be2d89c8fd237d486030c4",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/canva-rework-cost-ai-software-budget.md"
       ],
@@ -12957,7 +13047,7 @@
       "first_seen": "2026-11-25",
       "id": "24fe70882e088bb991edfee8",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/openai-cisco-shirudo-runtime-patch-cost.md"
       ],
@@ -13026,7 +13116,7 @@
       "first_seen": "2026-12-07",
       "id": "26bf53c09ee26bbdf3a9a663",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/openai-aws-marketplace-enterprise-procurement-economics.md",
         "content/earnings-profiles/msft.json"
@@ -13043,7 +13133,7 @@
       "first_seen": "2026-12-08",
       "id": "27ca71738244b4131630f27c",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-david-zaslav.md"
       ],
@@ -13100,7 +13190,7 @@
       "first_seen": "2026-12-07",
       "id": "290596b22556d686db8daa99",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/mcdonalds-guest-counts-franchise-margins.md",
         "content/earnings-profiles/mcd.json"
@@ -13170,7 +13260,7 @@
       "first_seen": "2026-12-08",
       "id": "2a6ee4841c81afe2d831ba92",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-greg-peters.md",
         "content/earnings-profiles/nflx.json"
@@ -13240,7 +13330,7 @@
       "first_seen": "2026-12-08",
       "id": "2aaf991bb6444cb4c53c5c95",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-albert-bourla.md",
         "content/earnings-profiles/pfe.json"
@@ -13302,7 +13392,7 @@
       "first_seen": "2026-10-28",
       "id": "2abb2849c77d5064c43ad7a5",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/lam-research-earnings-growth-expectations.md",
         "content/earnings-profiles/lrcx.json"
@@ -13360,7 +13450,7 @@
       "first_seen": "2026-10-28",
       "id": "2af41703040c47299beb8789",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/intuitive-surgical-earnings-growth-legal-charge.md",
         "content/earnings-profiles/isrg.json"
@@ -13418,7 +13508,7 @@
       "first_seen": "2026-11-08",
       "id": "2b3659722ea81026a1cdad88",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/hershey-pricing-volume-margin.md",
         "content/earnings-profiles/hsy.json"
@@ -13435,7 +13525,7 @@
       "first_seen": "2026-12-08",
       "id": "2b88adfe89258a3bb6310599",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-david-ellison.md"
       ],
@@ -13496,7 +13586,7 @@
       "first_seen": "2026-11-12",
       "id": "2c62ab7337de0efc0ab61352",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/revolut-pay-uber-rewards-payment-economics-2026.md",
         "content/earnings-profiles/uber.json"
@@ -13558,7 +13648,7 @@
       "first_seen": "2026-12-01",
       "id": "2fc983c766d50fc12cf2e00a",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/alphabet-cloud-backlog.md",
         "content/earnings-profiles/googl.json"
@@ -13616,7 +13706,7 @@
       "first_seen": "2026-12-09",
       "id": "32906b2666323d0e08fd2e4d",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/amazon-aws-profit-investment-gains.md",
         "content/earnings-profiles/amzn.json"
@@ -13654,7 +13744,7 @@
       "first_seen": "2026-11-27",
       "id": "342b53f3b403a5506097ee22",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/claude-apps-install-artifacts-mac-windows.md",
         "content/earnings-profiles/ant.json"
@@ -13712,7 +13802,7 @@
       "first_seen": "2026-11-07",
       "id": "372deb60a0a2ac561ceae5c3",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/cigna-pharmacy-margin-modernization.md",
         "content/earnings-profiles/ci.json"
@@ -13750,7 +13840,7 @@
       "first_seen": "2026-12-01",
       "id": "38dc9e043fbd6c9de29e6e44",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/anthropic-sonnet-4-5-retirement-migration-economics.md",
         "content/earnings-profiles/ant.json"
@@ -13824,7 +13914,7 @@
       "first_seen": "2026-12-08",
       "id": "3b513049f1a1b6653940f4a1",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-brian-chesky.md",
         "content/earnings-profiles/abnb.json"
@@ -13841,12 +13931,54 @@
       "first_seen": "2026-11-22",
       "id": "3b7738537cea9953bd513d1b",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/databricks-cross-regulatory-cloud-sharing-governance-economics.md"
       ],
       "reason": "Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.",
       "severity": "medium",
+      "status": "pending"
+    },
+    "3bf3244e8eb97938e024d42a": {
+      "company": "ant",
+      "evidence": {
+        "article_reviewed": "2026-12-15",
+        "article_sources": [
+          {
+            "title": "Anthropic — Updating the alignment and AI R&D risk assessments from our August Risk Report, 10 December 2026",
+            "url": "https://www.anthropic.com/news/risk-report-updates"
+          },
+          {
+            "title": "Anthropic — AI R&D Risk Update, December 2026 (PDF)",
+            "url": "https://www.anthropic.com/dec-2026-aird-risk-update"
+          },
+          {
+            "title": "Anthropic, PBC — final prospectus (424B4), filed 19 November 2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+          },
+          {
+            "title": "Dario Amodei — We Must Pace the Frontier, Part 2 (November 2026)",
+            "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+          },
+          {
+            "title": "Wikimedia Commons — Dario Amodei at TechCrunch Disrupt 2023, licence and attribution",
+            "url": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_06.jpg"
+          }
+        ],
+        "canonical_path": "/wealth/anthropic-pretraining-delay-january-ant-release-cadence/",
+        "historical_context": "Preserve original research/publication dates; distinguish historical claims from current ones.",
+        "latest_saved_result": {}
+      },
+      "first_seen": "2026-12-16",
+      "id": "3bf3244e8eb97938e024d42a",
+      "kind": "article_review",
+      "last_seen": "2026-12-16",
+      "paths": [
+        "content/wealth/anthropic-pretraining-delay-january-ant-release-cadence.md",
+        "content/earnings-profiles/ant.json"
+      ],
+      "reason": "Baseline consistency review of this article against the saved company results and its original sources.",
+      "severity": "low",
       "status": "pending"
     },
     "3ca1b55902c246a2c416c53b": {
@@ -13910,7 +14042,7 @@
       "first_seen": "2026-12-08",
       "id": "3ca1b55902c246a2c416c53b",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-dan-schulman.md",
         "content/earnings-profiles/vz.json"
@@ -13972,7 +14104,7 @@
       "first_seen": "2026-12-03",
       "id": "3ccb7fcd8a15d28ca85549e8",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/microsoft-backlog-revenue-timing.md",
         "content/earnings-profiles/msft.json"
@@ -14042,7 +14174,7 @@
       "first_seen": "2026-12-08",
       "id": "403fa485717b9cd1bd42000a",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-brian-niccol.md",
         "content/earnings-profiles/sbux.json"
@@ -14120,7 +14252,7 @@
       "first_seen": "2026-12-07",
       "id": "4330fe186347199fcc99fad7",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/tesla-spacex-merger-called-off-december-2026.md",
         "content/earnings-profiles/spcx.json"
@@ -14182,7 +14314,7 @@
       "first_seen": "2026-11-23",
       "id": "4354dfe6e56315607a83f5ae",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/firstenergy-capex-equity-funding.md",
         "content/earnings-profiles/fe.json"
@@ -14199,7 +14331,7 @@
       "first_seen": "2026-12-08",
       "id": "439efb65111d60b9d20e0ac7",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/openai-california-government-ai-procurement.md"
       ],
@@ -14252,7 +14384,7 @@
       "first_seen": "2026-10-28",
       "id": "44f2c04f6bce257c1676378d",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/tesla-q3-2026-autonomy-investment-case.md",
         "content/earnings-profiles/tsla.json"
@@ -14269,7 +14401,7 @@
       "first_seen": "2026-12-08",
       "id": "45a4f90bbf47544d539eb92f",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/revolut-uk-savings-promotion-deposit-retention.md"
       ],
@@ -14330,7 +14462,7 @@
       "first_seen": "2026-12-07",
       "id": "460a5df57256e523664f32d4",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/lilly-prepaid-taxes-liquidity.md",
         "content/earnings-profiles/lly.json"
@@ -14347,7 +14479,7 @@
       "first_seen": "2026-12-08",
       "id": "46e93d1bcd39b1275d35ded5",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-gwyneth-paltrow.md"
       ],
@@ -14436,7 +14568,7 @@
       "first_seen": "2026-12-07",
       "id": "470586e14293ec77f6366e03",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/tesla-spacex-merger-2027.md",
         "content/earnings-profiles/tsla.json"
@@ -14494,7 +14626,7 @@
       "first_seen": "2026-11-08",
       "id": "47451eea92a91e3680e71bbd",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ups-package-volume-pricing-automation.md",
         "content/earnings-profiles/ups.json"
@@ -14552,7 +14684,7 @@
       "first_seen": "2026-11-19",
       "id": "47998210d69710004ab2b808",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/disney-experiences-capital-spending-returns.md",
         "content/earnings-profiles/dis.json"
@@ -14610,7 +14742,7 @@
       "first_seen": "2026-11-06",
       "id": "480671f259a5f23c3324aba5",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/axon-software-growth-skydio-capital-risk.md",
         "content/earnings-profiles/axon.json"
@@ -14672,7 +14804,7 @@
       "first_seen": "2026-10-28",
       "id": "481fac8653f640c2315c504b",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/spacex-ai-growth-cash-spending.md",
         "content/earnings-profiles/spcx.json"
@@ -14750,7 +14882,7 @@
       "first_seen": "2026-12-08",
       "id": "484e2b2e6aaac6f55194274a",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-lisa-su.md",
         "content/earnings-profiles/amd.json"
@@ -14767,7 +14899,7 @@
       "first_seen": "2026-12-08",
       "id": "48757bb6132a1dee1b806968",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-emma-grede.md"
       ],
@@ -14836,7 +14968,7 @@
       "first_seen": "2026-12-08",
       "id": "488079afdd38c4ef93dcbb41",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-chris-cocks.md",
         "content/earnings-profiles/has.json"
@@ -14902,7 +15034,7 @@
       "first_seen": "2026-12-08",
       "id": "49050073bf1ea8545c42d48b",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-henrique-braun.md",
         "content/earnings-profiles/ko.json"
@@ -14972,7 +15104,7 @@
       "first_seen": "2026-12-08",
       "id": "4911356ed4f363da5bc2a1df",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-ramon-laguarta.md",
         "content/earnings-profiles/pep.json"
@@ -14989,7 +15121,7 @@
       "first_seen": "2026-11-24",
       "id": "4918cf382a466e5e7b738dad",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/zoom-enterprise-growth-capital-returns.md"
       ],
@@ -15058,7 +15190,7 @@
       "first_seen": "2026-12-08",
       "id": "49eabd6e8521b6d505c596bf",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-ed-bastian.md",
         "content/earnings-profiles/dal.json"
@@ -15120,7 +15252,7 @@
       "first_seen": "2026-12-04",
       "id": "4a6574da9d5cf2457aecc462",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/openai-salesforce-workflow-approval-economics.md",
         "content/earnings-profiles/crm.json"
@@ -15137,7 +15269,7 @@
       "first_seen": "2026-12-08",
       "id": "4b186fda6f4086890b596d8b",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-sam-altman.md"
       ],
@@ -15194,7 +15326,7 @@
       "first_seen": "2026-11-03",
       "id": "4be0728fb31a1a0fd93916c6",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/meta-reality-labs-loss-bridge.md",
         "content/earnings-profiles/meta.json"
@@ -15211,7 +15343,7 @@
       "first_seen": "2026-12-08",
       "id": "4c77164980cab475f1de8d80",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-andrew-wilson.md"
       ],
@@ -15268,7 +15400,7 @@
       "first_seen": "2026-11-20",
       "id": "4d15dec186f45f2e4809bfae",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/dr-horton-cash-returns-land-control.md",
         "content/earnings-profiles/dhi.json"
@@ -15338,13 +15470,79 @@
       "first_seen": "2026-12-07",
       "id": "4d237c88fdbf03cd53a42c45",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/openai-aws-marketplace-enterprise-procurement-economics.md",
         "content/earnings-profiles/amzn.json"
       ],
       "reason": "Baseline consistency review of this article against the saved company results and its original sources.",
       "severity": "low",
+      "status": "pending"
+    },
+    "4dcdc7d42fe7cc878bc82cd1": {
+      "company": "hpe",
+      "evidence": {
+        "article_reviewed": "2026-12-04",
+        "article_sources": [
+          {
+            "title": "HPE fiscal Q4 2026 results, 23 November 2026",
+            "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/11/hpe-reports-fiscal-2026-fourth-quarter-results.html"
+          },
+          {
+            "title": "HPE fiscal Q4 2026 financial tables, cash-flow reconciliation and full-year statement",
+            "url": "https://www.hpe.com/content/dam/hpe/newsroom/2026/11/hpe-reports-fiscal-2026-fourth-quarter-results-financial-tables.pdf"
+          },
+          {
+            "title": "HPE Form 10-Q for the quarter ended 31 July 2026, filed 3 September 2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm"
+          },
+          {
+            "title": "HPE and AMD expanded infrastructure collaboration, 2 December 2026",
+            "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-and-amd-accelerate-open-at-scale-ai-infrastructure-solutions.html"
+          }
+        ],
+        "canonical_path": "/wealth/hpe-free-cash-flow-asset-sales/",
+        "historical_context": "Preserve original research/publication dates; distinguish historical claims from current ones.",
+        "latest_saved_result": {
+          "accession": "0001645590-26-000100",
+          "filed": "2026-12-14",
+          "form": "10-K",
+          "fp": "FY",
+          "fy": 2026,
+          "metrics": {
+            "diluted_eps": {
+              "current": 3.07,
+              "prior_year": -0.04,
+              "tag": "EarningsPerShareDiluted",
+              "unit": "USD/shares"
+            },
+            "net_income": {
+              "current": 4433000000,
+              "prior_year": 57000000,
+              "tag": "NetIncomeLoss",
+              "unit": "USD"
+            },
+            "revenue": {
+              "current": 46739000000,
+              "prior_year": 34296000000,
+              "tag": "Revenues",
+              "unit": "USD"
+            }
+          },
+          "period_end": "2026-10-31",
+          "source": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/hpe-20261031.htm"
+        }
+      },
+      "first_seen": "2026-12-16",
+      "id": "4dcdc7d42fe7cc878bc82cd1",
+      "kind": "article_review",
+      "last_seen": "2026-12-16",
+      "paths": [
+        "content/wealth/hpe-free-cash-flow-asset-sales.md",
+        "content/earnings-profiles/hpe.json"
+      ],
+      "reason": "Newer filing than the article review date; assess whether claims or outlook need updating.",
+      "severity": "medium",
       "status": "pending"
     },
     "4df17f0e4af6b785df6884cb": {
@@ -15412,7 +15610,7 @@
       "first_seen": "2026-12-08",
       "id": "4df17f0e4af6b785df6884cb",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-brian-roberts.md",
         "content/earnings-profiles/cmcsa.json"
@@ -15429,7 +15627,7 @@
       "first_seen": "2026-12-01",
       "id": "4e11667e2c3a6c64f79d5a12",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/revolut-lithuania-credit-card-pricing.md"
       ],
@@ -15486,7 +15684,7 @@
       "first_seen": "2026-11-26",
       "id": "4e8a7b344cc1e999b3650b1e",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/jacobs-backlog-cash-conversion-debt.md",
         "content/earnings-profiles/j.json"
@@ -15544,7 +15742,7 @@
       "first_seen": "2026-12-04",
       "id": "4fe59824130124e0b38531f2",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/okta-operating-profit-stock-compensation.md",
         "content/earnings-profiles/okta.json"
@@ -15614,7 +15812,7 @@
       "first_seen": "2026-12-15",
       "id": "50e1315412b1a159c076b189",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-hock-tan.md",
         "content/earnings-profiles/avgo.json"
@@ -15670,7 +15868,7 @@
       "first_seen": "2026-11-01",
       "id": "50ffb6ec6246cdaa6bc850e5",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/eli-lilly-metis-drug-delivery-deal.md",
         "content/earnings-profiles/lly.json"
@@ -15678,6 +15876,22 @@
       "reason": "Newer filing than the article review date; assess whether claims or outlook need updating.",
       "severity": "medium",
       "status": "reviewed"
+    },
+    "5178d4d54c98e9a7f5e937a5": {
+      "company": "unmapped",
+      "evidence": {
+        "title": "Vail Resorts' pass sales are down 9%. Can lift tickets and a $2.8bn debt load fill the gap?"
+      },
+      "first_seen": "2026-12-16",
+      "id": "5178d4d54c98e9a7f5e937a5",
+      "kind": "article_mapping",
+      "last_seen": "2026-12-16",
+      "paths": [
+        "content/wealth/vail-resorts-pass-sales-guidance-debt.md"
+      ],
+      "reason": "Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.",
+      "severity": "medium",
+      "status": "pending"
     },
     "5197010853c73e31326a7baa": {
       "company": "aapl",
@@ -15736,7 +15950,7 @@
       "first_seen": "2026-11-05",
       "id": "5197010853c73e31326a7baa",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/apple-earnings-tariff-refunds-services.md",
         "content/earnings-profiles/aapl.json"
@@ -15798,7 +16012,7 @@
       "first_seen": "2026-11-27",
       "id": "5200c78f412ac4d6be60c052",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/tesla-30-billion-credit-facilities.md",
         "content/earnings-profiles/tsla.json"
@@ -15868,13 +16082,29 @@
       "first_seen": "2026-12-08",
       "id": "525e3d173f34c6fc585d9465",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-nikesh-arora.md",
         "content/earnings-profiles/panw.json"
       ],
       "reason": "Baseline consistency review of this article against the saved company results and its original sources.",
       "severity": "low",
+      "status": "pending"
+    },
+    "53e35591860e898dae728ad1": {
+      "company": "unmapped",
+      "evidence": {
+        "title": "ByteDance's Reported $400 Billion Buyback Is a Liquidity Deal, Not an IPO"
+      },
+      "first_seen": "2026-12-16",
+      "id": "53e35591860e898dae728ad1",
+      "kind": "article_mapping",
+      "last_seen": "2026-12-16",
+      "paths": [
+        "content/wealth/bytedance-400-billion-buyback-private-ipo-liquidity.md"
+      ],
+      "reason": "Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.",
+      "severity": "medium",
       "status": "pending"
     },
     "55c456c841ddb5619be9ead4": {
@@ -15926,7 +16156,7 @@
       "first_seen": "2026-11-09",
       "id": "55c456c841ddb5619be9ead4",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ralph-lauren-full-price-margin.md",
         "content/earnings-profiles/rl.json"
@@ -15943,7 +16173,7 @@
       "first_seen": "2026-11-27",
       "id": "56253cc2bcf7e804d854993d",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/openai-chatgpt-shared-usage-allowance-codex-metering-economics.md"
       ],
@@ -16000,7 +16230,7 @@
       "first_seen": "2026-11-08",
       "id": "5797cbdf47a978d3ecab569e",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/live-nation-attendance-segment-economics.md",
         "content/earnings-profiles/lyv.json"
@@ -16070,7 +16300,7 @@
       "first_seen": "2026-12-08",
       "id": "5832006f35c85d30543d007d",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-stephen-hemsley.md",
         "content/earnings-profiles/unh.json"
@@ -16087,7 +16317,7 @@
       "first_seen": "2026-12-08",
       "id": "586a1ad4ba53b3c1e1dae917",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-mira-murati.md"
       ],
@@ -16103,7 +16333,7 @@
       "first_seen": "2026-11-18",
       "id": "599619534c0f5ef04be07509",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/openai-nato-cybersecurity-300-billion-tokens-economics.md"
       ],
@@ -16119,7 +16349,7 @@
       "first_seen": "2026-11-27",
       "id": "5a4c81a96fb90a8d7ad15f77",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/neuralink-link-pivotal-trial-fda-approval-commercial-path.md"
       ],
@@ -16180,7 +16410,7 @@
       "first_seen": "2026-11-06",
       "id": "5b5d9082f207d4dd8475dd99",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/alphabet-waymo-term-loan.md",
         "content/earnings-profiles/googl.json"
@@ -16197,7 +16427,7 @@
       "first_seen": "2026-11-22",
       "id": "5ba022a8269f4725b4040611",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/frontline-tanker-rates-dividends-fleet.md"
       ],
@@ -16258,7 +16488,7 @@
       "first_seen": "2026-11-05",
       "id": "5bd7ec60dbd46b7fa55c0f96",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ai-infrastructure-earnings.md",
         "content/earnings-profiles/anet.json"
@@ -16316,7 +16546,7 @@
       "first_seen": "2026-11-02",
       "id": "5c19dedad246065c859c0288",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/reddit-revenue-user-growth.md",
         "content/earnings-profiles/rddt.json"
@@ -16372,7 +16602,7 @@
       "first_seen": "2026-10-30",
       "id": "5c4100f773508ed49c737c83",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/gilead-earnings-hiv-growth-acquisition-cost.md",
         "content/earnings-profiles/gild.json"
@@ -16428,7 +16658,7 @@
       "first_seen": "2026-10-30",
       "id": "5d4baf47ddc4ca5acd475301",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/alphabet-search-ai-economics-2026.md",
         "content/earnings-profiles/googl.json"
@@ -16436,6 +16666,68 @@
       "reason": "Newer filing than the article review date; assess whether claims or outlook need updating.",
       "severity": "medium",
       "status": "reviewed"
+    },
+    "5e1f2b71ec3979d15da35838": {
+      "company": "nvda",
+      "evidence": {
+        "article_reviewed": "2026-12-15",
+        "article_sources": [
+          {
+            "title": "Nvidia Form 8-K, Item 5.02, filed 9 December 2026 (compensation decisions of 7 December)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
+          },
+          {
+            "title": "Nvidia Form 10-Q for the quarter ended 25 October 2026 (income statement, Note 2 equity awards, legal proceedings)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+          },
+          {
+            "title": "Nvidia press release, Board reinstates Jensen Huang, 23 November 2026 (Form 8-K exhibit 99.1)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm"
+          }
+        ],
+        "canonical_path": "/wealth/nvidia-executive-pay-reset-retention-awards/",
+        "historical_context": "Preserve original research/publication dates; distinguish historical claims from current ones.",
+        "latest_saved_result": {
+          "accession": "0001045810-26-000101",
+          "filed": "2026-12-09",
+          "form": "10-Q",
+          "fp": "Q3",
+          "fy": 2027,
+          "metrics": {
+            "diluted_eps": {
+              "current": 2.7,
+              "prior_year": 1.3,
+              "tag": "EarningsPerShareDiluted",
+              "unit": "USD/shares"
+            },
+            "net_income": {
+              "current": 65287000000,
+              "prior_year": 31910000000,
+              "tag": "NetIncomeLoss",
+              "unit": "USD"
+            },
+            "revenue": {
+              "current": 115844000000,
+              "prior_year": 57006000000,
+              "tag": "Revenues",
+              "unit": "USD"
+            }
+          },
+          "period_end": "2026-10-25",
+          "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        }
+      },
+      "first_seen": "2026-12-16",
+      "id": "5e1f2b71ec3979d15da35838",
+      "kind": "article_review",
+      "last_seen": "2026-12-16",
+      "paths": [
+        "content/wealth/nvidia-executive-pay-reset-retention-awards.md",
+        "content/earnings-profiles/nvda.json"
+      ],
+      "reason": "Baseline consistency review of this article against the saved company results and its original sources.",
+      "severity": "low",
+      "status": "pending"
     },
     "5e2bc9b2e91a60cb254cf254": {
       "company": "ge",
@@ -16498,7 +16790,7 @@
       "first_seen": "2026-12-08",
       "id": "5e2bc9b2e91a60cb254cf254",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-larry-culp.md",
         "content/earnings-profiles/ge.json"
@@ -16515,7 +16807,7 @@
       "first_seen": "2026-11-20",
       "id": "5e3e1c0f7805d7247a2c7624",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/openai-accounting-plugin-bookkeeping-controls-economics.md"
       ],
@@ -16572,7 +16864,7 @@
       "first_seen": "2026-12-01",
       "id": "5e50cfcfb6e65818ecba3d4f",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/intuit-mailchimp-sale-segment-profit.md",
         "content/earnings-profiles/intu.json"
@@ -16638,7 +16930,7 @@
       "first_seen": "2026-12-08",
       "id": "5f06607434a79e484b615dca",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-ted-pick.md",
         "content/earnings-profiles/ms.json"
@@ -16655,7 +16947,7 @@
       "first_seen": "2026-11-23",
       "id": "60065a276b7bd9fb996b4d69",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/openai-perplexity-ai-safety-thresholds-business-economics.md"
       ],
@@ -16671,7 +16963,7 @@
       "first_seen": "2026-11-19",
       "id": "60365dff6ba25ee3226c33ee",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/anduril-hd-hyundai-asv-alpha-navy-procurement-economics.md"
       ],
@@ -16687,7 +16979,7 @@
       "first_seen": "2026-12-05",
       "id": "626de0fea6d130269990b2b9",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/uipath-professional-services-software-margins.md"
       ],
@@ -16744,7 +17036,7 @@
       "first_seen": "2026-11-08",
       "id": "6275f266037381958b0b19bb",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/airbnb-bookings-free-cash-flow.md",
         "content/earnings-profiles/abnb.json"
@@ -16800,7 +17092,7 @@
       "first_seen": "2026-10-28",
       "id": "627b35ca35f4999655146e4c",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/meta-ai-advertising-returns-2026.md",
         "content/earnings-profiles/meta.json"
@@ -16817,7 +17109,7 @@
       "first_seen": "2026-12-01",
       "id": "6297a4b29943e4ca09c095d8",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/databricks-gemini-4-promotion-ends-ai-gateway-pricing.md"
       ],
@@ -16833,7 +17125,7 @@
       "first_seen": "2026-12-08",
       "id": "62c455d00a431ca53ece8954",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-ryan-cohen.md"
       ],
@@ -16902,7 +17194,7 @@
       "first_seen": "2026-12-08",
       "id": "6315d26256c8cfac38f3c5b8",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-jack-dorsey.md",
         "content/earnings-profiles/xyz.json"
@@ -16960,7 +17252,7 @@
       "first_seen": "2026-12-15",
       "id": "63ca99a3061ca44122e6659c",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/microsoft-openai-revenue-receivables-stake.md",
         "content/earnings-profiles/msft.json"
@@ -16977,7 +17269,7 @@
       "first_seen": "2026-11-21",
       "id": "63e79d1c034b7d9a1b8647cb",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/canva-ai-controls-opt-out-creator-economics.md"
       ],
@@ -17042,7 +17334,7 @@
       "first_seen": "2026-12-08",
       "id": "6493d41b21c868fcc9c0c854",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-strauss-zelnick.md",
         "content/earnings-profiles/ttwo.json"
@@ -17059,7 +17351,7 @@
       "first_seen": "2026-12-08",
       "id": "64a7391f1d29b7bbe605e33c",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-ali-ghodsi.md"
       ],
@@ -17112,7 +17404,7 @@
       "first_seen": "2026-12-10",
       "id": "665190b887a25d39650d924f",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/nvidia-ai-gpu-margins-2026.md",
         "content/earnings-profiles/nvda.json"
@@ -17129,7 +17421,7 @@
       "first_seen": "2026-12-08",
       "id": "677891ef339081c7c2cc7088",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/credo-customer-concentration-stock-compensation.md"
       ],
@@ -17145,7 +17437,7 @@
       "first_seen": "2026-11-14",
       "id": "6846a74417c329fc63f7faf5",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/databricks-always-on-genie-enterprise-agent-economics.md"
       ],
@@ -17198,7 +17490,7 @@
       "first_seen": "2026-10-28",
       "id": "68a86b1b0041e706c5a9a256",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/tesla-earnings-cash-flow-profit-investment.md",
         "content/earnings-profiles/tsla.json"
@@ -17215,7 +17507,7 @@
       "first_seen": "2026-12-08",
       "id": "68be82dd5f27b1e9d4490051",
       "kind": "coverage_check",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/earnings-profiles/rkt.json"
       ],
@@ -17272,7 +17564,7 @@
       "first_seen": "2026-12-04",
       "id": "695dd518261281b918ff11ff",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/uber-audience-growth-operating-leverage.md",
         "content/earnings-profiles/uber.json"
@@ -17289,7 +17581,7 @@
       "first_seen": "2026-11-21",
       "id": "69e3350d92b48150ecccb7f5",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/bj-membership-margin-capex.md"
       ],
@@ -17322,7 +17614,7 @@
       "first_seen": "2026-11-27",
       "id": "6a51de78fb2749bca81a5ff2",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/anthropic-messages-api-rust-migration-serving-cost-economics.md",
         "content/earnings-profiles/ant.json"
@@ -17376,7 +17668,7 @@
       "first_seen": "2026-11-08",
       "id": "6b4f5ea24e4fd54b22fcf69b",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/caterpillar-margin-growth.md",
         "content/earnings-profiles/cat.json"
@@ -17434,7 +17726,7 @@
       "first_seen": "2026-12-01",
       "id": "6b9d634f482ef696bd7f0f5b",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/apple-deferred-revenue.md",
         "content/earnings-profiles/aapl.json"
@@ -17495,7 +17787,7 @@
       "first_seen": "2026-12-01",
       "id": "6c479749e6d6fc76398c3687",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/agilent-crosslab-share-of-operating-profit.md",
         "content/earnings-profiles/a.json"
@@ -17512,7 +17804,7 @@
       "first_seen": "2026-12-08",
       "id": "6d2a5b3e88e740fbfb4b18eb",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-dave-limp.md"
       ],
@@ -17528,7 +17820,7 @@
       "first_seen": "2026-12-06",
       "id": "6dceeb09ebf5943a375765d0",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/chargepoint-adjusted-ebitda-cash-conversion.md"
       ],
@@ -17587,7 +17879,7 @@
       "first_seen": "2026-11-01",
       "id": "6dfd2fc40939592f17c46ef1",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/intel-earnings-data-centre-growth-guidance.md",
         "content/earnings-profiles/intc.json"
@@ -17661,7 +17953,7 @@
       "first_seen": "2026-12-15",
       "id": "6eec66291c91ff2ccc5e4979",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-anil-chakravarthy.md",
         "content/earnings-profiles/adbe.json"
@@ -17678,7 +17970,7 @@
       "first_seen": "2026-11-17",
       "id": "6f2d2888bf902298066ee2f3",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/openai-lvmh-media-chatgpt-news-distribution-economics.md"
       ],
@@ -17755,7 +18047,7 @@
       "first_seen": "2026-12-09",
       "id": "6fa9718de0d43fd1f346c79e",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-michael-dell.md",
         "content/earnings-profiles/dell.json"
@@ -17829,7 +18121,7 @@
       "first_seen": "2026-12-10",
       "id": "6fd3e7637658d1646cdf7248",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/nvidia-q3-fy2027-earnings-numbers.md",
         "content/earnings-profiles/nvda.json"
@@ -17899,7 +18191,7 @@
       "first_seen": "2026-12-08",
       "id": "701a671fa8dd49dbab4789f8",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-steve-huffman.md",
         "content/earnings-profiles/rddt.json"
@@ -17916,7 +18208,7 @@
       "first_seen": "2026-12-01",
       "id": "7131bec736ee3e49fb9aec7a",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/lego-portugal-capacity.md"
       ],
@@ -17932,7 +18224,7 @@
       "first_seen": "2026-11-13",
       "id": "7272bceb0b72fa8cc9dc9b67",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/blue-origin-new-glenn-valve-fix-launch-economics.md"
       ],
@@ -17989,7 +18281,7 @@
       "first_seen": "2026-11-23",
       "id": "731126de4ca5b95b39a3d6ff",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/microsoft-buybacks-eps-share-count.md",
         "content/earnings-profiles/msft.json"
@@ -18006,7 +18298,7 @@
       "first_seen": "2026-12-08",
       "id": "73e2b308717ea60fbca59358",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/warhound-company-valuation-funding.md"
       ],
@@ -18063,7 +18355,7 @@
       "first_seen": "2026-11-08",
       "id": "750971b5f4a66dd77ae8bd7d",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/tapestry-coach-kate-spade-capital-returns.md",
         "content/earnings-profiles/tpr.json"
@@ -18117,7 +18409,7 @@
       "first_seen": "2026-10-28",
       "id": "750c7dad402d7497ba7a7eb8",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ibm-earnings-software-growth-cash-flow.md",
         "content/earnings-profiles/ibm.json"
@@ -18175,7 +18467,7 @@
       "first_seen": "2026-11-19",
       "id": "76342c276bac106ea96626b0",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/cisco-ai-network-supply-commitments.md",
         "content/earnings-profiles/csco.json"
@@ -18192,7 +18484,7 @@
       "first_seen": "2026-12-08",
       "id": "7665a974659b853a7483a918",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-dylan-field.md"
       ],
@@ -18208,7 +18500,7 @@
       "first_seen": "2026-11-28",
       "id": "77335c42715f2f1d0aa7328b",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/mattel-tariff-refund-margin.md"
       ],
@@ -18281,7 +18573,7 @@
       "first_seen": "2026-12-08",
       "id": "7849af50c46468c8d24a25a3",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-alex-karp.md",
         "content/earnings-profiles/pltr.json"
@@ -18359,29 +18651,13 @@
       "first_seen": "2026-12-08",
       "id": "785b2b5f26294fcdc469c8b1",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-andy-jassy.md",
         "content/earnings-profiles/amzn.json"
       ],
       "reason": "Baseline consistency review of this article against the saved company results and its original sources.",
       "severity": "low",
-      "status": "pending"
-    },
-    "7931946505c67c66d039478e": {
-      "company": "unmapped",
-      "evidence": {
-        "title": "ByteDance's Reported $400 Billion Buyback Is a Liquidity Deal, Not an IPO"
-      },
-      "first_seen": "2026-11-16",
-      "id": "7931946505c67c66d039478e",
-      "kind": "article_mapping",
-      "last_seen": "2026-12-15",
-      "paths": [
-        "content/wealth/bytedance-400-billion-buyback-private-ipo-liquidity.md"
-      ],
-      "reason": "Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.",
-      "severity": "medium",
       "status": "pending"
     },
     "7a19282f1b8de9a2a34735ee": {
@@ -18445,7 +18721,7 @@
       "first_seen": "2026-12-08",
       "id": "7a19282f1b8de9a2a34735ee",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-scott-kirby.md",
         "content/earnings-profiles/ual.json"
@@ -18499,7 +18775,7 @@
       "first_seen": "2026-12-10",
       "id": "7a2aec723f2e5beb927a8a59",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/nvidia-torchneuron-software-competition.md",
         "content/earnings-profiles/nvda.json"
@@ -18516,7 +18792,7 @@
       "first_seen": "2026-11-23",
       "id": "7b4e816108f85d595be72d7e",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/weride-robotaxi-unit-economics.md"
       ],
@@ -18589,7 +18865,7 @@
       "first_seen": "2026-12-08",
       "id": "7da38a8462176a60af16aedc",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-mary-barra.md",
         "content/earnings-profiles/gm.json"
@@ -18651,7 +18927,7 @@
       "first_seen": "2026-11-12",
       "id": "7f433838584c7ef75021b0b5",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/meta-advertising-ai-spending-earnings.md",
         "content/earnings-profiles/meta.json"
@@ -18709,7 +18985,7 @@
       "first_seen": "2026-11-03",
       "id": "8259959f5084152072e90e42",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/idexx-recurring-diagnostics-growth-margin.md",
         "content/earnings-profiles/idxx.json"
@@ -18759,7 +19035,7 @@
       "first_seen": "2026-12-08",
       "id": "827c962a2ef7ef7f06a4b252",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-dario-amodei.md",
         "content/earnings-profiles/ant.json"
@@ -18776,7 +19052,7 @@
       "first_seen": "2026-11-28",
       "id": "83169172dac4b9f71196d900",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/openai-private-inference-confidential-computing-enterprise-economics.md"
       ],
@@ -18833,7 +19109,7 @@
       "first_seen": "2026-12-07",
       "id": "8321046bdc741abb70c62bf2",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/lilly-deal-charges-earnings.md",
         "content/earnings-profiles/lly.json"
@@ -18911,7 +19187,7 @@
       "first_seen": "2026-12-08",
       "id": "8338c27495917917a8011c39",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-sundar-pichai.md",
         "content/earnings-profiles/googl.json"
@@ -18977,7 +19253,7 @@
       "first_seen": "2026-12-01",
       "id": "835b080af70e7ea6a0bf0641",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/autodesk-maintainx-goodwill-financing.md",
         "content/earnings-profiles/adsk.json"
@@ -19051,7 +19327,7 @@
       "first_seen": "2026-12-08",
       "id": "83a745d59e15136c6491860e",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-satya-nadella.md",
         "content/earnings-profiles/msft.json"
@@ -19113,7 +19389,7 @@
       "first_seen": "2026-10-28",
       "id": "842970af7cead82840200005",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/netflix-earnings-growth-advertising-outlook.md",
         "content/earnings-profiles/nflx.json"
@@ -19130,7 +19406,7 @@
       "first_seen": "2026-12-08",
       "id": "8431447499a5b5dfd4c69f77",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-sridhar-ramaswamy.md"
       ],
@@ -19187,7 +19463,7 @@
       "first_seen": "2026-12-07",
       "id": "856ebe73a6569e59577a25c6",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ge-vernova-backlog-cash-flow.md",
         "content/earnings-profiles/gev.json"
@@ -19253,7 +19529,7 @@
       "first_seen": "2026-12-08",
       "id": "85745756ea46d0565bdf30c6",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-travis-kalanick.md",
         "content/earnings-profiles/uber.json"
@@ -19270,7 +19546,7 @@
       "first_seen": "2026-12-05",
       "id": "86f591b7d64f5978774c93ff",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/openai-dots-plus-retention-compute-economics.md"
       ],
@@ -19331,7 +19607,7 @@
       "first_seen": "2026-12-07",
       "id": "87415622dd5248c31457eff5",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/apple-iphone-services-profit-2026.md",
         "content/earnings-profiles/aapl.json"
@@ -19425,7 +19701,7 @@
       "first_seen": "2026-12-07",
       "id": "89383286297f20333c540f64",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/blue-origin-10-billion-funding-140-billion-valuation.md",
         "content/earnings-profiles/amzn.json"
@@ -19519,7 +19795,7 @@
       "first_seen": "2026-12-10",
       "id": "8adfeeb032a7ab2214b506d2",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/blue-origin-10-billion-funding-140-billion-valuation.md",
         "content/earnings-profiles/nvda.json"
@@ -19577,7 +19853,7 @@
       "first_seen": "2026-11-04",
       "id": "8b4f8ad72b3124c3fe799597",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/gartner-contract-value-buybacks.md",
         "content/earnings-profiles/it.json"
@@ -19594,7 +19870,7 @@
       "first_seen": "2026-11-20",
       "id": "8bb520030ff066c827c2d062",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/blue-origin-google-suncatcher-new-glenn-launch-economics.md"
       ],
@@ -19610,7 +19886,7 @@
       "first_seen": "2026-12-08",
       "id": "8d622d496188a6644d439355",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-aravind-srinivas.md"
       ],
@@ -19626,7 +19902,7 @@
       "first_seen": "2026-12-03",
       "id": "8f30318875a8c781c3b54af5",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/cheniere-sabine-pass-expansion-cash-flow-per-share.md"
       ],
@@ -19711,7 +19987,7 @@
       "first_seen": "2026-11-27",
       "id": "8f6f7c647f548a9d5f30d542",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/meta-class-c-pause-funding.md",
         "content/earnings-profiles/meta.json"
@@ -19781,7 +20057,7 @@
       "first_seen": "2026-12-08",
       "id": "9021628bcd099c193e125ec7",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-jim-farley.md",
         "content/earnings-profiles/f.json"
@@ -19798,7 +20074,7 @@
       "first_seen": "2026-12-01",
       "id": "911f1073cdfa7bf84a87b954",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/burlington-store-growth-inventory.md"
       ],
@@ -19814,7 +20090,7 @@
       "first_seen": "2026-11-17",
       "id": "917d8a920f4985a8f7625a86",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/databricks-three-billion-emea-investment-agent-platform-distribution.md"
       ],
@@ -19830,7 +20106,7 @@
       "first_seen": "2026-11-23",
       "id": "9279acb6fc744ac1eacf9814",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/sanmina-zt-cash-conversion.md"
       ],
@@ -19889,7 +20165,7 @@
       "first_seen": "2026-10-31",
       "id": "94a65c4d562492d2d7dabfbc",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/sandisk-earnings-ai-storage-stock-split.md",
         "content/earnings-profiles/sndk.json"
@@ -19947,7 +20223,7 @@
       "first_seen": "2026-11-03",
       "id": "94c07432c919c5b7e9c51f52",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/marriott-fees-growth-buybacks-debt.md",
         "content/earnings-profiles/mar.json"
@@ -19964,7 +20240,7 @@
       "first_seen": "2026-11-22",
       "id": "950255ec5b246c132e70b5dc",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/openai-usage-policy-intermediaries-approval-ai-business-risk.md"
       ],
@@ -20001,7 +20277,7 @@
       "first_seen": "2026-11-20",
       "id": "953cb3b9c05d9e688c5b8740",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/anthropic-fable-mythos-52-pricing-routing-economics.md",
         "content/earnings-profiles/ant.json"
@@ -20018,7 +20294,7 @@
       "first_seen": "2026-12-08",
       "id": "954a0ff385947f6cea06eecf",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-michael-rubin.md"
       ],
@@ -20075,7 +20351,7 @@
       "first_seen": "2026-12-12",
       "id": "95bbab037ad717d08fb21d14",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/kroger-digital-growth-grocery-recovery.md",
         "content/earnings-profiles/kr.json"
@@ -20092,7 +20368,7 @@
       "first_seen": "2026-12-06",
       "id": "97b2e1be6ce5ff5a18773f98",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/guidewire-hyperexponential-acquisition-economics.md"
       ],
@@ -20149,7 +20425,7 @@
       "first_seen": "2026-11-03",
       "id": "986e05340377875bf2d8a324",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/onsemi-margin-recovery-ai-data-centre.md",
         "content/earnings-profiles/on.json"
@@ -20227,7 +20503,7 @@
       "first_seen": "2026-12-10",
       "id": "9923a36d38b2eac783dc01d0",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-jensen-huang.md",
         "content/earnings-profiles/nvda.json"
@@ -20285,7 +20561,7 @@
       "first_seen": "2026-12-04",
       "id": "9adb73fd6c87221286562372",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/dollar-general-tariff-margin-recovery.md",
         "content/earnings-profiles/dg.json"
@@ -20359,7 +20635,7 @@
       "first_seen": "2026-12-09",
       "id": "9b5f6de329fca7181248311d",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/alphabet-ai-funding-bonds-shares-preferred.md",
         "content/earnings-profiles/googl.json"
@@ -20429,7 +20705,7 @@
       "first_seen": "2026-12-08",
       "id": "9bde090e92766f4ddcea5337",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-cristiano-amon.md",
         "content/earnings-profiles/qcom.json"
@@ -20523,7 +20799,7 @@
       "first_seen": "2026-12-07",
       "id": "9cfa8cddf04e51ed1519e955",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/blue-origin-10-billion-funding-140-billion-valuation.md",
         "content/earnings-profiles/spcx.json"
@@ -20593,7 +20869,7 @@
       "first_seen": "2026-12-08",
       "id": "9d85608accc5954f9acd8f66",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-chuck-robbins.md",
         "content/earnings-profiles/csco.json"
@@ -20663,7 +20939,7 @@
       "first_seen": "2026-12-08",
       "id": "9e780cc89803b40d20ef7a80",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-marvin-ellison.md",
         "content/earnings-profiles/low.json"
@@ -20733,7 +21009,7 @@
       "first_seen": "2026-12-08",
       "id": "9ed7280bdaa58b45fa5e8de1",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-john-furner.md",
         "content/earnings-profiles/wmt.json"
@@ -20795,7 +21071,7 @@
       "first_seen": "2026-12-07",
       "id": "9efb4fd665c6be05e74f3e82",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/microsoft-ai-capex-cash-flow.md",
         "content/earnings-profiles/msft.json"
@@ -20861,7 +21137,7 @@
       "first_seen": "2026-12-04",
       "id": "a096e9543b38817d6a56ee8a",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/tesla-warranty-reserve-adjustments.md",
         "content/earnings-profiles/tsla.json"
@@ -20919,7 +21195,7 @@
       "first_seen": "2026-11-27",
       "id": "a0e020e0cdc6a1b62d243e31",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/workday-buybacks-debt-subscription-growth.md",
         "content/earnings-profiles/wday.json"
@@ -20936,7 +21212,7 @@
       "first_seen": "2026-12-01",
       "id": "a143f7f4acdeb876b49220d7",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/abercrombie-hollister-comparable-sales-inventory.md"
       ],
@@ -20999,7 +21275,7 @@
       "first_seen": "2026-10-30",
       "id": "a1f97c61e7dddf2a846b965d",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/alphabet-europe-ai-sovereignty.md",
         "content/earnings-profiles/googl.json"
@@ -21016,7 +21292,7 @@
       "first_seen": "2026-11-26",
       "id": "a24b94a18dcb36d6f54409a7",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/openai-openworks-small-business-ai-subsidy-economics.md"
       ],
@@ -21089,7 +21365,7 @@
       "first_seen": "2026-12-08",
       "id": "a4038803c07a3ba187922d02",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-dara-khosrowshahi.md",
         "content/earnings-profiles/uber.json"
@@ -21106,7 +21382,7 @@
       "first_seen": "2026-12-08",
       "id": "a40f4eb4f8bc493bb20b5d75",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-brian-schimpf.md"
       ],
@@ -21163,7 +21439,7 @@
       "first_seen": "2026-11-08",
       "id": "a41583d882ac2e8c780a10b9",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/bloom-energy-earnings-growth-cash-flow.md",
         "content/earnings-profiles/be.json"
@@ -21180,7 +21456,7 @@
       "first_seen": "2026-11-28",
       "id": "a43e76f67d7941fc6a904ed4",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/epic-games-unreal-engine-6-blueprints-ai-conversion-economics.md"
       ],
@@ -21237,7 +21513,7 @@
       "first_seen": "2026-11-09",
       "id": "a4511d86dfc33951d02fc0cd",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/duke-energy-capital-spending-load-growth.md",
         "content/earnings-profiles/duk.json"
@@ -21295,7 +21571,7 @@
       "first_seen": "2026-11-02",
       "id": "a4be7bf8f09e94fb04d16bee",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/nike-margin-demand-turnaround.md",
         "content/earnings-profiles/nke.json"
@@ -21357,7 +21633,7 @@
       "first_seen": "2026-12-11",
       "id": "a50a93456648c8874d58154d",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/coopercompanies-eps-tax-benefit-operating-profit.md",
         "content/earnings-profiles/coo.json"
@@ -21374,7 +21650,7 @@
       "first_seen": "2026-12-04",
       "id": "a5552d6fe7430733620e939e",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/openai-frontier-model-demand-revenue.md"
       ],
@@ -21447,7 +21723,7 @@
       "first_seen": "2026-12-08",
       "id": "a7f19303235b8bbbc13cf5cb",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-darren-woods.md",
         "content/earnings-profiles/xom.json"
@@ -21464,7 +21740,7 @@
       "first_seen": "2026-12-08",
       "id": "a921dadbf462784eeb6fdf76",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-patrick-collison.md"
       ],
@@ -21553,7 +21829,7 @@
       "first_seen": "2026-12-07",
       "id": "aa2e8ec19b27dbbaec3a6cf1",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/tesla-spacex-merger-2027.md",
         "content/earnings-profiles/spcx.json"
@@ -21615,7 +21891,7 @@
       "first_seen": "2026-11-07",
       "id": "ab370a13d46bf7d7b0a17490",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ai-infrastructure-earnings.md",
         "content/earnings-profiles/amd.json"
@@ -21677,7 +21953,7 @@
       "first_seen": "2026-11-20",
       "id": "ab474be64d41e147c1d0fc4b",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/apple-vendor-receivables-concentration.md",
         "content/earnings-profiles/aapl.json"
@@ -21739,7 +22015,7 @@
       "first_seen": "2026-11-07",
       "id": "ab776339c96d4026d9b3f214",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ai-infrastructure-earnings.md",
         "content/earnings-profiles/smci.json"
@@ -21756,7 +22032,7 @@
       "first_seen": "2026-11-18",
       "id": "ab7973030276f5a820000905",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/revolut-italy-judicial-supervision-aml-growth-costs.md"
       ],
@@ -21825,7 +22101,7 @@
       "first_seen": "2026-12-08",
       "id": "ac1a075affa4e65ff24023fc",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-bill-mcdermott.md",
         "content/earnings-profiles/now.json"
@@ -21859,7 +22135,7 @@
       "first_seen": "2026-11-20",
       "id": "acbc969d28444184be71d2d3",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/anthropic-linked-billing-api-customer-pays-agent-economics.md",
         "content/earnings-profiles/ant.json"
@@ -21876,7 +22152,7 @@
       "first_seen": "2026-11-26",
       "id": "ad2db6fb5c5aab5140228e77",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/stripe-deel-card-stablecoin-contractor-spending-economics.md"
       ],
@@ -21892,7 +22168,7 @@
       "first_seen": "2026-12-08",
       "id": "addd692631d1e823fbae382e",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-abigail-johnson.md"
       ],
@@ -21945,13 +22221,71 @@
       "first_seen": "2026-10-31",
       "id": "adedb4f6805da4a9e98c854c",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/microsoft-nscale-power-grid-delay.md",
         "content/earnings-profiles/msft.json"
       ],
       "reason": "Newer filing than the article review date; assess whether claims or outlook need updating.",
       "severity": "medium",
+      "status": "pending"
+    },
+    "ae1a38e8360f7811a8aab5d4": {
+      "company": "casy",
+      "evidence": {
+        "article_reviewed": "2026-12-15",
+        "article_sources": [
+          {
+            "title": "Casey's second-quarter fiscal 2027 results, furnished with Form 8-K on 8 December 2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000093/q2fy2027earningspressrelea.htm"
+          },
+          {
+            "title": "Casey's Form 10-Q for the quarter ended 31 October 2026, filed 8 December 2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000094/casy-20261031.htm"
+          }
+        ],
+        "canonical_path": "/wealth/caseys-fuel-margin-inside-store-profit/",
+        "historical_context": "Preserve original research/publication dates; distinguish historical claims from current ones.",
+        "latest_saved_result": {
+          "accession": "0000726958-26-000094",
+          "filed": "2026-12-08",
+          "form": "10-Q",
+          "fp": "Q2",
+          "fy": 2027,
+          "metrics": {
+            "diluted_eps": {
+              "current": 5.95,
+              "prior_year": 5.53,
+              "tag": "EarningsPerShareDiluted",
+              "unit": "USD/shares"
+            },
+            "net_income": {
+              "current": 220573000,
+              "prior_year": 206336000,
+              "tag": "NetIncomeLoss",
+              "unit": "USD"
+            },
+            "revenue": {
+              "current": 5879075000,
+              "prior_year": 4506084000,
+              "tag": "Revenues",
+              "unit": "USD"
+            }
+          },
+          "period_end": "2026-10-31",
+          "source": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000094/casy-20261031.htm"
+        }
+      },
+      "first_seen": "2026-12-16",
+      "id": "ae1a38e8360f7811a8aab5d4",
+      "kind": "article_review",
+      "last_seen": "2026-12-16",
+      "paths": [
+        "content/wealth/caseys-fuel-margin-inside-store-profit.md",
+        "content/earnings-profiles/casy.json"
+      ],
+      "reason": "Baseline consistency review of this article against the saved company results and its original sources.",
+      "severity": "low",
       "status": "pending"
     },
     "ae85ab51142ff6f90fee66ee": {
@@ -22015,7 +22349,7 @@
       "first_seen": "2026-12-15",
       "id": "ae85ab51142ff6f90fee66ee",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-ron-vachris.md",
         "content/earnings-profiles/cost.json"
@@ -22032,7 +22366,7 @@
       "first_seen": "2026-12-08",
       "id": "aed8721d3f50bc2771797104",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-bill-ackman.md"
       ],
@@ -22048,7 +22382,7 @@
       "first_seen": "2026-11-19",
       "id": "af2dd9fcb66df6b5b3722222",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/openai-astra-law-legal-benchmark-reliability-economics.md"
       ],
@@ -22105,7 +22439,7 @@
       "first_seen": "2026-12-04",
       "id": "af625dab213d7a96b30e03d0",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/medtronic-after-minimed-ablation-eps.md",
         "content/earnings-profiles/mdt.json"
@@ -22163,7 +22497,7 @@
       "first_seen": "2026-12-04",
       "id": "af8a6f5423dfeffc175f5012",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/brown-forman-cash-flow-capital-spending.md",
         "content/earnings-profiles/bf-b.json"
@@ -22237,7 +22571,7 @@
       "first_seen": "2026-12-08",
       "id": "b24304d97905757b272cb765",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-vlad-tenev.md",
         "content/earnings-profiles/hood.json"
@@ -22295,7 +22629,7 @@
       "first_seen": "2026-11-19",
       "id": "b3610e75094781d1ea382105",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/lilly-jardiance-milestone-revenue.md",
         "content/earnings-profiles/lly.json"
@@ -22312,7 +22646,7 @@
       "first_seen": "2026-12-01",
       "id": "b4393fc1634cd572a0ade2b7",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/chagee-company-owned-store-growth.md"
       ],
@@ -22328,7 +22662,7 @@
       "first_seen": "2026-12-08",
       "id": "b457bc3e906bfe4a4f4888ea",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/argan-backlog-customer-cash.md"
       ],
@@ -22383,7 +22717,7 @@
       "first_seen": "2026-10-31",
       "id": "b50ca524c1c6a7e8f4d50678",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/amazon-germany-investment-returns.md",
         "content/earnings-profiles/amzn.json"
@@ -22453,7 +22787,7 @@
       "first_seen": "2026-12-08",
       "id": "b55bd3473601627cdfd3a4f6",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-kelly-ortberg.md",
         "content/earnings-profiles/ba.json"
@@ -22515,7 +22849,7 @@
       "first_seen": "2026-10-28",
       "id": "b55f6bf094c2801c107055bb",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/meta-advertising-growth-ai-cash-flow.md",
         "content/earnings-profiles/meta.json"
@@ -22585,7 +22919,7 @@
       "first_seen": "2026-12-07",
       "id": "b5d10a809b6195aa46d0e0af",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/gta-6-100-million-ttwo-valuation.md",
         "content/earnings-profiles/ttwo.json"
@@ -22627,7 +22961,7 @@
       "first_seen": "2026-12-01",
       "id": "b7deb3eb4c022a830a1284eb",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/openai-developer-platform-shutdowns-fine-tuning.md",
         "content/earnings-profiles/ant.json"
@@ -22701,7 +23035,7 @@
       "first_seen": "2026-12-08",
       "id": "b92ecf604113a0f01b97fd5f",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-charlie-scharf.md",
         "content/earnings-profiles/wfc.json"
@@ -22718,7 +23052,7 @@
       "first_seen": "2026-12-01",
       "id": "b93266883171907a5cee28b5",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/openai-voice-standby-cost.md"
       ],
@@ -22775,7 +23109,7 @@
       "first_seen": "2026-12-01",
       "id": "ba83875a050ee61a0b722c8f",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/amazon-uncommenced-lease-commitments.md",
         "content/earnings-profiles/amzn.json"
@@ -22857,7 +23191,7 @@
       "first_seen": "2026-12-08",
       "id": "bae780a86f9d8d820b9aa678",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-ted-sarandos.md",
         "content/earnings-profiles/nflx.json"
@@ -22874,7 +23208,7 @@
       "first_seen": "2026-12-07",
       "id": "bb403cff00abcbf9713767da",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/stripe-valuation-ipo.md"
       ],
@@ -22935,7 +23269,7 @@
       "first_seen": "2026-12-07",
       "id": "bb613888aabc0fefe1cc376a",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/monster-case-volume-margin-pressure.md",
         "content/earnings-profiles/mnst.json"
@@ -22993,7 +23327,7 @@
       "first_seen": "2026-11-02",
       "id": "bb7481a03c832f07bc0a6b22",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/boeing-cash-flow-commercial-airplanes-losses.md",
         "content/earnings-profiles/ba.json"
@@ -23010,7 +23344,7 @@
       "first_seen": "2026-12-08",
       "id": "bc174c99af92254b50218b53",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-ilya-sutskever.md"
       ],
@@ -23026,7 +23360,7 @@
       "first_seen": "2026-12-08",
       "id": "bdc6d93e2cb83fad98ec4af7",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-evan-spiegel.md"
       ],
@@ -23087,7 +23421,7 @@
       "first_seen": "2026-12-10",
       "id": "bf05ebfe64c6248c221753b9",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/nvidia-private-investment-valuation.md",
         "content/earnings-profiles/nvda.json"
@@ -23104,7 +23438,7 @@
       "first_seen": "2026-12-01",
       "id": "bf32cc1e6b8a432426e29125",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/openai-healthcare-api-economics.md"
       ],
@@ -23165,7 +23499,7 @@
       "first_seen": "2026-11-27",
       "id": "bfba8c6a354ddd739d3d4cca",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/deere-2027-outlook-large-ag-recovery.md",
         "content/earnings-profiles/de.json"
@@ -23182,7 +23516,7 @@
       "first_seen": "2026-12-08",
       "id": "bfbf2be90eba3a892584e249",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-robert-isom.md"
       ],
@@ -23251,7 +23585,7 @@
       "first_seen": "2026-12-08",
       "id": "c0394f87d7a4e6483a96dbba",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-david-joyner.md",
         "content/earnings-profiles/cvs.json"
@@ -23289,7 +23623,7 @@
       "first_seen": "2026-11-20",
       "id": "c06d32acf28e2eadc324d08f",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/anthropic-claude-meetings-live-work-enterprise-economics.md",
         "content/earnings-profiles/ant.json"
@@ -23306,7 +23640,7 @@
       "first_seen": "2026-12-08",
       "id": "c0e501323bdf16e0772aab90",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/healthequity-hsa-cash-yield-repricing.md"
       ],
@@ -23375,10 +23709,68 @@
       "first_seen": "2026-12-08",
       "id": "c1a3297d896f0327400da2e2",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-stephane-bancel.md",
         "content/earnings-profiles/mrna.json"
+      ],
+      "reason": "Baseline consistency review of this article against the saved company results and its original sources.",
+      "severity": "low",
+      "status": "pending"
+    },
+    "c20071f8965990ca67110105": {
+      "company": "lulu",
+      "evidence": {
+        "article_reviewed": "2026-12-15",
+        "article_sources": [
+          {
+            "title": "lululemon third-quarter fiscal 2026 results and plan to exit footwear, furnished with Form 8-K on 8 December 2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/lulu-20261101xex991.htm"
+          },
+          {
+            "title": "lululemon Form 10-Q for the quarter ended 1 November 2026, filed 8 December 2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000150/lulu-20261101.htm"
+          }
+        ],
+        "canonical_path": "/wealth/lululemon-tariff-refunds-margin-buybacks/",
+        "historical_context": "Preserve original research/publication dates; distinguish historical claims from current ones.",
+        "latest_saved_result": {
+          "accession": "0001397187-26-000150",
+          "filed": "2026-12-08",
+          "form": "10-Q",
+          "fp": "Q3",
+          "fy": 2026,
+          "metrics": {
+            "diluted_eps": {
+              "current": 1.74,
+              "prior_year": 2.59,
+              "tag": "EarningsPerShareDiluted",
+              "unit": "USD/shares"
+            },
+            "net_income": {
+              "current": 191450000,
+              "prior_year": 306835000,
+              "tag": "NetIncomeLoss",
+              "unit": "USD"
+            },
+            "revenue": {
+              "current": 2343394000,
+              "prior_year": 2565920000,
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "unit": "USD"
+            }
+          },
+          "period_end": "2026-11-01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000150/lulu-20261101.htm"
+        }
+      },
+      "first_seen": "2026-12-16",
+      "id": "c20071f8965990ca67110105",
+      "kind": "article_review",
+      "last_seen": "2026-12-16",
+      "paths": [
+        "content/wealth/lululemon-tariff-refunds-margin-buybacks.md",
+        "content/earnings-profiles/lulu.json"
       ],
       "reason": "Baseline consistency review of this article against the saved company results and its original sources.",
       "severity": "low",
@@ -23437,7 +23829,7 @@
       "first_seen": "2026-12-07",
       "id": "c217d00d062df69d6fa2be1b",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/lilly-mounjaro-china-reimbursement.md",
         "content/earnings-profiles/lly.json"
@@ -23507,7 +23899,7 @@
       "first_seen": "2026-12-08",
       "id": "c32cbd11d1ff4a109dc4d6e2",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-john-ternus.md",
         "content/earnings-profiles/aapl.json"
@@ -23569,7 +23961,7 @@
       "first_seen": "2026-11-24",
       "id": "c42e14d38537e2636c4cf82a",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/keysight-ai-orders-capacity.md",
         "content/earnings-profiles/keys.json"
@@ -23635,7 +24027,7 @@
       "first_seen": "2026-12-08",
       "id": "c570339300058dc8d3eee9bd",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-arvind-krishna.md",
         "content/earnings-profiles/ibm.json"
@@ -23693,7 +24085,7 @@
       "first_seen": "2026-11-04",
       "id": "c571e55a8b6490903d842f7d",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/aptiv-post-spin-segment-quality.md",
         "content/earnings-profiles/aptv.json"
@@ -23763,13 +24155,29 @@
       "first_seen": "2026-12-08",
       "id": "c5900860b81fe7a75b6008a1",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-george-kurtz.md",
         "content/earnings-profiles/crwd.json"
       ],
       "reason": "Baseline consistency review of this article against the saved company results and its original sources.",
       "severity": "low",
+      "status": "pending"
+    },
+    "c5b9801af34a86da860af935": {
+      "company": "unmapped",
+      "evidence": {
+        "title": "OpenAI's 24-Hour Persistent Reasoning Caps the Clock, Not the Bill"
+      },
+      "first_seen": "2026-12-16",
+      "id": "c5b9801af34a86da860af935",
+      "kind": "article_mapping",
+      "last_seen": "2026-12-16",
+      "paths": [
+        "content/wealth/openai-persistent-reasoning-24-hour-deadline-token-cost.md"
+      ],
+      "reason": "Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.",
+      "severity": "medium",
       "status": "pending"
     },
     "c680d9a6293905df4cc98d49": {
@@ -23780,7 +24188,7 @@
       "first_seen": "2026-12-07",
       "id": "c680d9a6293905df4cc98d49",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/saic-bookings-margin-growth.md"
       ],
@@ -23853,7 +24261,7 @@
       "first_seen": "2026-12-15",
       "id": "c70fbe6d9bc2b9ebec24aac5",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-clay-magouyrk.md",
         "content/earnings-profiles/orcl.json"
@@ -23931,7 +24339,7 @@
       "first_seen": "2026-12-08",
       "id": "c73951ab93b20a0553f3f998",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-dana-white.md",
         "content/earnings-profiles/tko.json"
@@ -23993,7 +24401,7 @@
       "first_seen": "2026-12-04",
       "id": "c9b254b2540e10da662222d5",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/salesforce-buyback-eps-debt.md",
         "content/earnings-profiles/crm.json"
@@ -24010,7 +24418,7 @@
       "first_seen": "2026-11-23",
       "id": "cad5db656a51b4dd498b947a",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/lego-formula-one-las-vegas-race-2027-product-licensing-economics.md"
       ],
@@ -24079,7 +24487,7 @@
       "first_seen": "2026-11-26",
       "id": "caf8f988b9b0880351fccfd3",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/eli-lilly-foundayo-europe-approval-glp1-2026.md",
         "content/earnings-profiles/lly.json"
@@ -24117,7 +24525,7 @@
       "first_seen": "2026-11-20",
       "id": "d42d6837ba2636c54c729389",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/anthropic-claude-outage-enterprise-agent-reliability-november-2026.md",
         "content/earnings-profiles/ant.json"
@@ -24179,7 +24587,7 @@
       "first_seen": "2026-11-08",
       "id": "d4bb6d909284a1efd3cf98bf",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/microsoft-xbox-content-recovery.md",
         "content/earnings-profiles/msft.json"
@@ -24245,7 +24653,7 @@
       "first_seen": "2026-12-08",
       "id": "d4da9fcea9e546ac9987d326",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-elliott-hill.md",
         "content/earnings-profiles/nke.json"
@@ -24311,7 +24719,7 @@
       "first_seen": "2026-12-05",
       "id": "d5b52a2f1b304f6116d51d77",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/meta-research-costs-headcount.md",
         "content/earnings-profiles/meta.json"
@@ -24365,7 +24773,7 @@
       "first_seen": "2026-10-31",
       "id": "d62a64f807d253018619e9e5",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/microsoft-azure-ai-returns-2026.md",
         "content/earnings-profiles/msft.json"
@@ -24382,7 +24790,7 @@
       "first_seen": "2026-12-01",
       "id": "d66639ddbbbeb7fe04c3e485",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/dycom-receivables-cash-conversion.md"
       ],
@@ -24398,7 +24806,7 @@
       "first_seen": "2026-12-08",
       "id": "d682a9b095d5ab1da4e8e293",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-ken-griffin.md"
       ],
@@ -24414,7 +24822,7 @@
       "first_seen": "2026-12-08",
       "id": "d69b6a1b24749b88c50c5f9e",
       "kind": "coverage_check",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/earnings-profiles/sn.json"
       ],
@@ -24487,7 +24895,7 @@
       "first_seen": "2026-12-08",
       "id": "d760e45792a548b10b6b3437",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-larry-fink.md",
         "content/earnings-profiles/blk.json"
@@ -24504,7 +24912,7 @@
       "first_seen": "2026-12-08",
       "id": "d84deff2058de5520408af83",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-peter-beck.md"
       ],
@@ -24520,7 +24928,7 @@
       "first_seen": "2026-12-15",
       "id": "d9203f80acc37a775464c0e8",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/wealthfront-cash-fees-investment-mix.md"
       ],
@@ -24581,7 +24989,7 @@
       "first_seen": "2026-12-09",
       "id": "d97bc4721fb798fbf31e61b3",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/dell-ai-backlog-working-capital-cash.md",
         "content/earnings-profiles/dell.json"
@@ -24643,7 +25051,7 @@
       "first_seen": "2026-12-10",
       "id": "db2d74bb999aec24072da821",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/nvidia-warranty-reserve.md",
         "content/earnings-profiles/nvda.json"
@@ -24660,7 +25068,7 @@
       "first_seen": "2026-11-14",
       "id": "db2f004713638d126726a1ff",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/openai-chatgpt-wallet-agentic-checkout-economics.md"
       ],
@@ -24676,7 +25084,7 @@
       "first_seen": "2026-12-07",
       "id": "e26b57f3b4b5f6a819728df8",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/stripe-post-quantum-cryptography.md"
       ],
@@ -24729,7 +25137,7 @@
       "first_seen": "2026-11-08",
       "id": "e2a4927835029f245f51efd4",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/visa-payments-growth-incentives.md",
         "content/earnings-profiles/v.json"
@@ -24789,7 +25197,7 @@
       "first_seen": "2026-11-01",
       "id": "e2ff9639cd5188f2222df837",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/eli-lilly-foundayo-obesity-growth-2026-10-19.md",
         "content/earnings-profiles/lly.json"
@@ -24867,7 +25275,7 @@
       "first_seen": "2026-12-07",
       "id": "e39630c06db89041651c1ff4",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/tesla-spacex-merger-called-off-december-2026.md",
         "content/earnings-profiles/tsla.json"
@@ -24925,7 +25333,7 @@
       "first_seen": "2026-12-01",
       "id": "e4b670a6c0f69c66713229e5",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/dollar-tree-tariff-refunds-underlying-profit.md",
         "content/earnings-profiles/dltr.json"
@@ -24981,7 +25389,7 @@
       "first_seen": "2026-10-30",
       "id": "e52b44034a293995fc7b9b41",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/nokia-ai-growth-cash-flow.md",
         "content/earnings-profiles/googl.json"
@@ -24998,7 +25406,7 @@
       "first_seen": "2026-11-21",
       "id": "e59ed5dbd3c1661e3a390b2a",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/openai-chatgpt-space-plus-rollout-collaboration-economics.md"
       ],
@@ -25055,7 +25463,7 @@
       "first_seen": "2026-12-07",
       "id": "e5b06a40c072ea06a03affba",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/anthropic-ipo-2026-prospectus-numbers-valuation.md",
         "content/earnings-profiles/ant.json"
@@ -25097,7 +25505,7 @@
       "first_seen": "2026-12-04",
       "id": "e5e84fa07495f8ad4df5622e",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/anthropic-risk-review-disclosure-governance.md",
         "content/earnings-profiles/ant.json"
@@ -25167,7 +25575,7 @@
       "first_seen": "2026-12-08",
       "id": "e69beb3c6b0a8e42504e545a",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-joaquin-duato.md",
         "content/earnings-profiles/jnj.json"
@@ -25225,7 +25633,7 @@
       "first_seen": "2026-11-27",
       "id": "e6d5a1827056e44e6842c7b3",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/smucker-coffee-profit-tariff-refunds.md",
         "content/earnings-profiles/sjm.json"
@@ -25242,7 +25650,7 @@
       "first_seen": "2026-12-08",
       "id": "e899c09c262f65b0b033fd33",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-david-baszucki.md"
       ],
@@ -25258,7 +25666,7 @@
       "first_seen": "2026-12-07",
       "id": "e8a2ce187d22ad7d9e1521e3",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/stripe-treasury-ai-agents.md"
       ],
@@ -25315,7 +25723,7 @@
       "first_seen": "2026-12-04",
       "id": "ea5bb326310ea87750547f52",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ulta-beauty-transactions-profit-cash.md",
         "content/earnings-profiles/ulta.json"
@@ -25332,7 +25740,7 @@
       "first_seen": "2026-12-07",
       "id": "eacccdf5b926db5d2449ed55",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/lands-end-inventory-brand-profit.md"
       ],
@@ -25389,7 +25797,7 @@
       "first_seen": "2026-12-06",
       "id": "ead2ae152370a2862dd59744",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/hp-printing-pc-profit-mix.md",
         "content/earnings-profiles/hpq.json"
@@ -25471,7 +25879,7 @@
       "first_seen": "2026-12-08",
       "id": "eb0687e82e4f352af471c811",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-brian-armstrong.md",
         "content/earnings-profiles/coin.json"
@@ -25537,7 +25945,7 @@
       "first_seen": "2026-10-28",
       "id": "ebc2af94dd4d36445aa1a430",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/tesla-energy-storage-margins.md",
         "content/earnings-profiles/tsla.json"
@@ -25607,7 +26015,7 @@
       "first_seen": "2026-12-08",
       "id": "ebfef57377423202e5b3381d",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-josh-damaro.md",
         "content/earnings-profiles/dis.json"
@@ -25624,7 +26032,7 @@
       "first_seen": "2026-11-24",
       "id": "ec72c94ba3486cfae5f94f39",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/rlx-acquisition-revenue-margin-cash.md"
       ],
@@ -25640,7 +26048,7 @@
       "first_seen": "2026-12-05",
       "id": "ed88064879e26a7162bac12c",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/stripe-managed-stablecoin-card-interchange-economics.md"
       ],
@@ -25697,7 +26105,7 @@
       "first_seen": "2026-11-14",
       "id": "edde20dd7e920d9bbd392f80",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/starbucks-earnings-turnaround-sales-china.md",
         "content/earnings-profiles/sbux.json"
@@ -25714,7 +26122,7 @@
       "first_seen": "2026-11-25",
       "id": "ee04fa03a37998eb4499a4ff",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/valve-steam-machine-memory-cost-platform-economics.md"
       ],
@@ -25771,7 +26179,7 @@
       "first_seen": "2026-12-07",
       "id": "ee8a0f8af927dca041183a10",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/alphabet-ai-capex-free-cash-flow.md",
         "content/earnings-profiles/googl.json"
@@ -25788,7 +26196,7 @@
       "first_seen": "2026-11-21",
       "id": "eea192b526f7a5b5acaadd4c",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/moog-record-results-control-weakness.md"
       ],
@@ -25804,7 +26212,7 @@
       "first_seen": "2026-11-16",
       "id": "ef0eea7b0dda3c7b7e4b2082",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/openai-biobasicsbench-wet-lab-ai-evidence-reliability.md"
       ],
@@ -25861,7 +26269,7 @@
       "first_seen": "2026-11-07",
       "id": "ef5977aad3e283ad663557e1",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/conocophillips-cash-flow-shareholder-returns.md",
         "content/earnings-profiles/cop.json"
@@ -25878,7 +26286,7 @@
       "first_seen": "2026-11-24",
       "id": "ef7791a84ddaf91c8220b3ac",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/bath-body-works-buyback-store-sales.md"
       ],
@@ -25894,7 +26302,7 @@
       "first_seen": "2026-12-07",
       "id": "ef7dde87f3c43cdd17166e4c",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/who-is-palmer-luckey.md"
       ],
@@ -25963,7 +26371,7 @@
       "first_seen": "2026-12-08",
       "id": "efdccb17630774c786da5c51",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-scott-boatwright.md",
         "content/earnings-profiles/cmg.json"
@@ -26025,7 +26433,7 @@
       "first_seen": "2026-11-21",
       "id": "f108883cc08f593b5ffc020b",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/alphabet-data-centre-credit-backstops.md",
         "content/earnings-profiles/googl.json"
@@ -26079,7 +26487,7 @@
       "first_seen": "2026-12-10",
       "id": "f140b77b09b9a9fe7fd539bf",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/nokia-ai-growth-cash-flow.md",
         "content/earnings-profiles/nvda.json"
@@ -26161,7 +26569,7 @@
       "first_seen": "2026-12-08",
       "id": "f1fe3d1bb02784367d25346e",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-elon-musk.md",
         "content/earnings-profiles/tsla.json"
@@ -26239,7 +26647,7 @@
       "first_seen": "2026-12-08",
       "id": "f214f5fc43b0ef0626ad2a64",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-stephen-schwarzman.md",
         "content/earnings-profiles/bx.json"
@@ -26256,7 +26664,7 @@
       "first_seen": "2026-11-28",
       "id": "f3e2945ee93c4eb8f6e8d274",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/li-auto-pricing-mix-deliveries-cash-flow.md"
       ],
@@ -26341,7 +26749,7 @@
       "first_seen": "2026-12-07",
       "id": "f42c05b15c1db562789842cc",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/meta-irl-app-release-date.md",
         "content/earnings-profiles/meta.json"
@@ -26399,7 +26807,7 @@
       "first_seen": "2026-10-28",
       "id": "f4938ec19343a379f40cb114",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/western-digital-earnings-ai-storage-cash-flow.md",
         "content/earnings-profiles/wdc.json"
@@ -26469,7 +26877,7 @@
       "first_seen": "2026-12-08",
       "id": "f548658c277be3fd5bc4d438",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-chris-kempczinski.md",
         "content/earnings-profiles/mcd.json"
@@ -26527,7 +26935,7 @@
       "first_seen": "2026-11-07",
       "id": "f57dc7bff02a00097ca61984",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/cvs-separation-segment-economics.md",
         "content/earnings-profiles/cvs.json"
@@ -26600,80 +27008,10 @@
       "first_seen": "2026-12-08",
       "id": "f5d99ec35a2f42ae1ea63c4e",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-greg-abel.md",
         "content/earnings-profiles/brk-b.json"
-      ],
-      "reason": "Baseline consistency review of this article against the saved company results and its original sources.",
-      "severity": "low",
-      "status": "pending"
-    },
-    "f6925491199eaf32a8ce6089": {
-      "company": "hpe",
-      "evidence": {
-        "article_reviewed": "2026-12-04",
-        "article_sources": [
-          {
-            "title": "HPE fiscal Q4 2026 results, 23 November 2026",
-            "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/11/hpe-reports-fiscal-2026-fourth-quarter-results.html"
-          },
-          {
-            "title": "HPE fiscal Q4 2026 financial tables, cash-flow reconciliation and full-year statement",
-            "url": "https://www.hpe.com/content/dam/hpe/newsroom/2026/11/hpe-reports-fiscal-2026-fourth-quarter-results-financial-tables.pdf"
-          },
-          {
-            "title": "HPE Form 10-Q for the quarter ended 31 July 2026, filed 3 September 2026",
-            "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm"
-          },
-          {
-            "title": "HPE and AMD expanded infrastructure collaboration, 2 December 2026",
-            "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-and-amd-accelerate-open-at-scale-ai-infrastructure-solutions.html"
-          }
-        ],
-        "canonical_path": "/wealth/hpe-free-cash-flow-asset-sales/",
-        "historical_context": "Preserve original research/publication dates; distinguish historical claims from current ones.",
-        "latest_saved_result": {
-          "accession": "0001645590-26-000097",
-          "filed": "2026-11-23",
-          "form": "8-K",
-          "fp": "FY",
-          "fy": 2026,
-          "metrics": {
-            "diluted_eps": {
-              "current": 3.07,
-              "prior_year": -0.04,
-              "tag": "SEC Exhibit reported GAAP diluted_eps",
-              "unit": "USD/shares"
-            },
-            "net_income": {
-              "current": 4433000000,
-              "prior_year": 57000000,
-              "tag": "SEC Exhibit reported GAAP net_income",
-              "unit": "USD"
-            },
-            "revenue": {
-              "current": 46739000000,
-              "prior_year": 34296000000,
-              "tag": "SEC Exhibit reported GAAP revenue",
-              "unit": "USD"
-            }
-          },
-          "notes": [
-            "Fiscal 2026 (year ended 31 October 2026) figures are from HPE's 23 November 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the audited Form 10-K has not yet been filed.",
-            "Net income is net earnings attributable to HPE; diluted EPS is GAAP net earnings per share attributable to common stockholders. Fourth-quarter net revenue was $14,547 million (prior year $9,679 million) and fourth-quarter GAAP diluted EPS was $1.26 (prior year $0.11)."
-          ],
-          "period_end": "2026-10-31",
-          "source": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm"
-        }
-      },
-      "first_seen": "2026-12-04",
-      "id": "f6925491199eaf32a8ce6089",
-      "kind": "article_review",
-      "last_seen": "2026-12-15",
-      "paths": [
-        "content/wealth/hpe-free-cash-flow-asset-sales.md",
-        "content/earnings-profiles/hpe.json"
       ],
       "reason": "Baseline consistency review of this article against the saved company results and its original sources.",
       "severity": "low",
@@ -26752,7 +27090,7 @@
       "first_seen": "2026-12-08",
       "id": "f6f1ad1f66b0685f023f9ed9",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-jamie-dimon.md",
         "content/earnings-profiles/jpm.json"
@@ -26822,7 +27160,7 @@
       "first_seen": "2026-12-08",
       "id": "f7e273fde69c8cab98d24927",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-michael-fiddelke.md",
         "content/earnings-profiles/tgt.json"
@@ -26884,7 +27222,7 @@
       "first_seen": "2026-12-04",
       "id": "f8bdb2368d815d13d3975c06",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/hormel-brakebush-growth-earnings.md",
         "content/earnings-profiles/hrl.json"
@@ -26962,7 +27300,7 @@
       "first_seen": "2026-11-19",
       "id": "fb613db5b3ccf122e5265cbf",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ttwo-gta-6-entertainment-launch-revenue.md",
         "content/earnings-profiles/ttwo.json"
@@ -27016,7 +27354,7 @@
       "first_seen": "2026-10-28",
       "id": "fb87998f103d5b22f3bd277d",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/american-express-earnings-spending-adjusted-profit.md",
         "content/earnings-profiles/axp.json"
@@ -27098,7 +27436,7 @@
       "first_seen": "2026-12-08",
       "id": "fbe80d9ac3b647c91c867dd5",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-elon-musk.md",
         "content/earnings-profiles/spcx.json"
@@ -27168,7 +27506,7 @@
       "first_seen": "2026-12-08",
       "id": "fc07b8ca3d610ed15c694e78",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-tony-xu.md",
         "content/earnings-profiles/dash.json"
@@ -27214,7 +27552,7 @@
       "first_seen": "2026-11-20",
       "id": "fd006288f5347abd97d87b67",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/anthropic-loss-ipo-valuation.md",
         "content/earnings-profiles/ant.json"
@@ -27284,7 +27622,7 @@
       "first_seen": "2026-12-08",
       "id": "fd50ab7cc6e8e31e5279381e",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-richard-mcphail.md",
         "content/earnings-profiles/hd.json"
@@ -27301,7 +27639,7 @@
       "first_seen": "2026-12-08",
       "id": "fd58f8920572c7ae67482bd6",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-ynon-kreiz.md"
       ],
@@ -27362,7 +27700,7 @@
       "first_seen": "2026-11-10",
       "id": "fd7669fa178da22fa21fe43a",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/tesla-services-gross-profit.md",
         "content/earnings-profiles/tsla.json"
@@ -27424,7 +27762,7 @@
       "first_seen": "2026-12-10",
       "id": "fdd5f57ae9a0876fa2aaa727",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/nvidia-gross-margin-ai-demand.md",
         "content/earnings-profiles/nvda.json"
@@ -27510,13 +27848,29 @@
       "first_seen": "2026-12-08",
       "id": "fdd6f6d5cb453a7fcde47b54",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/ceo-profile-mark-zuckerberg.md",
         "content/earnings-profiles/meta.json"
       ],
       "reason": "Baseline consistency review of this article against the saved company results and its original sources.",
       "severity": "low",
+      "status": "pending"
+    },
+    "fede532acf8680af82866c1a": {
+      "company": "unmapped",
+      "evidence": {
+        "title": "Neuralink's Robotic Arm Now Learns From Home Use. The Registered Study Is Still Tiny"
+      },
+      "first_seen": "2026-12-16",
+      "id": "fede532acf8680af82866c1a",
+      "kind": "article_mapping",
+      "last_seen": "2026-12-16",
+      "paths": [
+        "content/wealth/neuralink-robotic-arm-home-use-continuous-learning-convoy.md"
+      ],
+      "reason": "Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.",
+      "severity": "medium",
       "status": "pending"
     },
     "ff3f2904626f84a5a47a2857": {
@@ -27527,7 +27881,7 @@
       "first_seen": "2026-11-15",
       "id": "ff3f2904626f84a5a47a2857",
       "kind": "article_mapping",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/openai-hacktron-agent-security-third-party-risk.md"
       ],
@@ -27592,7 +27946,7 @@
       "first_seen": "2026-12-04",
       "id": "ff44e5a3525efe8219d54cb9",
       "kind": "article_review",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "paths": [
         "content/wealth/blue-origin-amazon-leo-launch-order.md",
         "content/earnings-profiles/amzn.json"

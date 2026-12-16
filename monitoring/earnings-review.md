@@ -1,10 +1,10 @@
 # Compound company review queue
 
-Checked: 2026-12-15
+Checked: 2026-12-16
 
 - 502 saved profiles checked against structural and issuer rules.
-- 341 existing company articles; 234 mapped to monitored issuers.
-- 340 pending review items; 12 recorded decisions.
+- 348 existing company articles; 238 mapped to monitored issuers.
+- 347 pending review items; 12 recorded decisions.
 
 This is a review queue, not a claim that every figure or source has been independently verified.
 The existing SEC monitor updates company datasets. This job never edits or publishes articles.
@@ -229,6 +229,22 @@ Files: `content/wealth/revolut-lithuania-credit-card-pricing.md`
 
 ### UNMAPPED · article_mapping · medium
 
+ID: `5178d4d54c98e9a7f5e937a5`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/vail-resorts-pass-sales-guidance-debt.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `53e35591860e898dae728ad1`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/bytedance-400-billion-buyback-private-ipo-liquidity.md`
+
+### UNMAPPED · article_mapping · medium
+
 ID: `56253cc2bcf7e804d854993d`
 
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
@@ -418,14 +434,6 @@ ID: `77335c42715f2f1d0aa7328b`
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
 
 Files: `content/wealth/mattel-tariff-refund-margin.md`
-
-### UNMAPPED · article_mapping · medium
-
-ID: `7931946505c67c66d039478e`
-
-Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
-
-Files: `content/wealth/bytedance-400-billion-buyback-private-ipo-liquidity.md`
 
 ### UNMAPPED · article_mapping · medium
 
@@ -693,6 +701,14 @@ Files: `content/wealth/healthequity-hsa-cash-yield-repricing.md`
 
 ### UNMAPPED · article_mapping · medium
 
+ID: `c5b9801af34a86da860af935`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/openai-persistent-reasoning-24-hour-deadline-token-cost.md`
+
+### UNMAPPED · article_mapping · medium
+
 ID: `c680d9a6293905df4cc98d49`
 
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
@@ -861,6 +877,14 @@ Files: `content/wealth/ceo-profile-ynon-kreiz.md`
 
 ### UNMAPPED · article_mapping · medium
 
+ID: `fede532acf8680af82866c1a`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/neuralink-robotic-arm-home-use-continuous-learning-convoy.md`
+
+### UNMAPPED · article_mapping · medium
+
 ID: `ff3f2904626f84a5a47a2857`
 
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
@@ -996,6 +1020,16 @@ Newer filing than the article review date; assess whether claims or outlook need
 Files: `content/wealth/dell-ai-backlog-working-capital-cash.md`, `content/earnings-profiles/dell.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm · Q3 FY2027 · period end 2026-10-30 · filed 2026-12-08
+
+### HPE · article_review · medium
+
+ID: `4dcdc7d42fe7cc878bc82cd1`
+
+Newer filing than the article review date; assess whether claims or outlook need updating.
+
+Files: `content/wealth/hpe-free-cash-flow-asset-sales.md`, `content/earnings-profiles/hpe.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/hpe-20261031.htm · FY FY2026 · period end 2026-10-31 · filed 2026-12-14
 
 ### HPQ · article_review · medium
 
@@ -1615,6 +1649,14 @@ Files: `content/wealth/anthropic-sonnet-4-5-retirement-migration-economics.md`, 
 
 ### ANT · article_review · low
 
+ID: `3bf3244e8eb97938e024d42a`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/anthropic-pretraining-delay-january-ant-release-cadence.md`, `content/earnings-profiles/ant.json`
+
+### ANT · article_review · low
+
 ID: `6a51de78fb2749bca81a5ff2`
 
 Baseline consistency review of this article against the saved company results and its original sources.
@@ -1812,6 +1854,16 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/ceo-profile-jane-fraser.md`, `content/earnings-profiles/c.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/831001/000083100126000056/c-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-05
+
+### CASY · article_review · low
+
+ID: `ae1a38e8360f7811a8aab5d4`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/caseys-fuel-margin-inside-store-profit.md`, `content/earnings-profiles/casy.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/726958/000072695826000094/casy-20261031.htm · Q2 FY2027 · period end 2026-10-31 · filed 2026-12-08
 
 ### CI · article_review · low
 
@@ -2203,16 +2255,6 @@ Files: `content/wealth/ceo-profile-vlad-tenev.md`, `content/earnings-profiles/ho
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/hood-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-28
 
-### HPE · article_review · low
-
-ID: `f6925491199eaf32a8ce6089`
-
-Baseline consistency review of this article against the saved company results and its original sources.
-
-Files: `content/wealth/hpe-free-cash-flow-asset-sales.md`, `content/earnings-profiles/hpe.json`
-
-Saved evidence: https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm · FY FY2026 · period end 2026-10-31 · filed 2026-11-23
-
 ### HRL · article_review · low
 
 ID: `f8bdb2368d815d13d3975c06`
@@ -2412,6 +2454,16 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/lam-research-earnings-growth-expectations.md`, `content/earnings-profiles/lrcx.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm · Q1 FY2027 · period end 2026-09-27 · filed 2026-10-22
+
+### LULU · article_review · low
+
+ID: `c20071f8965990ca67110105`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/lululemon-tariff-refunds-margin-buybacks.md`, `content/earnings-profiles/lulu.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1397187/000139718726000150/lulu-20261101.htm · Q3 FY2026 · period end 2026-11-01 · filed 2026-12-08
 
 ### LYV · article_review · low
 
@@ -2670,6 +2722,16 @@ ID: `199494a5f34d5a74954667d5`
 Baseline consistency review of this article against the saved company results and its original sources.
 
 Files: `content/wealth/nvidia-118bn-ai-infrastructure-guarantees.md`, `content/earnings-profiles/nvda.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-12-09
+
+### NVDA · article_review · low
+
+ID: `5e1f2b71ec3979d15da35838`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/nvidia-executive-pay-reset-retention-awards.md`, `content/earnings-profiles/nvda.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-12-09
 
