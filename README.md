@@ -7,7 +7,7 @@ source poller ──► questions (Claude) ──► Telegram ──► your voi
       ──► draft + figures block (Claude) ──► preview page ──► ✅ Approve on Telegram ──► published
 ```
 
-Nothing publishes without a tap. See `DECISIONS.md` for the choices behind the stack.
+Nothing publishes without a tap.
 
 ## Layout
 
