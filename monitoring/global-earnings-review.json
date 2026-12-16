@@ -251,6 +251,16 @@
   "new_review_candidates": 1,
   "pending_review": [
     {
+      "id": "sec:1046179:0001046179-26-000876",
+      "company": "Taiwan Semiconductor Manufacturing Company (TSMC)",
+      "slug": "tsm",
+      "title": "Taiwan Semiconductor Manufacturing Company (TSMC) SEC 6-K filed 2026-12-16",
+      "filed": "2026-12-16",
+      "form": "6-K",
+      "url": "https://www.sec.gov/edgar/browse/?CIK=1046179",
+      "source": "SEC EDGAR (requires review; not a verified earnings article)"
+    },
+    {
       "id": "sec:353278:0001171843-26-008048",
       "company": "Novo Nordisk",
       "slug": "nvo",
