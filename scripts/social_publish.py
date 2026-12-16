@@ -13,6 +13,7 @@ The script is intentionally conservative:
 from __future__ import annotations
 
 import json
+import re
 import os
 import subprocess
 import sys
@@ -36,12 +37,11 @@ def is_true(value: Any) -> bool:
 
 
 def parse_frontmatter(text: str) -> dict[str, Any]:
-    if not text.startswith("---"):
+    # Split only on a closing line that is exactly "---"; source URLs can contain "---".
+    match = re.match(r"---[ \t]*\r?\n(.*?)\r?\n---[ \t]*(?:\r?\n|$)", text, re.S)
+    if not match:
         return {}
-    parts = text.split("---", 2)
-    if len(parts) < 3:
-        return {}
-    data = yaml.safe_load(parts[1]) or {}
+    data = yaml.safe_load(match.group(1)) or {}
     return data if isinstance(data, dict) else {}
 
 
