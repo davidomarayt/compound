@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 833 published articles and guides, 69 tools,
+**Included:** 834 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -829,6 +829,7 @@ For the complete register (including 510+ company profiles), open
 - [Why you feel more tired in autumn: what darker days do to sleep and mood](https://compound.ie/life/why-you-feel-tired-in-autumn-dark-evenings-ireland/) — **Life**
 - [Why your time off doesn’t always feel like a break](https://compound.ie/life/why-time-off-doesnt-feel-like-a-break/) — **Life**
 - [Will Irish Banks Accept a PIA for a Mortgage Deposit? Investing vs Trading Explained](https://compound.ie/wealth/pia-mortgage-deposit-ireland/) — **Wealth**
+- [Will Lankshear to Manchester United? The transfer money explained](https://compound.ie/sport/football/lankshear-man-united-transfer-cost/) — **Sport**
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/) — **Health**
 - [Will Tesla and SpaceX Merge in 2027? The Financial Case, Risks and Shareholder Impact](https://compound.ie/wealth/tesla-spacex-merger-2027/) — **Wealth**
 - [Workday Is Borrowing to Shrink Its Share Count. Is the Business Keeping Up?](https://compound.ie/wealth/workday-buybacks-debt-subscription-growth/) — **Wealth**
