@@ -105,7 +105,7 @@ def search_pexels(query: str) -> list[dict]:
 def cmd_search(a: argparse.Namespace) -> None:
     rows = search_unsplash(a.query, a.max_age_years) + search_pexels(a.query)
     if not rows:
-        print("No candidates. Try broader words, or use a graphic cover (scripts/graphic_cover.py).")
+        print("No candidates. Try other wordings (place, object, person, activity); no graphic fallback is allowed.")
         return
     for r in rows[:15]:
         print(f'{r["source"]}:{r["id"]}  {r["size"]}  {r["age_years"]}y  by {r["photographer"]}\n    {r["desc"]}\n    {r["page"]}')
@@ -144,7 +144,7 @@ unsplash_photo_id: "{pid}"
 require_pinned_hero: true''')
 
 
-WEAK = re.compile(r"archival|archive|file photo|stock", re.I)
+WEAK = re.compile(r"archival|archive|file photo|stock|graphic", re.I)
 
 
 def cmd_check(a: argparse.Namespace) -> None:
