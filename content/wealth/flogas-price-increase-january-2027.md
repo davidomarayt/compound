@@ -19,6 +19,14 @@ tags:
   - flogas
   - energy-bills
   - cost-of-living
+image: /static/images/covers/flogas-price-increase-january-2027.jpg
+social_image: /static/images/covers/flogas-price-increase-january-2027.jpg
+image_alt: "A pot on a gas hob burner with a blue flame, illustrating household gas costs"
+image_credit: "Photo: maks_d on Unsplash (uploaded 2025-12-02)"
+image_source: "https://unsplash.com/photos/a-pot-sits-on-a-gas-stove-burner-with-flames-bgb56tnWSYI?utm_source=compound_ie&utm_medium=referral"
+image_license: "Unsplash License — https://unsplash.com/license"
+unsplash_photo_id: "bgb56tnWSYI"
+require_pinned_hero: true
 sources:
   - title: 'Flogas Energy — Price change 18 January 2027, announcement of 16 December 2026.'
     url: 'https://www.flogas.ie/price-change/'
