@@ -105,4 +105,4 @@ So for now the rules above apply and the fee is €160. If anything changes, we 
 
 *Facts checked against Citizens Information and An Post on 16 December 2026. Check the official pages before you pay or apply, as conditions can change.*
 
-**Related on Compound:** [Ireland's TV Licence Is Dying. The Numbers Show Why.](/news/ireland-tv-licence-decline-2026/) · [Budget 2027: Ireland's main changes](/wealth/budget-2027-what-to-watch/) · [More news](/news/).
+**Related on Compound:** [UK plans a £150 BBC household levy](/news/bbc-150-household-levy-replaces-tv-licence/) · [Ireland's TV Licence Is Dying. The Numbers Show Why.](/news/ireland-tv-licence-decline-2026/) · [Budget 2027: Ireland's main changes](/wealth/budget-2027-what-to-watch/) · [More news](/news/).
