@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-16",
+  "timezone": "Europe/Dublin",
+  "series": "mag8",
+  "workflow": "daily_mag8",
+  "trigger": "merged company-articles planner, 17:47 slot",
+  "company": "Eli Lilly and Company",
+  "ticker": "LLY",
+  "status": "pr_open",
+  "publication_state": "pending_merge",
+  "action": "new_article",
+  "article_path": "content/wealth/lilly-dividend-increase-30-billion-buyback.md",
+  "canonical_url": "https://compound.ie/wealth/lilly-dividend-increase-30-billion-buyback/",
+  "profile_url": "https://compound.ie/stocks/lly/",
+  "story_fingerprint": "LLY-2026-12-07-8K-dividend-1.99-plus15pct-30bn-buyback-authorisation-vs-pace",
+  "selection": "Published Mag 8 sequence: LLY 6 Dec, AAPL 7 Dec (canonical update), GOOGL 8 Dec, AMZN 9-10 Dec, MSFT 14 Dec, NVDA 15 Dec; TSLA and META last featured 7 Dec. Lilly least recently featured with a distinct new event (7 Dec 8-K). No earlier mag8-2026-12-16 or legacy Mag7 record. Same-day private set (OpenAI, Anthropic, Databricks) and analysis set (AVGO, ORCL, ADBE) do not overlap.",
+  "duplicate_checks": [
+    "lilly-deal-charges-earnings (28 Nov) covers 9M deal spending and funding; linked, not repeated as thesis.",
+    "lilly-prepaid-taxes-liquidity (6 Dec) linked.",
+    "No existing article on the 7 Dec dividend increase or $30bn authorisation (grep content for repurchase/dividend/1.99)."
+  ],
+  "search_demand_queries": {
+    "eli lilly dividend": "suggests: dividend 2026, dividend history, dividend growth rate",
+    "eli lilly buyback": "suggests: eli lilly buyback dividend news, share buyback, stock buyback",
+    "lly dividend increase": "suggests: lly dividend increase 2026, eli lilly dividend increase 15",
+    "eli lilly share repurchase": "suggests share buyback, stock buyback",
+    "eli lilly free cash flow": "suggests 2025, yield"
+  },
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm",
+    "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm"
+  ],
+  "claim_checks": [
+    "8-K 7 Dec: Q1 2027 dividend $1.99, +15% from $1.73, payable 10 Mar 2027, record 12 Feb 2027; new $30bn repurchase starts after ~$6bn remaining of Dec 2024 $15bn programme; no expiry, no obligation, may be suspended.",
+    "10-Q: Q4 2026 dividend $1.73 approx $1.5bn payable 10 Dec 2026; 9M dividends $4,635m ($5.19/sh); OCF $27,420m (9M 2025 $13,588m); capex $8,437m; IPR&D purchases $7,548m; acquisitions $10,692m; buybacks $4,334m; debt issued $8,941m, repaid $1,623m; cash $4,885m vs $7,268m; total debt $49.5bn (+$7.0bn); $9bn May notes; $10.1bn unused facilities; $6.6bn remaining at 30 Sep; Q3 repurchases 320k shares at $1,167.99, $374m; shares retired; Merida up to $2.9bn Oct 2026; manufacturing investment 'will result in higher capital expenditures in the near term'; Q3 basic weighted shares 891.9m.",
+    "Arithmetic: FCF 27,420-8,437=18,983; 4,635/18,983=24.4%; at new rate 4,635x1.99/1.73=5,332 -> 28.1%; quarterly 1.5x1.99/1.73=1.73bn, x4=6.9bn, +0.9bn vs 6.0bn; H1 buybacks 4,334-374=3,960; implied Q4-to-7-Dec 6.6-6.0=~0.6bn; capacity 6+30=36bn; annualised 4,334x4/3=5,779 -> 36/5.78=6.2 yrs; 30bn/1,167.99=25.7m sh /891.9m=2.9%; OCF 27,420/13,588=2.02x."
+  ],
+  "image": {
+    "file": "compound/site/static/images/evergreen/lilly-dividend-increase-30-billion-buyback.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lilly_mounjaro_KwikPen_Tirzepatid_5_mg_per_dose_rate-9441.jpg",
+    "author": "Raimond Spekking",
+    "license": "CC BY-SA 4.0",
+    "taken": "2025-01-16",
+    "original_px": "5036x1970 (downloaded 3840 thumbnail)",
+    "crop": "1600x900 16:9, label and Lilly mark",
+    "inspected": true,
+    "unused_elsewhere": true,
+    "note": "Recent Lilly building photos on Commons are all 2011 or already used; Mounjaro product photo chosen as the real subject behind the cash flow."
+  },
+  "human_reviewed": false,
+  "human_reviewed_by": null,
+  "editorial_review_status": "pending",
+  "social_posting": false,
+  "paid_llm_api": false,
+  "new_articles_published": 0,
+  "verified_live": false,
+  "article_sha256": "06d0c4cb14d9a70d43611fc3fab9d01303620165a9a7467dd1f31de9d93b8c1d"
+}
