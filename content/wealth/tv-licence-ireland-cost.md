@@ -21,17 +21,14 @@ tags:
 - rte
 social:
   enabled: false
+image: /static/images/covers/tv-licence-ireland-cost.jpg
+social_image: /static/images/covers/tv-licence-ireland-cost.jpg
+image_alt: "A modern living room with a sofa, coffee table and television"
+image_credit: "Photo: Marc Wieland on Unsplash (uploaded 2026-03-23)"
+image_source: "https://unsplash.com/photos/modern-living-room-with-sofa-coffee-table-and-television-QaRWf21TVeQ?utm_source=compound_ie&utm_medium=referral"
+image_license: "Unsplash License — https://unsplash.com/license"
+unsplash_photo_id: "QaRWf21TVeQ"
 require_pinned_hero: true
-image: /static/images/evergreen/tv-licence-ireland-cost.jpg
-social_image: /static/images/evergreen/tv-licence-ireland-cost.jpg
-image_alt: "Archival photograph of the former An Post post office on La Touche Road, Greystones, Co. Wicklow, taken in May 2014."
-image_credit: "Archival photograph: P L Chadwick, An Post, Post Office (1), La Touche Road, Greystones, Co. Wicklow, taken May 2014, via Geograph, CC BY-SA 2.0. The building has since ceased to be a post office."
-image_source: https://www.geograph.org.uk/photo/6568304
-image_license: "CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0/"
-hero_image_url: https://s0.geograph.org.uk/geophotos/06/56/83/6568304_2511b34e.jpg
-hero_image_alt: "Archival photograph of the former An Post post office on La Touche Road, Greystones, Co. Wicklow, taken in May 2014."
-hero_image_credit: "Archival photograph: P L Chadwick, An Post, Post Office (1), La Touche Road, Greystones, Co. Wicklow, taken May 2014, via Geograph, CC BY-SA 2.0. The building has since ceased to be a post office."
-hero_image_source: https://www.geograph.org.uk/photo/6568304
 sources:
 - title: "Citizens Information: TV licences (cost, who needs one, smart TVs, free licences, how to pay, penalties)"
   url: https://www.citizensinformation.ie/en/consumer/phone-internet-tv-and-postal-services/tv-licences/

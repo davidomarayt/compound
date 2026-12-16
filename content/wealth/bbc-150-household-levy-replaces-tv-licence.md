@@ -11,12 +11,12 @@ summary: "Prime Minister Andy Burnham says every UK household will pay £150 a y
 meta_description: "UK PM Andy Burnham says a £150 household levy will replace the £180 BBC TV licence. See who pays, who saves £30, what is unconfirmed, the start date and the Irish comparison."
 tags: [news, uk, bbc, tv-licence, household-finances, bills, northern-ireland]
 related_tools: []
-hero_image_url: "https://s0.geograph.org.uk/photos/60/66/606696_e2c7e81d.jpg"
-hero_image_alt: "Broadcasting House, the BBC's headquarters on Portland Place in London, in low winter sunlight, photographed in October 2007."
-hero_image_credit: "Archival photograph: Oxyman, Broadcasting House, taken 30 October 2007, via Geograph, CC BY-SA 2.0."
-hero_image_source: "https://www.geograph.org.uk/photo/606696"
+image: /static/images/covers/bbc-150-household-levy.jpg
+social_image: /static/images/covers/bbc-150-household-levy.jpg
+image_alt: "Compound.ie graphic: £150 proposed BBC household levy, per year"
+image_credit: "Graphic: Compound.ie"
+image_source: "https://compound.ie"
 require_pinned_hero: true
-hero_image_crop_y: 0.3
 sources:
   - title: "Yahoo News UK, 16 December 2026: TV licence latest, Labour set to announce new £150 tax to fund BBC"
     url: "https://uk.news.yahoo.com/tv-licence-latest-labour-set-075845426.html"
