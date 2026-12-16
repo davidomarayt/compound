@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 838 published articles and guides, 69 tools,
+**Included:** 839 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -483,6 +483,7 @@ For the complete register (including 510+ company profiles), open
 - [One in Five Irish Shoppers Plan to Borrow for Christmas: What a €691 Balance Means for January](https://compound.ie/news/christmas-spending-ireland-2026/) — **Wealth**
 - [One in Four Irish Pupils Used Back-to-School Support: What Families Can Check](https://compound.ie/news/irish-school-family-supports-cso-2026/) — **Wealth**
 - [One in Seven Irish Adults Now Receive Financial Help From Family](https://compound.ie/news/family-financial-support-ireland-2026/) — **Wealth**
+- [Only about 3 in 10 HSE healthcare workers have had the flu vaccine. What does the evidence say?](https://compound.ie/news/healthcare-workers-flu-vaccine-uptake-ireland-evidence/) — **Health**
 - [onsemi's Margins Are Recovering. How Much Is AI Doing?](https://compound.ie/wealth/onsemi-margin-recovery-ai-data-centre/) — **Wealth**
 - [OpenAI and AWS: From Easier Buying to Subsidised AI Deployment](https://compound.ie/wealth/openai-aws-marketplace-enterprise-procurement-economics/) — **Wealth**
 - [OpenAI and Cisco's Shirudo: Can Live Security Protection Reduce the Cost of Waiting for a Patch?](https://compound.ie/wealth/openai-cisco-shirudo-runtime-patch-cost/) — **Wealth**

@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 838
+- Published editorial articles and guides: 839
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -18,7 +18,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - Private-company directory profiles: 12
 - Draft or unpublished editorial files: 2
 
-## Health articles and guides — 99
+## Health articles and guides — 100
 
 - [After a steroid injection, what should I record about my joint?](https://compound.ie/health/medicines/steroid-injections/)
 - [Am I taking two NSAID painkillers without realising it?](https://compound.ie/health/medicines/nsaids/)
@@ -71,6 +71,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Mirtazapine: why track sleep, appetite and mood separately?](https://compound.ie/health/medicines/mirtazapine/)
 - [Mounjaro in Ireland: what should I ask before starting tirzepatide?](https://compound.ie/health/medicines/tirzepatide/)
 - [Oestrogen HRT: what changes between a patch, gel, spray and tablet?](https://compound.ie/health/medicines/oestrogen-tablets-patches-gel-spray/)
+- [Only about 3 in 10 HSE healthcare workers have had the flu vaccine. What does the evidence say?](https://compound.ie/news/healthcare-workers-flu-vaccine-uptake-ireland-evidence/)
 - [Oral GLP-1 medicines in Ireland: Foundayo, Wegovy tablets and Rybelsus](https://compound.ie/health/oral-glp-1-medicines-ireland/)
 - [Ozempic, Wegovy & Mounjaro: medical card cover in Ireland](https://compound.ie/health/glp1-hse-medical-card-ireland/)
 - [Ozempic, Wegovy or Rybelsus: which semaglutide product do I have?](https://compound.ie/health/medicines/semaglutide/)
