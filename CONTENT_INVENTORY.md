@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 823
+- Published editorial articles and guides: 826
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -120,12 +120,13 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 619
+## Wealth articles and guides — 622
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
 - [40,000 squishy toys stopped at Irish border: what to check before Christmas](https://compound.ie/news/ireland-squishy-toys-ccpc-warning-refund-rights-2026/)
 - [A 2-Point Rate Shock Could Add Over €200 for One in Five Exposed Mortgage Borrowers](https://compound.ie/news/irish-mortgage-rate-stress-central-bank-2026/)
+- [Adobe's FY2027 targets: ARR growth slows to about 3% as Creativity goes flat](https://compound.ie/wealth/adobe-fy2027-guidance-arr-creativity-buybacks/)
 - [Aer Lingus Strike: Could Christmas Flights from Ireland Be Disrupted?](https://compound.ie/news/aer-lingus-strike-christmas-flights-ireland-december-2026/)
 - [AIB Cuts Four-Year Fixed Mortgage Rates by Up to 0.35%: What You Could Save](https://compound.ie/news/aib-mortgage-rate-cut-october-2026/)
 - [AIB Raises Savings Rates from 16 December: What Can You Earn on €5,000 to €50,000?](https://compound.ie/news/aib-fixed-term-savings-rates-december-2026/)
@@ -194,6 +195,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Blue Origin Raises Over $10 Billion at a $140 Billion-Plus Valuation: Can Jeff Bezos Challenge SpaceX?](https://compound.ie/news/blue-origin-10-billion-funding-140-billion-valuation/)
 - [Boeing Is Generating Cash Again. Is the Recovery Durable?](https://compound.ie/wealth/boeing-cash-flow-commercial-airplanes-losses/)
 - [Brexit in the data: how UK partners faded from Irish EU research, then came back](https://compound.ie/wealth/uk-partners-irish-eu-research-brexit/)
+- [Broadcom's AI boom is landing in receivables. Customers owe it $19.9 billion](https://compound.ie/wealth/broadcom-ai-receivables-free-cash-flow/)
 - [Brown-Forman’s cash flow improved as capital spending fell. Demand still needs to recover](https://compound.ie/wealth/brown-forman-cash-flow-capital-spending/)
 - [Budget 2027 Ireland: The Key Changes to Tax, Rent, Childcare, Pensions and Energy](https://compound.ie/wealth/budget-2027-what-to-watch/)
 - [Budget 2027: Up to €2bn Reportedly Set Aside for a New Public-Sector Pay Deal](https://compound.ie/news/budget-2027-public-sector-pay-deal-2bn/)
@@ -480,6 +482,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [OpenAI's Salesforce Expansion: The Business Case Depends on Approved Work](https://compound.ie/wealth/openai-salesforce-workflow-approval-economics/)
 - [OpenAI’s California government deal has no seat floor. What does that mean for revenue?](https://compound.ie/wealth/openai-california-government-ai-procurement/)
 - [OpenAI’s healthcare API gives buyers a price they can model, and a cost they still have to measure](https://compound.ie/wealth/openai-healthcare-api-economics/)
+- [Oracle spent $59 billion in six months. Shares, bonds and customer prepayments paid for it](https://compound.ie/wealth/oracle-prepayments-capex-equity-funding/)
 - [Paid leave after early pregnancy loss: what employees would get, and what is not law yet](https://compound.ie/news/pregnancy-loss-leave-ireland-pay/)
 - [Palmer Luckey's SLAB Project: $1B Valuation, Costs and Floating City Economics](https://compound.ie/news/palmer-luckey-slab-project-cost-valuation-floating-city/)
 - [Palo Alto Networks Grew 39%, but Gross Margin Fell 6.2 Points. What Changed?](https://compound.ie/wealth/palo-alto-growth-margin-acquisitions/)

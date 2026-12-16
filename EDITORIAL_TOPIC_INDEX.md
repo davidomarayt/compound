@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 823 published articles and guides, 69 tools,
+**Included:** 826 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -20,6 +20,7 @@ For the complete register (including 510+ company profiles), open
 - [7 in 10 young adults are considering leaving Ireland — but the migration data tells a more complicated story](https://compound.ie/news/young-people-considering-emigration-ireland-2026/) — **Life**
 - [A 2-Point Rate Shock Could Add Over €200 for One in Five Exposed Mortgage Borrowers](https://compound.ie/news/irish-mortgage-rate-stress-central-bank-2026/) — **Wealth**
 - [A Buddhist monk has begun 12 years on a mountain. What can it teach us about the modern mind?](https://compound.ie/news/12-year-buddhist-retreat-meditation-mental-wellbeing/) — **Life**
+- [Adobe's FY2027 targets: ARR growth slows to about 3% as Creativity goes flat](https://compound.ie/wealth/adobe-fy2027-guidance-arr-creativity-buybacks/) — **Wealth**
 - [Aer Lingus Strike: Could Christmas Flights from Ireland Be Disrupted?](https://compound.ie/news/aer-lingus-strike-christmas-flights-ireland-december-2026/) — **Wealth**
 - [After a steroid injection, what should I record about my joint?](https://compound.ie/health/medicines/steroid-injections/) — **Health**
 - [AI therapy in Ireland: 61% say they use AI for mental health — but what does the evidence actually show?](https://compound.ie/news/ai-therapy-ireland-chatgpt-mental-health/) — **Life**
@@ -103,6 +104,7 @@ For the complete register (including 510+ company profiles), open
 - [Blue Origin Raises Over $10 Billion at a $140 Billion-Plus Valuation: Can Jeff Bezos Challenge SpaceX?](https://compound.ie/news/blue-origin-10-billion-funding-140-billion-valuation/) — **Wealth**
 - [Boeing Is Generating Cash Again. Is the Recovery Durable?](https://compound.ie/wealth/boeing-cash-flow-commercial-airplanes-losses/) — **Wealth**
 - [Brexit in the data: how UK partners faded from Irish EU research, then came back](https://compound.ie/wealth/uk-partners-irish-eu-research-brexit/) — **Wealth**
+- [Broadcom's AI boom is landing in receivables. Customers owe it $19.9 billion](https://compound.ie/wealth/broadcom-ai-receivables-free-cash-flow/) — **Wealth**
 - [Brown-Forman’s cash flow improved as capital spending fell. Demand still needs to recover](https://compound.ie/wealth/brown-forman-cash-flow-capital-spending/) — **Wealth**
 - [Budget 2027 gives health €29.1bn. So why aren’t Mounjaro and Wegovy funded for obesity?](https://compound.ie/news/budget-2027-obesity-mounjaro-wegovy-ireland/) — **Health**
 - [Budget 2027 Ireland: The Key Changes to Tax, Rent, Childcare, Pensions and Energy](https://compound.ie/wealth/budget-2027-what-to-watch/) — **Wealth**
@@ -498,6 +500,7 @@ For the complete register (including 510+ company profiles), open
 - [OpenAI's Salesforce Expansion: The Business Case Depends on Approved Work](https://compound.ie/wealth/openai-salesforce-workflow-approval-economics/) — **Wealth**
 - [OpenAI’s California government deal has no seat floor. What does that mean for revenue?](https://compound.ie/wealth/openai-california-government-ai-procurement/) — **Wealth**
 - [OpenAI’s healthcare API gives buyers a price they can model, and a cost they still have to measure](https://compound.ie/wealth/openai-healthcare-api-economics/) — **Wealth**
+- [Oracle spent $59 billion in six months. Shares, bonds and customer prepayments paid for it](https://compound.ie/wealth/oracle-prepayments-capex-equity-funding/) — **Wealth**
 - [Oral GLP-1 medicines in Ireland: Foundayo, Wegovy tablets and Rybelsus](https://compound.ie/health/oral-glp-1-medicines-ireland/) — **Health**
 - [Ozempic, Wegovy & Mounjaro: medical card cover in Ireland](https://compound.ie/health/glp1-hse-medical-card-ireland/) — **Health**
 - [Ozempic, Wegovy or Rybelsus: which semaglutide product do I have?](https://compound.ie/health/medicines/semaglutide/) — **Health**
