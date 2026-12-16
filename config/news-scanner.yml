@@ -16,6 +16,8 @@ feeds:
   - {name: BBC Business, url: "https://feeds.bbci.co.uk/news/business/rss.xml", kind: outlet, region: UK}
   - {name: Sky News Business, url: "https://feeds.skynews.com/feeds/rss/business.xml", kind: outlet, region: UK}
   # Sport (only stories with a money angle pass the keyword check)
+  - {name: Sky Sports Football, url: "https://www.skysports.com/rss/11095", kind: sport, region: UK}
+  - {name: BBC Sport Football, url: "https://feeds.bbci.co.uk/sport/football/rss.xml", kind: sport, region: UK}
   - {name: Sky Sports News, url: "https://www.skysports.com/rss/12040", kind: sport, region: UK}
 
   # Official sources (where the real facts are)
@@ -88,6 +90,12 @@ money_terms:
   - wages
   - purse
   - ticket
+  - transfer
+  - signs
+  - signing
+  - completes
+  - loan deal
+  - agrees
 
 irish_terms:
   - ireland
@@ -108,6 +116,5 @@ skip_terms:
   - "live:"
   - horoscope
   - obituary
-  - "premier league"
   - "gaa"
   - celebrity
