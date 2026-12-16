@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 839 published articles and guides, 69 tools,
+**Included:** 840 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -474,6 +474,7 @@ For the complete register (including 510+ company profiles), open
 - [Nvidia Has Guaranteed Up to $118bn of AI Infrastructure. What It Means for Investors](https://compound.ie/wealth/nvidia-118bn-ai-infrastructure-guarantees/) — **Wealth**
 - [Nvidia Q3 Earnings: $115.8bn Sales, but Lower Q4 Margins Ahead](https://compound.ie/news/nvidia-q3-fy2027-earnings-numbers/) — **Wealth**
 - [Nvidia Stock Guide: AI Chips, CUDA, Margins and Valuation](https://compound.ie/wealth/nvidia-ai-gpu-margins-2026/) — **Wealth**
+- [Nvidia Stolen Chips: $200 Million Recovered After Lorry Chase in California](https://compound.ie/news/nvidia-stolen-chips-200-million/) — **Wealth**
 - [Nvidia's 75% gross margin: how much room is there for competition?](https://compound.ie/wealth/nvidia-gross-margin-ai-demand/) — **Wealth**
 - [Nvidia’s next competitive test is software portability](https://compound.ie/wealth/nvidia-torchneuron-software-competition/) — **Wealth**
 - [Nvidia’s Private Investment Portfolio Grew Despite a $1 Billion Valuation Setback](https://compound.ie/wealth/nvidia-private-investment-valuation/) — **Wealth**
