@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T09:27:45Z",
- "new_this_scan": 21,
+ "updated": "2026-12-16T09:38:03Z",
+ "new_this_scan": 0,
  "feed_health": {
   "RTE Business": "ok (50 items)",
   "RTE Ireland": "ok (50 items)",
@@ -13,6 +13,7 @@
   "Sky Sports News": "ok (20 items)",
   "ECB press": "ok (15 items)",
   "European Commission press corner": "ok (10 items)",
+  "Central Bank of Ireland news": "ok (4 items)",
   "SEC press releases": "ok (25 items)",
   "MarketWatch top stories": "ok (10 items)"
  },
@@ -49,7 +50,8 @@
     "inflation"
    ],
    "score": 2,
-   "first_seen": "2026-12-16T09:27:45Z"
+   "first_seen": "2026-12-16T09:27:45Z",
+   "also_reported_by": []
   },
   {
    "id": "6359399decf6",
@@ -65,7 +67,8 @@
     "mortgage"
    ],
    "score": 3,
-   "first_seen": "2026-12-16T09:27:45Z"
+   "first_seen": "2026-12-16T09:27:45Z",
+   "also_reported_by": []
   },
   {
    "id": "d449f9c06431",
@@ -80,7 +83,8 @@
     "levy"
    ],
    "score": 1,
-   "first_seen": "2026-12-16T09:27:45Z"
+   "first_seen": "2026-12-16T09:27:45Z",
+   "also_reported_by": []
   },
   {
    "id": "d1a772dc1991",
@@ -97,7 +101,8 @@
     "property"
    ],
    "score": 5,
-   "first_seen": "2026-12-16T09:27:45Z"
+   "first_seen": "2026-12-16T09:27:45Z",
+   "also_reported_by": []
   },
   {
    "id": "0860fe3e69f4",
@@ -112,7 +117,8 @@
     "takeover"
    ],
    "score": 1,
-   "first_seen": "2026-12-16T09:27:45Z"
+   "first_seen": "2026-12-16T09:27:45Z",
+   "also_reported_by": []
   },
   {
    "id": "60406200d063",
@@ -127,7 +133,8 @@
     "takeover"
    ],
    "score": 1,
-   "first_seen": "2026-12-16T09:27:45Z"
+   "first_seen": "2026-12-16T09:27:45Z",
+   "also_reported_by": []
   },
   {
    "id": "52df455d3c41",
@@ -142,7 +149,8 @@
     "energy"
    ],
    "score": 1,
-   "first_seen": "2026-12-16T09:27:45Z"
+   "first_seen": "2026-12-16T09:27:45Z",
+   "also_reported_by": []
   },
   {
    "id": "501b8bb8a4e9",
@@ -159,7 +167,8 @@
     "tax"
    ],
    "score": 4,
-   "first_seen": "2026-12-16T09:27:45Z"
+   "first_seen": "2026-12-16T09:27:45Z",
+   "also_reported_by": []
   },
   {
    "id": "1c81387389d5",
@@ -175,7 +184,8 @@
     "tax"
    ],
    "score": 3,
-   "first_seen": "2026-12-16T09:27:45Z"
+   "first_seen": "2026-12-16T09:27:45Z",
+   "also_reported_by": []
   },
   {
    "id": "cfd71502d3fa",
@@ -190,7 +200,8 @@
     "tax"
    ],
    "score": 1,
-   "first_seen": "2026-12-16T09:27:45Z"
+   "first_seen": "2026-12-16T09:27:45Z",
+   "also_reported_by": []
   },
   {
    "id": "005e663c6a6a",
@@ -206,7 +217,8 @@
     "ireland"
    ],
    "score": 3,
-   "first_seen": "2026-12-16T09:27:45Z"
+   "first_seen": "2026-12-16T09:27:45Z",
+   "also_reported_by": []
   },
   {
    "id": "2cd1d088ce4c",
@@ -221,7 +233,8 @@
     "tax"
    ],
    "score": 1,
-   "first_seen": "2026-12-16T09:27:45Z"
+   "first_seen": "2026-12-16T09:27:45Z",
+   "also_reported_by": []
   },
   {
    "id": "dbc82b6922f7",
@@ -238,7 +251,8 @@
     "euro"
    ],
    "score": 6,
-   "first_seen": "2026-12-16T09:27:45Z"
+   "first_seen": "2026-12-16T09:27:45Z",
+   "also_reported_by": []
   },
   {
    "id": "efdce2495779",
@@ -253,7 +267,8 @@
     "property"
    ],
    "score": 1,
-   "first_seen": "2026-12-16T09:27:45Z"
+   "first_seen": "2026-12-16T09:27:45Z",
+   "also_reported_by": []
   },
   {
    "id": "66f49d763b37",
@@ -270,7 +285,8 @@
     "price"
    ],
    "score": 4,
-   "first_seen": "2026-12-16T09:27:45Z"
+   "first_seen": "2026-12-16T09:27:45Z",
+   "also_reported_by": []
   },
   {
    "id": "be607c2dc024",
@@ -304,7 +320,8 @@
     "ireland"
    ],
    "score": 3,
-   "first_seen": "2026-12-16T09:27:45Z"
+   "first_seen": "2026-12-16T09:27:45Z",
+   "also_reported_by": []
   },
   {
    "id": "fa48bb6c0f88",
@@ -319,7 +336,8 @@
     "shares"
    ],
    "score": 1,
-   "first_seen": "2026-12-16T09:27:45Z"
+   "first_seen": "2026-12-16T09:27:45Z",
+   "also_reported_by": []
   },
   {
    "id": "02ceae032470",
@@ -336,7 +354,8 @@
     "fed"
    ],
    "score": 3,
-   "first_seen": "2026-12-16T09:27:45Z"
+   "first_seen": "2026-12-16T09:27:45Z",
+   "also_reported_by": []
   },
   {
    "id": "2ebb9f40e1d8",
@@ -351,7 +370,8 @@
     "stock"
    ],
    "score": 1,
-   "first_seen": "2026-12-16T09:27:45Z"
+   "first_seen": "2026-12-16T09:27:45Z",
+   "also_reported_by": []
   }
  ]
 }
