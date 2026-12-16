@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 841 published articles and guides, 69 tools,
+**Included:** 842 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -399,6 +399,7 @@ For the complete register (including 510+ company profiles), open
 - [Loneliness in Ireland: how common it is and what actually helps](https://compound.ie/life/loneliness-ireland-how-common-what-helps/) — **Life**
 - [Looksmaxxing: What the Internet Promises Men — and What the Science Actually Says](https://compound.ie/health/looksmaxxing-science-male-attractiveness/) — **Health**
 - [Luke Littler earnings in 2026: what his £2.95m darts ranking money means](https://compound.ie/sport/darts/luke-littler-earnings-2026/) — **Sport**
+- [Luke Littler net worth: what is actually known about his money](https://compound.ie/sport/darts/luke-littler-net-worth-2026/) — **Sport**
 - [Lululemon's margin rose only because of $85.5m in tariff refunds. What is underneath?](https://compound.ie/wealth/lululemon-tariff-refunds-margin-buybacks/) — **Wealth**
 - [Macronutrients and micronutrients: a complete guide for Ireland](https://compound.ie/health/macronutrients-micronutrients-guide-ireland/) — **Health**
 - [Magnera Generated $115 Million of Free Cash Flow. Is That Enough for $1.85 Billion of Debt?](https://compound.ie/wealth/magnera-cash-flow-debt-volume/) — **Wealth**
