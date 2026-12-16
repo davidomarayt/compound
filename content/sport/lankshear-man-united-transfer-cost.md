@@ -12,11 +12,11 @@ editorial_review_status: "pending"
 summary: "Manchester United are reported to be weighing a January move for Middlesbrough striker Will Lankshear, but nothing is confirmed. Boro paid a reported up to £20m in July, are said to want £70m (about €83.65m), and Spurs hold matching rights rather than a buy-back clause."
 meta_description: "Lankshear to Man United is a report, not a deal. We explain the up to £20m fee Boro paid, the reported £70m price, Spurs' matching rights and what a move would cost United, in euro."
 tags: ["news","football","football-finance","sport-finance","football-transfers","manchester-united","middlesbrough","tottenham-hotspur","will-lankshear"]
-image: "/static/images/covers/lankshear-man-united-transfer-cost.jpg"
-social_image: "/static/images/covers/lankshear-man-united-transfer-cost.jpg"
-image_alt: "Compound data cover: £70m, Middlesbrough's reported asking price for Will Lankshear, about €83.65m."
-image_credit: "Graphic: Compound.ie"
-image_source: "https://compound.ie"
+image: "/static/images/sport-covers/lankshear-man-united-pochettino.jpg"
+social_image: "/static/images/sport-covers/lankshear-man-united-pochettino.jpg"
+image_alt: "Mauricio Pochettino, appointed Manchester United manager in November 2026, pictured as USA head coach during the United States v Australia World Cup match on 19 June 2026."
+image_credit: "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); photographed 19 June 2026; resized."
+image_source: "https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_Australia_v_USA_19_June_2026-265.jpg"
 require_pinned_hero: true
 sources:
 - title: "Sports Mole — Manchester United interest in Lankshear, citing Hayters, 15 December 2026"
@@ -35,11 +35,17 @@ sources:
   url: "https://www.morningstar.com/news/business-wire/20261119829643/manchester-united-plc-reports-first-quarter-fiscal-2027-results"
 - title: "UEFA Club Licensing and Financial Sustainability Regulations 2026, Annex G.3 (five-year amortisation limit)"
   url: "https://documents.uefa.com/r/UEFA-Club-Licensing-and-Financial-Sustainability-Regulations-2026/G.3-Accounting-requirements-for-the-permanent-transfer-of-a-player-s-registration-Online"
+- title: "Al Jazeera — Mauricio Pochettino announced as Manchester United manager, 13 November 2026"
+  url: "https://www.aljazeera.com/sports/2026/11/13/manchester-united-new-manager-mauricio-pochettino-usa-soccer"
+- title: "Cover photograph and licence"
+  url: "https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_Australia_v_USA_19_June_2026-265.jpg"
 - title: "ECB euro reference rate for sterling (15 December 2026: €1 = £0.83685)"
   url: "https://data-api.ecb.europa.eu/service/data/EXR/D.GBP.EUR.SP00.A?lastNObservations=3&format=csvdata"
 ---
 
 **Manchester United have not bid for Will Lankshear, as far as anyone can confirm.** Hayters reported on 15 December 2026, as [relayed by Sports Mole](https://www.sportsmole.co.uk/football/man-utd/transfer-talk/news/lankshear-to-man-united-could-red-devils-sign-champ-goal-machine-in-january_611254.html), that United are weighing a January move for the 21-year-old Middlesbrough striker. That is reported, not confirmed by either club.
+
+The timing matters. United [appointed Mauricio Pochettino](https://www.aljazeera.com/sports/2026/11/13/manchester-united-new-manager-mauricio-pochettino-usa-soccer) as manager in November 2026, so January would be his first transfer window at the club.
 
 What can be checked is the money behind it. Middlesbrough paid a reported up to £20m for him in July, and are reported to want £70m (about €83.65m). Tottenham kept rights over any future sale. United's own published accounts show what a fee of that size would mean for them.
 
