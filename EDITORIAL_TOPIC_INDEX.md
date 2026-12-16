@@ -348,7 +348,7 @@ For the complete register (including 510+ company profiles), open
 - [Irish EV Buyers Put Running Costs First — and Home Charging Matters More](https://compound.ie/news/irish-ev-running-costs-home-charging-2026/) — **Wealth**
 - [Irish Horse Racing Prize Money to Reach €78.6 Million in 2027](https://compound.ie/sport/horse-racing/irish-horse-racing-prize-money-2027/) — **Sport**
 - [Irish house prices are estimated to be 17% overvalued — what does that actually mean for buyers?](https://compound.ie/news/irish-house-prices-overvalued-17-percent-2026/) — **Wealth**
-- [Irish House Prices Rose 4.7%: What the New €400,000 Median Means](https://compound.ie/news/irish-house-prices-september-2026/) — **Wealth**
+- [Irish House Prices Rose 4.4% in October: What the €403,000 Median Means](https://compound.ie/news/irish-house-prices-september-2026/) — **Wealth**
 - [Irish Household Wealth Hits €1.43 Trillion. Who Owns It?](https://compound.ie/news/irish-household-wealth-q2-2026-distribution/) — **Wealth**
 - [Irish housing market is cooling — but buyers are not suddenly getting cheap homes](https://compound.ie/news/ireland-house-prices-cooling-daft-dublin-2026/) — **Wealth**
 - [Irish milk prices set to fall 18.1% as fertiliser costs rise, CSO estimates](https://compound.ie/news/irish-farm-prices-2026-milk-fertiliser-cso/) — **Wealth**

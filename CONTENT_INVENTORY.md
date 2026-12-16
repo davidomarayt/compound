@@ -365,7 +365,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Irish energy prices fell in November. Why are they still 15.7% above last year?](https://compound.ie/news/irish-inflation-november-2026/)
 - [Irish EV Buyers Put Running Costs First — and Home Charging Matters More](https://compound.ie/news/irish-ev-running-costs-home-charging-2026/)
 - [Irish house prices are estimated to be 17% overvalued — what does that actually mean for buyers?](https://compound.ie/news/irish-house-prices-overvalued-17-percent-2026/)
-- [Irish House Prices Rose 4.7%: What the New €400,000 Median Means](https://compound.ie/news/irish-house-prices-september-2026/)
+- [Irish House Prices Rose 4.4% in October: What the €403,000 Median Means](https://compound.ie/news/irish-house-prices-september-2026/)
 - [Irish Household Wealth Hits €1.43 Trillion. Who Owns It?](https://compound.ie/news/irish-household-wealth-q2-2026-distribution/)
 - [Irish housing market is cooling — but buyers are not suddenly getting cheap homes](https://compound.ie/news/ireland-house-prices-cooling-daft-dublin-2026/)
 - [Irish milk prices set to fall 18.1% as fertiliser costs rise, CSO estimates](https://compound.ie/news/irish-farm-prices-2026-milk-fertiliser-cso/)
