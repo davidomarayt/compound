@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T09:51:05Z",
- "new_this_scan": 1,
+ "updated": "2026-12-16T16:32:30Z",
+ "new_this_scan": 27,
  "feed_health": {
   "RTE Business": "ok (50 items)",
   "RTE Ireland": "ok (50 items)",
@@ -8,10 +8,10 @@
   "Irish Times Your Money": "ok (100 items)",
   "Irish Independent": "ok (50 items)",
   "TheJournal.ie": "ok (40 items)",
-  "BBC Business": "ok (53 items)",
+  "BBC Business": "ok (51 items)",
   "Sky News Business": "ok (10 items)",
   "Sky Sports Football": "ok (20 items)",
-  "BBC Sport Football": "ok (77 items)",
+  "BBC Sport Football": "ok (78 items)",
   "Sky Sports News": "ok (20 items)",
   "ECB press": "ok (15 items)",
   "European Commission press corner": "ok (10 items)",
@@ -20,6 +20,438 @@
   "MarketWatch top stories": "ok (10 items)"
  },
  "stories": [
+  {
+   "id": "0556c9529041",
+   "title": "Property price inflation at slowest pace since 2023 - CSO",
+   "url": "https://www.rte.ie/news/business/2026/1216/1603106-cso-residential-property-figures/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T11:14:10Z",
+   "summary": "Annual house price inflation slowed to 4.4% in October from 4.7% in September, new figures from the Central Statistics Office show today.",
+   "signals": [
+    "house price",
+    "inflation",
+    "price",
+    "property"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-16T16:32:30Z"
+  },
+  {
+   "id": "9e65ffc1bbc7",
+   "title": "Flogas to increase gas and electricity prices in January",
+   "url": "https://www.rte.ie/news/business/2026/1216/1603119-flogas-price-increases/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T12:51:17Z",
+   "summary": "Flogas Energy has announced price increases for both its electricity and gas customers from January 18.",
+   "signals": [
+    "electricity",
+    "energy",
+    "price"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-16T16:32:30Z"
+  },
+  {
+   "id": "04954fb1453f",
+   "title": "Euro zone growth slows to six-month low in December - PMI",
+   "url": "https://www.rte.ie/news/business/2026/1216/1603097-euro-zone-business-activity/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T10:22:23Z",
+   "summary": "Euro zone business activity expanded at its slowest pace in six months in December, weighed down by a deepening downturn in France and a loss of momentum in Germany, even as new orders picked up and inflation pressures continued to ease.",
+   "signals": [
+    "euro",
+    "inflation"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-16T16:32:30Z"
+  },
+  {
+   "id": "99e4b7329771",
+   "title": "Pre-tax profits surge 159% at main Irish unit of BMS",
+   "url": "https://www.rte.ie/news/business/2026/1216/1603130-bristol-myers-squibb-irish-results/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T14:10:20Z",
+   "summary": "Pre-tax profits at the main Irish unit of pharma giant Bristol Myers Squibb (BMS) last year rose by 159% to $5.4 billion (€4.99 billion).",
+   "signals": [
+    "irish",
+    "tax"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-16T16:32:30Z"
+  },
+  {
+   "id": "3a9e3e5b3bb6",
+   "title": "Profits at Blarney Woollen Mills group down by 35.5%",
+   "url": "https://www.rte.ie/news/business/2026/1216/1603134-blarney-woollen-mills-results/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T14:27:48Z",
+   "summary": "Pre-tax profits at the Blarney Woollen Mills Group last year decreased by 35.5% to €3.2m due mainly to staff costs rising by €1m.",
+   "signals": [
+    "tax"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-16T16:32:30Z"
+  },
+  {
+   "id": "4be9049b8ee4",
+   "title": "House prices up 4.4% in October, but inflation rate continues to soften",
+   "url": "https://www.irishtimes.com/business/2026/12/16/house-prices-up-44-in-october-but-inflation-rate-continues-to-soften/",
+   "source": "Irish Times Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T11:25:00Z",
+   "summary": "Median house price nationally was €403,000, according to CSO data.",
+   "signals": [
+    "house price",
+    "inflation",
+    "price"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-16T16:32:30Z"
+  },
+  {
+   "id": "339808944610",
+   "title": "Flogas announces price hikes of 14% just ahead of Christmas",
+   "url": "https://www.irishtimes.com/your-money/2026/12/16/flogas-announces-price-hikes-of-14-just-ahead-of-christmas/",
+   "source": "Irish Times Your Money",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T12:42:07Z",
+   "summary": "Increase comes on top of 10% jump in in October and will add about €550 to energy bills",
+   "signals": [
+    "energy",
+    "price"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-16T16:32:30Z"
+  },
+  {
+   "id": "910425f7967f",
+   "title": "UK mortgage group Pivotal acquires Irish broker Doddl",
+   "url": "https://www.independent.ie/business/irish-business/uk-mortgage-group-pivotal-acquires-irish-broker-doddl/a/166245887.html",
+   "source": "Irish Independent",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T14:11:42Z",
+   "summary": "Doddl chief executive Martina Hennessy will continue to lead the business following the acquisition",
+   "signals": [
+    "irish",
+    "mortgage"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-16T16:32:30Z"
+  },
+  {
+   "id": "8cc500bdb7b0",
+   "title": "Energy company announces 14pc price hike just days before Christmas",
+   "url": "https://www.independent.ie/business/money/energy-company-announces-14pc-price-hike-just-days-before-christmas/a/166243438.html",
+   "source": "Irish Independent",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T11:59:00Z",
+   "summary": "Flogas is the ninth energy company this year to raise its prices as energy crisis bites",
+   "signals": [
+    "energy",
+    "price"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-16T16:32:30Z"
+  },
+  {
+   "id": "7ac0a5e559b6",
+   "title": "Property price rises continue to ease but are still increasing faster than wages",
+   "url": "https://www.independent.ie/business/money/property-price-rises-continue-to-ease-but-are-still-increasing-faster-than-wages/a/166241275.html",
+   "source": "Irish Independent",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T11:19:44Z",
+   "summary": "Median price of a dwelling purchased in the 12 months to October was €403,000",
+   "signals": [
+    "price",
+    "property",
+    "wages"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-16T16:32:30Z"
+  },
+  {
+   "id": "24a4c682d747",
+   "title": "Numbers with health insurance up despite flurry of price hikes and benefit cuts",
+   "url": "https://www.independent.ie/business/money/numbers-with-health-insurance-up-despite-flurry-of-price-hikes-and-benefit-cuts/a/166237539.html",
+   "source": "Irish Independent",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T10:50:58Z",
+   "summary": "Some 2.56 million had health insurance at the end of September, an increase of 8,064 people",
+   "signals": [
+    "insurance",
+    "price"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-16T16:32:30Z"
+  },
+  {
+   "id": "e15433fc48a0",
+   "title": "Flogas price hikes will add hundreds of euro to customers' bills",
+   "url": "https://www.thejournal.ie/flogas-price-increases-7260795-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T13:29:28Z",
+   "summary": "Other suppliers are expected to follow suit.",
+   "signals": [
+    "euro",
+    "price"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-16T16:32:30Z"
+  },
+  {
+   "id": "2ae2046796fa",
+   "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+   "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "kind": "outlet",
+   "region": "UK",
+   "published": "2026-12-16T09:11:30Z",
+   "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+   "signals": [
+    "diesel",
+    "inflation",
+    "petrol"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-16T16:32:30Z",
+   "also_reported_by": []
+  },
+  {
+   "id": "d2180db55cbc",
+   "title": "What is happening to UK prices?",
+   "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "kind": "outlet",
+   "region": "UK",
+   "published": "2026-12-16T12:28:25Z",
+   "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
+   "signals": [
+    "diesel",
+    "inflation",
+    "petrol"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-16T16:32:30Z",
+   "also_reported_by": []
+  },
+  {
+   "id": "e63a809167e3",
+   "title": "Travelodge criticised for ending bookings for rough sleepers",
+   "url": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "kind": "outlet",
+   "region": "UK",
+   "published": "2026-12-16T14:12:01Z",
+   "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
+   "signals": [
+    "budget"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-16T16:32:30Z"
+  },
+  {
+   "id": "2afb97b423cf",
+   "title": "'It's the year of the squishy' – the traders hoping for a boost before Christmas",
+   "url": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "kind": "outlet",
+   "region": "UK",
+   "published": "2026-12-16T12:59:23Z",
+   "summary": "Rising household bills have put more pressure on the cost of living, so are shoppers in Northern Ireland spending less?",
+   "signals": [
+    "cost of living",
+    "ireland"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-16T16:32:30Z"
+  },
+  {
+   "id": "54b2ae7f9664",
+   "title": "Is Christmas more expensive this year?",
+   "url": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "kind": "outlet",
+   "region": "UK",
+   "published": "2026-12-16T11:50:47Z",
+   "summary": "Is Christmas more expensive this year? One stallholder at this Canterbury Christmas Market said her costs have \"gone up dramatically”. The UK inflation rate stays at 3.6% in the year to November, the Office for National Statistics has said.",
+   "signals": [
+    "inflation"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-16T16:32:30Z"
+  },
+  {
+   "id": "68bcdd7c0d93",
+   "title": "Consumer finance platform Zilch picks banks to lead £2bn London float",
+   "url": "https://news.sky.com/story/consumer-finance-platform-zilch-picks-banks-to-lead-2bn-london-float-13624372",
+   "source": "Sky News Business",
+   "kind": "outlet",
+   "region": "UK",
+   "published": "2026-12-16T09:24:00Z",
+   "summary": "Zilch, one of Britain's fastest-growing consumer finance platforms, is finalising the appointment of investment banks to spearhead a multibillion pound London stock market flotation.",
+   "signals": [
+    "stock"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-16T16:32:30Z"
+  },
+  {
+   "id": "175d872ee35b",
+   "title": "'We're not at our top yet' - Timber signs new Arsenal contract",
+   "url": "https://www.skysports.com/football/news/11095/13624377/arsenals-jurrien-timber-signs-new-contract-as-defender-commits-to-deal-until-2031-with-gunners",
+   "source": "Sky Sports Football",
+   "kind": "sport",
+   "region": "UK",
+   "published": "2026-12-16T10:00:00Z",
+   "summary": "Jurrien Timber has committed to a new Arsenal contract until 2031.",
+   "signals": [
+    "signs"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-16T16:32:30Z",
+   "also_reported_by": [
+    "Sky Sports News"
+   ]
+  },
+  {
+   "id": "a37acad6aaca",
+   "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport Football",
+   "kind": "sport",
+   "region": "UK",
+   "published": "2026-12-16T11:31:58Z",
+   "summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+   "signals": [
+    "transfer"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-16T16:32:30Z"
+  },
+  {
+   "id": "20cd1c6e5737",
+   "title": "World Darts Championship schedule: Humphries, RvB in action on Wednesday",
+   "url": "https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
+   "source": "Sky Sports News",
+   "kind": "sport",
+   "region": "UK",
+   "published": "2026-12-16T16:20:00Z",
+   "summary": "Latest fixtures, results and day-by-day schedule at the 2026/27 World Darts Championship, live from the Alexandra Palace on Sky Sports Darts .",
+   "signals": [
+    "results"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-16T16:32:30Z"
+  },
+  {
+   "id": "f663042d9f78",
+   "title": "Statement by President von der Leyen with President Costa and Indian Prime Minister Modi",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2861",
+   "source": "European Commission press corner",
+   "kind": "official",
+   "region": "EU",
+   "published": "2026-12-16T13:51:12Z",
+   "summary": "European Commission Statement Brussels, 16 Dec 2026 Prime Minister, dear Narendra, António and me, we are truly honoured to welcome you here, at the heart of the European Union. We have just witnessed the signing...",
+   "signals": [
+    "signing"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-16T16:32:30Z"
+  },
+  {
+   "id": "9ddad97babab",
+   "title": "Nvidia’s stock rallies, but the company’s challenges are mounting",
+   "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-16T15:55:00Z",
+   "summary": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an “already heavy” backdrop for Nvidia investors.",
+   "signals": [
+    "stock"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-16T16:32:30Z"
+  },
+  {
+   "id": "c13436a94b5a",
+   "title": "Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.",
+   "url": "https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-16T15:41:00Z",
+   "summary": "The European Central Bank, Bank of England and Bank of Japan are all expected to raise interest rates this week.",
+   "signals": [
+    "bank",
+    "central bank"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-16T16:32:30Z"
+  },
+  {
+   "id": "5634ae8a75f9",
+   "title": "Two battered silver miners are joining forces in a $2.6 billion deal. Here’s what it means for the beaten-down metal.",
+   "url": "https://www.marketwatch.com/story/two-battered-silver-miners-are-joining-forces-in-a-2-6-billion-deal-heres-what-it-means-for-the-beaten-down-metal-ab6c102d?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-16T14:59:00Z",
+   "summary": "One of the world’s largest silver miners set plans to combine with another top-ten producer in a deal worth around $2.6 billion, after a year in which the stock prices of both have tumbled.",
+   "signals": [
+    "stock"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-16T16:32:30Z"
+  },
+  {
+   "id": "a6318f1ec569",
+   "title": "Micron’s stock zooms as the company reveals an $8.5 billion chip deal with Apple",
+   "url": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-16T14:43:00Z",
+   "summary": "The iPhone maker has said that rising memory-chip costs have weighed on profitability.",
+   "signals": [
+    "stock"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-16T16:32:30Z"
+  },
+  {
+   "id": "b1566ec392ae",
+   "title": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
+   "url": "https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-16T14:32:00Z",
+   "summary": "“The world has changed, and Big Tech dividend policy should change with it,” notes an analyst at DataTrek.",
+   "signals": [
+    "dividend"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-16T16:32:30Z"
+  },
   {
    "id": "ba9a1f179df0",
    "title": "Liverpool eye Newcastle's Willock - Wednesday's gossip",
