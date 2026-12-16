@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-16",
   "source": "Compound.ie GitHub publishing files",
   "sections": {
     "articles": [
@@ -959,6 +959,26 @@
           "meetings",
           "productivity",
           "ai-agents"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Anthropic Wants Outside Evaluators Inside Every Big AI Lab by Law. What ANT Holders Should Weigh",
+        "url": "/wealth/anthropic-embedded-evaluators-policy-principles-ant-oversight-cost/",
+        "source": "content/wealth/anthropic-embedded-evaluators-policy-principles-ant-oversight-cost.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "anthropic-embedded-evaluators-policy-principles-ant-oversight-cost",
+        "date": "2026-12-16",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "company-anthropic",
+          "stock-ant",
+          "anthropic",
+          "artificial-intelligence",
+          "corporate-governance"
         ],
         "status": "published"
       },
@@ -2786,6 +2806,25 @@
         "category": "Wealth",
         "slug": "databricks-coding-agent-retries-cost-per-task",
         "date": "2026-12-03",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "company-databricks",
+          "databricks",
+          "artificial-intelligence",
+          "enterprise-software"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Databricks Lets Claude Code Run on Rival Models. What Does That Do to the Bill?",
+        "url": "/wealth/databricks-unity-gateway-claude-code-non-claude-models-cost/",
+        "source": "content/wealth/databricks-unity-gateway-claude-code-non-claude-models-cost.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "databricks-unity-gateway-claude-code-non-claude-models-cost",
+        "date": "2026-12-16",
         "reviewed": "",
         "tags": [
           "wealth",
@@ -9229,6 +9268,25 @@
           "ai-governance",
           "developer-economics",
           "compliance"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "OpenAI's New Video Tool Bills by the Frame. Here Is What a Minute of Footage Costs",
+        "url": "/wealth/openai-video-understanding-astra-frame-audio-token-cost/",
+        "source": "content/wealth/openai-video-understanding-astra-frame-audio-token-cost.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "openai-video-understanding-astra-frame-audio-token-cost",
+        "date": "2026-12-16",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "company-research",
+          "company-openai",
+          "openai",
+          "artificial-intelligence",
+          "enterprise-software"
         ],
         "status": "published"
       },
