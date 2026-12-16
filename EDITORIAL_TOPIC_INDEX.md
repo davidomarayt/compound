@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 840 published articles and guides, 69 tools,
+**Included:** 841 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -243,6 +243,7 @@ For the complete register (including 510+ company profiles), open
 - [GTA 6 Release: How Many Copies Could It Sell and What Does It Mean for TTWO?](https://compound.ie/wealth/ttwo-gta-6-entertainment-launch-revenue/) — **Wealth**
 - [Guidewire’s $1.7bn deal points to $85m of expected ARR. What must it deliver?](https://compound.ie/wealth/guidewire-hyperexponential-acquisition-economics/) — **Wealth**
 - [Haaland to Real Madrid? What a transfer would actually cost](https://compound.ie/sport/football/haaland-real-madrid-transfer-cost/) — **Sport**
+- [Has Harvey Norman Been Hacked? What We Know About the Website Outage, and What to Do If You Ordered](https://compound.ie/wealth/harvey-norman-website-down-hacked-what-we-know/) — **Wealth**
 - [Health for a 100-Year Life: Staying Capable, Connected and Well](https://compound.ie/health/health-for-a-100-year-life/) — **Health**
 - [Health Insurance in Ireland: Costs, Cover & How to Choose a Plan](https://compound.ie/wealth/health-insurance-ireland/) — **Wealth**
 - [Health insurance prices are rising — but some plan benefits are being cut](https://compound.ie/news/health-insurance-price-rises-benefit-cuts-ireland/) — **Wealth**
