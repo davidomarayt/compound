@@ -3,7 +3,7 @@
 # identified client are listed. Feeds that block automated reading are NOT
 # worked around: CNBC (403), CSO (403), Business Post (no feed, reserves
 # text-and-data-mining rights), Irish Examiner / BreakingNews.ie / Revenue /
-# Central Bank / CCPC / gov.ie (no working RSS found). Re-test occasionally.
+# CCPC / gov.ie (no working RSS found). Re-test occasionally.
 feeds:
   # Irish outlets (to spot stories; facts must come from primary sources)
   - {name: RTE Business, url: "https://www.rte.ie/feeds/rss/?index=/news/business/", kind: outlet}
@@ -21,6 +21,7 @@ feeds:
   # Official sources (where the real facts are)
   - {name: ECB press, url: "https://www.ecb.europa.eu/rss/press.html", kind: official, region: EU}
   - {name: European Commission press corner, url: "https://ec.europa.eu/commission/presscorner/api/rss?language=en", kind: official, region: EU}
+  - {name: Central Bank of Ireland news, url: "https://www.centralbank.ie/news-media", type: centralbank-html, kind: official, region: IE}
   - {name: SEC press releases, url: "https://www.sec.gov/news/pressreleases.rss", kind: official, region: US}
   # US stock news (CNBC blocks automated reading; MarketWatch top stories instead)
   - {name: MarketWatch top stories, url: "https://feeds.content.dowjones.io/public/rss/mw_topstories", kind: us-stocks, region: US}
