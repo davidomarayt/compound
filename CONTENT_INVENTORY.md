@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 836
+- Published editorial articles and guides: 837
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -120,7 +120,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 629
+## Wealth articles and guides — 630
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -186,6 +186,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Before You Invest in Ireland: Cash, Debt, Goals and Time](https://compound.ie/wealth/before-you-invest-ireland/)
 - [BER Ratings Explained: A0, A1 and What It Takes to Improve Your Home](https://compound.ie/wealth/ber-ratings-explained-ireland/)
 - [Best Buy's Strongest Sales in Five Years Barely Moved Its Margin. What Is Doing the Work?](https://compound.ie/wealth/best-buy-sales-growth-margin-tariff-refunds/)
+- [Best-Performing S&P 500 Stocks of 2026: The Top 10 and Why They Rose](https://compound.ie/wealth/best-performing-sp500-stocks-2026/)
 - [Binance Investigates Suspected Hack as Billions in Crypto Are Frozen](https://compound.ie/news/binance-hack-october-2026/)
 - [Bitcoin Falls Below $50,000: Could Quantum Computing Break Cryptocurrency?](https://compound.ie/news/bitcoin-quantum-computing-crypto-security-2026/)
 - [BJ’s Comps Rose 13.5%, but Merchandise Margin Fell. Can Membership Growth Carry the Build?](https://compound.ie/wealth/bj-membership-margin-capex/)
