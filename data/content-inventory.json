@@ -172,7 +172,7 @@
         "status": "published"
       },
       {
-        "title": "Aer Lingus Strike: Could Christmas Flights from Ireland Be Disrupted?",
+        "title": "Aer Lingus strike on 23 December: what is confirmed, and what you can claim",
         "url": "/news/aer-lingus-strike-christmas-flights-ireland-december-2026/",
         "source": "content/wealth/aer-lingus-strike-christmas-flights-ireland-december-2026.md",
         "kind": "Editorial article / guide",
@@ -182,6 +182,7 @@
         "reviewed": "",
         "tags": [
           "news",
+          "consumer-rights",
           "aer-lingus",
           "ireland",
           "aviation",
@@ -9904,6 +9905,29 @@
           "diesel",
           "fuel-prices",
           "excise-duty",
+          "motoring",
+          "cost-of-living",
+          "household-bills"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Petrol price comparison app for Ireland? What the CCPC is looking at, and what it could be worth",
+        "url": "/news/ireland-fuel-price-comparison-tool-ccpc-december-2026/",
+        "source": "content/wealth/ireland-fuel-price-comparison-tool-ccpc-december-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ireland-fuel-price-comparison-tool-ccpc-december-2026",
+        "date": "2026-12-16",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ireland",
+          "petrol",
+          "diesel",
+          "fuel-prices",
+          "ccpc",
+          "consumer-rights",
           "motoring",
           "cost-of-living",
           "household-bills"
