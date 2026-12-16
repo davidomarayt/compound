@@ -1,0 +1,112 @@
+# Feeds for the 30-minute news scanner (scripts/news_scanner.py).
+# Only feeds that were tested on 16 Dec 2026 and read fine by an honest,
+# identified client are listed. Feeds that block automated reading are NOT
+# worked around: CNBC (403), CSO (403), Business Post (no feed, reserves
+# text-and-data-mining rights), Irish Examiner / BreakingNews.ie / Revenue /
+# Central Bank / CCPC / gov.ie (no working RSS found). Re-test occasionally.
+feeds:
+  # Irish outlets (to spot stories; facts must come from primary sources)
+  - {name: RTE Business, url: "https://www.rte.ie/feeds/rss/?index=/news/business/", kind: outlet}
+  - {name: RTE Ireland, url: "https://www.rte.ie/feeds/rss/?index=/news/ireland/", kind: outlet}
+  - {name: Irish Times Business, url: "https://www.irishtimes.com/arc/outboundfeeds/feed-business/?outputType=xml", kind: outlet}
+  - {name: Irish Times Your Money, url: "https://www.irishtimes.com/arc/outboundfeeds/feed-your-money/?outputType=xml", kind: outlet}
+  - {name: Irish Independent, url: "https://www.independent.ie/business/rss", kind: outlet}
+  - {name: TheJournal.ie, url: "https://www.thejournal.ie/feed/", kind: outlet}
+  # UK outlets (only stories that affect Irish readers)
+  - {name: BBC Business, url: "https://feeds.bbci.co.uk/news/business/rss.xml", kind: outlet, region: UK}
+  - {name: Sky News Business, url: "https://feeds.skynews.com/feeds/rss/business.xml", kind: outlet, region: UK}
+  # Sport (only stories with a money angle pass the keyword check)
+  - {name: Sky Sports News, url: "https://www.skysports.com/rss/12040", kind: sport, region: UK}
+
+  # Official sources (where the real facts are)
+  - {name: ECB press, url: "https://www.ecb.europa.eu/rss/press.html", kind: official, region: EU}
+  - {name: European Commission press corner, url: "https://ec.europa.eu/commission/presscorner/api/rss?language=en", kind: official, region: EU}
+  - {name: SEC press releases, url: "https://www.sec.gov/news/pressreleases.rss", kind: official, region: US}
+  # US stock news (CNBC blocks automated reading; MarketWatch top stories instead)
+  - {name: MarketWatch top stories, url: "https://feeds.content.dowjones.io/public/rss/mw_topstories", kind: us-stocks, region: US}
+
+# Keyword signals. A story is shortlisted if it has a money term (money) and,
+# for non-US feeds, it is not obviously irrelevant. Scores help ordering only;
+# the writing run makes the real decision.
+money_terms:
+  - tax
+  - budget
+  - pension
+  - mortgage
+  - rent
+  - interest rate
+  - inflation
+  - ecb
+  - salary
+  - wage
+  - minimum wage
+  - social welfare
+  - welfare
+  - prsi
+  - usc
+  - revenue commissioners
+  - energy
+  - electricity
+  - gas price
+  - petrol
+  - diesel
+  - insurance
+  - premium
+  - bank
+  - savings
+  - credit union
+  - house price
+  - housing
+  - property
+  - cost of living
+  - price
+  - levy
+  - grant
+  - refund
+  - ccpc
+  - central bank
+  - bill
+  - fine
+  - shares
+  - stock
+  - earnings
+  - results
+  - profit
+  - ipo
+  - dividend
+  - fed
+  - tariff
+  - prize money
+  - transfer fee
+  - sponsorship
+  - sponsor
+  - broadcast
+  - takeover
+  - valuation
+  - salary cap
+  - wages
+  - purse
+  - ticket
+
+irish_terms:
+  - ireland
+  - irish
+  - dublin
+  - eu
+  - euro
+  - ecb
+  - budget
+  - revenue
+  - prsi
+  - hse
+  - cork
+
+# Dropped even if they match a money term.
+skip_terms:
+  - "match report"
+  - "live:"
+  - horoscope
+  - obituary
+  - "premier league"
+  - "gaa"
+  - celebrity
