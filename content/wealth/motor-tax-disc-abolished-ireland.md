@@ -18,12 +18,11 @@ related_tools:
   - fuel-cost-calculator
 social:
   enabled: false
-image: /static/images/covers/motor-tax-disc-abolished-ireland.jpg
-social_image: /static/images/covers/motor-tax-disc-abolished-ireland.jpg
-image_alt: "Compound.ie graphic: bill to scrap the paper motor tax disc passed on 15 December"
-image_credit: "Graphic: Compound.ie"
-image_source: "https://compound.ie"
 require_pinned_hero: true
+hero_image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Irish_motor_tax_discs_2005-2007.jpg/1280px-Irish_motor_tax_discs_2005-2007.jpg
+hero_image_alt: 'A set of Irish motor tax discs from 2005 to 2007, the paper discs displayed on car windscreens'
+hero_image_credit: 'woody1778a / Flickr via Wikimedia Commons, CC BY-SA 2.0. Photographed 11 December 2008. Archival photograph of older Irish motor tax discs; it does not show the 2026 bill. Resized for display.'
+hero_image_source: https://commons.wikimedia.org/wiki/File:Irish_motor_tax_discs_2005-2007.jpg
 sources:
   - title: 'Irish Examiner — New Bill means drivers will no longer need to display paper motor tax disc, 15 December 2026'
     url: https://www.irishexaminer.com/news/arid-41951017.html
@@ -37,6 +36,10 @@ sources:
     url: https://www.rte.ie/news/2025/0415/1507813-legislation-collision-data
   - title: 'Oireachtas — National Vehicle and Driver File, Road Traffic and Roads Bill 2026 (Bill 83 of 2026)'
     url: https://data.oireachtas.ie/ie/oireachtas/bill/2026/83/eng/initiated/b8326d.pdf
+  - title: 'woody1778a — Irish motor tax discs 2005-2007, 11 December 2008 (Wikimedia Commons)'
+    url: https://commons.wikimedia.org/wiki/File:Irish_motor_tax_discs_2005-2007.jpg
+  - title: 'Creative Commons — Attribution-ShareAlike 2.0 Generic licence'
+    url: https://creativecommons.org/licenses/by-sa/2.0/
 ---
 
 **Ireland is scrapping the paper motor tax disc, but not yet: you still have to display yours today.** The National Vehicle and Driver File, Road Traffic and Roads Bill 2026 completed its passage through the Oireachtas on 15 December 2026. It removes the requirement to display a tax disc on the windscreen. Two steps remain before drivers can take the disc down: the President has to sign the bill into law, and, according to Complete Car's report, the Minister for Transport must then set a start date. None of the reports we found gives that date.
