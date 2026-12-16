@@ -54,6 +54,15 @@ This is a content *title and URL* catalogue, not evidence that all pages rank or
 
 - Each sport has its own generated category homepage. It becomes indexable and enters the sitemap when it has at least one published finance article; until then the page is accessible through navigation but marked noindex,follow. Keep financial examples clearly hypothetical and verify factual numerical claims before publication.
 
+### Transfer-rumour "transfer money" pages (publisher instruction, 16 December 2026, trial)
+
+- Plain transfer rumours are still not published. The exception is a "transfer money" page in `content/sport/` with `sport_category: football` (canonical `/sport/football/<slug>/`), allowed only when a rumour has checkable money figures: contract length and reported wage, the fee previously paid, club wage bill or financial rules, taken from a source read directly and clearly attributed.
+- Name the rumour once, briefly, labelled "reported, not confirmed by either club", with the outlet named. Never state it as fact. The page is about the numbers: our own arithmetic of what such a deal would cost a club over the contract (fee plus wages), euro conversion at the dated ECB rate with the working shown, and what happens if the move does not happen.
+- Check Google autocomplete for the player or club query first; no demand means skip. Skip any rumour with no checkable money figures.
+- Maximum 2 a day, counted inside the news scanner daily cap of 5. Link to `/sport/football/how-football-transfers-work-financially/` and related pages.
+- Before writing, check for an existing page for that player. If a move is later officially confirmed, update the same page instead of creating a second one.
+- Trial: review in Search Console about 23 December 2026 before doing more.
+
 ### Sport category names and euro amounts (publisher instruction, 6 December 2026)
 
 - Display plain sport/category names on navigation, directory cards and category homepages (Football, GAA, Rugby, Golf, Formula 1, Tennis, Boxing, MMA, Basketball, American Football, Sports Business and Darts). Do not mechanically append "finance" to every category name. Keep the financial/business editorial angle in descriptions, article topics and SEO context.
