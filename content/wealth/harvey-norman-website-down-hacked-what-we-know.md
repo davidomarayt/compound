@@ -6,8 +6,8 @@ pillar: wealth
 canonical_path: /wealth/harvey-norman-website-down-hacked-what-we-know/
 date: '2026-12-16'
 research_checked: '2026-12-16'
-draft: true
-publication_status: draft
+draft: false
+publication_status: published
 editorial_review_status: pending
 author: Compound Research
 summary: "Harvey Norman Ireland's website shows a 'temporarily unavailable' notice. The company has not said why. Here is what is confirmed, what is not, and your rights if you have an online order."
@@ -15,6 +15,13 @@ meta_description: "Has Harvey Norman been hacked? The Irish website is showing a
 tags: [harvey-norman, consumer-rights, online-shopping, cyber-security, news, ireland]
 social:
   enabled: false
+image: /static/images/covers/harvey-norman-website-down-hacked-what-we-know.jpg
+social_image: /static/images/covers/harvey-norman-website-down-hacked-what-we-know.jpg
+image_alt: "Harvey Norman store front with signs for furniture, home appliances and technology"
+image_credit: "Photo: Andykatib, Harvey Norman Dunedin (New Zealand) store front, 11 May 2026, Wikimedia Commons (CC0). Illustrative: not an Irish store."
+image_source: "https://commons.wikimedia.org/wiki/File:Harvey_Norman_Dunedin_store_front,_11_May_2026.jpg"
+image_license: "CC0"
+require_pinned_hero: true
 sources:
   - title: "Harvey Norman Ireland website (harveynorman.ie), checked 16 December 2026: holding page saying the website is temporarily unavailable, stores open, higher than usual enquiries."
     url: https://www.harveynorman.ie/
