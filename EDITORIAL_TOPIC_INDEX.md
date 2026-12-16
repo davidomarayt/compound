@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 828 published articles and guides, 69 tools,
+**Included:** 829 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -91,6 +91,7 @@ For the complete register (including 510+ company profiles), open
 - [Axon’s Software Is Accelerating. Is Hardware and Drone Investment Changing the Risk?](https://compound.ie/wealth/axon-software-growth-skydio-capital-risk/) — **Wealth**
 - [Bank of Ireland Launches 5% Savings Account: Is KickstartSaver Worth It?](https://compound.ie/news/bank-of-ireland-5-percent-savings-account/) — **Wealth**
 - [Bath & Body Works Approved a $500 Million Buyback. Is the Core Business Ready?](https://compound.ie/wealth/bath-body-works-buyback-store-sales/) — **Wealth**
+- [BBC £150 Household Levy: Will the UK TV Licence Be Scrapped?](https://compound.ie/news/bbc-150-household-levy-replaces-tv-licence/) — **Wealth**
 - [Before You Invest in Ireland: Cash, Debt, Goals and Time](https://compound.ie/wealth/before-you-invest-ireland/) — **Wealth**
 - [BER Ratings Explained: A0, A1 and What It Takes to Improve Your Home](https://compound.ie/wealth/ber-ratings-explained-ireland/) — **Wealth**
 - [Best Buy's Strongest Sales in Five Years Barely Moved Its Margin. What Is Doing the Work?](https://compound.ie/wealth/best-buy-sales-growth-margin-tariff-refunds/) — **Wealth**
