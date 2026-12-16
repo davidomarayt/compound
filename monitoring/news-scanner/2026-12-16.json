@@ -66,6 +66,33 @@
       "run": "16:31",
       "published": 1,
       "note": "Flogas price increase published. Rejected: UK inflation/TV licence/BT (UK domestic), CSO house prices Oct (check existing canonical, not done this run), Nvidia stories (no Irish demand check passed), rumour/sport items (no checkable money angle)."
+    },
+    {
+      "run": "20:31",
+      "published": 0,
+      "canonical_updates": 1,
+      "note": "House prices page updated with CSO October RPPI. Held: Micron-Apple $8.5bn memory deal (verified on Apple Newsroom, demand 'micron apple deal') because no compliant cover photo could be sourced this run (Commons API rate-limited, Micron media site refuses automated clients, no Unsplash key available). Rejected: pub relief scheme (business support, primary source on gov.ie), health insurance numbers (existing canonicals), tax refund survey (commercial survey, covered), BMS/Nando's/Blarney results (company filings not verifiable), doddl sale (weak demand), Savills hotels, PMI, Nvidia (covered), UK stories, reckless driving (no money angle), Watford sale (no checkable figures)."
+    }
+  ],
+  "canonical_updates": [
+    {
+      "title": "Irish House Prices Rose 4.4% in October: What the €403,000 Median Means",
+      "canonical_url": "https://compound.ie/news/irish-house-prices-september-2026/",
+      "kind": "canonical update (same search intent as existing September page; not a new article)",
+      "trigger": "https://www.rte.ie/news/business/2026/1216/1603106-cso-residential-property-figures/",
+      "sources": [
+        "https://www.cso.ie/en/releasesandpublications/ep/p-rppi/residentialpropertypriceindexoctober2026/",
+        "https://www.centralbank.ie/financial-system/financial-stability/macro-prudential-policy/mortgage-measures"
+      ],
+      "search_queries_checked": [
+        "house prices ireland",
+        "cso house prices",
+        "property prices ireland"
+      ],
+      "pr": 604,
+      "commit": "b5fc88081e2ed3fd21dd6aca43d8b7af94279aa2",
+      "live_verified": true,
+      "live_verified_at": "2026-12-16T21:20:00Z"
     }
   ]
 }
