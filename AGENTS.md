@@ -26,8 +26,11 @@ This is a content *title and URL* catalogue, not evidence that all pages rank or
 
 ## Article cover photography policy (effective 16 October 2026)
 
-- The publisher does **not** want AI-generated, synthetic, drawn or model-rendered article hero and social images. Use genuine, topic-specific photography with a source and permission/licence appropriate for editorial reuse.
-- Preserve the real subject and date. If a newer-event image is unavailable, a relevant licensed archival photograph is acceptable only when explicitly labelled as archival, with its true capture date, and never represented as footage of the new event.
+- The publisher does **not** want AI-generated, synthetic, drawn or model-rendered article hero and social images. Use genuine, topic-specific photography with a source and permission/licence appropriate for editorial reuse. The only non-photo exception is the typographic data cover below.
+- **Quality bar (publisher instruction, 16 December 2026): covers must be recent, sharp and clearly about the story.** Photo taken or uploaded within the last ~4 years, at least 2400px wide originally, landscape, and the subject visible (no unrelated building, "archival", file or stand-in photo). Archival photos are no longer acceptable as covers, except for a historic subject where the age is the point. Never reuse a photo already used on another article.
+- **Order of preference:** (1) a recent photo of the actual subject from Wikimedia Commons or the organisation's own press kit, if good; (2) Unsplash via `python scripts/cover_photo.py search "<words>"` then `pin <slug> unsplash:<id> --alt "..."` (needs `UNSPLASH_ACCESS_KEY`, kept in project memory, never committed; the script triggers Unsplash's download endpoint and writes the credit/link front matter); Pexels via `hero_image_url` is the third choice; (3) if nothing good exists, a branded data cover: `python scripts/graphic_cover.py <slug> --figure "€160" --label "..." --headline "..."` (headline plus one sourced key figure, typographic only). A strong data cover beats a weak photo. LOOK at the photo before pinning it.
+- Run `python scripts/cover_photo.py check <files>` on new articles; it flags archival, old or uncredited covers.
+- Preserve the real subject and date. Never represent a photo as footage of a newer event.
 - Include photographer/publisher credit, original source URL, licence/permission basis, accurate image alt text and corresponding Open Graph/Twitter image. Never scrape or republish unlicensed news-agency images.
 - Fail build rather than substitute a generic calculator, desk, AI art or unrelated stock image. The Mag 7 publishing workflow enforces documentary photograph metadata before publication.
 
