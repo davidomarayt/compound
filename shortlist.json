@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T16:32:57Z",
- "new_this_scan": 0,
+ "updated": "2026-12-16T20:32:18Z",
+ "new_this_scan": 5,
  "feed_health": {
   "RTE Business": "ok (50 items)",
   "RTE Ireland": "ok (50 items)",
@@ -11,7 +11,7 @@
   "BBC Business": "ok (51 items)",
   "Sky News Business": "ok (10 items)",
   "Sky Sports Football": "ok (20 items)",
-  "BBC Sport Football": "ok (78 items)",
+  "BBC Sport Football": "ok (74 items)",
   "Sky Sports News": "ok (20 items)",
   "ECB press": "ok (15 items)",
   "European Commission press corner": "ok (10 items)",
@@ -20,6 +20,84 @@
   "MarketWatch top stories": "ok (10 items)"
  },
  "stories": [
+  {
+   "id": "4faf7c4f483e",
+   "title": "RTÉ's Brian O'Donovan wins Business Broadcast of the Year",
+   "url": "https://www.rte.ie/news/business/2026/1216/1603171-bod-ucd-smurfit/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T18:06:33Z",
+   "summary": "The winners of the 19th UCD Smurfit School Business Journalist Awards 2026 have been announced.",
+   "signals": [
+    "broadcast"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-16T20:32:18Z",
+   "also_reported_by": [
+    "RTE Ireland"
+   ]
+  },
+  {
+   "id": "ed1cda04f62e",
+   "title": "Global shares broadly retreat but AI stocks tick upwards",
+   "url": "https://www.irishtimes.com/business/2026/12/16/global-shares-broadly-decline-but-ai-stocks-tick-upwards/",
+   "source": "Irish Times Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T17:24:51Z",
+   "summary": "Iseq All-Share index declines 1.13 per cent to 14,210.95",
+   "signals": [
+    "shares"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-16T20:32:18Z"
+  },
+  {
+   "id": "8f79cea090b9",
+   "title": "Government plans harsher penalties for dangerous and wrong-way driving",
+   "url": "https://www.thejournal.ie/new-reckless-driving-laws-7261491-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T19:08:02Z",
+   "summary": "The law will introduce a €20,000 fine for dangerous driving, and will increase the limit for sentencing.",
+   "signals": [
+    "fine"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-16T20:32:18Z"
+  },
+  {
+   "id": "f6304e4fce53",
+   "title": "Watford owner Pozzo in talks to sell Championship club",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport Football",
+   "kind": "sport",
+   "region": "UK",
+   "published": "2026-12-16T17:59:05Z",
+   "summary": "Watford owner Gino Pozzo is in advanced talks over a takeover that would see his family's 14-year ownership come to an end.",
+   "signals": [
+    "takeover"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-16T20:32:18Z"
+  },
+  {
+   "id": "cecb96ebe9e1",
+   "title": "How AI helped us plan a trip to Italy on our Social Security budget — and save hundreds of dollars",
+   "url": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-16T18:04:00Z",
+   "summary": "Using AI to hammer out accommodations, transportation, activities, tours and restaurants.",
+   "signals": [
+    "budget"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-16T20:32:18Z"
+  },
   {
    "id": "0556c9529041",
    "title": "Property price inflation at slowest pace since 2023 - CSO",
