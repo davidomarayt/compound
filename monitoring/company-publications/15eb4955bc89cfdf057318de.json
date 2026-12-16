@@ -1,0 +1,62 @@
+{
+  "story_fingerprint": "15eb4955bc89cfdf057318de",
+  "story_key": "AVGO-2026-11-01-receivables-fcf-margin-concentration",
+  "date": "2026-12-16",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "Broadcom Inc.",
+  "ticker": "AVGO",
+  "thesis": "Broadcom's receivables rose 179% against revenue growth of 97%, free cash flow margin slipped to 38% from 41%, and customer concentration rose (one distributor 50% of Q3 revenue; top five end customers about 55%).",
+  "status": "published",
+  "publication_state": "live_verified",
+  "publication_kind": "new_analysis",
+  "authorization": "Publisher authorised daily company analysis routine (merge and deploy without routine approval).",
+  "article_path": "content/wealth/broadcom-ai-receivables-free-cash-flow.md",
+  "canonical_url": "https://compound.ie/wealth/broadcom-ai-receivables-free-cash-flow/",
+  "profile_url": "https://compound.ie/stocks/avgo/",
+  "pull_request": "https://github.com/davidomarayt/compound/pull/573",
+  "merge_commit": "b24f4aea63444f12688ed28df847c0cd59141ec1",
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+    "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
+  ],
+  "claim_checks": [
+    "Issuer Broadcom Inc. (CIK 1730168); 8-K 0001730168-26-000089 Ex. 99.1 (Q4/FY2026 ended 1 Nov 2026) and 10-Q 0001730168-26-000080 (quarter ended 2 Aug 2026). 10-K not yet filed.",
+    "Q4 revenue 35,442 vs 18,015 (+97%); receivables 19,910 vs 7,145 (+179%); inventory 5,733 vs 2,270; DSO ~52 vs ~36 days (Compound calc).",
+    "FCF Q4 13,344 (37.7% of revenue) vs 7,466 (41.4%); FY 45,281 (42.5%) vs 26,914 (42.1%); FY OCF 47,239 vs net income 45,466; FY receivables change -12,743, inventory -3,463, payables +4,475.",
+    "Non-GAAP gross margin 72.6% vs 77.9% and operating margin 66.5% vs 66.2% (Compound calc from reconciliation); guidance Q1 rev ~38.7bn, op margin ~66%, AI semis 26.0bn.",
+    "10-Q: distributor 50% (32% prior year), top five end customers ~55% (~40%); RPO ~179.2bn at 2 Aug 2026. Cash 28,624; LT debt 57,223; dividend 0.72; $20bn buyback authority."
+  ],
+  "direct_source_inspection": {
+    "status": "completed",
+    "date": "2026-12-16",
+    "method": "SEC filings downloaded from EDGAR and read directly; figures recomputed."
+  },
+  "deduplication": {
+    "status": "checked",
+    "finding": "No existing Compound article or in-progress workflow covers this company; not in company ledgers since 26 Nov; no manual company article on 16 Dec."
+  },
+  "candidate_review": [
+    "Selected Oracle, Adobe, Broadcom (cloud infrastructure, application software, semiconductors).",
+    "Chewy: verified earlier but no licensed photo on Commons (searched again 16 Dec).",
+    "Dave & Buster's: 10-Q filed 14 Dec, no licensed photo found; not reviewed in depth.",
+    "Excluded: Mag 8 names, recently covered Costco, Ciena, Casey's, Vail, Lululemon, Planet Labs, Wealthfront, Credo."
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Broadcom_Headquarters_San_Jose.jpg",
+    "license": "CC BY-SA 4.0",
+    "photographer": "Coolcaesar",
+    "capture_date": "2019-06-01",
+    "note": "Archival; labelled as such in alt text.",
+    "asset_path": "compound/site/static/images/evergreen/broadcom-ai-receivables-free-cash-flow.jpg",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  "live_verification": {
+    "date": "2026-12-16",
+    "site_run": "https://github.com/davidomarayt/compound/actions/runs/49748505079",
+    "checks": "canonical URL 200, og:image (discover webp) 200, AdSense loader present, stock-page backlink present; site build, deploy and verify-live passed (mobile-audit still running at check time)"
+  }
+}

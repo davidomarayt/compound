@@ -1,0 +1,62 @@
+{
+  "story_fingerprint": "1f4bd86b49ff32c5090fbfae",
+  "story_key": "ORCL-2026-11-30-capex-vs-funding-refundable-prepayments",
+  "date": "2026-12-16",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "Oracle Corporation",
+  "ticker": "ORCL",
+  "thesis": "Oracle's H1 FY2027 capex of $59.3bn exceeded operating cash flow of $29.5bn; the gap was funded by $29.8bn of share sales, $10bn of bonds and $11.9bn of customer prepayments, with $13.3bn of prepayments now refundable under a US rule.",
+  "status": "published",
+  "publication_state": "live_verified",
+  "publication_kind": "new_analysis",
+  "authorization": "Publisher authorised daily company analysis routine (merge and deploy without routine approval).",
+  "article_path": "content/wealth/oracle-prepayments-capex-equity-funding.md",
+  "canonical_url": "https://compound.ie/wealth/oracle-prepayments-capex-equity-funding/",
+  "profile_url": "https://compound.ie/stocks/orcl/",
+  "pull_request": "https://github.com/davidomarayt/compound/pull/573",
+  "merge_commit": "b24f4aea63444f12688ed28df847c0cd59141ec1",
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+    "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm"
+  ],
+  "claim_checks": [
+    "Issuer Oracle Corp (CIK 1341439); 10-Q 0001193125-26-497485 (quarter ended 30 Nov 2026, fiscal Q2 2027) and 8-K 0001193125-26-495937.",
+    "H1 OCF 29,510 vs 10,206; capex 59,324 vs 20,535; FCF -29,814. Prepayments net inflow 11,867; ex-prepayments OCF 17,643 (Compound calc); capex 3.4x.",
+    "Financing: public offerings 29,786 (ATM 19.9bn/141m shares; offering 86m shares at $116, 9.9bn); senior notes net 9,951 (coupons 7.00%-8.65%); short-term capex financing 4,009.",
+    "RPO $638bn vs $523bn (+22%); 15%/39%/33% timing; refundable prepayments 6.5bn current + 6.8bn non-current = 13.3bn; 10-Q gives no amount for RPO reduction.",
+    "Revenue 22,089 vs 16,058 (+37.6%); cloud infrastructure 10,037 vs 4,079; operating income 7,430 vs 4,731; interest expense 1,531 vs 1,057; supplier credit agreement up to 15.7bn at 5.50%."
+  ],
+  "direct_source_inspection": {
+    "status": "completed",
+    "date": "2026-12-16",
+    "method": "SEC filings downloaded from EDGAR and read directly; figures recomputed."
+  },
+  "deduplication": {
+    "status": "checked",
+    "finding": "No existing Compound article or in-progress workflow covers this company; not in company ledgers since 26 Nov; no manual company article on 16 Dec."
+  },
+  "candidate_review": [
+    "Selected Oracle, Adobe, Broadcom (cloud infrastructure, application software, semiconductors).",
+    "Chewy: verified earlier but no licensed photo on Commons (searched again 16 Dec).",
+    "Dave & Buster's: 10-Q filed 14 Dec, no licensed photo found; not reviewed in depth.",
+    "Excluded: Mag 8 names, recently covered Costco, Ciena, Casey's, Vail, Lululemon, Planet Labs, Wealthfront, Credo."
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Oracle_Campus_in_Austin_2018.jpg",
+    "license": "CC BY-SA 4.0",
+    "photographer": "DronePhotographer",
+    "capture_date": "2018-03-17",
+    "note": "Archival; labelled as such in alt text.",
+    "asset_path": "compound/site/static/images/evergreen/oracle-prepayments-capex-equity-funding.jpg",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  "live_verification": {
+    "date": "2026-12-16",
+    "site_run": "https://github.com/davidomarayt/compound/actions/runs/49748505079",
+    "checks": "canonical URL 200, og:image (discover webp) 200, AdSense loader present, stock-page backlink present; site build, deploy and verify-live passed (mobile-audit still running at check time)"
+  }
+}

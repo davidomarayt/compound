@@ -1,0 +1,62 @@
+{
+  "story_fingerprint": "f2208f6425cdea88f2f4eb5e",
+  "story_key": "ADBE-2026-11-27-fy27-targets-arr-creativity-buyback-eps",
+  "date": "2026-12-16",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "Adobe Inc.",
+  "ticker": "ADBE",
+  "thesis": "Adobe's FY2027 targets show ending ARR growth of about 3% (9.5% in FY2026) and flat Creativity revenue, while non-GAAP EPS is targeted up 14-15% mainly through a lower share count from buybacks.",
+  "status": "published",
+  "publication_state": "live_verified",
+  "publication_kind": "new_analysis",
+  "authorization": "Publisher authorised daily company analysis routine (merge and deploy without routine approval).",
+  "article_path": "content/wealth/adobe-fy2027-guidance-arr-creativity-buybacks.md",
+  "canonical_url": "https://compound.ie/wealth/adobe-fy2027-guidance-arr-creativity-buybacks/",
+  "profile_url": "https://compound.ie/stocks/adbe/",
+  "pull_request": "https://github.com/davidomarayt/compound/pull/573",
+  "merge_commit": "b24f4aea63444f12688ed28df847c0cd59141ec1",
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
+    "https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm"
+  ],
+  "claim_checks": [
+    "Issuer Adobe Inc. (CIK 796343); 8-K 0000796343-26-000177 Ex. 99.1 (Q4/FY2026 ended 27 Nov 2026) and 10-Q 0000796343-26-000156 (quarter ended 28 Aug 2026). 10-K not yet filed (expected Jan 2027).",
+    "FY26 revenue 26,642 vs 23,769 (+12%); ARR 28.10bn (+9.5%); FY27 targets revenue 27.90-28.10bn incl. ~520m extra week (underlying ~2.8-3.5%, Compound calc); ARR ~+3%; Creativity flat; non-GAAP op margin ~45%; OCF ~11bn.",
+    "Creativity FY 11.89bn (+9%), Q4 3.01bn (+6%), 46% of 25.77bn subscription; AI-first revenue >450m (1.7% of revenue).",
+    "Non-GAAP EPS FY26 24.52 vs FY27 target 28.00-28.20; diluted shares ~365m vs 399m FY26 average.",
+    "Buybacks 9M 6,820m (10-Q) + Q4 2,024m = ~8.8bn vs OCF 10.45bn; $24.55bn remained of April 2026 $25bn authority at 28 Aug. Q3 ARR 11.2% growth (10-Q); ARR currency basis resets annually."
+  ],
+  "direct_source_inspection": {
+    "status": "completed",
+    "date": "2026-12-16",
+    "method": "SEC filings downloaded from EDGAR and read directly; figures recomputed."
+  },
+  "deduplication": {
+    "status": "checked",
+    "finding": "No existing Compound article or in-progress workflow covers this company; not in company ledgers since 26 Nov; no manual company article on 16 Dec."
+  },
+  "candidate_review": [
+    "Selected Oracle, Adobe, Broadcom (cloud infrastructure, application software, semiconductors).",
+    "Chewy: verified earlier but no licensed photo on Commons (searched again 16 Dec).",
+    "Dave & Buster's: 10-Q filed 14 Dec, no licensed photo found; not reviewed in depth.",
+    "Excluded: Mag 8 names, recently covered Costco, Ciena, Casey's, Vail, Lululemon, Planet Labs, Wealthfront, Credo."
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Adobe_Systems_East_Tower,_San_Jose,_CA,_SW_corner_2024-02-28.jpg",
+    "license": "CC BY-SA 4.0",
+    "photographer": "Xnatedawgx",
+    "capture_date": "2024-02-28",
+    "note": "Archival; labelled as such in alt text.",
+    "asset_path": "compound/site/static/images/evergreen/adobe-fy2027-guidance-arr-creativity-buybacks.jpg",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  "live_verification": {
+    "date": "2026-12-16",
+    "site_run": "https://github.com/davidomarayt/compound/actions/runs/49748505079",
+    "checks": "canonical URL 200, og:image (discover webp) 200, AdSense loader present, stock-page backlink present; site build, deploy and verify-live passed (mobile-audit still running at check time)"
+  }
+}
