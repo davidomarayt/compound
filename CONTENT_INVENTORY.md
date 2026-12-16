@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 832
+- Published editorial articles and guides: 833
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -781,7 +781,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Workplace stress in Ireland: new study finds job design matters for wellbeing](https://compound.ie/news/workplace-stress-ireland-job-design-wellbeing-2026/)
 - [Your Commute Could Be Costing You 10 Days a Year](https://compound.ie/life/commute-time-ireland-hidden-cost/)
 
-## Sport articles and guides — 78
+## Sport articles and guides — 79
 
 - [Alex Dunne to IndyCar? What could the Irish F2 champion earn in America?](https://compound.ie/sport/formula-1/alex-dunne-indycar-earnings-prize-money-2027/)
 - [Alex Dunne wins F2: how much prize money does the 2026 champion get?](https://compound.ie/sport/formula-1/alex-dunne-f2-champion-prize-money-2026/)
@@ -801,6 +801,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [GAA County Finances 2026: Cork’s €16.9m Revenue and Donegal’s Surplus](https://compound.ie/sport/gaa/gaa-county-finances-2026/)
 - [GAA Season Ticket Prices 2027: Football, Hurling and Club+ Costs](https://compound.ie/sport/gaa/gaa-season-ticket-prices-2027/)
 - [Grant Thornton Invitational 2026 Prize Money: Full $4.1 Million Payout Table](https://compound.ie/sport/golf/grant-thornton-invitational-prize-money-2026/)
+- [Haaland to Real Madrid? What a transfer would actually cost](https://compound.ie/sport/football/haaland-real-madrid-transfer-cost/)
 - [Hero World Challenge 2026 Prize Money: Full $5 Million Payout Table](https://compound.ie/sport/golf/hero-world-challenge-prize-money-2026/)
 - [Highest-paid NBA players 2026/27: the top ten salaries](https://compound.ie/sport/basketball/highest-paid-nba-players-2026-27/)
 - [How Do Football Transfers Work Financially? Fees, Wages and Amortisation](https://compound.ie/sport/football/how-football-transfers-work-financially/)
