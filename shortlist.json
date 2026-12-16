@@ -1,0 +1,357 @@
+{
+ "updated": "2026-12-16T09:27:45Z",
+ "new_this_scan": 21,
+ "feed_health": {
+  "RTE Business": "ok (50 items)",
+  "RTE Ireland": "ok (50 items)",
+  "Irish Times Business": "ok (100 items)",
+  "Irish Times Your Money": "ok (100 items)",
+  "Irish Independent": "ok (50 items)",
+  "TheJournal.ie": "ok (40 items)",
+  "BBC Business": "ok (52 items)",
+  "Sky News Business": "ok (10 items)",
+  "Sky Sports News": "ok (20 items)",
+  "ECB press": "ok (15 items)",
+  "European Commission press corner": "ok (10 items)",
+  "SEC press releases": "ok (25 items)",
+  "MarketWatch top stories": "ok (10 items)"
+ },
+ "stories": [
+  {
+   "id": "6a6cdbfb9d50",
+   "title": "€15m tax relief scheme to support smaller pubs",
+   "url": "https://www.rte.ie/news/2026/1216/1603051-pub-support-scheme/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T00:01:00Z",
+   "summary": "Pubs with an annual turnover of less than €952,500 are expected to be eligible for a new support scheme to come into effect next year.",
+   "signals": [
+    "tax"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-16T09:27:45Z",
+   "also_reported_by": [
+    "RTE Ireland"
+   ]
+  },
+  {
+   "id": "7324c93cb6c6",
+   "title": "UK inflation unexpectedly holds at 3.6% in November",
+   "url": "https://www.rte.ie/news/business/2026/1216/1603066-uk-inflation-figures/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T07:11:53Z",
+   "summary": "British inflation unexpectedly held at an annual rate of 3.6% in November, official figures showed today, a day before the Bank of England is widely expected to raise interest rates for a second month in a row.",
+   "signals": [
+    "bank",
+    "inflation"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-16T09:27:45Z"
+  },
+  {
+   "id": "6359399decf6",
+   "title": "UK's Pivotal agrees deal to buy Ireland's doddl",
+   "url": "https://www.rte.ie/news/business/2026/1216/1603070-uks-pivotal-agrees-deal-to-buy-irelands-doddl/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T08:01:33Z",
+   "summary": "UK mortgage and protection advice group Pivotal has agreed a deal to buy online broker doddl for an undisclosed sum.",
+   "signals": [
+    "ireland",
+    "mortgage"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-16T09:27:45Z"
+  },
+  {
+   "id": "d449f9c06431",
+   "title": "UK to replace TV licence fee with levy on all households",
+   "url": "https://www.rte.ie/news/uk/2026/1216/1603065-bbc-licence-fee-levy/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T07:34:07Z",
+   "summary": "Britain's Prime Minister Andy Burnham has defended plans that will see every household in the UK pay for the BBC, while cutting the cost by £30 a year.",
+   "signals": [
+    "levy"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-16T09:27:45Z"
+  },
+  {
+   "id": "d1a772dc1991",
+   "title": "Hotel sales projected to double to €650m in 2027",
+   "url": "https://www.rte.ie/news/business/2026/1216/1603077-ireland-hotel-market-overview-from-savills/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T08:38:03Z",
+   "summary": "Irish hotel sales are projected to double to €650m next year as Dublin prepares for a surge in hotel openings, a new report from property advisor Savills reveals.",
+   "signals": [
+    "dublin",
+    "irish",
+    "property"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-16T09:27:45Z"
+  },
+  {
+   "id": "0860fe3e69f4",
+   "title": "BT wins UK approval for TalkTalk rescue deal",
+   "url": "https://www.rte.ie/news/business/2026/1216/1603071-bt-wins-approval-for-talktalk-deal/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T08:05:04Z",
+   "summary": "BT's rescue takeover of broadband provider TalkTalk out of administration has been waived through by UK Culture Secretary Lisa Nandy as she said the need to protect lives and critical national infrastructure outweighed any competition concerns over the deal.",
+   "signals": [
+    "takeover"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-16T09:27:45Z"
+  },
+  {
+   "id": "60406200d063",
+   "title": "Imperial Brands rejects initial Altria, Japan Tobacco bid",
+   "url": "https://www.rte.ie/news/business/2026/1216/1603067-imperial-brands-rejects-initial-altria-japan-tobacco-bid/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T07:18:35Z",
+   "summary": "Imperial Brands has rejected an initial takeover bid from US tobacco group Altria and Japan Tobacco, a person familiar with the matter has told Reuters.",
+   "signals": [
+    "takeover"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-16T09:27:45Z"
+  },
+  {
+   "id": "52df455d3c41",
+   "title": "Darragh O’Brien is going full North Korea on data centres",
+   "url": "https://www.irishtimes.com/business/2026/12/16/darragh-obrien-is-going-full-north-korea-on-data-centres/",
+   "source": "Irish Times Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T06:00:01Z",
+   "summary": "Minister has thrown a hospital pass to the energy regulator, setting mutually incompatible goals",
+   "signals": [
+    "energy"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-16T09:27:45Z"
+  },
+  {
+   "id": "501b8bb8a4e9",
+   "title": "Live in the North, earn in the South: Could crossing the Border save you money?",
+   "url": "https://www.irishtimes.com/your-money/2026/12/16/live-in-the-north-earn-in-the-south-could-crossing-the-border-save-you-money/",
+   "source": "Irish Times Your Money",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T06:00:01Z",
+   "summary": "Owning a home could be more affordable in Belfast than Dublin, but tax, salaries and mortgage rates have to be factored in",
+   "signals": [
+    "dublin",
+    "mortgage",
+    "tax"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-16T09:27:45Z"
+  },
+  {
+   "id": "1c81387389d5",
+   "title": "Workers leaving up to €1,000 in tax refunds unclaimed on average, survey finds",
+   "url": "https://www.irishtimes.com/your-money/2026/12/16/workers-leaving-up-to-1000-in-tax-refunds-unclaimed-on-average-survey-finds/",
+   "source": "Irish Times Your Money",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T05:00:00Z",
+   "summary": "Deadline is end of month for those looking to claim money back from Revenue for 2022",
+   "signals": [
+    "revenue",
+    "tax"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-16T09:27:45Z"
+  },
+  {
+   "id": "cfd71502d3fa",
+   "title": "Dutch latest to consider exit tax aimed at discouraging rich from leaving",
+   "url": "https://www.independent.ie/business/world/dutch-latest-to-consider-exit-tax-aimed-at-discouraging-rich-from-leaving/a/166204309.html",
+   "source": "Irish Independent",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T05:30:00Z",
+   "summary": "",
+   "signals": [
+    "tax"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-16T09:27:45Z"
+  },
+  {
+   "id": "005e663c6a6a",
+   "title": "Nando’s installs ‘energy-efficient grills’ to tackle rising costs as profits in Ireland soar to €8.9m",
+   "url": "https://www.independent.ie/business/nandos-installs-energy-efficient-grills-to-tackle-rising-costs-as-profits-in-ireland-soar-to-8.9m/a/166176692.html",
+   "source": "Irish Independent",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T05:30:00Z",
+   "summary": "Company has 14 outlets across the country with plans for expansion",
+   "signals": [
+    "energy",
+    "ireland"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-16T09:27:45Z"
+  },
+  {
+   "id": "2cd1d088ce4c",
+   "title": "One-third of people have not claimed main tax reliefs and credits in four years",
+   "url": "https://www.independent.ie/business/money/one-third-of-people-have-not-claimed-main-tax-reliefs-and-credits-in-four-years/a/166174162.html",
+   "source": "Irish Independent",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T05:30:00Z",
+   "summary": "One in six unaware they could claim money back, survey finds, with just two weeks to deadline",
+   "signals": [
+    "tax"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-16T09:27:45Z"
+  },
+  {
+   "id": "dbc82b6922f7",
+   "title": "The Digital Euro may have a €3k cap. Are we protecting banks or consumers?",
+   "url": "https://www.thejournal.ie/readme/digital-euro-good-or-bad-7258681-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T07:00:51Z",
+   "summary": "The ECB is right to be cautious about how much money people can hold in digital wallets, but savers also deserve a better return on the money they leave in the bank.",
+   "signals": [
+    "bank",
+    "ecb",
+    "euro"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-16T09:27:45Z"
+  },
+  {
+   "id": "efdce2495779",
+   "title": "Officials warned minister of property investors ‘gaming the system’ before meeting lobbyists",
+   "url": "https://www.thejournal.ie/jack-chambers-investor-group-meeting-7259483-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T00:05:40Z",
+   "summary": "A briefing cautioned against loosening the definition of an ‘apartment block’, as investors sought ways to pay less stamp duty.",
+   "signals": [
+    "property"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-16T09:27:45Z"
+  },
+  {
+   "id": "66f49d763b37",
+   "title": "This two-bed with an asking price of €295k went sale agreed for €480k. How? Why?",
+   "url": "https://www.thejournal.ie/dublin-house-price-bidding-7254512-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-15T22:30:52Z",
+   "summary": "Here’s what it tells us about the Irish housing market and how buyers should think about asking prices.",
+   "signals": [
+    "housing",
+    "irish",
+    "price"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-16T09:27:45Z"
+  },
+  {
+   "id": "be607c2dc024",
+   "title": "UK inflation rate remains at 3.6%",
+   "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "kind": "outlet",
+   "region": "UK",
+   "published": "2026-12-16T09:11:30Z",
+   "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+   "signals": [
+    "diesel",
+    "inflation",
+    "petrol"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-16T09:27:45Z",
+   "also_reported_by": []
+  },
+  {
+   "id": "b5a02c122656",
+   "title": "'December is our harvest' - the traders making hay at the busiest time of year",
+   "url": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "kind": "outlet",
+   "region": "UK",
+   "published": "2026-12-16T07:41:22Z",
+   "summary": "Rising household bills have put more pressure on the cost of living, so are shoppers in Northern Ireland spending less?",
+   "signals": [
+    "cost of living",
+    "ireland"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-16T09:27:45Z"
+  },
+  {
+   "id": "fa48bb6c0f88",
+   "title": "Nvidia boss admits having more affairs - as shares fall further",
+   "url": "https://news.sky.com/story/nvidia-boss-jensen-huang-admits-having-more-affairs-as-shares-fall-further-13624280",
+   "source": "Sky News Business",
+   "kind": "outlet",
+   "region": "UK",
+   "published": "2026-12-16T01:44:00Z",
+   "summary": "Nvidia's chief executive has reportedly admitted to having multiple affairs with foreign nationals.",
+   "signals": [
+    "shares"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-16T09:27:45Z"
+  },
+  {
+   "id": "02ceae032470",
+   "title": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
+   "url": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-16T09:23:00Z",
+   "summary": "The Goldman Sachs economics team stood nearly alone among its Wall Street rivals in insisting the Federal Reserve would raise interest rates just once more next year, even as the central bank’s own members projected two or possibly three more increases next year.",
+   "signals": [
+    "bank",
+    "central bank",
+    "fed"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-16T09:27:45Z"
+  },
+  {
+   "id": "2ebb9f40e1d8",
+   "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+   "url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-16T01:35:00Z",
+   "summary": "Analysts recommend patience as Nvidia’s stock gets swept up in a tug-of-war between risks and business fundamentals.",
+   "signals": [
+    "stock"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-16T09:27:45Z"
+  }
+ ]
+}
