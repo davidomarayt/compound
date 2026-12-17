@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-17",
+  "timezone": "Europe/Dublin",
+  "cap": 5,
+  "articles": [],
+  "canonical_updates": [
+    {
+      "title": "Public Sector Pay Deal 2026-2029: What You Get and When It Will Be Paid",
+      "canonical_url": "https://compound.ie/wealth/ireland-public-sector-strike-pay-deal-budget-2027/",
+      "kind": "canonical update (existing public sector pay page; not a new article)",
+      "trigger": "https://www.independent.ie/business/irish-business/public-service-pay-deal-could-cost-6.8bn-by-december-2029-parliamentary-budget-office-analysis-finds/a/166289129.html",
+      "sources": [
+        "https://rcpsa.ie/wp-content/uploads/2026/11/Strengthening_Public_Services_-_Public_Service_Agreement_2026_-_2029.pdf",
+        "https://www.forsa.ie/wp-content/uploads/2026/11/PSA2629FAQ_241126.pdf",
+        "https://www.forsa.ie/public-sector-deal-results/",
+        "https://www.tui.ie/news/tui-members-vote-to-accept-public-service-agreement-2026-2029.15647.html",
+        "https://www.into.ie/campaign/psa-2026-2029/"
+      ],
+      "search_queries_checked": [
+        "public sector pay deal",
+        "public service pay deal",
+        "public sector pay increase 2027"
+      ],
+      "note": "PBO EUR 6.8bn costing not used: the PBO paper could not be read directly this run.",
+      "pr": null,
+      "commit": null,
+      "live_verified": false
+    }
+  ],
+  "runs": [
+    {
+      "run": "08:31",
+      "published": 0,
+      "canonical_updates": 1,
+      "note": "Public sector pay page updated with the agreed 2026-2029 deal ahead of the 18 Dec ratification result. Left for later runs: ECB decision (announced 13:15 Dublin today). Rejected: Hernandez de Cos ECB appointment (no household angle), ESRI/corporate tax and AI bubble warnings (macro, weak demand), BPFI build times (weak demand), energy support fund unspent and energy hikes warning (no new primary figures; Flogas covered), EU summit, UK stories, Salesforce/Nvidia/Micron analyst pieces, transfer rumours (no checkable money)."
+    }
+  ]
+}
