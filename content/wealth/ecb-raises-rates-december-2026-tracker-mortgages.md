@@ -19,6 +19,10 @@ related_tools:
   - mortgage-overpayment-calculator
 social:
   enabled: false
+tradingview_chart:
+  symbol: "ECONOMICS:EUINTR"
+  title: "ECB main refinancing rate"
+  range: "60m"
 image: /static/images/covers/ecb-raises-rates-december-2026-tracker-mortgages.jpg
 social_image: /static/images/covers/ecb-raises-rates-december-2026-tracker-mortgages.jpg
 image_alt: "The giant blue and yellow euro sign sculpture in Frankfurt, outside the former ECB headquarters"

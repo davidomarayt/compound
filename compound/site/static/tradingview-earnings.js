@@ -8,6 +8,7 @@
   function loadChart(panel) {
     if (panel.dataset.tvState) return;
     var symbol = panel.getAttribute("data-tv-symbol") || "";
+    var range = panel.getAttribute("data-tv-range") || "";
     var variant = panel.getAttribute("data-tv-variant");
     var mobile = !!(window.matchMedia && window.matchMedia("(max-width: 760px)").matches);
     if (!/^(?:[A-Z][A-Z0-9_]{1,14}:)?[A-Z0-9][A-Z0-9.]{0,11}$/.test(symbol) || (variant !== "compact" && variant !== "advanced")) return;
@@ -29,7 +30,7 @@
     } else {
       endpoint = "embed-widget-symbol-overview.js";
       config = {
-        symbols: [[symbol, symbol + "|1D"]], autosize: true, width: "100%", height: "100%",
+        symbols: [[symbol, symbol + "|" + (/^(1m|3m|6m|12m|60m|all)$/.test(range) ? range.toUpperCase() : "1D")]], autosize: true, width: "100%", height: "100%",
         locale: "en", colorTheme: "light", isTransparent: false,
         backgroundColor: "#ffffff", chartType: "area", lineWidth: 2,
         chartOnly: mobile, hideDateRanges: mobile, hideMarketStatus: mobile,

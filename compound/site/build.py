@@ -325,6 +325,7 @@ class Article:
     seo_title: str = ""
     reviewed: date | None = None
     related_tools: list[str] = field(default_factory=list)
+    tradingview_chart: dict = field(default_factory=dict)
     research_review_pending: bool = False
     research_checked: date | None = None
     medicine_use: str = ""
@@ -635,6 +636,7 @@ def article_from_file(path: Path, *, include_drafts: bool = False) -> Article | 
         seo_title=str(meta.get("seo_title") or ""),
         reviewed=_as_date(meta["reviewed"]) if meta.get("reviewed") else None,
         related_tools=[str(t) for t in (meta.get("related_tools") or [])],
+        tradingview_chart=dict(meta.get("tradingview_chart") or {}),
     )
 
 
@@ -2100,6 +2102,18 @@ def build_site(settings: Settings) -> dict:
                 context["article_body"] = insert_article_tool_cta(
                     context["article_body"], linked_tools[0], env, a.pillar
                 )
+            if a.tradingview_chart and not context["stock_tv_url"]:
+                # Editorial chart nominated in front matter (e.g. the euro area interest rate),
+                # same disclosed-affiliate panel as company articles.
+                tv = a.tradingview_chart
+                chart = render_tradingview_panel(
+                    str(tv.get("symbol", "")), str(tv.get("title", "")), "compact", "article",
+                    title=str(tv.get("title", "")), time_range=str(tv.get("range", "12m")),
+                )
+                body_with_chart = insert_mid_article(context["article_body"], chart)
+                if body_with_chart != context["article_body"]:
+                    context["article_body"] = body_with_chart
+                    context["tv_chart_mid"] = True
             if context["stock_tv_url"]:
                 # Public-company articles get the live price chart mid-article, with the
                 # disclosed affiliate button under it (the widget's own links stay organic).
