@@ -44,6 +44,24 @@
       "live_verified": true,
       "live_verified_at": "2026-12-17T13:51:00Z",
       "live_check": "site run 50066903453 (build, deploy, verify-live success); page 200 with canonical, cover JPEG 200 and og/twitter image 200 checked by fetch"
+    },
+    {
+      "title": "Simakan to Manchester United? What a loan and £45m option would cost",
+      "canonical_url": "https://compound.ie/sport/football/simakan-man-united-transfer-cost/",
+      "kind": "transfer-rumour money page, requested by David (not counted against scanner cap)",
+      "trigger": "https://www.skysports.com/football/news/13624899/mohamed-simakan-manchester-united-make-contact-with-al-nassr-over-french-defender",
+      "sources": [
+        "https://www.skysports.com/football/news/13624899/mohamed-simakan-manchester-united-make-contact-with-al-nassr-over-french-defender",
+        "https://sports.yahoo.com/soccer/articles/manchester-united-approach-al-nassr-123400574.html",
+        "https://www.teamtalk.com/manchester-united/mohamed-simakan-wants-to-join-man-utd-from-al-nassr",
+        "https://sports.yahoo.com/al-nassr-reach-45m-agreement-192900969.html"
+      ],
+      "search_queries_checked": [
+        "simakan man united (suggests: simakan manchester united)",
+        "simakan al nassr (suggests: salary, contract)",
+        "mohamed simakan (suggests: salary, net worth)"
+      ],
+      "note": "No wage reported in sources read; wages shown only as labelled hypotheticals."
     }
   ],
   "canonical_updates": [
