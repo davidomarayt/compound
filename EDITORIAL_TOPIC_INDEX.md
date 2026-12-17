@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 854 published articles and guides, 69 tools,
+**Included:** 855 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -610,6 +610,7 @@ For the complete register (including 510+ company profiles), open
 - [Shares, ETFs and Funds in Ireland: What Is the Difference?](https://compound.ie/wealth/shares-etfs-funds-ireland/) — **Wealth**
 - [Sheds, Garden Rooms & Home Offices: Planning Permission in Ireland](https://compound.ie/wealth/sheds-garden-rooms-home-offices-planning-ireland/) — **Wealth**
 - [Shopify merchants sold $119 billion. How much cash reached Shopify?](https://compound.ie/wealth/shopify-merchant-sales-cash-flow/) — **Wealth**
+- [Simakan to Manchester United? What a loan and £45m option would cost](https://compound.ie/sport/football/simakan-man-united-transfer-cost/) — **Sport**
 - [Six Nations Ticket Prices 2027: The Cost of Watching Ireland at the Aviva](https://compound.ie/sport/rugby/six-nations-ticket-prices-ireland-2027/) — **Sport**
 - [Smucker's Coffee Profit Doubled. How Much of It Will Last?](https://compound.ie/wealth/smucker-coffee-profit-tariff-refunds/) — **Wealth**
 - [Snooker Masters 2027 Prize Money: What Does the Winner Get?](https://compound.ie/sport/business/snooker-masters-prize-money-2027/) — **Sport**

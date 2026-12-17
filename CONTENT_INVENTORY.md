@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 854
+- Published editorial articles and guides: 855
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -800,7 +800,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Workplace stress in Ireland: new study finds job design matters for wellbeing](https://compound.ie/news/workplace-stress-ireland-job-design-wellbeing-2026/)
 - [Your Commute Could Be Costing You 10 Days a Year](https://compound.ie/life/commute-time-ireland-hidden-cost/)
 
-## Sport articles and guides — 81
+## Sport articles and guides — 82
 
 - [Alex Dunne to IndyCar? What could the Irish F2 champion earn in America?](https://compound.ie/sport/formula-1/alex-dunne-indycar-earnings-prize-money-2027/)
 - [Alex Dunne wins F2: how much prize money does the 2026 champion get?](https://compound.ie/sport/formula-1/alex-dunne-f2-champion-prize-money-2026/)
@@ -871,6 +871,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [PNC Championship 2026 Prize Money: $1.085m Purse and Payout for Every Team](https://compound.ie/sport/golf/pnc-championship-prize-money-2026/)
 - [Premier League club revenues in 2026: which English football clubs make the most money?](https://compound.ie/sport/football/premier-league-club-revenues-2026/)
 - [Premier League Darts 2027 Prize Money: £1.4m Purse and 10-Player Format](https://compound.ie/sport/darts/premier-league-darts-prize-money-2027/)
+- [Simakan to Manchester United? What a loan and £45m option would cost](https://compound.ie/sport/football/simakan-man-united-transfer-cost/)
 - [Six Nations Ticket Prices 2027: The Cost of Watching Ireland at the Aviva](https://compound.ie/sport/rugby/six-nations-ticket-prices-ireland-2027/)
 - [Snooker Masters 2027 Prize Money: What Does the Winner Get?](https://compound.ie/sport/business/snooker-masters-prize-money-2027/)
 - [Sports stocks: publicly traded companies behind football, F1 and live sport](https://compound.ie/sport/business/publicly-traded-sports-stocks/)
