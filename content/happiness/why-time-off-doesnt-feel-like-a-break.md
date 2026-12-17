@@ -57,7 +57,7 @@ In developing their Recovery Experience Questionnaire, researchers Sabine Sonnen
 
 This leaves room for different preferences. Someone may welcome quiet after constant conversation; someone else may want company after a solitary day. Reading, making something or listening to music are possibilities, rather than duties disguised as leisure.
 
-If trying something different appeals, our [guide to rediscovering hobbies](https://compound.ie/happiness/when-did-you-last-do-something-for-fun/) explores inexpensive starting points. You do not need to find a new hobby to deserve an evening off.
+If trying something different appeals, our [guide to rediscovering hobbies](/life/when-did-you-last-do-something-for-fun/) explores inexpensive starting points. You do not need to find a new hobby to deserve an evening off.
 
 ## Give unfinished work somewhere to wait
 
