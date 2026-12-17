@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 856
+- Published editorial articles and guides: 857
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -801,7 +801,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Workplace stress in Ireland: new study finds job design matters for wellbeing](https://compound.ie/news/workplace-stress-ireland-job-design-wellbeing-2026/)
 - [Your Commute Could Be Costing You 10 Days a Year](https://compound.ie/life/commute-time-ireland-hidden-cost/)
 
-## Sport articles and guides — 82
+## Sport articles and guides — 83
 
 - [Alex Dunne to IndyCar? What could the Irish F2 champion earn in America?](https://compound.ie/sport/formula-1/alex-dunne-indycar-earnings-prize-money-2027/)
 - [Alex Dunne wins F2: how much prize money does the 2026 champion get?](https://compound.ie/sport/formula-1/alex-dunne-f2-champion-prize-money-2026/)
@@ -851,6 +851,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [LIV Golf bankruptcy: Dustin Johnson claims $42.8m as players file for unpaid contracts](https://compound.ie/sport/golf/liv-golf-bankruptcy-player-claims-dustin-johnson/)
 - [Luke Littler earnings in 2026: what his £2.95m darts ranking money means](https://compound.ie/sport/darts/luke-littler-earnings-2026/)
 - [Luke Littler net worth: what is actually known about his money](https://compound.ie/sport/darts/luke-littler-net-worth-2026/)
+- [Man City's auditor BDO admits a £90m error in its own accounts: what it does and doesn't mean](https://compound.ie/sport/football/man-city-auditor-bdo-90m-accounts-error/)
 - [Manchester City and BDO: What the UK Audit Watchdog Is Examining](https://compound.ie/sport/football/manchester-city-auditor-bdo-frc-enquiries-2026/)
 - [Manchester City challenge Premier League ruling as full financial case is published](https://compound.ie/sport/football/manchester-city-appeal-full-premier-league-ruling-december-2026/)
 - [Manchester City's £300m Etihad Campus: Can the Expansion Pay Off?](https://compound.ie/sport/football/manchester-city-etihad-campus-expansion-economics/)
