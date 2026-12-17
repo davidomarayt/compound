@@ -39,9 +39,11 @@
       ],
       "claim_check": "Rates 2.75/2.90/3.15 effective 23 Dec, +25bp, projections 3.1% 2026-27, 2.3% 2028, 2.0% 2029, growth 1.1%/1.4%: ECB press release 17 Dec. Prior MRO 2.15 (pre 17 Jun), 2.40, 2.65 (16 Sep): ECB key rates table. 3.50% Oct 2026 new mortgage rate, 22bp below euro area: CBI retail rates page. Hernandez de Cos start 8 Feb 2027: ECB 14 Dec release. Repayments: own annuity arithmetic, 1.00% margin assumption stated. DIRT rate deliberately not stated (Revenue page not readable this run).",
       "cover": "Commons, Norbert Nagel, ECB HQ 18 Feb 2023, 6400x4271 original, CC BY-SA 4.0, not used elsewhere; looked at before pinning",
-      "pr": null,
-      "commit": null,
-      "live_verified": false
+      "pr": 629,
+      "commit": "3387bff6e9496a84be2a003b9ab3b3411b1b8af6",
+      "live_verified": true,
+      "live_verified_at": "2026-12-17T13:51:00Z",
+      "live_check": "site run 50066903453 (build, deploy, verify-live success); page 200 with canonical, cover JPEG 200 and og/twitter image 200 checked by fetch"
     }
   ],
   "canonical_updates": [
