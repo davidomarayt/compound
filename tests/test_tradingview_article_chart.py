@@ -22,3 +22,21 @@ def test_chart_goes_mid_article_and_skips_short_pieces():
 def test_article_chart_heading_stays_out_of_table_of_contents():
     html = render_tradingview_panel("NVDA", "Nvidia", "compact", "article")
     assert "<h2" not in html and "compound-tv-in-article" in html
+
+
+def test_editorial_chart_symbol_title_and_range():
+    from compound.site.tradingview import render_tradingview_panel
+    html = render_tradingview_panel(
+        "ECONOMICS:EUINTR", "ECB main refinancing rate", "compact", "article",
+        title="ECB main refinancing rate", time_range="60m",
+    )
+    assert 'data-tv-symbol="ECONOMICS:EUINTR"' in html
+    assert 'data-tv-range="60m"' in html
+    assert "ECB main refinancing rate" in html
+    assert "ECONOMICS-EUINTR" in html
+
+
+def test_editorial_chart_rejects_bad_range_and_symbol():
+    from compound.site.tradingview import render_tradingview_panel
+    assert 'data-tv-range' not in render_tradingview_panel("AAPL", "Apple", "compact", "article", time_range="1y;alert(1)")
+    assert render_tradingview_panel("<script>", "x", "compact", "article") == ""

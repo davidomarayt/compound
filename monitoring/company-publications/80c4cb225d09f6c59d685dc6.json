@@ -8,14 +8,14 @@
   "ticker": "KMX",
   "thesis": "CarMax's 14.4% retail unit rebound is price-led (GPU -$74, wholesale GPU -$92) with earnings growth from EPP and SG&A leverage, while CAF income fell 17.7% as provisions rose 26% and CAF expands lower-tier lending (23% of Tier 2 volume vs 11%; Tier 2/3 loans carry ~17% allowance vs ~2.4% Tier 1).",
   "status": "published",
-  "publication_state": "pending_live_verification",
+  "publication_state": "live_verified",
   "publication_kind": "new_analysis",
   "authorization": "Publisher authorised daily company analysis routine (merge and deploy without routine approval).",
   "article_path": "content/wealth/carmax-sales-rebound-margins-lending.md",
   "canonical_url": "https://compound.ie/wealth/carmax-sales-rebound-margins-lending/",
   "profile_url": null,
   "pull_request": "https://github.com/davidomarayt/compound/pull/630",
-  "merge_commit": null,
+  "merge_commit": "f77a3a23eebab42b9f788ad805f15ae0f36f2899",
   "source_urls": [
     "https://www.sec.gov/Archives/edgar/data/1170010/000117001026000114/q3fy27earningsrelease.htm",
     "https://www.sec.gov/Archives/edgar/data/1170010/000117001026000104/kmx-20260831.htm"
@@ -60,5 +60,9 @@
     ]
   },
   "editorial_review_status": "pending",
-  "live_verification": null
+  "live_verification": {
+    "date": "2026-12-17",
+    "site_run": "https://github.com/davidomarayt/compound/actions/runs/50066903453",
+    "checks": "canonical URL 200, og:image (discover webp) 200 and visually checked as the pinned photo, AdSense loader present, no stock page for this ticker; site build, deploy, verify-live and verify-finance-discovery passed (mobile-audit still running at check time)"
+  }
 }
