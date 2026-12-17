@@ -1,6 +1,6 @@
 ---
 title: Who is Dave Limp?
-seo_title: 'Dave Limp: Blue Origin, Amazon Devices and New Glenn'
+seo_title: 'Dave Limp: Blue Origin CEO, Career and Background'
 slug: dave-limp
 pillar: wealth
 canonical_path: /stocks/profile/dave-limp/
@@ -12,8 +12,7 @@ editorial_review_status: pending
 author: Compound Research
 summary: Dave Limp ran Amazon’s devices division before becoming Blue Origin CEO. His tenure spans New Glenn launches, returning
   to flight and the company’s first outside fundraising.
-meta_description: Dave Limp ran Amazon’s devices division before becoming Blue Origin CEO. His tenure spans New Glenn launches,
-  returning to flight and the company’s first outside fundraising.
+meta_description: 'Dave Limp became Blue Origin CEO in December 2023 after leading Amazon''s Devices and Services group. Career timeline from Apple to New Glenn.'
 tags:
 - evergreen
 - ceo-profile

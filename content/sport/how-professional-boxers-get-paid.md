@@ -90,7 +90,7 @@ A guaranteed purse, promoter's event budget, total gate, broadcaster fee and rep
 
 A hypothetical £50,000 (≈ €59,943) purse every three months would amount to £200,000 (≈ €239,771) in annual gross fight income only if all four bouts took place and were paid. Injuries, cancellations and gaps between bookings can disrupt this plan.
 
-For current examples, see the [Cacace vs Ball fight economics](/sport/boxing/anthony-cacace-nick-ball-fight-purse/) and [Fury vs Joshua purse analysis](/sport/boxing/tyson-fury-anthony-joshua-fight-purse/). The illustrations in this guide are educational and do not predict anyone's earnings.
+For current examples, see the [Cacace vs Ball fight economics](/sport/boxing/anthony-cacace-nick-ball-fight-purse/) and [Fury vs Joshua payout and result](/sport/boxing/anthony-joshua-beats-tyson-fury-result-finances/). The illustrations in this guide are educational and do not predict anyone's earnings.
 
 *Cover: The ring at the KSI vs Tommy Fury professional boxing bout in Manchester, 14 October 2023; archival photograph. GhaziTwaissi / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); resized archival photograph, 14 October 2023. [Original photo](https://commons.wikimedia.org/wiki/File:KSI_vs_Fury_during_their_boxing_match.jpg).*
 

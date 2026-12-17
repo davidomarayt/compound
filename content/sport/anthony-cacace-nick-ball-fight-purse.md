@@ -70,6 +70,6 @@ Cacace's and Ball's actual compensation should only be reported when attributabl
 
 ## Related reading
 
-- [Tyson Fury vs Anthony Joshua Prize Money: What Is Confirmed About the Fight Purse?](/sport/boxing/tyson-fury-anthony-joshua-fight-purse/)
+- [Anthony Joshua Beats Tyson Fury: Result, £150m Purse and Fight Finances](/sport/boxing/anthony-joshua-beats-tyson-fury-result-finances/)
 - [Anthony Joshua Beats Tyson Fury: Result, £150m Purse and Fight Finances](/sport/boxing/anthony-joshua-beats-tyson-fury-result-finances/)
 - [Floyd Schofield vs Jose Valenzuela: WBA Sets $150,000 Minimum Purse Bid](/sport/boxing/schofield-valenzuela-wba-purse-bid-2026/)

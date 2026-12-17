@@ -1,6 +1,6 @@
 ---
 title: Who is Brian Moynihan?
-seo_title: 'Brian Moynihan: the bank executive who spent years repairing Bank of America'
+seo_title: 'Brian Moynihan: Bank of America CEO, Career'
 slug: brian-moynihan
 pillar: wealth
 canonical_path: /stocks/profile/brian-moynihan/
@@ -12,8 +12,7 @@ editorial_review_status: pending
 author: Compound Research
 summary: Brian Moynihan took charge in 2010 following the Merrill Lynch and Countrywide deals. His tenure ties the bank’s
   large deposit franchise to a long effort to contain risk and costs.
-meta_description: Brian Moynihan took charge in 2010 following the Merrill Lynch and Countrywide deals. His tenure ties the
-  bank’s large deposit franchise to a long effort to contain risk and costs.
+meta_description: 'Brian Moynihan has been Bank of America''s CEO since January 2010. Career timeline from Fleet to the Countrywide and Merrill Lynch deals and the bank he has run since.'
 tags:
 - evergreen
 - ceo-profile

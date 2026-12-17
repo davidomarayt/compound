@@ -1,6 +1,6 @@
 ---
 title: "Anthony Joshua Beats Tyson Fury: Result, £150m Purse and Fight Finances"
-seo_title: "Joshua Beats Fury: £150m Purse, Result and Fight Finances"
+seo_title: "Fury vs Joshua Payout: How Much Did Each Boxer Make?"
 slug: "anthony-joshua-beats-tyson-fury-result-finances"
 pillar: "sport"
 sport_category: "boxing"
@@ -10,7 +10,7 @@ date: "2026-12-12"
 research_checked: "2026-12-12"
 editorial_review_status: "reviewed"
 summary: "Anthony Joshua beat Tyson Fury by majority decision in Cardiff to win the vacant WBA heavyweight title. The reported £150m combined purse, estimated £75m payday each, Netflix model and ticket economics explained."
-meta_description: "Anthony Joshua beat Tyson Fury on points in Cardiff. See the 116-112 scorecards, reported £150m purse, estimated £75m each and the fight's Netflix finances."
+meta_description: "How much did Fury and Joshua make? Reported £75m each (about €89.8m) from a £150m purse, not officially confirmed. Plus the result, gate and Netflix finances."
 tags: ["news","boxing","anthony-joshua","tyson-fury","fight-purse","boxing-finance","netflix"]
 hero_image_url: "https://upload.wikimedia.org/wikipedia/commons/6/63/Anthony_Joshua.jpg"
 hero_image_alt: "Anthony Joshua at the London Olympic and Paralympic victory parade on 10 September 2012; archival photograph, not the Cardiff fight."
@@ -35,6 +35,8 @@ sources:
 - title: "Cover photograph and licence"
   url: "https://commons.wikimedia.org/wiki/File:Anthony_Joshua.jpg"
 ---
+
+**How much did Joshua and Fury make? Media reports put each boxer's payday at about £75 million (roughly €89.8 million), from a combined purse of about £150 million.** Neither fighter's contract or final payment has been published, so these are reported estimates, not confirmed figures.
 
 **Anthony Joshua defeated Tyson Fury by majority decision in Cardiff on 12 December 2026**, winning the vacant WBA "super" heavyweight title and becoming a three-time world champion. Two judges scored the 12-round contest 116–112 for Joshua; the third scored it 114–114.
 
@@ -113,10 +115,19 @@ Using the ECB reference rate of 11 December 2026, £75 million is approximately 
 ### Was the fight on Netflix pay-per-view?
 No separate pay-per-view purchase was required. The event was streamed as part of Netflix membership.
 
+### How much did Joshua make in his last fight?
+Joshua's last fight was this win over Fury. Reports estimated his payday at about £75 million (about €89.8 million), half of a reported £150 million purse. The contract has not been published.
+
+### How much did Netflix pay for the Fury vs Joshua fight?
+Netflix's payment to the organisers has not been publicly itemised, so no reliable figure exists. The event was part of Netflix membership with no separate pay-per-view charge.
+
+### Did Fury get paid less because he lost?
+The reports describe an even split of the purse, so the result was not reported to change the headline payday. Any contractual bonuses or conditions are private.
+
 ### Did Joshua win a world title?
 Yes. The vacant WBA "super" heavyweight title was on the line, and the victory made Joshua a three-time world champion.
 
-Read Compound's earlier analysis of the [Fury vs Joshua fight purse and financing](/sport/boxing/tyson-fury-anthony-joshua-fight-purse/) for the pre-fight estimates and commercial background.
+This page replaces Compound's earlier pre-fight purse article, which now redirects here. For how purses work in general, see [how professional boxers get paid](/sport/boxing/how-professional-boxers-get-paid/).
 
 *Cover: Anthony Joshua at the London Olympic and Paralympic victory parade on 10 September 2012; archival photograph, not the Cardiff fight. Bill / Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); resized and cropped under the same licence. [Original photograph](https://commons.wikimedia.org/wiki/File:Anthony_Joshua.jpg).*
 

@@ -1,6 +1,6 @@
 ---
 title: Who is Robert Isom?
-seo_title: 'Robert Isom: the operations chief who inherited American Airlines’ merger-era balance sheet'
+seo_title: 'Robert Isom: American Airlines CEO, Career'
 slug: robert-isom
 pillar: wealth
 canonical_path: /stocks/profile/robert-isom/
@@ -12,8 +12,7 @@ editorial_review_status: pending
 author: Compound Research
 summary: Robert Isom helped combine American and US Airways. As CEO he has to make American’s hubs, frequent-flyer programme
   and capital commitments work together.
-meta_description: Robert Isom helped combine American and US Airways. As CEO he has to make American’s hubs, frequent-flyer
-  programme and capital commitments work together.
+meta_description: 'Robert Isom has been American Airlines CEO since 2022, succeeding Doug Parker. His career from US Airways operations chief to the top job.'
 tags:
 - evergreen
 - ceo-profile

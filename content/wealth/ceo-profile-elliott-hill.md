@@ -1,6 +1,6 @@
 ---
 title: Who is Elliott Hill?
-seo_title: 'Elliott Hill: Nike, Jordan and the Wholesale Comeback'
+seo_title: 'Elliott Hill: Nike CEO, Career and Background'
 slug: elliott-hill
 pillar: wealth
 canonical_path: /stocks/profile/elliott-hill/
@@ -12,8 +12,7 @@ editorial_review_status: pending
 author: Compound Research
 summary: Elliott Hill spent more than three decades at Nike before returning as CEO. His job is rebuilding demand through
   sports products and stronger retail distribution.
-meta_description: Elliott Hill spent more than three decades at Nike before returning as CEO. His job is rebuilding demand
-  through sports products and stronger retail distribution.
+meta_description: 'Elliott Hill is Nike''s president and CEO. He returned in October 2024 after retiring in 2020, having spent over three decades at the company. His career timeline and what he is changing.'
 tags:
 - evergreen
 - ceo-profile

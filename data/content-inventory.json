@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-16",
+  "snapshot_date": "2026-12-17",
   "source": "Compound.ie GitHub publishing files",
   "sections": {
     "articles": [
@@ -12449,25 +12449,6 @@
         "status": "published"
       },
       {
-        "title": "Tyson Fury vs Anthony Joshua Prize Money: What Is Confirmed About the Fight Purse?",
-        "url": "/sport/boxing/tyson-fury-anthony-joshua-fight-purse/",
-        "source": "content/sport/tyson-fury-anthony-joshua-fight-purse.md",
-        "kind": "Editorial article / guide",
-        "category": "Sport",
-        "slug": "tyson-fury-anthony-joshua-fight-purse",
-        "date": "2026-12-06",
-        "reviewed": "",
-        "tags": [
-          "news",
-          "boxing",
-          "boxing-finance",
-          "fight-purse",
-          "tyson-fury",
-          "anthony-joshua"
-        ],
-        "status": "published"
-      },
-      {
         "title": "Tyson’s Chicken Earned $1.75 Billion. Can It Carry Beef’s $1.22 Billion Loss?",
         "url": "/wealth/tyson-chicken-beef-segment-profit/",
         "source": "content/wealth/tyson-chicken-beef-segment-profit.md",
@@ -21801,6 +21782,25 @@
           "cso",
           "household-finances",
           "employment"
+        ],
+        "status": "draft"
+      },
+      {
+        "title": "Tyson Fury vs Anthony Joshua Prize Money: What Is Confirmed About the Fight Purse?",
+        "url": "/sport/boxing/tyson-fury-anthony-joshua-fight-purse/",
+        "source": "content/sport/tyson-fury-anthony-joshua-fight-purse.md",
+        "kind": "Editorial article / guide",
+        "category": "Sport",
+        "slug": "tyson-fury-anthony-joshua-fight-purse",
+        "date": "2026-12-06",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "boxing",
+          "boxing-finance",
+          "fight-purse",
+          "tyson-fury",
+          "anthony-joshua"
         ],
         "status": "draft"
       },
