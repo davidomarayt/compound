@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 848 published articles and guides, 69 tools,
+**Included:** 851 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -20,6 +20,7 @@ For the complete register (including 510+ company profiles), open
 - [7 in 10 young adults are considering leaving Ireland — but the migration data tells a more complicated story](https://compound.ie/news/young-people-considering-emigration-ireland-2026/) — **Life**
 - [A 2-Point Rate Shock Could Add Over €200 for One in Five Exposed Mortgage Borrowers](https://compound.ie/news/irish-mortgage-rate-stress-central-bank-2026/) — **Wealth**
 - [A Buddhist monk has begun 12 years on a mountain. What can it teach us about the modern mind?](https://compound.ie/news/12-year-buddhist-retreat-meditation-mental-wellbeing/) — **Life**
+- [Accenture's cash fell $5.4bn in one quarter. Is it buying growth it can't make?](https://compound.ie/wealth/accenture-acquisitions-cash-net-debt/) — **Wealth**
 - [Adobe's Creativity slowdown: what AI is and isn't doing to Photoshop](https://compound.ie/wealth/adobe-creativity-ai-photoshop-slowdown/) — **Wealth**
 - [Adobe's FY2027 targets: ARR growth slows to about 3% as Creativity goes flat](https://compound.ie/wealth/adobe-fy2027-guidance-arr-creativity-buybacks/) — **Wealth**
 - [Aer Lingus strike on 23 December: what is confirmed, and what you can claim](https://compound.ie/news/aer-lingus-strike-christmas-flights-ireland-december-2026/) — **Wealth**
@@ -129,6 +130,7 @@ For the complete register (including 510+ company profiles), open
 - [Canva Now Lets Users Turn Off Generative AI. Could More Choice Be Good for Its Business?](https://compound.ie/wealth/canva-ai-controls-opt-out-creator-economics/) — **Wealth**
 - [Canva's $37.5 Million Rework Estimate: What It Means for an AI Software Budget](https://compound.ie/wealth/canva-rework-cost-ai-software-budget/) — **Wealth**
 - [Capital Gains Tax in Ireland: How Much CGT Do You Pay?](https://compound.ie/wealth/capital-gains-tax-ireland/) — **Wealth**
+- [CarMax's sales are rebounding. Lower prices and riskier loans are doing part of the work](https://compound.ie/wealth/carmax-sales-rebound-margins-lending/) — **Wealth**
 - [Casey's profit is rising, but fuel supplied half the gain. How repeatable is that?](https://compound.ie/wealth/caseys-fuel-margin-inside-store-profit/) — **Wealth**
 - [Caterpillar Earnings: Why the Margin Matters More Than the Sales Headline](https://compound.ie/wealth/caterpillar-margin-growth/) — **Wealth**
 - [CEG vs SRESS in Ireland: which solar export route fits your project?](https://compound.ie/wealth/ceg-vs-sress-ireland/) — **Wealth**
@@ -386,6 +388,7 @@ For the complete register (including 510+ company profiles), open
 - [Lansoprazole: what if my capsule or tablet looks different?](https://compound.ie/health/medicines/lansoprazole/) — **Health**
 - [LEGO has the cash for a €1 billion factory. What will Portugal have to deliver?](https://compound.ie/wealth/lego-portugal-capacity/) — **Wealth**
 - [LEGO's Las Vegas F1 Race Was a Marketing Spectacle. Can the 2027 Sets Convert It Into Sales?](https://compound.ie/wealth/lego-formula-one-las-vegas-race-2027-product-licensing-economics/) — **Wealth**
+- [Lennar missed its own fourth-quarter guidance. How long can volume-first homebuilding fund itself?](https://compound.ie/wealth/lennar-guidance-miss-margins-cash/) — **Wealth**
 - [Leopardstown Christmas Festival 2026 Prize Money: What Do the Winners Get?](https://compound.ie/sport/business/leopardstown-christmas-festival-prize-money-2026/) — **Sport**
 - [Li Auto Is Earning More per Car Again. Can It Sell Enough of Them?](https://compound.ie/wealth/li-auto-pricing-mix-deliveries-cash-flow/) — **Wealth**
 - [Life for a 100-Year Life: Connection, Purpose and Ordinary Days](https://compound.ie/life/happiness-for-a-100-year-life/) — **Life**

@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 848
+- Published editorial articles and guides: 851
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -121,12 +121,13 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 640
+## Wealth articles and guides — 643
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
 - [40,000 squishy toys stopped at Irish border: what to check before Christmas](https://compound.ie/news/ireland-squishy-toys-ccpc-warning-refund-rights-2026/)
 - [A 2-Point Rate Shock Could Add Over €200 for One in Five Exposed Mortgage Borrowers](https://compound.ie/news/irish-mortgage-rate-stress-central-bank-2026/)
+- [Accenture's cash fell $5.4bn in one quarter. Is it buying growth it can't make?](https://compound.ie/wealth/accenture-acquisitions-cash-net-debt/)
 - [Adobe's Creativity slowdown: what AI is and isn't doing to Photoshop](https://compound.ie/wealth/adobe-creativity-ai-photoshop-slowdown/)
 - [Adobe's FY2027 targets: ARR growth slows to about 3% as Creativity goes flat](https://compound.ie/wealth/adobe-fy2027-guidance-arr-creativity-buybacks/)
 - [Aer Lingus strike on 23 December: what is confirmed, and what you can claim](https://compound.ie/news/aer-lingus-strike-christmas-flights-ireland-december-2026/)
@@ -216,6 +217,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Canva Now Lets Users Turn Off Generative AI. Could More Choice Be Good for Its Business?](https://compound.ie/wealth/canva-ai-controls-opt-out-creator-economics/)
 - [Canva's $37.5 Million Rework Estimate: What It Means for an AI Software Budget](https://compound.ie/wealth/canva-rework-cost-ai-software-budget/)
 - [Capital Gains Tax in Ireland: How Much CGT Do You Pay?](https://compound.ie/wealth/capital-gains-tax-ireland/)
+- [CarMax's sales are rebounding. Lower prices and riskier loans are doing part of the work](https://compound.ie/wealth/carmax-sales-rebound-margins-lending/)
 - [Casey's profit is rising, but fuel supplied half the gain. How repeatable is that?](https://compound.ie/wealth/caseys-fuel-margin-inside-store-profit/)
 - [Caterpillar Earnings: Why the Margin Matters More Than the Sales Headline](https://compound.ie/wealth/caterpillar-margin-growth/)
 - [CEG vs SRESS in Ireland: which solar export route fits your project?](https://compound.ie/wealth/ceg-vs-sress-ireland/)
@@ -396,6 +398,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Lands' End expects $321m of annual profit. Why is adjusted profit near zero?](https://compound.ie/wealth/lands-end-inventory-brand-profit/)
 - [LEGO has the cash for a €1 billion factory. What will Portugal have to deliver?](https://compound.ie/wealth/lego-portugal-capacity/)
 - [LEGO's Las Vegas F1 Race Was a Marketing Spectacle. Can the 2027 Sets Convert It Into Sales?](https://compound.ie/wealth/lego-formula-one-las-vegas-race-2027-product-licensing-economics/)
+- [Lennar missed its own fourth-quarter guidance. How long can volume-first homebuilding fund itself?](https://compound.ie/wealth/lennar-guidance-miss-margins-cash/)
 - [Li Auto Is Earning More per Car Again. Can It Sell Enough of Them?](https://compound.ie/wealth/li-auto-pricing-mix-deliveries-cash-flow/)
 - [Life Insurance Ireland 2026: Costs, Cover, Policy Types and How Much You Need](https://compound.ie/wealth/life-insurance-ireland/)
 - [Lilly Has Earned Its Last Jardiance Sales Milestone. What Growth Remains?](https://compound.ie/wealth/lilly-jardiance-milestone-revenue/)
