@@ -1,10 +1,10 @@
 # Compound company review queue
 
-Checked: 2026-12-16
+Checked: 2026-12-17
 
 - 502 saved profiles checked against structural and issuer rules.
-- 354 existing company articles; 243 mapped to monitored issuers.
-- 353 pending review items; 12 recorded decisions.
+- 362 existing company articles; 248 mapped to monitored issuers.
+- 361 pending review items; 12 recorded decisions.
 
 This is a review queue, not a claim that every figure or source has been independently verified.
 The existing SEC monitor updates company datasets. This job never edits or publishes articles.
@@ -117,6 +117,14 @@ Files: `content/wealth/ceo-profile-tim-sweeney.md`
 
 ### UNMAPPED · article_mapping · medium
 
+ID: `20e024766db099c0e9fb4f75`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/canva-cora-ai-upgrades-restructure-growth.md`
+
+### UNMAPPED · article_mapping · medium
+
 ID: `22f61eb2c07d128d93b56315`
 
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
@@ -146,6 +154,14 @@ ID: `27ca71738244b4131630f27c`
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
 
 Files: `content/wealth/ceo-profile-david-zaslav.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `27e4de17f6d04fb8efef0652`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-dave-limp.md`
 
 ### UNMAPPED · article_mapping · medium
 
@@ -226,6 +242,14 @@ ID: `4e11667e2c3a6c64f79d5a12`
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
 
 Files: `content/wealth/revolut-lithuania-credit-card-pricing.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `4f4d777d40e40e4482ec7115`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-robert-isom.md`
 
 ### UNMAPPED · article_mapping · medium
 
@@ -317,6 +341,14 @@ Files: `content/wealth/anduril-hd-hyundai-asv-alpha-navy-procurement-economics.m
 
 ### UNMAPPED · article_mapping · medium
 
+ID: `61927068777f44976ee91694`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/ceo-profile-ali-ghodsi.md`
+
+### UNMAPPED · article_mapping · medium
+
 ID: `626de0fea6d130269990b2b9`
 
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
@@ -349,14 +381,6 @@ Files: `content/wealth/canva-ai-controls-opt-out-creator-economics.md`
 
 ### UNMAPPED · article_mapping · medium
 
-ID: `64a7391f1d29b7bbe605e33c`
-
-Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
-
-Files: `content/wealth/ceo-profile-ali-ghodsi.md`
-
-### UNMAPPED · article_mapping · medium
-
 ID: `677891ef339081c7c2cc7088`
 
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
@@ -378,14 +402,6 @@ ID: `69e3350d92b48150ecccb7f5`
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
 
 Files: `content/wealth/bj-membership-margin-capex.md`
-
-### UNMAPPED · article_mapping · medium
-
-ID: `6d2a5b3e88e740fbfb4b18eb`
-
-Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
-
-Files: `content/wealth/ceo-profile-dave-limp.md`
 
 ### UNMAPPED · article_mapping · medium
 
@@ -474,6 +490,14 @@ ID: `86f591b7d64f5978774c93ff`
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
 
 Files: `content/wealth/openai-dots-plus-retention-compute-economics.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `882adf1857b8d5b7f4500259`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/carmax-sales-rebound-margins-lending.md`
 
 ### UNMAPPED · article_mapping · medium
 
@@ -693,14 +717,6 @@ Files: `content/wealth/openai-healthcare-api-economics.md`
 
 ### UNMAPPED · article_mapping · medium
 
-ID: `bfbf2be90eba3a892584e249`
-
-Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
-
-Files: `content/wealth/ceo-profile-robert-isom.md`
-
-### UNMAPPED · article_mapping · medium
-
 ID: `c0e501323bdf16e0772aab90`
 
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
@@ -762,6 +778,14 @@ ID: `d9203f80acc37a775464c0e8`
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
 
 Files: `content/wealth/wealthfront-cash-fees-investment-mix.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `d9ccefac8a2ecc16a32c94d8`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/openai-skydive-cost-pro-plans-hourly-price.md`
 
 ### UNMAPPED · article_mapping · medium
 
@@ -1475,6 +1499,26 @@ Files: `content/wealth/airbnb-bookings-free-cash-flow.md`, `content/earnings-pro
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/abnb-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-05
 
+### ACN · article_review · low
+
+ID: `461ecfb37b8a8ade21a97409`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/accenture-acquisitions-cash-net-debt.md`, `content/earnings-profiles/acn.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm · FY FY2026 · period end 2026-08-31 · filed 2026-10-16
+
+### ADBE · article_review · low
+
+ID: `358b671f6b5384bd906abefb`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/adobe-creativity-ai-photoshop-slowdown.md`, `content/earnings-profiles/adbe.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm · FY FY2026 · period end 2026-11-27 · filed 2026-12-09
+
 ### ADBE · article_review · low
 
 ID: `47c33fb20cfc5d3287ffbdf6`
@@ -1659,6 +1703,14 @@ Files: `content/wealth/anthropic-claude-auto-connect-enterprise-adoption.md`, `c
 
 ### ANT · article_review · low
 
+ID: `22d7c0d7c56ea640c54a77c6`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/anthropic-43000-agents-5300-employees-ant-compute-cost.md`, `content/earnings-profiles/ant.json`
+
+### ANT · article_review · low
+
 ID: `342b53f3b403a5506097ee22`
 
 Baseline consistency review of this article against the saved company results and its original sources.
@@ -1831,7 +1883,7 @@ Saved evidence: https://www.sec.gov/Archives/edgar/data/12927/000162828026067508
 
 ### BAC · article_review · low
 
-ID: `131e817d0f7b93b5e9a7a39f`
+ID: `c7fd701ce0c67cd0d0143b7b`
 
 Baseline consistency review of this article against the saved company results and its original sources.
 
@@ -1871,7 +1923,7 @@ Saved evidence: https://www.sec.gov/Archives/edgar/data/2012383/0001193125264470
 
 ### BRK-B · article_review · low
 
-ID: `f5d99ec35a2f42ae1ea63c4e`
+ID: `8d54a71ee4948a2457cb225d`
 
 Baseline consistency review of this article against the saved company results and its original sources.
 
@@ -2429,6 +2481,16 @@ Files: `content/wealth/ceo-profile-henrique-braun.md`, `content/earnings-profile
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/21344/000162828026067844/ko-20261002.htm · Q3 FY2026 · period end 2026-10-02 · filed 2026-10-28
 
+### LEN · article_review · low
+
+ID: `5830ae9c5548716c5f297db3`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/lennar-guidance-miss-margins-cash.md`, `content/earnings-profiles/len.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm · FY FY2026 · period end 2026-11-30 · filed 2026-12-16
+
 ### LLY · article_review · low
 
 ID: `1a295c965d62a83f2db785f6`
@@ -2456,6 +2518,16 @@ ID: `8321046bdc741abb70c62bf2`
 Baseline consistency review of this article against the saved company results and its original sources.
 
 Files: `content/wealth/lilly-deal-charges-earnings.md`, `content/earnings-profiles/lly.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-29
+
+### LLY · article_review · low
+
+ID: `9e0f819e927a133045070ea8`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/lilly-dividend-increase-30-billion-buyback.md`, `content/earnings-profiles/lly.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-29
 
@@ -2531,7 +2603,7 @@ Saved evidence: https://www.sec.gov/Archives/edgar/data/1048286/0001048286260000
 
 ### MCD · article_review · low
 
-ID: `f548658c277be3fd5bc4d438`
+ID: `5529d730e642f07c1e781b4e`
 
 Baseline consistency review of this article against the saved company results and its original sources.
 
@@ -2731,21 +2803,21 @@ Saved evidence: https://www.sec.gov/Archives/edgar/data/1065280/0001065280260002
 
 ### NKE · article_review · low
 
-ID: `a4be7bf8f09e94fb04d16bee`
+ID: `3b3e42e4e2e3c6c8e710453f`
 
 Baseline consistency review of this article against the saved company results and its original sources.
 
-Files: `content/wealth/nike-margin-demand-turnaround.md`, `content/earnings-profiles/nke.json`
+Files: `content/wealth/ceo-profile-elliott-hill.md`, `content/earnings-profiles/nke.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/320187/000032018726000193/nke-20260831.htm · Q1 FY2027 · period end 2026-08-31 · filed 2026-10-02
 
 ### NKE · article_review · low
 
-ID: `d4da9fcea9e546ac9987d326`
+ID: `a4be7bf8f09e94fb04d16bee`
 
 Baseline consistency review of this article against the saved company results and its original sources.
 
-Files: `content/wealth/ceo-profile-elliott-hill.md`, `content/earnings-profiles/nke.json`
+Files: `content/wealth/nike-margin-demand-turnaround.md`, `content/earnings-profiles/nke.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/320187/000032018726000193/nke-20260831.htm · Q1 FY2027 · period end 2026-08-31 · filed 2026-10-02
 
@@ -3091,7 +3163,7 @@ Saved evidence: https://www.sec.gov/Archives/edgar/data/100493/00001004932600007
 
 ### TTWO · article_review · low
 
-ID: `6493d41b21c868fcc9c0c854`
+ID: `a9edd142778e53d4bc565e47`
 
 Baseline consistency review of this article against the saved company results and its original sources.
 
