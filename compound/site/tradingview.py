@@ -76,3 +76,56 @@ def render_tradingview_panel(symbol: str, company_name: str = "", variant: str =
         'if you buy a paid TradingView plan, at no extra cost to you)</span></p>'
         '</section>'
     )
+
+
+# Banner creatives supplied by the TradingView Partner Program (300x250 + 2x, 728x90 + 2x).
+# Only shown on investing, stock and company articles, always labelled as sponsored.
+BANNER_TAGS = frozenset({"stocks", "investing", "company-research", "mag8-analysis"})
+
+
+def banner_eligible(tags: list[str] | tuple[str, ...], *, automated_earnings: bool = False,
+                    private_company: bool = False) -> bool:
+    """Markets/company/wealth-investing articles only; earnings pages already carry a chart panel."""
+    if automated_earnings or private_company:
+        return False
+    return bool(BANNER_TAGS.intersection(tags or ()))
+
+
+def render_tradingview_banner(position: str, symbol: str = "") -> str:
+    """Sponsored banner markup. position: "mid" (300x250) or "end" (728x90 on wider screens)."""
+    if position not in {"mid", "end"}:
+        return ""
+    url = tradingview_affiliate_url(symbol) if symbol else ""
+    url = url or f"https://www.tradingview.com/?aff_id={TRADINGVIEW_AFFILIATE_ID}"
+    base = "/static/images/ads/tradingview-"
+    square = (f'<img src="{base}300x250.jpg" srcset="{base}300x250.jpg 1x, {base}600x500.jpg 2x" '
+              'width="300" height="250" loading="lazy" decoding="async" alt="TradingView: the fastest way to follow markets. Launch Chart.">')
+    if position == "mid":
+        picture = square
+    else:
+        picture = (f'<picture><source media="(min-width: 760px)" '
+                   f'srcset="{base}728x90.jpg 1x, {base}1456x180.jpg 2x" width="728" height="90">'
+                   f'{square}</picture>')
+    return (
+        f'<aside class="tv-banner tv-banner-{position}" aria-label="Sponsored: TradingView">'
+        '<p class="tv-banner-label">Sponsored</p>'
+        f'<a href="{escape(url, quote=True)}" target="_blank" rel="sponsored noopener nofollow">{picture}</a>'
+        '<p class="tv-banner-disclosure">Affiliate link: Compound.ie may earn a commission if you buy a paid '
+        'TradingView plan, at no extra cost to you.</p></aside>'
+    )
+
+
+def insert_mid_banner(body: str, banner: str) -> str:
+    """Place the banner after the ~40% paragraph, never next to another aside, and never in short pieces."""
+    import re as _re
+    ends = [m.end() for m in _re.finditer(r"</p>", body, _re.IGNORECASE)]
+    if len(ends) < 6 or not banner:
+        return body
+    lo, hi, target = len(body) * 0.30, len(body) * 0.65, len(body) * 0.42
+    ok = [p for p in ends[2:] if lo <= p <= hi
+          and not _re.match(r"\s*<(aside|figure|table)", body[p:p + 20], _re.IGNORECASE)
+          and not body[max(0, p - 400):p].count("</aside>")]
+    if not ok:
+        return body
+    at = min(ok, key=lambda p: abs(p - target))
+    return body[:at] + banner + body[at:]
