@@ -2,33 +2,37 @@
   "cik": 723254,
   "company": "Cintas",
   "latest": {
-    "accession": "0000723254-26-000047",
-    "filed": "2026-10-07",
-    "form": "10-Q",
-    "fp": "Q1",
     "fy": 2027,
+    "fp": "Q2",
+    "period_end": "2026-11-30",
+    "filed": "2026-12-17",
+    "form": "8-K",
+    "accession": "0000723254-26-000052",
+    "source": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000052/ex992026-11x30.htm",
+    "notes": [
+      "Second-quarter fiscal 2027 (three months ended 30 November 2026) figures are from Cintas's 17 December 2026 earnings release (exhibit to Form 8-K), presented as unaudited; the Form 10-Q has not yet been filed.",
+      "GAAP figures only; adjusted diluted EPS (excluding UniFirst transaction expenses) and company guidance are not used."
+    ],
     "metrics": {
-      "diluted_eps": {
-        "current": 1.36,
-        "prior_year": 1.2,
-        "tag": "EarningsPerShareDiluted",
-        "unit": "USD/shares"
+      "revenue": {
+        "current": 3066067000,
+        "prior_year": 2799992000,
+        "unit": "USD",
+        "tag": "SEC Exhibit reported GAAP revenue"
       },
       "net_income": {
-        "current": 551711000,
-        "prior_year": 491140000,
-        "tag": "NetIncomeLoss",
-        "unit": "USD"
+        "current": 549476000,
+        "prior_year": 495343000,
+        "unit": "USD",
+        "tag": "SEC Exhibit reported GAAP net_income"
       },
-      "revenue": {
-        "current": 3013981000,
-        "prior_year": 2718122000,
-        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
-        "unit": "USD"
+      "diluted_eps": {
+        "current": 1.36,
+        "prior_year": 1.21,
+        "unit": "USD/shares",
+        "tag": "SEC Exhibit reported GAAP diluted_eps"
       }
-    },
-    "period_end": "2026-08-31",
-    "source": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000047/ctas-20260831.htm"
+    }
   },
   "periods": [
     {
@@ -59,9 +63,42 @@
       },
       "period_end": "2026-08-31",
       "source": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000047/ctas-20260831.htm"
+    },
+    {
+      "fy": 2027,
+      "fp": "Q2",
+      "period_end": "2026-11-30",
+      "filed": "2026-12-17",
+      "form": "8-K",
+      "accession": "0000723254-26-000052",
+      "source": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000052/ex992026-11x30.htm",
+      "notes": [
+        "Second-quarter fiscal 2027 (three months ended 30 November 2026) figures are from Cintas's 17 December 2026 earnings release (exhibit to Form 8-K), presented as unaudited; the Form 10-Q has not yet been filed.",
+        "GAAP figures only; adjusted diluted EPS (excluding UniFirst transaction expenses) and company guidance are not used."
+      ],
+      "metrics": {
+        "revenue": {
+          "current": 3066067000,
+          "prior_year": 2799992000,
+          "unit": "USD",
+          "tag": "SEC Exhibit reported GAAP revenue"
+        },
+        "net_income": {
+          "current": 549476000,
+          "prior_year": 495343000,
+          "unit": "USD",
+          "tag": "SEC Exhibit reported GAAP net_income"
+        },
+        "diluted_eps": {
+          "current": 1.36,
+          "prior_year": 1.21,
+          "unit": "USD/shares",
+          "tag": "SEC Exhibit reported GAAP diluted_eps"
+        }
+      }
     }
   ],
   "source_type": "US SEC XBRL; no analyst estimates",
   "ticker": "CTAS",
-  "updated": "2026-10-10"
+  "updated": "2026-12-17"
 }

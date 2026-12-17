@@ -2,33 +2,37 @@
   "cik": 320187,
   "company": "Nike, Inc.",
   "latest": {
-    "accession": "0000320187-26-000193",
-    "filed": "2026-10-02",
-    "form": "10-Q",
-    "fp": "Q1",
     "fy": 2027,
+    "fp": "Q2",
+    "period_end": "2026-11-30",
+    "filed": "2026-12-17",
+    "form": "8-K",
+    "accession": "0000320187-26-000222",
+    "source": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
+    "notes": [
+      "Second-quarter fiscal 2027 (three months ended 30 November 2026) figures are from Nike's 17 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the Form 10-Q has not yet been filed.",
+      "GAAP figures only; currency-neutral revenue, adjusted EPS and company guidance are not used."
+    ],
     "metrics": {
-      "diluted_eps": {
-        "current": 0.48,
-        "prior_year": 0.49,
-        "tag": "EarningsPerShareDiluted",
-        "unit": "USD/shares"
+      "revenue": {
+        "current": 11023000000,
+        "prior_year": 12427000000,
+        "unit": "USD",
+        "tag": "SEC Exhibit reported GAAP revenue"
       },
       "net_income": {
-        "current": 712000000,
-        "prior_year": 727000000,
-        "tag": "NetIncomeLoss",
-        "unit": "USD"
+        "current": 543000000,
+        "prior_year": 792000000,
+        "unit": "USD",
+        "tag": "SEC Exhibit reported GAAP net_income"
       },
-      "revenue": {
-        "current": 11213000000,
-        "prior_year": 11720000000,
-        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
-        "unit": "USD"
+      "diluted_eps": {
+        "current": 0.37,
+        "prior_year": 0.53,
+        "unit": "USD/shares",
+        "tag": "SEC Exhibit reported GAAP diluted_eps"
       }
-    },
-    "period_end": "2026-08-31",
-    "source": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000193/nke-20260831.htm"
+    }
   },
   "periods": [
     {
@@ -59,9 +63,42 @@
       },
       "period_end": "2026-08-31",
       "source": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000193/nke-20260831.htm"
+    },
+    {
+      "fy": 2027,
+      "fp": "Q2",
+      "period_end": "2026-11-30",
+      "filed": "2026-12-17",
+      "form": "8-K",
+      "accession": "0000320187-26-000222",
+      "source": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
+      "notes": [
+        "Second-quarter fiscal 2027 (three months ended 30 November 2026) figures are from Nike's 17 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the Form 10-Q has not yet been filed.",
+        "GAAP figures only; currency-neutral revenue, adjusted EPS and company guidance are not used."
+      ],
+      "metrics": {
+        "revenue": {
+          "current": 11023000000,
+          "prior_year": 12427000000,
+          "unit": "USD",
+          "tag": "SEC Exhibit reported GAAP revenue"
+        },
+        "net_income": {
+          "current": 543000000,
+          "prior_year": 792000000,
+          "unit": "USD",
+          "tag": "SEC Exhibit reported GAAP net_income"
+        },
+        "diluted_eps": {
+          "current": 0.37,
+          "prior_year": 0.53,
+          "unit": "USD/shares",
+          "tag": "SEC Exhibit reported GAAP diluted_eps"
+        }
+      }
     }
   ],
   "source_type": "US SEC XBRL; no analyst estimates",
   "ticker": "NKE",
-  "updated": "2026-10-11"
+  "updated": "2026-12-17"
 }

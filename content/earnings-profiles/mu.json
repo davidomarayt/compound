@@ -2,33 +2,37 @@
   "cik": 723125,
   "company": "Micron Technology",
   "latest": {
-    "accession": "0000723125-26-000023",
-    "filed": "2026-10-09",
-    "form": "10-K",
-    "fp": "FY",
-    "fy": 2026,
+    "fy": 2027,
+    "fp": "Q1",
+    "period_end": "2026-12-03",
+    "filed": "2026-12-17",
+    "form": "8-K",
+    "accession": "0000723125-26-000042",
+    "source": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+    "notes": [
+      "First-quarter fiscal 2027 (quarter ended 3 December 2026) figures are from Micron's 17 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the Form 10-Q has not yet been filed. Prior-year comparisons are the quarter ended 27 November 2025.",
+      "GAAP figures only; non-GAAP net income and EPS and company guidance are not used."
+    ],
     "metrics": {
-      "diluted_eps": {
-        "current": 74.33,
-        "prior_year": 7.59,
-        "tag": "EarningsPerShareDiluted",
-        "unit": "USD/shares"
+      "revenue": {
+        "current": 63613000000,
+        "prior_year": 13643000000,
+        "unit": "USD",
+        "tag": "SEC Exhibit reported GAAP revenue"
       },
       "net_income": {
-        "current": 84969000000,
-        "prior_year": 8539000000,
-        "tag": "NetIncomeLoss",
-        "unit": "USD"
+        "current": 47211000000,
+        "prior_year": 5240000000,
+        "unit": "USD",
+        "tag": "SEC Exhibit reported GAAP net_income"
       },
-      "revenue": {
-        "current": 133188000000,
-        "prior_year": 37378000000,
-        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
-        "unit": "USD"
+      "diluted_eps": {
+        "current": 41.19,
+        "prior_year": 4.6,
+        "unit": "USD/shares",
+        "tag": "SEC Exhibit reported GAAP diluted_eps"
       }
-    },
-    "period_end": "2026-09-03",
-    "source": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+    }
   },
   "periods": [
     {
@@ -117,9 +121,42 @@
       },
       "period_end": "2026-09-03",
       "source": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+    },
+    {
+      "fy": 2027,
+      "fp": "Q1",
+      "period_end": "2026-12-03",
+      "filed": "2026-12-17",
+      "form": "8-K",
+      "accession": "0000723125-26-000042",
+      "source": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+      "notes": [
+        "First-quarter fiscal 2027 (quarter ended 3 December 2026) figures are from Micron's 17 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the Form 10-Q has not yet been filed. Prior-year comparisons are the quarter ended 27 November 2025.",
+        "GAAP figures only; non-GAAP net income and EPS and company guidance are not used."
+      ],
+      "metrics": {
+        "revenue": {
+          "current": 63613000000,
+          "prior_year": 13643000000,
+          "unit": "USD",
+          "tag": "SEC Exhibit reported GAAP revenue"
+        },
+        "net_income": {
+          "current": 47211000000,
+          "prior_year": 5240000000,
+          "unit": "USD",
+          "tag": "SEC Exhibit reported GAAP net_income"
+        },
+        "diluted_eps": {
+          "current": 41.19,
+          "prior_year": 4.6,
+          "unit": "USD/shares",
+          "tag": "SEC Exhibit reported GAAP diluted_eps"
+        }
+      }
     }
   ],
   "source_type": "US SEC XBRL; no analyst estimates",
   "ticker": "MU",
-  "updated": "2026-10-11"
+  "updated": "2026-12-17"
 }
