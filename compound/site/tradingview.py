@@ -8,6 +8,11 @@ from __future__ import annotations
 from html import escape
 import re
 
+# TradingView Partner Program ID (publisher's own, 17 December 2026).
+# Only used on the visible "open in TradingView" text link with a disclosure;
+# the embedded widget's own attribution link must stay organic per the partner rules.
+TRADINGVIEW_AFFILIATE_ID = "1177835"
+
 
 def render_tradingview_panel(symbol: str, company_name: str = "", variant: str = "compact") -> str:
     """Return progressive-enhancement markup without blocking external scripts.
@@ -32,6 +37,7 @@ def render_tradingview_panel(symbol: str, company_name: str = "", variant: str =
         "Historical market prices, separate from the SEC financial results above."
     )
     url = "https://www.tradingview.com/symbols/" + ticker.replace(":", "-") + "/"
+    aff_url = url + "?aff_id=" + TRADINGVIEW_AFFILIATE_ID
     return (
         f'<section class="compound-tv-panel compound-tv-{variant}" '
         f'data-compound-tradingview data-tv-symbol="{safe_ticker}" data-tv-variant="{variant}" '
@@ -52,5 +58,9 @@ def render_tradingview_panel(symbol: str, company_name: str = "", variant: str =
         f'<a href="{url}" target="_blank" rel="noopener nofollow">'
         f'{name} ({safe_ticker}) chart</a> by TradingView. '
         'TradingView branding and market-data attribution remain visible.</p>'
+        f'<p class="compound-tv-affiliate"><a href="{escape(aff_url, quote=True)}" target="_blank" '
+        f'rel="sponsored noopener">Open the full {safe_ticker} chart on TradingView</a> '
+        '<span class="compound-tv-disclosure">(affiliate link: Compound.ie may earn a commission '
+        'if you buy a paid TradingView plan, at no extra cost to you)</span></p>'
         '</section>'
     )

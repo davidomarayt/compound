@@ -250,3 +250,12 @@ Research based on pre-IPO disclosures.
     assert 'name="robots" content="noindex,follow"' in previous
     assert "<loc>https://example.test/stocks/ant/</loc>" in sitemap
     assert "<loc>https://example.test/companies/anthropic/</loc>" not in sitemap
+
+
+def test_tradingview_affiliate_link_is_disclosed_and_widget_credit_stays_organic():
+    html = render_tradingview_panel("AAPL", "Apple", "advanced")
+    assert 'href="https://www.tradingview.com/symbols/AAPL/?aff_id=1177835"' in html
+    assert 'rel="sponsored noopener"' in html
+    assert "affiliate link" in html
+    credit = html.split('tradingview-widget-copyright">', 1)[1].split("</div>", 1)[0]
+    assert "aff_id" not in credit
