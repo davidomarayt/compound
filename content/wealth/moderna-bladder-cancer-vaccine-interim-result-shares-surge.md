@@ -11,8 +11,8 @@ research_checked: '2026-12-17'
 editorial_review_status: pending
 author: Compound Research
 social: {enabled: false}
-summary: Moderna shares rose as much as about 40% before the US open on 17 December after Moderna and Merck said a Phase 2 bladder cancer trial of their personalised vaccine passed an interim check. No results were published. Here is what was announced, what was not, and what it means for a stock already up about 670% in 2026.
-meta_description: Moderna stock jumped up to about 40% premarket after the INTerpath-005 bladder cancer vaccine interim result. What was announced, what was not, and what to watch next.
+summary: Moderna shares spiked more than 40% before the US open on 17 December, then settled about 15% higher, after Moderna and Merck said a Phase 2 bladder cancer trial of their personalised vaccine passed an interim check. No results were published. Here is what was announced, what was not, and what it means for a stock already up about 670% in 2026.
+meta_description: Moderna stock spiked over 40% premarket, then settled about 15% higher, after the INTerpath-005 bladder cancer vaccine interim result. What was announced, what was not, and what to watch next.
 tags: [wealth, news, stocks, company-research, mrna, stock-mrna, moderna, merck, mrk, cancer-vaccine, biotech, clinical-trials]
 image: /static/images/evergreen/moderna-bladder-cancer-vaccine-interim-surge.jpg
 social_image: /static/images/evergreen/moderna-bladder-cancer-vaccine-interim-surge.jpg
@@ -28,15 +28,15 @@ sources:
   url: https://finance.yahoo.com/healthcare/articles/merck-moderna-announce-phase-2-114500833.html
 - title: INTerpath-005 on ClinicalTrials.gov (NCT06305767)
   url: https://clinicaltrials.gov/study/NCT06305767
-- title: Stock Analysis report on the premarket move, 17 December 2026
-  url: https://stockanalysis.com/news/moderna-merck-cancer-vaccine-bladder-cancer-trial/
+- title: Nasdaq.com MRNA quote, 17 December 2026
+  url: https://www.nasdaq.com/market-activity/stocks/mrna
 - title: Moderna — IR Insights, Phase 3 INTerpath-001 topline results, 19 August 2026
   url: https://www.modernatx.com/ir-insights-phase-3-intesmeran
 - title: Moderna Form 10-Q for the quarter ended 30 September 2026
   url: https://www.sec.gov/Archives/edgar/data/1682852/000168285226000197/mrna-20260930.htm
 ---
 
-Moderna shares jumped as much as about 40% in premarket trading on 17 December, and were up about 30% at 7:33 a.m. New York time, after Moderna and Merck said a Phase 2 bladder cancer trial of their personalised cancer vaccine had passed an early check. Premarket moves are thin and can reverse once the market opens, so treat the exact figure with care.
+Moderna shares spiked to about $319 in premarket trading on 17 December, more than 40% above the previous close, after Moderna and Merck said a Phase 2 bladder cancer trial of their personalised cancer vaccine had passed an early check. Most of that spike faded once the US market opened: at 9:47 a.m. New York time the shares traded at about $253, up about 14.6% on the 16 December close of $220.83 (Nasdaq quote).
 
 The announcement is real and the direction is good. But the companies did not release a single efficacy number, so the move is a bet on what has not been shown yet.
 
@@ -76,17 +76,17 @@ Each dose is made from a sample of the patient's own tumour. It carries mRNA ins
 
 Moderna was already the best-performing stock in the S&P 500 in 2026, up about **670%** to the 14 December close, as covered in our [best-performing S&P 500 stocks of 2026](/wealth/best-performing-sp500-stocks-2026/) article. Much of that rise followed the 19 August Phase 3 melanoma announcement, which also gave no detailed efficacy figures at the time.
 
-Moderna's third-quarter 2026 results, in its [10-Q](https://www.sec.gov/Archives/edgar/data/1682852/000168285226000197/mrna-20260930.htm), showed revenue of $1.31 billion and net income of $162 million, so the business is only just back in profit. A further 30% to 40% on a trial update with no numbers means the price now reflects a lot of hope about the cancer programme.
+Moderna's third-quarter 2026 results, in its [10-Q](https://www.sec.gov/Archives/edgar/data/1682852/000168285226000197/mrna-20260930.htm), showed revenue of $1.31 billion and net income of $162 million, so the business is only just back in profit. A jump of about 15% on a trial update with no numbers, after a rise of roughly 670% already this year, means the price reflects a lot of hope about the cancer programme.
 
-Merck also rose, about 5% premarket, a much smaller move than Moderna's.
+Merck also rose, about 5% premarket, a much smaller move than Moderna's. We have not checked Merck's price after the open.
 
 ## What to watch
 
 1. **The final INTerpath-005 analysis**, where disease-free survival is tested formally. No date has been given.
 2. **Detailed data** from the melanoma Phase 3 and, eventually, this trial at a medical meeting.
 3. **Regulatory filings.** None of the sources above reports an approval, and a decision would need far more than an interim signal.
-4. **Whether the premarket gain holds** after the US open. A move this size on a headline without data can fade.
+4. **Whether the gain holds.** The premarket spike has already faded from about $319 to about $253, which shows how a headline without data can move a stock both ways.
 
 This article is for information, not investment advice. For the company's background, see our profile of [Moderna CEO Stéphane Bancel](/stocks/profile/stephane-bancel/) and the [MRNA stock page](/stocks/mrna/).
 
-*Share price moves are premarket figures reported by Stock Analysis at 7:33 a.m. ET on 17 December 2026, checked at publication. Trial details come from the joint Merck and Moderna release and ClinicalTrials.gov.*
+*Prices: Nasdaq.com quote at 9:47 a.m. ET on 17 December 2026 ($253.07, +$32.24, +14.6%), consistent with Yahoo Finance chart data (previous close $220.83, premarket high about $319). Prices move continuously and these are a snapshot. Trial details come from the joint Merck and Moderna release and ClinicalTrials.gov.*
