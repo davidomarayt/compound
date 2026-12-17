@@ -311,7 +311,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Government considers extending petrol and diesel excise cuts into spring](https://compound.ie/news/petrol-diesel-excise-cuts-ev-costs-ireland/)
 - [GTA 6 Release: How Many Copies Could It Sell and What Does It Mean for TTWO?](https://compound.ie/wealth/ttwo-gta-6-entertainment-launch-revenue/)
 - [Guidewire’s $1.7bn deal points to $85m of expected ARR. What must it deliver?](https://compound.ie/wealth/guidewire-hyperexponential-acquisition-economics/)
-- [Has Harvey Norman Been Hacked? What We Know About the Website Outage, and What to Do If You Ordered](https://compound.ie/wealth/harvey-norman-website-down-hacked-what-we-know/)
+- [Has Harvey Norman Been Hacked? Reports of a Cyber Incident, What Is Confirmed and What to Do If You Ordered](https://compound.ie/wealth/harvey-norman-website-down-hacked-what-we-know/)
 - [Health Insurance in Ireland: Costs, Cover & How to Choose a Plan](https://compound.ie/wealth/health-insurance-ireland/)
 - [Health insurance prices are rising — but some plan benefits are being cut](https://compound.ie/news/health-insurance-price-rises-benefit-cuts-ireland/)
 - [HealthEquity's growth leans on interest yields. How exposed is it to lower rates?](https://compound.ie/wealth/healthequity-hsa-cash-yield-repricing/)
