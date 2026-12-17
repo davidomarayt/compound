@@ -8,14 +8,14 @@
   "ticker": "ACN",
   "thesis": "Accenture's cash fell from $12.83bn to $7.39bn in Q1 FY27: $4.59bn of acquisitions (Dragos/runZero closed in the quarter per newsroom) and $2.81bn of buybacks and dividends against $0.78bn FCF; it moved from ~$2.7bn net cash to ~$3.6bn net debt while FY27 guidance leaves ~$1.9bn of FCF after the $9.5bn capital return.",
   "status": "published",
-  "publication_state": "pending_live_verification",
+  "publication_state": "live_verified",
   "publication_kind": "new_analysis",
   "authorization": "Publisher authorised daily company analysis routine (merge and deploy without routine approval).",
   "article_path": "content/wealth/accenture-acquisitions-cash-net-debt.md",
   "canonical_url": "https://compound.ie/wealth/accenture-acquisitions-cash-net-debt/",
   "profile_url": "https://compound.ie/stocks/acn/",
   "pull_request": "https://github.com/davidomarayt/compound/pull/630",
-  "merge_commit": null,
+  "merge_commit": "f77a3a23eebab42b9f788ad805f15ae0f36f2899",
   "source_urls": [
     "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
     "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000057/acn-20261130.htm",
@@ -63,5 +63,9 @@
     ]
   },
   "editorial_review_status": "pending",
-  "live_verification": null
+  "live_verification": {
+    "date": "2026-12-17",
+    "site_run": "https://github.com/davidomarayt/compound/actions/runs/50066903453",
+    "checks": "canonical URL 200, og:image (discover webp) 200 and visually checked as the pinned photo, AdSense loader present, stock-page backlink present; site build, deploy, verify-live and verify-finance-discovery passed (mobile-audit still running at check time)"
+  }
 }

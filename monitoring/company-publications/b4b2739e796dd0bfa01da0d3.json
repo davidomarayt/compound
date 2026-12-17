@@ -8,14 +8,14 @@
   "ticker": "LEN",
   "thesis": "Lennar missed its own September Q4 guidance (orders 15,954 vs 19,500-20,500; gross margin 14.4% pre-impairment vs 15.5-16.0%), guides Q1 to ~11% gross margin and ~11% SG&A, and homebuilding cash fell $2.15bn in a year while finished homes/WIP rose 20% and it returned $1.42bn.",
   "status": "published",
-  "publication_state": "pending_live_verification",
+  "publication_state": "live_verified",
   "publication_kind": "new_analysis",
   "authorization": "Publisher authorised daily company analysis routine (merge and deploy without routine approval).",
   "article_path": "content/wealth/lennar-guidance-miss-margins-cash.md",
   "canonical_url": "https://compound.ie/wealth/lennar-guidance-miss-margins-cash/",
   "profile_url": "https://compound.ie/stocks/len/",
   "pull_request": "https://github.com/davidomarayt/compound/pull/630",
-  "merge_commit": null,
+  "merge_commit": "f77a3a23eebab42b9f788ad805f15ae0f36f2899",
   "source_urls": [
     "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm",
     "https://www.sec.gov/Archives/edgar/data/920760/000162828026062287/ex991-2026831x8kq3.htm",
@@ -61,5 +61,9 @@
     ]
   },
   "editorial_review_status": "pending",
-  "live_verification": null
+  "live_verification": {
+    "date": "2026-12-17",
+    "site_run": "https://github.com/davidomarayt/compound/actions/runs/50066903453",
+    "checks": "canonical URL 200, og:image (discover webp) 200 and visually checked as the pinned photo, AdSense loader present, stock-page backlink present; site build, deploy, verify-live and verify-finance-discovery passed (mobile-audit still running at check time)"
+  }
 }
