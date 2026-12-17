@@ -4,7 +4,7 @@ title: "Irish energy prices fell in November. Why are they still 15.7% above las
 pillar: "wealth"
 canonical_path: "/news/irish-inflation-november-2026/"
 date: "2026-11-30"
-research_checked: "2026-11-30"
+research_checked: "2026-12-17"
 publication_status: "published"
 editorial_review_status: "pending"
 author: "Compound Research"
@@ -18,12 +18,14 @@ image_alt: "Fuel pumps at a Kenmare forecourt in May 2024."
 image_credit: "Steven Brown, Forecourt of a Texaco fuel station, Kenmare / Geograph. CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/). Archival photograph, 2 May 2024. Resized and cropped under the same licence."
 image_source: "https://commons.wikimedia.org/wiki/File:Forecourt_of_a_Texaco_fuel_station,_Kenmare_-_geograph.org.uk_-_7764121.jpg"
 require_pinned_hero: true
-sources: [{"title": "CSO, November 2026 HICP flash estimate", "url": "https://www.cso.ie/en/csolatestnews/pressreleases/2026pressreleases/pressstatement-flashestimatefortheharmonisedindexofconsumerpricesnovember2026/"}, {"title": "CSO, final October 2026 consumer price release", "url": "https://www.cso.ie/en/releasesandpublications/ep/p-cpi/consumerpriceindexoctober2026/"}]
+sources: [{"title": "CSO, November 2026 HICP flash estimate", "url": "https://www.cso.ie/en/csolatestnews/pressreleases/2026pressreleases/pressstatement-flashestimatefortheharmonisedindexofconsumerpricesnovember2026/"}, {"title": "CSO, final October 2026 consumer price release", "url": "https://www.cso.ie/en/releasesandpublications/ep/p-cpi/consumerpriceindexoctober2026/"}, {"title": "CSO, Consumer Price Index November 2026 (final CPI and HICP, 10 December 2026)", "url": "https://www.cso.ie/en/releasesandpublications/ep/p-cpi/consumerpriceindexnovember2026/"}]
 ---
 
 Energy prices in Ireland fell an estimated 1.5% between October and November, yet remained 15.7% above November last year. For a household trying to make sense of a cheaper fill-up and a more expensive winter, the difference is the comparison date.
 
 The [CSO's estimate issued on 30 November](https://www.cso.ie/en/csolatestnews/pressreleases/2026pressreleases/pressstatement-flashestimatefortheharmonisedindexofconsumerpricesnovember2026/) puts annual Irish inflation on the harmonised EU measure at 4.0%, down from October's final 4.2%. Across all items, prices fell 0.5% from October. The preliminary November figures can still change. Ireland's final HICP results are due with the November Consumer Price Index release on 10 December.
+
+<p><strong>17 December 2026 update:</strong> The CSO's <a href="https://www.cso.ie/en/releasesandpublications/ep/p-cpi/consumerpriceindexnovember2026/">final November release</a> (10 December 2026) revised the headline HICP figures: prices rose <strong>4.1%</strong> in the year to November (flash estimate 4.0%) and fell <strong>0.3%</strong> in the month (flash −0.5%). The national CPI measure, which includes mortgage interest, rose 4.2% in the year. The CSO release does not restate the HICP energy, food and services aggregates, so the component rows and the €200 energy illustration below still use the 30 November flash estimates.</p>
 
 ## Following the same €200 of energy across two winters
 
