@@ -1,6 +1,6 @@
 # Compound.ie — Master Content and Title Register
 
-Snapshot: 2026-12-16 | Source: publishing branch
+Snapshot: 2026-12-17 | Source: publishing branch
 
 PURPOSE: Check this register before creating a new article, guide or calculator. Search by exact title, keyword, synonym and reader intent. If the topic is already answered, update its canonical page instead of publishing an SEO duplicate.
 
@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 842
+- Published editorial articles and guides: 841
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -16,7 +16,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - Main hubs: 25
 - Public-company directory profiles: 515
 - Private-company directory profiles: 12
-- Draft or unpublished editorial files: 2
+- Draft or unpublished editorial files: 3
 
 ## Health articles and guides — 100
 
@@ -788,7 +788,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Workplace stress in Ireland: new study finds job design matters for wellbeing](https://compound.ie/news/workplace-stress-ireland-job-design-wellbeing-2026/)
 - [Your Commute Could Be Costing You 10 Days a Year](https://compound.ie/life/commute-time-ireland-hidden-cost/)
 
-## Sport articles and guides — 81
+## Sport articles and guides — 80
 
 - [Alex Dunne to IndyCar? What could the Irish F2 champion earn in America?](https://compound.ie/sport/formula-1/alex-dunne-indycar-earnings-prize-money-2027/)
 - [Alex Dunne wins F2: how much prize money does the 2026 champion get?](https://compound.ie/sport/formula-1/alex-dunne-f2-champion-prize-money-2026/)
@@ -863,7 +863,6 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Sports stocks: publicly traded companies behind football, F1 and live sport](https://compound.ie/sport/business/publicly-traded-sports-stocks/)
 - [Super Bowl 2027 Prize Money: How Much Will Winning and Losing Players Get?](https://compound.ie/sport/american-football/super-bowl-2027-player-prize-money/)
 - [Tennis prize money rankings 2026: ATP and WTA highest earners](https://compound.ie/sport/tennis/tennis-prize-money-rankings-2026/)
-- [Tyson Fury vs Anthony Joshua Prize Money: What Is Confirmed About the Fight Purse?](https://compound.ie/sport/boxing/tyson-fury-anthony-joshua-fight-purse/)
 - [UFC 335 Prize Money: How Much Did Each Fighter Earn?](https://compound.ie/sport/mma/ufc-335-fighter-payouts-oliveira-lopes/)
 - [Visa Enters Professional Cycling With Red Bull–BORA–hansgrohe Deal](https://compound.ie/sport/business/visa-red-bull-bora-hansgrohe-sponsorship-2027/)
 - [What Were Ireland’s Biggest Sports Search Trends in 2026? Google’s Top 10 Revealed](https://compound.ie/sport/football/most-searched-sports-ireland-2026/)
@@ -1655,11 +1654,12 @@ These are generated directory profiles, not individually written evergreen artic
 - [Stripe Private Company Research](https://compound.ie/companies/stripe/)
 - [Valve Private Company Research](https://compound.ie/companies/valve/)
 
-## Draft / unpublished content — 2
+## Draft / unpublished content — 3
 
 Excluded from the published count.
 
 - Irish Wages Rose 3.7% — Exactly Matching Inflation. What Does That Mean for Your Pay? | content/wealth/irish-wages-inflation-q3-2026.md
+- Tyson Fury vs Anthony Joshua Prize Money: What Is Confirmed About the Fight Purse? | content/sport/tyson-fury-anthony-joshua-fight-purse.md
 - UFC 335 Total Fighter Earnings: Estimated Payouts Including Bonuses | content/sport/ufc-335-total-fighter-earnings-bonuses.md
 
 ## Duplicate-prevention procedure

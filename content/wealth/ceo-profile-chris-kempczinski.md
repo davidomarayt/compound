@@ -1,6 +1,6 @@
 ---
 title: Who is Chris Kempczinski?
-seo_title: 'Chris Kempczinski: the consumer brands executive running McDonald’s franchise system'
+seo_title: 'Chris Kempczinski: McDonald''s CEO, Career and Role'
 slug: chris-kempczinski
 pillar: wealth
 canonical_path: /stocks/profile/chris-kempczinski/
@@ -12,8 +12,7 @@ editorial_review_status: pending
 author: Compound Research
 summary: Chris Kempczinski moved from consumer goods to McDonald’s and now has to make affordable meals and profitable franchise
   restaurants coexist.
-meta_description: Chris Kempczinski moved from consumer goods to McDonald’s and now has to make affordable meals and profitable
-  franchise restaurants coexist.
+meta_description: 'Chris Kempczinski has been McDonald''s CEO since November 2019 and chair since 2024. Career timeline from joining in 2015 and how he works with franchisees.'
 tags:
 - evergreen
 - ceo-profile

@@ -1,6 +1,6 @@
 ---
 title: Who is Strauss Zelnick?
-seo_title: 'Strauss Zelnick: Take-Two, GTA VI and the Economics of Games'
+seo_title: 'Strauss Zelnick: Take-Two CEO, Career and Background'
 slug: strauss-zelnick
 pillar: wealth
 canonical_path: /stocks/profile/strauss-zelnick/
@@ -12,8 +12,7 @@ editorial_review_status: pending
 author: Compound Research
 summary: Strauss Zelnick came from film, music and private equity. His tenure at Take-Two shows how a publisher earns from
   launches, online play and a portfolio of studios.
-meta_description: Strauss Zelnick came from film, music and private equity. His tenure at Take-Two shows how a publisher earns
-  from launches, online play and a portfolio of studios.
+meta_description: 'Strauss Zelnick is chairman and CEO of Take-Two Interactive, the publisher behind Rockstar Games, 2K and Zynga. His path from film and music to Grand Theft Auto VI.'
 tags:
 - evergreen
 - ceo-profile

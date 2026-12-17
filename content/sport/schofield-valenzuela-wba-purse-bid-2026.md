@@ -95,6 +95,6 @@ No. These are the minimum allocations implied by the minimum bid. A higher winni
 
 ## Related reading
 
-- [Tyson Fury vs Anthony Joshua Prize Money: What Is Confirmed About the Fight Purse?](/sport/boxing/tyson-fury-anthony-joshua-fight-purse/)
+- [Anthony Joshua Beats Tyson Fury: Result, £150m Purse and Fight Finances](/sport/boxing/anthony-joshua-beats-tyson-fury-result-finances/)
 - [Anthony Joshua Beats Tyson Fury: Result, £150m Purse and Fight Finances](/sport/boxing/anthony-joshua-beats-tyson-fury-result-finances/)
 - [Anthony Cacace vs Nick Ball: Belfast fight purse, tickets and boxing economics](/sport/boxing/anthony-cacace-nick-ball-fight-purse/)

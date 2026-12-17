@@ -1,6 +1,6 @@
 ---
 title: Who is Ali Ghodsi?
-seo_title: 'Ali Ghodsi: Databricks, Apache Spark and the Lakehouse'
+seo_title: 'Ali Ghodsi: Databricks CEO, Background and Career'
 slug: ali-ghodsi
 pillar: wealth
 canonical_path: /stocks/profile/ali-ghodsi/
@@ -12,8 +12,7 @@ editorial_review_status: pending
 author: Compound Research
 summary: Ali Ghodsi helped commercialise Apache Spark and built Databricks into an enterprise data and AI business. Its economics
   depend on what customers can run and govern through one platform.
-meta_description: Ali Ghodsi helped commercialise Apache Spark and built Databricks into an enterprise data and AI business.
-  Its economics depend on what customers can run and govern through one platform.
+meta_description: 'Ali Ghodsi is co-founder and CEO of Databricks. From his research on distributed systems and Apache Spark to the 2023 MosaicML deal, here is his career timeline.'
 tags:
 - evergreen
 - ceo-profile

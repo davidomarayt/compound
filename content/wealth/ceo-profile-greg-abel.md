@@ -1,6 +1,6 @@
 ---
 title: Who is Greg Abel?
-seo_title: 'Greg Abel: Berkshire Hathaway, Energy and the Buffett Succession'
+seo_title: 'Greg Abel: Berkshire Hathaway CEO, Career and Role'
 slug: greg-abel
 pillar: wealth
 canonical_path: /stocks/profile/greg-abel/
@@ -12,8 +12,7 @@ editorial_review_status: pending
 author: Compound Research
 summary: Greg Abel spent decades in the utility business and ran Berkshire’s non-insurance companies before taking over from
   Warren Buffett in January 2026.
-meta_description: Greg Abel spent decades in the utility business and ran Berkshire’s non-insurance companies before taking
-  over from Warren Buffett in January 2026.
+meta_description: 'Greg Abel succeeded Warren Buffett as Berkshire Hathaway CEO on 1 January 2026. His career from CalEnergy to running Berkshire''s non-insurance businesses.'
 tags:
 - evergreen
 - ceo-profile
