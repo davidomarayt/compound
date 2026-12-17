@@ -5,7 +5,7 @@ slug: best-performing-sp500-stocks-2026
 pillar: wealth
 canonical_path: /wealth/best-performing-sp500-stocks-2026/
 date: '2026-12-16'
-research_checked: '2026-12-16'
+research_checked: '2026-12-17'
 draft: false
 publication_status: published
 editorial_review_status: pending
@@ -91,6 +91,8 @@ Moderna and SharkNinja fit none of these themes, which is part of what makes the
 **The cancer vaccine that changed the story.** On 19 August, Moderna and Merck announced that their personalised mRNA cancer therapy, intismeran autogene, given with Merck's Keytruda, met its main goal in a Phase 3 melanoma trial. Patients whose melanoma had been surgically removed stayed free of recurrence for longer than with Keytruda alone, and the treatment also lengthened the time before cancer spread to distant organs. The companies described it as the first positive Phase 3 result for an mRNA-based cancer therapy.
 
 **A return to profit.** On 6 November Moderna reported third-quarter revenue of **$1.3 billion**, up **29%**, and GAAP net income of **$0.2 billion**, or **$0.38 per share**. It raised its 2026 revenue growth outlook to **15%–25%**, from up to 10%, and reported US approval of mFLUSIVA, its fifth approved product.
+
+**Update, 17 December:** Moderna and Merck said a Phase 2 trial of the same vaccine in bladder cancer, INTerpath-005, passed a pre-set interim check. No efficacy figures were released. Moderna shares spiked to about $319 before the US open, then settled lower. At 9:47 a.m. New York time they traded at about $253, up about 14.6% from the 16 December close of $220.83 (Nasdaq quote). The 670% figure above is to the 14 December close and does not include this move. Read the full story: [what was announced and what was not](/wealth/moderna-bladder-cancer-vaccine-interim-result-shares-surge/).
 
 **What to watch:** the August announcement did not include detailed efficacy figures, and those will come at a medical meeting. Much of Moderna's new value rests on a therapy that is not yet approved. See our profile of [Moderna CEO Stéphane Bancel](/stocks/profile/stephane-bancel/) and the [MRNA stock page](/stocks/mrna/).
 
