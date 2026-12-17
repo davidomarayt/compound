@@ -61,7 +61,6 @@
    </div>
  </nav>
  {% endif %}
- {% if tv_banner_end %}{{ tv_banner_end|safe }}{% endif %}
  {% if not preview %}{% with slot=adsense.slots.article_bottom, name="article-bottom" %}{% include "_ad.html" %}{% endwith %}{% endif %}
  </div></div>
 </article>

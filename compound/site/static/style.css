@@ -2336,10 +2336,3 @@ input,select,textarea,button{max-width:100%}
 .share-more {background:#6b6b6b}
 .share-link:hover,.share-link:focus-visible {opacity:.85}
 @media print {.share-row {display:none}}
-
-/* TradingView sponsored banners (investing and company articles only) */
-.tv-banner{margin:32px auto;max-width:728px;text-align:center}
-.tv-banner-label{margin:0 0 6px;font:600 11px/1 var(--sans, system-ui);letter-spacing:.08em;text-transform:uppercase;color:var(--muted, #5c6f66)}
-.tv-banner a{display:inline-block;line-height:0;border:1px solid var(--line, #d9e2dc)}
-.tv-banner img{display:block;max-width:100%;height:auto}
-.tv-banner-disclosure{margin:6px 0 0;font-size:12px;line-height:1.4;color:var(--muted, #5c6f66)}

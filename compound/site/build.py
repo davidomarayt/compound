@@ -2057,9 +2057,7 @@ def build_site(settings: Settings) -> dict:
         pia_sponsorships=pia_tracker["sponsorships"],
         complete_fee_count=pia_tracker["complete_fee_count"]))
 
-    from compound.site.tradingview import (
-        banner_eligible, insert_mid_banner, render_tradingview_banner, tradingview_affiliate_url,
-    )
+    from compound.site.tradingview import tradingview_affiliate_url
     tag_map: dict[str, list[Article]] = {}
     for a in articles:
         is_automated_earnings = "automated-earnings" in a.tags
@@ -2100,12 +2098,6 @@ def build_site(settings: Settings) -> dict:
                 context["article_body"] = insert_article_tool_cta(
                     context["article_body"], linked_tools[0], env, a.pillar
                 )
-            if banner_eligible(a.tags, automated_earnings=is_automated_earnings,
-                               private_company=context["stock_is_private"]):
-                tv_symbol = profile[2] if profile else ""
-                context["article_body"] = insert_mid_banner(
-                    context["article_body"], render_tradingview_banner("mid", tv_symbol))
-                context["tv_banner_end"] = render_tradingview_banner("end", tv_symbol)
             _write(article_path, env.get_template(article_template(a)).render(
                 **context, related=recommendations, linked_tools=linked_tools))
             if not a.series_id:
