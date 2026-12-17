@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 841 published articles and guides, 69 tools,
+**Included:** 844 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -61,6 +61,7 @@ For the complete register (including 510+ company profiles), open
 - [Anthropic Opens Its Internal Risk Review: How Investors Can Assess the Disclosure](https://compound.ie/wealth/anthropic-risk-review-disclosure-governance/) — **Wealth**
 - [Anthropic Rebuilt Its Messages API in Rust: What a 70% CPU Cut Does, and Does Not, Mean for ANT](https://compound.ie/wealth/anthropic-messages-api-rust-migration-serving-cost-economics/) — **Wealth**
 - [Anthropic retired Claude Sonnet 4.5 yesterday. Why the cheaper replacement is not a third cheaper](https://compound.ie/wealth/anthropic-sonnet-4-5-retirement-migration-economics/) — **Wealth**
+- [Anthropic Runs 43,000 AI Agents for 5,300 Staff. Where That Shows Up in ANT's Costs](https://compound.ie/wealth/anthropic-43000-agents-5300-employees-ant-compute-cost/) — **Wealth**
 - [Anthropic to Join Nasdaq-100 as CoreWeave Is Dropped in December Reshuffle](https://compound.ie/news/anthropic-nasdaq-100-inclusion-float-cap/) — **Wealth**
 - [Anthropic Wants Claude to Work During Meetings. Will That Reduce the Follow-Up?](https://compound.ie/wealth/anthropic-claude-meetings-live-work-enterprise-economics/) — **Wealth**
 - [Anthropic Wants Outside Evaluators Inside Every Big AI Lab by Law. What ANT Holders Should Weigh](https://compound.ie/wealth/anthropic-embedded-evaluators-policy-principles-ant-oversight-cost/) — **Wealth**
@@ -123,6 +124,7 @@ For the complete register (including 510+ company profiles), open
 - [Can Xbox grow again while Microsoft sells fewer consoles?](https://compound.ie/wealth/microsoft-xbox-content-recovery/) — **Wealth**
 - [Can You Live in Northern Ireland and Work in the Republic? Tax, PRSI and Childcare](https://compound.ie/wealth/live-in-northern-ireland-work-in-republic-ireland/) — **Wealth**
 - [Can't Pay an Energy Bill? Ireland's Winter Protections and Repayment Rules](https://compound.ie/news/energy-bill-arrears-ireland-cant-pay/) — **Wealth**
+- [Canva Cut 22% of Roles and Launched Cora. Can AI Turn Free Users Into Paying Ones?](https://compound.ie/wealth/canva-cora-ai-upgrades-restructure-growth/) — **Wealth**
 - [Canva Now Lets Users Turn Off Generative AI. Could More Choice Be Good for Its Business?](https://compound.ie/wealth/canva-ai-controls-opt-out-creator-economics/) — **Wealth**
 - [Canva's $37.5 Million Rework Estimate: What It Means for an AI Software Budget](https://compound.ie/wealth/canva-rework-cost-ai-software-budget/) — **Wealth**
 - [Capital Gains Tax in Ireland: How Much CGT Do You Pay?](https://compound.ie/wealth/capital-gains-tax-ireland/) — **Wealth**
@@ -680,6 +682,7 @@ For the complete register (including 510+ company profiles), open
 - [What did Lilly gain by accepting a lower Mounjaro price in China?](https://compound.ie/wealth/lilly-mounjaro-china-reimbursement/) — **Wealth**
 - [What does an eight-minute AI support call cost with OpenAI?](https://compound.ie/wealth/openai-voice-standby-cost/) — **Wealth**
 - [What does Nvidia’s $2.94 billion warranty reserve tell investors?](https://compound.ie/wealth/nvidia-warranty-reserve/) — **Wealth**
+- [What Does OpenAI's Skydive Cost? About $4.60 an Hour on Every Pro Plan, and Ten Times That on Fastest](https://compound.ie/wealth/openai-skydive-cost-pro-plans-hourly-price/) — **Wealth**
 - [What Happens If You Die Without a Will in Ireland?](https://compound.ie/wealth/what-happens-if-you-die-without-a-will-ireland/) — **Wealth**
 - [What Happens If You Put More Than €12,000 Into a PIA?](https://compound.ie/wealth/pia-over-12000-limit/) — **Wealth**
 - [What Happens to a PIA When Someone Dies?](https://compound.ie/wealth/pia-death-inheritance-ireland/) — **Wealth**

@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 841
+- Published editorial articles and guides: 844
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -121,7 +121,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 633
+## Wealth articles and guides — 636
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -157,6 +157,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Anthropic Opens Its Internal Risk Review: How Investors Can Assess the Disclosure](https://compound.ie/wealth/anthropic-risk-review-disclosure-governance/)
 - [Anthropic Rebuilt Its Messages API in Rust: What a 70% CPU Cut Does, and Does Not, Mean for ANT](https://compound.ie/wealth/anthropic-messages-api-rust-migration-serving-cost-economics/)
 - [Anthropic retired Claude Sonnet 4.5 yesterday. Why the cheaper replacement is not a third cheaper](https://compound.ie/wealth/anthropic-sonnet-4-5-retirement-migration-economics/)
+- [Anthropic Runs 43,000 AI Agents for 5,300 Staff. Where That Shows Up in ANT's Costs](https://compound.ie/wealth/anthropic-43000-agents-5300-employees-ant-compute-cost/)
 - [Anthropic to Join Nasdaq-100 as CoreWeave Is Dropped in December Reshuffle](https://compound.ie/news/anthropic-nasdaq-100-inclusion-float-cap/)
 - [Anthropic Wants Claude to Work During Meetings. Will That Reduce the Follow-Up?](https://compound.ie/wealth/anthropic-claude-meetings-live-work-enterprise-economics/)
 - [Anthropic Wants Outside Evaluators Inside Every Big AI Lab by Law. What ANT Holders Should Weigh](https://compound.ie/wealth/anthropic-embedded-evaluators-policy-principles-ant-oversight-cost/)
@@ -210,6 +211,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Can Xbox grow again while Microsoft sells fewer consoles?](https://compound.ie/wealth/microsoft-xbox-content-recovery/)
 - [Can You Live in Northern Ireland and Work in the Republic? Tax, PRSI and Childcare](https://compound.ie/wealth/live-in-northern-ireland-work-in-republic-ireland/)
 - [Can't Pay an Energy Bill? Ireland's Winter Protections and Repayment Rules](https://compound.ie/news/energy-bill-arrears-ireland-cant-pay/)
+- [Canva Cut 22% of Roles and Launched Cora. Can AI Turn Free Users Into Paying Ones?](https://compound.ie/wealth/canva-cora-ai-upgrades-restructure-growth/)
 - [Canva Now Lets Users Turn Off Generative AI. Could More Choice Be Good for Its Business?](https://compound.ie/wealth/canva-ai-controls-opt-out-creator-economics/)
 - [Canva's $37.5 Million Rework Estimate: What It Means for an AI Software Budget](https://compound.ie/wealth/canva-rework-cost-ai-software-budget/)
 - [Capital Gains Tax in Ireland: How Much CGT Do You Pay?](https://compound.ie/wealth/capital-gains-tax-ireland/)
@@ -617,6 +619,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [What did Lilly gain by accepting a lower Mounjaro price in China?](https://compound.ie/wealth/lilly-mounjaro-china-reimbursement/)
 - [What does an eight-minute AI support call cost with OpenAI?](https://compound.ie/wealth/openai-voice-standby-cost/)
 - [What does Nvidia’s $2.94 billion warranty reserve tell investors?](https://compound.ie/wealth/nvidia-warranty-reserve/)
+- [What Does OpenAI's Skydive Cost? About $4.60 an Hour on Every Pro Plan, and Ten Times That on Fastest](https://compound.ie/wealth/openai-skydive-cost-pro-plans-hourly-price/)
 - [What Happens If You Die Without a Will in Ireland?](https://compound.ie/wealth/what-happens-if-you-die-without-a-will-ireland/)
 - [What Happens If You Put More Than €12,000 Into a PIA?](https://compound.ie/wealth/pia-over-12000-limit/)
 - [What Happens to a PIA When Someone Dies?](https://compound.ie/wealth/pia-death-inheritance-ireland/)
