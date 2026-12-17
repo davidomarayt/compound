@@ -19,6 +19,29 @@
         "tiktok infinite scroll"
       ],
       "note": "RTE blocks AI access, not used. Fine breakdown by DSA article (Euronews only) deliberately left out as single-source."
+    },
+    {
+      "title": "ECB Raises Interest Rates in December 2026: What It Costs Irish Tracker Mortgages",
+      "canonical_url": "https://compound.ie/news/ecb-raises-interest-rates-december-2026/",
+      "kind": "news",
+      "trigger": "https://www.rte.ie/news/business/2026/1217/1603160-ecb-interest-rates/ (also TheJournal.ie, Irish Times, 17 Dec 2026)",
+      "sources": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+        "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+        "https://www.centralbank.ie/statistics/data-and-analysis/credit-and-banking-statistics/retail-interest-rates"
+      ],
+      "search_queries_checked": [
+        "ecb interest rate (suggests: ecb interest rate hike, ecb interest rates mortgage, ecb interest rate decision)",
+        "ecb rate decision",
+        "ecb december (suggests: ecb december interest rate hike)",
+        "tracker mortgage ecb (suggests: tracker mortgage ecb rate)"
+      ],
+      "claim_check": "Rates 2.75/2.90/3.15 effective 23 Dec, +25bp, projections 3.1% 2026-27, 2.3% 2028, 2.0% 2029, growth 1.1%/1.4%: ECB press release 17 Dec. Prior MRO 2.15 (pre 17 Jun), 2.40, 2.65 (16 Sep): ECB key rates table. 3.50% Oct 2026 new mortgage rate, 22bp below euro area: CBI retail rates page. Hernandez de Cos start 8 Feb 2027: ECB 14 Dec release. Repayments: own annuity arithmetic, 1.00% margin assumption stated. DIRT rate deliberately not stated (Revenue page not readable this run).",
+      "cover": "Commons, Norbert Nagel, ECB HQ 18 Feb 2023, 6400x4271 original, CC BY-SA 4.0, not used elsewhere; looked at before pinning",
+      "pr": null,
+      "commit": null,
+      "live_verified": false
     }
   ],
   "canonical_updates": [
@@ -52,6 +75,11 @@
       "published": 0,
       "canonical_updates": 1,
       "note": "Public sector pay page updated with the agreed 2026-2029 deal ahead of the 18 Dec ratification result. Left for later runs: ECB decision (announced 13:15 Dublin today). Rejected: Hernandez de Cos ECB appointment (no household angle), ESRI/corporate tax and AI bubble warnings (macro, weak demand), BPFI build times (weak demand), energy support fund unspent and energy hikes warning (no new primary figures; Flogas covered), EU summit, UK stories, Salesforce/Nvidia/Micron analyst pieces, transfer rumours (no checkable money)."
+    },
+    {
+      "run": "12:31",
+      "published": 1,
+      "note": "Waited for the 13:15 ECB decision and published the rate rise with tracker worked examples. Rejected: motor tax disc bill (existing canonical already covers passage, Oireachtas stages unchanged), Moderna trial jump (medical trial claims and intraday price not verifiable from primary sources; MRNA profile exists), Dealz/Poundland sale and Uniphar/TouchStore CCPC clearance (weak Irish search demand), Amazon AWS and other MarketWatch analyst pieces (opinion, no primary data), Bank of England/Norway rates, UK water and UK stories (not Irish household), EU Eurobarometer/farm energy/sanctions (no household angle), sport items (no checkable money). Scanner schedule had not run since 08:32 UTC; dispatched by hand at 12:32 UTC."
     }
   ]
 }
