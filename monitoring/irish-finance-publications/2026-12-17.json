@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-17",
+  "timezone": "Europe/Dublin",
+  "edition": "morning",
+  "news_search_cutoff": "2026-12-17T13:30:00+00:00",
+  "maximum_new_articles": 3,
+  "selected_new_articles": 1,
+  "confirmed_live_new_articles": 1,
+  "canonical_updates": 0,
+  "unused_slots": 2,
+  "status": "published_verified_live",
+  "source_review": {
+    "required_files_checked": [
+      "AGENTS.md",
+      "EDITORIAL_TOPIC_INDEX.md",
+      "CONTENT_INVENTORY.md",
+      "data/content-inventory.json"
+    ],
+    "concurrency_checked": [
+      "open PR #621 (public sector pay deal canonical update, news scanner)",
+      "merged PRs 16-17 Dec",
+      "16 Dec Irish money ledger",
+      "Flogas increase already published 16 Dec"
+    ],
+    "excluded": [
+      "ESRI Quarterly Economic Commentary Winter 2026 / Budget 2027 distributional special article: verified from ESRI PDFs, held because no accurate recent photo of the subject could be found under the cover policy",
+      "BPFI Q3 2026 housing report (completions, mover-purchaser share 18%): secondary (RTE) only, primary report not read, no accurate photo",
+      "Flogas January 2027 price rise: already published 16 Dec",
+      "Climate Action Plan 2026/27: gov.ie primary not reachable"
+    ]
+  },
+  "articles": [
+    {
+      "fingerprint": "20261217-ecb-rate-rise-tracker-mortgages",
+      "action": "new_article",
+      "source_path": "content/wealth/ecb-raises-rates-december-2026-tracker-mortgages.md",
+      "canonical_url": "https://compound.ie/news/ecb-raises-rates-december-2026-tracker-mortgages/",
+      "status": "published_verified_live",
+      "human_reviewed": false,
+      "verified_live": true,
+      "primary_sources": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+        "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR.LEV?startPeriod=2026-01-01&format=csvdata",
+        "https://www.rte.ie/news/business/2026/1217/1603160-ecb-interest-rates/"
+      ],
+      "claim_checks": [
+        "ECB release 17 Dec 2026: three key rates +25bp; DFR/MRO/MLF to 2.75/2.90/3.15% from 23 Dec.",
+        "Previous rates 2.50/2.65/2.90 from Compound's 29 Oct article citing the ECB release.",
+        "ECB data portal: DFR 2.25% from 17 Jun, 2.50% from 16 Sep. 'Third rise this year' attributed to RTE.",
+        "Staff projections table copied from the ECB release.",
+        "Repayment table: own annuity calc, EUR300,000, 300 months, rates 3/4/5% +0.25pp (differences 39.31/41.70/43.97 per month). RTE's EUR37 quoted and difference explained.",
+        "Irish CPI 4.2% Nov per ESRI QEC Winter 2026 and RTE."
+      ],
+      "search_demand": "Google autocomplete: 'ecb rate hike mortgage impact/repayments/switching', 'ecb interest rate decision'",
+      "duplication_check": "Distinct from 29 Oct hold article (different decision); links to it family of pages",
+      "cover": {
+        "source": "https://unsplash.com/photos/a-large-blue-and-yellow-sign-with-stars-on-it-tNW_p9KZmjA",
+        "creator": "Masood Aslami",
+        "licence": "Unsplash License",
+        "capture_date": "2023-12-01 (upload)",
+        "verified_subject": "Euro sign sculpture in Frankfurt with the former ECB Eurotower behind",
+        "archival_disclosure": false,
+        "attribution_in_article": true
+      },
+      "release_checks": {
+        "pull_request": "https://github.com/davidomarayt/compound/pull/631",
+        "pr_ci_test": "success",
+        "pr_ci_performance": "success",
+        "merge_sha": "6ffc3ce02414356e0637d4313101ac0c126df62c",
+        "direct_live_fetch": "200",
+        "og_image_fetch": "200"
+      }
+    }
+  ]
+}
