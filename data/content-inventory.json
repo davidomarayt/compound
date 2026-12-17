@@ -4418,22 +4418,6 @@
         "status": "published"
       },
       {
-        "title": "Government revises public sector pay offer ahead of 12 November strike",
-        "url": "/wealth/ireland-public-sector-strike-pay-deal-budget-2027/",
-        "source": "content/wealth/ireland-public-sector-strike-pay-deal-budget-2027.md",
-        "kind": "Editorial article / guide",
-        "category": "Wealth",
-        "slug": "ireland-public-sector-strike-pay-deal-budget-2027",
-        "date": "2026-11-02",
-        "reviewed": "2026-11-09",
-        "tags": [
-          "Ireland",
-          "public sector pay",
-          "Budget 2027"
-        ],
-        "status": "published"
-      },
-      {
         "title": "Grant Thornton Invitational 2026 Prize Money: Full $4.1 Million Payout Table",
         "url": "/sport/golf/grant-thornton-invitational-prize-money-2026/",
         "source": "content/sport/grant-thornton-invitational-prize-money-2026.md",
@@ -10671,6 +10655,25 @@
           "take-home-pay",
           "ireland",
           2026
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Public Sector Pay Deal 2026-2029: What You Get and When It Will Be Paid",
+        "url": "/wealth/ireland-public-sector-strike-pay-deal-budget-2027/",
+        "source": "content/wealth/ireland-public-sector-strike-pay-deal-budget-2027.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ireland-public-sector-strike-pay-deal-budget-2027",
+        "date": "2026-11-02",
+        "reviewed": "2026-11-09",
+        "tags": [
+          "news",
+          "ireland",
+          "public-sector-pay",
+          "pay",
+          "budget-2027",
+          "pensions"
         ],
         "status": "published"
       },
