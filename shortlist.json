@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T08:32:15Z",
- "new_this_scan": 28,
+ "updated": "2026-12-17T12:32:24Z",
+ "new_this_scan": 24,
  "feed_health": {
   "RTE Business": "ok (50 items)",
   "RTE Ireland": "ok (50 items)",
@@ -8,10 +8,10 @@
   "Irish Times Your Money": "ok (100 items)",
   "Irish Independent": "ok (50 items)",
   "TheJournal.ie": "ok (40 items)",
-  "BBC Business": "ok (51 items)",
+  "BBC Business": "ok (50 items)",
   "Sky News Business": "ok (10 items)",
   "Sky Sports Football": "ok (20 items)",
-  "BBC Sport Football": "ok (71 items)",
+  "BBC Sport Football": "ok (69 items)",
   "Sky Sports News": "ok (20 items)",
   "ECB press": "ok (15 items)",
   "European Commission press corner": "ok (10 items)",
@@ -20,6 +20,386 @@
   "MarketWatch top stories": "ok (10 items)"
  },
  "stories": [
+  {
+   "id": "7627fd594ab8",
+   "title": "Bank of England wrong-foots investors by holding rates",
+   "url": "https://www.rte.ie/news/business/2026/1217/1603213-bank-of-england-interest-rates/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T08:48:48Z",
+   "summary": "The Bank of England has unexpectedly kept interest rates unchanged, wrong-footing many investors who had bet on a hike, but it said an increase might come at its next meeting in February if inflation pressures build.",
+   "signals": [
+    "bank",
+    "inflation"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-17T12:32:24Z"
+  },
+  {
+   "id": "73ffd4c87983",
+   "title": "Britain to bring water companies under mutual ownership",
+   "url": "https://www.rte.ie/news/business/2026/1217/1603241-uk-water-companies/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T11:48:05Z",
+   "summary": "The British government will give itself the power to bring water companies in England into public or not-for-profit ownership if they fail to improve their operational record, under a key element of Prime Minister Andy Burnham's 10-year plan.",
+   "signals": [
+    "profit"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T12:32:24Z"
+  },
+  {
+   "id": "c16b277eac49",
+   "title": "Norway central bank keeps rate on hold, may hike again",
+   "url": "https://www.rte.ie/news/business/2026/1217/1603217-norway-keeps-rates-on-hold/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T09:17:24Z",
+   "summary": "Norway's central bank said it may need to raise interest rates in future to bring down inflation in a timely manner, in comments that boosted the Norwegian crown, after it voted to keep rates on hold at 4.5% as expected.",
+   "signals": [
+    "bank",
+    "central bank",
+    "inflation"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-17T12:32:24Z"
+  },
+  {
+   "id": "9403bb42b963",
+   "title": "Bill passed that removes need to display motor tax disc",
+   "url": "https://www.rte.ie/news/2026/1217/1603231-tax-disc/",
+   "source": "RTE Ireland",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T11:25:32Z",
+   "summary": "A bill has been passed that removes the need to display a people motor tax disc in vehicle windscreens.",
+   "signals": [
+    "bill",
+    "tax"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-17T12:32:24Z"
+  },
+  {
+   "id": "125f12640809",
+   "title": "Dealz and Poundland group bought by Blackburn-based property investor",
+   "url": "https://www.irishtimes.com/business/2026/12/17/dealz-and-poundland-group-bought-by-blackburn-based-property-investor/",
+   "source": "Irish Times Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T10:20:36Z",
+   "summary": "Sale out of administration provides short-term relief for employees, including 1,150 in Ireland",
+   "signals": [
+    "ireland",
+    "property"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-17T12:32:24Z"
+  },
+  {
+   "id": "a2b3f2de7a9e",
+   "title": "European shares rebound on tech boost ahead of ECB decision",
+   "url": "https://www.irishtimes.com/business/markets/2026/12/17/european-shares-rebound-on-tech-boost-ahead-of-ecb-decision/",
+   "source": "Irish Times Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T08:36:21Z",
+   "summary": "Central bank is expected to deliver a third ⁠rate hike for the ​year",
+   "signals": [
+    "bank",
+    "central bank",
+    "ecb",
+    "shares"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-17T12:32:24Z"
+  },
+  {
+   "id": "c8203fec2d15",
+   "title": "Competition watchdog clears Uniphar’s acquisition of TouchStore",
+   "url": "https://www.irishtimes.com/business/2026/12/17/competition-watchdog-clears-uniphars-acquisition-of-touchstore/",
+   "source": "Irish Times Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T08:34:37Z",
+   "summary": "Review was first time CCPC used powers to review deal that fell below standard thresholds",
+   "signals": [
+    "ccpc"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T12:32:24Z"
+  },
+  {
+   "id": "5993d298df36",
+   "title": "TikTok hit with record €1.9bn EU fine for ‘slot machine’ style addictive algorithms",
+   "url": "https://www.independent.ie/business/tiktok-hit-with-record-1.9bn-eu-fine-for-slot-machine-style-addictive-algorithms/a/166353153.html",
+   "source": "Irish Independent",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T11:00:00Z",
+   "summary": "The social media giant has been ordered to disable addictive features such as infinite scroll and prevent minors from using the service at night",
+   "signals": [
+    "eu",
+    "fine"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-17T12:32:24Z"
+  },
+  {
+   "id": "96360e8ee2aa",
+   "title": "Trump's veto of bill to release more Epstein files met with bipartisan backlash",
+   "url": "https://www.thejournal.ie/trump-vetoes-new-epstein-files-bill-7261715-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T10:55:00Z",
+   "summary": "Democratic Senate leader Chuck Schumer called the move “one of the most pathetic presidential vetoes of all time.”",
+   "signals": [
+    "bill"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T12:32:24Z"
+  },
+  {
+   "id": "08a9e8a27223",
+   "title": "We're focused on volume in housing - at the expense of design",
+   "url": "https://www.thejournal.ie/new-housing-developments-standard-7260384-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T09:30:01Z",
+   "summary": "The rush to increase housing numbers is leading to dull, repetitive schemes; Garry Miley argues we push for better.",
+   "signals": [
+    "housing"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T12:32:24Z"
+  },
+  {
+   "id": "c3dfe9a0f375",
+   "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+   "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "kind": "outlet",
+   "region": "UK",
+   "published": "2026-12-17T12:20:07Z",
+   "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
+   "signals": [
+    "bank",
+    "interest rate",
+    "mortgage",
+    "savings"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-17T12:32:24Z",
+   "also_reported_by": []
+  },
+  {
+   "id": "7612dd9f59e1",
+   "title": "Bank of England's pre-Christmas cheer could yet be a rate hike postponed",
+   "url": "https://news.sky.com/story/bank-of-englands-pre-christmas-cheer-could-yet-be-a-rate-hike-postponed-13624727",
+   "source": "Sky News Business",
+   "kind": "outlet",
+   "region": "UK",
+   "published": "2026-12-17T09:01:00Z",
+   "summary": "The Bank of England has delivered markets and economists a little bit of a surprise, as well as providing a tiny bit of Christmas cheer for mortgage holders (at least those on floating rates).",
+   "signals": [
+    "bank",
+    "mortgage"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-17T12:32:24Z"
+  },
+  {
+   "id": "517b5f855da1",
+   "title": "Kirby: Would I celebrate against Chelsea? We've got to get past them first!",
+   "url": "https://www.skysports.com/football/news/11095/13624532/fran-kirby-brighton-women-midfielder-on-chelsea-women-career-and-seagulls-progress-ahead-of-wsl-clash",
+   "source": "Sky Sports Football",
+   "kind": "sport",
+   "region": "UK",
+   "published": "2026-12-17T10:30:00Z",
+   "summary": "Back in October 2015, when a 22-year-old new Chelsea signing by the name Fran Kirby took to the pitch and scored twice to help secure her side a first WSL title, you had an inkling something special was beginning.",
+   "signals": [
+    "signing"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T12:32:24Z"
+  },
+  {
+   "id": "c35db85d5e59",
+   "title": "Man City put three past Austria Vienna but miss out on top four",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport Football",
+   "kind": "sport",
+   "region": "UK",
+   "published": "2026-12-17T10:02:11Z",
+   "summary": "Manchester City beat Austria Vienna 3-0 in their final fixture of the league phase, but results elsewhere mean they fail to reach the Champions League quarter-finals automatically, instead now facing a two-legged play-off to reach the last eight.",
+   "signals": [
+    "results"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T12:32:24Z"
+  },
+  {
+   "id": "ed2c2a0d0b61",
+   "title": "Factsheet - Standard Eurobarometer Autumn 2026 'First Results'",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2872",
+   "source": "European Commission press corner",
+   "kind": "official",
+   "region": "EU",
+   "published": "2026-12-17T09:51:00Z",
+   "summary": "European Commission Factsheet Brussels, 17 Dec 2026 Factsheet - Standard Eurobarometer Autumn 2026 'First Results' Factsheet - Standard Eurobarometer Autumn 2026 'First Results'",
+   "signals": [
+    "results"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-17T12:32:24Z"
+  },
+  {
+   "id": "783e2d9b07dd",
+   "title": "Commission proposes amendments to support farmers facing energy crisis and water scarcity",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2869",
+   "source": "European Commission press corner",
+   "kind": "official",
+   "region": "EU",
+   "published": "2026-12-17T08:49:50Z",
+   "summary": "European Commission Press release Brussels, 17 Dec 2026 The European Commission is today proposing targeted amendments to the Common Agricultural Policy (CAP) for 2023-2027.",
+   "signals": [
+    "energy"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-17T12:32:24Z"
+  },
+  {
+   "id": "06e333933e6e",
+   "title": "Questions and Answers on the 22nd package of sanctions against Russia",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2868",
+   "source": "European Commission press corner",
+   "kind": "official",
+   "region": "EU",
+   "published": "2026-12-17T08:34:49Z",
+   "summary": "European Commission Questions and answers Brussels, 17 Dec 2026 ENERGY MEASURES Why have ports and airports in Russia been listed? To further restrict Russia's ability to sustain its war economy, the package introduces more...",
+   "signals": [
+    "energy"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-17T12:32:24Z"
+  },
+  {
+   "id": "bf2de46a4784",
+   "title": "Modernisation Fund disburses €2.7 billion to 10 EU Member States for clean energy investments",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2862",
+   "source": "European Commission press corner",
+   "kind": "official",
+   "region": "EU",
+   "published": "2026-12-16T23:00:00Z",
+   "summary": "European Commission Joint press release Brussels, 17 Dec 2026 Today, the European Commission and the European Investment Bank announced the disbursement of €2.72 billion in EU Emissions Trading System (EU ETS) revenues via the Modernisation Fund.",
+   "signals": [
+    "bank",
+    "energy",
+    "eu"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-17T12:32:24Z"
+  },
+  {
+   "id": "ab644589e59c",
+   "title": "Commission disburses nearly €3 billion under Ukraine Facility and signs EU-Ukraine Defence Industrial Partnership",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2860",
+   "source": "European Commission press corner",
+   "kind": "official",
+   "region": "EU",
+   "published": "2026-12-16T23:00:00Z",
+   "summary": "European Commission Press release Brussels, 17 Dec 2026 Today, the European Commission has disbursed €2.9 billion to Ukraine to address financing needs and maintain the functioning of the country's public administration, as it continues to defend itself against Russia's war of ag",
+   "signals": [
+    "eu",
+    "signs"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-17T12:32:24Z"
+  },
+  {
+   "id": "55ac6518b20d",
+   "title": "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.",
+   "url": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-17T12:15:00Z",
+   "summary": "What did Washington tell Nvidia before it cut off a chip customer in Singapore? Plus, why Wall Street is jittery about Micron’s earnings and the retirement mistake costing Americans more than a billion a year.",
+   "signals": [
+    "earnings"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T12:32:24Z"
+  },
+  {
+   "id": "28aacd4b5507",
+   "title": "Moderna’s stock soars as cancer vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
+   "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-17T12:11:00Z",
+   "summary": "The companies shared an update about the Phase 2 trial on Thursday morning",
+   "signals": [
+    "results",
+    "stock"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-17T12:32:24Z"
+  },
+  {
+   "id": "bde9c979086c",
+   "title": "Amazon’s CEO says AWS can become a $1 trillion business — if it can stomach a $220 billion bill first",
+   "url": "https://www.marketwatch.com/story/amazons-ceo-says-aws-can-become-a-1-trillion-business-if-it-can-stomach-a-220-billion-bill-first-5507d5e1?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-17T11:26:00Z",
+   "summary": "Andy Jassy, chief executive of Amazon said AWS and the company’s retail business could both deliver annual revenue of $1 trillion in the next 10 to 20 years.",
+   "signals": [
+    "bill",
+    "revenue"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-17T12:32:24Z"
+  },
+  {
+   "id": "e2f40388ac06",
+   "title": "Bond investors aren’t getting paid enough for deficit risks and the AI debt market is ‘shaky,’ warns the founder of a $21 billion hedge fund",
+   "url": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-17T11:26:00Z",
+   "summary": "Investors in bonds are getting far too little compensation for the risks they’re taking given ballooning deficits and sticky inflation, the founder of a $21 billion hedge-fund manager says.",
+   "signals": [
+    "inflation"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T12:32:24Z"
+  },
+  {
+   "id": "453f779a2ae0",
+   "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+   "url": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-17T09:51:00Z",
+   "summary": "JPMorgan strategists led by Nikolaos Panigirtzoglou say the decline in bank and other cyclical stocks have raised questions about how much recession risk markets are currently pricing in.",
+   "signals": [
+    "bank",
+    "stock"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-17T12:32:24Z"
+  },
   {
    "id": "659088c99177",
    "title": "ECB rate decision to hit tracker mortgage holders",
@@ -54,7 +434,8 @@
     "housing"
    ],
    "score": 1,
-   "first_seen": "2026-12-17T08:32:15Z"
+   "first_seen": "2026-12-17T08:32:15Z",
+   "also_reported_by": []
   },
   {
    "id": "faf6d3558c27",
@@ -87,7 +468,8 @@
     "ccpc"
    ],
    "score": 1,
-   "first_seen": "2026-12-17T08:32:15Z"
+   "first_seen": "2026-12-17T08:32:15Z",
+   "also_reported_by": []
   },
   {
    "id": "411e6254e045",
@@ -102,7 +484,8 @@
     "takeover"
    ],
    "score": 1,
-   "first_seen": "2026-12-17T08:32:15Z"
+   "first_seen": "2026-12-17T08:32:15Z",
+   "also_reported_by": []
   },
   {
    "id": "7c46ba0cc275",
@@ -138,7 +521,8 @@
     "eu"
    ],
    "score": 7,
-   "first_seen": "2026-12-17T08:32:15Z"
+   "first_seen": "2026-12-17T08:32:15Z",
+   "also_reported_by": []
   },
   {
    "id": "4f809b1fbd84",
@@ -155,7 +539,8 @@
     "property"
    ],
    "score": 4,
-   "first_seen": "2026-12-17T08:32:15Z"
+   "first_seen": "2026-12-17T08:32:15Z",
+   "also_reported_by": []
   },
   {
    "id": "c8ca43416d79",
@@ -171,7 +556,8 @@
     "tax"
    ],
    "score": 3,
-   "first_seen": "2026-12-17T08:32:15Z"
+   "first_seen": "2026-12-17T08:32:15Z",
+   "also_reported_by": []
   },
   {
    "id": "a100372e55be",
@@ -186,7 +572,8 @@
     "budget"
    ],
    "score": 3,
-   "first_seen": "2026-12-17T08:32:15Z"
+   "first_seen": "2026-12-17T08:32:15Z",
+   "also_reported_by": []
   },
   {
    "id": "e303d19fa94a",
@@ -201,7 +588,8 @@
     "bank"
    ],
    "score": 1,
-   "first_seen": "2026-12-17T08:32:15Z"
+   "first_seen": "2026-12-17T08:32:15Z",
+   "also_reported_by": []
   },
   {
    "id": "71f07a5dc570",
@@ -217,7 +605,8 @@
     "price"
    ],
    "score": 2,
-   "first_seen": "2026-12-17T08:32:15Z"
+   "first_seen": "2026-12-17T08:32:15Z",
+   "also_reported_by": []
   },
   {
    "id": "8f5edb314f92",
@@ -233,7 +622,8 @@
     "irish"
    ],
    "score": 3,
-   "first_seen": "2026-12-17T08:32:15Z"
+   "first_seen": "2026-12-17T08:32:15Z",
+   "also_reported_by": []
   },
   {
    "id": "ee12a67f45b5",
@@ -250,7 +640,8 @@
     "ireland"
    ],
    "score": 7,
-   "first_seen": "2026-12-17T08:32:15Z"
+   "first_seen": "2026-12-17T08:32:15Z",
+   "also_reported_by": []
   },
   {
    "id": "1162aa1638d3",
@@ -281,7 +672,8 @@
     "central bank"
    ],
    "score": 2,
-   "first_seen": "2026-12-17T08:32:15Z"
+   "first_seen": "2026-12-17T08:32:15Z",
+   "also_reported_by": []
   },
   {
    "id": "44c1109efae7",
@@ -297,7 +689,8 @@
     "tax"
    ],
    "score": 3,
-   "first_seen": "2026-12-17T08:32:15Z"
+   "first_seen": "2026-12-17T08:32:15Z",
+   "also_reported_by": []
   },
   {
    "id": "64597ae023ca",
@@ -344,7 +737,8 @@
     "tariff"
    ],
    "score": 3,
-   "first_seen": "2026-12-17T08:32:15Z"
+   "first_seen": "2026-12-17T08:32:15Z",
+   "also_reported_by": []
   },
   {
    "id": "52ee89a0b8ec",
@@ -374,7 +768,8 @@
     "energy"
    ],
    "score": 1,
-   "first_seen": "2026-12-17T08:32:15Z"
+   "first_seen": "2026-12-17T08:32:15Z",
+   "also_reported_by": []
   },
   {
    "id": "add9d5584329",
@@ -404,7 +799,8 @@
     "transfer"
    ],
    "score": 1,
-   "first_seen": "2026-12-17T08:32:15Z"
+   "first_seen": "2026-12-17T08:32:15Z",
+   "also_reported_by": []
   },
   {
    "id": "bd99044a7820",
@@ -437,7 +833,8 @@
     "signs"
    ],
    "score": 1,
-   "first_seen": "2026-12-17T08:32:15Z"
+   "first_seen": "2026-12-17T08:32:15Z",
+   "also_reported_by": []
   },
   {
    "id": "3e494d686b16",
