@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T18:21:03Z",
- "new_this_scan": 4,
+ "updated": "2026-12-17T20:33:15Z",
+ "new_this_scan": 8,
  "feed_health": {
   "RTE Business": "ok (50 items)",
   "RTE Ireland": "ok (50 items)",
@@ -8,10 +8,10 @@
   "Irish Times Your Money": "ok (100 items)",
   "Irish Independent": "ok (50 items)",
   "TheJournal.ie": "ok (40 items)",
-  "BBC Business": "ok (50 items)",
+  "BBC Business": "ok (51 items)",
   "Sky News Business": "ok (10 items)",
   "Sky Sports Football": "ok (20 items)",
-  "BBC Sport Football": "ok (74 items)",
+  "BBC Sport Football": "ok (70 items)",
   "Sky Sports News": "ok (20 items)",
   "ECB press": "ok (15 items)",
   "European Commission press corner": "ok (10 items)",
@@ -20,6 +20,129 @@
   "MarketWatch top stories": "ok (10 items)"
  },
  "stories": [
+  {
+   "id": "aa6459f2c38e",
+   "title": "European shares rally as tech stocks gain and investors digest ECB hike",
+   "url": "https://www.irishtimes.com/business/2026/12/17/european-shares-rally-as-tech-stocks-gain-and-investors-digest-ecb-hike/",
+   "source": "Irish Times Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T18:29:32Z",
+   "summary": "Iseq All-Share index rises 0.8 per cent to 14,323.86",
+   "signals": [
+    "ecb",
+    "shares"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-17T20:33:15Z"
+  },
+  {
+   "id": "e71083fef101",
+   "title": "Here's What Happened Today: Thursday",
+   "url": "https://www.thejournal.ie/news-fix-17-12-26-7262611-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T20:10:31Z",
+   "summary": "Dodgy box accounts shuttered after garda operation, ECB raises its benchmark inflation rate, and House of Representatives overrides Trump’s veto.",
+   "signals": [
+    "ecb",
+    "inflation"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-17T20:33:15Z"
+  },
+  {
+   "id": "67988d958bc9",
+   "title": "Energy inflation expected to ease this month, Tánaiste tells colleagues",
+   "url": "https://www.thejournal.ie/falling-energy-prices-ireland-7262585-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T19:36:02Z",
+   "summary": "Simon Harris updated his Cabinet colleagues on recent developments in international energy markets.",
+   "signals": [
+    "energy",
+    "inflation"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-17T20:33:15Z"
+  },
+  {
+   "id": "85b86ba04dc2",
+   "title": "Could there be a Christmas meeting of the Council of State on the axing of the triple lock?",
+   "url": "https://www.thejournal.ie/readme/president-and-triple-lock-7262574-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T19:00:27Z",
+   "summary": "The President is facing calls to do whatever she can to stop the Defence (Amendment) Bill from becoming law.",
+   "signals": [
+    "bill"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T20:33:15Z"
+  },
+  {
+   "id": "84dad54beb8e",
+   "title": "Democrats and Republicans alike vote to override Trump's veto of Epstein files bill",
+   "url": "https://www.thejournal.ie/trump-vetoes-new-epstein-files-bill-7261715-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T18:35:00Z",
+   "summary": "Both sides of the US political divide united against Trump’s last-minute bid to block a law that would compel the publication of new documents on the late sex offender.",
+   "signals": [
+    "bill"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T20:33:15Z"
+  },
+  {
+   "id": "e2327d2c6e02",
+   "title": "World Darts Championship: Wattimena in action with Price to come later LIVE!",
+   "url": "https://www.skysports.com/darts/live-blog/12040/13623762/world-darts-championship-dirk-van-duijvenbode-stephen-bunting-gerwyn-price-and-ricky-evans-all-in-first-round-action-at-alexandra-palace",
+   "source": "Sky Sports News",
+   "kind": "sport",
+   "region": "UK",
+   "published": "2026-12-17T18:35:00Z",
+   "summary": "",
+   "signals": [
+    "price"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T20:33:15Z"
+  },
+  {
+   "id": "d95ada5cbc47",
+   "title": "Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says",
+   "url": "https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-17T19:42:00Z",
+   "summary": "The next batch of software earnings come with a “real risk of disappointment” — but Microsoft could be a standout in the gloomy sector, according to analysts.",
+   "signals": [
+    "earnings"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T20:33:15Z"
+  },
+  {
+   "id": "1eacd088d669",
+   "title": "We used AI to plan a trip to Italy on our Social Security budget — and saved hundreds of dollars",
+   "url": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-17T18:26:00Z",
+   "summary": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
+   "signals": [
+    "budget"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-17T20:33:15Z"
+  },
   {
    "id": "e7b98d7f0a1a",
    "title": "Investors up bets on another ECB rate increase in 2027 after third hike in six months",
@@ -34,7 +157,8 @@
     "ecb"
    ],
    "score": 4,
-   "first_seen": "2026-12-17T18:21:03Z"
+   "first_seen": "2026-12-17T18:21:03Z",
+   "also_reported_by": []
   },
   {
    "id": "2730a416c972",
@@ -51,7 +175,8 @@
     "irish"
    ],
    "score": 5,
-   "first_seen": "2026-12-17T18:21:03Z"
+   "first_seen": "2026-12-17T18:21:03Z",
+   "also_reported_by": []
   },
   {
    "id": "c330b5b3c783",
@@ -66,7 +191,8 @@
     "property"
    ],
    "score": 1,
-   "first_seen": "2026-12-17T18:21:03Z"
+   "first_seen": "2026-12-17T18:21:03Z",
+   "also_reported_by": []
   },
   {
    "id": "28c6397547c2",
@@ -81,7 +207,8 @@
     "signs"
    ],
    "score": 1,
-   "first_seen": "2026-12-17T18:21:03Z"
+   "first_seen": "2026-12-17T18:21:03Z",
+   "also_reported_by": []
   },
   {
    "id": "a71b6a83ec6a",
