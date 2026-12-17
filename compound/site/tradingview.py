@@ -26,8 +26,12 @@ def tradingview_affiliate_url(symbol: str) -> str:
     return f"https://www.tradingview.com/symbols/{ticker}/?aff_id={TRADINGVIEW_AFFILIATE_ID}"
 
 
+_RANGES = {"1m", "3m", "6m", "12m", "60m", "all"}
+
+
 def render_tradingview_panel(symbol: str, company_name: str = "", variant: str = "compact",
-                             placement: str = "earnings") -> str:
+                             placement: str = "earnings", title: str = "",
+                             time_range: str = "") -> str:
     """Return progressive-enhancement markup without blocking external scripts.
 
     Any unrecognised ticker or variant fails closed, rather than rendering an
@@ -52,6 +56,11 @@ def render_tradingview_panel(symbol: str, company_name: str = "", variant: str =
     if placement == "article":
         heading = f"{name} share price"
         description = "Live price chart supplied by TradingView. Market data may be delayed."
+        if title:
+            heading = escape(title.strip())
+            description = "Chart supplied by TradingView. Data may be delayed or revised."
+    rng = time_range.lower() if time_range.lower() in _RANGES else ""
+    range_attr = f' data-tv-range="{rng}"' if rng else ""
     url = "https://www.tradingview.com/symbols/" + ticker.replace(":", "-") + "/"
     aff_url = tradingview_affiliate_url(ticker)
     # In articles the heading must not be picked up as a table-of-contents section.
@@ -59,7 +68,7 @@ def render_tradingview_panel(symbol: str, company_name: str = "", variant: str =
     extra = " compound-tv-in-article" if placement == "article" else ""
     return (
         f'<section class="compound-tv-panel compound-tv-{variant}{extra}" '
-        f'data-compound-tradingview data-tv-symbol="{safe_ticker}" data-tv-variant="{variant}" '
+        f'data-compound-tradingview data-tv-symbol="{safe_ticker}" data-tv-variant="{variant}"{range_attr} '
         f'aria-labelledby="compound-tv-title">'
         f'<div class="compound-tv-heading"><div><p class="compound-tv-eyebrow">MARKET DATA / TRADINGVIEW</p>'
         f'<{tag} id="compound-tv-title">{heading}</{tag}>'
