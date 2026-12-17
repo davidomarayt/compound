@@ -1,17 +1,18 @@
 ---
-title: "Has Harvey Norman Been Hacked? What We Know About the Website Outage, and What to Do If You Ordered"
-seo_title: "Has Harvey Norman Been Hacked? Website Down: What We Know (Ireland)"
+title: "Has Harvey Norman Been Hacked? Reports of a Cyber Incident, What Is Confirmed and What to Do If You Ordered"
+seo_title: "Has Harvey Norman Been Hacked? Cyber Incident Reported (Ireland)"
 slug: harvey-norman-website-down-hacked-what-we-know
 pillar: wealth
 canonical_path: /wealth/harvey-norman-website-down-hacked-what-we-know/
 date: '2026-12-16'
-research_checked: '2026-12-16'
+research_checked: '2026-12-17'
+updated: '2026-12-17'
 draft: false
 publication_status: published
 editorial_review_status: pending
 author: Compound Research
-summary: "Harvey Norman Ireland's website shows a 'temporarily unavailable' notice. The company has not said why. Here is what is confirmed, what is not, and your rights if you have an online order."
-meta_description: "Has Harvey Norman been hacked? The Irish website is showing an outage notice with no stated cause. What is confirmed, what is not, and your consumer rights."
+summary: "The Irish Independent reports Harvey Norman has been hit by a cyber incident, and its website has reportedly been restricted all week. We could not read the company's own wording. Here is what is confirmed, what is not, and your rights."
+meta_description: "Has Harvey Norman been hacked? The Irish Independent reports a cyber incident. What is confirmed, what is not (customer data), and your consumer rights."
 tags: [harvey-norman, consumer-rights, online-shopping, cyber-security, news, ireland]
 social:
   enabled: false
@@ -23,6 +24,10 @@ image_source: "https://commons.wikimedia.org/wiki/File:Harvey_Norman_Dunedin_sto
 image_license: "CC0"
 require_pinned_hero: true
 sources:
+  - title: "Irish Independent, 17 December 2026: report headed 'Harvey Norman hit with cyber breach as online security crisis deepens', as shown on its tech editor's post, which says Harvey Norman was hit with a 'cyber incident' and that its website has been restricted all week. We could not open the full article, so we cannot quote the company's own statement."
+    url: https://x.com/adrianweckler/status/2133514135694651581
+  - title: "Extra.ie, 17 December 2026: Christmas shoppers left hanging as Harvey Norman site stays offline (the site was still down; the suspected-cyberattack wording is the outlet's, not attributed to the company)."
+    url: https://extra.ie/2026/12/17/news/irish-news/harvey-norman-website-down
   - title: "Harvey Norman Ireland website (harveynorman.ie), checked 16 December 2026: holding page saying the website is temporarily unavailable, stores open, higher than usual enquiries."
     url: https://www.harveynorman.ie/
   - title: "Beloud, 16 December 2026: headline summary of a Cork Beo report that the website was down and describing it as a 'second cyber incident in weeks' (full article not read)."
@@ -33,20 +38,20 @@ sources:
     url: https://www.ccpc.ie/consumers/shopping/buying-online/
 ---
 
-**No. As of 16 December 2026, Harvey Norman has not said its website was hacked.** The Irish site, harveynorman.ie, is showing a holding page that says the website is "temporarily unavailable". The page gives no cause and no date for it coming back. Anyone telling you it was a hack is guessing.
+**Reportedly, yes: the Irish Independent says Harvey Norman has been hit by a "cyber incident".** As of 17 December 2026, the website notice on harveynorman.ie still says only that the site is "temporarily unavailable" and does not mention a cyber incident. We could not read the Independent's full article, so we cannot tell you Harvey Norman's own wording, whether customer data was taken, or when the site will return.
 
 ## What is confirmed
 
-- The website shows an outage notice instead of the shop. We checked on 16 December.
-- The notice says stores are open and you can shop in person or by phone.
-- It says the team is getting more enquiries than usual, so email replies may be slow.
+- **A cyber incident is being reported.** The Irish Independent's tech editor says Harvey Norman was hit with a "cyber incident" and that its website had been restricted all week. The Independent's headline calls it a cyber breach. Extra.ie also reports the site is down after a suspected cyberattack, but does not attribute that to the company.
+- **The website is still offline.** On 17 December the notice read "Our website is temporarily unavailable", with stores open to shop in person or by phone and "We'll be back online as soon as we can."
+- **The notice gave extra detail earlier:** on 16 December it also said the team was getting more enquiries than usual, so email replies may be slow.
 
 ## What is not confirmed
 
-- **The cause.** Harvey Norman has not published one that we could find. An outage can come from a technical fault, planned work, a supplier problem or a cyber incident. The notice does not say which.
-- **How long it has been down.** We could not verify "days". Check the page yourself.
-- **Any customer data being taken.** We found no statement from Harvey Norman or from the Data Protection Commission about this.
-- **The link to other incidents.** One Irish report has described the outage as a "second cyber incident in weeks", pointing to the Brown Thomas and Arnotts breach. We read only the headline summary, not the full report. That earlier breach was at a separate supplier, Yotpo, which ran product reviews for those two retailers. Nothing we found ties it to Harvey Norman.
+- **Whether customer data was taken.** We found no statement from Harvey Norman or the Data Protection Commission on this. "Cyber incident" does not by itself mean data was stolen.
+- **The cause or type of attack.** Nothing we could read says how it happened.
+- **When it will be back.** No date has been given.
+- **Any link to other incidents.** One report called this a "second cyber incident in weeks", pointing to the Brown Thomas and Arnotts breach. That earlier breach was at a separate supplier, Yotpo, which ran product reviews for those two retailers. Nothing we found ties it to Harvey Norman.
 
 We will update this page if the company or an authority says more.
 
