@@ -96,6 +96,9 @@
 .compound-tv-loading{font:400 13px/1.5 system-ui,sans-serif;color:#76696f;margin:0;display:flex;align-items:center;justify-content:center;min-height:100%;padding:25px;text-align:center}
 .compound-tv-footnote{font:400 11px/1.6 system-ui,sans-serif;color:#76696f;margin:11px 0 0}
 .compound-tv-footnote a{color:#744c46;text-decoration:underline;text-underline-offset:3px}
+.compound-tv-affiliate{font:500 13px/1.5 system-ui,sans-serif;color:#3d3236;margin:8px 0 0}
+.compound-tv-affiliate a{color:#744c46;text-decoration:underline;text-underline-offset:3px}
+.compound-tv-disclosure{font-weight:400;font-size:11px;color:#76696f}
 .article-prose .compound-tv-panel{max-width:100%;margin:20px 0 29px}
 .article-prose .compound-tv-heading h2{font:normal clamp(22px,3vw,28px)/1.18 Georgia,serif!important;margin:0 0 8px!important}
 .article-prose .compound-tv-description{font-size:13px!important;line-height:1.6!important;margin:0!important}
@@ -165,7 +168,7 @@ body.compound-tv-scroll-lock{overflow:hidden}
 .compound-tv-panel.tv-expanded .compound-tv-heading h2{font-size:clamp(18px,4vw,27px)!important;margin:0!important}
 .compound-tv-panel.tv-expanded .compound-tv-eyebrow,
 .compound-tv-panel.tv-expanded .compound-tv-description,
-.compound-tv-panel.tv-expanded .compound-tv-footnote{display:none}
+.compound-tv-panel.tv-expanded .compound-tv-footnote,.compound-tv-panel.tv-expanded .compound-tv-affiliate{display:none}
 .compound-tv-panel.tv-expanded .compound-tv-actions{flex-shrink:0;flex-wrap:nowrap}
 .compound-tv-panel.tv-expanded .compound-tv-expand{display:inline-flex}
 .compound-tv-panel.tv-expanded .tradingview-widget-container{
