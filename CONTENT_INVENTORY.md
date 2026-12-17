@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 846
+- Published editorial articles and guides: 847
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -121,12 +121,13 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 638
+## Wealth articles and guides — 639
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
 - [40,000 squishy toys stopped at Irish border: what to check before Christmas](https://compound.ie/news/ireland-squishy-toys-ccpc-warning-refund-rights-2026/)
 - [A 2-Point Rate Shock Could Add Over €200 for One in Five Exposed Mortgage Borrowers](https://compound.ie/news/irish-mortgage-rate-stress-central-bank-2026/)
+- [Adobe's Creativity slowdown: what AI is and isn't doing to Photoshop](https://compound.ie/wealth/adobe-creativity-ai-photoshop-slowdown/)
 - [Adobe's FY2027 targets: ARR growth slows to about 3% as Creativity goes flat](https://compound.ie/wealth/adobe-fy2027-guidance-arr-creativity-buybacks/)
 - [Aer Lingus strike on 23 December: what is confirmed, and what you can claim](https://compound.ie/news/aer-lingus-strike-christmas-flights-ireland-december-2026/)
 - [AIB Cuts Four-Year Fixed Mortgage Rates by Up to 0.35%: What You Could Save](https://compound.ie/news/aib-mortgage-rate-cut-october-2026/)
