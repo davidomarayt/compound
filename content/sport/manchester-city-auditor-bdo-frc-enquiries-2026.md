@@ -36,6 +36,8 @@ sources:
 
 **Manchester City's financial case has opened a separate question about the work of its long-standing auditor, BDO.** The Premier League's independent commission found that the club misled its auditors about the source of some sponsorship funding. The Financial Reporting Council (FRC) has reclaimed regulatory consideration of the audit from the accountancy profession's usual oversight route and is examining whether there are grounds for formal action.
 
+**Update, 17 December 2026:** the FRC [announced on 11 December](https://www.frc.org.uk/news-and-events/news/2026/12/investigations-into-audits-of-and-the-conduct-of-individual-accountants-at-manchester-city-football-club-limited/) that it has opened two formal investigations: into BDO's statutory audits of City for the periods ended 31 May 2010 to 30 June 2018, and into the conduct of four individual accountants. It says opening an investigation does not mean any breach has been found. Separately, BDO has admitted a £90m presentation error in its own accounts; see [what that does and doesn't mean](/sport/football/man-city-auditor-bdo-90m-accounts-error/). The text below describes the position as it stood on 10 December.
+
 The distinction matters: the commission made findings about Manchester City, not a finding that BDO breached auditing standards. The FRC has not announced a formal investigation or concluded that the auditor was at fault.
 
 ## What did the commission say about BDO?
