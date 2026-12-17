@@ -26,7 +26,8 @@ def tradingview_affiliate_url(symbol: str) -> str:
     return f"https://www.tradingview.com/symbols/{ticker}/?aff_id={TRADINGVIEW_AFFILIATE_ID}"
 
 
-def render_tradingview_panel(symbol: str, company_name: str = "", variant: str = "compact") -> str:
+def render_tradingview_panel(symbol: str, company_name: str = "", variant: str = "compact",
+                             placement: str = "earnings") -> str:
     """Return progressive-enhancement markup without blocking external scripts.
 
     Any unrecognised ticker or variant fails closed, rather than rendering an
@@ -48,14 +49,20 @@ def render_tradingview_panel(symbol: str, company_name: str = "", variant: str =
         if variant == "advanced" else
         "Historical market prices, separate from the SEC financial results above."
     )
+    if placement == "article":
+        heading = f"{name} share price"
+        description = "Live price chart supplied by TradingView. Market data may be delayed."
     url = "https://www.tradingview.com/symbols/" + ticker.replace(":", "-") + "/"
     aff_url = tradingview_affiliate_url(ticker)
+    # In articles the heading must not be picked up as a table-of-contents section.
+    tag = "h3" if placement == "article" else "h2"
+    extra = " compound-tv-in-article" if placement == "article" else ""
     return (
-        f'<section class="compound-tv-panel compound-tv-{variant}" '
+        f'<section class="compound-tv-panel compound-tv-{variant}{extra}" '
         f'data-compound-tradingview data-tv-symbol="{safe_ticker}" data-tv-variant="{variant}" '
         f'aria-labelledby="compound-tv-title">'
         f'<div class="compound-tv-heading"><div><p class="compound-tv-eyebrow">MARKET DATA / TRADINGVIEW</p>'
-        f'<h2 id="compound-tv-title">{heading}</h2>'
+        f'<{tag} id="compound-tv-title">{heading}</{tag}>'
         f'<p class="compound-tv-description">{description}</p></div>'
         f'<div class="compound-tv-actions"><span class="compound-tv-ticker">{safe_ticker}</span>'
         '<button type="button" class="compound-tv-expand" data-tv-expand aria-pressed="false" '
@@ -70,9 +77,25 @@ def render_tradingview_panel(symbol: str, company_name: str = "", variant: str =
         f'<a href="{url}" target="_blank" rel="noopener nofollow">'
         f'{name} ({safe_ticker}) chart</a> by TradingView. '
         'TradingView branding and market-data attribution remain visible.</p>'
-        f'<p class="compound-tv-affiliate"><a href="{escape(aff_url, quote=True)}" target="_blank" '
-        f'rel="sponsored noopener">Open the full {safe_ticker} chart on TradingView</a> '
+        f'<p class="compound-tv-affiliate"><a class="compound-tv-affiliate-button" '
+        f'href="{escape(aff_url, quote=True)}" target="_blank" '
+        f'rel="sponsored noopener">Open the full {safe_ticker} chart on TradingView ↗</a> '
         '<span class="compound-tv-disclosure">(affiliate link: Compound.ie may earn a commission '
         'if you buy a paid TradingView plan, at no extra cost to you)</span></p>'
         '</section>'
     )
+
+
+def insert_mid_article(body: str, block: str) -> str:
+    """Place a block after the paragraph nearest 40% of the article, away from other
+    asides/figures/tables. Short pieces (fewer than 6 paragraphs) are left unchanged."""
+    ends = [m.end() for m in re.finditer(r"</p>", body, re.IGNORECASE)]
+    if not block or len(ends) < 6:
+        return body
+    lo, hi, target = len(body) * 0.25, len(body) * 0.65, len(body) * 0.40
+    ok = [p for p in ends[2:] if lo <= p <= hi
+          and not re.match(r"\s*<(aside|figure|table|div)", body[p:p + 20], re.IGNORECASE)]
+    if not ok:
+        return body
+    at = min(ok, key=lambda p: abs(p - target))
+    return body[:at] + block + body[at:]
