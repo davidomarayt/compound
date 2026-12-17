@@ -1,0 +1,65 @@
+{
+  "story_fingerprint": "b4b2739e796dd0bfa01da0d3",
+  "story_key": "LEN-2026-12-16-q4-guidance-miss-margin-cash",
+  "date": "2026-12-17",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "Lennar Corporation",
+  "ticker": "LEN",
+  "thesis": "Lennar missed its own September Q4 guidance (orders 15,954 vs 19,500-20,500; gross margin 14.4% pre-impairment vs 15.5-16.0%), guides Q1 to ~11% gross margin and ~11% SG&A, and homebuilding cash fell $2.15bn in a year while finished homes/WIP rose 20% and it returned $1.42bn.",
+  "status": "published",
+  "publication_state": "pending_live_verification",
+  "publication_kind": "new_analysis",
+  "authorization": "Publisher authorised daily company analysis routine (merge and deploy without routine approval).",
+  "article_path": "content/wealth/lennar-guidance-miss-margins-cash.md",
+  "canonical_url": "https://compound.ie/wealth/lennar-guidance-miss-margins-cash/",
+  "profile_url": "https://compound.ie/stocks/len/",
+  "pull_request": null,
+  "merge_commit": null,
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm",
+    "https://www.sec.gov/Archives/edgar/data/920760/000162828026062287/ex991-2026831x8kq3.htm",
+    "https://www.sec.gov/Archives/edgar/data/920760/000162828026064557/len-20260831.htm"
+  ],
+  "claim_checks": [
+    "Issuer Lennar Corp (CIK 920760); FY ended 30 Nov 2026; 8-K 0001628280-26-079770 Ex.99.1 (16 Dec); Q3 8-K 0001628280-26-062287 Ex.99.1 (16 Sep) guidance; Q3 10-Q 0001628280-26-064557.",
+    "Q4 guidance vs actual: orders 19,500-20,500 vs 15,954 (18.2% below low end); deliveries 22,000-23,000 vs 19,448 (11.6% below); ASP 370-380k vs 378k; GM 15.5-16.0% vs 12.2% (14.4% ex $163m impairments); SG&A 8.7-9.0% vs 10.1%; FS op earnings 90-95m vs 65.97m.",
+    "Q1 FY27 guide: orders ~16,000, deliveries ~15,500, ASP ~350k (-7.4% vs 378k), GM ~11%, SG&A ~11%; FY27 deliveries ~70,000 vs 77,670 (-9.9%).",
+    "Balance sheet 30 Nov 2026 vs 2025: HB cash 1,287.3m vs 3,441.3m (-2,154m); finished homes & CIP 10,573.7m vs 8,822.3m (+19.9%); deposits & pre-acq 7,322.9m vs 6,383.6m; HB debt 4,271.6m vs 4,084.7m; net HB debt 2,984.3m vs 643.4m; net debt/cap 12.2% vs 2.8%; debt/cap 16.6%.",
+    "FY26 buybacks 940m (10m shares) + dividends 484m = 1,424m; 9M FY26 operating cash used 822.2m (10-Q). Backlog 13,363 homes / $4.75bn < Q4 deliveries 19,448 (unsold-inventory point labelled as Compound inference). Interest incurred Q4 69.8m vs 56.4m. EPS Q4 0.06 (adj 0.79); FY 3.44 vs 7.98. Incentives FY 12.9% (mgmt); Q3 ~12.0% (Sept release).",
+    "Search demand (Google autocomplete 17 Dec): 'lennar' -> lennar stock, lennar earnings, lennar quarterly revenue falls; 'lennar earnings' -> earnings report/release/call."
+  ],
+  "direct_source_inspection": {
+    "status": "completed",
+    "date": "2026-12-17",
+    "method": "SEC filings downloaded from EDGAR and read directly; figures recomputed."
+  },
+  "deduplication": {
+    "status": "checked",
+    "finding": "Not covered by any Compound article or company ledger in the last 14 days; no open PR or 17 Dec manual/private-company/news-scanner work on this company (checked PRs #627-#629, today's ledgers)."
+  },
+  "candidate_review": [
+    "Selected Accenture (IT services), CarMax (auto retail and lending), Lennar (homebuilding) from filings 11-17 Dec.",
+    "Jabil (JBL, Q1 FY27 8-K + FY26 10-K): thesis verified (working capital matched by $7.96bn rise in payables/accruals; buybacks $699m vs adj. FCF $428m) and drafted, but HELD: no openly licensed photo of Jabil found (Commons category empty; Wikipedia has logo only).",
+    "HEICO (HEI, FY26 8-K): acquisitions $1.22bn vs OCF $1.09bn reviewed; not pursued (no licensed photo, 10-K not yet filed).",
+    "Also reviewed: Nordson, Toro 10-Ks (16 Dec), Worthington, MillerKnoll, General Mills (17 Dec). Excluded: Mag 8, OpenAI/Anthropic/private, Adobe (PR #627 today), Oracle, Broadcom and others in the 14-day ledgers."
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Public_green_(frt)_5917.jpg",
+    "license": "CC BY-SA 4.0",
+    "photographer": "Chris Light",
+    "capture_date": "2022-11-18",
+    "original_dimensions": [
+      4608,
+      3072
+    ],
+    "note": "Lennar homes at Tehaleh, WA (Commons category \"Lennar at Tehaleh\"); viewed before pinning; cropped to exclude car window frame.",
+    "asset_path": "compound/site/static/images/evergreen/lennar-guidance-miss-margins-cash.jpg",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  "editorial_review_status": "pending",
+  "live_verification": null
+}
