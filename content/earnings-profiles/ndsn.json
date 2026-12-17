@@ -2,37 +2,33 @@
   "cik": 72331,
   "company": "Nordson Corporation",
   "latest": {
-    "fy": 2026,
+    "accession": "0000072331-26-000087",
+    "filed": "2026-12-16",
+    "form": "10-K",
     "fp": "FY",
-    "period_end": "2026-10-31",
-    "filed": "2026-12-15",
-    "form": "8-K",
-    "accession": "0000072331-26-000085",
-    "source": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/ndsn-20261213xex991.htm",
-    "notes": [
-      "Fiscal 2026 figures are from Nordson's 15 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the audited Form 10-K has not yet been filed.",
-      "Fourth-quarter sales were $848.1 million (prior year $751.8 million), GAAP net income $180.5 million (prior year $151.6 million) and GAAP diluted EPS $3.22 (prior year $2.69). GAAP figures only; non-GAAP measures are not used."
-    ],
+    "fy": 2026,
     "metrics": {
-      "revenue": {
-        "current": 3076099000,
-        "prior_year": 2791687000,
-        "unit": "USD",
-        "tag": "SEC Exhibit reported GAAP revenue"
+      "diluted_eps": {
+        "current": 10.42,
+        "prior_year": 8.51,
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares"
       },
       "net_income": {
         "current": 584008000,
         "prior_year": 484474000,
-        "unit": "USD",
-        "tag": "SEC Exhibit reported GAAP net_income"
+        "tag": "NetIncomeLoss",
+        "unit": "USD"
       },
-      "diluted_eps": {
-        "current": 10.42,
-        "prior_year": 8.51,
-        "unit": "USD/shares",
-        "tag": "SEC Exhibit reported GAAP diluted_eps"
+      "revenue": {
+        "current": 3076099000,
+        "prior_year": 2791687000,
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD"
       }
-    }
+    },
+    "period_end": "2026-10-31",
+    "source": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000087/ndsn-20261031.htm"
   },
   "periods": [
     {
@@ -123,40 +119,36 @@
       "source": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000054/ndsn-20260731.htm"
     },
     {
-      "fy": 2026,
+      "accession": "0000072331-26-000087",
+      "filed": "2026-12-16",
+      "form": "10-K",
       "fp": "FY",
-      "period_end": "2026-10-31",
-      "filed": "2026-12-15",
-      "form": "8-K",
-      "accession": "0000072331-26-000085",
-      "source": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/ndsn-20261213xex991.htm",
-      "notes": [
-        "Fiscal 2026 figures are from Nordson's 15 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the audited Form 10-K has not yet been filed.",
-        "Fourth-quarter sales were $848.1 million (prior year $751.8 million), GAAP net income $180.5 million (prior year $151.6 million) and GAAP diluted EPS $3.22 (prior year $2.69). GAAP figures only; non-GAAP measures are not used."
-      ],
+      "fy": 2026,
       "metrics": {
-        "revenue": {
-          "current": 3076099000,
-          "prior_year": 2791687000,
-          "unit": "USD",
-          "tag": "SEC Exhibit reported GAAP revenue"
+        "diluted_eps": {
+          "current": 10.42,
+          "prior_year": 8.51,
+          "tag": "EarningsPerShareDiluted",
+          "unit": "USD/shares"
         },
         "net_income": {
           "current": 584008000,
           "prior_year": 484474000,
-          "unit": "USD",
-          "tag": "SEC Exhibit reported GAAP net_income"
+          "tag": "NetIncomeLoss",
+          "unit": "USD"
         },
-        "diluted_eps": {
-          "current": 10.42,
-          "prior_year": 8.51,
-          "unit": "USD/shares",
-          "tag": "SEC Exhibit reported GAAP diluted_eps"
+        "revenue": {
+          "current": 3076099000,
+          "prior_year": 2791687000,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD"
         }
-      }
+      },
+      "period_end": "2026-10-31",
+      "source": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000087/ndsn-20261031.htm"
     }
   ],
   "source_type": "US SEC XBRL; no analyst estimates",
   "ticker": "NDSN",
-  "updated": "2026-12-15"
+  "updated": "2026-12-17"
 }
