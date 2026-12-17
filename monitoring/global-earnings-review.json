@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "companies_checked": 11,
   "companies": {
     "spcx": {
@@ -18,7 +18,7 @@
       "company": "Taiwan Semiconductor Manufacturing Company (TSMC)",
       "official_source": "https://investor.tsmc.com/english/financial-calendar",
       "regulatory": "SEC verified issuer: TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD (1046179)",
-      "official_source_status": "Unavailable; retry next run: HTTP Error 403: Forbidden"
+      "official_source_status": "Checked 52 relevant investor links"
     },
     "asml": {
       "company": "ASML Holding",
@@ -250,6 +250,16 @@
   },
   "new_review_candidates": 1,
   "pending_review": [
+    {
+      "id": "sec:1046179:0001046179-26-000878",
+      "company": "Taiwan Semiconductor Manufacturing Company (TSMC)",
+      "slug": "tsm",
+      "title": "Taiwan Semiconductor Manufacturing Company (TSMC) SEC 6-K filed 2026-12-17",
+      "filed": "2026-12-17",
+      "form": "6-K",
+      "url": "https://www.sec.gov/edgar/browse/?CIK=1046179",
+      "source": "SEC EDGAR (requires review; not a verified earnings article)"
+    },
     {
       "id": "sec:1046179:0001046179-26-000876",
       "company": "Taiwan Semiconductor Manufacturing Company (TSMC)",

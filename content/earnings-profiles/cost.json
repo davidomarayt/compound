@@ -2,37 +2,33 @@
   "cik": 909832,
   "company": "Costco",
   "latest": {
-    "fy": 2027,
+    "accession": "0000909832-26-000185",
+    "filed": "2026-12-16",
+    "form": "10-Q",
     "fp": "Q1",
-    "period_end": "2026-11-22",
-    "filed": "2026-12-10",
-    "form": "8-K",
-    "accession": "0000909832-26-000181",
-    "source": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
-    "notes": [
-      "First quarter of fiscal 2027 (12 weeks ended 22 November 2026) figures are from Costco's 10 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the Form 10-Q has not yet been filed.",
-      "Revenue is total revenue (net sales $74,355 million vs $65,978 million, plus membership fees). Net income is attributable to Costco; this year's results include a $56 million ($0.13 per diluted share) tax benefit related to stock-based compensation."
-    ],
+    "fy": 2027,
     "metrics": {
-      "revenue": {
-        "current": 75767000000,
-        "prior_year": 67307000000,
-        "unit": "USD",
-        "tag": "SEC Exhibit reported GAAP revenue"
+      "diluted_eps": {
+        "current": 5.66,
+        "prior_year": 4.5,
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares"
       },
       "net_income": {
         "current": 2514000000,
         "prior_year": 2001000000,
-        "unit": "USD",
-        "tag": "SEC Exhibit reported GAAP net_income"
+        "tag": "NetIncomeLoss",
+        "unit": "USD"
       },
-      "diluted_eps": {
-        "current": 5.66,
-        "prior_year": 4.5,
-        "unit": "USD/shares",
-        "tag": "SEC Exhibit reported GAAP diluted_eps"
+      "revenue": {
+        "current": 75767000000,
+        "prior_year": 67307000000,
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD"
       }
-    }
+    },
+    "period_end": "2026-11-22",
+    "source": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm"
   },
   "periods": [
     {
@@ -123,40 +119,36 @@
       "source": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"
     },
     {
-      "fy": 2027,
+      "accession": "0000909832-26-000185",
+      "filed": "2026-12-16",
+      "form": "10-Q",
       "fp": "Q1",
-      "period_end": "2026-11-22",
-      "filed": "2026-12-10",
-      "form": "8-K",
-      "accession": "0000909832-26-000181",
-      "source": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
-      "notes": [
-        "First quarter of fiscal 2027 (12 weeks ended 22 November 2026) figures are from Costco's 10 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the Form 10-Q has not yet been filed.",
-        "Revenue is total revenue (net sales $74,355 million vs $65,978 million, plus membership fees). Net income is attributable to Costco; this year's results include a $56 million ($0.13 per diluted share) tax benefit related to stock-based compensation."
-      ],
+      "fy": 2027,
       "metrics": {
-        "revenue": {
-          "current": 75767000000,
-          "prior_year": 67307000000,
-          "unit": "USD",
-          "tag": "SEC Exhibit reported GAAP revenue"
+        "diluted_eps": {
+          "current": 5.66,
+          "prior_year": 4.5,
+          "tag": "EarningsPerShareDiluted",
+          "unit": "USD/shares"
         },
         "net_income": {
           "current": 2514000000,
           "prior_year": 2001000000,
-          "unit": "USD",
-          "tag": "SEC Exhibit reported GAAP net_income"
+          "tag": "NetIncomeLoss",
+          "unit": "USD"
         },
-        "diluted_eps": {
-          "current": 5.66,
-          "prior_year": 4.5,
-          "unit": "USD/shares",
-          "tag": "SEC Exhibit reported GAAP diluted_eps"
+        "revenue": {
+          "current": 75767000000,
+          "prior_year": 67307000000,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD"
         }
-      }
+      },
+      "period_end": "2026-11-22",
+      "source": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm"
     }
   ],
   "source_type": "US SEC XBRL; no analyst estimates",
   "ticker": "COST",
-  "updated": "2026-12-14"
+  "updated": "2026-12-17"
 }
