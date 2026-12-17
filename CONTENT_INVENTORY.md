@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 844
+- Published editorial articles and guides: 845
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -121,7 +121,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 636
+## Wealth articles and guides — 637
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -595,6 +595,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [The Typical Irish Household Is Worth €438,000, Not €724,000. Renters Average €85,000](https://compound.ie/news/irish-household-wealth-median-q2-2026/)
 - [Thermo Fisher Earnings: Stronger Growth, Better Margins—and a Cash-Flow Test](https://compound.ie/wealth/thermo-fisher-earnings-organic-growth-cash-flow/)
 - [Thousands may be due PAYE refunds — but 2022 claims expire this December](https://compound.ie/news/paye-tax-refunds-2025-unclaimed-november-2026/)
+- [TikTok Fined €1.91 Billion by the EU Over Addictive Design: What Changes and What Happens Next](https://compound.ie/wealth/tiktok-fined-eur1-91-billion-eu-addictive-design/)
 - [Tipperary Producer Lands €3m Tesco Deal, Supporting 70 Jobs and 1,400 Dairy Farming Families](https://compound.ie/news/tipperary-producer-tesco-3m-deal/)
 - [Trinity College Dublin cyberattack: What happened, which services are back and are exams going ahead?](https://compound.ie/news/trinity-college-dublin-cyberattack-december-2026/)
 - [TV Licence in Ireland: What It Costs, Who Has to Pay and Who Gets It Free](https://compound.ie/wealth/tv-licence-ireland-cost/)

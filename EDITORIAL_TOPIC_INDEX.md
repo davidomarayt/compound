@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 844 published articles and guides, 69 tools,
+**Included:** 845 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -651,6 +651,7 @@ For the complete register (including 510+ company profiles), open
 - [Thermo Fisher Earnings: Stronger Growth, Better Margins—and a Cash-Flow Test](https://compound.ie/wealth/thermo-fisher-earnings-organic-growth-cash-flow/) — **Wealth**
 - [Thousands may be due PAYE refunds — but 2022 claims expire this December](https://compound.ie/news/paye-tax-refunds-2025-unclaimed-november-2026/) — **Wealth**
 - [Tibolone: what should I discuss at my menopause review?](https://compound.ie/health/medicines/tibolone/) — **Health**
+- [TikTok Fined €1.91 Billion by the EU Over Addictive Design: What Changes and What Happens Next](https://compound.ie/wealth/tiktok-fined-eur1-91-billion-eu-addictive-design/) — **Wealth**
 - [Tipperary Producer Lands €3m Tesco Deal, Supporting 70 Jobs and 1,400 Dairy Farming Families](https://compound.ie/news/tipperary-producer-tesco-3m-deal/) — **Wealth**
 - [Trinity College Dublin cyberattack: What happened, which services are back and are exams going ahead?](https://compound.ie/news/trinity-college-dublin-cyberattack-december-2026/) — **Wealth**
 - [TV Licence in Ireland: What It Costs, Who Has to Pay and Who Gets It Free](https://compound.ie/wealth/tv-licence-ireland-cost/) — **Wealth**
