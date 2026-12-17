@@ -201,7 +201,7 @@ Because these are Seanad recommendations to the Dáil, the final wording may cha
 <tr><th scope="row">Eligible investments</th><td>Listed shares, listed bonds, regulated-market instruments, retail funds including ETFs, and eligible insurance-based investment products</td></tr>
 <tr><th scope="row">Crypto and derivatives</th><td><strong>Excluded</strong></td></tr>
 <tr><th scope="row">Tax administration</th><td>Provider calculates, reports and pays PIA tax to Revenue</td></tr>
-<tr><th scope="row">Legislative status</th><td><strong>Bill passed by the Dáil on 25 November; Seanad agreed 29 Government recommendations on 8 December and the Dáil agreed all 29 on 16 December, including a Revenue identity and one-account check before opening; signature, commencement and provider opening not confirmed</strong>. Draft statutory name: Individual Investment Account (IIA).</td></tr>
+<tr><th scope="row">Legislative status</th><td><strong>Bill passed by the Dáil on 25 November; Seanad agreed 29 Government recommendations on 8 December and the Dáil agreed all 29 on 16 December, including a Revenue identity and one-account check before opening; final law and commencement not confirmed</strong>. Draft statutory name: Individual Investment Account (IIA).</td></tr>
 </tbody>
 </table>
 </div>

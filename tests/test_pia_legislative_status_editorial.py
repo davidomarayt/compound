@@ -51,4 +51,4 @@ def test_pia_legislative_sources_are_explicit_and_no_approval_is_fabricated():
     assert "https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx" in text
     assert "reviewed: 2026-11-07" in text  # Preserve the last recorded human review date.
     assert "editorial_review_status: pending" in text
-    assert "research_checked: 2026-12-13" in text
+    assert "research_checked: 2026-12-17" in text
