@@ -3,7 +3,7 @@ title: "How Ireland’s proposed PIA tax uses daily account values"
 canonical_path: /pia/daily-valuation/
 meta_description: "Calculate the proposed Irish investment account tax from daily balances. Two portfolios finish at €60,000 but produce different tax estimates."
 ---
-[PIA Centre](/pia/) · Updated 15 December 2026 against Finance (No. 2) Bill 2026, No. 98b, as passed by the Dáil. The proposed rules are not enacted law; later Seanad recommendations are still for Dáil consideration. Final rules and provider terms may change.
+[PIA Centre](/pia/) · Updated 17 December 2026 against Finance (No. 2) Bill 2026, No. 98b, as passed by the Dáil. The proposed rules are not enacted law; the Dáil agreed the Seanad’s recommendations on 16 December, but the Act is not verified as signed or in force. Final rules and provider terms may change.
 
 Two accounts can both finish the year at **€60,000** and owe different amounts under the October Finance Bill. The proposed calculation uses the average closing value on the days the account was open. Cash in the account counts alongside investments.
 

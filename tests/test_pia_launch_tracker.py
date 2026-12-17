@@ -14,12 +14,12 @@ SOURCE = Path(__file__).resolve().parents[1] / "content" / "pia-launch-tracker.y
 def test_pia_launch_dataset_has_cited_and_nonmisleading_milestones():
     data = load_pia_launch_tracker(SOURCE)
     assert data is not None
-    assert data["checked"] == "2026-12-12"
+    assert data["checked"] == "2026-12-17"
     assert data["target_date"] == "2027-07-01"
-    assert len(data["milestones"]) == 11
+    assert len(data["milestones"]) == 12
     assert [m["state"] for m in data["milestones"]] == [
         "confirmed", "confirmed", "confirmed", "confirmed", "confirmed", "confirmed",
-        "confirmed", "confirmed", "unverified", "unverified", "target"
+        "confirmed", "confirmed", "confirmed", "unverified", "unverified", "target"
     ]
     assert all(m["source_url"].startswith("https://") for m in data["milestones"])
     amended = data["milestones"][3]
@@ -47,8 +47,14 @@ def test_pia_launch_dataset_has_cited_and_nonmisleading_milestones():
     assert seanad_amendment["id"] == "seanad-revenue-opening-amendment"
     assert "not enacted law" in seanad_amendment["summary"].lower()
     assert "Eircode" in seanad_amendment["summary"]
-    assert data["milestones"][8]["id"] == "enacted-law"
-    assert data["milestones"][8]["state"] == "unverified"
+    dail_agreed = data["milestones"][8]
+    assert dail_agreed["id"] == "dail-agreed-seanad-recommendations"
+    assert dail_agreed["date"] == "2026-12-16"
+    assert "all 29" in dail_agreed["summary"].lower()
+    assert "not verified" in dail_agreed["summary"].lower()
+    assert "dail/2026-12-16" in dail_agreed["source_url"]
+    assert data["milestones"][9]["id"] == "enacted-law"
+    assert data["milestones"][9]["state"] == "unverified"
     assert "subject to" in data["milestones"][-1]["summary"].lower()
 
 
@@ -62,7 +68,7 @@ def test_pia_launch_tracker_visible_on_original_canonical(settings):
     assert 'id="pia-launch-tracker"' in hub
     assert 'href="#pia-launch-tracker"' in hub
     assert "PIA Ireland launch tracker" in hub
-    assert "2026-12-12" in hub
+    assert "2026-12-17" in hub
     assert "Dáil passes the Finance Bill" in hub
     assert "Dáil Report Stage begins; account amendments agreed" in hub
     assert '<time datetime="2027-07-01">1 July 2027</time>' in hub
@@ -72,6 +78,7 @@ def test_pia_launch_tracker_visible_on_original_canonical(settings):
     assert "Committee-amended Finance Bill text published" in hub
     assert "Seanad completes Committee and Remaining Stages; Bill returned to Dáil" in hub
     assert "Government proposes Revenue identity checks before account opening" in hub
+    assert "Dáil agrees all 29 Seanad recommendations" in hub
     assert "8 December 2026" in hub
     assert "12 November 2026" in hub
     assert "/pia/providers/" in hub
@@ -88,11 +95,11 @@ def test_pia_launch_tracker_missing_fixture_does_not_break_site(settings):
 
 
 @pytest.mark.parametrize("mutation", [
-    lambda data: data["milestones"][8].update({"state": "confirmed"}),
+    lambda data: data["milestones"][9].update({"state": "confirmed"}),
     lambda data: data["milestones"][0].update({"date": "2027-08-01"}),
-    lambda data: data["milestones"][10].update({"date": "2027-08-01"}),
+    lambda data: data["milestones"][11].update({"date": "2027-08-01"}),
     lambda data: data["milestones"][1].update({"source_url": "http://example.org"}),
-    lambda data: data["milestones"][10].update({"state": "confirmed"}),
+    lambda data: data["milestones"][11].update({"state": "confirmed"}),
 ])
 def test_pia_launch_tracker_rejects_unverified_or_unsupported_claims(tmp_path, mutation):
     data = yaml.safe_load(SOURCE.read_text(encoding="utf-8"))
