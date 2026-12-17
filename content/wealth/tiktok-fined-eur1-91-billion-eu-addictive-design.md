@@ -74,6 +74,6 @@ This is separate from the data-protection fines Ireland's Data Protection Commis
 2. TikTok's action plan, due by the end of May 2027.
 3. Whether the Commission reaches a decision on Instagram and Facebook.
 
-For TikTok's parent company, see our piece on [ByteDance's reported buyback](/wealth/bytedance-400-billion-buyback-private-ipo-liquidity/). For another recent EU action on a consumer platform, see [Temu's EU consumer commitments](/wealth/temu-eu-consumer-commitments-ireland-2026/).
+For TikTok's parent company, see our piece on [ByteDance's reported buyback](/wealth/bytedance-400-billion-buyback-private-ipo-liquidity/). For another recent EU action on a consumer platform, see [Temu's EU consumer commitments](/news/temu-eu-consumer-commitments-ireland-2026/).
 
 *Figures are as reported on 17 December 2026 by the Commission, Reuters, Bloomberg and Euronews. All amounts are in euro as announced.*
