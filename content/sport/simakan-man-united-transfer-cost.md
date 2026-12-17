@@ -12,11 +12,11 @@ editorial_review_status: "pending"
 summary: "Sky Sports reports that Manchester United have made initial contact with Al-Nassr about Mohamed Simakan, but nothing is agreed. The checkable numbers: a contract to 2029, a €45m fee paid in 2024, a reported £45m (about €53.7m) option, and what that would cost United each year."
 meta_description: "Simakan to Man United is initial contact, not a deal. We set out his Al-Nassr contract to 2029, the €45m fee paid in 2024, the reported £45m option and what it would cost United, in euro."
 tags: ["news","football","football-finance","sport-finance","football-transfers","manchester-united","al-nassr","mohamed-simakan"]
-image: "/static/images/sport-covers/lankshear-man-united-pochettino.jpg"
-social_image: "/static/images/sport-covers/lankshear-man-united-pochettino.jpg"
-image_alt: "Mauricio Pochettino, appointed Manchester United manager in November 2026, pictured as USA head coach during the United States v Australia World Cup match on 19 June 2026."
-image_credit: "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); photographed 19 June 2026; resized."
-image_source: "https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_Australia_v_USA_19_June_2026-265.jpg"
+image: "/static/images/sport-covers/simakan-man-united-pochettino.jpg"
+social_image: "/static/images/sport-covers/simakan-man-united-pochettino.jpg"
+image_alt: "Mauricio Pochettino, appointed Manchester United manager in November 2026, pictured as USA head coach before the Belgium v USA World Cup match on 6 July 2026."
+image_credit: "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); photographed 6 July 2026; cropped and resized."
+image_source: "https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_Belgium_v_USA_6_July_2026-263.jpg"
 require_pinned_hero: true
 sources:
 - title: "Sky Sports — Man United make initial contact with Al Nassr over Mohamed Simakan, 17 December 2026"
@@ -40,7 +40,7 @@ sources:
 - title: "ECB euro reference rate for sterling (17 December 2026: €1 = £0.83848)"
   url: "https://data-api.ecb.europa.eu/service/data/EXR/D.GBP.EUR.SP00.A?lastNObservations=3&format=csvdata"
 - title: "Cover photograph and licence"
-  url: "https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_Australia_v_USA_19_June_2026-265.jpg"
+  url: "https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_Belgium_v_USA_6_July_2026-263.jpg"
 ---
 
 **Manchester United have not agreed a deal for Mohamed Simakan.** [Sky Sports reported on 17 December 2026](https://www.skysports.com/football/news/13624899/mohamed-simakan-manchester-united-make-contact-with-al-nassr-over-french-defender) that United have made initial contact with Saudi club Al-Nassr about the 26-year-old centre-back, with the talks described as tentative and centred on a loan with an option to buy. That is reported, not confirmed by either club.
