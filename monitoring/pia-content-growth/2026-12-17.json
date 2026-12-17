@@ -15,7 +15,7 @@
   "canonical_url": "https://compound.ie/wealth/personal-investment-account-ireland/",
   "tracker_checked_date": "Advanced to 2026-12-17: Revenue notice plus AIB, Bank of Ireland, Irish Life, PTSB, Zurich and New Ireland pages all read on 17 Dec (AIB/PTSB/Zurich via WebFetch). All still say 'from 1 July 2027', not open, no complete fee schedule.",
   "api_note": "Oireachtas bill API still showed mostRecentStage Report Stage (Seanad 8 Dec) and no Act at ~10:20; the official Dáil debate record is the evidence.",
-  "status": "pr_pending",
+  "status": "published_update_live_verified",
   "new_article_created": false,
-  "live_verification": "pending"
+  "live_verification": "PR 624 merged on green test+performance; site deploy completed; live guide contains 'Legislative update checked: 17 December 2026' and the live /pia/ tracker shows 'Dáil agrees all 29 Seanad recommendations'; AdSense loader present on the guide."
 }
