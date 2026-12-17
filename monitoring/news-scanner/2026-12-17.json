@@ -2,7 +2,25 @@
   "date": "2026-12-17",
   "timezone": "Europe/Dublin",
   "cap": 5,
-  "articles": [],
+  "articles": [
+    {
+      "title": "TikTok Fined €1.91 Billion by the EU Over Addictive Design: What Changes and What Happens Next",
+      "canonical_url": "https://compound.ie/wealth/tiktok-fined-eur1-91-billion-eu-addictive-design/",
+      "kind": "manual article requested by David (not counted against scanner cap)",
+      "sources": [
+        "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
+        "https://finance.yahoo.com/media-advertising/articles/tiktok-fined-1-91-billion-110710645.html",
+        "https://www.irishexaminer.com/business/companies/arid-41951605.html",
+        "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+      ],
+      "search_queries_checked": [
+        "tiktok eu fine",
+        "european commission tiktok fine",
+        "tiktok infinite scroll"
+      ],
+      "note": "RTE blocks AI access, not used. Fine breakdown by DSA article (Euronews only) deliberately left out as single-source."
+    }
+  ],
   "canonical_updates": [
     {
       "title": "Public Sector Pay Deal 2026-2029: What You Get and When It Will Be Paid",
