@@ -14,6 +14,18 @@ import re
 TRADINGVIEW_AFFILIATE_ID = "1177835"
 
 
+_TICKER_RE = r"(?:[A-Z][A-Z0-9_]{1,14}:)?[A-Z0-9][A-Z0-9.-]{0,11}"
+
+
+def tradingview_affiliate_url(symbol: str) -> str:
+    """Affiliate link to a symbol's TradingView page, or "" for an invalid ticker."""
+    ticker = str(symbol or "").strip().upper()
+    if not re.fullmatch(_TICKER_RE, ticker):
+        return ""
+    ticker = ticker.replace("-", ".").replace(":", "-")
+    return f"https://www.tradingview.com/symbols/{ticker}/?aff_id={TRADINGVIEW_AFFILIATE_ID}"
+
+
 def render_tradingview_panel(symbol: str, company_name: str = "", variant: str = "compact") -> str:
     """Return progressive-enhancement markup without blocking external scripts.
 
@@ -21,7 +33,7 @@ def render_tradingview_panel(symbol: str, company_name: str = "", variant: str =
     arbitrary external symbol or injecting untrusted content into the DOM.
     """
     ticker = str(symbol or "").strip().upper()
-    if not re.fullmatch(r"(?:[A-Z][A-Z0-9_]{1,14}:)?[A-Z0-9][A-Z0-9.-]{0,11}", ticker):
+    if not re.fullmatch(_TICKER_RE, ticker):
         return ""
     if variant not in {"compact", "advanced"}:
         return ""
@@ -37,7 +49,7 @@ def render_tradingview_panel(symbol: str, company_name: str = "", variant: str =
         "Historical market prices, separate from the SEC financial results above."
     )
     url = "https://www.tradingview.com/symbols/" + ticker.replace(":", "-") + "/"
-    aff_url = url + "?aff_id=" + TRADINGVIEW_AFFILIATE_ID
+    aff_url = tradingview_affiliate_url(ticker)
     return (
         f'<section class="compound-tv-panel compound-tv-{variant}" '
         f'data-compound-tradingview data-tv-symbol="{safe_ticker}" data-tv-variant="{variant}" '

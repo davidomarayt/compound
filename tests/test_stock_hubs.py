@@ -56,6 +56,10 @@ General advice, not about Alphabet or Apple.
     assert 'Alphabet independent research note' in profile
     assert 'name="robots" content="noindex,follow"' not in profile
     assert 'href="/stocks/googl/"' in article
+    assert 'href="https://www.tradingview.com/symbols/GOOGL/?aff_id=1177835"' in article
+    assert 'rel="sponsored noopener"' in article and "affiliate link" in article
+    generic = (root / "wealth/generic-investing/index.html").read_text(encoding="utf-8")
+    assert "aff_id" not in generic
     assert "Alphabet Inc." in article
     assert 'name="robots" content="noindex,follow"' not in apple
     assert 'Alphabet independent research note' not in apple

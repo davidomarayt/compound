@@ -2057,6 +2057,7 @@ def build_site(settings: Settings) -> dict:
         pia_sponsorships=pia_tracker["sponsorships"],
         complete_fee_count=pia_tracker["complete_fee_count"]))
 
+    from compound.site.tradingview import tradingview_affiliate_url
     tag_map: dict[str, list[Article]] = {}
     for a in articles:
         is_automated_earnings = "automated-earnings" in a.tags
@@ -2086,6 +2087,10 @@ def build_site(settings: Settings) -> dict:
             context["stock_company_url"] = profile[0] if profile else ""
             context["stock_company_name"] = profile[1] if profile else ""
             context["stock_is_private"] = bool(profile and profile[0].startswith("/companies/"))
+            context["stock_tv_url"] = (
+                tradingview_affiliate_url(profile[2])
+                if profile and not context["stock_is_private"] and not is_automated_earnings else ""
+            )
             if is_automated_earnings:
                 context["earnings_company_url"] = profile[0] if profile else ""
                 context["earnings_company_name"] = profile[1] if profile else ""
