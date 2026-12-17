@@ -18,4 +18,4 @@ No new page proposed. Backlog (fingerprint · source · last checked · disposit
 - ECB 17 Dec 2026 Governing Council decision · ECB calendar · 17 Dec · meeting is today, after this run; news writers own the story; freshness re-check next run.
 - November 2026 final CPI/HICP · CSO 10 Dec release · handled as an update to the existing canonical /news/irish-inflation-november-2026/ (see content.md), not a new page.
 
-See [content.md](content.md).
+Group PR: #609. See [content.md](content.md).

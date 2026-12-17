@@ -14,4 +14,4 @@
 - `compound build` locally stopped at the news-image prerequisite (`Published News article needs an image: motor-tax-disc-abolished-ireland`) because the CI image steps (Wikimedia/Pexels downloads, secret key) cannot run here. Unrelated to this diff; the full build is left to the CI `performance` job on the exact head. Rendered output not checked locally.
 
 ## Status
-One group PR (content fix + records). Not merged; QA is the 06:17 task. Nothing claimed live.
+One group PR: #609 (https://github.com/davidomarayt/compound/pull/609), content fix + records. Not merged; QA is the 06:17 task. Nothing claimed live.
