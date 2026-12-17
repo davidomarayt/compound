@@ -2,37 +2,33 @@
   "cik": 883241,
   "company": "Synopsys",
   "latest": {
-    "fy": 2026,
+    "accession": "0000883241-26-000027",
+    "filed": "2026-12-17",
+    "form": "10-K",
     "fp": "FY",
-    "period_end": "2026-10-31",
-    "filed": "2026-12-08",
-    "form": "8-K",
-    "accession": "0001193125-26-491035",
-    "source": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275dex991.htm",
-    "notes": [
-      "Fiscal 2026 (year ended 31 October 2026) figures are from Synopsys's 8 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the audited Form 10-K has not yet been filed.",
-      "Net income is GAAP net income from continuing operations attributed to Synopsys. Fourth-quarter revenue was $2,612 million (prior year $2,255 million), GAAP net income $162.0 million (prior year $448.7 million) and GAAP diluted EPS $0.84 (prior year $2.39). Fiscal 2026 includes the Ansys acquisition; fiscal 2025 does not, so year-on-year growth is not like-for-like."
-    ],
+    "fy": 2026,
     "metrics": {
-      "revenue": {
-        "current": 9773958000,
-        "prior_year": 7054178000,
-        "unit": "USD",
-        "tag": "SEC Exhibit reported GAAP revenue"
+      "diluted_eps": {
+        "current": 4.11,
+        "prior_year": 8.04,
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares"
       },
       "net_income": {
         "current": 789895000,
-        "prior_year": 1336120000,
-        "unit": "USD",
-        "tag": "SEC Exhibit reported GAAP net_income"
+        "prior_year": 1332220000,
+        "tag": "NetIncomeLoss",
+        "unit": "USD"
       },
-      "diluted_eps": {
-        "current": 4.11,
-        "prior_year": 8.07,
-        "unit": "USD/shares",
-        "tag": "SEC Exhibit reported GAAP diluted_eps"
+      "revenue": {
+        "current": 9773958000,
+        "prior_year": 7054178000,
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD"
       }
-    }
+    },
+    "period_end": "2026-10-31",
+    "source": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm"
   },
   "periods": [
     {
@@ -123,40 +119,36 @@
       "source": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731.htm"
     },
     {
-      "fy": 2026,
+      "accession": "0000883241-26-000027",
+      "filed": "2026-12-17",
+      "form": "10-K",
       "fp": "FY",
-      "period_end": "2026-10-31",
-      "filed": "2026-12-08",
-      "form": "8-K",
-      "accession": "0001193125-26-491035",
-      "source": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275dex991.htm",
-      "notes": [
-        "Fiscal 2026 (year ended 31 October 2026) figures are from Synopsys's 8 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the audited Form 10-K has not yet been filed.",
-        "Net income is GAAP net income from continuing operations attributed to Synopsys. Fourth-quarter revenue was $2,612 million (prior year $2,255 million), GAAP net income $162.0 million (prior year $448.7 million) and GAAP diluted EPS $0.84 (prior year $2.39). Fiscal 2026 includes the Ansys acquisition; fiscal 2025 does not, so year-on-year growth is not like-for-like."
-      ],
+      "fy": 2026,
       "metrics": {
-        "revenue": {
-          "current": 9773958000,
-          "prior_year": 7054178000,
-          "unit": "USD",
-          "tag": "SEC Exhibit reported GAAP revenue"
+        "diluted_eps": {
+          "current": 4.11,
+          "prior_year": 8.04,
+          "tag": "EarningsPerShareDiluted",
+          "unit": "USD/shares"
         },
         "net_income": {
           "current": 789895000,
-          "prior_year": 1336120000,
-          "unit": "USD",
-          "tag": "SEC Exhibit reported GAAP net_income"
+          "prior_year": 1332220000,
+          "tag": "NetIncomeLoss",
+          "unit": "USD"
         },
-        "diluted_eps": {
-          "current": 4.11,
-          "prior_year": 8.07,
-          "unit": "USD/shares",
-          "tag": "SEC Exhibit reported GAAP diluted_eps"
+        "revenue": {
+          "current": 9773958000,
+          "prior_year": 7054178000,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD"
         }
-      }
+      },
+      "period_end": "2026-10-31",
+      "source": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm"
     }
   ],
   "source_type": "US SEC XBRL; no analyst estimates",
   "ticker": "SNPS",
-  "updated": "2026-12-14"
+  "updated": "2026-12-17"
 }

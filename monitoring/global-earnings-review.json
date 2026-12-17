@@ -18,7 +18,7 @@
       "company": "Taiwan Semiconductor Manufacturing Company (TSMC)",
       "official_source": "https://investor.tsmc.com/english/financial-calendar",
       "regulatory": "SEC verified issuer: TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD (1046179)",
-      "official_source_status": "Checked 52 relevant investor links"
+      "official_source_status": "Unavailable; retry next run: HTTP Error 403: Forbidden"
     },
     "asml": {
       "company": "ASML Holding",
@@ -248,7 +248,7 @@
       "https://www.asml.com/static-files/f1e1b6be-fdcf-478b-99f7-24d416548ff5"
     ]
   },
-  "new_review_candidates": 1,
+  "new_review_candidates": 0,
   "pending_review": [
     {
       "id": "sec:1046179:0001046179-26-000878",
