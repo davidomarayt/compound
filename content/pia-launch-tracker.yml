@@ -3,10 +3,10 @@
 # State "confirmed" = this HISTORICAL EVENT occurred; does not imply final law.
 # State "unverified" = no final supporting evidence at this checkpoint.
 # State "target" = stated future objective, not a guaranteed product release.
-checked: '2026-12-12'
+checked: '2026-12-17'
 target_date: '2027-07-01'
-headline: 'The Seanad completed Committee and Remaining Stages on 8 December and returned Finance (No. 2) Bill 2026 to the Dáil. The Seanad agreed Government recommendations for Revenue identity and one-account checks before opening; these are recommendations to the Dáil, not enacted law. Final law and provider opening remain unverified'
-next_checkpoint: 'Check the Dáil record for its consideration of the Seanad recommendations returned on 8 December (not in Dáil debate records published up to 10 December, checked 14 December). Verify the final Bill text, any Act and commencement order, Revenue implementation details and provider readiness. All six named provider source pages were checked on 12 December; no complete fee schedule or open application process was verified.'
+headline: 'On 16 December the Dáil agreed all 29 Seanad recommendations to Finance (No. 2) Bill 2026, including the Revenue identity and one-account check before an account is opened. That completes the Oireachtas amendment process on the account rules; the Act has not been verified as signed, commenced or in force, and no provider has an open account'
+next_checkpoint: 'Verify presidential signature and the Act text, any commencement order, Revenue regulations on the opening checks, and provider readiness. All six named provider source pages and the Revenue notice were re-read on 17 December; no complete fee schedule or open application process was verified.'
 milestones:
   - id: budget-2027
     title: 'Investment account design announced'
@@ -72,18 +72,26 @@ milestones:
     summary: 'The Seanad agreed Government recommendation No. 6, proposing that a qualifying provider collect the applicant’s name, permanent address including Eircode, PPSN and date of birth, submit those details to Revenue before opening, and receive Revenue notification before opening the account. As this is a Money Bill, it is a recommendation for the Dáil to consider, not enacted law.'
     source_label: 'Oireachtas: Seanad debate record and recommendations'
     source_url: 'https://data.oireachtas.ie/akn/ie/debateRecord/seanad/2026-12-08/debate/mul%40/main.xml'
+  - id: dail-agreed-seanad-recommendations
+    title: 'Dáil agrees all 29 Seanad recommendations'
+    state: confirmed
+    date: '2026-12-16'
+    date_label: '16 December 2026'
+    summary: 'The Dáil considered the Seanad recommendations in Committee and agreed all 29, including the requirement that a provider send the applicant’s name, Eircode address, PPS number and date of birth to Revenue and receive its notification before opening an account. The Ceann Comhairle reported agreement and said the Seanad would be informed. This is a parliamentary stage: signing into law, commencement and any provider opening are not verified.'
+    source_label: 'Dáil debate record, 16 December'
+    source_url: 'https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-16/debate/mul%40/main.xml'
   - id: enacted-law
     title: 'Final law and commencement'
     state: unverified
-    date_label: 'Dáil consideration of Seanad recommendations; enactment and commencement not verified'
-    summary: 'The Seanad returned the Bill to the Dáil on 8 December. Subsequent Dáil consideration, presidential signature and commencement have not been verified. The 1 July 2027 opening remains a conditional Government target, not a confirmed provider opening.'
+    date_label: 'Presidential signature, Act text and commencement not verified'
+    summary: 'The Dáil agreed the Seanad recommendations on 16 December. No signed Act, commencement order or Revenue regulations have been verified in the Oireachtas record checked on 17 December, so the Bill is not yet shown here as in force. The 1 July 2027 opening remains a conditional Government target, not a confirmed provider opening.'
     source_label: 'Oireachtas: Bill 98/2026 legislative record'
     source_url: 'https://www.oireachtas.ie/en/bills/bill/2026/98/'
   - id: provider-terms
     title: 'Provider fees and account opening'
     state: unverified
-    date_label: 'Checked 12 December 2026'
-    summary: 'The six named provider pages were checked on 12 December 2026. They continue to describe pre-launch plans, register-interest or future product details; no complete PIA fee schedule or open application process was verified.'
+    date_label: 'Checked 17 December 2026'
+    summary: 'The six named provider pages were checked on 17 December 2026. They continue to describe pre-launch plans, register-interest or future product details; no complete PIA fee schedule or open application process was verified.'
     source_label: 'Revenue implementation notice'
     source_url: 'https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx'
     internal_url: '/pia/providers/'

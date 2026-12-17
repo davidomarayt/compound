@@ -7,7 +7,7 @@ draft: false
 publication_status: published
 date: 2026-09-25
 reviewed: 2026-11-07
-research_checked: 2026-12-13
+research_checked: 2026-12-17
 editorial_review_status: pending
 approved_by: "Explicit evergreen upgrade instruction — 6 October 2026"
 summary: "Ireland's new Personal Investment Account (PIA) is planned for 1 July 2027. This complete guide explains the €50,000 threshold, 1% annual tax, €12,000 contribution limit, ETFs, shares, withdrawals, providers and the rules still awaiting legislation."
@@ -138,7 +138,7 @@ But there is an important caveat: **this is a proposed account, not an account y
 
 <p><strong>Choose your next PIA step:</strong> <a href="/pia/">start at the PIA Centre</a>, <a href="/pia-calculator/">model growth and the proposed charge</a>, <a href="/pia/vs-pension/">compare PIA with a pension</a>, <a href="/pia/investment-eligibility/">check an ETF or share</a>, or <a href="/pia/providers/">check verified provider announcements</a>. Provider fees and final product details may still change.</p>
 
-<p class="pia-status"><strong>Legislative update checked: 13 December 2026.</strong> The Seanad completed Committee and Remaining Stages on 8 December and agreed, by 26 votes to 8, that the certified Money Bill be returned to the Dáil. The official debate record also shows the Seanad agreed a Government recommendation (No. 6) proposing that a qualifying provider collect the applicant’s name, permanent address including Eircode, PPS number and date of birth, submit those details to Revenue before opening, and receive Revenue’s notification before opening the account. These remain recommendations to the Dáil, not enacted law. The Dáil had not considered them in the debate records published up to 10 December (checked 14 December). The Dáil-passed text remains the latest full Bill version identified in this review; subsequent Dáil consideration, final enactment and commencement remain unverified. The 1 July 2027 opening target remains conditional on legislation and provider readiness. The tracker’s global source-check date is maintained separately and is not advanced by this guide update.</p>
+<p class="pia-status"><strong>Legislative update checked: 17 December 2026.</strong> On 16 December the Dáil considered the Seanad’s 29 recommendations to Finance (No. 2) Bill 2026 and agreed all of them, according to the <a href="https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-16/debate/mul%40/main.xml">official Dáil debate record</a>. That includes the recommendation that a qualifying provider collect the applicant’s name, permanent address including Eircode, PPS number and date of birth, send them to Revenue and receive Revenue’s notification before opening the account. This ends the amendment process in the Houses; it is not the same as the Act being signed, commenced or in force, and the Oireachtas records checked on 17 December did not show a signed Act. The 1 July 2027 opening target remains conditional on commencement and provider readiness, and no provider has an open account.</p>
 
 <h2 id="pia-next-dail-stages">What changed for the investment account when the Dáil passed the Finance Bill?</h2>
 
@@ -156,7 +156,7 @@ The Minister described the changes as clarifications that "do not make significa
 
 Two opposition amendments on fees were defeated: one to make the yearly account statement show total fees in euro and as a percentage, and one asking the Minister for a report on account fees within a year. So the Bill as passed by the Dáil does not add those fee disclosures; providers' own fee terms are still unpublished.
 
-**What has not happened yet.** The Seanad’s recommendations are not the same as enacted law. The Dáil must consider the recommendations, and the final Act, commencement steps and provider readiness remain unverified. The 1 July 2027 opening target is still conditional on enactment and provider readiness. Use the <a href="/pia/#pia-launch-tracker">dated PIA launch tracker</a> for milestone evidence and <a href="/pia/providers/">provider announcements</a> for product readiness. To see how fees and the 1% charge affect a long-term balance, try the <a href="/pia-calculator/">PIA calculator</a>.
+**What has not happened yet.** Both Houses have now dealt with the Seanad’s recommendations, but that is not the same as an Act in force. Presidential signature, the Act text, commencement steps, Revenue regulations and provider readiness remain unverified. The 1 July 2027 opening target is still conditional on enactment and provider readiness. Use the <a href="/pia/#pia-launch-tracker">dated PIA launch tracker</a> for milestone evidence and <a href="/pia/providers/">provider announcements</a> for product readiness. To see how fees and the 1% charge affect a long-term balance, try the <a href="/pia-calculator/">PIA calculator</a>.
 
 <h2 id="pia-revenue-eligibility-check">What information could Revenue check before a PIA opens?</h2>
 
@@ -201,7 +201,7 @@ Because these are Seanad recommendations to the Dáil, the final wording may cha
 <tr><th scope="row">Eligible investments</th><td>Listed shares, listed bonds, regulated-market instruments, retail funds including ETFs, and eligible insurance-based investment products</td></tr>
 <tr><th scope="row">Crypto and derivatives</th><td><strong>Excluded</strong></td></tr>
 <tr><th scope="row">Tax administration</th><td>Provider calculates, reports and pays PIA tax to Revenue</td></tr>
-<tr><th scope="row">Legislative status</th><td><strong>Bill passed by the Dáil on 25 November; Seanad agreed 29 Government recommendations on the account section (Nos. 6 to 34) on 8 December, including a proposed Revenue identity and one-account check before opening; Dáil consideration, final law and commencement not confirmed</strong>. Draft statutory name: Individual Investment Account (IIA).</td></tr>
+<tr><th scope="row">Legislative status</th><td><strong>Bill passed by the Dáil on 25 November; Seanad agreed 29 Government recommendations on 8 December and the Dáil agreed all 29 on 16 December, including a Revenue identity and one-account check before opening; final law and commencement not confirmed</strong>. Draft statutory name: Individual Investment Account (IIA).</td></tr>
 </tbody>
 </table>
 </div>
@@ -925,6 +925,7 @@ If you are starting from scratch, the [Investing in Ireland 101 guide](/wealth/h
 <div role="listitem"><span>12 November 2026</span><p>The Oireachtas published a committee-amended draft (No. 98a), now placing the account provisions in section 27. This is not enactment or commencement.</p></div>
 <div role="listitem"><span>25 November 2026</span><p>The Dáil passed Finance (No. 2) Bill 2026 (No. 98b), with the proposed Individual Investment Account provisions in section 31. The Bill was not thereby enacted.</p></div>
 <div role="listitem"><span>8 December 2026</span><p>The Seanad completed Committee and Remaining Stages and returned the certified Money Bill to the Dáil by a vote of 26–8. The Seanad agreed Government recommendations for a Revenue identity and one-account eligibility check before opening. These are recommendations to the Dáil, not law.</p></div>
+<div role="listitem"><span>16 December 2026</span><p>The Dáil agreed all 29 Seanad recommendations, including the Revenue check before an account opens. The Act has not been verified as signed or commenced.</p></div>
 <div role="listitem"><span>1 July 2027</span><p>Government's planned launch date for the new Investment Account, subject to legislation and operational readiness.</p></div>
 </div>
 
@@ -932,11 +933,12 @@ If you are starting from scratch, the [Investing in Ireland 101 guide](/wealth/h
 
 Budget 2027 filled in the biggest missing numbers, but several practical details still matter.
 
-Following the Seanad recommendations dated 8 December 2026, practical matters still requiring Dáil consideration, final law, Revenue regulations or provider confirmation include:
+Now that the Dáil has agreed the Seanad recommendations (16 December 2026), practical matters still depending on the signed Act, Revenue regulations or provider confirmation include:
 
 * final regulations on valuation, including foreign-currency holdings;
 * whether the final Act retains the draft annual cap on gross contributions and its absence of carry-forward;
 * whether the final Act keeps the draft bar on moving existing investments into a PIA;
+* how Revenue and providers will handle applicants without an Eircode, such as some cross-Border workers: on 16 December a Finance Minister of State said this would be dealt with in guidance, and the Bill text itself requires an Eircode address;
 * provider transfer times, fees and whether providers will agree in-specie transfers;
 * the final form and timing of the proposed Revenue identity and one-account eligibility check before opening;
 * how providers will implement the proposed death/estate and non-residence procedures (see [what happens to your PIA if you move abroad](/wealth/pia-moving-abroad-ireland/));
