@@ -63,6 +63,16 @@
     try { await navigator.clipboard.writeText(url); share.textContent = 'Link copied ✓'; track('share_article', {method:'copy_link'}); if (status) status.textContent = 'Article link copied.'; }
     catch (_) { if (status) { status.classList.remove('sr-only'); status.textContent = 'Copy this link: ' + url; } }
   });
+  document.querySelectorAll('[data-share-network]').forEach(link => link.addEventListener('click', () => track('share_article', {method:link.dataset.shareNetwork})));
+  const shareMore = document.querySelector('[data-share-more]');
+  if (shareMore) shareMore.addEventListener('click', async () => {
+    const canonical = document.querySelector('link[rel=canonical]');
+    const url = canonical ? canonical.href : location.href;
+    const status = document.getElementById('share-status');
+    if (navigator.share) { try { await navigator.share({title: document.title, url}); track('share_article', {method:'native'}); } catch (_) {} return; }
+    try { await navigator.clipboard.writeText(url); shareMore.textContent = '✓'; track('share_article', {method:'copy_link'}); if (status) status.textContent = 'Article link copied.'; }
+    catch (_) { if (status) { status.classList.remove('sr-only'); status.textContent = 'Copy this link: ' + url; } }
+  });
   const article = document.querySelector('.article');
   if (article) {
     const milestones = [25, 50, 75, 90], sent = new Set();
