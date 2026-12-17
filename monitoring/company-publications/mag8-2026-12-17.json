@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-17",
+  "timezone": "Europe/Dublin",
+  "series": "mag8",
+  "workflow": "daily_mag8",
+  "trigger": "merged company-articles planner, 17:47 slot",
+  "company": "Tesla, Inc.",
+  "ticker": "TSLA",
+  "status": "pr_open",
+  "publication_state": "pending_merge",
+  "action": "new_article",
+  "article_path": "content/wealth/tesla-cybercab-crashes-robotaxi-expansion-pace.md",
+  "canonical_url": "https://compound.ie/wealth/tesla-cybercab-crashes-robotaxi-expansion-pace/",
+  "profile_url": "https://compound.ie/stocks/tsla/",
+  "story_fingerprint": "TSLA-2026-12-13to16-cybercab-incidents-round-rock-block-vs-125k-capacity-nhtsa-AQ26002",
+  "selection": "Published Mag 8 sequence: AAPL 7 Dec (update), GOOGL 8 Dec, AMZN 9-10 Dec, MSFT 14 Dec, NVDA 15 Dec, LLY 16 Dec; TSLA and META last featured 7 Dec. Tesla chosen over Meta because of fresh material news (Cybercab incidents 13, 15, 16 Dec; Round Rock service block) and strong search demand; Meta's only new filings (18 Nov Class C 8-K, 3 Dec Bosworth officer 8-K) are covered by meta-class-c-pause-funding or immaterial. No earlier mag8-2026-12-17 or legacy Mag7 record. Same-day private set (OpenAI, Anthropic, Canva) and analysis set (Lennar, Accenture, CarMax) do not overlap. No Tesla, Cybercab or robotaxi article in content or open PRs/branches in the last 14 days (latest Tesla pieces: warranty reserve 4 Dec, SpaceX talks end 7 Dec).",
+  "duplicate_checks": [
+    "grep content for cybercab: only passing mentions in tesla-cybertruck-success-failure-numbers and tesla-roadster-reveal-2026-investor-economics.",
+    "tesla-q3-2026-autonomy-investment-case is a broad evergreen guide; linked, not duplicated.",
+    "weride-robotaxi-unit-economics (23 Nov) linked as comparison."
+  ],
+  "search_demand_queries": {
+    "tesla cybercab": "suggests: cybercab miami, price, for sale, pre order, crash, buy, crash round rock, release date",
+    "tesla cybercab launch": "suggests: launch date, launch cities, launch austin impact",
+    "tesla robotaxi dallas": "suggests: map, service area, geofence",
+    "tesla annual meeting 2026": "suggests: shareholder meeting 2026 summary (considered, rejected as thinner story)",
+    "robyn denholm vote": "no suggestions",
+    "meta leases": "suggests: data center, operating leases",
+    "meta capex 2027": "suggests: 2027 capex guidance"
+  },
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+    "https://static.nhtsa.gov/odi/inv/2026/INOA-AQ26002-17078.pdf",
+    "https://static.nhtsa.gov/odi/inv/2026/INIM-AQ26002-17090P1.pdf",
+    "https://electrek.co/2026/11/13/tesla-cybercab-personal-use-orders-299-subscription-geofence/",
+    "https://evxl.co/2026/12/17/tesla-cybercab-round-rock-guardrail-crash-service-blocked/",
+    "https://cbs12.com/news/local/elon-musk-blasts-fake-news-after-pickup-truck-strikes-tesla-cybercab-miami-nbc6-media-coverage-consumer-reports-customer-satisfaction-autonomous-vehicles-florida-news-december-13-2026"
+  ],
+  "claim_checks": [
+    "Q3 update (Ex 99.1): Cybercab rides began 3 Sep Austin; nearly two million cumulative unsupervised Robotaxi miles at end of quarter; Cybercab installed capacity Texas >125,000; outlook quotes 'allocation decisions between sale to customers and use for our owned and operated fleet' and 'hardware-related profits to be accompanied by an acceleration of SI, software and fleet-based profits'.",
+    "10-Q: services and other revenue Q3 4,605 vs 3,475 (+33%), increase 'primarily due to' used vehicle sales, non-warranty maintenance and collision, paid Supercharging; 9M OCF 14,897; capex excl finance leases 13,014 (9M 2025 6,134); regulator information requests include 'vehicle incidents, Advanced Driver-Assistance Systems and Robotaxi'; securities class action re Autopilot, FSD, Robotaxi, Tesla moved to dismiss.",
+    "NHTSA AQ26002 resume: opened 09/03/2026, population 1,000 (estimated), lacks brake pedal, gas pedal, steering wheel, mirrors; quote on FMVSS inapplicability determinations. Special Order: sworn response due 30 Sep 2026; requests vehicle count, locations, ODD incl max speed and road types, scaling plans; penalties up to 27,874/day, max 139,356,994.",
+    "Press (attributed): Electrek 13 Nov order terms (9,990 before taxes, 99/mo Autonomy Subscription, 'required to operate', 'only available in supported service areas', Austin December deliveries); CBS12 13 Dec Miami collision, police: pickup improper left turn; Musk 'More fake news'; EVXL 17 Dec: Round Rock guardrail 15 Dec, Service blocked 16 Dec per rider posts, Miami Beach Beachwalk 16 Dec, police quote 'This could've been tragic', geofence request, Round Rock added 2 Dec, Musk 3 Dec 'Highway operations coming soon', Tesla no comment as of 17 Dec morning.",
+    "Arithmetic: 1,000/125,000 = 0.8% (<1%); 299x12 = 3,588; 14,897-13,014 = 1,883 (~1.9bn); 13,014/6,134 = 2.12x (more than doubled); 4,605/3,475 = +32.5% (33%); 139,356,994 = 139.4m."
+  ],
+  "image": {
+    "file": "compound/site/static/images/evergreen/tesla-cybercab-crashes-robotaxi-expansion-pace.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tesla_Cybercab_in_Miami_-_2026.jpg",
+    "author": "Phillip Pessar",
+    "license": "CC BY 4.0",
+    "taken": "2026-12-14",
+    "original_px": "3711 wide on Commons (downloaded 3840 standard thumbnail, 3840x2880)",
+    "crop": "1600x900 16:9",
+    "inspected": true,
+    "unused_elsewhere": true
+  },
+  "human_reviewed": false,
+  "human_reviewed_by": null,
+  "editorial_review_status": "pending",
+  "social_posting": false,
+  "paid_llm_api": false,
+  "new_articles_published": 0,
+  "verified_live": false,
+  "article_sha256": "da679435a4fb46f28bffafe6cedf1499e987ef99c3bef664d99ed9762dfae015"
+}
