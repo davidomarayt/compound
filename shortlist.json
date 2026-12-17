@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T12:32:24Z",
- "new_this_scan": 24,
+ "updated": "2026-12-17T12:32:59Z",
+ "new_this_scan": 0,
  "feed_health": {
   "RTE Business": "ok (50 items)",
   "RTE Ireland": "ok (50 items)",
@@ -34,7 +34,8 @@
     "inflation"
    ],
    "score": 2,
-   "first_seen": "2026-12-17T12:32:24Z"
+   "first_seen": "2026-12-17T12:32:24Z",
+   "also_reported_by": []
   },
   {
    "id": "73ffd4c87983",
@@ -49,7 +50,8 @@
     "profit"
    ],
    "score": 1,
-   "first_seen": "2026-12-17T12:32:24Z"
+   "first_seen": "2026-12-17T12:32:24Z",
+   "also_reported_by": []
   },
   {
    "id": "c16b277eac49",
@@ -66,7 +68,8 @@
     "inflation"
    ],
    "score": 3,
-   "first_seen": "2026-12-17T12:32:24Z"
+   "first_seen": "2026-12-17T12:32:24Z",
+   "also_reported_by": []
   },
   {
    "id": "9403bb42b963",
@@ -82,7 +85,8 @@
     "tax"
    ],
    "score": 2,
-   "first_seen": "2026-12-17T12:32:24Z"
+   "first_seen": "2026-12-17T12:32:24Z",
+   "also_reported_by": []
   },
   {
    "id": "125f12640809",
@@ -98,7 +102,8 @@
     "property"
    ],
    "score": 3,
-   "first_seen": "2026-12-17T12:32:24Z"
+   "first_seen": "2026-12-17T12:32:24Z",
+   "also_reported_by": []
   },
   {
    "id": "a2b3f2de7a9e",
@@ -116,7 +121,8 @@
     "shares"
    ],
    "score": 6,
-   "first_seen": "2026-12-17T12:32:24Z"
+   "first_seen": "2026-12-17T12:32:24Z",
+   "also_reported_by": []
   },
   {
    "id": "c8203fec2d15",
@@ -131,7 +137,8 @@
     "ccpc"
    ],
    "score": 1,
-   "first_seen": "2026-12-17T12:32:24Z"
+   "first_seen": "2026-12-17T12:32:24Z",
+   "also_reported_by": []
   },
   {
    "id": "5993d298df36",
@@ -147,7 +154,8 @@
     "fine"
    ],
    "score": 3,
-   "first_seen": "2026-12-17T12:32:24Z"
+   "first_seen": "2026-12-17T12:32:24Z",
+   "also_reported_by": []
   },
   {
    "id": "96360e8ee2aa",
@@ -162,7 +170,8 @@
     "bill"
    ],
    "score": 1,
-   "first_seen": "2026-12-17T12:32:24Z"
+   "first_seen": "2026-12-17T12:32:24Z",
+   "also_reported_by": []
   },
   {
    "id": "08a9e8a27223",
@@ -177,7 +186,8 @@
     "housing"
    ],
    "score": 1,
-   "first_seen": "2026-12-17T12:32:24Z"
+   "first_seen": "2026-12-17T12:32:24Z",
+   "also_reported_by": []
   },
   {
    "id": "c3dfe9a0f375",
@@ -212,7 +222,8 @@
     "mortgage"
    ],
    "score": 2,
-   "first_seen": "2026-12-17T12:32:24Z"
+   "first_seen": "2026-12-17T12:32:24Z",
+   "also_reported_by": []
   },
   {
    "id": "517b5f855da1",
@@ -227,7 +238,8 @@
     "signing"
    ],
    "score": 1,
-   "first_seen": "2026-12-17T12:32:24Z"
+   "first_seen": "2026-12-17T12:32:24Z",
+   "also_reported_by": []
   },
   {
    "id": "c35db85d5e59",
@@ -242,7 +254,8 @@
     "results"
    ],
    "score": 1,
-   "first_seen": "2026-12-17T12:32:24Z"
+   "first_seen": "2026-12-17T12:32:24Z",
+   "also_reported_by": []
   },
   {
    "id": "ed2c2a0d0b61",
@@ -257,7 +270,8 @@
     "results"
    ],
    "score": 4,
-   "first_seen": "2026-12-17T12:32:24Z"
+   "first_seen": "2026-12-17T12:32:24Z",
+   "also_reported_by": []
   },
   {
    "id": "783e2d9b07dd",
@@ -272,7 +286,8 @@
     "energy"
    ],
    "score": 4,
-   "first_seen": "2026-12-17T12:32:24Z"
+   "first_seen": "2026-12-17T12:32:24Z",
+   "also_reported_by": []
   },
   {
    "id": "06e333933e6e",
@@ -287,7 +302,8 @@
     "energy"
    ],
    "score": 4,
-   "first_seen": "2026-12-17T12:32:24Z"
+   "first_seen": "2026-12-17T12:32:24Z",
+   "also_reported_by": []
   },
   {
    "id": "bf2de46a4784",
@@ -304,7 +320,8 @@
     "eu"
    ],
    "score": 7,
-   "first_seen": "2026-12-17T12:32:24Z"
+   "first_seen": "2026-12-17T12:32:24Z",
+   "also_reported_by": []
   },
   {
    "id": "ab644589e59c",
@@ -320,7 +337,8 @@
     "signs"
    ],
    "score": 6,
-   "first_seen": "2026-12-17T12:32:24Z"
+   "first_seen": "2026-12-17T12:32:24Z",
+   "also_reported_by": []
   },
   {
    "id": "55ac6518b20d",
@@ -335,7 +353,8 @@
     "earnings"
    ],
    "score": 1,
-   "first_seen": "2026-12-17T12:32:24Z"
+   "first_seen": "2026-12-17T12:32:24Z",
+   "also_reported_by": []
   },
   {
    "id": "28aacd4b5507",
@@ -351,7 +370,8 @@
     "stock"
    ],
    "score": 2,
-   "first_seen": "2026-12-17T12:32:24Z"
+   "first_seen": "2026-12-17T12:32:24Z",
+   "also_reported_by": []
   },
   {
    "id": "bde9c979086c",
@@ -367,7 +387,8 @@
     "revenue"
    ],
    "score": 3,
-   "first_seen": "2026-12-17T12:32:24Z"
+   "first_seen": "2026-12-17T12:32:24Z",
+   "also_reported_by": []
   },
   {
    "id": "e2f40388ac06",
@@ -382,7 +403,8 @@
     "inflation"
    ],
    "score": 1,
-   "first_seen": "2026-12-17T12:32:24Z"
+   "first_seen": "2026-12-17T12:32:24Z",
+   "also_reported_by": []
   },
   {
    "id": "453f779a2ae0",
@@ -398,7 +420,8 @@
     "stock"
    ],
    "score": 2,
-   "first_seen": "2026-12-17T12:32:24Z"
+   "first_seen": "2026-12-17T12:32:24Z",
+   "also_reported_by": []
   },
   {
    "id": "659088c99177",
