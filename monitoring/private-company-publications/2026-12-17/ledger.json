@@ -7,15 +7,27 @@
   "work_branch": "claude/pc-daily-20261217",
   "target_new_articles": 3,
   "new_article_count_prepared": 3,
-  "confirmed_live_new_articles": 0,
-  "status": "prepared_pr_open",
+  "confirmed_live_new_articles": 3,
+  "status": "live_verified",
   "human_reviewed": false,
   "editorial_review_status": "pending",
   "note": "No open PR or ledger for 17 Dec before this run. Rotation: Canva chosen as third company (last Canva article 2 Dec, outside 14 days; Databricks 16 Dec, Neuralink 15 Dec, Revolut 8 Dec, Stripe 5 Dec, Blue Origin 4 Dec excluded). Covers: three distinct, previously unused Commons photographs from 2023-2024, each originally at least 3840px wide, viewed before pinning; no Amodei imagery. Unsplash key not available in this run.",
   "search_demand_checks": {
-    "openai": ["openai skydive -> cost, price, pricing, windows, demo", "chatgpt skydive -> cost, pricing, mac, windows", "chatgpt mac -> chatgpt mac skydive"],
-    "anthropic": ["anthropic employees -> anthropic employees count, ipo, millionaires", "anthropic agents -> anthropic agents news", "anthropic stock -> price, forecast, today"],
-    "canva": ["canva layoffs -> canva layoffs 2026, due to ai, melanie perkins memo", "canva ipo -> date, valuation, news", "canva valuation -> 2026, drop, news"]
+    "openai": [
+      "openai skydive -> cost, price, pricing, windows, demo",
+      "chatgpt skydive -> cost, pricing, mac, windows",
+      "chatgpt mac -> chatgpt mac skydive"
+    ],
+    "anthropic": [
+      "anthropic employees -> anthropic employees count, ipo, millionaires",
+      "anthropic agents -> anthropic agents news",
+      "anthropic stock -> price, forecast, today"
+    ],
+    "canva": [
+      "canva layoffs -> canva layoffs 2026, due to ai, melanie perkins memo",
+      "canva ipo -> date, valuation, news",
+      "canva valuation -> 2026, drop, news"
+    ]
   },
   "duplication_checks": {
     "openai": "Shared usage meter (27 Nov) linked, not duplicated; no prior Skydive coverage on site.",
@@ -47,7 +59,8 @@
       ],
       "image_source": "https://commons.wikimedia.org/wiki/File:Smartphone_with_ChatGPT_app_and_laptop_(52917381683).jpg",
       "image_license": "CC BY 2.0, Jernej Furman, 18 May 2023, original 5770px",
-      "status": "prepared"
+      "status": "live_verified",
+      "live_http_verified": true
     },
     {
       "company": "Anthropic",
@@ -71,7 +84,8 @@
       ],
       "image_source": "https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54098999333).jpg",
       "image_license": "CC BY 2.0, Alecsandra Dragoi / DSIT, 25 Oct 2024, original 8192px; no Amodei",
-      "status": "prepared"
+      "status": "live_verified",
+      "live_http_verified": true
     },
     {
       "company": "Canva",
@@ -95,7 +109,25 @@
       ],
       "image_source": "https://commons.wikimedia.org/wiki/File:Homepage_of_CANVA_Website_magnified_on_logo_with_magnifying_glass_(53147379985).jpg",
       "image_license": "CC BY 2.0, Jernej Furman, 25 Aug 2023, original 6720px",
-      "status": "prepared"
+      "status": "live_verified",
+      "live_http_verified": true
     }
-  ]
+  ],
+  "merge": {
+    "pr": 618,
+    "merge_commit": "115cbf633ed7f25a6255e776cf6d783b53d151e9",
+    "site_run": 50000529987,
+    "jobs": {
+      "build": "success",
+      "deploy": "success",
+      "verify-live": "success",
+      "mobile-audit": "success",
+      "verify-finance-discovery": "success"
+    }
+  },
+  "production_deployment": {
+    "status": "deployed",
+    "url_verified": true
+  },
+  "live_verification": "Fetched each canonical URL (HTTP 200, ad loader present), og:image and twitter:image webp (200), cover jpg referenced in page, and backlinks on /companies/openai/, /stocks/ant/ and /companies/canva/ after site run 50000529987, 17 Dec 2026; Canva social image viewed."
 }
