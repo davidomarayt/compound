@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 845 published articles and guides, 69 tools,
+**Included:** 852 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -20,6 +20,8 @@ For the complete register (including 510+ company profiles), open
 - [7 in 10 young adults are considering leaving Ireland — but the migration data tells a more complicated story](https://compound.ie/news/young-people-considering-emigration-ireland-2026/) — **Life**
 - [A 2-Point Rate Shock Could Add Over €200 for One in Five Exposed Mortgage Borrowers](https://compound.ie/news/irish-mortgage-rate-stress-central-bank-2026/) — **Wealth**
 - [A Buddhist monk has begun 12 years on a mountain. What can it teach us about the modern mind?](https://compound.ie/news/12-year-buddhist-retreat-meditation-mental-wellbeing/) — **Life**
+- [Accenture's cash fell $5.4bn in one quarter. Is it buying growth it can't make?](https://compound.ie/wealth/accenture-acquisitions-cash-net-debt/) — **Wealth**
+- [Adobe's Creativity slowdown: what AI is and isn't doing to Photoshop](https://compound.ie/wealth/adobe-creativity-ai-photoshop-slowdown/) — **Wealth**
 - [Adobe's FY2027 targets: ARR growth slows to about 3% as Creativity goes flat](https://compound.ie/wealth/adobe-fy2027-guidance-arr-creativity-buybacks/) — **Wealth**
 - [Aer Lingus strike on 23 December: what is confirmed, and what you can claim](https://compound.ie/news/aer-lingus-strike-christmas-flights-ireland-december-2026/) — **Wealth**
 - [After a steroid injection, what should I record about my joint?](https://compound.ie/health/medicines/steroid-injections/) — **Health**
@@ -128,6 +130,7 @@ For the complete register (including 510+ company profiles), open
 - [Canva Now Lets Users Turn Off Generative AI. Could More Choice Be Good for Its Business?](https://compound.ie/wealth/canva-ai-controls-opt-out-creator-economics/) — **Wealth**
 - [Canva's $37.5 Million Rework Estimate: What It Means for an AI Software Budget](https://compound.ie/wealth/canva-rework-cost-ai-software-budget/) — **Wealth**
 - [Capital Gains Tax in Ireland: How Much CGT Do You Pay?](https://compound.ie/wealth/capital-gains-tax-ireland/) — **Wealth**
+- [CarMax's sales are rebounding. Lower prices and riskier loans are doing part of the work](https://compound.ie/wealth/carmax-sales-rebound-margins-lending/) — **Wealth**
 - [Casey's profit is rising, but fuel supplied half the gain. How repeatable is that?](https://compound.ie/wealth/caseys-fuel-margin-inside-store-profit/) — **Wealth**
 - [Caterpillar Earnings: Why the Margin Matters More Than the Sales Headline](https://compound.ie/wealth/caterpillar-margin-growth/) — **Wealth**
 - [CEG vs SRESS in Ireland: which solar export route fits your project?](https://compound.ie/wealth/ceg-vs-sress-ireland/) — **Wealth**
@@ -193,6 +196,8 @@ For the complete register (including 510+ company profiles), open
 - [Dycom’s record backlog is not yet turning into cash](https://compound.ie/wealth/dycom-receivables-cash-conversion/) — **Wealth**
 - [East- and West-Facing Solar Panels in Ireland: Are They Worth It?](https://compound.ie/wealth/east-west-facing-solar-panels-ireland/) — **Wealth**
 - [ECB Holds Rates as Lagarde Announces Departure: What It Means for Your Money](https://compound.ie/news/ecb-rates-lagarde-departure-ireland-october-2026/) — **Wealth**
+- [ECB Raises Interest Rates in December 2026: What It Costs Irish Tracker Mortgages](https://compound.ie/news/ecb-raises-interest-rates-december-2026/) — **Wealth**
+- [ECB raises rates to 2.75%: what it means for tracker mortgages, fixed rates and savings](https://compound.ie/news/ecb-raises-rates-december-2026-tracker-mortgages/) — **Wealth**
 - [El Niño could be one of the strongest on record — what it actually means for Ireland](https://compound.ie/news/el-nino-2026-ireland-weather-food-transport/) — **Life**
 - [Electricity Tariffs in Ireland: Smart, Day/Night, EV & Dynamic Rates](https://compound.ie/wealth/electricity-tariffs-ireland/) — **Wealth**
 - [Eli Lilly Stock Guide: Medicines, Pipeline, Pricing and Valuation](https://compound.ie/wealth/eli-lilly-foundayo-obesity-growth-2026-10-19/) — **Wealth**
@@ -240,7 +245,6 @@ For the complete register (including 510+ company profiles), open
 - [GLP-1s and pregnancy: Ozempic, Wegovy, Mounjaro and what the evidence says](https://compound.ie/health/glp1-pregnancy-ozempic-wegovy-mounjaro-ireland/) — **Health**
 - [Google Chose Blue Origin for Space-Based AI Computing. Who Captures the Economics?](https://compound.ie/wealth/blue-origin-google-suncatcher-new-glenn-launch-economics/) — **Wealth**
 - [Government considers extending petrol and diesel excise cuts into spring](https://compound.ie/news/petrol-diesel-excise-cuts-ev-costs-ireland/) — **Wealth**
-- [Government revises public sector pay offer ahead of 12 November strike](https://compound.ie/wealth/ireland-public-sector-strike-pay-deal-budget-2027/) — **Wealth**
 - [Grant Thornton Invitational 2026 Prize Money: Full $4.1 Million Payout Table](https://compound.ie/sport/golf/grant-thornton-invitational-prize-money-2026/) — **Sport**
 - [GTA 6 Release: How Many Copies Could It Sell and What Does It Mean for TTWO?](https://compound.ie/wealth/ttwo-gta-6-entertainment-launch-revenue/) — **Wealth**
 - [Guidewire’s $1.7bn deal points to $85m of expected ARR. What must it deliver?](https://compound.ie/wealth/guidewire-hyperexponential-acquisition-economics/) — **Wealth**
@@ -384,6 +388,7 @@ For the complete register (including 510+ company profiles), open
 - [Lansoprazole: what if my capsule or tablet looks different?](https://compound.ie/health/medicines/lansoprazole/) — **Health**
 - [LEGO has the cash for a €1 billion factory. What will Portugal have to deliver?](https://compound.ie/wealth/lego-portugal-capacity/) — **Wealth**
 - [LEGO's Las Vegas F1 Race Was a Marketing Spectacle. Can the 2027 Sets Convert It Into Sales?](https://compound.ie/wealth/lego-formula-one-las-vegas-race-2027-product-licensing-economics/) — **Wealth**
+- [Lennar missed its own fourth-quarter guidance. How long can volume-first homebuilding fund itself?](https://compound.ie/wealth/lennar-guidance-miss-margins-cash/) — **Wealth**
 - [Leopardstown Christmas Festival 2026 Prize Money: What Do the Winners Get?](https://compound.ie/sport/business/leopardstown-christmas-festival-prize-money-2026/) — **Sport**
 - [Li Auto Is Earning More per Car Again. Can It Sell Enough of Them?](https://compound.ie/wealth/li-auto-pricing-mix-deliveries-cash-flow/) — **Wealth**
 - [Life for a 100-Year Life: Connection, Purpose and Ordinary Days](https://compound.ie/life/happiness-for-a-100-year-life/) — **Life**
@@ -562,6 +567,7 @@ For the complete register (including 510+ company profiles), open
 - [Probate in Ireland: The Complete Guide](https://compound.ie/wealth/probate-ireland/) — **Wealth**
 - [Protected Structures & Architectural Conservation Areas: Planning Rules in Ireland](https://compound.ie/wealth/protected-structures-aca-planning-ireland/) — **Wealth**
 - [PRSI Rises Today: What the 1 October 2026 Increase Costs You](https://compound.ie/news/prsi-increase-october-2026/) — **Wealth**
+- [Public Sector Pay Deal 2026-2029: What You Get and When It Will Be Paid](https://compound.ie/wealth/ireland-public-sector-strike-pay-deal-budget-2027/) — **Wealth**
 - [R132 traffic changes due as €15m Julianstown and Stamullen water project starts](https://compound.ie/news/julianstown-stamullen-water-main-r132-works/) — **Wealth**
 - [Ralph Lauren’s Gross Margin Rose 6.2 Points. Is Full-Price Demand Doing the Work?](https://compound.ie/wealth/ralph-lauren-full-price-margin/) — **Wealth**
 - [Reddit’s Revenue Is Outrunning User Growth. Can It Last?](https://compound.ie/wealth/reddit-revenue-user-growth/) — **Wealth**
@@ -652,6 +658,7 @@ For the complete register (including 510+ company profiles), open
 - [Thermo Fisher Earnings: Stronger Growth, Better Margins—and a Cash-Flow Test](https://compound.ie/wealth/thermo-fisher-earnings-organic-growth-cash-flow/) — **Wealth**
 - [Thousands may be due PAYE refunds — but 2022 claims expire this December](https://compound.ie/news/paye-tax-refunds-2025-unclaimed-november-2026/) — **Wealth**
 - [Tibolone: what should I discuss at my menopause review?](https://compound.ie/health/medicines/tibolone/) — **Health**
+- [TikTok Fined €1.91 Billion by the EU Over Addictive Design: What Changes and What Happens Next](https://compound.ie/wealth/tiktok-fined-eur1-91-billion-eu-addictive-design/) — **Wealth**
 - [Tipperary Producer Lands €3m Tesco Deal, Supporting 70 Jobs and 1,400 Dairy Farming Families](https://compound.ie/news/tipperary-producer-tesco-3m-deal/) — **Wealth**
 - [Trinity College Dublin cyberattack: What happened, which services are back and are exams going ahead?](https://compound.ie/news/trinity-college-dublin-cyberattack-december-2026/) — **Wealth**
 - [TV Licence in Ireland: What It Costs, Who Has to Pay and Who Gets It Free](https://compound.ie/wealth/tv-licence-ireland-cost/) — **Wealth**

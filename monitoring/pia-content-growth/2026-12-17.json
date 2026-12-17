@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-17",
+  "timezone": "Europe/Dublin",
+  "programme": "Compound.ie PIA Content & Growth",
+  "topic_fingerprint": "pia-dail-agrees-29-seanad-recommendations-2026-12-16",
+  "source_urls": [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-16/debate/mul%40/main.xml",
+    "https://api.oireachtas.ie/v1/legislation?bill_no=98&bill_year=2026",
+    "https://www.revenue.ie/ga/corporate/press-office/press-releases/2026/pr-100726-irish-investment-account.aspx",
+    "https://personalbanking.bankofireland.com/save-and-invest/investments/personal-investment-account/",
+    "https://www.irishlife.ie/investments/pia/",
+    "https://www.newireland.ie/investments/individual-investment-account/"
+  ],
+  "change": "Update, no new article. Tracker milestone 'Dáil agrees all 29 Seanad recommendations' (16 Dec) added; enacted-law milestone stays unverified; guide, PIA vs pension, daily valuation and calculator note wording updated.",
+  "canonical_url": "https://compound.ie/wealth/personal-investment-account-ireland/",
+  "tracker_checked_date": "Advanced to 2026-12-17: Revenue notice plus AIB, Bank of Ireland, Irish Life, PTSB, Zurich and New Ireland pages all read on 17 Dec (AIB/PTSB/Zurich via WebFetch). All still say 'from 1 July 2027', not open, no complete fee schedule.",
+  "api_note": "Oireachtas bill API still showed mostRecentStage Report Stage (Seanad 8 Dec) and no Act at ~10:20; the official Dáil debate record is the evidence.",
+  "status": "published_update_live_verified",
+  "new_article_created": false,
+  "live_verification": "PR 624 merged on green test+performance; site deploy completed; live guide contains 'Legislative update checked: 17 December 2026' and the live /pia/ tracker shows 'Dáil agrees all 29 Seanad recommendations'; AdSense loader present on the guide."
+}

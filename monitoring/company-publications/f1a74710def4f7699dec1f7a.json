@@ -1,0 +1,67 @@
+{
+  "story_fingerprint": "f1a74710def4f7699dec1f7a",
+  "story_key": "ACN-2026-11-30-q1fy27-acquisitions-cash-net-debt",
+  "date": "2026-12-17",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "Accenture plc",
+  "ticker": "ACN",
+  "thesis": "Accenture's cash fell from $12.83bn to $7.39bn in Q1 FY27: $4.59bn of acquisitions (Dragos/runZero closed in the quarter per newsroom) and $2.81bn of buybacks and dividends against $0.78bn FCF; it moved from ~$2.7bn net cash to ~$3.6bn net debt while FY27 guidance leaves ~$1.9bn of FCF after the $9.5bn capital return.",
+  "status": "published",
+  "publication_state": "pending_live_verification",
+  "publication_kind": "new_analysis",
+  "authorization": "Publisher authorised daily company analysis routine (merge and deploy without routine approval).",
+  "article_path": "content/wealth/accenture-acquisitions-cash-net-debt.md",
+  "canonical_url": "https://compound.ie/wealth/accenture-acquisitions-cash-net-debt/",
+  "profile_url": "https://compound.ie/stocks/acn/",
+  "pull_request": "https://github.com/davidomarayt/compound/pull/630",
+  "merge_commit": null,
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+    "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000057/acn-20261130.htm",
+    "https://newsroom.accenture.com/news/2026/accenture-to-strengthen-critical-infrastructure-defense-with-end-to-end-cybersecurity-platform-in-age-of-ai-driven-cyber-threats-and-geopolitical-risk",
+    "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000051/acn-20261206.htm"
+  ],
+  "claim_checks": [
+    "Issuer Accenture plc (CIK 1467373, Irish-incorporated); Q1 FY27 ended 30 Nov 2026; 8-K 0001467373-26-000056 Ex.99 and 10-Q 0001467373-26-000057 both filed 17 Dec 2026.",
+    "Revenue 19.44bn (+4% USD, +5% LC); bookings 21.45bn; GAAP op margin 17.2% vs 15.3% GAAP / 17.0% adj; EPS 4.06 vs 3.94 adj; bridge +0.19 ops, +0.16 share count, +0.03 tax, -0.23 non-operating, -0.03 NCI.",
+    "Cash flow (10-Q): OCF 1,021.7m vs 1,664.1m; capex 238.9m; FCF ~0.78bn vs 1.51bn; acquisitions/investments 4,587.4m vs 373.8m; Note 5 total consideration 4,545.0m individually immaterial; goodwill additions 4,371.2m; buybacks 1,803.6m; dividends 1,010.5m; debt proceeds 997.4m, repayments 99.7m; accrued payroll -1,046.1m vs -74.3m; SBC 601.2m vs 469.0m (+28%). Cash 12,831.5m -> 7,388.8m.",
+    "Debt: current 2,108.7m + LT 8,900.3m = 11,009m vs 113.1m + 9,998.7m = 10,112m. Net cash +2.72bn -> net debt -3.62bn (Compound calc). DSO 54 vs 50 (Aug) and 51. Redeemable NCI 674.0m vs 532.8m. No financial covenants on senior notes (10-Q).",
+    "FY27 outlook: LC growth 3-6%; FCF 11.0-11.8bn; capital return >= 9.5bn; EPS 14.11-14.53 (FX-only change). Q2 revenue 17.85-18.50bn, LC 2-6%, FX ~-3%. Midpoint FCF 11.4 - 9.5 = 1.9bn (Compound calc).",
+    "Newsroom (18 Jun 2026, closing note): Dragos majority closed 16 Sep 2026, runZero 17 Sep, NetRise 31 Jul; combined EV ~$4.175bn; 'initially dilutive'. Attribution of Q1 spend to these deals labelled as Compound reading. 8-K 7 Dec: CEO Americas terminated for policy violation, unrelated to business performance.",
+    "Search demand (autocomplete 17 Dec): 'accenture' -> accenture stock, accenture earnings, accenture ceo fired; 'accenture acquisitions' -> accenture acquisitions 2026, dragos runzero netrise; 'accenture ireland' suggestions present."
+  ],
+  "direct_source_inspection": {
+    "status": "completed",
+    "date": "2026-12-17",
+    "method": "SEC filings downloaded from EDGAR and read directly; figures recomputed."
+  },
+  "deduplication": {
+    "status": "checked",
+    "finding": "Not covered by any Compound article or company ledger in the last 14 days; no open PR or 17 Dec manual/private-company/news-scanner work on this company (checked PRs #627-#629, today's ledgers)."
+  },
+  "candidate_review": [
+    "Selected Accenture (IT services), CarMax (auto retail and lending), Lennar (homebuilding) from filings 11-17 Dec.",
+    "Jabil (JBL, Q1 FY27 8-K + FY26 10-K): thesis verified (working capital matched by $7.96bn rise in payables/accruals; buybacks $699m vs adj. FCF $428m) and drafted, but HELD: no openly licensed photo of Jabil found (Commons category empty; Wikipedia has logo only).",
+    "HEICO (HEI, FY26 8-K): acquisitions $1.22bn vs OCF $1.09bn reviewed; not pursued (no licensed photo, 10-K not yet filed).",
+    "Also reviewed: Nordson, Toro 10-Ks (16 Dec), Worthington, MillerKnoll, General Mills (17 Dec). Excluded: Mag 8, OpenAI/Anthropic/private, Adobe (PR #627 today), Oracle, Broadcom and others in the 14-day ledgers."
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Accenture_(52366713942).jpg",
+    "license": "CC BY 2.0",
+    "photographer": "ajay_suresh",
+    "capture_date": "2022-09-09",
+    "original_dimensions": [
+      3765,
+      3765
+    ],
+    "note": "Accenture-signed office building; viewed before pinning; cropped 16:9.",
+    "asset_path": "compound/site/static/images/evergreen/accenture-acquisitions-cash-net-debt.jpg",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  "editorial_review_status": "pending",
+  "live_verification": null
+}

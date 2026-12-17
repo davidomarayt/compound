@@ -1,0 +1,64 @@
+{
+  "story_fingerprint": "80c4cb225d09f6c59d685dc6",
+  "story_key": "KMX-2026-11-30-q3fy27-price-led-sales-caf-tier2",
+  "date": "2026-12-17",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "company": "CarMax, Inc.",
+  "ticker": "KMX",
+  "thesis": "CarMax's 14.4% retail unit rebound is price-led (GPU -$74, wholesale GPU -$92) with earnings growth from EPP and SG&A leverage, while CAF income fell 17.7% as provisions rose 26% and CAF expands lower-tier lending (23% of Tier 2 volume vs 11%; Tier 2/3 loans carry ~17% allowance vs ~2.4% Tier 1).",
+  "status": "published",
+  "publication_state": "pending_live_verification",
+  "publication_kind": "new_analysis",
+  "authorization": "Publisher authorised daily company analysis routine (merge and deploy without routine approval).",
+  "article_path": "content/wealth/carmax-sales-rebound-margins-lending.md",
+  "canonical_url": "https://compound.ie/wealth/carmax-sales-rebound-margins-lending/",
+  "profile_url": null,
+  "pull_request": "https://github.com/davidomarayt/compound/pull/630",
+  "merge_commit": null,
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1170010/000117001026000114/q3fy27earningsrelease.htm",
+    "https://www.sec.gov/Archives/edgar/data/1170010/000117001026000104/kmx-20260831.htm"
+  ],
+  "claim_checks": [
+    "Issuer CarMax Inc (CIK 1170010); Q3 FY27 ended 30 Nov 2026; 8-K 0001170010-26-000114 Ex.99.1 (17 Dec); Q2 10-Q 0001170010-26-000104 (quarter ended 31 Aug 2026). Q3 10-Q not yet filed.",
+    "Retail used units 193,935 (+14.4%), comps +13.5% (prior-year Q3 -8.0%); revenue 6,680.3m (+15.3%); used GPU 2,161 (-74); wholesale GPU 807 (-92); EPP margin/unit 682 (+112); EPP revenue +36.9%; gross profit 683.2m vs 590.0m (+93.2m; other GP +52.3m = 56%); SG&A 587.2m (+1.0%), per unit -10.9%. EPS 0.58 vs 0.43; adj 0.76 vs 0.52.",
+    "CAF: income 143.8m vs 174.7m (-17.7%); provision 92.7m vs 73.4m (+26.3%); gain on sale 3.2m vs 27.0m; avg loans 16,267.7m vs 16,805.2m (-3.2%); interest margin 6.7% vs 6.2%; contract rate 12.0% vs 11.0%; allowance 506.5m = 3.15% vs 3.07% (31 Aug); CAF financed 23% of Tier 2 volume vs 11%; first Tier 2 whole loan sale Nov.",
+    "10-Q (31 Aug 2026): Tier 2&3 loans HFI 765.6m (4.7%) vs 550.4m (3.4%) at 28 Feb; allowance Tier 2&3 131.3m (~17.1%, Compound) vs Tier 1 366.0m on 15,433.1m (~2.4%); 6M provision Tier 2&3 96.8m of 246.6m (~39%).",
+    "Inventory 3,910.6m vs 3,127.9m (+25%); buyback 53.7m, ~1.25bn remaining; pension settlement charge 28.1m, similar expected Q4; FY27 retail GPU down < $150 (prior < $200); EPP ~+$60/unit (prior $35).",
+    "Search demand (autocomplete 17 Dec): 'carmax' -> carmax auto finance, carmax finance; 'carmax earnings' -> earnings report/release/call; 'carmax auto finance' strong suggestions. No /stocks/kmx/ page (404), so no profile backlink."
+  ],
+  "direct_source_inspection": {
+    "status": "completed",
+    "date": "2026-12-17",
+    "method": "SEC filings downloaded from EDGAR and read directly; figures recomputed."
+  },
+  "deduplication": {
+    "status": "checked",
+    "finding": "Not covered by any Compound article or company ledger in the last 14 days; no open PR or 17 Dec manual/private-company/news-scanner work on this company (checked PRs #627-#629, today's ledgers)."
+  },
+  "candidate_review": [
+    "Selected Accenture (IT services), CarMax (auto retail and lending), Lennar (homebuilding) from filings 11-17 Dec.",
+    "Jabil (JBL, Q1 FY27 8-K + FY26 10-K): thesis verified (working capital matched by $7.96bn rise in payables/accruals; buybacks $699m vs adj. FCF $428m) and drafted, but HELD: no openly licensed photo of Jabil found (Commons category empty; Wikipedia has logo only).",
+    "HEICO (HEI, FY26 8-K): acquisitions $1.22bn vs OCF $1.09bn reviewed; not pursued (no licensed photo, 10-K not yet filed).",
+    "Also reviewed: Nordson, Toro 10-Ks (16 Dec), Worthington, MillerKnoll, General Mills (17 Dec). Excluded: Mag 8, OpenAI/Anthropic/private, Adobe (PR #627 today), Oracle, Broadcom and others in the 14-day ledgers."
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Business_office_inside_a_CarMax_used_vehicle_store_in_Gastonia,_North_Carolina.jpg",
+    "license": "CC BY 4.0",
+    "photographer": "Harrison Keely",
+    "capture_date": "2026-11-09",
+    "original_dimensions": [
+      5712,
+      4284
+    ],
+    "note": "CarMax store business office with financing-fee notice; viewed before pinning.",
+    "asset_path": "compound/site/static/images/evergreen/carmax-sales-rebound-margins-lending.jpg",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  "editorial_review_status": "pending",
+  "live_verification": null
+}

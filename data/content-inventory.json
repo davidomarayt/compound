@@ -148,6 +148,54 @@
         "status": "published"
       },
       {
+        "title": "Accenture's cash fell $5.4bn in one quarter. Is it buying growth it can't make?",
+        "url": "/wealth/accenture-acquisitions-cash-net-debt/",
+        "source": "content/wealth/accenture-acquisitions-cash-net-debt.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "accenture-acquisitions-cash-net-debt",
+        "date": "2026-12-17",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "acn",
+          "stock-acn",
+          "accenture",
+          "consulting",
+          "ai",
+          "acquisitions",
+          "free-cash-flow",
+          "buybacks",
+          "ireland"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Adobe's Creativity slowdown: what AI is and isn't doing to Photoshop",
+        "url": "/wealth/adobe-creativity-ai-photoshop-slowdown/",
+        "source": "content/wealth/adobe-creativity-ai-photoshop-slowdown.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "adobe-creativity-ai-photoshop-slowdown",
+        "date": "2026-12-17",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "adbe",
+          "stock-adbe",
+          "adobe",
+          "software",
+          "ai",
+          "photoshop",
+          "creativity"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Adobe's FY2027 targets: ARR growth slows to about 3% as Creativity goes flat",
         "url": "/wealth/adobe-fy2027-guidance-arr-creativity-buybacks/",
         "source": "content/wealth/adobe-fy2027-guidance-arr-creativity-buybacks.md",
@@ -2255,6 +2303,29 @@
         "status": "published"
       },
       {
+        "title": "CarMax's sales are rebounding. Lower prices and riskier loans are doing part of the work",
+        "url": "/wealth/carmax-sales-rebound-margins-lending/",
+        "source": "content/wealth/carmax-sales-rebound-margins-lending.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "carmax-sales-rebound-margins-lending",
+        "date": "2026-12-17",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "kmx",
+          "carmax",
+          "used-cars",
+          "auto-loans",
+          "credit",
+          "margins",
+          "retail"
+        ],
+        "status": "published"
+      },
+      {
         "title": "Casey's profit is rising, but fuel supplied half the gain. How repeatable is that?",
         "url": "/wealth/caseys-fuel-margin-inside-store-profit/",
         "source": "content/wealth/caseys-fuel-margin-inside-store-profit.md",
@@ -3501,6 +3572,47 @@
         "status": "published"
       },
       {
+        "title": "ECB Raises Interest Rates in December 2026: What It Costs Irish Tracker Mortgages",
+        "url": "/news/ecb-raises-interest-rates-december-2026/",
+        "source": "content/wealth/ecb-raises-interest-rates-december-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ecb-raises-interest-rates-december-2026",
+        "date": "2026-12-17",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "news",
+          "ecb",
+          "interest-rates",
+          "tracker-mortgage",
+          "mortgages",
+          "savings",
+          "ireland"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "ECB raises rates to 2.75%: what it means for tracker mortgages, fixed rates and savings",
+        "url": "/news/ecb-raises-rates-december-2026-tracker-mortgages/",
+        "source": "content/wealth/ecb-raises-rates-december-2026-tracker-mortgages.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ecb-raises-rates-december-2026-tracker-mortgages",
+        "date": "2026-12-17",
+        "reviewed": "",
+        "tags": [
+          "news",
+          "ecb",
+          "interest-rates",
+          "mortgages",
+          "tracker-mortgages",
+          "savings",
+          "ireland"
+        ],
+        "status": "published"
+      },
+      {
         "title": "El Niño could be one of the strongest on record — what it actually means for Ireland",
         "url": "/news/el-nino-2026-ireland-weather-food-transport/",
         "source": "content/happiness/el-nino-2026-ireland-weather-food-transport.md",
@@ -4414,22 +4526,6 @@
           "ev",
           "motoring",
           "ireland"
-        ],
-        "status": "published"
-      },
-      {
-        "title": "Government revises public sector pay offer ahead of 12 November strike",
-        "url": "/wealth/ireland-public-sector-strike-pay-deal-budget-2027/",
-        "source": "content/wealth/ireland-public-sector-strike-pay-deal-budget-2027.md",
-        "kind": "Editorial article / guide",
-        "category": "Wealth",
-        "slug": "ireland-public-sector-strike-pay-deal-budget-2027",
-        "date": "2026-11-02",
-        "reviewed": "2026-11-09",
-        "tags": [
-          "Ireland",
-          "public sector pay",
-          "Budget 2027"
         ],
         "status": "published"
       },
@@ -7191,6 +7287,31 @@
           "marketing",
           "toys",
           "retail"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "Lennar missed its own fourth-quarter guidance. How long can volume-first homebuilding fund itself?",
+        "url": "/wealth/lennar-guidance-miss-margins-cash/",
+        "source": "content/wealth/lennar-guidance-miss-margins-cash.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "lennar-guidance-miss-margins-cash",
+        "date": "2026-12-17",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "stocks",
+          "company-research",
+          "len",
+          "stock-len",
+          "lennar",
+          "homebuilders",
+          "housing",
+          "guidance",
+          "margins",
+          "cash-flow",
+          "buybacks"
         ],
         "status": "published"
       },
@@ -10700,6 +10821,25 @@
         "status": "published"
       },
       {
+        "title": "Public Sector Pay Deal 2026-2029: What You Get and When It Will Be Paid",
+        "url": "/wealth/ireland-public-sector-strike-pay-deal-budget-2027/",
+        "source": "content/wealth/ireland-public-sector-strike-pay-deal-budget-2027.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ireland-public-sector-strike-pay-deal-budget-2027",
+        "date": "2026-11-02",
+        "reviewed": "2026-11-09",
+        "tags": [
+          "news",
+          "ireland",
+          "public-sector-pay",
+          "pay",
+          "budget-2027",
+          "pensions"
+        ],
+        "status": "published"
+      },
+      {
         "title": "R132 traffic changes due as €15m Julianstown and Stamullen water project starts",
         "url": "/news/julianstown-stamullen-water-main-r132-works/",
         "source": "content/wealth/julianstown-stamullen-water-main-r132-works.md",
@@ -12426,6 +12566,26 @@
         "tags": [
           "medicines",
           "medicines-a-z"
+        ],
+        "status": "published"
+      },
+      {
+        "title": "TikTok Fined €1.91 Billion by the EU Over Addictive Design: What Changes and What Happens Next",
+        "url": "/wealth/tiktok-fined-eur1-91-billion-eu-addictive-design/",
+        "source": "content/wealth/tiktok-fined-eur1-91-billion-eu-addictive-design.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "tiktok-fined-eur1-91-billion-eu-addictive-design",
+        "date": "2026-12-17",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "news",
+          "tiktok",
+          "bytedance",
+          "digital-services-act",
+          "eu-regulation",
+          "big-tech"
         ],
         "status": "published"
       },
