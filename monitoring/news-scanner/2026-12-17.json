@@ -22,9 +22,10 @@
         "public sector pay increase 2027"
       ],
       "note": "PBO EUR 6.8bn costing not used: the PBO paper could not be read directly this run.",
-      "pr": null,
-      "commit": null,
-      "live_verified": false
+      "pr": 621,
+      "commit": "ebddb0d78b908a3309d6338ca5cde484625c4284",
+      "live_verified": true,
+      "live_verified_at": "2026-12-17T09:28:00Z"
     }
   ],
   "runs": [
