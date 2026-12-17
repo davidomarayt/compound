@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T20:33:15Z",
- "new_this_scan": 8,
+ "updated": "2026-12-17T22:26:44Z",
+ "new_this_scan": 6,
  "feed_health": {
   "RTE Business": "ok (50 items)",
   "RTE Ireland": "ok (50 items)",
@@ -8,7 +8,7 @@
   "Irish Times Your Money": "ok (100 items)",
   "Irish Independent": "ok (50 items)",
   "TheJournal.ie": "ok (40 items)",
-  "BBC Business": "ok (51 items)",
+  "BBC Business": "ok (52 items)",
   "Sky News Business": "ok (10 items)",
   "Sky Sports Football": "ok (20 items)",
   "BBC Sport Football": "ok (70 items)",
@@ -20,6 +20,98 @@
   "MarketWatch top stories": "ok (10 items)"
  },
  "stories": [
+  {
+   "id": "2d9ca7a61aa6",
+   "title": "What does the ECB interest-rate hike mean for you?",
+   "url": "https://www.irishtimes.com/business/2026/12/17/what-does-the-ecb-rate-hike-mean-for-you/",
+   "source": "Irish Times Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T14:06:23Z",
+   "summary": "Borrowers on standard variable rate mortgages might be nervously watching what their lenders do in the weeks ahead",
+   "signals": [
+    "ecb"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-17T22:26:44Z"
+  },
+  {
+   "id": "a16f997a1748",
+   "title": "It is now illegal to sell nicotine pouches to children",
+   "url": "https://www.thejournal.ie/nicotine-pouches-banned-children-7262648-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T21:28:56Z",
+   "summary": "The penalty is a fine of up to €4,000, up to six months’ imprisonment, or both.",
+   "signals": [
+    "fine"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T22:26:44Z"
+  },
+  {
+   "id": "f0a441da8a46",
+   "title": "Lost Children of Tuam wins best Irish film in critics' vote",
+   "url": "https://www.thejournal.ie/lost-children-of-tuam-award-2-7262609-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T20:37:23Z",
+   "summary": "Everybody loves Bill Evans and Báite came in second and third respectively.",
+   "signals": [
+    "bill",
+    "irish"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-17T22:26:44Z"
+  },
+  {
+   "id": "a71dc90e03f7",
+   "title": "World Darts Championship: Price stunned by Smith in huge upset LIVE!",
+   "url": "https://www.skysports.com/darts/live-blog/12040/13623762/world-darts-championship-dirk-van-duijvenbode-stephen-bunting-gerwyn-price-and-ricky-evans-all-in-first-round-action-at-alexandra-palace",
+   "source": "Sky Sports News",
+   "kind": "sport",
+   "region": "UK",
+   "published": "2026-12-17T18:35:00Z",
+   "summary": "",
+   "signals": [
+    "price"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T22:26:44Z"
+  },
+  {
+   "id": "c15835930ab5",
+   "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
+   "url": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-17T21:44:00Z",
+   "summary": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
+   "signals": [
+    "shares",
+    "stock"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-17T22:26:44Z"
+  },
+  {
+   "id": "f199503666b8",
+   "title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+   "url": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-17T20:34:00Z",
+   "summary": "The roots of the current inflation surge trace back to the Trump administration tariffs in 2025 and a spike in oil prices last spring after the start of the war with Iran. Now a historic investment boom in artificial intelligence is making inflation worse.",
+   "signals": [
+    "inflation"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T22:26:44Z"
+  },
   {
    "id": "aa6459f2c38e",
    "title": "European shares rally as tech stocks gain and investors digest ECB hike",
@@ -34,7 +126,8 @@
     "shares"
    ],
    "score": 4,
-   "first_seen": "2026-12-17T20:33:15Z"
+   "first_seen": "2026-12-17T20:33:15Z",
+   "also_reported_by": []
   },
   {
    "id": "e71083fef101",
@@ -50,7 +143,8 @@
     "inflation"
    ],
    "score": 4,
-   "first_seen": "2026-12-17T20:33:15Z"
+   "first_seen": "2026-12-17T20:33:15Z",
+   "also_reported_by": []
   },
   {
    "id": "67988d958bc9",
@@ -66,7 +160,8 @@
     "inflation"
    ],
    "score": 2,
-   "first_seen": "2026-12-17T20:33:15Z"
+   "first_seen": "2026-12-17T20:33:15Z",
+   "also_reported_by": []
   },
   {
    "id": "85b86ba04dc2",
@@ -81,7 +176,8 @@
     "bill"
    ],
    "score": 1,
-   "first_seen": "2026-12-17T20:33:15Z"
+   "first_seen": "2026-12-17T20:33:15Z",
+   "also_reported_by": []
   },
   {
    "id": "84dad54beb8e",
@@ -96,7 +192,8 @@
     "bill"
    ],
    "score": 1,
-   "first_seen": "2026-12-17T20:33:15Z"
+   "first_seen": "2026-12-17T20:33:15Z",
+   "also_reported_by": []
   },
   {
    "id": "e2327d2c6e02",
@@ -126,7 +223,8 @@
     "earnings"
    ],
    "score": 1,
-   "first_seen": "2026-12-17T20:33:15Z"
+   "first_seen": "2026-12-17T20:33:15Z",
+   "also_reported_by": []
   },
   {
    "id": "1eacd088d669",
