@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T16:32:24Z",
- "new_this_scan": 0,
+ "updated": "2026-12-17T18:21:03Z",
+ "new_this_scan": 4,
  "feed_health": {
   "RTE Business": "ok (50 items)",
   "RTE Ireland": "ok (50 items)",
@@ -11,7 +11,7 @@
   "BBC Business": "ok (50 items)",
   "Sky News Business": "ok (10 items)",
   "Sky Sports Football": "ok (20 items)",
-  "BBC Sport Football": "ok (71 items)",
+  "BBC Sport Football": "ok (74 items)",
   "Sky Sports News": "ok (20 items)",
   "ECB press": "ok (15 items)",
   "European Commission press corner": "ok (10 items)",
@@ -20,6 +20,69 @@
   "MarketWatch top stories": "ok (10 items)"
  },
  "stories": [
+  {
+   "id": "e7b98d7f0a1a",
+   "title": "Investors up bets on another ECB rate increase in 2027 after third hike in six months",
+   "url": "https://www.irishtimes.com/business/2026/12/17/ecb-raises-rates-for-third-time-this-year-leaving-key-deposit-rate-at-275/",
+   "source": "Irish Times Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T13:17:38Z",
+   "summary": "Bank watchers are divided on the rates outlook after Lagarde hands over the reins in 2027",
+   "signals": [
+    "bank",
+    "ecb"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-17T18:21:03Z"
+  },
+  {
+   "id": "2730a416c972",
+   "title": "Over 1,000 Irish jobs saved after Dealz and Poundland group bought by UK investor",
+   "url": "https://www.irishtimes.com/business/2026/12/17/dealz-and-poundland-group-bought-by-blackburn-based-property-investor/",
+   "source": "Irish Times Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T10:20:36Z",
+   "summary": "Businessman agrees to buy the 600 discount chain stores, 67 of which are in Ireland",
+   "signals": [
+    "agrees",
+    "ireland",
+    "irish"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-17T18:21:03Z"
+  },
+  {
+   "id": "c330b5b3c783",
+   "title": "2,600 ‘dodgy box’ accounts shut down in garda operation targeting illegal streaming of Sky TV",
+   "url": "https://www.thejournal.ie/dodgy-box-illegal-streaming-co-mayo-garda-sky-tv-7262461-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T17:41:07Z",
+   "summary": "The accounts were shut down following a garda search at a property in Claremorris yesterday.",
+   "signals": [
+    "property"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T18:21:03Z"
+  },
+  {
+   "id": "28c6397547c2",
+   "title": "The Bullet signs off in style! Bunting clinches victory with brilliant Shanghai checkout!",
+   "url": "https://www.skysports.com/watch/video/13624987/bunting-winning-darts-and-iv-mxf",
+   "source": "Sky Sports News",
+   "kind": "sport",
+   "region": "UK",
+   "published": "2026-12-17T16:37:00Z",
+   "summary": "Stephen Bunting seals first round victory over Ally Pally cult hero Motomu Sakai with a superb Shanghai checkout which proved to be his best finish of the match.",
+   "signals": [
+    "signs"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T18:21:03Z"
+  },
   {
    "id": "a71b6a83ec6a",
    "title": "Profits at Irish arm of Indeed rise by 23% to €746.39m",
