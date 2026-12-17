@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T22:19:50Z",
- "new_this_scan": 3,
+ "updated": "2026-12-17T08:32:15Z",
+ "new_this_scan": 28,
  "feed_health": {
   "RTE Business": "ok (50 items)",
   "RTE Ireland": "ok (50 items)",
@@ -11,7 +11,7 @@
   "BBC Business": "ok (51 items)",
   "Sky News Business": "ok (10 items)",
   "Sky Sports Football": "ok (20 items)",
-  "BBC Sport Football": "ok (67 items)",
+  "BBC Sport Football": "ok (71 items)",
   "Sky Sports News": "ok (20 items)",
   "ECB press": "ok (15 items)",
   "European Commission press corner": "ok (10 items)",
@@ -20,6 +20,456 @@
   "MarketWatch top stories": "ok (10 items)"
  },
  "stories": [
+  {
+   "id": "659088c99177",
+   "title": "ECB rate decision to hit tracker mortgage holders",
+   "url": "https://www.rte.ie/news/business/2026/1217/1603160-ecb-interest-rates/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T00:16:20Z",
+   "summary": "The European Central Bank is widely expected to increase interest rates this afternoon.",
+   "signals": [
+    "bank",
+    "central bank",
+    "ecb",
+    "mortgage"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-17T08:32:15Z",
+   "also_reported_by": [
+    "RTE Ireland"
+   ]
+  },
+  {
+   "id": "04e912aebf12",
+   "title": "Housing construction timelines doubled - BPFI",
+   "url": "https://www.rte.ie/news/business/2026/1217/1603166-bpfi-housing-q3-2026/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T00:24:40Z",
+   "summary": "Almost 39,000 new homes were completed in a year to September this year - up from 33,000 for the same period in 2025.",
+   "signals": [
+    "housing"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T08:32:15Z"
+  },
+  {
+   "id": "faf6d3558c27",
+   "title": "€180m energy support fund goes largely unspent",
+   "url": "https://www.rte.ie/news/2026/1217/1603175-market-cap-fund/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T00:01:00Z",
+   "summary": "The Government is facing criticism as to why a large portion of a fund established to help customers with soaring energy prices has been left unspent.",
+   "signals": [
+    "energy"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-17T08:32:15Z",
+   "also_reported_by": [
+    "RTE Ireland"
+   ]
+  },
+  {
+   "id": "957bdca41824",
+   "title": "CCPC clears Uniphar's acquisition of TouchStore",
+   "url": "https://www.rte.ie/news/business/2026/1217/1603202-uniphar-deal-approved-by-ccpc/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T07:40:03Z",
+   "summary": "The Competition and Consumer Protection Commission has cleared the acquisition of TouchStore by healthcare services provider Uniphar after a detailed merger investigation.",
+   "signals": [
+    "ccpc"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T08:32:15Z"
+  },
+  {
+   "id": "411e6254e045",
+   "title": "Imperial Brands rejects Altria, Japan Tobacco offer",
+   "url": "https://www.rte.ie/news/business/2026/1217/1603199-imperial-brands-rejects-altria-japan-tobacco-offer/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T07:21:18Z",
+   "summary": "Imperial Brands has rejected a third takeover proposal from Altria and Japan Tobacco, a cash bid that valued the British tobacco group at about £28.8 billion, as it significantly undervalued the group.",
+   "signals": [
+    "takeover"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T08:32:15Z"
+  },
+  {
+   "id": "7c46ba0cc275",
+   "title": "No rural wastewater facilities built under new initiative",
+   "url": "https://www.rte.ie/news/2026/1217/1603182-wastewater-facilities/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T00:01:00Z",
+   "summary": "A major initiative announced more than a year ago to speed up the delivery of new homes in rural areas has not yet yielded any results.",
+   "signals": [
+    "results"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-17T08:32:15Z",
+   "also_reported_by": [
+    "RTE Ireland"
+   ]
+  },
+  {
+   "id": "88ec0156583f",
+   "title": "Spain's Hernandez de Cos confirmed as next ECB chief",
+   "url": "https://www.rte.ie/news/2026/1216/1603185-ecb-hernandez-de-cos/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-16T23:00:33Z",
+   "summary": "EU leaders have given the final green light to Spain's Pablo Hernandez de Cos as the next president of the European Central Bank, taking over from Christine Lagarde.",
+   "signals": [
+    "bank",
+    "central bank",
+    "ecb",
+    "eu"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-17T08:32:15Z"
+  },
+  {
+   "id": "4f809b1fbd84",
+   "title": "Longer construction times exacerbate housing crisis as prices keep rising",
+   "url": "https://www.irishtimes.com/business/2026/12/17/longer-construction-times-exacerbate-housing-crisis-as-prices-keep-rising/",
+   "source": "Irish Times Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T05:00:00Z",
+   "summary": "Rising property prices may explain the ‘relatively low level of residential mobility in Ireland’, says BPFI",
+   "signals": [
+    "housing",
+    "ireland",
+    "property"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-17T08:32:15Z"
+  },
+  {
+   "id": "c8ca43416d79",
+   "title": "Ireland’s corporate tax receipts fuel ‘worrying’ economic expansion",
+   "url": "https://www.irishtimes.com/business/economy/2026/12/17/irelands-corporate-tax-receipts-fuel-worrying-economic-expansion/",
+   "source": "Irish Times Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T05:00:00Z",
+   "summary": "ESRI warns about using windfall tax receipts to finance Government spending",
+   "signals": [
+    "ireland",
+    "tax"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-17T08:32:15Z"
+  },
+  {
+   "id": "a100372e55be",
+   "title": "Public-service pay deal could cost €6.8bn by December 2029, Parliamentary Budget Office analysis finds",
+   "url": "https://www.independent.ie/business/irish-business/public-service-pay-deal-could-cost-6.8bn-by-december-2029-parliamentary-budget-office-analysis-finds/a/166289129.html",
+   "source": "Irish Independent",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T05:30:00Z",
+   "summary": "",
+   "signals": [
+    "budget"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-17T08:32:15Z"
+  },
+  {
+   "id": "e303d19fa94a",
+   "title": "Maynooth University secures €80m European Investment Bank loan for campus upgrades",
+   "url": "https://www.independent.ie/business/irish-business/maynooth-university-secures-80m-european-investment-bank-loan-for-campus-upgrades/a/166257380.html",
+   "source": "Irish Independent",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T05:30:00Z",
+   "summary": "University aims to reinforce its position as a centre of excellence in research and teaching",
+   "signals": [
+    "bank"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T08:32:15Z"
+  },
+  {
+   "id": "71f07a5dc570",
+   "title": "Householders face wave of energy price hikes in new year, experts warn",
+   "url": "https://www.independent.ie/business/money/householders-face-wave-of-energy-price-hikes-in-new-year-experts-warn/a/166255020.html",
+   "source": "Irish Independent",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T05:30:00Z",
+   "summary": "Other suppliers may follow Flogas, which has announced a rate increase",
+   "signals": [
+    "energy",
+    "price"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-17T08:32:15Z"
+  },
+  {
+   "id": "8f5edb314f92",
+   "title": "AI boom helps Irish economy to defy expectations as consumer spending up 3.3pc despite inflation",
+   "url": "https://www.independent.ie/business/irish-business/ai-boom-helps-irish-economy-to-defy-expectations-as-consumer-spending-up-3.3pc-despite-inflation/a/166230596.html",
+   "source": "Irish Independent",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T05:30:00Z",
+   "summary": "With growth beating historical trends, experts ask how long it can last",
+   "signals": [
+    "inflation",
+    "irish"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-17T08:32:15Z"
+  },
+  {
+   "id": "ee12a67f45b5",
+   "title": "Ireland's EU presidency ends as leaders punt crunch budget talks into 2027 at low-key summit",
+   "url": "https://www.thejournal.ie/eu-summit-ireland-eu-budget-7261737-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T07:59:50Z",
+   "summary": "Also at stake at the next summit are discussions on a new €45 billion loan for Ukraine.",
+   "signals": [
+    "budget",
+    "eu",
+    "ireland"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-17T08:32:15Z"
+  },
+  {
+   "id": "1162aa1638d3",
+   "title": "Trump vetoes bill to release more Epstein files just 20 minutes before midnight deadline",
+   "url": "https://www.thejournal.ie/trump-vetoes-new-epstein-files-bill-7261715-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T06:56:05Z",
+   "summary": "Democratic Senate leader Chuck Schumer called the move “one of the most pathetic presidential vetoes of all time.”",
+   "signals": [
+    "bill"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T08:32:15Z"
+  },
+  {
+   "id": "d9e40c7e71eb",
+   "title": "European Central Bank expected to raise interest rates again",
+   "url": "https://www.thejournal.ie/ecb-interest-rate-hike-2-7261566-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T06:00:40Z",
+   "summary": "It will be the third rates hike of the year and most likely the last of Lagarde’s presidency.",
+   "signals": [
+    "bank",
+    "central bank"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-17T08:32:15Z"
+  },
+  {
+   "id": "44c1109efae7",
+   "title": "If AI bubble bursts, Ireland could lose billions in corporate tax receipts from tech, ESRI warns",
+   "url": "https://www.thejournal.ie/ai-bubble-irish-economy-jobs-corporate-tax-receipts-7260373-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-17T00:10:12Z",
+   "summary": "Economists have warned that the government is spending too much money and should save more for a rainy day.",
+   "signals": [
+    "ireland",
+    "tax"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-17T08:32:15Z"
+  },
+  {
+   "id": "64597ae023ca",
+   "title": "Interest rate vote on knife-edge ahead of decision",
+   "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "kind": "outlet",
+   "region": "UK",
+   "published": "2026-12-17T00:07:29Z",
+   "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+   "signals": [
+    "interest rate"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T08:32:15Z"
+  },
+  {
+   "id": "ef323977061f",
+   "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+   "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "kind": "outlet",
+   "region": "UK",
+   "published": "2026-12-17T00:10:30Z",
+   "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+   "signals": [
+    "pension"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T08:32:15Z",
+   "also_reported_by": []
+  },
+  {
+   "id": "2d209d5c2081",
+   "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+   "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "kind": "outlet",
+   "region": "UK",
+   "published": "2026-12-17T06:22:05Z",
+   "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+   "signals": [
+    "eu",
+    "tariff"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-17T08:32:15Z"
+  },
+  {
+   "id": "52ee89a0b8ec",
+   "title": "Rising food prices deepen pressure on families",
+   "url": "https://www.bbc.co.uk/news/articles/c6205rlzw8dyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "kind": "outlet",
+   "region": "UK",
+   "published": "2026-12-17T06:15:52Z",
+   "summary": "Inflation remains at 3.6% but people in Coventry say they still need food banks to feed themselves.",
+   "signals": [
+    "inflation"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T08:32:15Z"
+  },
+  {
+   "id": "3b36e3280ec5",
+   "title": "Half of UK homes to spend 10% of income on energy next year",
+   "url": "https://news.sky.com/story/nearly-half-of-uk-households-to-spend-a-tenth-of-income-on-energy-from-next-month-analysis-suggests-13624660",
+   "source": "Sky News Business",
+   "kind": "outlet",
+   "region": "UK",
+   "published": "2026-12-17T01:38:00Z",
+   "summary": "Nearly half of all UK homes will spend more than 10% of their income on energy from the start of next year, new analysis suggests.",
+   "signals": [
+    "energy"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T08:32:15Z"
+  },
+  {
+   "id": "add9d5584329",
+   "title": "PM strikes agreement to list Kazakh and Uzbek firms worth up to £65bn on UK stock market",
+   "url": "https://news.sky.com/story/pm-strikes-agreement-with-kazakh-and-uzbek-companies-worth-up-to-65bn-13624606",
+   "source": "Sky News Business",
+   "kind": "outlet",
+   "region": "UK",
+   "published": "2026-12-16T22:00:00Z",
+   "summary": "Britain has struck agreements with Kazakhstan and Uzbekistan to list at least nine ‌major state-owned companies worth up to £65bn on the London Stock Exchange (LSE).",
+   "signals": [
+    "stock"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T08:32:15Z"
+  },
+  {
+   "id": "a79295728d58",
+   "title": "Transfer Centre LIVE! Barcelona's Balde discusses future amid Man Utd links",
+   "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "source": "Sky Sports Football",
+   "kind": "sport",
+   "region": "UK",
+   "published": "2026-12-17T07:40:00Z",
+   "summary": "",
+   "signals": [
+    "transfer"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T08:32:15Z"
+  },
+  {
+   "id": "bd99044a7820",
+   "title": "Papers: Man Utd make Dortmund defender prime January target",
+   "url": "https://www.skysports.com/football/news/11095/13624651/xxxx-paper-talk",
+   "source": "Sky Sports Football",
+   "kind": "sport",
+   "region": "UK",
+   "published": "2026-12-16T23:00:00Z",
+   "summary": "The top stories and transfer rumours from Thursday's newspapers...",
+   "signals": [
+    "transfer"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-17T08:32:15Z",
+   "also_reported_by": [
+    "Sky Sports News"
+   ]
+  },
+  {
+   "id": "a85b44f162c5",
+   "title": "Can Palmer salvage his season with Chelsea?",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport Football",
+   "kind": "sport",
+   "region": "UK",
+   "published": "2026-12-17T07:13:29Z",
+   "summary": "Can Chelsea's Cole Palmer salvage his disappointing season after showing signs of a return to form, asks chief football writer Phil McNulty?",
+   "signals": [
+    "signs"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T08:32:15Z"
+  },
+  {
+   "id": "3e494d686b16",
+   "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+   "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-16T22:48:00Z",
+   "summary": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
+   "signals": [
+    "budget",
+    "stock"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-17T08:32:15Z"
+  },
+  {
+   "id": "a8b1bf148621",
+   "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
+   "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-16T22:46:00Z",
+   "summary": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an “already heavy” backdrop for Nvidia investors.",
+   "signals": [
+    "stock"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17T08:32:15Z"
+  },
   {
    "id": "0304a1cd6a10",
    "title": "PM strikes agreement to float Kazakh and Uzbek firms worth up to £65bn on UK stock market",
@@ -49,7 +499,8 @@
     "signs"
    ],
    "score": 2,
-   "first_seen": "2026-12-16T22:19:50Z"
+   "first_seen": "2026-12-16T22:19:50Z",
+   "also_reported_by": []
   },
   {
    "id": "e27bef0ebb63",
@@ -65,7 +516,8 @@
     "stock"
    ],
    "score": 2,
-   "first_seen": "2026-12-16T22:19:50Z"
+   "first_seen": "2026-12-16T22:19:50Z",
+   "also_reported_by": []
   },
   {
    "id": "4faf7c4f483e",
