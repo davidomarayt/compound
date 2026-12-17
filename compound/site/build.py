@@ -2057,7 +2057,9 @@ def build_site(settings: Settings) -> dict:
         pia_sponsorships=pia_tracker["sponsorships"],
         complete_fee_count=pia_tracker["complete_fee_count"]))
 
-    from compound.site.tradingview import tradingview_affiliate_url
+    from compound.site.tradingview import (
+        insert_mid_article, render_tradingview_panel, tradingview_affiliate_url,
+    )
     tag_map: dict[str, list[Article]] = {}
     for a in articles:
         is_automated_earnings = "automated-earnings" in a.tags
@@ -2098,6 +2100,14 @@ def build_site(settings: Settings) -> dict:
                 context["article_body"] = insert_article_tool_cta(
                     context["article_body"], linked_tools[0], env, a.pillar
                 )
+            if context["stock_tv_url"]:
+                # Public-company articles get the live price chart mid-article, with the
+                # disclosed affiliate button under it (the widget's own links stay organic).
+                chart = render_tradingview_panel(profile[2], profile[1], "compact", "article")
+                body_with_chart = insert_mid_article(context["article_body"], chart)
+                if body_with_chart != context["article_body"]:
+                    context["article_body"] = body_with_chart
+                    context["tv_chart_mid"] = True
             _write(article_path, env.get_template(article_template(a)).render(
                 **context, related=recommendations, linked_tools=linked_tools))
             if not a.series_id:
