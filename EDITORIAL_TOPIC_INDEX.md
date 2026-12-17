@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 853 published articles and guides, 69 tools,
+**Included:** 854 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -587,6 +587,7 @@ For the complete register (including 510+ company profiles), open
 - [Revolut Launches Joint Investment Accounts in Ireland: What Couples Need to Know](https://compound.ie/news/revolut-joint-investment-accounts-ireland-2026/) — **Wealth**
 - [Revolut Mobile launches in Ireland at €9.99. What would switching save?](https://compound.ie/news/revolut-mobile-ireland-launch-price-esim/) — **Wealth**
 - [Revolut Pay Enters Uber Checkout. Can Rewards Turn Payments Into a Habit?](https://compound.ie/wealth/revolut-pay-uber-rewards-payment-economics-2026/) — **Wealth**
+- [Revolut’s new credit cards: what the UK launch means for Ireland](https://compound.ie/wealth/revolut-credit-cards-ireland-uk-launch/) — **Wealth**
 - [Revolut’s UK savings offers: after 5%, why the new 5.25% boost depends on card use](https://compound.ie/wealth/revolut-uk-savings-promotion-deposit-retention/) — **Wealth**
 - [RLX Revenue Rose 69.7%, but the Acquisition Changed the Economics](https://compound.ie/wealth/rlx-acquisition-revenue-margin-cash/) — **Wealth**
 - [Robinhood Hits Record Revenue as Prediction Markets Overtake Crypto—but Earnings Fall](https://compound.ie/wealth/robinhood-earnings-prediction-markets-profit/) — **Wealth**
