@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-18",
+  "timezone": "Europe/Dublin",
+  "run_type": "private_company_daily",
+  "slot": "06:47 company planner (private-company set)",
+  "production_branch": "claude/clever-babbage-uibieq",
+  "work_branch": "claude/pc-daily-20261218",
+  "target_new_articles": 3,
+  "new_article_count_prepared": 3,
+  "new_article_count_published": 2,
+  "confirmed_live_new_articles": 0,
+  "status": "pr_open",
+  "human_reviewed": false,
+  "editorial_review_status": "pending",
+  "note": "No open PR or ledger for 18 Dec before this run. Rotation: Valve chosen as third company (last Valve article 24 Nov, outside 14 days; Canva 17 Dec, Databricks 16 Dec, Neuralink 15 Dec, Revolut 8 Dec, Stripe 5 Dec, Blue Origin 4 Dec excluded). Anthropic article written and fact-checked but HELD: no accurate, sharp, unused, licensed photo found (both Commons photos of Anthropic's office already used; Kaplan/Clark photos used or too small; aquarium shark photo for the shark conjecture rejected as motion-blurred). Draft kept at monitoring/private-company-publications/2026-12-18/held/ for the 17:47 slot to finish if a suitable photo is found. Wikimedia API rate-limited during the run; Unsplash/Pexels keys not available.",
+  "search_demand_checks": {
+    "openai": [
+      "openai chip -> openai chip jalapeno, openai chip vs nvidia, openai chip design",
+      "openai jalapeno -> jalapeno chip, vs nvidia, specs, performance",
+      "openai jalapeno vs nvidia -> jalapeño vs nvidia gpus, efficiency"
+    ],
+    "anthropic": [
+      "claude conjectures -> biology, grant, news, catalog, anthropic",
+      "anthropic conjectures -> biology, list",
+      "anthropic biology -> conjectures, grants, discoveries",
+      "anthropic 100 million -> anthropic 100 million biology"
+    ],
+    "valve": [
+      "steam replay 2026 -> date, release, reddit, how to see",
+      "valve steam -> steam machine, steam frame, steam deck"
+    ]
+  },
+  "duplication_checks": {
+    "openai": "No prior Jalapeño coverage on site (grep 'jalape' empty); links persistent reasoning (15 Dec) and Skydive (17 Dec).",
+    "anthropic": "No prior Conjectures/biology-grants coverage; distinct from 43,000-agents article (17 Dec).",
+    "valve": "Only prior Valve article is Steam Machine hardware costs (24 Nov); no Steam Replay coverage."
+  },
+  "articles": [
+    {
+      "company": "OpenAI",
+      "slug": "openai",
+      "event_date": "2026-12-14",
+      "action": "new_article",
+      "story_fingerprint": "openai-jalapeno-agentx-17x-vera-rubin-per-mw-inference-cost",
+      "article_path": "content/wealth/openai-jalapeno-chip-17x-nvidia-vera-rubin-inference-cost.md",
+      "canonical_url": "https://compound.ie/wealth/openai-jalapeno-chip-17x-nvidia-vera-rubin-inference-cost/",
+      "profile_url": "https://compound.ie/companies/openai/",
+      "primary_source_urls": [
+        "https://inferencex.semianalysis.com/news",
+        "https://openai.com/index/jalapeno-first-results/",
+        "https://openai.com/index/openai-broadcom-jalapeno-inference-chip/",
+        "https://openai.com/index/the-work-now-within-reach/"
+      ],
+      "claim_checks": [
+        "InferenceX news 14 Dec: Muse Spark 1.3/Open 816B AgentX FP4; Jalapeño 22.1M tok/s per MW provisioned power at 4.36 s P90; Vera Rubin NVL72 1.29M at 4.39 s. 22.1/1.29=17.1.",
+        "Other speed targets (3.21x ~8 s, 1.41x ~13 s), 'Official Preview' submitted by OpenAI, no Groq 3 LPX: attributed to The Neuron / reports, not independently verified; AgentX median 142,016 in / 444 out per i10x summary of methodology.",
+        "OpenAI 25 Aug: 1.5-1.9x work per watt at peak, 1.7-3.6x lower latency, nominal 8k/1k, normalised by rated chip power, Jalapeño 700 W rated, <=550 W measured, GB200 1,200 W, GB300 1,400 W; deploy by end of year; Gen 2 deep in development, Gen 3 taking shape; continue to deploy NVIDIA and others; new kernels per model family.",
+        "OpenAI 24 Jun: nine-month tape-out; Broadcom silicon implementation and networking (Tomahawk); Celestica boards/racks; initial deployment by end of 2026; Hock Tan quote on gigawatt-scale data centers with Microsoft from 2026.",
+        "OpenAI 8 Sep: deploy alongside NVIDIA, AMD and others."
+      ],
+      "image_source": "https://commons.wikimedia.org/wiki/File:Eindr%C3%BCcke_von_der_COMPUTEX_2024_(_%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_20.png",
+      "image_license": "CC BY 3.0 (YouTube), 极客湾Geekerwan, Computex 2024 video still, original 3840px; viewed before pinning; GB200 NVL72 labelled as earlier-generation comparison system",
+      "status": "pr_open"
+    },
+    {
+      "company": "Anthropic",
+      "slug": "anthropic",
+      "event_date": "2026-12-17",
+      "action": "held_no_cover_photo",
+      "story_fingerprint": "ant-claude-conjectures-100m-grants-funnel-enterprise-plan-requirement",
+      "draft_path": "monitoring/private-company-publications/2026-12-18/held/anthropic-claude-conjectures-100-million-grants-ant-life-sciences.md.draft",
+      "intended_canonical_url": "https://compound.ie/wealth/anthropic-claude-conjectures-100-million-grants-ant-life-sciences/",
+      "profile_url": "https://compound.ie/stocks/ant/",
+      "primary_source_urls": [
+        "https://www.anthropic.com/conjectures",
+        "https://assets.claude.com/2f8597c2309bb90e3d0ff585508583bc4a045f3b.pdf",
+        "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+      ],
+      "claim_checks": [
+        "Announcement 17 Dec: tens of thousands of candidates; several hundred in catalogue; up to $100m; $120,000 cash incl up to $20,000 indirect + $100,000 Claude credits (AI for Science); one grant per conjecture; review from first week of January; academic/nonprofit + Claude Enterprise or Team plan required; results belong to labs; preliminary evidence for four.",
+        "Paper: ~2.3m leads, ~331,000 flagged, ~60,000 to forum, ~2,000 engaged, 270 curated; ~690 reviewed by 17 scientists; Model 4 seven weeks then Model 7 four weeks; 2x likely rated >=3 after switch; ~50-fold top-rated leads per token across six models; one agent ~2 months to match 24 h of 100 agents.",
+        "424B4: 9M 2026 revenue $33,242m; risk factor on life sciences research program 'may never generate revenue'.",
+        "Arithmetic: 2.3m/270=8,519; 270x$120k=$32.4m; 270x$100k=$27m; $100m/$33,242m=0.30%."
+      ],
+      "status": "held"
+    },
+    {
+      "company": "Valve",
+      "slug": "valve",
+      "event_date": "2026-12-15",
+      "action": "new_article",
+      "story_fingerprint": "valve-steam-replay-2026-new-releases-10pct-playtime-catalogue-economics",
+      "article_path": "content/wealth/steam-replay-2026-new-games-playtime-valve-economics.md",
+      "canonical_url": "https://compound.ie/wealth/steam-replay-2026-new-games-playtime-valve-economics/",
+      "profile_url": "https://compound.ie/companies/valve/",
+      "primary_source_urls": [
+        "https://store.steampowered.com/replay/",
+        "https://store.steampowered.com/news/group/4145017/view/528746884222682052"
+      ],
+      "claim_checks": [
+        "Steam Replay 2026 page data (public replay page read 18 Dec): distribution new_releases 10, recent_releases 42, classic_releases 46, recent_cutoff_year 7.",
+        "Replay 2025 (GamingOnLinux quoting Valve): 14% / 44% / 40%.",
+        "Replay rules and dates (live 15 Dec; 1 Jan-14 Dec; exclusions; Winter Sale 17 Dec-4 Jan 2027): Notebookcheck 16 Dec.",
+        "Year in Review 2025 (published 6 Mar 2026, read via Steam events API): 42m peak concurrent, ~3.4m added per year since 25m five years earlier; 80 to 100 exabytes; 76% revenue share paid out across non-Valve games in 2025; 75%/80% tiers announced 2018; Daily Deal revenue +274%, median -8%, 'deeper into the catalog'.",
+        "Arithmetic: 100-76=24%; 14-10=4 points; 46-40=6 points."
+      ],
+      "image_source": "https://commons.wikimedia.org/wiki/File:Steam_Deck_OLED_framsida_hemsk%C3%A4rm.jpg",
+      "image_license": "CC BY-SA 4.0, SparklesTrainNerd, 17 Feb 2026, original 4080px; viewed before pinning",
+      "status": "pr_open"
+    }
+  ]
+}
