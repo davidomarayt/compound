@@ -7,7 +7,8 @@ pillar: wealth
 date: '2026-12-17'
 research_checked: '2026-12-17'
 draft: false
-publication_status: published
+publication_status: merged
+merged_into: "/news/ecb-raises-rates-december-2026-tracker-mortgages/"
 editorial_review_status: pending
 author: Compound Research
 summary: 'The ECB raised its three key interest rates by 0.25 percentage points on 17 December 2026, its third rise this year, effective 23 December. Worked euro examples of what it adds to a tracker mortgage, and what it means for fixed, variable and savings customers.'

@@ -49,6 +49,8 @@ def test_live_merges_point_at_published_articles():
     redirects = dict(load_merged_redirects(CONTENT))
     assert redirects["/sport/mma/ufc-335-total-fighter-earnings-bonuses/"] == "/sport/mma/ufc-335-fighter-payouts-oliveira-lopes/"
     assert redirects["/news/irish-wages-inflation-q3-2026/"] == "/news/ireland-pay-rise-vs-inflation-q3-2026/"
+    # 18 Dec 2026: two same-day ECB rate-rise articles (news scanner + Irish money desk).
+    assert redirects["/news/ecb-raises-interest-rates-december-2026/"] == "/news/ecb-raises-rates-december-2026-tracker-mortgages/"
     for old, target in redirects.items():
         assert old not in urls
         assert target in urls
