@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T08:32:43Z",
- "new_this_scan": 0,
+ "updated": "2026-12-18T12:31:23Z",
+ "new_this_scan": 17,
  "feed_health": {
   "RTE Business": "ok (50 items)",
   "RTE Ireland": "ok (50 items)",
@@ -20,6 +20,279 @@
   "MarketWatch top stories": "ok (10 items)"
  },
  "stories": [
+  {
+   "id": "b8b380ae58a8",
+   "title": "Aughinish Alumina refinery posts $60.73m pre-tax loss",
+   "url": "https://www.rte.ie/news/business/2026/1218/1603359-aughinish-alumina-refinery-posts-60-73m-pre-tax-loss/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T10:23:19Z",
+   "summary": "The Russian owned company that operates the largest alumina refinery in Europe located on the shores of the Shannon estuary last year recorded a pre-tax loss of $60.73m (€56.6m).",
+   "signals": [
+    "tax"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T12:31:23Z"
+  },
+  {
+   "id": "4d13fd2d860b",
+   "title": "Most major central banks hiked in unison this year",
+   "url": "https://www.rte.ie/news/business/2026/1218/1603380-central-banks-interest-rates/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T11:32:26Z",
+   "summary": "Major global central banks are at different points of their respective policy paths: some early movers could stay on hold into 2027, while their more cautious peers or those with bigger inflation problems should continue to tighten.",
+   "signals": [
+    "inflation"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T12:31:23Z"
+  },
+  {
+   "id": "692be361302a",
+   "title": "Russian central bank keeps key rate on hold at 14%",
+   "url": "https://www.rte.ie/news/business/2026/1218/1603384-russian-central-bank-keeps-rates-steady/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T11:53:31Z",
+   "summary": "The Russian central bank kept its key rate on hold at 14% today after inflation, fuelled by Ukrainian drone attacks on refineries and higher-than-planned military spending, overshot its full-year target.",
+   "signals": [
+    "bank",
+    "central bank",
+    "inflation"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-18T12:31:23Z"
+  },
+  {
+   "id": "514301d831b1",
+   "title": "Council of State on standby over Triple Lock bill",
+   "url": "https://www.rte.ie/news/politics/2026/1218/1603360-triple-lock/",
+   "source": "RTE Ireland",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T10:38:14Z",
+   "summary": "Members of the Council of State are understood to have been told they may be asked to attend a meeting next week over the constitutionality of the bill to abolish the Triple Lock.",
+   "signals": [
+    "bill"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T12:31:23Z"
+  },
+  {
+   "id": "f03c894ca5b4",
+   "title": "Electricity used by data centres in Ireland is eight times the EU average",
+   "url": "https://www.independent.ie/business/irish-business/electricity-used-by-data-centres-in-ireland-is-eight-times-the-eu-average/a/166383312.html",
+   "source": "Irish Independent",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T05:30:00Z",
+   "summary": "Central Bank analysis finds the share of total electricity used by data centres in Ireland is about eight times larger than the EU average",
+   "signals": [
+    "bank",
+    "central bank",
+    "electricity",
+    "eu",
+    "ireland"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-18T12:31:23Z"
+  },
+  {
+   "id": "3d95b91b87ef",
+   "title": "Irish households will be worse off next year as inflation eats into real incomes, Central Bank warns",
+   "url": "https://www.independent.ie/business/irish-business/irish-households-will-be-worse-off-next-year-as-inflation-eats-into-real-incomes-central-bank-warns/a/166352488.html",
+   "source": "Irish Independent",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T05:30:00Z",
+   "summary": "Inflation is expected to be higher and more persistent than previously forecast",
+   "signals": [
+    "bank",
+    "central bank",
+    "inflation",
+    "irish"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-18T12:31:23Z"
+  },
+  {
+   "id": "7cb1886178c5",
+   "title": "Council of State on standby to advise President Connolly as Triple Lock bill hits the Seanad",
+   "url": "https://www.thejournal.ie/council-of-state-president-catherine-connolly-triple-lock-bill-7262962-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T10:43:12Z",
+   "summary": "The Seanad is expected to vote to approve the legislation today, after which it will be forwarded to the President to be signed.",
+   "signals": [
+    "bill"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T12:31:23Z"
+  },
+  {
+   "id": "1066226610ad",
+   "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "kind": "outlet",
+   "region": "UK",
+   "published": "2026-12-18T08:12:12Z",
+   "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+   "signals": [
+    "inflation",
+    "interest rate"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-18T12:31:23Z"
+  },
+  {
+   "id": "d7ba2b60ce46",
+   "title": "Bank-led coalition backs CMA plan to challenge Apple Pay dominance",
+   "url": "https://news.sky.com/story/bank-led-coalition-backs-cma-plan-to-challenge-apple-pay-dominance-13625232",
+   "source": "Sky News Business",
+   "kind": "outlet",
+   "region": "UK",
+   "published": "2026-12-18T09:20:00Z",
+   "summary": "A coalition led by the UK's biggest banks is urging the competition regulator to step up efforts to challenge Apple's dominance of digital wallets among British consumers.",
+   "signals": [
+    "bank"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T12:31:23Z"
+  },
+  {
+   "id": "7e6c054df66d",
+   "title": "Poch: Man Utd still more attractive than 90 per cent of clubs - even this season",
+   "url": "https://www.skysports.com/football/news/11095/13625264/mauricio-pochettino-says-manchester-united-still-more-attractive-for-new-players-than-90-per-cent-of-clubs-in-the-world",
+   "source": "Sky Sports Football",
+   "kind": "sport",
+   "region": "UK",
+   "published": "2026-12-18T11:30:00Z",
+   "summary": "Mauricio Pochettino believes Manchester United are still more attractive to transfer targets than \"90 per cent of clubs\" - even when fighting relegation.",
+   "signals": [
+    "transfer"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-18T12:31:23Z",
+   "also_reported_by": [
+    "Sky Sports News"
+   ]
+  },
+  {
+   "id": "4eea9890bf97",
+   "title": "ECB wage tracker at 2.7% in 2027",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+   "source": "ECB press",
+   "kind": "official",
+   "region": "EU",
+   "published": "2026-12-18T09:00:00Z",
+   "summary": "",
+   "signals": [
+    "ecb",
+    "wage"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-18T12:31:23Z"
+  },
+  {
+   "id": "5beca0ff33e1",
+   "title": "Commission updates EU steel tariff quota distribution",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852",
+   "source": "European Commission press corner",
+   "kind": "official",
+   "region": "EU",
+   "published": "2026-12-17T23:00:00Z",
+   "summary": "European Commission Press release Brussels, 18 Dec 2026 The European Commission published today a new implementing act updating the distribution of steel tariff quotas to the EU's trading partners defined in an implementing act adopted in June 2026.",
+   "signals": [
+    "eu",
+    "tariff"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-18T12:31:23Z"
+  },
+  {
+   "id": "4b75938dbf8c",
+   "title": "Quarterly Bulletin 2026:4 Steady growth expected, but infrastructure shortages and inflation risks persist",
+   "url": "https://www.centralbank.ie/news/article/press-release-quarterly-bulletin-no-4-18-december-2026",
+   "source": "Central Bank of Ireland news",
+   "kind": "official",
+   "region": "IE",
+   "published": "2026-12-18T12:00:00Z",
+   "summary": "",
+   "signals": [
+    "inflation"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-18T12:31:23Z"
+  },
+  {
+   "id": "869074cf5a20",
+   "title": "The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.",
+   "url": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-18T12:13:00Z",
+   "summary": "Mary Ann Bartels explains why the rally hasn’t changed her mind and why she’s worried about more Fed rate hikes. Plus, why Nike is asking investors for more time — and what a historic migration shift could mean for Social Security.",
+   "signals": [
+    "fed"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T12:31:23Z"
+  },
+  {
+   "id": "4e1f88cd2d8e",
+   "title": "This week’s sharp stock-market rally was right on schedule. Here’s why it might not last, according to these strategists.",
+   "url": "https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-18T12:00:00Z",
+   "summary": "Equities became very oversold say Bank of America, just as a seasonal support marker kicked in. But the bounce may not be durable, strategists warn.",
+   "signals": [
+    "bank",
+    "stock"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-18T12:31:23Z"
+  },
+  {
+   "id": "11de14190415",
+   "title": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
+   "url": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-18T10:16:00Z",
+   "summary": "The “leading indicator of leading indicators” is flashing a warning sign over profit growth next year, a team of quantitative analysts say.",
+   "signals": [
+    "profit",
+    "signs"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-18T12:31:23Z"
+  },
+  {
+   "id": "bf94c57e66c2",
+   "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
+   "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-18T09:07:00Z",
+   "summary": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.",
+   "signals": [
+    "earnings",
+    "stock"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-18T12:31:23Z"
+  },
   {
    "id": "c381811496d3",
    "title": "Central Bank warns of excessive reliance on corporate tax",
@@ -87,9 +360,11 @@
     "ireland",
     "stock"
    ],
-   "score": 3,
+   "score": 4,
    "first_seen": "2026-12-18T08:32:10Z",
-   "also_reported_by": []
+   "also_reported_by": [
+    "RTE Business"
+   ]
   },
   {
    "id": "40da0f7d09bb",
