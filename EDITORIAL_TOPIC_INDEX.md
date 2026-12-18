@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 857 published articles and guides, 69 tools,
+**Included:** 859 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -514,6 +514,7 @@ For the complete register (including 510+ company profiles), open
 - [OpenAI's ChatGPT Wallet Can Complete a Purchase. Can Merchants Trust the Checkout?](https://compound.ie/wealth/openai-chatgpt-wallet-agentic-checkout-economics/) — **Wealth**
 - [OpenAI's Frontier-Model Usage Rose 3.5 Times. What Does That Say About Demand?](https://compound.ie/wealth/openai-frontier-model-demand-revenue/) — **Wealth**
 - [OpenAI's Hacktron Partnership Puts Agent Security at the Integration Layer](https://compound.ie/wealth/openai-hacktron-agent-security-third-party-risk/) — **Wealth**
+- [OpenAI's Jalapeño Chip vs Nvidia: What the '17x' Result Measures, and What It Doesn't](https://compound.ie/wealth/openai-jalapeno-chip-17x-nvidia-vera-rubin-inference-cost/) — **Wealth**
 - [OpenAI's LVMH Media Deal Has Two Business Models: Newsroom AI and Reader Distribution](https://compound.ie/wealth/openai-lvmh-media-chatgpt-news-distribution-economics/) — **Wealth**
 - [OpenAI's New Model-Access Approval Rule: Which AI Businesses Need Permission?](https://compound.ie/wealth/openai-usage-policy-intermediaries-approval-ai-business-risk/) — **Wealth**
 - [OpenAI's New Video Tool Bills by the Frame. Here Is What a Minute of Footage Costs](https://compound.ie/wealth/openai-video-understanding-astra-frame-audio-token-cost/) — **Wealth**
@@ -628,6 +629,7 @@ For the complete register (including 510+ company profiles), open
 - [State Pension in Ireland: Rates, PRSI Rules & How to Qualify](https://compound.ie/wealth/state-pension-ireland/) — **Wealth**
 - [State Pension set for at least €7.50 Budget 2027 rise: what it would mean](https://compound.ie/news/state-pension-increase-budget-2027-ireland/) — **Wealth**
 - [Statins: what does a change in my cholesterol result tell me?](https://compound.ie/health/medicines/statins/) — **Health**
+- [Steam Replay 2026: New Games Got Just 10% of Playtime. Why That Suits Valve](https://compound.ie/wealth/steam-replay-2026-new-games-playtime-valve-economics/) — **Wealth**
 - [Steroid inhalers: which device is part of my regular asthma plan?](https://compound.ie/health/medicines/steroid-inhalers/) — **Health**
 - [Steroid nasal spray: what should I check about my technique?](https://compound.ie/health/medicines/steroid-nasal-sprays/) — **Health**
 - [Steroid tablets: which instructions apply at the end of my course?](https://compound.ie/health/medicines/steroid-tablets/) — **Health**

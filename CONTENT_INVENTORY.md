@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 857
+- Published editorial articles and guides: 859
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -121,7 +121,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 645
+## Wealth articles and guides — 647
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -491,6 +491,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [OpenAI's ChatGPT Wallet Can Complete a Purchase. Can Merchants Trust the Checkout?](https://compound.ie/wealth/openai-chatgpt-wallet-agentic-checkout-economics/)
 - [OpenAI's Frontier-Model Usage Rose 3.5 Times. What Does That Say About Demand?](https://compound.ie/wealth/openai-frontier-model-demand-revenue/)
 - [OpenAI's Hacktron Partnership Puts Agent Security at the Integration Layer](https://compound.ie/wealth/openai-hacktron-agent-security-third-party-risk/)
+- [OpenAI's Jalapeño Chip vs Nvidia: What the '17x' Result Measures, and What It Doesn't](https://compound.ie/wealth/openai-jalapeno-chip-17x-nvidia-vera-rubin-inference-cost/)
 - [OpenAI's LVMH Media Deal Has Two Business Models: Newsroom AI and Reader Distribution](https://compound.ie/wealth/openai-lvmh-media-chatgpt-news-distribution-economics/)
 - [OpenAI's New Model-Access Approval Rule: Which AI Businesses Need Permission?](https://compound.ie/wealth/openai-usage-policy-intermediaries-approval-ai-business-risk/)
 - [OpenAI's New Video Tool Bills by the Frame. Here Is What a Minute of Footage Costs](https://compound.ie/wealth/openai-video-understanding-astra-frame-audio-token-cost/)
@@ -579,6 +580,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Starlink Mini 2: Price, Battery and What It Means for SpaceX and Tesla](https://compound.ie/news/starlink-mini-2-spacex-tesla-cost-stock-2026/)
 - [State Pension in Ireland: Rates, PRSI Rules & How to Qualify](https://compound.ie/wealth/state-pension-ireland/)
 - [State Pension set for at least €7.50 Budget 2027 rise: what it would mean](https://compound.ie/news/state-pension-increase-budget-2027-ireland/)
+- [Steam Replay 2026: New Games Got Just 10% of Playtime. Why That Suits Valve](https://compound.ie/wealth/steam-replay-2026-new-games-playtime-valve-economics/)
 - [Stripe and Deel's Stablecoin Card: Can Keeping Contractor Pay in One App Create More Payment Revenue?](https://compound.ie/wealth/stripe-deel-card-stablecoin-contractor-spending-economics/)
 - [Stripe Is Going Through HSBC's Banking App. Can That Change Small-Business Payments?](https://compound.ie/wealth/stripe-hsbc-tap-to-pay-bank-distribution-small-business/)
 - [Stripe Is Preparing for Quantum Computing: What Its December Security Rollout Means for Payments](https://compound.ie/wealth/stripe-post-quantum-cryptography/)
