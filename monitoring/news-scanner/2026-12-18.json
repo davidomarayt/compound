@@ -23,9 +23,11 @@
       ],
       "claim_check": "136.51c offer, 2.09c dividend, 138.6c total, ~EUR731m, 30.8% premium to 106.0c undisturbed (25 Sep), EPRA NTA 138.6c at 30 Jun, 23.5% pre-offer discount, 3,611 units valued EUR1,277m, standalone intention: Rule 2.7 announcement 9 Nov. Dividend record 11 Dec, ex 10 Dec, paid ~14 Jan 2027; timetable D+4/D+5/D+6, payment within 14 days, end date 15 Apr 2027: scheme document announcement 24 Nov. Votes 223,462,205 for / 36,000 against, 42.61% of 524,442,218 scheme shares, EGM 99.98%, January 2027 hearing application: results announcement 18 Dec. CGT 31% from 7 Oct 2026, EUR1,270 exemption, payment deadlines: Revenue CGT pages. DWT 25%: Revenue DWT page. Euro examples own arithmetic, re-run in Python.",
       "cover": "Commons File:Sandyford_apts_1.jpg, LynxesDesmond, CC0, taken 11 Dec 2023, 4032x3024 original, landscape, not used elsewhere in repo; looked at before pinning; alt text says illustrative, not confirmed I-RES building",
-      "pr": null,
-      "commit": null,
-      "live_verified": false
+      "pr": 660,
+      "commit": "6c2244d0d29cb0b3e4ee045ebc936c9182dfb79a",
+      "live_verified": true,
+      "live_verified_at": "2026-12-18T17:05:00Z",
+      "live_check": "site run 50343124257 (build, deploy, verify-live success); page 200 with canonical, hero JPEG 200 and og/twitter webp 200 fetched and looked at"
     }
   ],
   "runs": [
