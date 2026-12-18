@@ -38,6 +38,6 @@
 - Rollback: revert the squash commit. The retired article file is kept intact (body unchanged), so restoring `publication_status: published` brings it back.
 
 ## Status
-One group PR: see the link below. Not merged; QA is the 06:17 task. Nothing is claimed live.
+One group PR: [#648](https://github.com/davidomarayt/compound/pull/648). Not merged; QA is the 06:17 task. Nothing is claimed live.
 
 Blockers: none for this group. Local full build not possible (see Tests). Analytics not used (role removed).

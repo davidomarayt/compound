@@ -24,4 +24,4 @@ No new page proposed. Backlog (fingerprint · source · last checked · priority
 - **Bill 105 (Social Welfare Bill 2026)** · api.oireachtas.ie · 18 Dec. Completed its Seanad Fifth Stage on 16 Dec; no Act recorded yet. Guide wording updated (content.md). Watch for signature, then state the rates as law.
 - **ECB 17 Dec decision** · closed: covered by the news desks; the duplicate is resolved above.
 
-Group PR: see content.md.
+Group PR: [#648](https://github.com/davidomarayt/compound/pull/648).
