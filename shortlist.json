@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T17:52:32Z",
- "new_this_scan": 4,
+ "updated": "2026-12-18T21:52:44Z",
+ "new_this_scan": 15,
  "feed_health": {
   "RTE Business": "ok (50 items)",
   "RTE Ireland": "ok (50 items)",
@@ -11,7 +11,7 @@
   "BBC Business": "ok (49 items)",
   "Sky News Business": "ok (10 items)",
   "Sky Sports Football": "ok (20 items)",
-  "BBC Sport Football": "ok (78 items)",
+  "BBC Sport Football": "ok (75 items)",
   "Sky Sports News": "ok (20 items)",
   "ECB press": "ok (15 items)",
   "European Commission press corner": "ok (10 items)",
@@ -20,6 +20,236 @@
   "MarketWatch top stories": "ok (10 items)"
  },
  "stories": [
+  {
+   "id": "26ead72f033b",
+   "title": "Council of State to examine bill to remove Triple Lock",
+   "url": "https://www.rte.ie/news/politics/2026/1218/1603360-triple-lock-ireland/",
+   "source": "RTE Ireland",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T10:38:14Z",
+   "summary": "The Council of State is to meet next week to consider whether legislation that would remove the Triple Lock is constitutional.",
+   "signals": [
+    "bill"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T21:52:44Z"
+  },
+  {
+   "id": "d2c76d08de3d",
+   "title": "Vodafone Ireland sees pretax profit fall despite steady turnover",
+   "url": "https://www.irishtimes.com/business/2026/12/18/pretax-profit-falls-at-vodafone-ireland/",
+   "source": "Irish Times Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T19:01:34Z",
+   "summary": "Drop in part attributed to restructuring within the telecoms group",
+   "signals": [
+    "ireland",
+    "profit"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-18T21:52:44Z"
+  },
+  {
+   "id": "fba5cc480eba",
+   "title": "European shares rise as markets digest ECB interest rate rise",
+   "url": "https://www.irishtimes.com/business/markets/2026/12/18/european-shares-rise-as-markets-digest-ecb-rate-rise/",
+   "source": "Irish Times Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T18:36:08Z",
+   "summary": "Iseq closes 1% higher, buoyed by strength in financial and food stocks",
+   "signals": [
+    "ecb",
+    "interest rate",
+    "shares"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-18T21:52:44Z"
+  },
+  {
+   "id": "60ac71588933",
+   "title": "Aughinish blames lower alumina prices for €56.6m pretax loss",
+   "url": "https://www.irishtimes.com/business/2026/12/18/aughinish-alumina-posts-pretax-loss-of-56m/",
+   "source": "Irish Times Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T14:25:43Z",
+   "summary": "Results relate to year before product from the Limerick plant was linked to Russia’s war on Ukraine",
+   "signals": [
+    "results"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T21:52:44Z"
+  },
+  {
+   "id": "3a51279e22be",
+   "title": "Revolut to refund customers after overcharging on transfer fees",
+   "url": "https://www.independent.ie/irish-news/revolut-to-refund-customers-after-overcharging-on-transfer-fees/a/166502508.html",
+   "source": "Irish Independent",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T21:09:44Z",
+   "summary": "It involves the Jordanian dinar, Japanese yen, Malawian kwacha, Mexican peso and the Malaysian ringgit",
+   "signals": [
+    "refund",
+    "transfer"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-18T21:52:44Z"
+  },
+  {
+   "id": "851cea31bbf0",
+   "title": "Luigi Mangione sentenced to more than 35 years for shooting health insurance boss in New York",
+   "url": "https://www.thejournal.ie/luigi-mangione-sentencing-federal-stalking-charges-shooting-brian-thompson-7262778-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T21:33:00Z",
+   "summary": "Mangione is also due to stand trial for murder in New York state court in February, where he faces a possible life sentence.",
+   "signals": [
+    "insurance"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T21:52:44Z"
+  },
+  {
+   "id": "472764977f3f",
+   "title": "Auctioneer jailed for stealing €100k from homebuyers and pension fund",
+   "url": "https://www.thejournal.ie/graham-farrington-christie-jailed-7264196-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T19:13:05Z",
+   "summary": "The court heard that five buyers each paid €10,000 deposits on properties to auctioneer Graham Farrington Christie in early 2021.",
+   "signals": [
+    "pension"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T21:52:44Z"
+  },
+  {
+   "id": "1b50bb6fde47",
+   "title": "President Connolly to convene Council of State to assess constitutionality of removing triple lock",
+   "url": "https://www.thejournal.ie/council-of-state-president-catherine-connolly-triple-lock-bill-7262962-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T18:10:00Z",
+   "summary": "She has until Christmas Day to either sign the bill into law or refer it to the Supreme Court.",
+   "signals": [
+    "bill"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T21:52:44Z"
+  },
+  {
+   "id": "313dc24a4300",
+   "title": "Gas bills to rise by £237 a year from January",
+   "url": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "kind": "outlet",
+   "region": "UK",
+   "published": "2026-12-18T21:26:25Z",
+   "summary": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
+   "signals": [
+    "energy"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T21:52:44Z"
+  },
+  {
+   "id": "3186d4ddec9b",
+   "title": "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport Football",
+   "kind": "sport",
+   "region": "UK",
+   "published": "2026-12-18T16:30:08Z",
+   "summary": "Thomas Frank says he is \"irritated and angry\" about Crystal Palace's upcoming schedule as the manager arrives at Friday's news conference armed with sheets of A4 paper to highlight player welfare issues.",
+   "signals": [
+    "welfare"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T21:52:44Z"
+  },
+  {
+   "id": "79011bc458e3",
+   "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport Football",
+   "kind": "sport",
+   "region": "UK",
+   "published": "2026-12-18T20:53:24Z",
+   "summary": "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio.",
+   "signals": [
+    "signing"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T21:52:44Z"
+  },
+  {
+   "id": "e69322d2434d",
+   "title": "England's £2m-man Baker backs up 'remarkable' IPL price tag",
+   "url": "https://www.skysports.com/cricket/news/12040/13625393/england-bowler-sonny-baker-backs-up-absolutely-remarkable-2m-ipl-price-tag-with-strong-display-vs-south-africa",
+   "source": "Sky Sports News",
+   "kind": "sport",
+   "region": "UK",
+   "published": "2026-12-18T17:45:00Z",
+   "summary": "England bowler Sonny Baker has admitted he found his Indian Premier League price tag of £2m \"absolutely remarkable\" after following up the record deal with a strong display in the first Test against South Africa.",
+   "signals": [
+    "price"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T21:52:44Z"
+  },
+  {
+   "id": "55b3faf8b85b",
+   "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+   "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-18T21:47:00Z",
+   "summary": "Nvidia’s stock performance ranks second-to-last in a major chip index for the year.",
+   "signals": [
+    "stock"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T21:52:44Z"
+  },
+  {
+   "id": "8303f6e06c30",
+   "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
+   "url": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-18T20:47:00Z",
+   "summary": "You’ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
+   "signals": [
+    "bank",
+    "stock"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-18T21:52:44Z"
+  },
+  {
+   "id": "ffb266aed755",
+   "title": "We traveled to Italy on a Social Security budget — and saved hundreds using AI",
+   "url": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-18T18:14:00Z",
+   "summary": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
+   "signals": [
+    "budget"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-18T21:52:44Z"
+  },
   {
    "id": "de2b6277d187",
    "title": "Ires Reit investors approve €731m takeover by Barings",
@@ -34,7 +264,8 @@
     "takeover"
    ],
    "score": 3,
-   "first_seen": "2026-12-18T17:52:32Z"
+   "first_seen": "2026-12-18T17:52:32Z",
+   "also_reported_by": []
   },
   {
    "id": "beacc439d461",
@@ -49,7 +280,8 @@
     "welfare"
    ],
    "score": 1,
-   "first_seen": "2026-12-18T17:52:32Z"
+   "first_seen": "2026-12-18T17:52:32Z",
+   "also_reported_by": []
   },
   {
    "id": "a8d1c66bdfe3",
@@ -64,7 +296,8 @@
     "stock"
    ],
    "score": 1,
-   "first_seen": "2026-12-18T17:52:32Z"
+   "first_seen": "2026-12-18T17:52:32Z",
+   "also_reported_by": []
   },
   {
    "id": "8bcb3ac89c11",
