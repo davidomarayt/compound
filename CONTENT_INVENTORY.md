@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 859
+- Published editorial articles and guides: 862
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -121,7 +121,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 647
+## Wealth articles and guides — 650
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -426,6 +426,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Meta's Reality Labs lost less. What did the Quest business contribute?](https://compound.ie/wealth/meta-reality-labs-loss-bridge/)
 - [Meta's Research Bill Rose 32% as Technical Headcount Fell. What Explains the Gap?](https://compound.ie/wealth/meta-research-costs-headcount/)
 - [Michael Carrick Sacked? Manchester United Exit Reports and the Financial Risk for $MANU](https://compound.ie/news/michael-carrick-sacked-manchester-united-manu-stock/)
+- [Micron now has $172 billion of contracted memory sales. Does that tame the memory cycle?](https://compound.ie/wealth/micron-customer-deposits-contracted-revenue/)
 - [Microsoft 365 outage: Outlook and Teams disruption continues into Friday](https://compound.ie/news/microsoft-365-outage-outlook-teams-november-13-2026/)
 - [Microsoft Earned $10 Billion From OpenAI in One Quarter. It Also Owns 24% of It.](https://compound.ie/wealth/microsoft-openai-revenue-receivables-stake/)
 - [Microsoft Stock Guide: Azure, Software, AI and Cash Flow](https://compound.ie/wealth/microsoft-azure-ai-returns-2026/)
@@ -455,6 +456,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [New Tenants in Ireland Are Paying €4,860 More a Year Than Existing Tenants](https://compound.ie/news/ireland-rent-index-q2-2026-new-existing-tenancies/)
 - [New €14,500 Heat-Pump Grant: Is Switching From Oil Worth It?](https://compound.ie/news/heat-pump-grant-14500-oil-vs-heat-pump-ireland/)
 - [New €2 EU parcel handling fee confirmed: what Irish shoppers will pay on non-EU orders](https://compound.ie/news/new-eu-parcel-fee-ireland-2026/)
+- [Nike will pay more in dividends than it earns this year. How long can that last?](https://compound.ie/wealth/nike-dividend-payout-earnings-cash/)
 - [Nike's Margin Is Improving. The Demand Turnaround Hasn't Arrived](https://compound.ie/wealth/nike-margin-demand-turnaround/)
 - [No Energy Credit in Budget 2027: What Will Electricity Cost This Winter?](https://compound.ie/news/no-energy-credit-budget-2027-electricity-bills-winter/)
 - [Nokia’s AI Sales Jump 123%—But Turning Growth Into Cash Is the Next Test](https://compound.ie/news/nokia-ai-growth-cash-flow/)
@@ -602,6 +604,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Tesla’s $3.1 Billion Texas Polysilicon Plan: Can Solar Manufacturing Pay Off?](https://compound.ie/news/tesla-texas-polysilicon-plant-2026/)
 - [The Birds Behind the New Euro Notes: How Many Are There and Where Do They Migrate?](https://compound.ie/wealth/the-birds-behind-the-new-euro-notes/)
 - [The Fed has raised US interest rates: what could it mean for Ireland?](https://compound.ie/news/fed-rate-hike-ireland-september-2026/)
+- [The FTC is suing to stop Cintas buying UniFirst. What does each outcome mean for Cintas?](https://compound.ie/wealth/cintas-unifirst-ftc-lawsuit-deal-risk/)
 - [The Typical Irish Household Is Worth €438,000, Not €724,000. Renters Average €85,000](https://compound.ie/news/irish-household-wealth-median-q2-2026/)
 - [Thermo Fisher Earnings: Stronger Growth, Better Margins—and a Cash-Flow Test](https://compound.ie/wealth/thermo-fisher-earnings-organic-growth-cash-flow/)
 - [Thousands may be due PAYE refunds — but 2022 claims expire this December](https://compound.ie/news/paye-tax-refunds-2025-unclaimed-november-2026/)

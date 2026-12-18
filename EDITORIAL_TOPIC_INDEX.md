@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 859 published articles and guides, 69 tools,
+**Included:** 862 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -441,6 +441,7 @@ For the complete register (including 510+ company profiles), open
 - [Meta's Research Bill Rose 32% as Technical Headcount Fell. What Explains the Gap?](https://compound.ie/wealth/meta-research-costs-headcount/) — **Wealth**
 - [Metformin: do I have standard or slow-release tablets?](https://compound.ie/health/medicines/metformin/) — **Health**
 - [Michael Carrick Sacked? Manchester United Exit Reports and the Financial Risk for $MANU](https://compound.ie/news/michael-carrick-sacked-manchester-united-manu-stock/) — **Wealth**
+- [Micron now has $172 billion of contracted memory sales. Does that tame the memory cycle?](https://compound.ie/wealth/micron-customer-deposits-contracted-revenue/) — **Wealth**
 - [Microsoft 365 outage: Outlook and Teams disruption continues into Friday](https://compound.ie/news/microsoft-365-outage-outlook-teams-november-13-2026/) — **Wealth**
 - [Microsoft Earned $10 Billion From OpenAI in One Quarter. It Also Owns 24% of It.](https://compound.ie/wealth/microsoft-openai-revenue-receivables-stake/) — **Wealth**
 - [Microsoft Stock Guide: Azure, Software, AI and Cash Flow](https://compound.ie/wealth/microsoft-azure-ai-returns-2026/) — **Wealth**
@@ -476,6 +477,7 @@ For the complete register (including 510+ company profiles), open
 - [New €2 EU parcel handling fee confirmed: what Irish shoppers will pay on non-EU orders](https://compound.ie/news/new-eu-parcel-fee-ireland-2026/) — **Wealth**
 - [NFL Salary Cap 2026 Explained: $301.2 Million and How Contracts Work](https://compound.ie/sport/american-football/nfl-salary-cap-2026-explained/) — **Sport**
 - [NFL team valuations 2026: all 32 franchises ranked by estimated value](https://compound.ie/sport/american-football/nfl-team-valuations-2026/) — **Sport**
+- [Nike will pay more in dividends than it earns this year. How long can that last?](https://compound.ie/wealth/nike-dividend-payout-earnings-cash/) — **Wealth**
 - [Nike's Margin Is Improving. The Demand Turnaround Hasn't Arrived](https://compound.ie/wealth/nike-margin-demand-turnaround/) — **Wealth**
 - [No Energy Credit in Budget 2027: What Will Electricity Cost This Winter?](https://compound.ie/news/no-energy-credit-budget-2027-electricity-bills-winter/) — **Wealth**
 - [Nokia’s AI Sales Jump 123%—But Turning Growth Into Cash Is the Next Test](https://compound.ie/news/nokia-ai-growth-cash-flow/) — **Wealth**
@@ -659,6 +661,7 @@ For the complete register (including 510+ company profiles), open
 - [Tesla’s $3.1 Billion Texas Polysilicon Plan: Can Solar Manufacturing Pay Off?](https://compound.ie/news/tesla-texas-polysilicon-plant-2026/) — **Wealth**
 - [The Birds Behind the New Euro Notes: How Many Are There and Where Do They Migrate?](https://compound.ie/wealth/the-birds-behind-the-new-euro-notes/) — **Wealth**
 - [The Fed has raised US interest rates: what could it mean for Ireland?](https://compound.ie/news/fed-rate-hike-ireland-september-2026/) — **Wealth**
+- [The FTC is suing to stop Cintas buying UniFirst. What does each outcome mean for Cintas?](https://compound.ie/wealth/cintas-unifirst-ftc-lawsuit-deal-risk/) — **Wealth**
 - [The Ploughing: a history of gathering, and why it matters for wellbeing](https://compound.ie/life/ploughing-championships-history-community-mental-health/) — **Life**
 - [The rise of GLP-1 medicines in Ireland: what the evidence says](https://compound.ie/health/glp1-medicines-ireland-rise-evidence/) — **Health**
 - [The Typical Irish Household Is Worth €438,000, Not €724,000. Renters Average €85,000](https://compound.ie/news/irish-household-wealth-median-q2-2026/) — **Wealth**
