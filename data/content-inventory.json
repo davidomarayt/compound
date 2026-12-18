@@ -3572,27 +3572,6 @@
         "status": "published"
       },
       {
-        "title": "ECB Raises Interest Rates in December 2026: What It Costs Irish Tracker Mortgages",
-        "url": "/news/ecb-raises-interest-rates-december-2026/",
-        "source": "content/wealth/ecb-raises-interest-rates-december-2026.md",
-        "kind": "Editorial article / guide",
-        "category": "Wealth",
-        "slug": "ecb-raises-interest-rates-december-2026",
-        "date": "2026-12-17",
-        "reviewed": "",
-        "tags": [
-          "wealth",
-          "news",
-          "ecb",
-          "interest-rates",
-          "tracker-mortgage",
-          "mortgages",
-          "savings",
-          "ireland"
-        ],
-        "status": "published"
-      },
-      {
         "title": "ECB raises rates to 2.75%: what it means for tracker mortgages, fixed rates and savings",
         "url": "/news/ecb-raises-rates-december-2026-tracker-mortgages/",
         "source": "content/wealth/ecb-raises-rates-december-2026-tracker-mortgages.md",
@@ -22134,6 +22113,27 @@
       }
     ],
     "drafts": [
+      {
+        "title": "ECB Raises Interest Rates in December 2026: What It Costs Irish Tracker Mortgages",
+        "url": "/news/ecb-raises-interest-rates-december-2026/",
+        "source": "content/wealth/ecb-raises-interest-rates-december-2026.md",
+        "kind": "Editorial article / guide",
+        "category": "Wealth",
+        "slug": "ecb-raises-interest-rates-december-2026",
+        "date": "2026-12-17",
+        "reviewed": "",
+        "tags": [
+          "wealth",
+          "news",
+          "ecb",
+          "interest-rates",
+          "tracker-mortgage",
+          "mortgages",
+          "savings",
+          "ireland"
+        ],
+        "status": "draft"
+      },
       {
         "title": "Irish Wages Rose 3.7% — Exactly Matching Inflation. What Does That Mean for Your Pay?",
         "url": "/news/irish-wages-inflation-q3-2026/",
