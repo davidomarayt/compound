@@ -401,3 +401,5 @@ A sole trader can qualify for the Earned Income Credit rather than the PAYE Empl
 ## Related tax guides
 
 If you want to see where the 40% band begins and why the marginal rate matters, read [Ireland's 40% tax band starts at €44,000 — how that really compares with Europe](/news/ireland-40-percent-tax-rate-threshold-europe/). Renters should also check the dedicated [Rent Tax Credit guide](/wealth/rent-tax-credit-ireland-who-can-claim/) before filing their return.
+
+Related guides: [Income tax rates and bands for 2027](/wealth/income-tax-rates-bands-ireland-2027/), [Remote Working Relief](/wealth/remote-working-relief-ireland/) and [how to claim tax back step by step](/wealth/how-to-claim-tax-back-ireland/).
