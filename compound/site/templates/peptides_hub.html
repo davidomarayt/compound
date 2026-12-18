@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block head_title %}Peptides in Ireland: Legal Status, Evidence and Risks | Compound{% endblock %}
+{% block meta %}<meta name="description" content="Which peptides are approved medicines in Ireland and which are not? BPC-157, TB-500, retatrutide, melanotan, GHK-Cu and more: legal status, human evidence and risks, every claim sourced.">{% endblock %}
+{% block head %}
+<link rel="canonical" href="{{ site_url }}{{ hub.url }}">
+<meta property="og:type" content="website"><meta property="og:title" content="Peptides in Ireland: legal status, evidence and risks | Compound"><meta property="og:description" content="Approved peptide medicines and popular unapproved peptides, with their status in Ireland, the human evidence and the risks."><meta property="og:url" content="{{ site_url }}{{ hub.url }}"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{{ schema|tojson }}</script>
+{% endblock %}
+{% block post_styles %}<link rel="stylesheet" href="/static/prize-money.css?v=1"><link rel="stylesheet" href="/static/peptides.css?v=1">{% endblock %}
+{% block content %}
+<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/health/">Health</a><span aria-hidden="true">/</span><span>Peptides</span></nav>
+<article class="pm-page pp-page">
+<header class="pm-hero"><div class="pm-hero-copy"><p class="pm-eyebrow">Compound Health · Research library</p><h1>Peptides in Ireland: what is approved, what isn't, and what the evidence says</h1>
+<p class="pm-answer">Some peptides are well-tested prescription medicines, such as insulin, semaglutide (Ozempic, Wegovy) and tirzepatide (Mounjaro). Many of the peptides sold online, such as BPC-157, TB-500 and retatrutide, are not authorised medicines anywhere in the EU. The HPRA says products like these that are offered to the public online are illegally supplied. This library sets out each peptide's legal status, the human evidence and the known risks, with a source for every claim.</p>
+<p class="pm-meta">Last checked {{ hub.checked }} · Information only, not medical advice · We never give doses or say where to buy</p></div></header>
+<ul class="pm-cards"><li class="pm-card"><span class="pm-card-label">Peptides covered</span><strong>{{ hub.compounds|length }}</strong><span class="pm-card-sub">each with its own research page</span></li><li class="pm-card"><span class="pm-card-label">Approved medicines</span><strong>{{ hub.compounds|selectattr("status", "equalto", "authorised")|list|length }}</strong><span class="pm-card-sub">prescription only in Ireland</span></li><li class="pm-card"><span class="pm-card-label">Not authorised</span><strong>{{ hub.compounds|rejectattr("status", "equalto", "authorised")|list|length }}</strong><span class="pm-card-sub">not authorised as medicines</span></li></ul>
+
+<section class="pm-section" id="status-table"><h2>Every peptide at a glance</h2><div class="pm-table-wrap"><table class="pm-table pp-table"><thead><tr><th scope="col">Peptide</th><th scope="col">Promoted or used for</th><th scope="col">Status in Ireland</th><th scope="col">Banned in sport?</th></tr></thead><tbody>
+{% for e in hub.compounds %}<tr><th scope="row"><a href="{{ e.url }}">{{ e.name }}</a>{% if e.aka %}<small>{{ e.aka }}</small>{% endif %}</th><td>{{ e.sold_for }}</td><td><span class="pp-status pp-status-{{ e.status }}">{{ e.status_label }}</span></td><td>{{ e.wada or "–" }}</td></tr>{% endfor %}
+</tbody></table></div><div class="pm-notes"><p>"Authorised" means the product holds an EU or Irish marketing authorisation for specific uses and is supplied on prescription. Sport status is from the World Anti-Doping Agency's 2026 Prohibited List, which applies to athletes who are tested. "Not named" means the list does not name the substance; its S0 class still covers any substance with no approval for human therapeutic use, so athletes should check with their anti-doping organisation.</p></div></section>
+
+{% for g in hub.groups %}<section class="pm-section" id="{{ g.slug }}"><h2>{{ g.label }}</h2><ul class="pp-grid">
+{% for e in g.entries %}<li class="pp-item"><a href="{{ e.url }}">{% if e.image %}<img src="{{ e.image }}" alt="" width="640" height="400" loading="lazy">{% endif %}<span class="pp-item-body"><strong>{{ e.name }}</strong><span>{{ e.line }}</span></span></a></li>{% endfor %}
+</ul></section>{% endfor %}
+
+<section class="pm-section" id="faq"><h2>Common questions</h2><div class="pp-faq">{% for f in hub.faqs %}<details{% if loop.first %} open{% endif %}><summary>{{ f.q }}</summary><p>{{ f.a|safe }}</p></details>{% endfor %}</div></section>
+
+<section class="pm-section"><h2>How this library works</h2><p class="pm-lede">Each research page starts from primary sources: the HPRA, the European Medicines Agency, the World Anti-Doping Agency, regulators' own reviews and peer-reviewed studies on PubMed. We report what the human evidence shows and how strong it is. We do not publish doses, protocols, "stacks" or suppliers, and nothing here is a recommendation to use any product. For a medicine you have been prescribed, ask your GP or pharmacist. For the money side of approved medicines, see <a href="/health/medicines/">The Money Behind The Medicines</a>.</p></section>
+</article>
+{% with variant="home" %}{% include "_signup.html" %}{% endwith %}
+{% endblock %}

@@ -1,0 +1,122 @@
+# Peptides research hub (/peptides/). Every entry links to a published page that
+# carries the sources. Status is checked against the HPRA authorised human medicines
+# list and the EMA medicines list; sport status against the WADA Prohibited List.
+checked: '2026-12-18'
+entries:
+- name: Semaglutide
+  aka: Ozempic, Wegovy, Rybelsus
+  group: approved
+  status: authorised
+  url: /health/medicines/semaglutide/
+  sold_for: Type 2 diabetes; weight management (Wegovy)
+  wada: 'No'
+  line: The GLP-1 medicine behind Ozempic and Wegovy. Its HSE scheme costs have risen sharply since 2018.
+- name: Tirzepatide
+  aka: Mounjaro
+  group: approved
+  status: authorised
+  url: /health/medicines/tirzepatide/
+  sold_for: Type 2 diabetes; weight management
+  wada: 'No'
+  line: Acts on two hormone receptors, GLP-1 and GIP. Counterfeit pens containing insulin have been seized in Ireland.
+- name: Liraglutide
+  aka: Victoza, Saxenda
+  group: approved
+  status: authorised
+  url: /health/medicines/liraglutide/
+  sold_for: Type 2 diabetes; weight management (Saxenda)
+  wada: 'No'
+  line: The daily GLP-1 injection, authorised for diabetes (Victoza) and weight management (Saxenda).
+- name: Insulin, teriparatide, octreotide and more
+  group: approved
+  status: authorised
+  url: /peptides/approved-peptide-medicines-ireland/
+  sold_for: Diabetes, osteoporosis, acromegaly, hormone therapy
+  wada: Varies
+  line: The full HPRA list of authorised peptide medicines, and what the HSE spends on them.
+- name: Retatrutide
+  aka: '"Reta"'
+  group: unapproved
+  status: trial
+  url: /health/retatrutide-ireland/
+  sold_for: Weight loss
+  wada: Covered by S0 (drugs in clinical development)
+  line: Strong trial results, but no authorisation. The HPRA says online retatrutide is illegally supplied.
+- name: BPC-157
+  group: unapproved
+  status: not-authorised
+  url: /peptides/bpc-157/
+  sold_for: Injury recovery, tendons, gut
+  wada: Yes (S0)
+  line: Mostly animal evidence. Three small uncontrolled human studies, 30 people in total.
+- name: TB-500
+  aka: Thymosin beta-4 fragment
+  group: unapproved
+  status: not-authorised
+  url: /peptides/tb-500/
+  sold_for: Injury recovery
+  wada: Yes (S2)
+  line: A fragment of a natural protein, often wrongly treated as the full protein. No controlled human trials for injuries.
+- name: Melanotan 2
+  group: unapproved
+  status: not-authorised
+  url: /peptides/melanotan/
+  sold_for: Tanning
+  wada: Not named
+  line: The HPRA says it is not authorised by any regulator. New and darkening moles are among the reported harms.
+- name: Ipamorelin and CJC-1295
+  group: unapproved
+  status: not-authorised
+  url: /peptides/ipamorelin-cjc-1295/
+  sold_for: Muscle, fat loss, sleep
+  wada: Yes (S2)
+  line: Both reached human trials and neither became a medicine. Ipamorelin did no better than placebo.
+- name: Tesamorelin
+  aka: Egrifta (US)
+  group: unapproved
+  status: not-authorised
+  url: /peptides/tesamorelin/
+  sold_for: Belly fat
+  wada: Yes (S2)
+  line: Approved in the US for HIV-related belly fat. The EU application was withdrawn over safety concerns.
+- name: GHK-Cu
+  aka: Copper peptide
+  group: unapproved
+  status: cosmetic-only
+  url: /peptides/ghk-cu/
+  sold_for: Skin, hair
+  wada: Not named
+  line: A common skincare ingredient with few clinical studies. Injectable GHK-Cu is not an authorised medicine.
+- name: Semax and Selank
+  group: unapproved
+  status: not-authorised
+  url: /peptides/semax-selank/
+  sold_for: Nasal sprays for the brain
+  wada: Not named
+  line: The FDA found "insufficient evidence" for Semax and no human pharmacokinetic studies.
+- name: Are peptides legal in Ireland?
+  group: guide
+  url: /peptides/are-peptides-legal-in-ireland/
+  sold_for: Guide
+  line: What the HPRA says about buying peptides online, "research use only" labels and enforcement.
+- name: Peptides for weight loss
+  group: guide
+  url: /peptides/peptides-for-weight-loss/
+  sold_for: Guide
+  line: Wegovy, Mounjaro and Saxenda versus retatrutide and the online market.
+- name: What are peptides?
+  group: guide
+  url: /peptides/what-are-peptides/
+  sold_for: Guide
+  line: A plain-English guide to the medicines and the hype.
+faqs:
+- q: Are peptides legal in Ireland?
+  a: 'Authorised peptide medicines such as Ozempic, Wegovy and Mounjaro are legal on prescription from a pharmacy. Peptides sold online such as BPC-157, TB-500 and retatrutide are not authorised medicines, and the HPRA says it is against the law to supply prescription medicines by mail order or online. <a href="/peptides/are-peptides-legal-in-ireland/">Read the full guide</a>.'
+- q: Does BPC-157 work?
+  a: 'It has not been shown to work in people. A 2026 systematic review found three small, uncontrolled human studies with 30 participants and rated the certainty of evidence as very low. <a href="/peptides/bpc-157/">See the evidence</a>.'
+- q: Which peptides are approved for weight loss?
+  a: 'Semaglutide (Wegovy), tirzepatide (Mounjaro) and liraglutide (Saxenda) are authorised in the EU for weight management in adults who meet BMI criteria. Retatrutide is still in trials. <a href="/peptides/peptides-for-weight-loss/">Compare them</a>.'
+- q: Are "research use only" peptides legal?
+  a: 'The label does not make a product an authorised medicine. The HPRA told The Journal in December 2026 that retatrutide products offered online to the public are "unauthorised, illegally supplied". <a href="/peptides/are-peptides-legal-in-ireland/#research-use-only">More on research labels</a>.'
+- q: Are peptides banned in sport?
+  a: 'Many are. The WADA 2026 Prohibited List bans BPC-157 (S0) and TB-500, CJC-1295, ipamorelin and tesamorelin (S2) at all times. <a href="/peptides/are-peptides-legal-in-ireland/#sport">Details</a>.'

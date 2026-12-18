@@ -8,7 +8,7 @@ research_checked: '2026-11-20'
 editorial_review_status: pending
 summary: "Match the brand on your pen to the reason on your prescription before comparing it with another liraglutide or GLP-1 product."
 meta_description: "Match the brand on your pen to the reason on your prescription before comparing it with another liraglutide or GLP-1 product."
-tags: [medicines, glp-1, liraglutide]
+tags: [medicines, glp-1, liraglutide, peptides]
 image: /static/images/evergreen/liraglutide-guide.jpg
 image_alt: 'Saxenda liraglutide injection pen held in a hand'
 image_credit: 'Chemist4U, 2023 · CC BY-SA 2.0 · cropped'
@@ -68,6 +68,9 @@ The Saxenda leaflet lists nausea, vomiting, diarrhoea and constipation among com
 ## Why a change in appetite and a treatment review are different
 
 Liraglutide activates the GLP-1 receptor. An early change in fullness or nausea tells you something about how you are tolerating treatment. The Saxenda adult review considers weight change after a period at the maintenance dose. The product information sets out the threshold and period, so the prescriber can apply it to the right treatment history. Keep the dates of initiation and dose changes instead of using the first day you noticed an effect as the start of the review period. [EMA Saxenda product information](https://www.ema.europa.eu/en/documents/product-information/saxenda-epar-product-information_en.pdf)
+
+
+**Part of the peptides library:** Liraglutide is a peptide medicine. See how it compares with the unapproved peptides sold online in Compound's [peptides research library](/peptides/), and which [peptides for weight loss](/peptides/peptides-for-weight-loss/) are authorised in Ireland.
 
 ## Read more on Compound Health
 

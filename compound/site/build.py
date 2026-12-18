@@ -44,6 +44,7 @@ PILLAR_PUBLIC_SLUGS = {"wealth": "wealth", "health": "health", "happiness": "lif
 from compound.site.funding import EU_URL as FUNDING_EU_URL, HUB_URL as FUNDING_URL, RI_URL as FUNDING_RI_URL, eur as funding_eur, eu_project_answer, funding_schema, institution_answer, load_funding, ri_award_answer
 from compound.site.people import HUB_URL as PEOPLE_URL, fy_label as people_fy_label, load_people, people_schema, usd as people_usd, usd_m as people_usd_m, shares as people_shares, pct as people_pct, PVP_URL as PEOPLE_PVP_URL
 from compound.site.prize_money import HUB_URL as PRIZE_MONEY_URL, event_faqs, load_prize_money
+from compound.site.peptides import HUB_URL as PEPTIDES_URL, load_peptides, peptides_schema
 from compound.site.sport import (SPORT_CATEGORIES, SPORT_CATEGORY_BY_SLUG, SPORT_FINANCE_TAGS,
                                  sport_article_url, sport_category_for)
 
@@ -1266,6 +1267,7 @@ def build_site(settings: Settings) -> dict:
     conditions_url = CONDITIONS_URL if conditions else ""
     prize_money = load_prize_money(settings.content_dir, {article.url for article in articles})
     funding = load_funding(settings.content_dir)
+    peptides = load_peptides(settings.content_dir, {a.url: a for a in articles if a.publication_status == "published"})
     tools = load_tools(settings.content_dir)
     tools_by_slug = tool_catalogue(settings.content_dir, tools)
     # A source-backed snapshot; never manufacture programme-level allocations.
@@ -1342,6 +1344,10 @@ def build_site(settings: Settings) -> dict:
         if conflict := reserved.intersection(condition_urls):
             raise ValueError(f"Condition routes conflict with existing pages: {sorted(conflict)}")
         reserved.update(condition_urls)
+    if peptides:
+        if PEPTIDES_URL in reserved:
+            raise ValueError("Peptides hub route conflicts with an existing page")
+        reserved.add(PEPTIDES_URL)
     if len({pg.url for pg in pages}) != len(pages):
         raise ValueError("Duplicate static page canonical routes")
     if CEO_PROFILES_URL in reserved:
@@ -2007,6 +2013,10 @@ def build_site(settings: Settings) -> dict:
                            faqs=faqs, more=([o for o in sport["events"] if o is not ev] + [o for o in prize_money["events"] if o["sport"] != ev["sport"]])[:3],
                            faq_entities=[{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
                                          for q, a in faqs]))
+    if peptides:
+        _write(out / "peptides" / "index.html", env.get_template("peptides_hub.html").render(
+            title="Peptides in Ireland", pillar="health", hub=peptides,
+            schema=peptides_schema(peptides, settings.site_base_url)))
     if people:
         _write(out / "people" / "index.html", env.get_template("people_hub.html").render(
             title="CEO pay", pillar="wealth", hub=people,
@@ -2563,6 +2573,8 @@ def build_site(settings: Settings) -> dict:
         sitemap_entries.append((settings.site_base_url + PRIZE_MONEY_URL, prize_money["checked"]))
         sitemap_entries.extend((settings.site_base_url + s["url"], prize_money["checked"]) for s in prize_money["sports"])
         sitemap_entries.extend((settings.site_base_url + e["url"], e["checked"]) for e in prize_money["events"])
+    if peptides:
+        sitemap_entries.append((settings.site_base_url + PEPTIDES_URL, peptides["checked"]))
     if people:
         sitemap_entries.extend((settings.site_base_url + u, people["checked"]) for u in (PEOPLE_URL, *([PEOPLE_PVP_URL] if people["pvp"]["count"] else []), *(x["url"] for x in people["people"])))
     if funding:
