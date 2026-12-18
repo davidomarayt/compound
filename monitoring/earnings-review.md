@@ -1,10 +1,10 @@
 # Compound company review queue
 
-Checked: 2026-12-17
+Checked: 2026-12-18
 
 - 502 saved profiles checked against structural and issuer rules.
-- 362 existing company articles; 248 mapped to monitored issuers.
-- 361 pending review items; 12 recorded decisions.
+- 366 existing company articles; 251 mapped to monitored issuers.
+- 366 pending review items; 12 recorded decisions.
 
 This is a review queue, not a claim that every figure or source has been independently verified.
 The existing SEC monitor updates company datasets. This job never edits or publishes articles.
@@ -50,6 +50,14 @@ ID: `0cdfc60df637904e7a0b4a97`
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
 
 Files: `content/wealth/samsara-growth-cash-flow-stock-compensation.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `0ee424da57e8224859981d50`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/steam-replay-2026-new-games-playtime-valve-economics.md`
 
 ### UNMAPPED · article_mapping · medium
 
@@ -1025,13 +1033,23 @@ Saved evidence: https://www.sec.gov/Archives/edgar/data/711404/00016282802607844
 
 ### COST · article_review · medium
 
-ID: `ae85ab51142ff6f90fee66ee`
+ID: `3a0a8ab13619976d5a0a5dbd`
 
 Newer filing than the article review date; assess whether claims or outlook need updating.
 
 Files: `content/wealth/ceo-profile-ron-vachris.md`, `content/earnings-profiles/cost.json`
 
-Saved evidence: https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm · Q1 FY2027 · period end 2026-11-22 · filed 2026-12-10
+Saved evidence: https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm · Q1 FY2027 · period end 2026-11-22 · filed 2026-12-16
+
+### DE · article_review · medium
+
+ID: `6c5a91acc57e0e6ceb24f6e9`
+
+Newer filing than the article review date; assess whether claims or outlook need updating.
+
+Files: `content/wealth/deere-2027-outlook-large-ag-recovery.md`, `content/earnings-profiles/de.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm · FY FY2026 · period end 2026-11-01 · filed 2026-12-17
 
 ### DELL · article_review · medium
 
@@ -1082,6 +1100,16 @@ Newer filing than the article review date; assess whether claims or outlook need
 Files: `content/wealth/ibm-earnings-software-growth-cash-flow.md`, `content/earnings-profiles/ibm.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/ibm-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-22
+
+### KEYS · article_review · medium
+
+ID: `aa4379b0dafeffce89b80795`
+
+Newer filing than the article review date; assess whether claims or outlook need updating.
+
+Files: `content/wealth/keysight-ai-orders-capacity.md`, `content/earnings-profiles/keys.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1601046/000160104626000049/keys-20261031.htm · FY FY2026 · period end 2026-10-31 · filed 2026-12-17
 
 ### KR · article_review · medium
 
@@ -1172,6 +1200,26 @@ Newer filing than the article review date; assess whether claims or outlook need
 Files: `content/wealth/netflix-earnings-growth-advertising-outlook.md`, `content/earnings-profiles/nflx.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-21
+
+### NKE · article_review · medium
+
+ID: `22a1a72bab8c2f23efcbddd5`
+
+Newer filing than the article review date; assess whether claims or outlook need updating.
+
+Files: `content/wealth/nike-margin-demand-turnaround.md`, `content/earnings-profiles/nke.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm · Q2 FY2027 · period end 2026-11-30 · filed 2026-12-17
+
+### NKE · article_review · medium
+
+ID: `f5f9b535f1bb11d6e68a96f9`
+
+Newer filing than the article review date; assess whether claims or outlook need updating.
+
+Files: `content/wealth/ceo-profile-elliott-hill.md`, `content/earnings-profiles/nke.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm · Q2 FY2027 · period end 2026-11-30 · filed 2026-12-17
 
 ### NVDA · article_review · medium
 
@@ -1501,13 +1549,13 @@ Saved evidence: https://www.sec.gov/Archives/edgar/data/1559720/0001559720260000
 
 ### ACN · article_review · low
 
-ID: `461ecfb37b8a8ade21a97409`
+ID: `dbf0ab9bbc31c462aac4f5ee`
 
 Baseline consistency review of this article against the saved company results and its original sources.
 
 Files: `content/wealth/accenture-acquisitions-cash-net-debt.md`, `content/earnings-profiles/acn.json`
 
-Saved evidence: https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm · FY FY2026 · period end 2026-08-31 · filed 2026-10-16
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1467373/000146737326000057/acn-20261130.htm · Q1 FY2027 · period end 2026-11-30 · filed 2026-12-17
 
 ### ADBE · article_review · low
 
@@ -2121,16 +2169,6 @@ Files: `content/wealth/ceo-profile-tony-xu.md`, `content/earnings-profiles/dash.
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1792789/000179278926000070/dash-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-30
 
-### DE · article_review · low
-
-ID: `bfba8c6a354ddd739d3d4cca`
-
-Baseline consistency review of this article against the saved company results and its original sources.
-
-Files: `content/wealth/deere-2027-outlook-large-ag-recovery.md`, `content/earnings-profiles/de.json`
-
-Saved evidence: https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm · FY FY2026 · period end 2026-11-01 · filed 2026-11-25
-
 ### DG · article_review · low
 
 ID: `9adb73fd6c87221286562372`
@@ -2461,16 +2499,6 @@ Files: `content/wealth/ceo-profile-jamie-dimon.md`, `content/earnings-profiles/j
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/19617/000162828026069523/jpm-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-03
 
-### KEYS · article_review · low
-
-ID: `c42e14d38537e2636c4cf82a`
-
-Baseline consistency review of this article against the saved company results and its original sources.
-
-Files: `content/wealth/keysight-ai-orders-capacity.md`, `content/earnings-profiles/keys.json`
-
-Saved evidence: https://www.sec.gov/Archives/edgar/data/1601046/000160104626000040/exhibit991-q426pressrelease.htm · FY FY2026 · period end 2026-10-31 · filed 2026-11-19
-
 ### KO · article_review · low
 
 ID: `49050073bf1ea8545c42d48b`
@@ -2671,6 +2699,26 @@ Files: `content/wealth/monster-case-volume-margin-pressure.md`, `content/earning
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/865752/000110465926123503/mnst-20260930x10q.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-06
 
+### MRK · article_review · low
+
+ID: `596ad65d67b51a7a04471b1d`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/moderna-bladder-cancer-vaccine-interim-result-shares-surge.md`, `content/earnings-profiles/mrk.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/310158/000031015826000248/mrk-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-04
+
+### MRNA · article_review · low
+
+ID: `bd5bdb8e8d52f4cd2c9acc1b`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/moderna-bladder-cancer-vaccine-interim-result-shares-surge.md`, `content/earnings-profiles/mrna.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1682852/000168285226000197/mrna-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-11-06
+
 ### MRNA · article_review · low
 
 ID: `c1a3297d896f0327400da2e2`
@@ -2801,26 +2849,6 @@ Files: `content/wealth/ceo-profile-ted-sarandos.md`, `content/earnings-profiles/
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-21
 
-### NKE · article_review · low
-
-ID: `3b3e42e4e2e3c6c8e710453f`
-
-Baseline consistency review of this article against the saved company results and its original sources.
-
-Files: `content/wealth/ceo-profile-elliott-hill.md`, `content/earnings-profiles/nke.json`
-
-Saved evidence: https://www.sec.gov/Archives/edgar/data/320187/000032018726000193/nke-20260831.htm · Q1 FY2027 · period end 2026-08-31 · filed 2026-10-02
-
-### NKE · article_review · low
-
-ID: `a4be7bf8f09e94fb04d16bee`
-
-Baseline consistency review of this article against the saved company results and its original sources.
-
-Files: `content/wealth/nike-margin-demand-turnaround.md`, `content/earnings-profiles/nke.json`
-
-Saved evidence: https://www.sec.gov/Archives/edgar/data/320187/000032018726000193/nke-20260831.htm · Q1 FY2027 · period end 2026-08-31 · filed 2026-10-02
-
 ### NOW · article_review · low
 
 ID: `ac1a075affa4e65ff24023fc`
@@ -2848,6 +2876,16 @@ ID: `5e1f2b71ec3979d15da35838`
 Baseline consistency review of this article against the saved company results and its original sources.
 
 Files: `content/wealth/nvidia-executive-pay-reset-retention-awards.md`, `content/earnings-profiles/nvda.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-12-09
+
+### NVDA · article_review · low
+
+ID: `78b6f3da46bc260a90b917aa`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/openai-jalapeno-chip-17x-nvidia-vera-rubin-inference-cost.md`, `content/earnings-profiles/nvda.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm · Q3 FY2027 · period end 2026-10-25 · filed 2026-12-09
 
@@ -3088,6 +3126,16 @@ ID: `17dd36830184c629f1b53882`
 Baseline consistency review of this article against the saved company results and its original sources.
 
 Files: `content/wealth/tesla-texas-polysilicon-plant-2026.md`, `content/earnings-profiles/tsla.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-22
+
+### TSLA · article_review · low
+
+ID: `1969289418f8268317d2f584`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/tesla-cybercab-crashes-robotaxi-expansion-pace.md`, `content/earnings-profiles/tsla.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-22
 
