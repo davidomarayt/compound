@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T16:32:13Z",
- "new_this_scan": 17,
+ "updated": "2026-12-18T16:32:43Z",
+ "new_this_scan": 0,
  "feed_health": {
   "RTE Business": "ok (50 items)",
   "RTE Ireland": "ok (50 items)",
@@ -34,7 +34,8 @@
     "tax"
    ],
    "score": 2,
-   "first_seen": "2026-12-18T16:32:13Z"
+   "first_seen": "2026-12-18T16:32:13Z",
+   "also_reported_by": []
   },
   {
    "id": "f721f7530eb8",
@@ -53,7 +54,8 @@
     "price"
    ],
    "score": 7,
-   "first_seen": "2026-12-18T16:32:13Z"
+   "first_seen": "2026-12-18T16:32:13Z",
+   "also_reported_by": []
   },
   {
    "id": "9b1a8d3c2642",
@@ -68,7 +70,8 @@
     "bill"
    ],
    "score": 1,
-   "first_seen": "2026-12-18T16:32:13Z"
+   "first_seen": "2026-12-18T16:32:13Z",
+   "also_reported_by": []
   },
   {
    "id": "bdfac8ffb942",
@@ -84,7 +87,8 @@
     "tax"
    ],
    "score": 3,
-   "first_seen": "2026-12-18T16:32:13Z"
+   "first_seen": "2026-12-18T16:32:13Z",
+   "also_reported_by": []
   },
   {
    "id": "c4aa4fe21fe0",
@@ -99,7 +103,8 @@
     "takeover"
    ],
    "score": 1,
-   "first_seen": "2026-12-18T16:32:13Z"
+   "first_seen": "2026-12-18T16:32:13Z",
+   "also_reported_by": []
   },
   {
    "id": "c936947d6b24",
@@ -114,7 +119,8 @@
     "bill"
    ],
    "score": 1,
-   "first_seen": "2026-12-18T16:32:13Z"
+   "first_seen": "2026-12-18T16:32:13Z",
+   "also_reported_by": []
   },
   {
    "id": "412cd92fc68c",
@@ -130,7 +136,8 @@
     "irish"
    ],
    "score": 3,
-   "first_seen": "2026-12-18T16:32:13Z"
+   "first_seen": "2026-12-18T16:32:13Z",
+   "also_reported_by": []
   },
   {
    "id": "dbd51b9a8775",
@@ -146,7 +153,8 @@
     "refund"
    ],
    "score": 2,
-   "first_seen": "2026-12-18T16:32:13Z"
+   "first_seen": "2026-12-18T16:32:13Z",
+   "also_reported_by": []
   },
   {
    "id": "2d363e9f237e",
@@ -161,7 +169,8 @@
     "cost of living"
    ],
    "score": 1,
-   "first_seen": "2026-12-18T16:32:13Z"
+   "first_seen": "2026-12-18T16:32:13Z",
+   "also_reported_by": []
   },
   {
    "id": "3398e330fc1c",
@@ -176,7 +185,8 @@
     "electricity"
    ],
    "score": 1,
-   "first_seen": "2026-12-18T16:32:13Z"
+   "first_seen": "2026-12-18T16:32:13Z",
+   "also_reported_by": []
   },
   {
    "id": "8b0cebdce103",
@@ -209,7 +219,8 @@
     "takeover"
    ],
    "score": 1,
-   "first_seen": "2026-12-18T16:32:13Z"
+   "first_seen": "2026-12-18T16:32:13Z",
+   "also_reported_by": []
   },
   {
    "id": "2f17653e54e5",
@@ -224,7 +235,8 @@
     "ecb"
    ],
    "score": 6,
-   "first_seen": "2026-12-18T16:32:13Z"
+   "first_seen": "2026-12-18T16:32:13Z",
+   "also_reported_by": []
   },
   {
    "id": "f463ce31b817",
@@ -239,7 +251,8 @@
     "ipo"
    ],
    "score": 4,
-   "first_seen": "2026-12-18T16:32:13Z"
+   "first_seen": "2026-12-18T16:32:13Z",
+   "also_reported_by": []
   },
   {
    "id": "fe14314061c3",
@@ -255,7 +268,8 @@
     "stock"
    ],
    "score": 2,
-   "first_seen": "2026-12-18T16:32:13Z"
+   "first_seen": "2026-12-18T16:32:13Z",
+   "also_reported_by": []
   },
   {
    "id": "134d1306453a",
@@ -270,7 +284,8 @@
     "earnings"
    ],
    "score": 1,
-   "first_seen": "2026-12-18T16:32:13Z"
+   "first_seen": "2026-12-18T16:32:13Z",
+   "also_reported_by": []
   },
   {
    "id": "43e61587af2d",
@@ -286,7 +301,8 @@
     "savings"
    ],
    "score": 2,
-   "first_seen": "2026-12-18T16:32:13Z"
+   "first_seen": "2026-12-18T16:32:13Z",
+   "also_reported_by": []
   },
   {
    "id": "b8b380ae58a8",
