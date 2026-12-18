@@ -130,7 +130,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Accenture's cash fell $5.4bn in one quarter. Is it buying growth it can't make?](https://compound.ie/wealth/accenture-acquisitions-cash-net-debt/)
 - [Adobe's Creativity slowdown: what AI is and isn't doing to Photoshop](https://compound.ie/wealth/adobe-creativity-ai-photoshop-slowdown/)
 - [Adobe's FY2027 targets: ARR growth slows to about 3% as Creativity goes flat](https://compound.ie/wealth/adobe-fy2027-guidance-arr-creativity-buybacks/)
-- [Aer Lingus strike on 23 December: what is confirmed, and what you can claim](https://compound.ie/news/aer-lingus-strike-christmas-flights-ireland-december-2026/)
+- [Aer Lingus Christmas strikes suspended: what it means for your flight, and your rights if it happens again](https://compound.ie/news/aer-lingus-strike-christmas-flights-ireland-december-2026/)
 - [AIB Cuts Four-Year Fixed Mortgage Rates by Up to 0.35%: What You Could Save](https://compound.ie/news/aib-mortgage-rate-cut-october-2026/)
 - [AIB Raises Savings Rates from 16 December: What Can You Earn on €5,000 to €50,000?](https://compound.ie/news/aib-fixed-term-savings-rates-december-2026/)
 - [Airbnb’s Bookings Grew 21%, but Free Cash Flow Rose 6%. Is the Buyback Earning Its Keep?](https://compound.ie/wealth/airbnb-bookings-free-cash-flow/)

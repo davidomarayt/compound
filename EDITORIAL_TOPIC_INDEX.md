@@ -23,7 +23,7 @@ For the complete register (including 510+ company profiles), open
 - [Accenture's cash fell $5.4bn in one quarter. Is it buying growth it can't make?](https://compound.ie/wealth/accenture-acquisitions-cash-net-debt/) — **Wealth**
 - [Adobe's Creativity slowdown: what AI is and isn't doing to Photoshop](https://compound.ie/wealth/adobe-creativity-ai-photoshop-slowdown/) — **Wealth**
 - [Adobe's FY2027 targets: ARR growth slows to about 3% as Creativity goes flat](https://compound.ie/wealth/adobe-fy2027-guidance-arr-creativity-buybacks/) — **Wealth**
-- [Aer Lingus strike on 23 December: what is confirmed, and what you can claim](https://compound.ie/news/aer-lingus-strike-christmas-flights-ireland-december-2026/) — **Wealth**
+- [Aer Lingus Christmas strikes suspended: what it means for your flight, and your rights if it happens again](https://compound.ie/news/aer-lingus-strike-christmas-flights-ireland-december-2026/) — **Wealth**
 - [After a steroid injection, what should I record about my joint?](https://compound.ie/health/medicines/steroid-injections/) — **Health**
 - [AI therapy in Ireland: 61% say they use AI for mental health — but what does the evidence actually show?](https://compound.ie/news/ai-therapy-ireland-chatgpt-mental-health/) — **Life**
 - [AIB Cuts Four-Year Fixed Mortgage Rates by Up to 0.35%: What You Could Save](https://compound.ie/news/aib-mortgage-rate-cut-october-2026/) — **Wealth**
