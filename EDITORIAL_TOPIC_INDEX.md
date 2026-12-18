@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 864 published articles and guides, 69 tools,
+**Included:** 867 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -301,6 +301,7 @@ For the complete register (including 510+ company profiles), open
 - [How Pensions Work in Ireland: A Beginner’s Guide](https://compound.ie/wealth/how-pensions-work-ireland/) — **Wealth**
 - [How to be happier: what the evidence actually says](https://compound.ie/life/how-to-be-happier-evidence-ireland/) — **Life**
 - [How to Choose an Investment Broker in Ireland](https://compound.ie/wealth/choose-investment-broker-ireland/) — **Wealth**
+- [How to Claim Tax Back in Ireland: A Step-by-Step Guide for PAYE Workers](https://compound.ie/wealth/how-to-claim-tax-back-ireland/) — **Wealth**
 - [How to Compare Solar Panel Quotes in Ireland (2026): Are You Paying Too Much?](https://compound.ie/wealth/compare-solar-panel-quotes-ireland/) — **Wealth**
 - [How to Diversify an Investment Portfolio in Ireland](https://compound.ie/wealth/diversification-portfolio-ireland/) — **Wealth**
 - [How to Get Out of a Rut: An Evidence-Based Reset for Your Life](https://compound.ie/life/how-to-get-out-of-a-rut/) — **Life**
@@ -321,6 +322,7 @@ For the complete register (including 510+ company profiles), open
 - [IDEXX's Recurring Diagnostics Engine Is Expanding. How Durable Is It?](https://compound.ie/wealth/idexx-recurring-diagnostics-growth-margin/) — **Wealth**
 - [IES’ Data-Centre Backlog Doubled. Can It Fund a $691 Million Acquisition and Bigger Buyback?](https://compound.ie/wealth/ies-data-center-growth-acquisition-cash/) — **Wealth**
 - [Income Protection Insurance in Ireland: The Complete 2026 Guide](https://compound.ie/wealth/income-protection-insurance-ireland/) — **Wealth**
+- [Income Tax Rates and Bands in Ireland for 2027: What Changes From 1 January](https://compound.ie/wealth/income-tax-rates-bands-ireland-2027/) — **Wealth**
 - [Inheritance Tax in Ireland: How Much Can You Inherit Tax-Free?](https://compound.ie/wealth/inheritance-tax-ireland/) — **Wealth**
 - [Insulation Grants in Ireland: Costs, Grants & What to Upgrade First](https://compound.ie/wealth/insulation-grants-ireland/) — **Wealth**
 - [Intel Earnings: Data-Centre Growth Meets a Weaker Outlook](https://compound.ie/wealth/intel-earnings-data-centre-growth-guidance/) — **Wealth**
@@ -580,6 +582,7 @@ For the complete register (including 510+ company profiles), open
 - [Reddit’s Revenue Is Outrunning User Growth. Can It Last?](https://compound.ie/wealth/reddit-revenue-user-growth/) — **Wealth**
 - [Redundancy Tax in Ireland: Statutory Pay, Ex-Gratia & SCSB](https://compound.ie/wealth/redundancy-ireland-statutory-ex-gratia-tax/) — **Wealth**
 - [Remote Working in Ireland: Your Rights and How to Make a Request](https://compound.ie/life/remote-working-ireland-rights-request/) — **Life**
+- [Remote Working Relief in Ireland: How to Claim It and What It Is Worth](https://compound.ie/wealth/remote-working-relief-ireland/) — **Wealth**
 - [Rent Tax Credit Budget 2027: New €1,150 Credit Explained](https://compound.ie/wealth/rent-tax-credit-budget-2027-ireland/) — **Wealth**
 - [Rent Tax Credit in Ireland: Who Can Claim It and How](https://compound.ie/wealth/rent-tax-credit-ireland-who-can-claim/) — **Wealth**
 - [Rent took 28.5% of disposable income in Fingal on the CSO’s 2024 measure](https://compound.ie/news/irish-rent-burden-cso-fingal-2024/) — **Wealth**
