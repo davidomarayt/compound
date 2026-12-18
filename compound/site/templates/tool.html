@@ -5,7 +5,7 @@
 {% block head %}
 <link rel="canonical" href="{{ site_url }}{{ tool.url }}">
 <meta property="og:type" content="website"><meta property="og:title" content="{{ tool.seo_title or tool.title }}"><meta property="og:description" content="{{ tool.meta_description }}"><meta property="og:url" content="{{ site_url }}{{ tool.url }}"><meta name="twitter:card" content="{{ 'summary_large_image' if tool.hero_image_url else 'summary' }}">
-{% if tool.slug == "salary-hourly-rate-calculator" %}<link rel="stylesheet" href="/static/tools.css?v=20261117-salary-upgrade">{% else %}<link rel="stylesheet" href="/static/tools.css?v=20261119-nursing-home-cost">{% endif %}
+{% if tool.slug == "salary-hourly-rate-calculator" %}<link rel="stylesheet" href="/static/tools.css?v=20261218-chart-focus">{% else %}<link rel="stylesheet" href="/static/tools.css?v=20261218-chart-focus">{% endif %}
 {% if tool.slug == "mortgage-calculator" %}<script defer src="/static/mortgage-calculator.js?v=20260927-performance1"></script>{% elif tool.slug == "salary-hourly-rate-calculator" %}<script defer src="/static/tools.js?v=20261117-salary-upgrade"></script>{% elif tool.slug == "pia-calculator" %}<script defer src="/static/tools.js?v=20261113-pia-events-20261119-home-care-college"></script>{% else %}<script defer src="/static/tools.js?v=20261124-fuel-budget"></script>{% endif %}
 {% if has_claim_guide %}<script defer src="/static/claims-directory.js?v=2"></script>{% endif %}
 {% if tool.hero_image_url %}
@@ -145,7 +145,7 @@
   </section>
   <section class="tool-chart-panel" data-tool-chart hidden aria-live="polite">
     <header><p class="eyebrow">SEE THE SCENARIO</p><h2 data-chart-title>How the numbers develop</h2><p data-chart-caption></p></header>
-    <div class="tool-chart-scroll"><div class="tool-chart-canvas" data-chart-canvas></div></div>
+    <div class="tool-chart-scroll" tabindex="0" role="region" aria-label="Scenario chart, scrolls sideways on small screens"><div class="tool-chart-canvas" data-chart-canvas></div></div>
     <div class="tool-chart-legend" data-chart-legend></div>
   </section>
   {% if tool.next_step %}
