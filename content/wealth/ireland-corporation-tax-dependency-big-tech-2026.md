@@ -5,7 +5,7 @@ slug: ireland-corporation-tax-dependency-big-tech-2026
 canonical_path: /news/ireland-corporation-tax-dependency-big-tech-2026/
 pillar: wealth
 date: '2026-12-13'
-research_checked: '2026-12-13'
+research_checked: '2026-12-18'
 publication_status: published
 editorial_review_status: pending
 draft: false
@@ -45,6 +45,10 @@ sources:
   url: https://www.ntma.ie/business-areas/future-ireland-funds/future-ireland-fund/future-ireland-fund-faqs
 - title: NTMA — Infrastructure, Climate and Nature Fund FAQs
   url: https://www.ntma.ie/business-areas/future-ireland-funds/infrastructure-climate-and-nature-fund/infrastructure-climate-and-nature-fund-faqs
+- title: "Central Bank of Ireland — Quarterly Bulletin 2026:4, published 18 December 2026"
+  url: https://www.centralbank.ie/publication/quarterly-bulletins/quarterly-bulletin-q4-2026
+- title: "RTÉ News — Central Bank warns of excessive reliance on corporate tax, 18 December 2026"
+  url: https://www.rte.ie/news/2026/1218/1603313-corporate-tax-warning/
 - title: Seoul Economic Daily — Ireland reaps Big Tech taxes but reels from 40% home price surge, 13 December 2026
   url: https://en.sedaily.com/world/2026/12/13/ireland-reaps-big-tech-taxes-but-reels-from-40-percent-home
 ---
@@ -109,6 +113,20 @@ The following is an arithmetic scenario, not a forecast. It uses Revenue's €32
 A 25% fall in payments from those ten companies would therefore reduce the overall net corporation tax total by about €4.6 billion, or 14%, if all other receipts stayed unchanged. The actual result could be smaller or larger, and the ten largest taxpayers are not necessarily the same companies from one year to the next.
 
 The wider impact could extend beyond corporation tax. If a multinational reduced Irish employment, payroll-related receipts such as income tax, USC and PRSI could also be affected. Local suppliers, contractors, commercial property and consumer spending in areas with large employment clusters could feel the effects too.
+
+## Update, 18 December: the Central Bank repeats the warning
+
+The Central Bank's Quarterly Bulletin 2026:4, published on 18 December, returns to the same risk. It expects corporation tax receipts of around €35 billion in 2026, which it describes as around €1 out of every €3 in Exchequer revenue, up from about €1 in every €7 a decade ago. It says close to half of all corporation tax revenue is now paid by three firms. November receipts alone were €10.8 billion.
+
+The Bulletin says that anchoring growth in public spending to sustainable revenue, rather than "potentially transitory corporate tax windfalls", would help reduce the underlying deficit. It sees risks to growth in domestic demand as slightly tilted to the downside. RTÉ reported the Central Bank's message as a call for "more concerted action" on the State's reliance on multinational tax.
+
+Three points from the Bulletin matter for households:
+
+- **Real incomes.** Average annual growth in real disposable income is revised down by 0.4 percentage points for 2027 and 2028, and real consumption growth is forecast to slow from 2.5% in 2026 to an average of 2% a year from 2027 to 2029.
+- **Inflation.** The Bulletin projects headline HICP inflation averaging 3.4% in 2026 and 3.8% in 2027, easing to 2.3% in 2028, and says risks to the inflation outlook are "firmly to the upside".
+- **Data centres.** Data centre spending and profit came to almost €7 billion in 2025, with about one third staying in Ireland. Data centres account for over one fifth of electricity demand.
+
+The 2026 figure of around €35 billion is the Central Bank's expectation, not an outturn, and it is measured differently from Revenue's €32.9 billion net figure for 2025 above. The "three firms" share comes from the Central Bank's own analysis and is not a Revenue-published list of named taxpayers.
 
 ## Ireland is exposed to more than just technology
 
