@@ -1,0 +1,91 @@
+---
+title: "Claude Conjectures: What Anthropic's Up-to-$100m Biology Grants Mean for ANT"
+seo_title: "Claude Conjectures and the $100m Grants: What It Means for ANT"
+slug: anthropic-claude-conjectures-100-million-grants-ant-life-sciences
+pillar: wealth
+canonical_path: /wealth/anthropic-claude-conjectures-100-million-grants-ant-life-sciences/
+publication_status: published
+date: '2026-12-18'
+research_checked: '2026-12-18'
+editorial_review_status: pending
+author: Compound Research
+social: {enabled: false}
+summary: "Anthropic has published Claude Conjectures, a catalogue of candidate biology discoveries found by teams of Claude agents, and offered up to $100 million in grants for labs to test them. The money is small next to Anthropic's revenue. For ANT holders, the more useful details are the funnel behind the catalogue, the requirement that grantees use paid Claude plans, and what the company's own prospectus says about life-sciences bets."
+meta_description: "Claude Conjectures explained for investors: 2.3 million agent leads, 270 curated conjectures, up to $100m in grants with Claude credits, and what it means for Anthropic (ANT)."
+tags: [wealth, company-research, company-anthropic, stock-ant, anthropic, artificial-intelligence, life-sciences]
+hero_image_alt: "PLACEHOLDER"
+hero_image_credit: "PLACEHOLDER"
+hero_image_source: PLACEHOLDER
+require_pinned_hero: true
+image: /static/images/evergreen/anthropic-claude-conjectures-100-million-grants-ant-life-sciences.jpg
+social_image: /static/images/evergreen/anthropic-claude-conjectures-100-million-grants-ant-life-sciences.jpg
+image_alt: "PLACEHOLDER"
+image_credit: "PLACEHOLDER"
+image_source: PLACEHOLDER
+sources:
+- title: Anthropic — Introducing Claude Conjectures, 17 December 2026
+  url: https://www.anthropic.com/conjectures
+- title: Anthropic — Scaling agentic discovery reveals anomalous biological phenomena (technical paper), 17 December 2026
+  url: https://assets.claude.com/2f8597c2309bb90e3d0ff585508583bc4a045f3b.pdf
+- title: Claude Conjectures — catalogue and grant programme terms
+  url: https://conjectures.claude.com/grant-terms
+- title: Anthropic, PBC — final prospectus (424B4), filed 19 November 2026
+  url: https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+---
+
+On **17 December 2026** Anthropic launched [Claude Conjectures](https://www.anthropic.com/conjectures), an open catalogue of candidate discoveries in biology produced by teams of Claude agents, and said it would provide **up to $100 million** in grants for scientists to test them.
+
+The science got the headlines: genetic codes read eight letters at a time, a possible new family of smell receptors in sharks, naturally occurring gene editors. For holders of [Anthropic (ANT)](/stocks/ant/), the questions are narrower. What does the programme cost, what does it buy, and what does it reveal about how Anthropic's agents perform?
+
+## What Anthropic announced
+
+The company's molecular biology team ran "teams of thousands of Claude agents" over public data on genomes and protein structures, usually with only high-level instructions. Anthropic's announcement describes the work as taking place over the past two months; the paper describes campaigns of about 11 weeks. Other agents critiqued, checked and graded each lead before human scientists reviewed the best of them.
+
+The [technical paper](https://assets.claude.com/2f8597c2309bb90e3d0ff585508583bc4a045f3b.pdf) published the same day gives the funnel:
+
+| Stage | Number |
+|---|---|
+| Unique leads recorded by agents | about 2.3 million |
+| Flagged as promising and extended by other agents | about 331,000 |
+| Posted to a forum for human review | about 60,000 |
+| Engaged with by Anthropic scientists | about 2,000 |
+| Curated as conjectures | 270 |
+
+So roughly one lead in 8,500 became a conjecture (2.3 million ÷ 270, our arithmetic). The paper's methods section says about 690 highly ranked leads were reviewed by **17 scientists** to select them. Anthropic says it has preliminary lab evidence supporting four conjectures, including a new family of RNA-guided enzymes that cut DNA, and that "some will undoubtedly prove false; others may already be known".
+
+## What the grants cost
+
+Each accepted project gets an initial **$120,000 in cash**, including up to $20,000 for indirect costs, plus **$100,000 in Claude credits** through Anthropic's AI for Science programme. One grant is awarded per conjecture; grantees who publish progress within six months can apply for more. Reviews start in the first week of January.
+
+Some rough scale (our arithmetic, not Anthropic's):
+
+- If every one of the 270 conjectures won an initial grant, that would be 270 × $120,000 = **$32.4 million** in cash and $27 million in credits at face value.
+- "Up to $100 million" therefore leaves room for follow-on awards. Anthropic does not say whether the $100 million includes the credits.
+- Against revenue of **$33,242 million** in the nine months to 30 September 2026, reported in Anthropic's [prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm), $100 million is about 0.3%.
+
+Credits also cost Anthropic less than their face value: they are paid for in compute, not cash. The company does not disclose what a dollar of credits costs it to serve.
+
+## Why it matters to shareholders
+
+The programme is cheap. The details around it carry the investment signal (this is our interpretation):
+
+1. **It is a sales channel as well as a grant.** Applicants must belong to an academic or nonprofit institution and must already have access to Claude through **Claude Enterprise or a Team plan**, including the Team plan for scientists. The $100,000 in credits keeps labs using Claude for a year. That puts paid seats and usage into university biology departments, a market Anthropic's prospectus names when it says Claude is used in drug discovery by customers, biotechnology partners and its own researchers.
+2. **It is evidence on agent productivity.** The paper reports that, in controlled 24-hour runs, top-rated leads per token rose about **50-fold across six models**, and that a single agent would need an estimated two months to match 24 hours of 100 agents. The main campaigns used two internal Claude models, called Model 4 and Model 7, for seven and four weeks respectively; after switching to Model 7, leads were twice as likely to be rated 3 or higher on a five-point scale. If that holds, more capable models turn the same compute into more useful work, which is the core of the bull case for frontier labs.
+3. **People are still the bottleneck.** Millions of leads came down to 270 conjectures through 17 scientists. The agents scale; human review and wet-lab testing do not, at least not yet.
+
+## What the prospectus warns
+
+Anthropic's own filing is blunt about this kind of bet. Its risk factors say its "life sciences research program, which involves operating laboratory facilities" takes it outside its experience as a software company, adds new kinds of liability, and that any drug candidates or discoveries "would face the lengthy, costly, and uncertain development and regulatory pathways characteristic of the life sciences industry, and may never generate revenue".
+
+Labs that win grants also keep their results and intellectual property; Anthropic says "all results belong to them". The direct payoff to ANT shareholders is therefore not discoveries. It is demand for Claude.
+
+## What would confirm or weaken the case
+
+- **Hit rate.** How many of the 270 conjectures survive lab testing over the next six to 12 months. A low rate would weaken the claim that agents generate ideas worth funding.
+- **Paid adoption.** Any disclosure of Claude Enterprise or Team usage in research institutions, or growth in life-sciences customers, in Anthropic's quarterly reports.
+- **Spending.** How much of the $100 million is committed, and whether Anthropic separates programme costs in its filings.
+- **Models.** Whether the internal models used here reach customers, and whether the efficiency gains in the paper show up in their work.
+
+Related reading: [Anthropic's 43,000 internal agents and its cost mix](/wealth/anthropic-43000-agents-5300-employees-ant-compute-cost/), [its decision to delay the next pretraining run](/wealth/anthropic-pretraining-delay-january-ant-release-cadence/), [the IPO prospectus numbers](/wealth/anthropic-ipo-2026-prospectus-numbers-valuation/) and the [ANT stock profile](/stocks/ant/).
+
+*Compound Research; research checked 18 December 2026. Programme and grant details are from Anthropic's 17 December 2026 announcement; funnel and model figures are from the technical paper published the same day; revenue and risk-factor text are from Anthropic's 19 November 2026 final prospectus (424B4), as reported before any later filings. Ratios and illustrative totals are Compound's arithmetic; interpretation is Compound's. This is not investment advice.*
