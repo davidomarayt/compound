@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T22:26:44Z",
- "new_this_scan": 6,
+ "updated": "2026-12-18T08:32:10Z",
+ "new_this_scan": 22,
  "feed_health": {
   "RTE Business": "ok (50 items)",
   "RTE Ireland": "ok (50 items)",
@@ -8,7 +8,7 @@
   "Irish Times Your Money": "ok (100 items)",
   "Irish Independent": "ok (50 items)",
   "TheJournal.ie": "ok (40 items)",
-  "BBC Business": "ok (52 items)",
+  "BBC Business": "ok (49 items)",
   "Sky News Business": "ok (10 items)",
   "Sky Sports Football": "ok (20 items)",
   "BBC Sport Football": "ok (70 items)",
@@ -20,6 +20,371 @@
   "MarketWatch top stories": "ok (10 items)"
  },
  "stories": [
+  {
+   "id": "c381811496d3",
+   "title": "Central Bank warns of excessive reliance on corporate tax",
+   "url": "https://www.rte.ie/news/2026/1218/1603313-corporate-tax-warning/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T00:00:00Z",
+   "summary": "The Central Bank has warned that \"more concerted action\" is needed to address dangers from Ireland's growing reliance on tax paid by multinational corporations.",
+   "signals": [
+    "bank",
+    "central bank",
+    "ireland",
+    "tax"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-18T08:32:10Z",
+   "also_reported_by": [
+    "RTE Ireland"
+   ]
+  },
+  {
+   "id": "5dade721d7b2",
+   "title": "Bank of Japan raises interest rates to 31-year high",
+   "url": "https://www.rte.ie/news/business/2026/1218/1603328-japanese-interest-rates/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T07:19:00Z",
+   "summary": "The Bank of Japan has today raised interest rates to a 31-year high and stressed its resolve to continue pushing up borrowing costs, as the yen's renewed slide puts it under pressure to keep pace with its US counterpart's hawkish shift.",
+   "signals": [
+    "bank"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T08:32:10Z"
+  },
+  {
+   "id": "ef2e352c8132",
+   "title": "Nike misses sales estimates amid record China slump",
+   "url": "https://www.rte.ie/news/business/2026/1218/1603331-nike-quarterly-results/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T07:38:09Z",
+   "summary": "Nike has missed Wall Street estimates for second-quarter revenue and posted its steepest China sales slump since the company began breaking out results for the region, underscoring the challenges facing CEO Elliott Hill's turnaround efforts.",
+   "signals": [
+    "results",
+    "revenue"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-18T08:32:10Z"
+  },
+  {
+   "id": "9a3d900a8018",
+   "title": "Emergency planning - how prepared is Ireland?",
+   "url": "https://www.rte.ie/news/2026/1218/1603315-emergency-planning-ireland/",
+   "source": "RTE Ireland",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T06:01:00Z",
+   "summary": "An increasing number of countries have issued guidance to stock-pile essential items in case of an emergency event, but how ready is Ireland?",
+   "signals": [
+    "ireland",
+    "stock"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-18T08:32:10Z"
+  },
+  {
+   "id": "40da0f7d09bb",
+   "title": "Irish households facing new income challenges in 2027, Central Bank warns",
+   "url": "https://www.irishtimes.com/business/2026/12/18/irish-households-facing-new-income-challenges-in-2027-central-bank-warns/",
+   "source": "Irish Times Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T06:00:01Z",
+   "summary": "Regulator says higher and persistent inflation will outpace earnings growth",
+   "signals": [
+    "bank",
+    "central bank",
+    "earnings",
+    "inflation",
+    "irish"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-18T08:32:10Z"
+  },
+  {
+   "id": "f7e36d12ead8",
+   "title": "Latest ECB rate hike to bring annual repayments up to more than €1,000",
+   "url": "https://www.irishtimes.com/business/economy/2026/12/18/latest-ecb-rate-hike-to-bring-annual-repayments-up-to-more-than-1000/",
+   "source": "Irish Times Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T06:00:01Z",
+   "summary": "About 100,000 Irish homeowners with tracker mortgages will feel impact of third increase in six months soonest",
+   "signals": [
+    "ecb",
+    "irish"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-18T08:32:10Z"
+  },
+  {
+   "id": "40588912393b",
+   "title": "Housing woes and Europe’s highest electricity prices fail to slow Irish inward investment",
+   "url": "https://www.irishtimes.com/business/economy/2026/12/18/housing-woes-and-europes-highest-electricity-prices-fail-to-slow-irish-inward-investment/",
+   "source": "Irish Times Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T06:00:01Z",
+   "summary": "How does IDA Ireland keep producing record results in the face of strong headwinds?",
+   "signals": [
+    "electricity",
+    "housing",
+    "ireland",
+    "irish",
+    "results"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-18T08:32:10Z"
+  },
+  {
+   "id": "5e24885b3744",
+   "title": "Majority of €7bn generated by data centres in Ireland goes abroad",
+   "url": "https://www.irishtimes.com/business/economy/2026/12/18/majority-of-7bn-generated-by-data-centres-in-ireland-goes-abroad/",
+   "source": "Irish Times Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T05:00:00Z",
+   "summary": "Central Bank report highlights modest job creation and high energy consumption of centres",
+   "signals": [
+    "bank",
+    "central bank",
+    "energy",
+    "ireland"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-18T08:32:10Z"
+  },
+  {
+   "id": "3f1145033d2b",
+   "title": "ECB considering further rate hikes in new year as inflation persists",
+   "url": "https://www.independent.ie/business/world/ecb-considering-further-rate-hikes-in-new-year-as-inflation-persists/a/166404972.html",
+   "source": "Irish Independent",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T05:30:00Z",
+   "summary": "",
+   "signals": [
+    "ecb",
+    "inflation"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-18T08:32:10Z"
+  },
+  {
+   "id": "c2d331ad67a4",
+   "title": "Data centres employ just 2,700 people, while using a quarter of our electricity",
+   "url": "https://www.independent.ie/business/irish-business/data-centres-employ-just-2700-people-while-using-a-quarter-of-our-electricity/a/166383312.html",
+   "source": "Irish Independent",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T05:30:00Z",
+   "summary": "Central Bank analysis finds the share of total electricity used by data centres in Ireland is about eight times larger than the EU average",
+   "signals": [
+    "bank",
+    "central bank",
+    "electricity",
+    "eu",
+    "ireland"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-18T08:32:10Z"
+  },
+  {
+   "id": "5ca6c407d512",
+   "title": "Bank warns customers as payment fraud rises by 33pc this year",
+   "url": "https://www.independent.ie/irish-news/bank-warns-customers-as-payment-fraud-rises-by-33pc-this-year/a/166367271.html",
+   "source": "Irish Independent",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T05:30:00Z",
+   "summary": "Criminals continue to target shoppers with bargains and fake text messages as AIB launches new feature to combat phone scams",
+   "signals": [
+    "bank"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T08:32:10Z"
+  },
+  {
+   "id": "ba593ed74e01",
+   "title": "Central Bank warns Irish households face 0.5pc fall in real incomes next year",
+   "url": "https://www.independent.ie/business/irish-business/central-bank-warns-irish-households-face-0.5pc-fall-in-real-incomes-next-year/a/166352488.html",
+   "source": "Irish Independent",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T05:30:00Z",
+   "summary": "Inflation is expected to be higher and more persistent than previously forecast",
+   "signals": [
+    "bank",
+    "central bank",
+    "inflation",
+    "irish"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-18T08:32:10Z"
+  },
+  {
+   "id": "e9539059d00e",
+   "title": "Ireland has never had so many people at work. Which sectors are gaining and losing jobs?",
+   "url": "https://www.thejournal.ie/employment-rate-jobs-ireland-central-bank-report-7262622-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T06:15:15Z",
+   "summary": "Nearly 2.9 million people are employed in Ireland, but the Central Bank has warned that recruitment activity is slowing.",
+   "signals": [
+    "bank",
+    "central bank",
+    "ireland"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-18T08:32:10Z"
+  },
+  {
+   "id": "7c6c9c6539ca",
+   "title": "An uncertain winter: Kyiv braces for winter with heating and power at risk",
+   "url": "https://www.thejournal.ie/eu-enlargement-kyiv-heating-power-war-winter-7258984-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T00:05:56Z",
+   "summary": "The city is better prepared than last year, but its energy infrastructure still remains vulnerable to frequent attack.",
+   "signals": [
+    "energy"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T08:32:10Z"
+  },
+  {
+   "id": "73ed9751b09f",
+   "title": "'Judge me on the cost of living' says PM",
+   "url": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "kind": "outlet",
+   "region": "UK",
+   "published": "2026-12-18T06:00:23Z",
+   "summary": "The prime minister pointed to policies like capping bus fares and removing standing charges from gas bills to help reduce the cost of living.",
+   "signals": [
+    "cost of living"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T08:32:10Z"
+  },
+  {
+   "id": "0762953c9525",
+   "title": "Transfer Centre LIVE! Arsenal's hopes of signing Nusa dealt blow",
+   "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "source": "Sky Sports Football",
+   "kind": "sport",
+   "region": "UK",
+   "published": "2026-12-17T22:58:00Z",
+   "summary": "",
+   "signals": [
+    "signing",
+    "transfer"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-18T08:32:10Z"
+  },
+  {
+   "id": "0fe37fa87416",
+   "title": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
+   "url": "https://www.skysports.com/football/news/11095/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk",
+   "source": "Sky Sports Football",
+   "kind": "sport",
+   "region": "UK",
+   "published": "2026-12-17T23:52:00Z",
+   "summary": "The top stories and transfer rumours from Friday's newspapers...",
+   "signals": [
+    "transfer"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-18T08:32:10Z",
+   "also_reported_by": [
+    "Sky Sports News"
+   ]
+  },
+  {
+   "id": "0dccbae6c715",
+   "title": "Mardle: Price will be 'livid' after shock defeat to Smith",
+   "url": "https://www.skysports.com/darts/news/12040/13625039/gerwyn-price-will-be-livid-after-shock-defeat-to-raymond-smith-at-the-world-darts-championship",
+   "source": "Sky Sports News",
+   "kind": "sport",
+   "region": "UK",
+   "published": "2026-12-18T06:00:00Z",
+   "summary": "Sky Sports Darts ' Wayne Mardle says Gerwyn Price will be \"livid\" after his shock defeat to Raymond Smith in the first round of the World Championship.",
+   "signals": [
+    "price"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T08:32:10Z"
+  },
+  {
+   "id": "f5fe29b7a70d",
+   "title": "Price suffers SHOCK defeat to unseeded Smith!",
+   "url": "https://www.skysports.com/watch/video/13625150/gerwyn-price-vs-raymond-smith-world-darts-championship-highlights",
+   "source": "Sky Sports News",
+   "kind": "sport",
+   "region": "UK",
+   "published": "2026-12-17T22:31:00Z",
+   "summary": "Highlights of the first-round match between Gerwyn Price and Raymond Smith in the World Darts Championship.",
+   "signals": [
+    "price"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T08:32:10Z"
+  },
+  {
+   "id": "54d6faf8365b",
+   "title": "Price stunned by Smith in huge first-round shock at Worlds",
+   "url": "https://www.skysports.com/darts/news/12040/13624996/world-darts-championship-gerwyn-price-stunned-by-raymond-smith-in-first-round-as-stephen-bunting-defeats-motomu-sakai",
+   "source": "Sky Sports News",
+   "kind": "sport",
+   "region": "UK",
+   "published": "2026-12-17T22:25:00Z",
+   "summary": "Gerwyn Price was stunned by Raymond Smith in a shock 3-2 defeat for the Welshman in the first-round of the World Darts Championship.",
+   "signals": [
+    "price"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T08:32:10Z"
+  },
+  {
+   "id": "64a265a87663",
+   "title": "Smith not taking Price win for granted: 'I've made sacrifices for this'",
+   "url": "https://www.skysports.com/darts/live-blog/12040/13623762/world-darts-championship-dirk-van-duijvenbode-stephen-bunting-gerwyn-price-and-ricky-evans-all-in-first-round-action-at-alexandra-palace",
+   "source": "Sky Sports News",
+   "kind": "sport",
+   "region": "UK",
+   "published": "2026-12-17T18:35:00Z",
+   "summary": "",
+   "signals": [
+    "price"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T08:32:10Z"
+  },
+  {
+   "id": "cce4842d44bb",
+   "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+   "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-18T01:07:00Z",
+   "summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+   "signals": [
+    "earnings",
+    "stock"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-18T08:32:10Z"
+  },
   {
    "id": "2d9ca7a61aa6",
    "title": "What does the ECB interest-rate hike mean for you?",
@@ -48,7 +413,8 @@
     "fine"
    ],
    "score": 1,
-   "first_seen": "2026-12-17T22:26:44Z"
+   "first_seen": "2026-12-17T22:26:44Z",
+   "also_reported_by": []
   },
   {
    "id": "f0a441da8a46",
@@ -64,7 +430,8 @@
     "irish"
    ],
    "score": 3,
-   "first_seen": "2026-12-17T22:26:44Z"
+   "first_seen": "2026-12-17T22:26:44Z",
+   "also_reported_by": []
   },
   {
    "id": "a71dc90e03f7",
@@ -95,7 +462,8 @@
     "stock"
    ],
    "score": 2,
-   "first_seen": "2026-12-17T22:26:44Z"
+   "first_seen": "2026-12-17T22:26:44Z",
+   "also_reported_by": []
   },
   {
    "id": "f199503666b8",
