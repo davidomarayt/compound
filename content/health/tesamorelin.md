@@ -12,6 +12,14 @@ editorial_review_status: pending
 summary: 'Tesamorelin (Egrifta) is a US prescription drug for excess belly fat in people with HIV who have lipodystrophy. It is not authorised in Ireland or the EU: the European application was withdrawn in 2012 after regulators said its benefits did not outweigh its risks. Online "peptide" tesamorelin is unregulated.'
 meta_description: 'Is tesamorelin available in Ireland? No. The US approved Egrifta for HIV lipodystrophy, but the EU application was withdrawn in 2012 over IGF-1 safety concerns. Evidence and status explained.'
 tags: [peptides, tesamorelin, growth-hormone, hpra]
+image: /static/images/covers/tesamorelin.jpg
+social_image: /static/images/covers/tesamorelin.jpg
+image_alt: "Sterile single-use syringes filled with yellow liquid"
+image_credit: "Photo: camera obscura on Unsplash (uploaded 2025-07-18)"
+image_source: "https://unsplash.com/photos/sterile-syringes-filled-with-yellow-liquid-GEq0nf_NPS4?utm_source=compound_ie&utm_medium=referral"
+image_license: "Unsplash License — https://unsplash.com/license"
+unsplash_photo_id: "GEq0nf_NPS4"
+require_pinned_hero: true
 sources:
 - title: 'EMA | Egrifta (tesamorelin): application withdrawn, 21 June 2012, with the CHMP''s provisional opinion'
   url: https://www.ema.europa.eu/en/medicines/human/EPAR/egrifta

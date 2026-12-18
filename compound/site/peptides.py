@@ -20,6 +20,8 @@ STATUSES = {
     "not-authorised": "Not authorised in Ireland or the EU",
     "trial": "In clinical trials, not authorised",
     "cosmetic-only": "Cosmetic ingredient only; injections not authorised",
+    "eu-recommended": "Recommended for EU approval; not yet authorised",
+    "us-only": "Approved in the US only; not authorised in the EU",
 }
 
 
