@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-18",
+  "timezone": "Europe/Dublin",
+  "programme": "Compound.ie PIA Content & Growth",
+  "topic_fingerprint": "pia-no-qualifying-change-2026-12-18",
+  "source_urls": [
+    "https://api.oireachtas.ie/v1/legislation?bill_no=98&bill_year=2026",
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-17/debate/mul%40/main.xml",
+    "https://president.ie/en/the-president/2026-legislation"
+  ],
+  "change": "No change. Oireachtas bill API still shows Report Stage (Seanad 8 Dec) and no Act; the 17 Dec Dáil record has no Finance (No. 2) Bill or investment account item; the President's 2026 legislation page lists no Finance (No. 2) Act (latest signings 17 Dec: Health Insurance and Dublin Transport Authority amendment acts). Tracker not touched, source-check date not bumped.",
+  "canonical_url": "https://compound.ie/wealth/personal-investment-account-ireland/",
+  "status": "no_qualifying_topic",
+  "new_article_created": false,
+  "live_verification": "Not applicable (ledger only). compound.ie/pia/ returned HTTP 200.",
+  "open_item": "Presidential signature, Act text, commencement order, Revenue regulations and provider fee schedules remain unverified."
+}
