@@ -1,0 +1,77 @@
+{
+  "story_fingerprint": "df8d71baaa77e8fb290ae660",
+  "story_key": "NKE-2026-12-17-q2fy27-dividend-above-earnings",
+  "date": "2026-12-18",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "status": "published",
+  "publication_state": "pending_live_verification",
+  "publication_kind": "new_analysis",
+  "authorization": "Publisher authorised daily company analysis routine (merge and deploy without routine approval).",
+  "pull_request": "https://github.com/davidomarayt/compound/pull/658",
+  "merge_commit": null,
+  "editorial_review_status": "pending",
+  "direct_source_inspection": {
+    "status": "completed",
+    "date": "2026-12-18",
+    "method": "SEC filings downloaded from EDGAR and read directly; figures recomputed."
+  },
+  "company": "NIKE, Inc.",
+  "ticker": "NKE",
+  "thesis": "Nike's FY27 guided adjusted EPS of $1.15-$1.35 is below the $1.64 annualised dividend (payout ~121-143%); FY26 FCF ($2.18bn) already fell short of $2.41bn of dividends, Q1 FY27 OCF was $135m vs $610m of dividends, cash and short-term investments fell ~$1.26bn YoY, buybacks have stopped, and the ~$12bn FY27-31 dividend plan relies on reaching $3.00-$3.50 adjusted EPS by FY31.",
+  "article_path": "content/wealth/nike-dividend-payout-earnings-cash.md",
+  "canonical_url": "https://compound.ie/wealth/nike-dividend-payout-earnings-cash/",
+  "profile_url": "https://compound.ie/stocks/nke/",
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
+    "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
+    "https://www.sec.gov/Archives/edgar/data/320187/000032018726000193/nke-20260831.htm",
+    "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm"
+  ],
+  "claim_checks": [
+    "Issuer NIKE Inc (CIK 320187); Q2 FY27 ended 30 Nov 2026; 8-K 0000320187-26-000222 Ex.99.1 (17 Dec); Investor Day 8-K 0000320187-26-000207 (17 Nov); Q1 10-Q 0000320187-26-000193; FY26 10-K 0000320187-26-000088 (FY ended 31 May 2026).",
+    "Q2 revenue $11,023m vs $12,427m (-11%); diluted EPS $0.37; dividends declared $0.410/share (same as prior-year Q2); H1 diluted EPS $0.84 vs dividends declared $0.82; tax rate 31.5% (China valuation allowance); gross margin 40.8% (+20bp).",
+    "FY27 guidance reaffirmed: revenue down high-single digits, adjusted op margin ~6%, adjusted EPS $1.15-$1.35 excluding ~$0.15 Pace restructuring, ~$2.4bn shareholder returns through dividends. Compound: 1.64/1.35=121%, 1.64/1.15=143%.",
+    "FY26 10-K cash flow: OCF $2,868m (FY25 $3,698m); capex $684m ($430m); dividends $2,407m ($2,300m); buybacks $146m ($2,985m). Compound FCF $2,184m / $3,268m.",
+    "Q1 FY27 10-Q: OCF $135m; capex $199m; dividends $610m; no buybacks; payables/accruals -$1,219m.",
+    "Balance sheet 30 Nov 2026 vs 30 Nov 2025: cash $5,623m + STI $1,465m = $7,088m vs $6,974m + $1,371m = $8,345m (-$1,257m); total debt $6,863m vs $999m + $7,016m = $8,015m; gross leverage 1.9x (company non-GAAP).",
+    "Investor Day: ~$5bn incremental revenue from FY27 base, op margin 12-14%, adj EPS $3.00-$3.50 by FY31, ~$12bn cumulative dividends FY27-FY31. Pace: ~$2.5bn run-rate savings by FY31, ~$1.3bn charges (Ex.99.1).",
+    "Segment facts: Greater China -29% reported, Converse -27%, NIKE Brand Digital -13% (Ex.99.1)."
+  ],
+  "search_demand": {
+    "queries_checked": [
+      "nike earnings",
+      "nike dividend",
+      "nike dividend cut",
+      "nike dividend safe",
+      "nike china",
+      "nike tariffs"
+    ],
+    "finding": "Autocomplete returns 'nike dividend cut', 'nike dividend safe', 'nike dividend safety', 'nike stock dividend cut'."
+  },
+  "deduplication": {
+    "status": "checked",
+    "finding": "Checked company-publications ledgers (14 days: none on Nike), private-company and news-scanner ledgers for 16-18 Dec, open PRs (#43-#496 stale, none on Nike), merged PRs #643-#657 today, codex/ and chatgpt/ branches (last activity 7 Dec). Prior Nike analysis (2 Nov 2026, margins vs demand) is outside 14 days and covers a different question; the new article links to it."
+  },
+  "candidate_review": [
+    "Selected Micron (memory semiconductors), Nike (apparel/footwear), Cintas (business services) from 8-K filings 15-18 Dec 2026 (EDGAR full-text search for Item 2.02).",
+    "Also reviewed: FactSet (FDS, Q1 FY27: organic ASV +7.0%; thesis on AI vs ASV acceleration plausible but no openly licensed photo route while Wikimedia API rate-limited), Darden (DRI, Q2 FY27 today: H1 returns $760m vs FCF ~$435m funded by short-term debt; not chosen to avoid a second 'returns exceed cash flow' article alongside Nike), General Mills, Winnebago, BlackBerry, Progress Software, Toro, Scholastic.",
+    "Excluded: Mag 8 names, OpenAI/Anthropic/private companies, Accenture/Lennar/CarMax (17 Dec), Adobe/Oracle/Broadcom (16 Dec) and all other companies in the 14-day ledgers; Jabil held 17 Dec (no photo)."
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nike_Store_at_One_Bloor_Toronto,_May_22_2026.jpg",
+    "license": "CC BY-SA 4.0 (Flickr, FlickreviewR reviewed)",
+    "photographer": "Dillan Payne (PascalHD)",
+    "capture_date": "2026-05-22",
+    "original_dimensions": [
+      6960,
+      4176
+    ],
+    "note": "Nike store on Bloor Street, Toronto; viewed before pinning. Wikimedia API/upload servers rate-limited this run (HTTP 429), so the published copy was made from the 1280px Commons thumbnail and cropped to 1280x720.",
+    "asset_path": "compound/site/static/images/evergreen/nike-dividend-payout-earnings-cash.jpg",
+    "dimensions": [
+      1280,
+      720
+    ]
+  }
+}

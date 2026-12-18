@@ -1,0 +1,77 @@
+{
+  "story_fingerprint": "10a784981154647fbc8088e7",
+  "story_key": "MU-2026-12-17-q1fy27-take-or-pay-rpo-deposits",
+  "date": "2026-12-18",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "status": "published",
+  "publication_state": "pending_live_verification",
+  "publication_kind": "new_analysis",
+  "authorization": "Publisher authorised daily company analysis routine (merge and deploy without routine approval).",
+  "pull_request": "https://github.com/davidomarayt/compound/pull/658",
+  "merge_commit": null,
+  "editorial_review_status": "pending",
+  "direct_source_inspection": {
+    "status": "completed",
+    "date": "2026-12-18",
+    "method": "SEC filings downloaded from EDGAR and read directly; figures recomputed."
+  },
+  "company": "Micron Technology, Inc.",
+  "ticker": "MU",
+  "thesis": "Micron's remaining performance obligations rose from ~$134bn (3 Sep) to $172bn (3 Dec) and contract liabilities (customer deposits) from $12.91bn to $26.69bn; only ~one-fourth (~$43bn) is due in 12 months vs a ~$64-68bn quarterly revenue run rate, so the take-or-pay deals cushion a downturn but most revenue remains market-priced; ~22% of the $119.15bn cash pile matches refundable deposits, which Micron excludes from adjusted FCF and buyback sizing.",
+  "article_path": "content/wealth/micron-customer-deposits-contracted-revenue.md",
+  "canonical_url": "https://compound.ie/wealth/micron-customer-deposits-contracted-revenue/",
+  "profile_url": "https://compound.ie/stocks/mu/",
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+    "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+    "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+  ],
+  "claim_checks": [
+    "Issuer Micron Technology Inc (CIK 723125); Q1 FY27 ended 3 Dec 2026; 8-K 0000723125-26-000042 Ex.99.1 (17 Dec); 10-Q 0000723125-26-000044 (filed 18 Dec); FY26 10-K 0000723125-26-000023 (FY ended 3 Sep 2026, filed 9 Oct).",
+    "Revenue $63,613m vs $13,643m; GAAP gross margin 86.7%; Q2 guide $68.0bn +/- $1.5bn, ~87% GM (Ex.99.1).",
+    "10-Q Note 13: contract liabilities $26.69bn (3 Dec) vs $12.91bn (3 Sep); RPO $172bn; ~one-fourth within 12 months; rest within seven years; deposits repayable nearly all 2028-2033; LCs $6.65bn; RPO excludes agreements without fixed pricing/bands and contracts <=1 year; 'not expected to be indicative of future revenue'.",
+    "10-K revenue note: RPO ~ $134bn at 3 Sep 2026, ~one-fourth in 12 months, fully within five years; deposits repayable 2029-2031. Compound: +$38bn, +28%.",
+    "Cash flow: proceeds from customer contract liability deposits $13,655m (financing); OCF $48,248m; net capex $11,733m; adjusted FCF $36,515m; buyback increase $36.0bn based on adj FCF less dividends ($36,340m); remaining authorisation $52.04bn at 17 Dec; no programme repurchases in Q1.",
+    "Cash, marketable investments and restricted cash $119.15bn (Ex.99.1). Compound: 26.69/119.15 = 22.4%.",
+    "Compound: 172 x 1/4 = ~$43bn vs Q1 revenue $63.6bn and Q2 guide $68bn: ~one-sixth of the annual run rate (labelled rough).",
+    "10-K: >half FY26 revenue from top ten customers; ~60% data center; management claim on floor-price margins quoted verbatim. 10-Q: H1 FY27 net capex ~ $24bn, higher in H2; receivables +$7,454m (cash flow), $44,175m balance."
+  ],
+  "search_demand": {
+    "queries_checked": [
+      "micron earnings",
+      "micron hbm",
+      "micron stock",
+      "micron take or pay",
+      "micron long term agreements",
+      "micron backlog",
+      "micron contracts"
+    ],
+    "finding": "Autocomplete returns 'micron take or pay contracts', 'micron strategic take or pay agreements', 'micron long term supply agreements', 'micron revenue backlog'."
+  },
+  "deduplication": {
+    "status": "checked",
+    "finding": "Checked company-publications ledgers (14 days: none on Micron), private-company and news-scanner ledgers for 16-18 Dec, open PRs (#43-#496 stale, none on Micron), merged PRs #643-#657 today, codex/ and chatgpt/ branches (last activity 7 Dec). Only existing Micron page is the automated FY2026 earnings page (/wealth/earnings/mu-earnings-fy2026/); news scanner held a Micron-Apple deal item on 16 Dec (not published)."
+  },
+  "candidate_review": [
+    "Selected Micron (memory semiconductors), Nike (apparel/footwear), Cintas (business services) from 8-K filings 15-18 Dec 2026 (EDGAR full-text search for Item 2.02).",
+    "Also reviewed: FactSet (FDS, Q1 FY27: organic ASV +7.0%; thesis on AI vs ASV acceleration plausible but no openly licensed photo route while Wikimedia API rate-limited), Darden (DRI, Q2 FY27 today: H1 returns $760m vs FCF ~$435m funded by short-term debt; not chosen to avoid a second 'returns exceed cash flow' article alongside Nike), General Mills, Winnebago, BlackBerry, Progress Software, Toro, Scholastic.",
+    "Excluded: Mag 8 names, OpenAI/Anthropic/private companies, Accenture/Lennar/CarMax (17 Dec), Adobe/Oracle/Broadcom (16 Dec) and all other companies in the 14-day ledgers; Jabil held 17 Dec (no photo)."
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Micron_Fab_in_Taichung,_Taiwan.jpeg",
+    "license": "CC BY-SA 4.0",
+    "photographer": "Thingreenline4546",
+    "capture_date": "2023-11-24",
+    "original_dimensions": [
+      4032,
+      3024
+    ],
+    "note": "Micron fab in Taichung, Taiwan; viewed before pinning; cropped 16:9 from original.",
+    "asset_path": "compound/site/static/images/evergreen/micron-customer-deposits-contracted-revenue.jpg",
+    "dimensions": [
+      1600,
+      900
+    ]
+  }
+}
