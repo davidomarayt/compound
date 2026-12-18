@@ -8,8 +8,8 @@
   "target_new_articles": 3,
   "new_article_count_prepared": 3,
   "new_article_count_published": 2,
-  "confirmed_live_new_articles": 0,
-  "status": "pr_open",
+  "confirmed_live_new_articles": 2,
+  "status": "live_verified_partial",
   "human_reviewed": false,
   "editorial_review_status": "pending",
   "note": "No open PR or ledger for 18 Dec before this run. Rotation: Valve chosen as third company (last Valve article 24 Nov, outside 14 days; Canva 17 Dec, Databricks 16 Dec, Neuralink 15 Dec, Revolut 8 Dec, Stripe 5 Dec, Blue Origin 4 Dec excluded). Anthropic article written and fact-checked but HELD: no accurate, sharp, unused, licensed photo found (both Commons photos of Anthropic's office already used; Kaplan/Clark photos used or too small; aquarium shark photo for the shark conjecture rejected as motion-blurred). Draft kept at monitoring/private-company-publications/2026-12-18/held/ for the 17:47 slot to finish if a suitable photo is found. Wikimedia API rate-limited during the run; Unsplash/Pexels keys not available.",
@@ -60,7 +60,8 @@
       ],
       "image_source": "https://commons.wikimedia.org/wiki/File:Eindr%C3%BCcke_von_der_COMPUTEX_2024_(_%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_20.png",
       "image_license": "CC BY 3.0 (YouTube), 极客湾Geekerwan, Computex 2024 video still, original 3840px; viewed before pinning; GB200 NVL72 labelled as earlier-generation comparison system",
-      "status": "pr_open"
+      "status": "live_verified",
+      "live_http_verified": true
     },
     {
       "company": "Anthropic",
@@ -106,7 +107,20 @@
       ],
       "image_source": "https://commons.wikimedia.org/wiki/File:Steam_Deck_OLED_framsida_hemsk%C3%A4rm.jpg",
       "image_license": "CC BY-SA 4.0, SparklesTrainNerd, 17 Feb 2026, original 4080px; viewed before pinning",
-      "status": "pr_open"
+      "status": "live_verified",
+      "live_http_verified": true
     }
-  ]
+  ],
+  "merge": {
+    "pr": 652,
+    "merge_commit": "c003b3f8b5227abd04c51363c60a64ac2246c9cf",
+    "site_run": 50248963019,
+    "jobs": {
+      "build": "success",
+      "deploy": "success",
+      "verify-live": "success",
+      "verify-finance-discovery": "success"
+    }
+  },
+  "live_verification": "Fetched both canonical URLs (HTTP 200, ad loader present), og:image and twitter:image 16x9 webp (200, viewed), cover jpg referenced in page, and backlinks on /companies/openai/ and /companies/valve/ after site run 50248963019, 18 Dec 2026. Anthropic held (no cover photo); not live."
 }
