@@ -2,37 +2,33 @@
   "cik": 866787,
   "company": "AutoZone",
   "latest": {
-    "fy": 2027,
+    "accession": "0001104659-26-139127",
+    "filed": "2026-12-18",
+    "form": "10-Q",
     "fp": "Q1",
-    "period_end": "2026-11-21",
-    "filed": "2026-12-08",
-    "form": "8-K",
-    "accession": "0001171843-26-007951",
-    "source": "https://www.sec.gov/Archives/edgar/data/866787/000117184326007951/exh_991.htm",
-    "notes": [
-      "First quarter of fiscal 2027 (12 weeks ended 21 November 2026) figures are from AutoZone's 8 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the Form 10-Q has not yet been filed.",
-      "Revenue is net sales; net income and diluted EPS are GAAP."
-    ],
+    "fy": 2027,
     "metrics": {
-      "revenue": {
-        "current": 4961535000,
-        "prior_year": 4628630000,
-        "unit": "USD",
-        "tag": "SEC Exhibit reported GAAP revenue"
+      "diluted_eps": {
+        "current": 37.51,
+        "prior_year": 31.04,
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares"
       },
       "net_income": {
         "current": 615760000,
         "prior_year": 530823000,
-        "unit": "USD",
-        "tag": "SEC Exhibit reported GAAP net_income"
+        "tag": "NetIncomeLoss",
+        "unit": "USD"
       },
-      "diluted_eps": {
-        "current": 37.51,
-        "prior_year": 31.04,
-        "unit": "USD/shares",
-        "tag": "SEC Exhibit reported GAAP diluted_eps"
+      "revenue": {
+        "current": 4961535000,
+        "prior_year": 4628630000,
+        "tag": "Revenues",
+        "unit": "USD"
       }
-    }
+    },
+    "period_end": "2026-11-21",
+    "source": "https://www.sec.gov/Archives/edgar/data/866787/000110465926139127/azo-20261121x10q.htm"
   },
   "periods": [
     {
@@ -123,40 +119,36 @@
       "source": "https://www.sec.gov/Archives/edgar/data/866787/000110465926118791/azo-20260829x10k.htm"
     },
     {
-      "fy": 2027,
+      "accession": "0001104659-26-139127",
+      "filed": "2026-12-18",
+      "form": "10-Q",
       "fp": "Q1",
-      "period_end": "2026-11-21",
-      "filed": "2026-12-08",
-      "form": "8-K",
-      "accession": "0001171843-26-007951",
-      "source": "https://www.sec.gov/Archives/edgar/data/866787/000117184326007951/exh_991.htm",
-      "notes": [
-        "First quarter of fiscal 2027 (12 weeks ended 21 November 2026) figures are from AutoZone's 8 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the Form 10-Q has not yet been filed.",
-        "Revenue is net sales; net income and diluted EPS are GAAP."
-      ],
+      "fy": 2027,
       "metrics": {
-        "revenue": {
-          "current": 4961535000,
-          "prior_year": 4628630000,
-          "unit": "USD",
-          "tag": "SEC Exhibit reported GAAP revenue"
+        "diluted_eps": {
+          "current": 37.51,
+          "prior_year": 31.04,
+          "tag": "EarningsPerShareDiluted",
+          "unit": "USD/shares"
         },
         "net_income": {
           "current": 615760000,
           "prior_year": 530823000,
-          "unit": "USD",
-          "tag": "SEC Exhibit reported GAAP net_income"
+          "tag": "NetIncomeLoss",
+          "unit": "USD"
         },
-        "diluted_eps": {
-          "current": 37.51,
-          "prior_year": 31.04,
-          "unit": "USD/shares",
-          "tag": "SEC Exhibit reported GAAP diluted_eps"
+        "revenue": {
+          "current": 4961535000,
+          "prior_year": 4628630000,
+          "tag": "Revenues",
+          "unit": "USD"
         }
-      }
+      },
+      "period_end": "2026-11-21",
+      "source": "https://www.sec.gov/Archives/edgar/data/866787/000110465926139127/azo-20261121x10q.htm"
     }
   ],
   "source_type": "US SEC XBRL; no analyst estimates",
   "ticker": "AZO",
-  "updated": "2026-12-14"
+  "updated": "2026-12-18"
 }
