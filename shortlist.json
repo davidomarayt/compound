@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T08:32:10Z",
- "new_this_scan": 22,
+ "updated": "2026-12-18T08:32:43Z",
+ "new_this_scan": 0,
  "feed_health": {
   "RTE Business": "ok (50 items)",
   "RTE Ireland": "ok (50 items)",
@@ -54,7 +54,8 @@
     "bank"
    ],
    "score": 1,
-   "first_seen": "2026-12-18T08:32:10Z"
+   "first_seen": "2026-12-18T08:32:10Z",
+   "also_reported_by": []
   },
   {
    "id": "ef2e352c8132",
@@ -70,7 +71,8 @@
     "revenue"
    ],
    "score": 3,
-   "first_seen": "2026-12-18T08:32:10Z"
+   "first_seen": "2026-12-18T08:32:10Z",
+   "also_reported_by": []
   },
   {
    "id": "9a3d900a8018",
@@ -86,7 +88,8 @@
     "stock"
    ],
    "score": 3,
-   "first_seen": "2026-12-18T08:32:10Z"
+   "first_seen": "2026-12-18T08:32:10Z",
+   "also_reported_by": []
   },
   {
    "id": "40da0f7d09bb",
@@ -105,7 +108,8 @@
     "irish"
    ],
    "score": 6,
-   "first_seen": "2026-12-18T08:32:10Z"
+   "first_seen": "2026-12-18T08:32:10Z",
+   "also_reported_by": []
   },
   {
    "id": "f7e36d12ead8",
@@ -121,7 +125,8 @@
     "irish"
    ],
    "score": 5,
-   "first_seen": "2026-12-18T08:32:10Z"
+   "first_seen": "2026-12-18T08:32:10Z",
+   "also_reported_by": []
   },
   {
    "id": "40588912393b",
@@ -140,7 +145,8 @@
     "results"
    ],
    "score": 7,
-   "first_seen": "2026-12-18T08:32:10Z"
+   "first_seen": "2026-12-18T08:32:10Z",
+   "also_reported_by": []
   },
   {
    "id": "5e24885b3744",
@@ -158,7 +164,8 @@
     "ireland"
    ],
    "score": 5,
-   "first_seen": "2026-12-18T08:32:10Z"
+   "first_seen": "2026-12-18T08:32:10Z",
+   "also_reported_by": []
   },
   {
    "id": "3f1145033d2b",
@@ -174,7 +181,8 @@
     "inflation"
    ],
    "score": 4,
-   "first_seen": "2026-12-18T08:32:10Z"
+   "first_seen": "2026-12-18T08:32:10Z",
+   "also_reported_by": []
   },
   {
    "id": "c2d331ad67a4",
@@ -193,7 +201,8 @@
     "ireland"
    ],
    "score": 7,
-   "first_seen": "2026-12-18T08:32:10Z"
+   "first_seen": "2026-12-18T08:32:10Z",
+   "also_reported_by": []
   },
   {
    "id": "5ca6c407d512",
@@ -208,7 +217,8 @@
     "bank"
    ],
    "score": 1,
-   "first_seen": "2026-12-18T08:32:10Z"
+   "first_seen": "2026-12-18T08:32:10Z",
+   "also_reported_by": []
   },
   {
    "id": "ba593ed74e01",
@@ -226,7 +236,8 @@
     "irish"
    ],
    "score": 5,
-   "first_seen": "2026-12-18T08:32:10Z"
+   "first_seen": "2026-12-18T08:32:10Z",
+   "also_reported_by": []
   },
   {
    "id": "e9539059d00e",
@@ -243,7 +254,8 @@
     "ireland"
    ],
    "score": 4,
-   "first_seen": "2026-12-18T08:32:10Z"
+   "first_seen": "2026-12-18T08:32:10Z",
+   "also_reported_by": []
   },
   {
    "id": "7c6c9c6539ca",
@@ -258,7 +270,8 @@
     "energy"
    ],
    "score": 1,
-   "first_seen": "2026-12-18T08:32:10Z"
+   "first_seen": "2026-12-18T08:32:10Z",
+   "also_reported_by": []
   },
   {
    "id": "73ed9751b09f",
@@ -273,7 +286,8 @@
     "cost of living"
    ],
    "score": 1,
-   "first_seen": "2026-12-18T08:32:10Z"
+   "first_seen": "2026-12-18T08:32:10Z",
+   "also_reported_by": []
   },
   {
    "id": "0762953c9525",
@@ -289,7 +303,8 @@
     "transfer"
    ],
    "score": 2,
-   "first_seen": "2026-12-18T08:32:10Z"
+   "first_seen": "2026-12-18T08:32:10Z",
+   "also_reported_by": []
   },
   {
    "id": "0fe37fa87416",
@@ -322,7 +337,8 @@
     "price"
    ],
    "score": 1,
-   "first_seen": "2026-12-18T08:32:10Z"
+   "first_seen": "2026-12-18T08:32:10Z",
+   "also_reported_by": []
   },
   {
    "id": "f5fe29b7a70d",
@@ -337,7 +353,8 @@
     "price"
    ],
    "score": 1,
-   "first_seen": "2026-12-18T08:32:10Z"
+   "first_seen": "2026-12-18T08:32:10Z",
+   "also_reported_by": []
   },
   {
    "id": "54d6faf8365b",
@@ -352,7 +369,8 @@
     "price"
    ],
    "score": 1,
-   "first_seen": "2026-12-18T08:32:10Z"
+   "first_seen": "2026-12-18T08:32:10Z",
+   "also_reported_by": []
   },
   {
    "id": "64a265a87663",
@@ -367,7 +385,8 @@
     "price"
    ],
    "score": 1,
-   "first_seen": "2026-12-18T08:32:10Z"
+   "first_seen": "2026-12-18T08:32:10Z",
+   "also_reported_by": []
   },
   {
    "id": "cce4842d44bb",
@@ -383,7 +402,8 @@
     "stock"
    ],
    "score": 2,
-   "first_seen": "2026-12-18T08:32:10Z"
+   "first_seen": "2026-12-18T08:32:10Z",
+   "also_reported_by": []
   },
   {
    "id": "2d9ca7a61aa6",
