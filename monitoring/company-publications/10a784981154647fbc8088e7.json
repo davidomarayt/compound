@@ -5,11 +5,11 @@
   "timezone": "Europe/Dublin",
   "workflow": "daily_company_analysis",
   "status": "published",
-  "publication_state": "pending_live_verification",
+  "publication_state": "live_verified",
   "publication_kind": "new_analysis",
   "authorization": "Publisher authorised daily company analysis routine (merge and deploy without routine approval).",
   "pull_request": "https://github.com/davidomarayt/compound/pull/658",
-  "merge_commit": null,
+  "merge_commit": "1566239329f6264b93f600cb122fa00e73794f44",
   "editorial_review_status": "pending",
   "direct_source_inspection": {
     "status": "completed",
@@ -73,5 +73,10 @@
       1600,
       900
     ]
+  },
+  "live_verification": {
+    "date": "2026-12-18",
+    "site_run": "https://github.com/davidomarayt/compound/actions/runs/50310523723",
+    "checks": "canonical URL 200 with matching rel=canonical; og:image https://compound.ie/static/discover/micron-customer-deposits-contracted-revenue-16x9.webp returns 200 (1200x675) and was viewed; hero present; AdSense loader present; backlink present on https://compound.ie/stocks/mu/; site workflow build, deploy, verify-live, mobile-audit all succeeded."
   }
 }
