@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 868 published articles and guides, 69 tools,
+**Included:** 879 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -81,7 +81,9 @@ For the complete register (including 510+ company profiles), open
 - [Apple’s $39.9 Billion Vendor Receivables: How Much Sits With Two Manufacturers?](https://compound.ie/wealth/apple-vendor-receivables-concentration/) — **Wealth**
 - [Apple’s $89.7 billion supply commitment puts more cash behind its demand forecast](https://compound.ie/wealth/apple-manufacturing-purchase-commitments/) — **Wealth**
 - [Apple’s US supplier push: resilience before margin claims](https://compound.ie/wealth/apple-us-iphone-suppliers-manufacturing/) — **Wealth**
+- [Approved peptide medicines in Ireland: the full list and what the State spends](https://compound.ie/peptides/approved-peptide-medicines-ireland/) — **Health**
 - [Aptiv Spun Off Its Wiring Business. Did the Remaining Company Get Better?](https://compound.ie/wealth/aptiv-post-spin-segment-quality/) — **Wealth**
+- [Are peptides legal in Ireland? What the HPRA says](https://compound.ie/peptides/are-peptides-legal-in-ireland/) — **Health**
 - [Argan holds $1.18 billion of cash and investments. How much of it is customer money?](https://compound.ie/wealth/argan-backlog-customer-cash/) — **Wealth**
 - [Arsenal Received £198.1m From the Premier League in 2025/26: How the Payments Work](https://compound.ie/sport/football/arsenal-premier-league-central-payments-2025-26/) — **Sport**
 - [AT&T Earnings: Fibre Growth Strengthens the Case, but Cash Still Matters](https://compound.ie/wealth/att-earnings-fiber-growth-dividend-cash-flow/) — **Wealth**
@@ -108,6 +110,7 @@ For the complete register (including 510+ company profiles), open
 - [Blue Origin Has Qualified a New Glenn Valve Fix. The Hard Part Is Returning to Flight.](https://compound.ie/wealth/blue-origin-new-glenn-valve-fix-launch-economics/) — **Wealth**
 - [Blue Origin Raises Over $10 Billion at a $140 Billion-Plus Valuation: Can Jeff Bezos Challenge SpaceX?](https://compound.ie/news/blue-origin-10-billion-funding-140-billion-valuation/) — **Wealth**
 - [Boeing Is Generating Cash Again. Is the Recovery Durable?](https://compound.ie/wealth/boeing-cash-flow-commercial-airplanes-losses/) — **Wealth**
+- [BPC-157 in Ireland: what the evidence shows, legal status and risks](https://compound.ie/peptides/bpc-157/) — **Health**
 - [Brexit in the data: how UK partners faded from Irish EU research, then came back](https://compound.ie/wealth/uk-partners-irish-eu-research-brexit/) — **Wealth**
 - [Broadcom's AI boom is landing in receivables. Customers owe it $19.9 billion](https://compound.ie/wealth/broadcom-ai-receivables-free-cash-flow/) — **Wealth**
 - [Brown-Forman’s cash flow improved as capital spending fell. Demand still needs to recover](https://compound.ie/wealth/brown-forman-cash-flow-capital-spending/) — **Wealth**
@@ -238,6 +241,7 @@ For the complete register (including 510+ company profiles), open
 - [GE Vernova: The $197 Billion Backlog Still Has to Become Profit](https://compound.ie/wealth/ge-vernova-backlog-cash-flow/) — **Wealth**
 - [Gemini 4 on Databricks just doubled in price. What the end of a launch discount tests](https://compound.ie/wealth/databricks-gemini-4-promotion-ends-ai-gateway-pricing/) — **Wealth**
 - [Gerwyn Price's Shock World Darts Exit: What a First-Round Loss Pays](https://compound.ie/sport/darts/gerwyn-price-raymond-smith-world-darts-championship-exit-prize-money/) — **Sport**
+- [GHK-Cu copper peptide: skincare serum vs injections, evidence and legal status](https://compound.ie/peptides/ghk-cu/) — **Health**
 - [Gift Tax in Ireland 2027: How Much Can You Give Tax-Free?](https://compound.ie/wealth/gift-tax-ireland/) — **Wealth**
 - [Gift Voucher Problems: The Rights Irish Shoppers Can Actually Enforce](https://compound.ie/news/irish-gift-voucher-rights-ccpc-2026/) — **Wealth**
 - [Gilead Earnings: Strong HIV Sales, but Acquisitions Reshape the Profit Story](https://compound.ie/wealth/gilead-earnings-hiv-growth-acquisition-cost/) — **Wealth**
@@ -330,6 +334,7 @@ For the complete register (including 510+ company profiles), open
 - [Intuit’s Mailchimp Sale: Why a 65% Segment Margin Does Not Settle the Valuation](https://compound.ie/wealth/intuit-mailchimp-sale-segment-profit/) — **Wealth**
 - [Investment Fees in Ireland: The Cost That Compounds Against You](https://compound.ie/wealth/investment-fees-ireland/) — **Wealth**
 - [Investment Tax in Ireland: CGT, ETFs, Dividends and Deemed Disposal](https://compound.ie/wealth/investment-tax-ireland/) — **Wealth**
+- [Ipamorelin and CJC-1295: what the trials found, legal status in Ireland and risks](https://compound.ie/peptides/ipamorelin-cjc-1295/) — **Health**
 - [Ireland Blocked From Up to €47m of Extra Fish Quota: The Money Behind the Hague Preferences Row](https://compound.ie/wealth/ireland-fishing-quota-hague-preferences-blocked-2027/) — **Wealth**
 - [Ireland Collected €137bn in Tax in 2025, and USC Was the Big Tax That Fell](https://compound.ie/news/ireland-tax-statistics-2025-usc-fell/) — **Wealth**
 - [Ireland Has 401,000 Millionaire Households. How Much Wealth Can They Actually Use?](https://compound.ie/news/irish-millionaire-households-davy-wealth-report-2026/) — **Wealth**
@@ -436,6 +441,7 @@ For the complete register (including 510+ company profiles), open
 - [McDonald’s Profit Grew While US Guest Counts Fell. How Much Protection Does Franchising Provide?](https://compound.ie/wealth/mcdonalds-guest-counts-franchise-margins/) — **Wealth**
 - [Medical-expense tax relief in Ireland: what qualifies and how to claim](https://compound.ie/wealth/medical-expenses-tax-relief-ireland/) — **Wealth**
 - [Medtronic After MiniMed: Is One Heart Franchise Carrying the Growth Story?](https://compound.ie/wealth/medtronic-after-minimed-ablation-eps/) — **Wealth**
+- [Melanotan 2 in Ireland: why the HPRA warns against tanning injections and nasal sprays](https://compound.ie/peptides/melanotan/) — **Health**
 - [Meta Earnings: Advertising Surges, but the AI Bill Consumes the Cash](https://compound.ie/wealth/meta-advertising-ai-spending-earnings/) — **Wealth**
 - [Meta Has Raised Billions Since October. What Does the Class C Pause Hold Back?](https://compound.ie/wealth/meta-class-c-pause-funding/) — **Wealth**
 - [Meta IRL App: Release Date, Features and Why Meta Wants People to Go Offline](https://compound.ie/news/meta-irl-app-release-date/) — **Wealth**
@@ -549,6 +555,7 @@ For the complete register (including 510+ company profiles), open
 - [Pension tax relief in Ireland: what it's worth, the limits, and how to claim](https://compound.ie/wealth/pension-tax-relief-ireland-how-to-claim/) — **Wealth**
 - [Pension vs Investing in Ireland: Which Wrapper Fits the Goal?](https://compound.ie/wealth/pension-vs-investing-ireland/) — **Wealth**
 - [Pensions in Ireland 101: A Complete Beginner’s Guide](https://compound.ie/wealth/pensions-in-ireland/) — **Wealth**
+- [Peptides for weight loss in Ireland: which are approved and which are not](https://compound.ie/peptides/peptides-for-weight-loss/) — **Health**
 - [Personal Investment Account Ireland (PIA): Complete 2027 Guide](https://compound.ie/wealth/personal-investment-account-ireland/) — **Wealth**
 - [Petrol is 24c a litre cheaper this month. A 25c tax rise starts coming back in February](https://compound.ie/news/irish-fuel-prices-december-2026-excise/) — **Wealth**
 - [Petrol price comparison app for Ireland? What the CCPC is looking at, and what it could be worth](https://compound.ie/news/ireland-fuel-price-comparison-tool-ccpc-december-2026/) — **Wealth**
@@ -616,6 +623,7 @@ For the complete register (including 510+ company profiles), open
 - [School Transport Fees 2027: Government Reviews €350 School Bus Charge](https://compound.ie/news/ireland-school-transport-fees-2027/) — **Wealth**
 - [Section 5 Declaration Ireland: How to Confirm If Planning Permission Is Needed](https://compound.ie/wealth/section-5-declaration-ireland/) — **Wealth**
 - [Self-Employed Tax in Ireland 2026: Income Tax, USC, PRSI and What to Set Aside](https://compound.ie/wealth/self-employed-tax-ireland-2026-guide/) — **Wealth**
+- [Semax and Selank nasal sprays: evidence, FDA review and legal status in Ireland](https://compound.ie/peptides/semax-selank/) — **Health**
 - [Sequential combined HRT: what should I put on my calendar?](https://compound.ie/health/medicines/sequential-combined-hormone-replacement-therapy/) — **Health**
 - [Shares, ETFs and Funds in Ireland: What Is the Difference?](https://compound.ie/wealth/shares-etfs-funds-ireland/) — **Wealth**
 - [Sheds, Garden Rooms & Home Offices: Planning Permission in Ireland](https://compound.ie/wealth/sheds-garden-rooms-home-offices-planning-ireland/) — **Wealth**
@@ -654,8 +662,10 @@ For the complete register (including 510+ company profiles), open
 - [Tapestry Is Returning $2 Billion While Kate Spade Loses Money. Can Coach Carry Both?](https://compound.ie/wealth/tapestry-coach-kate-spade-capital-returns/) — **Wealth**
 - [Tax credits in Ireland explained: what they are and how they work](https://compound.ie/wealth/tax-credits-ireland-explained/) — **Wealth**
 - [TaxSaver commuter tickets: when does an annual pass beat pay as you go?](https://compound.ie/wealth/taxsaver-commuter-ticket-ireland/) — **Wealth**
+- [TB-500 and thymosin beta-4: evidence, legal status in Ireland and risks](https://compound.ie/peptides/tb-500/) — **Health**
 - [Temu's EU Promises: What Changes for Irish Shoppers, and What Was Already the Law](https://compound.ie/news/temu-eu-consumer-commitments-ireland-2026/) — **Wealth**
 - [Tennis prize money rankings 2026: ATP and WTA highest earners](https://compound.ie/sport/tennis/tennis-prize-money-rankings-2026/) — **Sport**
+- [Tesamorelin in Ireland: approved in the US, withdrawn in the EU](https://compound.ie/peptides/tesamorelin/) — **Health**
 - [Tesla and SpaceX Call Off Merger Talks: Why Elon Musk's Mega-Deal Collapsed](https://compound.ie/news/tesla-spacex-merger-called-off-december-2026/) — **Wealth**
 - [Tesla Cybercab: Three Incidents in Four Days Show Who Really Sets the Robotaxi Pace](https://compound.ie/wealth/tesla-cybercab-crashes-robotaxi-expansion-pace/) — **Wealth**
 - [Tesla Earnings: Cash Flow Recovers, but Profit Remains Under Pressure](https://compound.ie/wealth/tesla-earnings-cash-flow-profit-investment/) — **Wealth**
@@ -703,6 +713,7 @@ For the complete register (including 510+ company profiles), open
 - [Wegovy tablets coming to Ireland on 1 January 2027: price, eligibility and HSE funding](https://compound.ie/news/wegovy-tablet-ireland-january-2027-launch/) — **Health**
 - [WeRide Says One Robotaxi Market Has Positive Unit Economics. Can the Whole Business Follow?](https://compound.ie/wealth/weride-robotaxi-unit-economics/) — **Wealth**
 - [Western Digital Earnings: The AI Storage Boom Is Turning Into Cash](https://compound.ie/wealth/western-digital-earnings-ai-storage-cash-flow/) — **Wealth**
+- [What are peptides? A plain-English guide to the medicines and the hype](https://compound.ie/peptides/what-are-peptides/) — **Health**
 - [What did Lilly gain by accepting a lower Mounjaro price in China?](https://compound.ie/wealth/lilly-mounjaro-china-reimbursement/) — **Wealth**
 - [What does an eight-minute AI support call cost with OpenAI?](https://compound.ie/wealth/openai-voice-standby-cost/) — **Wealth**
 - [What does Nvidia’s $2.94 billion warranty reserve tell investors?](https://compound.ie/wealth/nvidia-warranty-reserve/) — **Wealth**

@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 868
+- Published editorial articles and guides: 879
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -18,7 +18,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - Private-company directory profiles: 12
 - Draft or unpublished editorial files: 4
 
-## Health articles and guides — 100
+## Health articles and guides — 111
 
 - [After a steroid injection, what should I record about my joint?](https://compound.ie/health/medicines/steroid-injections/)
 - [Am I taking two NSAID painkillers without realising it?](https://compound.ie/health/medicines/nsaids/)
@@ -27,6 +27,9 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Amlodipine and swollen ankles: what should I tell my GP?](https://compound.ie/health/medicines/amlodipine/)
 - [Amoxicillin and penicillin allergy: what should I tell my prescriber?](https://compound.ie/health/medicines/amoxicillin/)
 - [Antifungal medicines: is the infection on skin, nails or in the mouth?](https://compound.ie/health/medicines/antifungal-medicines/)
+- [Approved peptide medicines in Ireland: the full list and what the State spends](https://compound.ie/peptides/approved-peptide-medicines-ireland/)
+- [Are peptides legal in Ireland? What the HPRA says](https://compound.ie/peptides/are-peptides-legal-in-ireland/)
+- [BPC-157 in Ireland: what the evidence shows, legal status and risks](https://compound.ie/peptides/bpc-157/)
 - [Budget 2027 gives health €29.1bn. So why aren’t Mounjaro and Wegovy funded for obesity?](https://compound.ie/news/budget-2027-obesity-mounjaro-wegovy-ireland/)
 - [Can cetirizine make me drowsy?](https://compound.ie/health/medicines/cetirizine/)
 - [Can diazepam still affect me the next morning?](https://compound.ie/health/medicines/diazepam/)
@@ -39,6 +42,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Escitalopram: what changes should I report in the first weeks?](https://compound.ie/health/medicines/escitalopram/)
 - [Ferrous fumarate: which iron blood test am I looking at?](https://compound.ie/health/medicines/ferrous-fumarate/)
 - [Furosemide: what should I track besides passing more urine?](https://compound.ie/health/medicines/furosemide/)
+- [GHK-Cu copper peptide: skincare serum vs injections, evidence and legal status](https://compound.ie/peptides/ghk-cu/)
 - [GLP-1 side effects: what is common, and when to get help](https://compound.ie/health/glp1-side-effects-when-to-seek-help/)
 - [GLP-1s and pregnancy: Ozempic, Wegovy, Mounjaro and what the evidence says](https://compound.ie/health/glp1-pregnancy-ozempic-wegovy-mounjaro-ireland/)
 - [Health for a 100-Year Life: Staying Capable, Connected and Well](https://compound.ie/health/health-for-a-100-year-life/)
@@ -58,6 +62,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [How to lower cholesterol: what actually moves LDL, and by how much](https://compound.ie/health/how-to-lower-cholesterol-what-moves-ldl/)
 - [HPRA warns of accidental HRT exposure risk to children](https://compound.ie/health/hpra-hrt-accidental-exposure-children/)
 - [Ibuprofen vs paracetamol: what is the difference?](https://compound.ie/health/medicines/ibuprofen-vs-paracetamol/)
+- [Ipamorelin and CJC-1295: what the trials found, legal status in Ireland and risks](https://compound.ie/peptides/ipamorelin-cjc-1295/)
 - [Ireland has a new five-year sepsis strategy — here are the warning signs the HSE wants people to know](https://compound.ie/news/ireland-sepsis-strategy-warning-signs-2026/)
 - [Ireland to Ban Loyalty-Card Alcohol Discounts: What Changes From March 2028](https://compound.ie/news/alcohol-loyalty-card-discounts-ban-ireland-2028/)
 - [Is orforglipron (Foundayo) available in Ireland?](https://compound.ie/health/medicines/orforglipron/)
@@ -67,6 +72,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Live to 100: What a 100-Year Life Would Really Mean in Ireland](https://compound.ie/live-to-100/)
 - [Looksmaxxing: What the Internet Promises Men — and What the Science Actually Says](https://compound.ie/health/looksmaxxing-science-male-attractiveness/)
 - [Macronutrients and micronutrients: a complete guide for Ireland](https://compound.ie/health/macronutrients-micronutrients-guide-ireland/)
+- [Melanotan 2 in Ireland: why the HPRA warns against tanning injections and nasal sprays](https://compound.ie/peptides/melanotan/)
 - [Metformin: do I have standard or slow-release tablets?](https://compound.ie/health/medicines/metformin/)
 - [Mirtazapine: why track sleep, appetite and mood separately?](https://compound.ie/health/medicines/mirtazapine/)
 - [Mounjaro in Ireland: what should I ask before starting tirzepatide?](https://compound.ie/health/medicines/tirzepatide/)
@@ -75,11 +81,13 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Oral GLP-1 medicines in Ireland: Foundayo, Wegovy tablets and Rybelsus](https://compound.ie/health/oral-glp-1-medicines-ireland/)
 - [Ozempic, Wegovy & Mounjaro: medical card cover in Ireland](https://compound.ie/health/glp1-hse-medical-card-ireland/)
 - [Ozempic, Wegovy or Rybelsus: which semaglutide product do I have?](https://compound.ie/health/medicines/semaglutide/)
+- [Peptides for weight loss in Ireland: which are approved and which are not](https://compound.ie/peptides/peptides-for-weight-loss/)
 - [Pregabalin: what should I record before a review?](https://compound.ie/health/medicines/pregabalin/)
 - [Pregnancy week by week in Ireland: GP, hospital and scan schedule](https://compound.ie/health/pregnancy-week-by-week-ireland-appointments/)
 - [Prescription opioid use rises more than 10% under Ireland's medical card scheme](https://compound.ie/news/prescription-opioid-use-ireland-gms-2026/)
 - [Retatrutide beats Zepbound in Phase 3 trial: Lilly reports 25.7% average weight loss](https://compound.ie/news/retatrutide-vs-zepbound-triumph-5-results/)
 - [Retatrutide in Ireland: approval, Phase 3 results and side effects](https://compound.ie/health/retatrutide-ireland/)
+- [Semax and Selank nasal sprays: evidence, FDA review and legal status in Ireland](https://compound.ie/peptides/semax-selank/)
 - [Sequential combined HRT: what should I put on my calendar?](https://compound.ie/health/medicines/sequential-combined-hormone-replacement-therapy/)
 - [Standard drinks in Ireland: what a pint, glass of wine and spirit actually count as](https://compound.ie/health/standard-drinks-ireland-pints-wine-spirits/)
 - [Statins: what does a change in my cholesterol result tell me?](https://compound.ie/health/medicines/statins/)
@@ -88,6 +96,8 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Steroid tablets: which instructions apply at the end of my course?](https://compound.ie/health/medicines/steroid-tablets/)
 - [Taking clopidogrel: what should I tell my dentist or surgical team?](https://compound.ie/health/medicines/clopidogrel/)
 - [Taking levothyroxine: what should I mention before a thyroid test?](https://compound.ie/health/medicines/levothyroxine/)
+- [TB-500 and thymosin beta-4: evidence, legal status in Ireland and risks](https://compound.ie/peptides/tb-500/)
+- [Tesamorelin in Ireland: approved in the US, withdrawn in the EU](https://compound.ie/peptides/tesamorelin/)
 - [The rise of GLP-1 medicines in Ireland: what the evidence says](https://compound.ie/health/glp1-medicines-ireland-rise-evidence/)
 - [Tibolone: what should I discuss at my menopause review?](https://compound.ie/health/medicines/tibolone/)
 - [Vaginal oestrogen: which symptoms should I track?](https://compound.ie/health/medicines/vaginal-oestrogen/)
@@ -95,6 +105,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Vitamin D in winter: who in Ireland should take a supplement](https://compound.ie/health/vitamin-d-ireland-winter-who-should-take-it/)
 - [Warfarin: what should I bring to my next INR check?](https://compound.ie/health/medicines/warfarin/)
 - [Wegovy tablets coming to Ireland on 1 January 2027: price, eligibility and HSE funding](https://compound.ie/news/wegovy-tablet-ireland-january-2027-launch/)
+- [What are peptides? A plain-English guide to the medicines and the hype](https://compound.ie/peptides/what-are-peptides/)
 - [What happens when you stop taking a GLP-1 medicine?](https://compound.ie/health/stopping-glp1-weight-regain/)
 - [What if antidepressant side effects appear before I feel better?](https://compound.ie/health/medicines/antidepressants/)
 - [What if I need my salbutamol reliever more often?](https://compound.ie/health/medicines/salbutamol/)
