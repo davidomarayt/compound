@@ -71,7 +71,7 @@ The amount depends on whether you qualify for the **State Pension (Contributory)
 
 This guide reflects published Department of Social Protection and Revenue rules checked on **4 October 2026**.
 
-**Proposed rates from January 2027.** The [Social Welfare Bill 2026](https://data.oireachtas.ie/ie/oireachtas/bill/2026/105/eng/ver_a/b105a26d.pdf), as amended at Dáil committee on 25 November 2026, would raise the maximum State Pension (Contributory) to **€309.30 a week** at age 66 and the maximum State Pension (Non-Contributory) to **€298 a week**, from 1 January 2027. Both are €10 above the 2026 rates. The [Oireachtas record](https://www.oireachtas.ie/en/bills/bill/2026/105/) showed the Bill had not been enacted when Compound checked it on 1 December 2026, so the 2026 figures below still apply until then.
+**Proposed rates from January 2027.** The [Social Welfare Bill 2026](https://data.oireachtas.ie/ie/oireachtas/bill/2026/105/eng/ver_a/b105a26d.pdf), as amended at Dáil committee on 25 November 2026, would raise the maximum State Pension (Contributory) to **€309.30 a week** at age 66 and the maximum State Pension (Non-Contributory) to **€298 a week**, from 1 January 2027. Both are €10 above the 2026 rates. The [Oireachtas record](https://www.oireachtas.ie/en/bills/bill/2026/105/) showed the Bill had not been enacted when Compound checked it on 1 December 2026. When we checked again on 18 December 2026, the record showed the Bill had completed its final Seanad stage on 16 December. It is not law until the President signs it, and that had not been recorded when we checked. The 2026 figures below apply until the new rates start.
 
 ## State Pension rates in Ireland in 2026
 

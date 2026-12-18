@@ -5,7 +5,7 @@ slug: ecb-raises-rates-december-2026-tracker-mortgages
 canonical_path: /news/ecb-raises-rates-december-2026-tracker-mortgages/
 pillar: wealth
 date: '2026-12-17'
-research_checked: '2026-12-17'
+research_checked: '2026-12-18'
 publication_status: published
 editorial_review_status: pending
 draft: false
@@ -38,6 +38,12 @@ sources:
     url: https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR.LEV?startPeriod=2026-01-01&format=csvdata
   - title: 'RTÉ News — European Central Bank increases rates, as expected, 17 December 2026'
     url: https://www.rte.ie/news/business/2026/1217/1603160-ecb-interest-rates/
+  - title: 'ECB — Key ECB interest rates (history table)'
+    url: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html
+  - title: 'ECB — Governing Council opinions on the appointment of the future President, 14 December 2026'
+    url: https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html
+  - title: 'Central Bank of Ireland — Retail interest rates, October 2026'
+    url: https://www.centralbank.ie/statistics/data-and-analysis/credit-and-banking-statistics/retail-interest-rates
   - title: 'ECB — Monetary policy decisions, 29 October 2026 (previous meeting, rates unchanged)'
     url: https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html
   - title: 'AIB — ECB rate change and tracker implementation'
@@ -97,10 +103,24 @@ Scale it to your own balance. At a 4.00% starting rate, the extra is about €20
 
 Use the [mortgage calculator](/mortgage-calculator/) to enter your own balance, rate and remaining term.
 
+### How much trackers have risen since June
+
+Most Irish trackers follow the **main refinancing rate**. According to the [ECB's key rates table](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html), it was 2.15% before June, then 2.40% (17 June), 2.65% (16 September) and 2.90% from 23 December. That is 0.75 percentage points in about six months.
+
+Our worked example assumes a tracker margin of 1.00%, so the rate goes from 3.15% before June to 3.65% before this rise and 3.90% after it. Margins vary, so check your own.
+
+| Mortgage left | Monthly at 3.15% | Monthly at 3.65% | Monthly at 3.90% | Extra from this rise | Extra since June |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| €150,000 over 15 years | €1,046.73 | €1,083.41 | €1,102.03 | +€18.62 a month (€223 a year) | +€55.30 a month (€664 a year) |
+| €250,000 over 20 years | €1,405.34 | €1,469.24 | €1,501.81 | +€32.57 a month (€391 a year) | +€96.47 a month (€1,158 a year) |
+
+How we worked it out: monthly payment = loan × r ÷ (1 − (1 + r)^−n), where r is the annual rate ÷ 12 and n is the number of months left. For €250,000 over 240 months at 3.90%, r = 0.00325, giving €1,501.81.
+
 ## Fixed-rate and variable borrowers
 
 - **Fixed rate:** your rate does not change until the fixed period ends. The ECB rise will feed into the rates banks offer when you refix, so it is worth checking the end date of your fixed term now. Our [fixed versus variable guide](/wealth/fixed-vs-variable-mortgage-ireland/) explains the trade-offs.
 - **Variable rate:** the ECB's decision does not force a change, but lenders can raise variable rates, and often do when funding costs rise. Your lender must give notice of any change.
+- **New borrowers:** the Central Bank of Ireland says the average rate on new Irish mortgage agreements was 3.50% in October 2026, 0.22 points below the euro area average ([Central Bank retail interest rates](https://www.centralbank.ie/statistics/data-and-analysis/credit-and-banking-statistics/retail-interest-rates)). That figure is from before this decision.
 - **Switching:** a higher rate environment makes a competitive rate more valuable. Test the savings with the [mortgage switching calculator](/mortgage-switch-calculator/). RTÉ notes that economists are divided on whether another rise will follow in March.
 
 Our recent coverage shows how banks have moved: [AIB's mortgage rate cut in October](/news/aib-mortgage-rate-cut-october-2026/) came before this rise, so do not assume it will be repeated. Our report on the [Central Bank's mortgage rate stress findings](/news/irish-mortgage-rate-stress-central-bank-2026/) covers how rate changes can affect repayments.
@@ -109,6 +129,8 @@ Our recent coverage shows how banks have moved: [AIB's mortgage rate cut in Octo
 
 The ECB rate influences what banks pay on deposits, but banks set their own rates. A rise does not guarantee a higher rate on your account, and the pass-through can be slow. Compare current offers, for example in our [AIB fixed-term savings rates article](/news/aib-fixed-term-savings-rates-december-2026/), and remember that interest on deposits is subject to Deposit Interest Retention Tax (DIRT).
 
+For scale: on €20,000, each 0.25 percentage points is worth €50 a year in gross interest (€20,000 × 0.0025), before DIRT. That only applies if your own account rate actually rises by that much. The [regular savings calculator](/regular-savings-calculator/) shows how the rate changes the result over time, and our report on [where Irish household deposits are sitting](/news/irish-household-deposits-october-2026/) shows how much is in low-interest accounts.
+
 ## What to do this week
 
 1. Find your mortgage type (tracker, fixed or variable) and your lender's date for applying the change.
@@ -116,6 +138,12 @@ The ECB rate influences what banks pay on deposits, but banks set their own rate
 3. If a fixed term ends in the next six months, compare offers early with the [switching calculator](/mortgage-switch-calculator/).
 4. If you can afford it, see what the [overpayment calculator](/mortgage-overpayment-calculator/) shows for reducing your balance.
 
+## The leadership change
+
+This is one of Christine Lagarde's last decisions as ECB President. On 14 December the ECB's Governing Council said it had [no objection to Pablo Hernández de Cos](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html) as her successor. Once appointed by the European Council, he is due to start on 8 February 2027, immediately after she steps down. Rate decisions are taken by the whole Governing Council, not by the President alone. For the background, see our report on the [October hold and Lagarde's departure](/news/ecb-rates-lagarde-departure-ireland-october-2026/) and on the [US Federal Reserve's December rise](/news/fed-raises-rates-december-2026/).
+
 *This article is general information, not financial advice. Rates, margins and repayment dates depend on your own mortgage contract. The ECB President's press conference followed the release at 14:45 CET; the figures above are from the written decision.*
 
 *Figures checked on 17 December 2026 against the ECB's published decision and ECB Data Portal; repayment examples are Compound's calculations.*
+
+*Update, 18 December 2026: Compound published two articles on this decision on 17 December. They are now combined here. The second article's address, /news/ecb-raises-interest-rates-december-2026/, redirects to this page. We added its since-June tracker table, the Central Bank's October new-mortgage rate, the savings example, the leadership note and its related links. Each was re-checked against the ECB, the ECB key rates table and the Central Bank of Ireland on 18 December.*
