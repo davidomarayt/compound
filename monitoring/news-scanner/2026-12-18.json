@@ -28,6 +28,22 @@
       "live_verified": true,
       "live_verified_at": "2026-12-18T17:05:00Z",
       "live_check": "site run 50343124257 (build, deploy, verify-live success); page 200 with canonical, hero JPEG 200 and og/twitter webp 200 fetched and looked at"
+    },
+    {
+      "title": "JJ Gabriel to Real Madrid: the transfer money explained",
+      "canonical_url": "https://compound.ie/sport/football/jj-gabriel-real-madrid-transfer-money/",
+      "kind": "transfer-money",
+      "trigger": "David's request (Whitwell/The Athletic report, 18 Dec)",
+      "sources": [
+        "https://www.skysports.com/transfer/news/13625418/jj-gabriel-transfer-news-manchester-united-and-real-madrid-progressing-over-deal-for-16-year-old-forward",
+        "https://www.givemesport.com/jj-gabriel-to-join-real-madrid-january-man-utd-financial-boost/",
+        "https://digitalhub.fifa.com/m/696d877ea35ca761/original/Regulations-on-the-Status-and-Transfer-of-Players-January-2026-edition.pdf"
+      ],
+      "search_queries_checked": [
+        "jj gabriel real madrid (suggests: salary, contract, price, transfer)"
+      ],
+      "claim_check": "Training compensation: FIFA RSTP Jan 2026 Annexe 4 (12th-15th birthday years at cat 4); UEFA 2025 table 90k/60k/30k/10k; own arithmetic 4x10k+90k=130k; GBP/EUR 0.83648 ECB 18 Dec.",
+      "cover": "Unsplash Rl0zOQny_1g Old Trafford Stretford End (club ground, not the player; no recent openly licensed photo of the 16-year-old found)"
     }
   ],
   "runs": [
