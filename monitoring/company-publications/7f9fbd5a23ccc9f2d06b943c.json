@@ -1,0 +1,76 @@
+{
+  "story_fingerprint": "7f9fbd5a23ccc9f2d06b943c",
+  "story_key": "CTAS-2026-12-02-ftc-unifirst-block-deal-risk",
+  "date": "2026-12-18",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "status": "published",
+  "publication_state": "pending_live_verification",
+  "publication_kind": "new_analysis",
+  "authorization": "Publisher authorised daily company analysis routine (merge and deploy without routine approval).",
+  "pull_request": null,
+  "merge_commit": null,
+  "editorial_review_status": "pending",
+  "direct_source_inspection": {
+    "status": "completed",
+    "date": "2026-12-18",
+    "method": "SEC filings downloaded from EDGAR and read directly; figures recomputed."
+  },
+  "company": "Cintas Corporation",
+  "ticker": "CTAS",
+  "thesis": "With the FTC, states and Canada's Competition Bureau moving to block the $5.5bn UniFirst deal (TRO stipulated; outside date 10 Jan 2027 with up to two four-month extensions; $350m Cintas termination fee in specified circumstances), the deal is optional upside: standalone Cintas grew 9.3% organically in Q2 FY27 and raised guidance that already excludes UniFirst.",
+  "article_path": "content/wealth/cintas-unifirst-ftc-lawsuit-deal-risk.md",
+  "canonical_url": "https://compound.ie/wealth/cintas-unifirst-ftc-lawsuit-deal-risk/",
+  "profile_url": "https://compound.ie/stocks/ctas/",
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/723254/000095010326018828/dp258150_8k.htm",
+    "https://www.ftc.gov/node/339755",
+    "https://www.naag.org/wp-content/uploads/2026/12/Cintas-Complaint.pdf",
+    "https://www.sec.gov/Archives/edgar/data/723254/000095010326003567/dp243132_8k.htm",
+    "https://www.sec.gov/Archives/edgar/data/723254/000095010326003567/dp243132_ex9901.htm",
+    "https://www.sec.gov/Archives/edgar/data/723254/000095010326015293/dp254677_8k.htm",
+    "https://www.sec.gov/Archives/edgar/data/723254/000072325426000052/ex992026-11x30.htm"
+  ],
+  "claim_checks": [
+    "Issuer Cintas Corp (CIK 723254). 8-K 0000950103-26-018828 (2 Dec): FTC plus state AGs filed complaint in D. Mass. seeking TRO and permanent injunction; Canada Competition Bureau application; merger agreement remains in effect. FTC case page: Civil Action 1:26-cv-15330, pending.",
+    "State list differs between Cintas 8-K (CA, CO, DC, MA, MN, NY, TX) and FTC page (adds PA); article says 'a group of states' to avoid the discrepancy.",
+    "Complaint (redacted, via NAAG, read via fetch): market = uniform rental and laundry services to national customers (US); 'Big Three' Cintas, UniFirst, Vestis; 51% of US/Canada uniform rental spend per UniFirst analysis; post-merger HHI 'greatly exceeds 1800', increase 'well over 100 points'; parties stipulated TRO.",
+    "Merger 8-K (11 Mar): $155 cash + 0.7720 CTAS shares per UNF share; termination date 10 Jan 2027 with up to two automatic four-month extensions in certain circumstances; Cintas fee $350m and UniFirst fee $213.3m in specified circumstances; $2.85bn 364-day bridge. Joint release: $310/share, EV ~$5.5bn (9 Mar CTAS price), ~$375m operating cost synergies. Oct 8-K: expected close before end of CY2026; timing agreement not before 11 Dec.",
+    "Q2 FY27 Ex.99 (17 Dec): revenue $3.07bn +9.5%, organic +9.3%, GM 51.2% vs 50.4%, op income $715.2m +9.1% incl. $24.1m UniFirst costs; guidance raised to $12.24-$12.30bn revenue and $5.55-$5.61 adj EPS, excluding UniFirst; H1 FCF $883.8m; dividends paid $389.6m; buybacks $841.0m; CP issuance $260m; debt $1,259.6m + $1,430.0m = $2.69bn.",
+    "Compound: outside date with both extensions ~10 Sep 2027; $350m vs 4 x $715.2m = $2.86bn annualised op income = ~12%; annualised FCF 2 x $883.8m = ~$1.8bn."
+  ],
+  "search_demand": {
+    "queries_checked": [
+      "cintas earnings",
+      "cintas unifirst",
+      "cintas unifirst ftc",
+      "unifirst"
+    ],
+    "finding": "Autocomplete returns 'cintas unifirst merger update', 'cintas unifirst ftc', 'cintas unifirst ftc merger challenge', 'unifirst cintas'."
+  },
+  "deduplication": {
+    "status": "checked",
+    "finding": "Checked company-publications ledgers (14 days: none on Cintas or UniFirst), private-company and news-scanner ledgers for 16-18 Dec, open PRs (#43-#496 stale, none on Cintas or UniFirst), merged PRs #643-#657 today, codex/ and chatgpt/ branches (last activity 7 Dec). No Compound article mentions UniFirst (only the CTAS earnings profile)."
+  },
+  "candidate_review": [
+    "Selected Micron (memory semiconductors), Nike (apparel/footwear), Cintas (business services) from 8-K filings 15-18 Dec 2026 (EDGAR full-text search for Item 2.02).",
+    "Also reviewed: FactSet (FDS, Q1 FY27: organic ASV +7.0%; thesis on AI vs ASV acceleration plausible but no openly licensed photo route while Wikimedia API rate-limited), Darden (DRI, Q2 FY27 today: H1 returns $760m vs FCF ~$435m funded by short-term debt; not chosen to avoid a second 'returns exceed cash flow' article alongside Nike), General Mills, Winnebago, BlackBerry, Progress Software, Toro, Scholastic.",
+    "Excluded: Mag 8 names, OpenAI/Anthropic/private companies, Accenture/Lennar/CarMax (17 Dec), Adobe/Oracle/Broadcom (16 Dec) and all other companies in the 14-day ledgers; Jabil held 17 Dec (no photo)."
+  ],
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Multi_stop_truck_Cintas_184196.jpg",
+    "license": "CC BY-SA 4.0",
+    "photographer": "deathpallie325",
+    "capture_date": "2022-09-07",
+    "original_dimensions": [
+      4032,
+      2268
+    ],
+    "note": "Cintas route truck in Beech Grove, Indiana; viewed before pinning; best available real photo of the subject (Commons 'Cintas' category; other Cintas photos 2020 or older). Published from the 1280px Commons thumbnail (Wikimedia rate limits) at 1280x720.",
+    "asset_path": "compound/site/static/images/evergreen/cintas-unifirst-ftc-lawsuit-deal-risk.jpg",
+    "dimensions": [
+      1280,
+      720
+    ]
+  }
+}
