@@ -8,7 +8,7 @@
   "publication_state": "pending_live_verification",
   "publication_kind": "new_analysis",
   "authorization": "Publisher authorised daily company analysis routine (merge and deploy without routine approval).",
-  "pull_request": null,
+  "pull_request": "https://github.com/davidomarayt/compound/pull/658",
   "merge_commit": null,
   "editorial_review_status": "pending",
   "direct_source_inspection": {
