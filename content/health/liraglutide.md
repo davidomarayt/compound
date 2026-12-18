@@ -25,6 +25,7 @@ sources:
   url: https://www.ema.europa.eu/en/documents/product-information/wegovy-epar-product-information_en.pdf
 medicine_use: "Diabetes and weight management"
 medicine_conditions: ["obesity", "type-2-diabetes"]
+seo_title: "Liraglutide and Saxenda in Ireland: Which Product Am I On?"
 ---
 
 **Liraglutide is a GLP-1 receptor agonist.** It is the active ingredient in Saxenda, a daily prescription injection authorised in the EU for weight management in eligible patients alongside changes in diet and physical activity. This guide focuses on adults. [EMA Saxenda overview](https://www.ema.europa.eu/en/medicines/human/EPAR/saxenda) · [HPRA Irish product listing](https://www.hpra.ie/find-a-medicine/for-human-use/authorised-medicines/details/10237)
@@ -38,6 +39,11 @@ Keep a record of persistent vomiting, trouble keeping fluids down or symptoms su
 [Irish GLP-1 costs](/health/wegovy-mounjaro-ozempic-cost-ireland/) · [HSE coverage](/health/glp1-hse-medical-card-ireland/) · [side effects and when to seek help](/health/glp1-side-effects-when-to-seek-help/)
 
 Condition guides: [Obesity](/health/conditions/obesity/) · [Type 2 diabetes](/health/conditions/type-2-diabetes/).
+
+
+## Paying for it in Ireland
+
+Saxenda (liraglutide) is a daily prescription injection. If you pay more than €80 a month for approved prescribed medicines for you or your family, you can apply for a Drugs Payment Scheme card so your monthly cost stops at €80. A medical card holder pays a prescription charge of €1.50 per item, up to €15 a month, or €1 per item, up to €10 a month, if aged 70 or over. Pharmacy prices for items you buy without a prescription vary, so ask your pharmacist. [HSE Drugs Payment Scheme](https://www2.hse.ie/services/schemes-allowances/drugs-payment-scheme/) · [HSE prescription charges](https://www2.hse.ie/services/schemes-allowances/medical-cards/about-the-medical-card/prescription-charges/)
 
 ## The Science Behind the Drug
 

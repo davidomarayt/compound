@@ -34,6 +34,7 @@ medicine_search_aliases:
 - asthma
 medicine_use: "Allergies and breathing"
 medicine_conditions: ["asthma", "copd"]
+seo_title: "Salbutamol Inhaler in Ireland: Using Your Reliever More Often"
 ---
 
 **Salbutamol is a fast-acting reliever inhaler that widens the airways.** It can ease wheezing, coughing and breathlessness caused by narrowing of the airways in asthma or chronic obstructive pulmonary disease (COPD). In Ireland it is supplied on prescription. Ventolin and Salamol are examples of brand names. [HSE salbutamol guide](https://www2.hse.ie/medicines/salbutamol-inhaler/)
@@ -45,6 +46,11 @@ medicine_conditions: ["asthma", "copd"]
 If your reliever is becoming a regular part of the day or your asthma is waking you at night, ask your GP or pharmacist to review your symptoms and inhaler technique. The HSE specifically advises checking in if you need salbutamol **more than four times in 24 hours** or wake with asthma symptoms **once a week or more**. For an acute attack, follow your action plan and the emergency guidance above. [HSE salbutamol guide](https://www2.hse.ie/medicines/salbutamol-inhaler/)
 
 Condition guides: [Asthma](/health/conditions/asthma/) · [COPD](/health/conditions/copd/).
+
+
+## Paying for it in Ireland
+
+In Ireland salbutamol is supplied on prescription. If you pay more than €80 a month for approved prescribed medicines for you or your family, you can apply for a Drugs Payment Scheme card so your monthly cost stops at €80. A medical card holder pays a prescription charge of €1.50 per item, up to €15 a month, or €1 per item, up to €10 a month, if aged 70 or over. Pharmacy prices for items you buy without a prescription vary, so ask your pharmacist. [HSE Drugs Payment Scheme](https://www2.hse.ie/services/schemes-allowances/drugs-payment-scheme/) · [HSE prescription charges](https://www2.hse.ie/services/schemes-allowances/medical-cards/about-the-medical-card/prescription-charges/)
 
 ## The Science Behind the Drug
 

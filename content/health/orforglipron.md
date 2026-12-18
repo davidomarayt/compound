@@ -7,7 +7,7 @@ date: '2026-11-19'
 research_checked: '2026-11-20'
 editorial_review_status: pending
 summary: "Check what has been verified about EU authorisation, Irish pharmacy availability and HSE reimbursement for the Foundayo tablet."
-meta_description: "Check what has been verified about EU authorisation, Irish pharmacy availability and HSE reimbursement for the Foundayo tablet."
+meta_description: "Foundayo is the brand name for orforglipron. The EMA committee recommended authorisation in October 2026, but we could not verify an Irish launch or HSE reimbursement, so check current supply with a pharmacist."
 tags: [medicines, glp-1, orforglipron]
 image: /static/images/evergreen/orforglipron-guide.jpg
 image_alt: 'Laboratory testing during orforglipron tablet manufacturing'
@@ -31,6 +31,7 @@ sources:
   url: https://www.ema.europa.eu/en/documents/product-information/wegovy-epar-product-information_en.pdf
 medicine_use: "Diabetes and weight management"
 medicine_conditions: ["obesity", "type-2-diabetes"]
+seo_title: "Orforglipron (Foundayo) in Ireland: Brand Name, Availability & Cost"
 ---
 
 **Orforglipron is the active ingredient in Foundayo, a daily prescription tablet that activates the GLP-1 receptor.** On 15 October 2026, the European Medicines Agency’s medicines committee recommended EU authorisation for weight management and type 2 diabetes in eligible adults. Access checked on 29 November 2026. The EMA records a positive committee opinion. We could not verify a final European Commission authorisation, a launch in the Republic of Ireland or HSE reimbursement for Foundayo. Ask a pharmacist about current supply and check the [HSE reimbursement list](https://www.sspcrs.ie/druglist/pub) for the exact product. [EMA assessment](https://www.ema.europa.eu/en/medicines/human/EPAR/foundayo) · [European Commission register](https://ec.europa.eu/health/documents/community-register/html/index_en.htm)
@@ -48,6 +49,11 @@ A decision in the UK or US does not establish access in the Republic of Ireland.
 [Irish GLP-1 costs](/health/wegovy-mounjaro-ozempic-cost-ireland/) · [HSE coverage](/health/glp1-hse-medical-card-ireland/) · [side effects and when to seek help](/health/glp1-side-effects-when-to-seek-help/)
 
 Condition guides: [Obesity](/health/conditions/obesity/) · [Type 2 diabetes](/health/conditions/type-2-diabetes/).
+
+
+## Paying for it in Ireland
+
+We could not verify that Foundayo is on sale in Irish pharmacies or on the HSE reimbursement list, so we cannot state a price or a payment route. Check the [HSE reimbursement list](https://www.sspcrs.ie/druglist/pub) for the exact product. The HSE says you can apply for a Drugs Payment Scheme card if you pay more than €80 a month for approved drugs, medicines and appliances. Whether that would cover Foundayo depends on it being approved for the scheme. A medical card holder pays a prescription charge of €1.50 per item, up to €15 a month, or €1 per item, up to €10 a month, if aged 70 or over. [HSE Drugs Payment Scheme](https://www2.hse.ie/services/schemes-allowances/drugs-payment-scheme/) · [HSE prescription charges](https://www2.hse.ie/services/schemes-allowances/medical-cards/about-the-medical-card/prescription-charges/)
 
 ## The Science Behind the Drug
 

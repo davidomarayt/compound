@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% set specific_condition_titles = {"/health/conditions/vitamins-and-minerals/": "Vitamins and Minerals: Food, Supplements & Deficiencies", "/health/conditions/copd/": "COPD (Chronic Obstructive Pulmonary Disease): Symptoms & Care", "/health/conditions/bcg-vaccine/": "BCG Vaccine Ireland: Baby Eligibility & TB Protection"} %}
+{% set specific_condition_titles = {"/health/conditions/vitamins-and-minerals/": "Vitamins and Minerals: Food, Supplements & Deficiencies", "/health/conditions/copd/": "COPD (Chronic Obstructive Pulmonary Disease): Symptoms & Care", "/health/conditions/bcg-vaccine/": "BCG Vaccine Ireland: Baby Eligibility & TB Protection", "/health/conditions/scabies/": "Scabies in Ireland: Symptoms, Treatment & Outbreaks", "/health/conditions/croup/": "Croup in Children: Symptoms, Barking Cough & When to Get Help", "/health/conditions/high-blood-pressure-hypertension/": "High Blood Pressure (Hypertension) in Ireland: Symptoms & Care", "/health/conditions/rabies/": "Rabies: Symptoms, Risk & What to Do After a Bite"} %}
 {% set condition_seo_title = specific_condition_titles.get(entry.url, title) %}
 {% block head_title %}{{ condition_seo_title }} · Compound{% endblock %}
 {% block meta %}
@@ -51,6 +51,13 @@
     {% endif %}
   </section>
   {% endfor %}
+  {% if entry.guide.irish_access %}
+  <section class="condition-copy" id="irish-access">
+    <h2>Cost and access in Ireland</h2>
+    {% for paragraph in entry.guide.irish_access %}<p>{{ paragraph }}</p>{% endfor %}
+    <p><a href="https://www2.hse.ie/services/schemes-allowances/drugs-payment-scheme/">HSE: Drugs Payment Scheme</a> · <a href="https://www2.hse.ie/services/schemes-allowances/medical-cards/about-the-medical-card/prescription-charges/">HSE: prescription charges for medical card holders</a></p>
+  </section>
+  {% endif %}
   <section class="condition-copy">
     <h2>Sources and further reading</h2>
     <ul>

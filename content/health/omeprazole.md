@@ -1,6 +1,5 @@
 ---
 title: "How long does omeprazole take to help heartburn?"
-seo_title: "How long does omeprazole take to help heartburn? | Ireland"
 slug: omeprazole
 pillar: health
 canonical_path: /health/medicines/omeprazole/
@@ -45,6 +44,7 @@ medicine_search_aliases:
 - reflux
 medicine_use: "Digestion and reflux"
 medicine_conditions: ["heartburn-and-acid-reflux"]
+seo_title: "Omeprazole: How Long Does It Take to Help Heartburn?"
 ---
 
 **Omeprazole is a proton pump inhibitor (PPI) that reduces stomach acid.** It’s used for heartburn and acid reflux, and doctors also prescribe it for some stomach ulcers. If you’re taking it for reflux, you may need **two to three days** of treatment before symptoms start to improve. [HSE omeprazole guidance](https://www2.hse.ie/medicines/omeprazole/)
@@ -56,6 +56,11 @@ This guide covers adults in Ireland. Follow the leaflet for your exact product o
 The Irish **Losec Control 20 mg** leaflet says improvement can take two to three days. If your symptoms clear completely, the leaflet says to stop the pharmacy course. If symptoms get worse or are still there after 14 days, speak to your GP. For recurring heartburn, ask a pharmacist or your GP about the cause and the best next step. [HPRA patient leaflet](https://assets.hpra.ie/products/Human/28005/7d53c61b-f1e6-46a0-9f45-5bd4a67a1546.pdf) · [HSE reflux guidance](https://www2.hse.ie/conditions/heartburn-and-acid-reflux/)
 
 Condition guides: [Heartburn and acid reflux](/health/conditions/heartburn-and-acid-reflux/).
+
+
+## Paying for it in Ireland
+
+If you pay more than €80 a month for approved prescribed medicines for you or your family, you can apply for a Drugs Payment Scheme card so your monthly cost stops at €80. A medical card holder pays a prescription charge of €1.50 per item, up to €15 a month, or €1 per item, up to €10 a month, if aged 70 or over. Pharmacy prices for items you buy without a prescription vary, so ask your pharmacist. [HSE Drugs Payment Scheme](https://www2.hse.ie/services/schemes-allowances/drugs-payment-scheme/) · [HSE prescription charges](https://www2.hse.ie/services/schemes-allowances/medical-cards/about-the-medical-card/prescription-charges/)
 
 ## The Science Behind the Drug
 

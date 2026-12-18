@@ -33,6 +33,7 @@ medicine_search_aliases:
 - SNRI
 medicine_use: "Mood, anxiety and sleep"
 medicine_conditions: ["clinical-depression"]
+seo_title: "Venlafaxine Prolonged Release: What Your Pack Means"
 ---
 
 ## At a glance
@@ -44,6 +45,11 @@ Venlafaxine is an SNRI used for depression and certain anxiety disorders. Immedi
 The release pattern changes how the product is taken. If a refill looks different or you missed a dose, refer to the exact leaflet and pharmacist rather than following another formulation’s directions.
 
 Condition guides: [Clinical depression](/health/conditions/clinical-depression/).
+
+
+## Paying for it in Ireland
+
+If you pay more than €80 a month for approved prescribed medicines for you or your family, you can apply for a Drugs Payment Scheme card so your monthly cost stops at €80. A medical card holder pays a prescription charge of €1.50 per item, up to €15 a month, or €1 per item, up to €10 a month, if aged 70 or over. Pharmacy prices for items you buy without a prescription vary, so ask your pharmacist. [HSE Drugs Payment Scheme](https://www2.hse.ie/services/schemes-allowances/drugs-payment-scheme/) · [HSE prescription charges](https://www2.hse.ie/services/schemes-allowances/medical-cards/about-the-medical-card/prescription-charges/)
 
 ## The Science Behind the Drug
 

@@ -31,6 +31,7 @@ medicine_index_name: Prednisolone
 medicine_search_aliases: []
 medicine_use: "Steroid treatments"
 medicine_conditions: ["asthma"]
+seo_title: "Prednisolone Tablets: Ending a Course & What to Check"
 ---
 
 ## At a glance
@@ -45,6 +46,11 @@ Prednisolone is a corticosteroid used to control inflammation or immune activity
 | Exposure | note each recent course and other steroid products |
 
 Condition guides: [Asthma](/health/conditions/asthma/).
+
+
+## Paying for it in Ireland
+
+If you pay more than €80 a month for approved prescribed medicines for you or your family, you can apply for a Drugs Payment Scheme card so your monthly cost stops at €80. A medical card holder pays a prescription charge of €1.50 per item, up to €15 a month, or €1 per item, up to €10 a month, if aged 70 or over. Pharmacy prices for items you buy without a prescription vary, so ask your pharmacist. [HSE Drugs Payment Scheme](https://www2.hse.ie/services/schemes-allowances/drugs-payment-scheme/) · [HSE prescription charges](https://www2.hse.ie/services/schemes-allowances/medical-cards/about-the-medical-card/prescription-charges/)
 
 ## The Science Behind the Drug
 

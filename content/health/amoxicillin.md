@@ -27,6 +27,7 @@ sources:
   url: https://www2.hse.ie/conditions/anaphylaxis/
 medicine_use: "Infections"
 medicine_conditions: ["ear-infections"]
+seo_title: "Amoxicillin in Ireland: Penicillin Allergy, Side Effects & Prescriptions"
 ---
 
 **Amoxicillin is a prescription antibiotic in the penicillin family.** It treats some bacterial infections. A prescriber decides if it suits the likely infection, based on factors including where the infection is and any history of allergy. Amoxicillin does not treat viral colds or flu. [HSE antibiotics guide](https://www2.hse.ie/medicines/antibiotics/) · [HPRA patient leaflet](https://assets.hpra.ie/products/Human/15319/bafe216b-4eb4-4d1c-88a1-9a724fe5072d.pdf)
@@ -38,6 +39,11 @@ Tell your prescriber about any suspected reaction to a penicillin or another ant
 **Call 112 or 999 for signs of a severe allergic reaction**, such as sudden throat or tongue swelling, breathing difficulty or fainting. Use an adrenaline auto-injector immediately if one is available. [HSE anaphylaxis guidance](https://www2.hse.ie/conditions/anaphylaxis/)
 
 Condition guides: [Ear infections](/health/conditions/ear-infections/).
+
+
+## Paying for it in Ireland
+
+Amoxicillin is a prescription antibiotic, so you need a prescription from a doctor or other prescriber. If you pay more than €80 a month for approved prescribed medicines for you or your family, you can apply for a Drugs Payment Scheme card so your monthly cost stops at €80. A medical card holder pays a prescription charge of €1.50 per item, up to €15 a month, or €1 per item, up to €10 a month, if aged 70 or over. Pharmacy prices for items you buy without a prescription vary, so ask your pharmacist. [HSE Drugs Payment Scheme](https://www2.hse.ie/services/schemes-allowances/drugs-payment-scheme/) · [HSE prescription charges](https://www2.hse.ie/services/schemes-allowances/medical-cards/about-the-medical-card/prescription-charges/)
 
 ## The Science Behind the Drug
 
