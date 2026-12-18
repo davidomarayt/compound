@@ -2,33 +2,37 @@
   "cik": 815097,
   "company": "Carnival Corporation",
   "latest": {
-    "accession": "0000815097-26-000107",
-    "filed": "2026-09-29",
-    "form": "10-Q",
-    "fp": "Q3",
     "fy": 2026,
+    "fp": "FY",
+    "period_end": "2026-11-30",
+    "filed": "2026-12-18",
+    "form": "8-K",
+    "accession": "0000815097-26-000121",
+    "source": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/a20264qearningsrelease8-k.htm",
+    "notes": [
+      "Fiscal 2026 (year ended 30 November 2026) figures are from Carnival's 18 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the audited Form 10-K has not yet been filed.",
+      "Fourth-quarter revenue was $6,463 million (prior year $6,330 million), GAAP net income attributable to Carnival Corporation Ltd. $257 million (prior year $422 million) and GAAP diluted EPS $0.19 (prior year $0.31). Net income is attributable to Carnival Corporation Ltd. GAAP figures only; adjusted net income, net yields and company guidance are not used."
+    ],
     "metrics": {
-      "diluted_eps": {
-        "current": 1.4,
-        "prior_year": 1.33,
-        "tag": "EarningsPerShareDiluted",
-        "unit": "USD/shares"
+      "revenue": {
+        "current": 27726000000,
+        "prior_year": 26622000000,
+        "unit": "USD",
+        "tag": "SEC Exhibit reported GAAP revenue"
       },
       "net_income": {
-        "current": 1920000000,
-        "prior_year": 1852000000,
-        "tag": "NetIncomeLoss",
-        "unit": "USD"
+        "current": 2973000000,
+        "prior_year": 2760000000,
+        "unit": "USD",
+        "tag": "SEC Exhibit reported GAAP net_income"
       },
-      "revenue": {
-        "current": 8435000000,
-        "prior_year": 8153000000,
-        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
-        "unit": "USD"
+      "diluted_eps": {
+        "current": 2.16,
+        "prior_year": 2.02,
+        "unit": "USD/shares",
+        "tag": "SEC Exhibit reported GAAP diluted_eps"
       }
-    },
-    "period_end": "2026-08-31",
-    "source": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000107/ccl-20260831.htm"
+    }
   },
   "periods": [
     {
@@ -117,9 +121,42 @@
       },
       "period_end": "2026-08-31",
       "source": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000107/ccl-20260831.htm"
+    },
+    {
+      "fy": 2026,
+      "fp": "FY",
+      "period_end": "2026-11-30",
+      "filed": "2026-12-18",
+      "form": "8-K",
+      "accession": "0000815097-26-000121",
+      "source": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/a20264qearningsrelease8-k.htm",
+      "notes": [
+        "Fiscal 2026 (year ended 30 November 2026) figures are from Carnival's 18 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the audited Form 10-K has not yet been filed.",
+        "Fourth-quarter revenue was $6,463 million (prior year $6,330 million), GAAP net income attributable to Carnival Corporation Ltd. $257 million (prior year $422 million) and GAAP diluted EPS $0.19 (prior year $0.31). Net income is attributable to Carnival Corporation Ltd. GAAP figures only; adjusted net income, net yields and company guidance are not used."
+      ],
+      "metrics": {
+        "revenue": {
+          "current": 27726000000,
+          "prior_year": 26622000000,
+          "unit": "USD",
+          "tag": "SEC Exhibit reported GAAP revenue"
+        },
+        "net_income": {
+          "current": 2973000000,
+          "prior_year": 2760000000,
+          "unit": "USD",
+          "tag": "SEC Exhibit reported GAAP net_income"
+        },
+        "diluted_eps": {
+          "current": 2.16,
+          "prior_year": 2.02,
+          "unit": "USD/shares",
+          "tag": "SEC Exhibit reported GAAP diluted_eps"
+        }
+      }
     }
   ],
   "source_type": "US SEC XBRL; no analyst estimates",
   "ticker": "CCL",
-  "updated": "2026-10-15"
+  "updated": "2026-12-18"
 }

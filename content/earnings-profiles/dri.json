@@ -2,33 +2,37 @@
   "cik": 940944,
   "company": "Darden Restaurants",
   "latest": {
-    "accession": "0000940944-26-000042",
-    "filed": "2026-10-02",
-    "form": "10-Q",
-    "fp": "Q1",
     "fy": 2027,
+    "fp": "Q2",
+    "period_end": "2026-11-29",
+    "filed": "2026-12-18",
+    "form": "8-K",
+    "accession": "0000940944-26-000079",
+    "source": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000079/exhibit991-q2fy27.htm",
+    "notes": [
+      "Second-quarter fiscal 2027 (three months ended 29 November 2026) figures are from Darden's 18 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the Form 10-Q has not yet been filed.",
+      "Revenue is total sales; net income is GAAP net earnings (including a $0.3 million loss from discontinued operations) and diluted EPS is GAAP diluted net earnings per share. The prior-year quarter ended 23 November 2025 is offset by one week because fiscal 2026 had 53 weeks. Adjusted EPS, EBITDA and company outlook are not used."
+    ],
     "metrics": {
-      "diluted_eps": {
-        "current": 2.04,
-        "prior_year": 2.19,
-        "tag": "EarningsPerShareDiluted",
-        "unit": "USD/shares"
+      "revenue": {
+        "current": 3287300000,
+        "prior_year": 3102100000,
+        "unit": "USD",
+        "tag": "SEC Exhibit reported GAAP revenue"
       },
       "net_income": {
-        "current": 233400000,
-        "prior_year": 257800000,
-        "tag": "NetIncomeLoss",
-        "unit": "USD"
+        "current": 250500000,
+        "prior_year": 237200000,
+        "unit": "USD",
+        "tag": "SEC Exhibit reported GAAP net_income"
       },
-      "revenue": {
-        "current": 3200300000,
-        "prior_year": 3044700000,
-        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
-        "unit": "USD"
+      "diluted_eps": {
+        "current": 2.21,
+        "prior_year": 2.03,
+        "unit": "USD/shares",
+        "tag": "SEC Exhibit reported GAAP diluted_eps"
       }
-    },
-    "period_end": "2026-08-30",
-    "source": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000042/dri-20260830.htm"
+    }
   },
   "periods": [
     {
@@ -59,9 +63,42 @@
       },
       "period_end": "2026-08-30",
       "source": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000042/dri-20260830.htm"
+    },
+    {
+      "fy": 2027,
+      "fp": "Q2",
+      "period_end": "2026-11-29",
+      "filed": "2026-12-18",
+      "form": "8-K",
+      "accession": "0000940944-26-000079",
+      "source": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000079/exhibit991-q2fy27.htm",
+      "notes": [
+        "Second-quarter fiscal 2027 (three months ended 29 November 2026) figures are from Darden's 18 December 2026 earnings release (Exhibit 99.1 to Form 8-K), presented as unaudited; the Form 10-Q has not yet been filed.",
+        "Revenue is total sales; net income is GAAP net earnings (including a $0.3 million loss from discontinued operations) and diluted EPS is GAAP diluted net earnings per share. The prior-year quarter ended 23 November 2025 is offset by one week because fiscal 2026 had 53 weeks. Adjusted EPS, EBITDA and company outlook are not used."
+      ],
+      "metrics": {
+        "revenue": {
+          "current": 3287300000,
+          "prior_year": 3102100000,
+          "unit": "USD",
+          "tag": "SEC Exhibit reported GAAP revenue"
+        },
+        "net_income": {
+          "current": 250500000,
+          "prior_year": 237200000,
+          "unit": "USD",
+          "tag": "SEC Exhibit reported GAAP net_income"
+        },
+        "diluted_eps": {
+          "current": 2.21,
+          "prior_year": 2.03,
+          "unit": "USD/shares",
+          "tag": "SEC Exhibit reported GAAP diluted_eps"
+        }
+      }
     }
   ],
   "source_type": "US SEC XBRL; no analyst estimates",
   "ticker": "DRI",
-  "updated": "2026-10-10"
+  "updated": "2026-12-18"
 }
