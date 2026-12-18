@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-18",
+ "timezone": "Europe/Dublin",
+ "series": "mag8",
+ "workflow": "daily_mag8",
+ "trigger": "merged company-articles planner, 17:47 slot",
+ "company": "Alphabet Inc.",
+ "ticker": "GOOGL",
+ "status": "pr_open",
+ "publication_state": "pending_merge",
+ "action": "new_article",
+ "article_path": "content/wealth/google-gemini-ftc-1-billion-children-settlement.md",
+ "canonical_url": "https://compound.ie/wealth/google-gemini-ftc-1-billion-children-settlement/",
+ "profile_url": "https://compound.ie/stocks/googl/",
+ "story_fingerprint": "GOOGL-2026-12-16-FTC-COPPA-Gemini-1bn-civil-penalty-default-on-usage-evidence-web-mode-order",
+ "selection": "Published Mag 8 sequence: META 5 Dec (13 Dec held, never published), AAPL 7 Dec (update; last new article 29 Nov), GOOGL 8 Dec, AMZN 9 Dec, MSFT 14 Dec, NVDA 15 Dec, LLY 16 Dec, TSLA 17 Dec. Meta considered first: its only new filings (18 Nov 8-K, 3 Dec Bosworth officer 8-K) are covered or immaterial, and the held 13 Dec commitments thesis is already covered in meta-advertising-ai-spending-earnings ($355.73bn uncommenced leases, $82.449bn liquidity, $10.80bn escrow). Apple considered next: 14 Dec Supreme Court cert denial (Masimo ITC) and Watch Siri feature delay judged thin for an investment thesis (damages ~0.6% of FY26 earnings). Alphabet chosen for fresh material news (FTC $1bn COPPA settlement, 16 Dec) with strong search demand. No Gemini/FTC/COPPA coverage in content, open PRs or the news-shortlist branch; other tasks' Alphabet-related pieces in the last 14 days (Sundar Pichai CEO profile 7 Dec, Databricks/Gemini pricing) are different theses. Same-day private set (OpenAI, Valve; Anthropic held) and analysis set (Micron, Nike, Cintas) do not overlap.",
+ "duplicate_checks": [
+  "grep content for coppa|gemini.*child|children's privacy: no matches.",
+  "alphabet-search-ai-economics-2026 (evergreen stock guide) and alphabet-ai-funding-bonds-shares-preferred linked, not duplicated.",
+  "news-shortlist branch shortlist.json: no Gemini/FTC item; no open PR on the topic."
+ ],
+ "search_demand_queries": {
+  "google ftc": "suggests: google ftc fine, google ftc settlement, google ftc ai, google ftc lawsuit, google ftc ruling",
+  "google 1 billion": "suggests: google 1 billion fine, google 1 billion lawsuit, google 1 billion dollar fine",
+  "google children privacy": "suggests: google children's privacy lawsuit, google children's privacy settlement",
+  "gemini coppa": "suggests: is gemini coppa compliant, coppa gemini",
+  "gemini ftc": "no suggestions",
+  "google ftc settlement": "suggests: ftc google play settlement, largest ftc settlements",
+  "meta leases / meta capex 2027 (17 Dec record)": "considered for Meta; thesis already covered"
+ },
+ "sources": [
+  "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+  "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini",
+  "https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-AlphabetInc-Complaint.pdf",
+  "https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-Alphabet-StipulatedOrder.pdf",
+  "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+  "https://www.ftc.gov/news-events/news/press-releases/2019/09/google-youtube-will-pay-record-170-million-alleged-violations-childrens-privacy-law",
+  "https://abcnews.com/Business/google-pay-1-billion-schools-opt-ai-settlement/story?id=138983911"
+ ],
+ "claim_checks": [
+  "FTC press release 16 Dec 2026: $1bn, largest amount ever obtained for a COPPA Rule violation; N.D. Cal.; Commission vote 2-0; injunctive terms (under-13 Search without chatbot modes, deletion, parental Gemini controls, Web mode control with no higher prices/retaliation, compliance program).",
+  "Stipulated order: VII.A civil penalty $1,000,000,000; payment within 60 days of entry; Google stipulates funds deposited (escrow, Appendix B). Definition F compliance date 120 days after entry (extendable to 150). IV.A-B Gemini off for new child accounts absent affirmative express consent + supervisory on/off for 5 years; IV.C parental Web Mode control from 90 days after compliance date; V school-provisioned child accounts Web Mode by compliance date, others within 90 days after, no retaliation, 5 years; III.A deletion; VI compliance program 10 years with annual reviews; IX compliance reports; case 5:26-cv-16100; defendant Google LLC only.",
+  "Complaint (allegations): para 60 ~4.7m US children with Gemini on by default by end May 2025; para 65 off-by-default ~6 Oct 2025 after Aug 2025 CID, daily US child users fell from >7,000 to 279, >99% off by 1 May 2026; para 69 2024-25 K12 daily peak ~16,000; para 80 default-on from 1 Aug 2025, daily K12 ~17,000 (15 Aug) to >100,000 (16 Sep 2025); para 37-38 'speed bump', 'gain usage not stop usage'; para 84 AI Overview shown above ads and links for children's queries.",
+  "Alphabet Q3 2026 10-Q: net income Q3 2026 $26,468m; total cash, cash equivalents and marketable securities $265,098m at 30 Sep 2026; accrued fines and settlements $13,807m (31 Dec 2025: $15,594m); Google Search & other Q3 2026 $63,350m of total revenues $127,577m; EC DMA fines EUR430m + EUR460m, $1.0bn charge Q3 2026, appealed Oct 2026; risk text names COPPA and pending COPPA 2.0; no mention of the FTC Gemini matter.",
+  "FTC 2019 release: Google and YouTube $170m record children's privacy penalty.",
+  "ABC News (attributed): Google did not admit wrongdoing; Chris Phillips, VP and GM education, said K-12 administrators worldwide can choose Search without AI features over the coming months.",
+  "Arithmetic: 279/7,000 = 4.0% -> ~96% drop; 100,000/17,000 = 5.9x (~six times); 1,000/26,468 = 3.8%; 1,000/265,098 = 0.38% (<0.4%); 1,000/170 = 5.9x (almost six times); 63,350/127,577 = 49.7% (about half)."
+ ],
+ "image": {
+  "file": "compound/site/static/images/evergreen/google-gemini-ftc-1-billion-children-settlement.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:FTC_Building_sign_Washington_DC_2025-02-07_13-30-31_1.jpg",
+  "author": "G. Edward Johnson",
+  "license": "CC BY 4.0",
+  "taken": "2025-02-07",
+  "original_px": "8256x5504 on Commons (downloaded 1920px standard thumbnail)",
+  "crop": "1600x900 16:9",
+  "inspected": true,
+  "unused_elsewhere": true,
+  "relevance": "Headquarters of the FTC, the agency that brought and announced the case; no Google/Gemini photo of comparable recency and quality was available (Commons search rate-limited; no Unsplash/Pexels key)."
+ },
+ "human_reviewed": false,
+ "human_reviewed_by": null,
+ "editorial_review_status": "pending",
+ "social_posting": false,
+ "paid_llm_api": false,
+ "new_articles_published": 0,
+ "verified_live": false,
+ "article_sha256": "cc18f59016637da372a2c78ec62f7f011fbe421148d67fae8237a7e5e1c0cca7"
+}
