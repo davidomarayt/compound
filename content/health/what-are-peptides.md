@@ -12,6 +12,14 @@ editorial_review_status: pending
 summary: 'Peptides are short chains of amino acids. Some are proven medicines, such as insulin and the GLP-1 drugs behind Ozempic and Mounjaro. Others, such as BPC-157 and TB-500, are sold online with little or no human evidence. Here is how to tell the difference.'
 meta_description: 'What are peptides? Short chains of amino acids. Some are proven medicines like insulin and Ozempic; others like BPC-157 are unapproved. A plain-English guide for readers in Ireland.'
 tags: [peptides, medicines, glp-1, bpc-157]
+image: /static/images/covers/what-are-peptides.jpg
+social_image: /static/images/covers/what-are-peptides.jpg
+image_alt: "A scientist in a laboratory using a pipette over sample trays"
+image_credit: "Photo: National Institute of Allergy and Infectious Diseases on Unsplash (uploaded 2024-02-14)"
+image_source: "https://unsplash.com/photos/a-person-in-a-lab-holding-a-pipe-Cdt3s_jp1OY?utm_source=compound_ie&utm_medium=referral"
+image_license: "Unsplash License — https://unsplash.com/license"
+unsplash_photo_id: "Cdt3s_jp1OY"
+require_pinned_hero: true
 sources:
 - title: 'Mendias and Awan | Safety and efficacy of approved and unapproved peptide therapies, Sports Medicine, 2026'
   url: https://pubmed.ncbi.nlm.nih.gov/41966639/
@@ -59,6 +67,13 @@ Use is growing quickly. In US health records, newly documented BPC-157 users ros
 | Ipamorelin, CJC-1295 | Muscle, fat loss, sleep | [Ipamorelin and CJC-1295](/peptides/ipamorelin-cjc-1295/) |
 | Tesamorelin | Belly fat | [Tesamorelin](/peptides/tesamorelin/) |
 | Semax, Selank | Nasal sprays | [Semax and Selank](/peptides/semax-selank/) |
+| CagriSema | Weight loss | [CagriSema](/peptides/cagrisema/) |
+| AOD-9604 | Fat loss | [AOD-9604](/peptides/aod-9604/) |
+| PT-141 | Libido | [PT-141](/peptides/pt-141/) |
+| Sermorelin | Anti-ageing, muscle | [Sermorelin](/peptides/sermorelin/) |
+| MOTS-c | Endurance, longevity | [MOTS-c](/peptides/mots-c/) |
+| Epitalon | Longevity | [Epitalon](/peptides/epitalon/) |
+| Lipfendra (enlicitide) | High cholesterol (EU approval recommended) | [Lipfendra](/peptides/lipfendra/) |
 
 ## How to tell the difference {#how-to-tell}
 

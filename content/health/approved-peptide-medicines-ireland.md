@@ -12,6 +12,14 @@ editorial_review_status: pending
 summary: 'Ireland has more than 20 authorised peptide active substances, from insulin and semaglutide to teriparatide for osteoporosis and octreotide for acromegaly. All are prescription medicines. Semaglutide alone cost the Long-Term Illness scheme €5.07 million in ingredient costs in August 2026.'
 meta_description: 'Which peptide medicines are approved in Ireland? The full HPRA list: insulin, GLP-1s, teriparatide, octreotide, leuprorelin and more, all prescription-only, plus what the HSE spends on them.'
 tags: [peptides, medicines, glp-1, semaglutide, irish-healthcare]
+image: /static/images/covers/approved-peptide-medicines-ireland.jpg
+social_image: /static/images/covers/approved-peptide-medicines-ireland.jpg
+image_alt: "A woman using an insulin injection pen on her upper arm"
+image_credit: "Photo: Sweet Life on Unsplash (uploaded 2023-05-10)"
+image_source: "https://unsplash.com/photos/a-person-with-an-insulin-injection-pen-o1N2-pSIhbw?utm_source=compound_ie&utm_medium=referral"
+image_license: "Unsplash License — https://unsplash.com/license"
+unsplash_photo_id: "o1N2-pSIhbw"
+require_pinned_hero: true
 sources:
 - title: 'HPRA | List of authorised human medicines in Ireland (XML product listing, published 18 December 2026)'
   url: https://www.hpra.ie/find-a-medicine/for-human-use/xml-product-listings
@@ -69,6 +77,8 @@ Brands are examples from the HPRA list, not a complete list of every pack. "Grou
 | Setmelanotide | Imcivree | Anti-obesity products |
 
 Source: HPRA authorised human medicines list, published 18 December 2026. [HPRA product listing](https://www.hpra.ie/find-a-medicine/for-human-use/xml-product-listings)
+
+**Coming next:** [Lipfendra (enlicitide)](/peptides/lipfendra/), a cholesterol tablet that is itself a peptide, received a positive EMA opinion on 10 December 2026. It is not on the Irish list yet. [EMA](https://www.ema.europa.eu/en/medicines/human/EPAR/lipfendra)
 
 ## What some of them are authorised for {#uses}
 

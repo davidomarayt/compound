@@ -12,6 +12,14 @@ editorial_review_status: pending
 summary: 'Semax and Selank are peptides sold online as nasal sprays, often together. Semax is registered as a medicine in Russia. A 2026 FDA review found "insufficient evidence" that Semax works, no human pharmacokinetic studies and no standard toxicity studies. Neither is an authorised medicine in Ireland or the EU.'
 meta_description: 'Do Semax and Selank work? A 2026 FDA review found insufficient evidence for Semax and gaps in safety data. Neither nasal spray is authorised in Ireland. Evidence and risks explained.'
 tags: [peptides, semax, selank, hpra]
+image: /static/images/covers/semax-selank.jpg
+social_image: /static/images/covers/semax-selank.jpg
+image_alt: "A nasal spray bottle beside a box of tissues"
+image_credit: "Photo: Diana Polekhina on Unsplash (uploaded 2021-01-07)"
+image_source: "https://unsplash.com/photos/white-and-brown-bottle-beside-white-tissue-box-REYb3IaZjj4?utm_source=compound_ie&utm_medium=referral"
+image_license: "Unsplash License — https://unsplash.com/license"
+unsplash_photo_id: "REYb3IaZjj4"
+require_pinned_hero: true
 sources:
 - title: 'FDA | Pharmacy Compounding Advisory Committee briefing document, 23-24 July 2026 (Semax evaluation dated 11 May 2026)'
   url: https://www.fda.gov/media/193348/download

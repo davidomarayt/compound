@@ -34,6 +34,14 @@ entries:
   sold_for: Diabetes, osteoporosis, acromegaly, hormone therapy
   wada: Varies
   line: The full HPRA list of authorised peptide medicines, and what the HSE spends on them.
+- name: Lipfendra
+  aka: Enlicitide
+  group: approved
+  status: eu-recommended
+  url: /peptides/lipfendra/
+  sold_for: High cholesterol
+  wada: 'No'
+  line: A cholesterol tablet that blocks PCSK9 like Repatha. The EMA recommended approval on 10 December 2026.
 - name: Retatrutide
   aka: '"Reta"'
   group: unapproved
@@ -42,6 +50,14 @@ entries:
   sold_for: Weight loss
   wada: Covered by S0 (drugs in clinical development)
   line: Strong trial results, but no authorisation. The HPRA says online retatrutide is illegally supplied.
+- name: CagriSema
+  aka: Cagrilintide and semaglutide
+  group: unapproved
+  status: trial
+  url: /peptides/cagrisema/
+  sold_for: Weight loss
+  wada: Not named
+  line: Novo Nordisk's next weight-loss injection. 20.4% weight loss in its main trial, but not authorised yet.
 - name: BPC-157
   group: unapproved
   status: not-authorised
@@ -94,6 +110,43 @@ entries:
   sold_for: Nasal sprays for the brain
   wada: Not named
   line: The FDA found "insufficient evidence" for Semax and no human pharmacokinetic studies.
+- name: PT-141
+  aka: Bremelanotide, Vyleesi
+  group: unapproved
+  status: us-only
+  url: /peptides/pt-141/
+  sold_for: Libido, sexual function
+  wada: Not named
+  line: Approved in the US for low desire in premenopausal women. Modest benefits, and nausea was common.
+- name: AOD-9604
+  group: unapproved
+  status: not-authorised
+  url: /peptides/aod-9604/
+  sold_for: Fat loss
+  wada: Yes (S2)
+  line: A growth hormone fragment developed as an obesity drug around 2002 that never became a medicine.
+- name: Sermorelin
+  group: unapproved
+  status: not-authorised
+  url: /peptides/sermorelin/
+  sold_for: Anti-ageing, muscle
+  wada: Yes (S2)
+  line: Once used to test and treat growth hormone deficiency in children. No good evidence for anti-ageing.
+- name: MOTS-c
+  group: unapproved
+  status: not-authorised
+  url: /peptides/mots-c/
+  sold_for: Endurance, fat loss, longevity
+  wada: Yes (S4)
+  line: A natural mitochondrial peptide. Impressive in mice; no controlled human trials of injections.
+- name: Epitalon
+  aka: Epithalon
+  group: unapproved
+  status: not-authorised
+  url: /peptides/epitalon/
+  sold_for: Longevity, telomeres
+  wada: Not named
+  line: A four-amino-acid peptide from pineal gland research. Cell and animal studies only; no randomised trials found.
 - name: Are peptides legal in Ireland?
   group: guide
   url: /peptides/are-peptides-legal-in-ireland/

@@ -12,6 +12,14 @@ editorial_review_status: pending
 summary: 'The best-tested weight-loss medicines are peptides: semaglutide (Wegovy), tirzepatide (Mounjaro) and liraglutide (Saxenda) are authorised for weight management on prescription. Retatrutide, AOD-9604 and other peptides sold online are not authorised. The HPRA detained 48,752 units of illegal GLP-1 products in 2025.'
 meta_description: 'Which peptides for weight loss are legal in Ireland? Wegovy, Mounjaro and Saxenda are authorised on prescription. Retatrutide and AOD-9604 are not. Evidence, public spending and HPRA warnings.'
 tags: [peptides, glp-1, weight-loss, obesity, wegovy, mounjaro, retatrutide, hpra]
+image: /static/images/covers/peptides-for-weight-loss.jpg
+social_image: /static/images/covers/peptides-for-weight-loss.jpg
+image_alt: "A semaglutide injection pen"
+image_credit: "Photo: Haberdoedas on Unsplash (uploaded 2025-04-29)"
+image_source: "https://unsplash.com/photos/a-semaglutide-injection-pen-is-shown-TzKc7FGaL7Y?utm_source=compound_ie&utm_medium=referral"
+image_license: "Unsplash License — https://unsplash.com/license"
+unsplash_photo_id: "TzKc7FGaL7Y"
+require_pinned_hero: true
 sources:
 - title: 'EMA | Wegovy (semaglutide) authorisation and indications'
   url: https://www.ema.europa.eu/en/medicines/human/EPAR/wegovy
@@ -68,13 +76,16 @@ The HSE's own pharmacy claims data show the trend continuing. In August 2026 the
 | Peptide | Status | What to know |
 |---|---|---|
 | Retatrutide | In clinical trials; not authorised anywhere | HPRA: products offered online to the public are "unauthorised, illegally supplied" |
-| AOD-9604 | Not authorised in Ireland or the EU | A growth hormone fragment, banned in sport by WADA |
+| [CagriSema](/peptides/cagrisema/) | In clinical trials; not authorised in the EU | Novo Nordisk's semaglutide plus cagrilintide injection |
+| [AOD-9604](/peptides/aod-9604/) | Not authorised in Ireland or the EU | A growth hormone fragment, banned in sport by WADA |
 | "Research" or "compounded" semaglutide or tirzepatide | Not authorised | Contents unknown; counterfeits found by the HPRA |
 | Tesamorelin | Not authorised in the EU | US-approved only for HIV-related abdominal fat, and not for weight loss |
 
 **Retatrutide** is Eli Lilly's experimental triple-hormone drug. Phase 3 trial results are strong, but it has no marketing authorisation. The HPRA told The Journal in December 2026 that any retatrutide products offered online to the public are "unauthorised, illegally supplied". Seizures rose from 20 units in 2024 to 150 in 2025. [The Journal](https://www.thejournal.ie/investigates-unapproved-weight-loss-drug-social-media-regulator-crackdown-7250451-Dec2026/) Our [retatrutide guide](/health/retatrutide-ireland/) covers the trial results in full.
 
-**AOD-9604** is a fragment of growth hormone. It is not on the HPRA's list of authorised medicines, and WADA lists it among banned growth hormone fragments (class S2). [HPRA product listing](https://www.hpra.ie/find-a-medicine/for-human-use/xml-product-listings) · [WADA 2026 Prohibited List](https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf)
+**[AOD-9604](/peptides/aod-9604/)** is a fragment of growth hormone. It is not on the HPRA's list of authorised medicines, and WADA lists it among banned growth hormone fragments (class S2). [HPRA product listing](https://www.hpra.ie/find-a-medicine/for-human-use/xml-product-listings) · [WADA 2026 Prohibited List](https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf)
+
+**[CagriSema](/peptides/cagrisema/)** is Novo Nordisk's combination of semaglutide and cagrilintide. In its main trial people lost 20.4% of their body weight over 68 weeks, but it is not authorised in the EU yet. [NEJM, 2025](https://pubmed.ncbi.nlm.nih.gov/40544433/)
 
 **[Tesamorelin](/peptides/tesamorelin/)** is sometimes sold for belly fat. The US label states it is "not indicated for weight loss management", and Europe never authorised it.
 
