@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T12:37:33Z",
- "new_this_scan": 0,
+ "updated": "2026-12-18T16:32:13Z",
+ "new_this_scan": 17,
  "feed_health": {
   "RTE Business": "ok (50 items)",
   "RTE Ireland": "ok (50 items)",
@@ -11,7 +11,7 @@
   "BBC Business": "ok (49 items)",
   "Sky News Business": "ok (10 items)",
   "Sky Sports Football": "ok (20 items)",
-  "BBC Sport Football": "ok (71 items)",
+  "BBC Sport Football": "ok (75 items)",
   "Sky Sports News": "ok (20 items)",
   "ECB press": "ok (15 items)",
   "European Commission press corner": "ok (10 items)",
@@ -20,6 +20,274 @@
   "MarketWatch top stories": "ok (10 items)"
  },
  "stories": [
+  {
+   "id": "28736eceab34",
+   "title": "Titanic Belfast delivers £5.36m profit as revenues rise",
+   "url": "https://www.rte.ie/news/business/2026/1218/1603417-titanic-belfast-annual-results/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T14:34:26Z",
+   "summary": "Pre-tax profits at one of the island's most popular tourist attractions, Titanic Belfast, this year increased by 41% to £5.36m (€6.4m).",
+   "signals": [
+    "profit",
+    "tax"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-18T16:32:13Z"
+  },
+  {
+   "id": "f721f7530eb8",
+   "title": "ECB policymakers sparred over inflation projections",
+   "url": "https://www.rte.ie/news/business/2026/1218/1603409-ecb-policymakers-sparred-over-inflation-projections/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T14:10:13Z",
+   "summary": "European Central Bank policymakers sparred at their meeting yesterday about the ECB's inflation projections and the risks surrounding them, with some saying staff were overestimating future price growth, people familiar with the discussions told Reuters.",
+   "signals": [
+    "bank",
+    "central bank",
+    "ecb",
+    "inflation",
+    "price"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-18T16:32:13Z"
+  },
+  {
+   "id": "9b1a8d3c2642",
+   "title": "Seanad votes to pass legislation to remove Triple Lock",
+   "url": "https://www.rte.ie/news/politics/2026/1218/1603360-triple-lock/",
+   "source": "RTE Ireland",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T10:38:14Z",
+   "summary": "The Seanad has voted to pass legislation which would remove the Triple Lock, with the bill to be forwarded to President Catherine Connolly who will either sign it into law or refer it to the Council of State for consideration.",
+   "signals": [
+    "bill"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T16:32:13Z"
+  },
+  {
+   "id": "bdfac8ffb942",
+   "title": "Don’t miss the deadline for claiming tax credits and reliefs from Revenue",
+   "url": "https://www.irishtimes.com/your-money/2026/12/18/dont-miss-the-deadline-for-claiming-tax-credits-and-reliefs-from-revenue/",
+   "source": "Irish Times Your Money",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T15:58:35Z",
+   "summary": "PAYE workers especially often forget that they have to actively claim for things like medical costs and remote working relief",
+   "signals": [
+    "revenue",
+    "tax"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-18T16:32:13Z"
+  },
+  {
+   "id": "c4aa4fe21fe0",
+   "title": "Shareholders vote to back Ires Reit takeover",
+   "url": "https://www.independent.ie/business/irish-business/shareholders-vote-to-back-ires-reit-takeover/a/166480296.html",
+   "source": "Irish Independent",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T14:32:00Z",
+   "summary": "Deal must now be approved by High Court",
+   "signals": [
+    "takeover"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T16:32:13Z"
+  },
+  {
+   "id": "c936947d6b24",
+   "title": "Council of State on standby to advise President Connolly as triple lock bill passes the Seanad",
+   "url": "https://www.thejournal.ie/council-of-state-president-catherine-connolly-triple-lock-bill-7262962-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T14:50:00Z",
+   "summary": "The Seanad is expected to vote to approve the legislation today, after which it will be forwarded to the President to be signed.",
+   "signals": [
+    "bill"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T16:32:13Z"
+  },
+  {
+   "id": "412cd92fc68c",
+   "title": "Seanad votes to abolish the ‘triple lock’ on Irish troops’ deployment",
+   "url": "https://www.thejournal.ie/abolish-triple-lock-7263497-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T13:48:37Z",
+   "summary": "The bill will now go to the president to be signed into law.",
+   "signals": [
+    "bill",
+    "irish"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-18T16:32:13Z"
+  },
+  {
+   "id": "dbd51b9a8775",
+   "title": "Fashion website failed to tell customers they had to return clothes to China at their own expense",
+   "url": "https://www.thejournal.ie/advertising-complaint-refund-shipping-china-fashion-7263359-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-18T12:55:16Z",
+   "summary": "A customer said they were initially offered a refund of just 20% of the purchase price.",
+   "signals": [
+    "price",
+    "refund"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-18T16:32:13Z"
+  },
+  {
+   "id": "2d363e9f237e",
+   "title": "Bee Network fares frozen for whole of 2027",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y11nd32xko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "kind": "outlet",
+   "region": "UK",
+   "published": "2026-12-18T15:54:49Z",
+   "summary": "Mayor Bev Craig says the freeze will make a \"big difference\" for people struggling with the cost of living.",
+   "signals": [
+    "cost of living"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T16:32:13Z"
+  },
+  {
+   "id": "3398e330fc1c",
+   "title": "Government grid freeze could delay major projects for years",
+   "url": "https://news.sky.com/story/government-grid-pause-could-delay-major-projects-by-years-13625322",
+   "source": "Sky News Business",
+   "kind": "outlet",
+   "region": "UK",
+   "published": "2026-12-18T14:06:00Z",
+   "summary": "The government has paused issuing new electricity grid connections, raising the prospect that major infrastructure projects could be pushed back by years.",
+   "signals": [
+    "electricity"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T16:32:13Z"
+  },
+  {
+   "id": "8b0cebdce103",
+   "title": "Poch: Man Utd still more attractive than 90 per cent of clubs",
+   "url": "https://www.skysports.com/football/news/11095/13625264/mauricio-pochettino-says-manchester-united-still-more-attractive-for-new-players-than-90-per-cent-of-clubs-in-the-world",
+   "source": "Sky Sports Football",
+   "kind": "sport",
+   "region": "UK",
+   "published": "2026-12-18T11:30:00Z",
+   "summary": "Mauricio Pochettino believes Manchester United are still more attractive to transfer targets than \"90 per cent of clubs\" - even when fighting relegation.",
+   "signals": [
+    "transfer"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-18T16:32:13Z",
+   "also_reported_by": [
+    "Sky Sports News"
+   ]
+  },
+  {
+   "id": "a505b423822f",
+   "title": "Eustace wants openness and honesty around Derby takeover",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck4gnglg4d82o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport Football",
+   "kind": "sport",
+   "region": "UK",
+   "published": "2026-12-18T15:53:47Z",
+   "summary": "Derby County head coach John Eustace says he wants openness and honesty around the latest takeover attempt at the club.",
+   "signals": [
+    "takeover"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T16:32:13Z"
+  },
+  {
+   "id": "2f17653e54e5",
+   "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+   "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+   "source": "ECB press",
+   "kind": "official",
+   "region": "EU",
+   "published": "2026-12-18T14:00:00Z",
+   "summary": "",
+   "signals": [
+    "ecb"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-18T16:32:13Z"
+  },
+  {
+   "id": "f463ce31b817",
+   "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+   "source": "SEC press releases",
+   "kind": "official",
+   "region": "US",
+   "published": "2026-12-18T13:50:00Z",
+   "summary": "The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segments of the U.S. capital markets, including a notable increase in the proceeds raised through…",
+   "signals": [
+    "ipo"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-18T16:32:13Z"
+  },
+  {
+   "id": "fe14314061c3",
+   "title": "Why Micron’s stock is sliding after earnings — and weighing down the broader AI trade",
+   "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-18T15:51:00Z",
+   "summary": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.",
+   "signals": [
+    "earnings",
+    "stock"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-18T16:32:13Z"
+  },
+  {
+   "id": "134d1306453a",
+   "title": "Micron’s days of blowout earnings forecasts may be in the past",
+   "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-18T14:32:00Z",
+   "summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+   "signals": [
+    "earnings"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-18T16:32:13Z"
+  },
+  {
+   "id": "43e61587af2d",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-18T14:04:00Z",
+   "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
+   "signals": [
+    "bank",
+    "savings"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-18T16:32:13Z"
+  },
   {
    "id": "b8b380ae58a8",
    "title": "Aughinish Alumina refinery posts $60.73m pre-tax loss",
