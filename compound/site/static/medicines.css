@@ -312,3 +312,98 @@
 .medicines-use-list summary { padding: .8rem; cursor: pointer; font-weight: 600; }
 .medicines-use-list ul { margin: 0 1rem 1rem; padding-left: 1rem; }
 .medicines-use-list li + li { margin-top: .45rem; }
+
+/* The Money Behind The Medicines */
+.medicines-kicker,
+.mt-kicker {
+  margin: 0 0 .5rem;
+  color: var(--health);
+  font-family: var(--sans);
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.mt-block {
+  margin: 2.5rem 0;
+  padding: clamp(1rem, 3vw, 1.75rem);
+  background: var(--health-soft);
+  border: 1px solid #cdd9d0;
+  border-radius: .75rem;
+}
+
+.mt-block h2 { margin-top: 0; }
+.mt-lede { max-width: 62ch; font-size: 1.08rem; }
+
+.mt-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13.5rem, 1fr));
+  gap: .75rem;
+  margin: 1.25rem 0;
+}
+
+.mt-card {
+  padding: .9rem 1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--mt-accent, var(--health));
+  border-radius: .5rem;
+}
+
+.mt-card h3 { margin: 0 0 .35rem; font-size: .95rem; font-family: var(--sans); }
+.mt-card p { margin: .15rem 0; }
+.mt-big { font-family: var(--serif); font-size: 1.9rem; line-height: 1.1; }
+.mt-big small { display: block; font-family: var(--sans); font-size: .8rem; color: var(--muted); }
+.mt-sub { display: flex; flex-direction: column; gap: .1rem; font-size: .85rem; color: var(--ink-2); }
+.mt-delta { font-weight: 700; }
+
+.mt-figure { margin: 1.25rem 0; padding: .75rem .75rem .5rem; background: var(--surface); border: 1px solid var(--line); border-radius: .5rem; }
+.mt-figure figcaption { font-weight: 700; margin-bottom: .25rem; }
+.mt-figure figcaption small { display: block; font-weight: 400; color: var(--muted); }
+.mt-chart { display: block; width: 100%; height: auto; }
+.mt-grid { stroke: #e3dfda; stroke-width: 1; }
+.mt-tick { stroke: #9b928d; }
+.mt-axis { fill: var(--muted); font: 11px var(--sans); }
+.mt-line { stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+.mt-legend { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; margin-top: .4rem; font-size: .85rem; color: var(--ink-2); }
+.mt-legend i { display: inline-block; width: .8rem; height: .8rem; margin-right: .35rem; border-radius: 50%; vertical-align: -.1rem; }
+
+.mt-table { margin: 1rem 0; }
+.mt-table summary { cursor: pointer; font-weight: 700; }
+.mt-scroll { max-height: 22rem; overflow: auto; margin-top: .6rem; }
+.mt-table table { border-collapse: collapse; width: 100%; font-size: .85rem; background: var(--surface); }
+.mt-table th, .mt-table td { padding: .35rem .6rem; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+.mt-table th:first-child { text-align: left; position: sticky; left: 0; background: var(--surface); }
+.mt-table thead th { position: sticky; top: 0; background: var(--health-soft); }
+.mt-note { max-width: 70ch; font-size: .85rem; color: var(--ink-2); }
+
+/* hub */
+.medicines-money {
+  margin: 1.75rem 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+.medicines-money .mt-figure { margin: 0; }
+.medicines-money-story h2 { margin-top: 0; }
+.medicines-money-story .mt-big { margin: .5rem 0; }
+.medicines-spend { margin: 1.75rem 0; }
+.medicines-spend-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr)); gap: 1rem; }
+.medicines-spend table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--line); border-radius: .5rem; font-size: .9rem; }
+.medicines-spend caption { text-align: left; font-weight: 700; padding: .5rem 0; }
+.medicines-spend th, .medicines-spend td { padding: .45rem .6rem; border-bottom: 1px solid var(--line); text-align: right; }
+.medicines-spend th:first-child, .medicines-spend td:first-child { text-align: left; }
+.medicines-spend thead th { background: var(--health-soft); font-size: .8rem; }
+.medicines-spend .mt-note { margin-top: .75rem; }
+
+@media (max-width: 760px) {
+  .medicines-money { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+  .mt-axis { font-size: 24px; }
+  .mt-line { stroke-width: 4; }
+  .mt-card h3 { margin-top: 0; }
+}

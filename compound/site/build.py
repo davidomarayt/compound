@@ -1085,6 +1085,13 @@ def article_context(env: Environment, settings: Settings, article: Article, prev
             body = render_earnings_dashboard(snapshot) + "\n" + price_panel + "\n" + body
         elif price_panel:
             body = price_panel + "\n" + body
+    if article.url.startswith(MEDICINES_HUB_URL):
+        from compound.site.medicine_trends import load_trends, medicine_block
+        trends = load_trends(settings.content_dir)
+        block = medicine_block(article.slug, article.medicine_index_name or article.title, trends) if trends else ""
+        if block:
+            marker = re.search(r"<h2 id=\"paying-for-it-in-ireland\"", body) or re.search(r"<h2 ", body)
+            body = body[:marker.start()] + block + body[marker.start():] if marker else body + block
     series = series_context(article, settings.content_dir)
     if article.series_id == "live-to-100":
         for block in ("figures", "horizon", "timeline"):
@@ -1933,8 +1940,12 @@ def build_site(settings: Settings) -> dict:
         for slug in guide.medicine_conditions:
             medicines_by_condition.setdefault(f"{CONDITIONS_URL}{slug}/", []).append(guide)
     if medicine_guides:
+        from compound.site.medicine_trends import hub_panels, load_rows, load_trends
+        trends = load_trends(settings.content_dir)
+        trend_rows = load_rows(settings.content_dir.parent / "data") if trends else []
         _write(out / MEDICINES_HUB_URL.strip("/") / "index.html",
                env.get_template("medicines.html").render(
+                   trends=trends, trend_panels=hub_panels(trends, trend_rows) if trends else {},
                    title="Common Medicines in Ireland", pillar="health",
                    medicines_hub_url=medicines_hub_url, guides=medicine_guides,
                    az_guides=sorted((guide for guide in medicine_guides if guide.medicine_index_name),
