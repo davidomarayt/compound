@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 862
+- Published editorial articles and guides: 863
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -121,7 +121,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 650
+## Wealth articles and guides — 651
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -336,6 +336,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [How to Maintain an Investment Portfolio in Ireland](https://compound.ie/wealth/maintain-investment-portfolio-ireland/)
 - [How to Start Investing in Ireland: A Beginner’s Guide](https://compound.ie/wealth/how-to-start-investing-in-ireland/)
 - [HPE’s flat quarterly cash flow included a larger contribution from asset sales](https://compound.ie/wealth/hpe-free-cash-flow-asset-sales/)
+- [I-RES REIT Takeover: Shareholders Back Barings' 136.51c Offer. What Happens Next?](https://compound.ie/news/ires-reit-takeover-barings-shareholder-vote-2026/)
 - [IBM Earnings: Stronger Cash Flow, but the Recovery Is Uneven](https://compound.ie/wealth/ibm-earnings-software-growth-cash-flow/)
 - [IDEXX's Recurring Diagnostics Engine Is Expanding. How Durable Is It?](https://compound.ie/wealth/idexx-recurring-diagnostics-growth-margin/)
 - [IES’ Data-Centre Backlog Doubled. Can It Fund a $691 Million Acquisition and Bigger Buyback?](https://compound.ie/wealth/ies-data-center-growth-acquisition-cash/)
