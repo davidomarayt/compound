@@ -16,3 +16,4 @@
 .pp-label{font-size:11.5px;font-weight:700;fill:var(--ink)}
 .pp-up{color:#1f6f43;font-weight:700}
 .pp-down{color:#a33b2a;font-weight:700}
+.fd-table-wrap:focus-visible{outline:3px solid var(--wealth);outline-offset:3px}

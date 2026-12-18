@@ -6,7 +6,7 @@
 <meta property="og:type" content="website"><meta property="og:title" content="CEO pay: highest-paid chief executives | Compound"><meta property="og:description" content="{{ hub.count }} chief executives ranked by total pay, from SEC filings."><meta property="og:url" content="{{ site_url }}{{ hub.url }}"><meta name="twitter:card" content="summary">
 <script type="application/ld+json">{{ schema|tojson }}</script>
 {% endblock %}
-{% block post_styles %}<link rel="stylesheet" href="/static/funding.css?v=4"><link rel="stylesheet" href="/static/people.css?v=2">{% endblock %}
+{% block post_styles %}<link rel="stylesheet" href="/static/funding.css?v=4"><link rel="stylesheet" href="/static/people.css?v=3">{% endblock %}
 {% block content %}
 <nav class="breadcrumbs fd-breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>CEO pay</span></nav>
 <article class="fd-page">
@@ -16,7 +16,7 @@
 {% if hub.pvp.count %}<nav class="fd-jump" aria-label="More"><a href="{{ hub.pvp.url }}">CEO pay vs performance: who delivered for shareholders? →</a></nav>{% endif %}
 <section class="fd-section" id="ranking"><h2>CEO pay ranked, latest fiscal year</h2>
 <div class="fd-bars" role="list">{% for p in hub.people[:15] %}<div class="fd-bar-row" role="listitem"><span class="fd-bar-name"><a href="{{ p.url }}">{{ p.name }}</a> <span class="fd-soft">{{ p.company }}</span></span><span class="fd-bar-track" aria-hidden="true"><span style="width:{{ (100 * p.latest.total / hub.people[0].latest.total)|round(1) }}%"></span></span><span class="fd-bar-value">{{ p.latest.total|usd_m }}</span></div>{% endfor %}</div>
-<div class="fd-table-wrap"><table class="fd-table"><thead><tr><th scope="col">#</th><th scope="col">Chief executive</th><th scope="col">Company</th><th scope="col">Year ended</th><th scope="col" class="num">Total pay</th><th scope="col" class="num">Salary</th></tr></thead><tbody>{% for p in hub.people %}<tr><td class="pp-rank">{{ p.rank }}</td><th scope="row"><a href="{{ p.url }}">{{ p.name }}</a></th><td>{{ p.company }}</td><td>{{ p.latest.fy_end|fy_label }}</td><td class="num">{{ p.latest.total|usd }}</td><td class="num">{% if p.latest.sct and p.latest.sct.salary is not none %}{{ p.latest.sct.salary|usd }}{% else %}–{% endif %}</td></tr>{% endfor %}</tbody></table></div>
+<div class="fd-table-wrap" tabindex="0" role="region" aria-label="CEO pay table, latest fiscal year"><table class="fd-table"><thead><tr><th scope="col">#</th><th scope="col">Chief executive</th><th scope="col">Company</th><th scope="col">Year ended</th><th scope="col" class="num">Total pay</th><th scope="col" class="num">Salary</th></tr></thead><tbody>{% for p in hub.people %}<tr><td class="pp-rank">{{ p.rank }}</td><th scope="row"><a href="{{ p.url }}">{{ p.name }}</a></th><td>{{ p.company }}</td><td>{{ p.latest.fy_end|fy_label }}</td><td class="num">{{ p.latest.total|usd }}</td><td class="num">{% if p.latest.sct and p.latest.sct.salary is not none %}{{ p.latest.sct.salary|usd }}{% else %}–{% endif %}</td></tr>{% endfor %}</tbody></table></div>
 <p class="fd-note">Total pay is the Summary Compensation Table figure, where stock awards are valued when granted, so one large award can lift a single year. It is not take-home pay.</p></section>
 <section class="fd-section"><h2>Frequently asked questions</h2>
 <div class="fd-faq">{% for q, a in hub.faqs %}<details{% if loop.first %} open{% endif %}><summary>{{ q }}</summary><p>{{ a }}</p></details>{% endfor %}</div></section>
