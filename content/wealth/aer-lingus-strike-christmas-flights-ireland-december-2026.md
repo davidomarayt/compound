@@ -1,17 +1,17 @@
 ---
-title: "Aer Lingus strike on 23 December: what is confirmed, and what you can claim"
-seo_title: "Aer Lingus Strike 23 December 2026: Your Rights and Refunds"
+title: "Aer Lingus Christmas strikes suspended: what it means for your flight, and your rights if it happens again"
+seo_title: "Aer Lingus Strike Suspended 23 and 26 December 2026: Your Flight"
 slug: "aer-lingus-strike-christmas-flights-ireland-december-2026"
 canonical_path: "/news/aer-lingus-strike-christmas-flights-ireland-december-2026/"
 pillar: wealth
 date: "2026-12-11"
-research_checked: "2026-12-16"
+research_checked: "2026-12-18"
 publication_status: published
 editorial_review_status: pending
 draft: false
 author: Compound
-summary: "Fórsa members at Aer Lingus have voted for a 12-hour strike on Wednesday 23 December. Here is what is confirmed, what is not, and what you can claim if your flight is cancelled."
-meta_description: "Aer Lingus cabin crew and office staff plan a 12-hour strike on 23 December 2026. What is confirmed, whether flights will be cancelled, and your refund and compensation rights."
+summary: "Fórsa has suspended the Aer Lingus strikes planned for 23 and 26 December after a deal at the Workplace Relations Commission removed compulsory redundancies. Your flight should operate as normal. Here is what changed, and your refund and compensation rights if a strike returns."
+meta_description: "Aer Lingus strikes planned for 23 and 26 December 2026 have been suspended after a WRC deal. What changed, what to check before you fly, and your refund rights if disruption returns."
 tags: [news, consumer-rights, aer-lingus, ireland, aviation, christmas-travel, flights, strike, forsa, siptu, jobs, company-news]
 hero_image_url: "https://commons.wikimedia.org/wiki/Special:FilePath/Aer_Lingus.A320.Dublin.JPG"
 hero_image_alt: "An Aer Lingus Airbus A320 parked at Terminal 2 at Dublin Airport."
@@ -19,6 +19,12 @@ hero_image_credit: "Ryan kirk, Wikimedia Commons, CC BY-SA 3.0; archival photogr
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Aer_Lingus.A320.Dublin.JPG"
 require_pinned_hero: true
 sources:
+  - title: "The Irish Times — Aer Lingus strikes suspended amid breakthrough in talks, 18 December 2026"
+    url: "https://www.irishtimes.com/business/2026/12/18/aer-lingus-strikes-suspended-amid-breakthrough-in-talks/"
+  - title: "Fórsa — Second Aer Lingus stoppage on St Stephen's Day, 16 December 2026"
+    url: "https://www.forsa.ie/second-aer-lingus-stoppage-on-st-stephens-day/"
+  - title: "Fórsa — Exploratory talks on Aer Lingus dispute, 17 December 2026"
+    url: "https://www.forsa.ie/exploratory-talks-on-aer-lingus-dispute/"
   - title: "RTÉ News — Fórsa members at Aer Lingus are planning to strike on 23 December, 16 December 2026"
     url: "https://www.rte.ie/news/ireland/2026/1216/1603047-aer-lingus-forsa/"
   - title: "The Irish Times — Aer Lingus strike to hit 20,000 Christmas travellers, 15 December 2026"
@@ -43,33 +49,39 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Aer_Lingus.A320.Dublin.JPG"
 ---
 
-**Fórsa members at Aer Lingus will strike for 12 hours, from 5am to 5pm on Wednesday 23 December, unless the dispute is settled first.** The action involves cabin crew and office-based staff. RTÉ reports that Aer Lingus has called it "cynical" and "unnecessary", and that it wants Fórsa to withdraw the strike and attend talks at the Workplace Relations Commission (WRC).
+**Fórsa has suspended the Aer Lingus strikes planned for Wednesday 23 December and Saturday 26 December 2026.** The Irish Times reports that the union's national secretary, Hazel Nolan, confirmed the suspension on Friday 18 December after 16 hours of talks at the Workplace Relations Commission (WRC). The airline took compulsory redundancies off the table, and the planned work-to-rule will not go ahead either.
 
-**As of 16 December, Aer Lingus has not announced that any flights are cancelled.** Check your booking before you travel. Your rights depend on what the airline does, and that is not yet known.
+**What this means for you:** the disruption that Aer Lingus warned about for those two days is no longer expected. We have not seen an Aer Lingus statement on flight schedules, so still check your flight status before you leave for the airport.
 
-## What is confirmed
+## What changed on 18 December
 
-| Question | Answer, as of 16 December 2026 |
+| Question | Answer, as of 18 December 2026 |
 | --- | --- |
-| Who is striking? | Fórsa members: cabin crew and office-based staff |
-| When? | Wednesday 23 December, 5am to 5pm (RTÉ) |
-| Why? | Compulsory redundancies. Aer Lingus said in July that up to 500 jobs could go as it cut flying capacity by 6% |
-| Ballot result | Fórsa's website carries the headline "backed industrial action by 97.9% margin"; The Irish Times says almost 98% |
-| Is there a way out? | Fórsa says it will withdraw the strike if Aer Lingus withdraws the threat of compulsory redundancies. Aer Lingus wants talks at the WRC |
-| How many travellers? | The Irish Times put the number at about 20,000 travellers on the day in its 15 December report, and cites an industry source for more than 20,000 a day across Christmas week |
+| Is the strike on? | No. Fórsa says it is "suspending the industrial action planned for December 23rd and 26th" (quoted by The Irish Times) |
+| Why was it suspended? | Aer Lingus withdrew the risk-of-compulsory-redundancy notice to 34 employees, and Fórsa dropped the threat of action |
+| What happens to the 34 staff? | Talks on retraining and redeploying them start under a framework agreed with the WRC, Aer Lingus said |
+| Is the dispute over? | Not fully. The airline is still seeking up to 500 job cuts to boost margins, according to The Irish Times, so the deal covers compulsory redundancies only |
+| Who was affected? | About 2,000 cabin crew and office staff were due to strike. The Irish Times put the travellers affected at nearly 25,000 on each day |
 
-On the redundancy numbers, RTÉ quotes Aer Lingus's Donal Moriarty saying that 47 head-office staff were told last week they were at risk, and that the figure has since fallen to 34 and could fall further. Fórsa says it believes compulsory redundancies can be reduced to zero.
+Before the deal, Fórsa had notified a 12-hour stoppage from 5am to 5pm on 23 December and a 14-hour stoppage from 5am to 7pm on 26 December, plus work-to-rule from 23 December. Both are now suspended. The ballot covered just over 2,000 members, with more than 97% voting for action on an 85.2% turnout, according to Fórsa.
 
-The Irish Times also reports that a work-to-rule begins on the same day. We have not been able to confirm from a union or airline source how a work-to-rule would affect passengers, so we have not assumed it would cause cancellations.
+On the redundancy numbers, RTÉ quoted Aer Lingus's Donal Moriarty on 16 December saying that 47 head-office staff had been told they were at risk and that the figure had fallen to 34.
 
-## Will your flight be cancelled?
+## What to do if you are flying with Aer Lingus this Christmas
 
-Nobody can say yet. A 12-hour stoppage in the middle of one of the busiest travel days of the year is likely to cause disruption, RTÉ reports, but Aer Lingus has not said which flights will operate. If you are booked on 23 December, or on a connecting journey that day:
+1. **Keep your booking as it is.** There is no reason to rebook or buy a new ticket because of the strike.
+2. **Check your flight status** on the morning you travel. Other things, such as weather, can still cause delays.
+3. **Check your email and phone number on the booking**, so the airline can reach you if anything changes.
+4. **If you already paid to change or cancel a flight because of the strike,** keep the receipts and ask Aer Lingus whether it will reverse the charge. We have not verified whether it will.
+
+## If a strike returns: will your flight be cancelled?
+
+If a future strike is called, the rules below apply. Aer Lingus has to say which flights it will cancel or rebook, and you should:
 
 1. **Check that your email and phone number on the booking are correct**, so the airline can reach you.
-2. **Check your flight status** before you leave for the airport, and again on the morning of the 22nd and 23rd.
+2. **Check your flight status** before you leave for the airport.
 3. **Keep every receipt** for meals, transport or accommodation if your journey is disrupted.
-4. **Do not pay to change your flight on a guess.** If Aer Lingus cancels it, you will have a right to a refund or rerouting without paying a change fee. If it does not, you may lose the money.
+4. **Do not pay to change your flight on a guess.** If Aer Lingus cancels it, you will have a right to a refund or rerouting without paying a change fee.
 
 ## What you are entitled to if Aer Lingus cancels
 
@@ -95,8 +107,8 @@ Separately from the strike, Aer Lingus has said six routes from Cork will not op
 
 ## What happens next
 
-The first thing to watch is whether the two sides meet at the WRC before 23 December. If Aer Lingus pulls the threat of compulsory redundancies, Fórsa says it will pull the strike. Otherwise, expect Aer Lingus to announce which flights it will cancel or rebook.
+The 34 staff at risk now move to retraining and redeployment talks under the WRC framework. The wider restructuring continues: The Irish Times reports that Aer Lingus is still seeking up to 500 job cuts, so further disputes are possible. We will update this page if a new strike is called.
 
 ---
 
-*Update, 16 December 2026: replaces the 11 December version, which said the ballot had not yet closed. Updated with the ballot result, the confirmed strike date and passengers' rights. We will update again if the strike is called off or Aer Lingus announces cancellations.*
+*Update, 18 December 2026: the strikes planned for 23 and 26 December have been suspended after a WRC deal. This replaces the 16 December version, which said the 23 December strike was on. Sources for the change: The Irish Times (18 December) and Fórsa's website (16 and 17 December).*
