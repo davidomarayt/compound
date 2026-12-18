@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 886
+- Published editorial articles and guides: 887
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -139,7 +139,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 655
+## Wealth articles and guides — 656
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -781,6 +781,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Why a €55m EU project can mean €1m for its Irish lead](https://compound.ie/wealth/eu-research-project-budgets-irish-share/)
 - [Why CrossLab earns almost half of Agilent’s segment profit](https://compound.ie/wealth/agilent-crosslab-share-of-operating-profit/)
 - [Why HP’s printers earned more than twice as much as its PCs](https://compound.ie/wealth/hp-printing-pc-profit-mix/)
+- [Why Nike's stock is down 82% since 2021: the numbers behind the downfall](https://compound.ie/wealth/nike-downfall-why-share-price-fell/)
 - [Why Revolut’s Lithuanian credit card discount can outlast its December campaign](https://compound.ie/wealth/revolut-lithuania-credit-card-pricing/)
 - [Why Some of Lilly's 2026 Deals Hit Its Adjusted EPS and Bigger Ones Did Not](https://compound.ie/wealth/lilly-deal-charges-earnings/)
 - [Why SpaceX’s Lenders Reportedly Want Its AI Chips to Stay on Earth](https://compound.ie/news/spacex-gpu-financing-orbit-collateral/)
