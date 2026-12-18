@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 887 published articles and guides, 69 tools,
+**Included:** 888 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -60,6 +60,7 @@ For the complete register (including 510+ company profiles), open
 - [Anthropic IPO Opens at $111.50. Here’s the ANT Lock-Up Release Schedule](https://compound.ie/news/anthropic-ipo-lockup-release-schedule/) — **Wealth**
 - [Anthropic IPO: $83 Offer, $111.50 Opening and $97.17 First Close](https://compound.ie/news/anthropic-ipo-pricing-nasdaq/) — **Wealth**
 - [Anthropic Lets Customers Pay for Claude Usage Inside Other Apps. Who Keeps the Margin?](https://compound.ie/wealth/anthropic-linked-billing-api-customer-pays-agent-economics/) — **Wealth**
+- [Anthropic Market Cap Tops $2 Trillion. What Would It Take to Reach $10 Trillion?](https://compound.ie/news/anthropic-10-trillion-market-cap-what-it-would-take/) — **Wealth**
 - [Anthropic Opens Its Internal Risk Review: How Investors Can Assess the Disclosure](https://compound.ie/wealth/anthropic-risk-review-disclosure-governance/) — **Wealth**
 - [Anthropic Rebuilt Its Messages API in Rust: What a 70% CPU Cut Does, and Does Not, Mean for ANT](https://compound.ie/wealth/anthropic-messages-api-rust-migration-serving-cost-economics/) — **Wealth**
 - [Anthropic retired Claude Sonnet 4.5 yesterday. Why the cheaper replacement is not a third cheaper](https://compound.ie/wealth/anthropic-sonnet-4-5-retirement-migration-economics/) — **Wealth**
