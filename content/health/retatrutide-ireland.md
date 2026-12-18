@@ -10,13 +10,15 @@ research_checked: 2026-12-07
 editorial_review_status: pending
 summary: 'Retatrutide is not approved in Ireland. Lilly’s new head-to-head TRIUMPH-5 study reports 25.7% average weight loss versus 20.3% with tirzepatide at 80 weeks under continued-treatment assumptions. Read the approval status, trial evidence and safety findings.'
 meta_description: 'Is retatrutide available in Ireland? Not yet: it is unapproved, with no official Irish price. See Phase 3 results, side effects and the Mounjaro comparison.'
-tags: [retatrutide, glp-1, mounjaro, wegovy, ozempic, obesity, weight-loss, medicines, ireland]
+tags: [retatrutide, glp-1, mounjaro, wegovy, ozempic, obesity, weight-loss, medicines, ireland, peptides]
 hero_image_url: https://images.pexels.com/photos/7659869/pexels-photo-7659869.jpeg?auto=compress&cs=tinysrgb&w=1600
 hero_image_alt: 'A clinician holding a clipboard during a patient consultation.'
 hero_image_credit: 'Thirdman on Pexels, Pexels License. Illustrative consultation photograph, April 2021.'
 hero_image_source: https://www.pexels.com/photo/doctor-consulting-a-patient-7659869/
 require_pinned_hero: true
 sources:
+- title: 'The Journal Investigates | Black market weight-loss jab sold in Ireland, HPRA statements, 15 December 2026'
+  url: https://www.thejournal.ie/investigates-unapproved-weight-loss-drug-social-media-regulator-crackdown-7250451-Dec2026/
 - title: 'Eli Lilly TRIUMPH-5 head-to-head topline results, 7 December 2026'
   url: https://www.prnewswire.com/news-releases/lillys-retatrutide-is-the-first-therapy-to-deliver-superior-weight-loss-vs-zepbound-tirzepatide-in-head-to-head-phase-3-trial-302958333.html
 - title: 'Eli Lilly on investigational status and the three receptor targets'
@@ -167,6 +169,8 @@ The peer-reviewed knee osteoarthritis paper reported more serious adverse events
 ### What about online “research peptide” vials?
 
 A label saying “research use only” provides no assurance that a vial contains what it claims or is suitable for injection. The active ingredient, strength and sterility can be uncertain. The HPRA warns against buying prescription medicines online and provides an official route to report suspected illegal supply. If you have already used an unregulated product and are concerned about symptoms, contact a healthcare professional and tell them what you took. [HPRA advice and reporting](https://www.hpra.ie/safety-information/how-we-monitor-safety/medicines/dangers-of-buying-prescription-medicines-online) · [Lilly safety statement](https://www.lilly.com/news/stories/what-to-know-about-retatrutide)
+
+In December 2026 an HPRA spokesperson told The Journal that "any retatrutide products offered online to the public are unauthorised, illegally supplied". Laboratory analysis found a substance consistent with retatrutide in some seized samples, but the HPRA said "it is not possible to determine what other substances these falsified products may contain". [The Journal](https://www.thejournal.ie/investigates-unapproved-weight-loss-drug-social-media-regulator-crackdown-7250451-Dec2026/) For the wider rules, see [Are peptides legal in Ireland?](/peptides/are-peptides-legal-in-ireland/) and the [peptides research library](/peptides/).
 
 ## What to watch next {#what-to-watch}
 

@@ -8,7 +8,7 @@ research_checked: '2026-11-20'
 editorial_review_status: pending
 summary: "Check the reason for treatment, the follow-up plan and where to find Irish cost, coverage and side-effect information."
 meta_description: "Check the reason for treatment, the follow-up plan and where to find Irish cost, coverage and side-effect information."
-tags: [medicines, glp-1, tirzepatide]
+tags: [medicines, glp-1, tirzepatide, peptides]
 image: /static/images/evergreen/tirzepatide-guide.jpg
 image_alt: 'Mounjaro KwikPen containing tirzepatide'
 image_credit: 'Raimond Spekking · Wikimedia Commons · CC BY-SA 4.0 · cropped'
@@ -59,6 +59,9 @@ GIP and GLP-1 are signals released after food intake. Tirzepatide can activate b
 Bring why it was started, the exact product, any changes to the prescription and the timing of appetite or gastrointestinal symptoms. If you take insulin or another drug that can lower glucose, ask how the treatment plan deals with low readings. Tell the team about persistent vomiting or difficulty drinking, and about upcoming procedures involving deep sedation or anaesthesia. Severe persistent abdominal pain warrants urgent assessment. [EMA Mounjaro information](https://www.ema.europa.eu/en/documents/product-information/mounjaro-epar-product-information_en.pdf)
 
 If comparing with another product or changing treatment, check whether the plan refers to [semaglutide](/health/medicines/semaglutide/) or [liraglutide](/health/medicines/liraglutide/). These products have their own formulations, schedules and review points.
+
+
+**Part of the peptides library:** Tirzepatide is a peptide medicine. See how it compares with the unapproved peptides sold online in Compound's [peptides research library](/peptides/), and which [peptides for weight loss](/peptides/peptides-for-weight-loss/) are authorised in Ireland.
 
 ## Read more on Compound Health
 

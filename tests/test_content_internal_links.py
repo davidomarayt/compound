@@ -21,7 +21,7 @@ GENERATED_HUBS = {
     "/", "/finance/", "/search/", "/tools/", "/news/", "/pia/", "/pia/providers/",
     "/wealth/earnings/", "/stocks/", "/companies/", "/life/", "/health/", "/sport/",
     "/health/medicines/", "/wheres-my-money/", "/wealth/",
-    "/compound-interest-calculator/", "/bmi-calculator/",
+    "/compound-interest-calculator/", "/bmi-calculator/", "/peptides/",
 }
 GENERATED_HUBS.update(f'/sport/{category["slug"]}/' for category in SPORT_CATEGORIES)
 GENERATED_PREFIXES = ("/funding/", "/sport/prize-money/", "/stocks/", "/companies/", "/health/", "/pia/", "/wheres-my-money/")

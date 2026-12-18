@@ -8,7 +8,7 @@ research_checked: '2026-11-20'
 editorial_review_status: pending
 summary: "Compare the brand, form and approved use on your pack, then check the separate Irish guides to price and coverage."
 meta_description: "Compare the brand, form and approved use on your pack, then check the separate Irish guides to price and coverage."
-tags: [medicines, glp-1, semaglutide]
+tags: [medicines, glp-1, semaglutide, peptides]
 image: /static/images/evergreen/semaglutide-guide.jpg
 image_alt: 'Ozempic semaglutide injection pen'
 image_credit: 'Dennis Sylvester Hurd, 2024 · CC0 1.0 · cropped'
@@ -73,6 +73,9 @@ A trial of injectable semaglutide for weight management answers a different ques
 Bring the brand, device or tablet, why it was started and dates of any recent changes. For the oral form, describe how you take it in practice. That gives the pharmacist a chance to discuss absorption and other medicines you take at the same time. Mention insulin or other diabetes drugs that could contribute to low glucose, persistent vomiting or difficulty keeping fluids down, and any upcoming procedure involving anaesthesia or deep sedation. [EMA Wegovy information](https://www.ema.europa.eu/en/documents/product-information/wegovy-epar-product-information_en.pdf)
 
 Read the [oral GLP-1 comparison](/health/oral-glp-1-medicines-ireland/) for more on the different formulations. Ask the prescriber or pharmacist about the current supply and instructions before making any change.
+
+
+**Part of the peptides library:** Semaglutide is a peptide medicine. See how it compares with the unapproved peptides sold online in Compound's [peptides research library](/peptides/), and which [peptides for weight loss](/peptides/peptides-for-weight-loss/) are authorised in Ireland.
 
 ## Read more on Compound Health
 
