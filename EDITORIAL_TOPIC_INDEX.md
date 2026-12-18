@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 879 published articles and guides, 69 tools,
+**Included:** 886 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -76,6 +76,7 @@ For the complete register (including 510+ company profiles), open
 - [Anthropic’s $80.7 Billion Loss: The Real Question Is the IPO Price](https://compound.ie/wealth/anthropic-loss-ipo-valuation/) — **Wealth**
 - [Anthropic’s Encryption Breakthrough: What Claude Discovered and Why It Matters](https://compound.ie/news/anthropic-encryption-breakthrough/) — **Wealth**
 - [Antifungal medicines: is the infection on skin, nails or in the mouth?](https://compound.ie/health/medicines/antifungal-medicines/) — **Health**
+- [AOD-9604 in Ireland: the "fat-burning" growth hormone fragment](https://compound.ie/peptides/aod-9604/) — **Health**
 - [Apple Stock Guide: iPhone, Services, Buybacks and Valuation](https://compound.ie/wealth/apple-iphone-services-profit-2026/) — **Wealth**
 - [Apple's earnings growth: what remains after the tariff-refund boost?](https://compound.ie/wealth/apple-earnings-tariff-refunds-services/) — **Wealth**
 - [Apple’s $39.9 Billion Vendor Receivables: How Much Sits With Two Manufacturers?](https://compound.ie/wealth/apple-vendor-receivables-concentration/) — **Wealth**
@@ -122,6 +123,7 @@ For the complete register (including 510+ company profiles), open
 - [Buying a Home in Ireland 101: A Complete Step-by-Step Guide](https://compound.ie/wealth/buying-a-home-in-ireland/) — **Wealth**
 - [Buying a Home in Ireland: Budget, Deposit and Upfront Costs](https://compound.ie/wealth/buying-home-budget-deposit-ireland/) — **Wealth**
 - [ByteDance's Reported $400 Billion Buyback Is a Liquidity Deal, Not an IPO](https://compound.ie/wealth/bytedance-400-billion-buyback-private-ipo-liquidity/) — **Wealth**
+- [CagriSema in Ireland: what the trials show and when it could arrive](https://compound.ie/peptides/cagrisema/) — **Health**
 - [Can cetirizine make me drowsy?](https://compound.ie/health/medicines/cetirizine/) — **Health**
 - [Can diazepam still affect me the next morning?](https://compound.ie/health/medicines/diazepam/) — **Health**
 - [Can Embecta pay down its debt while earnings fall?](https://compound.ie/wealth/embecta-debt-paydown-earnings-guidance/) — **Wealth**
@@ -207,6 +209,7 @@ For the complete register (including 510+ company profiles), open
 - [Employment Permits Portal Still Offline: What Applicants Can Do Now](https://compound.ie/news/ireland-employment-permits-portal-outage-2026/) — **Wealth**
 - [Energy Affordability Plan: What Households Get Now and What Is Still a Promise](https://compound.ie/news/ireland-energy-affordability-action-plan-2026/) — **Wealth**
 - [Epic Drops Blueprints From Unreal Engine 6: Who Pays for the AI Migration?](https://compound.ie/wealth/epic-games-unreal-engine-6-blueprints-ai-conversion-economics/) — **Wealth**
+- [Epitalon in Ireland: the "longevity" peptide and the thin human evidence](https://compound.ie/peptides/epitalon/) — **Health**
 - [Escitalopram: what changes should I report in the first weeks?](https://compound.ie/health/medicines/escitalopram/) — **Health**
 - [EU Parliament votes to soften the 2035 combustion car phase-out. What actually changes?](https://compound.ie/news/eu-parliament-vote-2035-combustion-car-phase-out/) — **Wealth**
 - [EU Rwanda Deportation Centre: What Will the Return Hub Actually Cost?](https://compound.ie/news/eu-rwanda-deportation-centre-cost-2026/) — **Wealth**
@@ -408,6 +411,7 @@ For the complete register (including 510+ company profiles), open
 - [Lilly's $30 Billion Buyback Is a Ceiling, Not a Promise. The 15% Dividend Rise Is the Real Commitment](https://compound.ie/wealth/lilly-dividend-increase-30-billion-buyback/) — **Wealth**
 - [Lilly’s $15.1 Billion Prepaid Tax Asset Is Not Spare Cash](https://compound.ie/wealth/lilly-prepaid-taxes-liquidity/) — **Wealth**
 - [Lilly’s METiS deal: read beyond the $1.1 billion headline](https://compound.ie/wealth/eli-lilly-metis-drug-delivery-deal/) — **Wealth**
+- [Lipfendra in Ireland: the first cholesterol pill that works like Repatha](https://compound.ie/peptides/lipfendra/) — **Health**
 - [Liraglutide and Saxenda: which product have I been prescribed?](https://compound.ie/health/medicines/liraglutide/) — **Health**
 - [Lithium blood tests: why does the time of my last dose matter?](https://compound.ie/health/medicines/lithium/) — **Health**
 - [LIV Golf bankruptcy: Dustin Johnson claims $42.8m as players file for unpaid contracts](https://compound.ie/sport/golf/liv-golf-bankruptcy-player-claims-dustin-johnson/) — **Sport**
@@ -472,6 +476,7 @@ For the complete register (including 510+ company profiles), open
 - [Mortgage Protection and Drawdown in Ireland: Final Approval Checklist](https://compound.ie/wealth/mortgage-protection-drawdown-ireland/) — **Wealth**
 - [Mortgage Protection Insurance in Ireland: The Complete 2026 Guide](https://compound.ie/wealth/mortgage-protection-insurance-ireland/) — **Wealth**
 - [Motor tax disc being scrapped in Ireland: do you still need to display it?](https://compound.ie/news/motor-tax-disc-abolished-ireland/) — **Wealth**
+- [MOTS-c in Ireland: the "exercise in a vial" peptide and what is known](https://compound.ie/peptides/mots-c/) — **Health**
 - [Mounjaro in Ireland: what should I ask before starting tirzepatide?](https://compound.ie/health/medicines/tirzepatide/) — **Health**
 - [Mr Price fined over missing unit prices: how to use the per-kilo price this Christmas](https://compound.ie/news/unit-pricing-ireland-mr-price-fine-shoppers/) — **Wealth**
 - [MyFutureFund vs a private pension in Ireland: how auto-enrolment compares](https://compound.ie/wealth/myfuturefund-vs-private-pension-ireland/) — **Wealth**
@@ -584,6 +589,7 @@ For the complete register (including 510+ company profiles), open
 - [Probate in Ireland: The Complete Guide](https://compound.ie/wealth/probate-ireland/) — **Wealth**
 - [Protected Structures & Architectural Conservation Areas: Planning Rules in Ireland](https://compound.ie/wealth/protected-structures-aca-planning-ireland/) — **Wealth**
 - [PRSI Rises Today: What the 1 October 2026 Increase Costs You](https://compound.ie/news/prsi-increase-october-2026/) — **Wealth**
+- [PT-141 (bremelanotide) in Ireland: a US libido drug, not authorised here](https://compound.ie/peptides/pt-141/) — **Health**
 - [Public Sector Pay Deal 2026-2029: What You Get and When It Will Be Paid](https://compound.ie/wealth/ireland-public-sector-strike-pay-deal-budget-2027/) — **Wealth**
 - [R132 traffic changes due as €15m Julianstown and Stamullen water project starts](https://compound.ie/news/julianstown-stamullen-water-main-r132-works/) — **Wealth**
 - [Ralph Lauren’s Gross Margin Rose 6.2 Points. Is Full-Price Demand Doing the Work?](https://compound.ie/wealth/ralph-lauren-full-price-margin/) — **Wealth**
@@ -625,6 +631,7 @@ For the complete register (including 510+ company profiles), open
 - [Self-Employed Tax in Ireland 2026: Income Tax, USC, PRSI and What to Set Aside](https://compound.ie/wealth/self-employed-tax-ireland-2026-guide/) — **Wealth**
 - [Semax and Selank nasal sprays: evidence, FDA review and legal status in Ireland](https://compound.ie/peptides/semax-selank/) — **Health**
 - [Sequential combined HRT: what should I put on my calendar?](https://compound.ie/health/medicines/sequential-combined-hormone-replacement-therapy/) — **Health**
+- [Sermorelin in Ireland: a growth hormone peptide with an old medical past](https://compound.ie/peptides/sermorelin/) — **Health**
 - [Shares, ETFs and Funds in Ireland: What Is the Difference?](https://compound.ie/wealth/shares-etfs-funds-ireland/) — **Wealth**
 - [Sheds, Garden Rooms & Home Offices: Planning Permission in Ireland](https://compound.ie/wealth/sheds-garden-rooms-home-offices-planning-ireland/) — **Wealth**
 - [Shopify merchants sold $119 billion. How much cash reached Shopify?](https://compound.ie/wealth/shopify-merchant-sales-cash-flow/) — **Wealth**

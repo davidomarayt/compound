@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 879
+- Published editorial articles and guides: 886
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -18,7 +18,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - Private-company directory profiles: 12
 - Draft or unpublished editorial files: 4
 
-## Health articles and guides — 111
+## Health articles and guides — 118
 
 - [After a steroid injection, what should I record about my joint?](https://compound.ie/health/medicines/steroid-injections/)
 - [Am I taking two NSAID painkillers without realising it?](https://compound.ie/health/medicines/nsaids/)
@@ -27,10 +27,12 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Amlodipine and swollen ankles: what should I tell my GP?](https://compound.ie/health/medicines/amlodipine/)
 - [Amoxicillin and penicillin allergy: what should I tell my prescriber?](https://compound.ie/health/medicines/amoxicillin/)
 - [Antifungal medicines: is the infection on skin, nails or in the mouth?](https://compound.ie/health/medicines/antifungal-medicines/)
+- [AOD-9604 in Ireland: the "fat-burning" growth hormone fragment](https://compound.ie/peptides/aod-9604/)
 - [Approved peptide medicines in Ireland: the full list and what the State spends](https://compound.ie/peptides/approved-peptide-medicines-ireland/)
 - [Are peptides legal in Ireland? What the HPRA says](https://compound.ie/peptides/are-peptides-legal-in-ireland/)
 - [BPC-157 in Ireland: what the evidence shows, legal status and risks](https://compound.ie/peptides/bpc-157/)
 - [Budget 2027 gives health €29.1bn. So why aren’t Mounjaro and Wegovy funded for obesity?](https://compound.ie/news/budget-2027-obesity-mounjaro-wegovy-ireland/)
+- [CagriSema in Ireland: what the trials show and when it could arrive](https://compound.ie/peptides/cagrisema/)
 - [Can cetirizine make me drowsy?](https://compound.ie/health/medicines/cetirizine/)
 - [Can diazepam still affect me the next morning?](https://compound.ie/health/medicines/diazepam/)
 - [Can I take ibuprofen with my other medicines?](https://compound.ie/health/medicines/ibuprofen/)
@@ -39,6 +41,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Creatine in Ireland: what it does, how to take it and what to watch](https://compound.ie/health/creatine-benefits-dosage-safety-ireland/)
 - [Does my codeine medicine also contain paracetamol?](https://compound.ie/health/medicines/codeine/)
 - [Does my cold or flu medicine already contain paracetamol?](https://compound.ie/health/medicines/paracetamol/)
+- [Epitalon in Ireland: the "longevity" peptide and the thin human evidence](https://compound.ie/peptides/epitalon/)
 - [Escitalopram: what changes should I report in the first weeks?](https://compound.ie/health/medicines/escitalopram/)
 - [Ferrous fumarate: which iron blood test am I looking at?](https://compound.ie/health/medicines/ferrous-fumarate/)
 - [Furosemide: what should I track besides passing more urine?](https://compound.ie/health/medicines/furosemide/)
@@ -67,6 +70,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Ireland to Ban Loyalty-Card Alcohol Discounts: What Changes From March 2028](https://compound.ie/news/alcohol-loyalty-card-discounts-ban-ireland-2028/)
 - [Is orforglipron (Foundayo) available in Ireland?](https://compound.ie/health/medicines/orforglipron/)
 - [Lansoprazole: what if my capsule or tablet looks different?](https://compound.ie/health/medicines/lansoprazole/)
+- [Lipfendra in Ireland: the first cholesterol pill that works like Repatha](https://compound.ie/peptides/lipfendra/)
 - [Liraglutide and Saxenda: which product have I been prescribed?](https://compound.ie/health/medicines/liraglutide/)
 - [Lithium blood tests: why does the time of my last dose matter?](https://compound.ie/health/medicines/lithium/)
 - [Live to 100: What a 100-Year Life Would Really Mean in Ireland](https://compound.ie/live-to-100/)
@@ -75,6 +79,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Melanotan 2 in Ireland: why the HPRA warns against tanning injections and nasal sprays](https://compound.ie/peptides/melanotan/)
 - [Metformin: do I have standard or slow-release tablets?](https://compound.ie/health/medicines/metformin/)
 - [Mirtazapine: why track sleep, appetite and mood separately?](https://compound.ie/health/medicines/mirtazapine/)
+- [MOTS-c in Ireland: the "exercise in a vial" peptide and what is known](https://compound.ie/peptides/mots-c/)
 - [Mounjaro in Ireland: what should I ask before starting tirzepatide?](https://compound.ie/health/medicines/tirzepatide/)
 - [Oestrogen HRT: what changes between a patch, gel, spray and tablet?](https://compound.ie/health/medicines/oestrogen-tablets-patches-gel-spray/)
 - [Only about 3 in 10 HSE healthcare workers have had the flu vaccine. What does the evidence say?](https://compound.ie/news/healthcare-workers-flu-vaccine-uptake-ireland-evidence/)
@@ -85,10 +90,12 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Pregabalin: what should I record before a review?](https://compound.ie/health/medicines/pregabalin/)
 - [Pregnancy week by week in Ireland: GP, hospital and scan schedule](https://compound.ie/health/pregnancy-week-by-week-ireland-appointments/)
 - [Prescription opioid use rises more than 10% under Ireland's medical card scheme](https://compound.ie/news/prescription-opioid-use-ireland-gms-2026/)
+- [PT-141 (bremelanotide) in Ireland: a US libido drug, not authorised here](https://compound.ie/peptides/pt-141/)
 - [Retatrutide beats Zepbound in Phase 3 trial: Lilly reports 25.7% average weight loss](https://compound.ie/news/retatrutide-vs-zepbound-triumph-5-results/)
 - [Retatrutide in Ireland: approval, Phase 3 results and side effects](https://compound.ie/health/retatrutide-ireland/)
 - [Semax and Selank nasal sprays: evidence, FDA review and legal status in Ireland](https://compound.ie/peptides/semax-selank/)
 - [Sequential combined HRT: what should I put on my calendar?](https://compound.ie/health/medicines/sequential-combined-hormone-replacement-therapy/)
+- [Sermorelin in Ireland: a growth hormone peptide with an old medical past](https://compound.ie/peptides/sermorelin/)
 - [Standard drinks in Ireland: what a pint, glass of wine and spirit actually count as](https://compound.ie/health/standard-drinks-ireland-pints-wine-spirits/)
 - [Statins: what does a change in my cholesterol result tell me?](https://compound.ie/health/medicines/statins/)
 - [Steroid inhalers: which device is part of my regular asthma plan?](https://compound.ie/health/medicines/steroid-inhalers/)
