@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-18",
+  "timezone": "Europe/Dublin",
+  "cap": 5,
+  "articles": [
+    {
+      "title": "I-RES REIT Takeover: Shareholders Back Barings' 136.51c Offer. What Happens Next?",
+      "canonical_url": "https://compound.ie/news/ires-reit-takeover-barings-shareholder-vote-2026/",
+      "kind": "news",
+      "trigger": "https://www.independent.ie/business/irish-business/shareholders-vote-to-back-ires-reit-takeover/a/166480296.html",
+      "sources": [
+        "https://www.finanznachrichten.de/nachrichten-2026-12/70426971-results-of-scheme-meeting-and-egm-015.htm",
+        "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/recommended-cash-offer-for-irish-residential-properties-reit-plc/70480526",
+        "https://www.eqs-news.com/news/uk-regulatory/publication-of-scheme-document/1bb98fae-dc06-4663-8a3e-ece0a17880bc_en",
+        "https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/how-to-calculate-cgt.aspx",
+        "https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/when-and-how-do-you-pay-and-file-cgt.aspx",
+        "https://www.revenue.ie/en/companies-and-charities/dividend-withholding-tax/index.aspx"
+      ],
+      "search_queries_checked": [
+        "ires reit (suggests: takeover, barings, offer, sale, shareholders, owner)",
+        "ires reit takeover (suggests: takeover agreement, owner)",
+        "ires reit barings offer (suggests: baring acquisition offer)"
+      ],
+      "claim_check": "136.51c offer, 2.09c dividend, 138.6c total, ~EUR731m, 30.8% premium to 106.0c undisturbed (25 Sep), EPRA NTA 138.6c at 30 Jun, 23.5% pre-offer discount, 3,611 units valued EUR1,277m, standalone intention: Rule 2.7 announcement 9 Nov. Dividend record 11 Dec, ex 10 Dec, paid ~14 Jan 2027; timetable D+4/D+5/D+6, payment within 14 days, end date 15 Apr 2027: scheme document announcement 24 Nov. Votes 223,462,205 for / 36,000 against, 42.61% of 524,442,218 scheme shares, EGM 99.98%, January 2027 hearing application: results announcement 18 Dec. CGT 31% from 7 Oct 2026, EUR1,270 exemption, payment deadlines: Revenue CGT pages. DWT 25%: Revenue DWT page. Euro examples own arithmetic, re-run in Python.",
+      "cover": "Commons File:Sandyford_apts_1.jpg, LynxesDesmond, CC0, taken 11 Dec 2023, 4032x3024 original, landscape, not used elsewhere in repo; looked at before pinning; alt text says illustrative, not confirmed I-RES building",
+      "pr": null,
+      "commit": null,
+      "live_verified": false
+    }
+  ],
+  "runs": [
+    {
+      "run": "08:31",
+      "published": 0,
+      "note": "No ledger written by that run; no scanner PR found for 18 Dec."
+    },
+    {
+      "run": "12:31",
+      "published": 0,
+      "note": "No ledger written by that run; no scanner PR found for 18 Dec."
+    },
+    {
+      "run": "16:31",
+      "published": 1,
+      "note": "Shortlist was 4h stale (last update 12:37 UTC); dispatched scanner by hand at 16:31 UTC, refreshed 16:32 UTC. Rejected: Central Bank Quarterly Bulletin real incomes and data-centre value (already folded into corp-tax canonical 18 Dec; data-centre electricity canonical exists), tax credit 4-year deadline (existing PAYE refunds canonical covers 2022 deadline), Dealz/Poundland (rejected twice for weak Irish demand), ECB policymakers/wage tracker/other decisions (ECB hike covered 17 Dec; no household angle), Flogas and motor tax disc (already published), Aughinish loss, Titanic Belfast, Russian/Japan/BoE rates, triple lock, UK and US domestic stories, MarketWatch analyst opinion, Micron (company task covered 18 Dec), sport items (no checkable money)."
+    }
+  ]
+}
