@@ -1397,6 +1397,13 @@ def build_site(settings: Settings) -> dict:
         if target not in known_urls:
             raise ValueError(f"merged_into target is not a published article: {target}")
         _write(out / old_url.strip("/") / "index.html", _redirect_html(target, settings.site_base_url))
+    # Condition guides retired into another guide (``merged:`` in health-conditions.yml).
+    conditions_yml = settings.content_dir / "health-conditions.yml"
+    if conditions_yml.is_file():
+        merged_guides = (yaml.safe_load(conditions_yml.read_text(encoding="utf-8")) or {}).get("merged") or {}
+        for old_slug, new_slug in merged_guides.items():
+            _write(out / "health" / "conditions" / old_slug / "index.html",
+                   _redirect_html(f"{CONDITIONS_URL}{new_slug}/", settings.site_base_url))
     for article in articles:
         generate_discover_images(article, out)
 

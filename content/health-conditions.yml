@@ -2311,6 +2311,8 @@ evidence:
     locator: Page 40, symptoms reported by menopause phase
     measure: prevalence
     label: Symptoms reported in the menopause survey
+merged:
+  womens-health-a-z: womens-health
 guides:
   asthma:
     reader_question:
@@ -2354,6 +2356,8 @@ guides:
       Peak flow test: /health/conditions/peak-flow-test/
       Salbutamol inhaler guide: /health/medicines/salbutamol/
   high-blood-pressure-hypertension:
+    irish_access:
+    - "Blood pressure medicines are prescribed, so the usual Irish payment rules apply. If you pay more than €80 a month for approved prescribed medicines for you or your family, you can apply for a Drugs Payment Scheme card so the monthly cost stops at €80. A medical card holder pays a prescription charge of €1.50 per item, up to €15 a month, or €1 per item, up to €10 a month, if aged 70 or over."
     reader_question:
       heading: What should my home blood pressure record include?
       answer: Ask your practice to show you the cuff position and tell you which times and how many days to record. For each
@@ -2634,6 +2638,8 @@ guides:
     links:
       Ireland’s sepsis strategy and warning signs: /news/ireland-sepsis-strategy-warning-signs-2026/
   copd:
+    irish_access:
+    - "Medicines prescribed for COPD, such as inhalers, are paid for like other prescribed medicines. If you pay more than €80 a month for approved prescribed medicines for you or your family, you can apply for a Drugs Payment Scheme card so the monthly cost stops at €80. A medical card holder pays a prescription charge of €1.50 per item, up to €15 a month, or €1 per item, up to €10 a month, if aged 70 or over."
     aliases: chronic obstructive pulmonary disease emphysema chronic bronchitis
     summary: Chronic obstructive pulmonary disease causes long-term airflow limitation. Breathlessness with ordinary
       activity and a persistent cough are common clues.
@@ -5034,6 +5040,8 @@ guides:
     links:
       Warning signs in pregnancy: /health/conditions/warning-signs-during-pregnancy/
   bcg-vaccine:
+    irish_access:
+    - "The HSE says the BCG vaccine is free for babies who need it. Not every baby needs it: it is offered to babies under 12 months who are at higher risk of TB, for example a baby who lives with someone born in a country where TB is common, or who is in regular contact with someone who has TB. Ask your GP or public health nurse whether your baby qualifies."
     reader_question:
       heading: How do I check whether my baby qualifies for BCG?
       answer: Ask the maternity team, public health nurse or GP about the HSE selective BCG programme. Tell them about family
@@ -17532,47 +17540,10 @@ guides:
     sources:
       Clinical guidance and further reading: https://www2.hse.ie/conditions/womens-health/
     links:
-      Women's health A to Z: /health/conditions/womens-health-a-z/
       Period problems: /health/conditions/period-problems/
       Menopause: /health/conditions/menopause/
       Cervical screening (CervicalCheck): /health/conditions/cervical-screening/
       Breast screening (BreastCheck): /health/conditions/breast-screening/
-  womens-health-a-z:
-    reader_question:
-      heading: Should I use the A–Z or a symptoms guide?
-      answer: Use the A–Z when you know a name from a letter or appointment, such as endometriosis or colposcopy. If you
-        are trying to decide where to start with a change in bleeding, a contraception question or a screening invitation,
-        open the women's health overview for routes by concern.
-    kind: service
-    aliases: Women's health A to Z, menopause, period conditions, pelvic health
-    summary: The women's health A to Z is a starting point for finding information on periods, pelvic symptoms, reproductive conditions
-      and menopause. It also links to guides on particular tests and treatments.
-    evidence_gap: The index links to distinct conditions with different populations and definitions. Irish prevalence is meaningful
-      for individual diagnoses, and there is no valid combined total for the index.
-    symptoms:
-    - Use it if you want to understand a diagnosis or find a term you heard at an appointment. Start with the symptom that concerns
-      you if the diagnosis is unknown.
-    causes:
-    - The HSE directory lists conditions alongside services, tests and treatments. Related symptoms can have more than one cause,
-      so use the page to prepare questions for a clinician.
-    diagnosis:
-    - Before seeking care, record timing, severity and what makes symptoms better or worse. If menstrual symptoms are involved, include
-      bleeding dates and whether pregnancy is possible.
-    care:
-    - Choose the relevant topic for symptoms, investigations and treatment options. A GP or specialist can then explain which options
-      fit your medical history and goals.
-    complications:
-    - Health needs can change over time, including with puberty, pregnancy, menopause or treatment. Bring recent symptom changes
-      to follow-up even if you already have a diagnosis.
-    help:
-    - Contact a GP for unusual bleeding, ongoing pelvic pain or other persistent changes. If pregnancy is possible and you have severe
-      pain, faintness or bleeding, seek emergency assessment.
-    sources:
-      Clinical guidance and further reading: https://www2.hse.ie/conditions/womens-health-a-z/
-    links:
-      Women's health: /health/conditions/womens-health/
-      Menopause: /health/conditions/menopause/
-      Cervical screening (CervicalCheck): /health/conditions/cervical-screening/
   worms-in-humans:
     reader_question:
       heading: What should I report if I think I saw a worm?

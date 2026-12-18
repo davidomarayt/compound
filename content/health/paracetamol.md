@@ -35,6 +35,7 @@ medicine_search_aliases:
 - acetaminophen
 medicine_use: "Pain and inflammation"
 medicine_conditions: ["fever-adults"]
+seo_title: "Paracetamol in Ireland: Dose, Combination Products & Safety"
 ---
 
 **Paracetamol relieves pain and lowers a high temperature.** Adults commonly use it for headaches, toothache, period pain and aches from a cold. Panadol is one brand. The active ingredient on the pack is what matters, especially if you take more than one medicine. [HSE paracetamol guide](https://www2.hse.ie/medicines/paracetamol/)
@@ -50,6 +51,11 @@ Check the **active ingredients** on both packs. Some cold and flu sachets and co
 If you take warfarin, ask your pharmacist or GP before using paracetamol regularly, as it can increase bleeding risk. Tell them if you regularly drink above the low-risk alcohol guidelines or have liver or kidney problems. The HSE advises against taking paracetamol and [ibuprofen](/health/medicines/ibuprofen/) at the same time unless your GP advises it. [HSE interactions and cautions](https://www2.hse.ie/medicines/paracetamol/)
 
 Condition guides: [Fever in adults](/health/conditions/fever-adults/).
+
+
+## Paying for it in Ireland
+
+If you pay more than €80 a month for approved prescribed medicines for you or your family, you can apply for a Drugs Payment Scheme card so your monthly cost stops at €80. A medical card holder pays a prescription charge of €1.50 per item, up to €15 a month, or €1 per item, up to €10 a month, if aged 70 or over. Pharmacy prices for items you buy without a prescription vary, so ask your pharmacist. [HSE Drugs Payment Scheme](https://www2.hse.ie/services/schemes-allowances/drugs-payment-scheme/) · [HSE prescription charges](https://www2.hse.ie/services/schemes-allowances/medical-cards/about-the-medical-card/prescription-charges/)
 
 ## The Science Behind the Drug
 

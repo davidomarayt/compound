@@ -43,6 +43,7 @@ medicine_search_aliases:
 - HbA1c
 medicine_use: "Diabetes and weight management"
 medicine_conditions: ["type-2-diabetes"]
+seo_title: "Metformin in Ireland: Standard vs Slow-Release Tablets & Side Effects"
 ---
 
 **Metformin is a prescription medicine that helps lower blood glucose in type 2 diabetes.** It acts partly by reducing how much glucose the liver makes. It comes in standard and prolonged-release forms, with different instructions depending on the product and your prescription. [HSE metformin guide](https://www2.hse.ie/medicines/metformin/) · [HPRA prescribing information](https://assets.hpra.ie/products/Human/41736/Licence_PA1567-009-002_10042026154603.pdf)
@@ -57,6 +58,11 @@ medicine_conditions: ["type-2-diabetes"]
 Check your box and prescription for the exact dose and timing. HSE advice is to take metformin with or after food to reduce stomach side effects. Swallow prolonged-release tablets whole and ask a pharmacist before changing how you take them. [HSE directions](https://www2.hse.ie/medicines/metformin/how-and-when-to-take-metformin/) · [HPRA prolonged-release directions](https://assets.hpra.ie/products/Human/26561/Licence_PA0281-241-001_10122021143143.pdf)
 
 Condition guides: [Type 2 diabetes](/health/conditions/type-2-diabetes/).
+
+
+## Paying for it in Ireland
+
+Metformin is a prescription medicine. If you pay more than €80 a month for approved prescribed medicines for you or your family, you can apply for a Drugs Payment Scheme card so your monthly cost stops at €80. A medical card holder pays a prescription charge of €1.50 per item, up to €15 a month, or €1 per item, up to €10 a month, if aged 70 or over. Pharmacy prices for items you buy without a prescription vary, so ask your pharmacist. [HSE Drugs Payment Scheme](https://www2.hse.ie/services/schemes-allowances/drugs-payment-scheme/) · [HSE prescription charges](https://www2.hse.ie/services/schemes-allowances/medical-cards/about-the-medical-card/prescription-charges/)
 
 ## The Science Behind the Drug
 

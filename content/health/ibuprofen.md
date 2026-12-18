@@ -26,6 +26,7 @@ sources:
   url: https://poisons.ie/Contact-Us/
 medicine_use: "Pain and inflammation"
 medicine_conditions: ["sprains-and-strains"]
+seo_title: "Ibuprofen in Ireland: Dose, Side Effects & Other Medicines"
 ---
 
 **Ibuprofen is an anti-inflammatory painkiller that also lowers a high temperature.** It belongs to a group of medicines called non-steroidal anti-inflammatory drugs (NSAIDs). Adults use it for symptoms such as period pain, toothache, headaches and pain from a sprain or strain. Some oral ibuprofen products, including Nurofen 200 mg coated tablets, are available in Irish pharmacies without a prescription. [HSE NSAID guide](https://www2.hse.ie/medicines/nsaids/)
@@ -37,6 +38,11 @@ This guide covers oral ibuprofen for adults in Ireland. Follow the leaflet for y
 Avoid combining ibuprofen with another NSAID, such as naproxen or aspirin taken for pain, unless a healthcare professional advises it. If you take low-dose aspirin, an anticoagulant such as warfarin, steroid tablets or medicines for blood pressure, check with a pharmacist or GP first. Keep taking prescribed medicines as directed and ask whether ibuprofen is suitable alongside them. The HSE advises against taking ibuprofen and [paracetamol](/health/medicines/paracetamol/) at the same time unless your GP advises it. [HSE interactions](https://www2.hse.ie/medicines/nsaids/) · [HSE paracetamol guide](https://www2.hse.ie/medicines/paracetamol/)
 
 Condition guides: [Sprains and strains](/health/conditions/sprains-and-strains/).
+
+
+## Paying for it in Ireland
+
+Some oral ibuprofen products, such as Nurofen 200 mg coated tablets, are sold in Irish pharmacies without a prescription. Other strengths and products can need one. If you pay more than €80 a month for approved prescribed medicines for you or your family, you can apply for a Drugs Payment Scheme card so your monthly cost stops at €80. A medical card holder pays a prescription charge of €1.50 per item, up to €15 a month, or €1 per item, up to €10 a month, if aged 70 or over. Pharmacy prices for items you buy without a prescription vary, so ask your pharmacist. [HSE Drugs Payment Scheme](https://www2.hse.ie/services/schemes-allowances/drugs-payment-scheme/) · [HSE prescription charges](https://www2.hse.ie/services/schemes-allowances/medical-cards/about-the-medical-card/prescription-charges/)
 
 ## The Science Behind the Drug
 

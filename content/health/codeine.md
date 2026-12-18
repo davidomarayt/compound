@@ -30,6 +30,7 @@ medicine_search_aliases:
 - co-codamol
 medicine_use: "Pain and inflammation"
 medicine_conditions: ["back-pain"]
+seo_title: "Codeine in Ireland: Does Your Medicine Also Contain Paracetamol?"
 ---
 
 ## At a glance
@@ -41,6 +42,11 @@ Codeine is an opioid found in some pain treatments. Some packs also contain para
 One box may say codeine plus paracetamol and another may simply be branded as a pain or cold remedy. Both could contribute to total exposure. A practical check is to line up the boxes and write down every active ingredient, even where there is only one brand name on the front. Ask a pharmacist about overlap before taking them together. If there may have been a paracetamol overdose, seek urgent advice even when you feel well. [HSE codeine guidance](https://www2.hse.ie/medicines/codeine/) · [Paracetamol guide](/health/medicines/paracetamol/)
 
 Condition guides: [Back pain](/health/conditions/back-pain/).
+
+
+## Paying for it in Ireland
+
+If you pay more than €80 a month for approved prescribed medicines for you or your family, you can apply for a Drugs Payment Scheme card so your monthly cost stops at €80. A medical card holder pays a prescription charge of €1.50 per item, up to €15 a month, or €1 per item, up to €10 a month, if aged 70 or over. Pharmacy prices for items you buy without a prescription vary, so ask your pharmacist. [HSE Drugs Payment Scheme](https://www2.hse.ie/services/schemes-allowances/drugs-payment-scheme/) · [HSE prescription charges](https://www2.hse.ie/services/schemes-allowances/medical-cards/about-the-medical-card/prescription-charges/)
 
 ## The Science Behind the Drug
 

@@ -28,6 +28,7 @@ medicine_index_name: Antihistamines
 medicine_search_aliases: []
 medicine_use: "Allergies and breathing"
 medicine_conditions: ["hay-fever", "hives"]
+seo_title: "Antihistamines: Which Ones Cause Drowsiness?"
 ---
 
 ## At a glance
@@ -39,6 +40,11 @@ H1 antihistamines help relieve symptoms such as sneezing, itching and hives driv
 The chance of drowsiness depends on the particular medicine and individual response. Check the leaflet and describe any sleepiness to a pharmacist, especially if taking other sedatives.
 
 Condition guides: [Hay fever](/health/conditions/hay-fever/) · [Hives](/health/conditions/hives/).
+
+
+## Paying for it in Ireland
+
+If you pay more than €80 a month for approved prescribed medicines for you or your family, you can apply for a Drugs Payment Scheme card so your monthly cost stops at €80. A medical card holder pays a prescription charge of €1.50 per item, up to €15 a month, or €1 per item, up to €10 a month, if aged 70 or over. Pharmacy prices for items you buy without a prescription vary, so ask your pharmacist. [HSE Drugs Payment Scheme](https://www2.hse.ie/services/schemes-allowances/drugs-payment-scheme/) · [HSE prescription charges](https://www2.hse.ie/services/schemes-allowances/medical-cards/about-the-medical-card/prescription-charges/)
 
 ## The Science Behind the Drug
 
