@@ -63,7 +63,7 @@ Note the product, timing and site. Ask a pharmacist for product-specific applica
 
 ## When to ask for help or a medication review
 
-Discuss previous clots, unusual bleeding and any product substitution. Check product-specific application instructions, including precautions about another person touching the application area. [HSE patient guidance](https://www2.hse.ie/medicines/oestrogen-tablets-patches-gel-spray/)
+Discuss previous clots, unusual bleeding and any product substitution. Check product-specific application instructions, including precautions about another person touching the application area. The HPRA has [reminded users of estradiol gels and sprays to prevent skin transfer to children](/health/hpra-hrt-accidental-exposure-children/) after reports of accidental exposure. [HSE patient guidance](https://www2.hse.ie/medicines/oestrogen-tablets-patches-gel-spray/)
 
 ## What to check around a change in how it is supplied
 
