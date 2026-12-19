@@ -2,9 +2,9 @@
 title: 'Public Sector Pay Deal 2026-2029: What You Get and When It Will Be Paid'
 pillar: wealth
 date: 2026-11-02
-research_checked: '2026-12-17'
+research_checked: '2026-12-19'
 editorial_review_status: pending
-summary: The 10.75% public service pay agreement goes to a final union decision on Friday 18 December. The full schedule of increases, worked salary examples, back pay from 1 September 2026 and when the money is likely to arrive.
+summary: The 10.75% public service pay agreement was ratified by the ICTU Public Services Committee on Friday 18 December. The full schedule of increases, worked salary examples, back pay from 1 September 2026 and when the money is likely to arrive.
 meta_description: Public sector pay deal 2026-2029 explained. Every increase and date, what it adds to a €35,000, €45,000, €60,000 or €80,000 salary, back pay from September and when it will be paid.
 tags:
 - news
@@ -18,6 +18,14 @@ sources:
   url: https://rcpsa.ie/wp-content/uploads/2026/11/Strengthening_Public_Services_-_Public_Service_Agreement_2026_-_2029.pdf
 - title: Fórsa, Public Service Agreement 2026-2029 FAQ, updated 24 November 2026
   url: https://www.forsa.ie/wp-content/uploads/2026/11/PSA2629FAQ_241126.pdf
+- title: RTÉ, Trade unions ratify public sector pay deal, 18 December 2026
+  url: https://www.rte.ie/news/business/2026/1218/1603401-siptu-votes-in-favour-of-public-sector-pay-deal/
+- title: The Irish Times, More than 400,000 public and civil servants to see pay increases and back money from January, 18 December 2026
+  url: https://www.irishtimes.com/politics/2026/12/18/pay-increases-and-back-money-for-public-and-civil-servants-to-start-from-january/
+- title: SIPTU, 76% of members approve public sector deal, 18 December 2026
+  url: https://www.siptu.ie/76-of-siptu-members-approve-public-sector-deal-and-call-for-a-strengthening-of-public-services/
+- title: ASTI, Public Service Agreement ratified by unions, 18 December 2026
+  url: https://www.asti.ie/news-campaigns/latest-news/public-service-agreement-ratified-by-unions/
 - title: Fórsa, ballot result on the public sector deal
   url: https://www.forsa.ie/public-sector-deal-results/
 - title: TUI, members vote to accept Public Service Agreement 2026-2029, 8 December 2026
@@ -63,17 +71,19 @@ related_tools:
 social:
   enabled: false
 ---
-**Updated Thursday 17 December 2026.** Public service unions reached a new pay agreement with the Government on 11 November, the day before the planned national strike, and the strike was suspended. The agreement runs from 1 July 2026 to 31 March 2029 and adds up to **10.75%** in increases, including 1% set aside for local bargaining. Union ballots are now finished or finishing, and the overall result across the unions in the ICTU Public Services Committee is due on **Friday 18 December**, according to [Fórsa](https://www.forsa.ie/public-sector-deal-results/). Until that result, the deal is agreed in principle but not yet ratified.
+**Updated Saturday 19 December 2026.** The public service pay agreement was formally ratified on Friday 18 December, when the Public Services Committee of the Irish Congress of Trade Unions met after SIPTU, the last big union to report, announced that 76% of its members voted in favour, according to [RTÉ](https://www.rte.ie/news/business/2026/1218/1603401-siptu-votes-in-favour-of-public-sector-pay-deal/). The agreement runs from 1 July 2026 to 31 March 2029 and adds **10.75%** in increases: 9.75% in general rounds plus 1% set aside for local bargaining. RTÉ reports its cost at €5.2 billion spread over five budgets. The first increase is due from 1 September 2026, with back pay expected to start appearing in pay packets from January, though that depends on each employer's payroll.
 
 This page was first published on 2 November about the offer before the strike. It now covers the agreed text.
 
-## Where the vote stands
+## How the vote went
 
-- **Fórsa** says 77.8% of almost 100,000 members who voted backed the deal, on an 87% turnout. [Fórsa result](https://www.forsa.ie/public-sector-deal-results/)
-- **TUI** members voted 71% to 29% to accept, announced on 8 December. [TUI](https://www.tui.ie/news/tui-members-vote-to-accept-public-service-agreement-2026-2029.15647.html)
-- Other unions, including the INTO, balloted members up to early December. The combined decision is the one that counts, and that is expected on Friday.
+- **Overall:** the ICTU Public Services Committee ratified the deal on 18 December. According to The Irish Times, 18 of the 19 unions that balloted had backed it at that meeting, and one, PDForra, had still to declare a result. [RTÉ](https://www.rte.ie/news/business/2026/1218/1603401-siptu-votes-in-favour-of-public-sector-pay-deal/), [The Irish Times](https://www.irishtimes.com/politics/2026/12/18/pay-increases-and-back-money-for-public-and-civil-servants-to-start-from-january/)
+- **Fórsa:** 77.8% of almost 100,000 members who voted backed the deal, on an 87% turnout. [Fórsa result](https://www.forsa.ie/public-sector-deal-results/)
+- **SIPTU:** 76% in favour. [SIPTU](https://www.siptu.ie/76-of-siptu-members-approve-public-sector-deal-and-call-for-a-strengthening-of-public-services/)
+- **TUI:** 71% to 29% to accept, announced on 8 December. [TUI](https://www.tui.ie/news/tui-members-vote-to-accept-public-service-agreement-2026-2029.15647.html)
+- **ASTI:** 60% to 40% to accept. [ASTI](https://www.asti.ie/news-campaigns/latest-news/public-service-agreement-ratified-by-unions/) The Irish Times reports the lowest support among the unions it named was Connect at 56%, and the highest RACO at 96%.
 
-If the deal is ratified, the increases below apply. If it were rejected overall, none of them would be paid under this agreement.
+Support varied, but the biggest unions all backed it by substantial majorities, according to The Irish Times. With ratification done, the increases below now go to employers to implement.
 
 ## Every increase, and its date
 
@@ -114,6 +124,7 @@ Run your new salary through the [take-home pay calculator](/take-home-pay-calcul
 
 No payroll date has been published. What the unions have said:
 
+- After ratification, Fórsa's general secretary Kevin Callinan said he had asked the Department of Public Expenditure to prepare so that "as many possible would get the money around the Christmas period", but that "a lot of it will come down to the individual payroll departments". The Irish Times reports that back pay of about €400 for people on up to €60,000 is likely in January if processed by then. [The Irish Times](https://www.irishtimes.com/politics/2026/12/18/pay-increases-and-back-money-for-public-and-civil-servants-to-start-from-january/)
 - Fórsa says that if members accept, employers are told and payments "should be made early in the new year". [Fórsa FAQ](https://www.forsa.ie/wp-content/uploads/2026/11/PSA2629FAQ_241126.pdf)
 - The first increase is backdated to **1 September 2026**. Arrears run from that date until the pay period in which your payroll processes the new rate.
 - The INTO says teachers' payments normally follow within a few weeks of the salary circular, and that it will confirm payroll arrangements after acceptance. [INTO](https://www.into.ie/campaign/psa-2026-2029/)

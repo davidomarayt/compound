@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-19",
+  "timezone": "Europe/Dublin",
+  "edition": "morning",
+  "news_search_cutoff": "2026-12-19T10:00:00+00:00",
+  "maximum_new_articles": 3,
+  "selected_new_articles": 1,
+  "confirmed_live_new_articles": 0,
+  "canonical_updates": 1,
+  "unused_slots": 2,
+  "status": "pending_verification",
+  "source_review": {
+    "required_files_checked": ["AGENTS.md", "EDITORIAL_TOPIC_INDEX.md", "CONTENT_INVENTORY.md", "data/content-inventory.json"],
+    "concurrency_checked": ["open PRs (none touching Irish money news)", "merged PRs 16-19 Dec", "18 Dec Irish money ledger"],
+    "excluded": [
+      "ECB rate rise 17 Dec: two articles already live",
+      "PIA/State investment scheme: Irish Times 17 Dec is commentary; PIA guide already updated 17 Dec",
+      "Revenue four-year tax credit deadline: already covered by the PAYE refunds article (31 Dec deadline)",
+      "Central Bank Quarterly Bulletin: still held, no accurate recent photo of the subject",
+      "Tirlan/Lakeland merger talks, Aryzta, IRES/Barings: business news, no direct household-money effect"
+    ],
+    "search_demand_queries": ["dublin airport charges", "dublin airport passenger charge", "dublin airport price cap"]
+  },
+  "articles": [
+    {
+      "fingerprint": "20261219-dublin-airport-charge-cap-2027",
+      "action": "new_article",
+      "source_path": "content/wealth/dublin-airport-passenger-charge-cap-2027-iaa.md",
+      "canonical_url": "https://compound.ie/news/dublin-airport-passenger-charge-cap-2027-iaa/",
+      "status": "pending_verification",
+      "human_reviewed": false,
+      "verified_live": false,
+      "primary_sources": [
+        "https://www.iaa.ie/media/2026/12/17/final-determination-on-dublin-airport-price-caps-for-2027-2031"
+      ],
+      "claim_checks": [
+        "IAA press release 17 Dec 2026: 2027 cap €8.89 vs 2026 €10.39 (14.5% per IAA/press; 1.50/10.39 = 14.4%); real March 2026 prices table 2027-31 base 8.60/7.52/7.32/7.47/7.97, triggered 8.60/8.57/8.89/10.43/11.49; averages 7.78/9.60; up to €3.52 trigger add-on by 2031 (11.49-7.97); 17.3% 2030 (10.43/8.89) and 10.2% 2031 (11.49/10.43) checked; €3.9bn investment; QoS €0.36 at risk, €0.15 bonus; traffic 39.0m to 44.2m; cost of capital 4.73% vs 4.56% draft.",
+        "Travel Extra: July draft €8.85; DAA criticised the cut.",
+        "Irish Times 18 Dec: O'Leary 'great news for Ireland'.",
+        "8.60 to 11.49 = +2.89, +33.6%. Family of four 4 x 1.50 = 6.",
+        "Full determination document not readable; stated in article."
+      ],
+      "duplication_check": "No existing Dublin Airport charges article; links to Aer Lingus strike guide",
+      "cover": {
+        "source": "https://commons.wikimedia.org/wiki/File:Dublin_Airport_in_2025.05.jpg",
+        "creator": "Captain Raju",
+        "licence": "CC0 1.0",
+        "capture_date": "2025-03-15",
+        "verified_subject": "Dublin Airport Terminal 1 entrance",
+        "archival_disclosure": false,
+        "attribution_in_article": true
+      }
+    }
+  ],
+  "canonical_updates_detail": [
+    {
+      "source_path": "content/wealth/ireland-public-sector-strike-pay-deal-budget-2027.md",
+      "canonical_url": "https://compound.ie/wealth/ireland-public-sector-strike-pay-deal-budget-2027/",
+      "change": "Updated from 'ratification due 18 Dec' to ratified 18 Dec by ICTU Public Services Committee; SIPTU 76%, ASTI 60%, 18 of 19 unions in favour; cost €5.2bn; back pay timing. Sources RTÉ, Irish Times, SIPTU, ASTI, Fórsa.",
+      "verified_live": false
+    }
+  ]
+}
