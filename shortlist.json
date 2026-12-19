@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T08:32:30Z",
- "new_this_scan": 11,
+ "updated": "2026-12-19T11:53:50Z",
+ "new_this_scan": 2,
  "feed_health": {
   "RTE Business": "ok (50 items)",
   "RTE Ireland": "ok (50 items)",
@@ -11,7 +11,7 @@
   "BBC Business": "ok (49 items)",
   "Sky News Business": "ok (10 items)",
   "Sky Sports Football": "ok (20 items)",
-  "BBC Sport Football": "ok (76 items)",
+  "BBC Sport Football": "ok (77 items)",
   "Sky Sports News": "ok (20 items)",
   "ECB press": "ok (15 items)",
   "European Commission press corner": "ok (10 items)",
@@ -20,6 +20,40 @@
   "MarketWatch top stories": "ok (10 items)"
  },
  "stories": [
+  {
+   "id": "2072735cf34d",
+   "title": "Macron earned almost €1m in second term as French president",
+   "url": "https://www.thejournal.ie/emmanuel-macron-earnings-7264342-Dec2026/",
+   "source": "TheJournal.ie",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-19T08:46:17Z",
+   "summary": "The bulk of his declared revenue comes from his presidential salary and expenses that are decided on a special scale for high-ranking government officials.",
+   "signals": [
+    "revenue",
+    "salary"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-19T11:53:50Z"
+  },
+  {
+   "id": "c70beb336575",
+   "title": "Transfer Centre LIVE! De Zerbi says Richarlison 'decides everything'",
+   "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "source": "Sky Sports Football",
+   "kind": "sport",
+   "region": "UK",
+   "published": "2026-12-19T09:23:00Z",
+   "summary": "",
+   "signals": [
+    "transfer"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-19T11:53:50Z",
+   "also_reported_by": [
+    "Sky Sports News"
+   ]
+  },
   {
    "id": "f9148ef84f3c",
    "title": "State-backed saving scheme sees 4% dropout rate - dept",
@@ -52,7 +86,8 @@
     "irish"
    ],
    "score": 3,
-   "first_seen": "2026-12-19T08:32:30Z"
+   "first_seen": "2026-12-19T08:32:30Z",
+   "also_reported_by": []
   },
   {
    "id": "a8934a178513",
@@ -67,7 +102,8 @@
     "budget"
    ],
    "score": 3,
-   "first_seen": "2026-12-19T08:32:30Z"
+   "first_seen": "2026-12-19T08:32:30Z",
+   "also_reported_by": []
   },
   {
    "id": "c64b79c902d4",
@@ -83,7 +119,8 @@
     "wages"
    ],
    "score": 4,
-   "first_seen": "2026-12-19T08:32:30Z"
+   "first_seen": "2026-12-19T08:32:30Z",
+   "also_reported_by": []
   },
   {
    "id": "b6de933ba58e",
@@ -99,7 +136,8 @@
     "tax"
    ],
    "score": 4,
-   "first_seen": "2026-12-19T08:32:30Z"
+   "first_seen": "2026-12-19T08:32:30Z",
+   "also_reported_by": []
   },
   {
    "id": "a00909a4791a",
@@ -114,7 +152,8 @@
     "pension"
    ],
    "score": 1,
-   "first_seen": "2026-12-19T08:32:30Z"
+   "first_seen": "2026-12-19T08:32:30Z",
+   "also_reported_by": []
   },
   {
    "id": "44600ef57c77",
@@ -129,7 +168,8 @@
     "rent"
    ],
    "score": 1,
-   "first_seen": "2026-12-19T08:32:30Z"
+   "first_seen": "2026-12-19T08:32:30Z",
+   "also_reported_by": []
   },
   {
    "id": "a6ec259d72e2",
@@ -144,7 +184,8 @@
     "bill"
    ],
    "score": 1,
-   "first_seen": "2026-12-19T08:32:30Z"
+   "first_seen": "2026-12-19T08:32:30Z",
+   "also_reported_by": []
   },
   {
    "id": "fb49d9c75c75",
@@ -159,7 +200,8 @@
     "cost of living"
    ],
    "score": 1,
-   "first_seen": "2026-12-19T08:32:30Z"
+   "first_seen": "2026-12-19T08:32:30Z",
+   "also_reported_by": []
   },
   {
    "id": "ecc35a9ce53e",
@@ -195,7 +237,8 @@
     "valuation"
    ],
    "score": 2,
-   "first_seen": "2026-12-19T08:32:30Z"
+   "first_seen": "2026-12-19T08:32:30Z",
+   "also_reported_by": []
   },
   {
    "id": "26ead72f033b",
