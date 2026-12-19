@@ -14,11 +14,21 @@ summary: "OpenAI's GPT-Live-1.2, released on 18 December, lets ChatGPT see throu
 meta_description: "GPT-Live-1.2 costs $0.05 a minute for voice and $0.07 with live video in the OpenAI API. Live video in ChatGPT is for paid plans only; Free and Go get Quip. What it costs, and what it means for OpenAI."
 tags: [wealth, private-company, company-research, company-openai, openai, artificial-intelligence]
 require_pinned_hero: true
+image: /static/images/evergreen/openai-gpt-live-1-2-live-video-pricing-free-paid-plans.jpg
+social_image: /static/images/evergreen/openai-gpt-live-1-2-live-video-pricing-free-paid-plans.jpg
+image_alt: "A hand holds a smartphone showing ChatGPT's voice conversation screen, with a coffee cup on a café table behind it, photographed on 30 March 2024. The photo shows an earlier version of ChatGPT voice, not GPT-Live-1.2."
+image_credit: "Solen Feyissa via Pexels (Pexels licence, https://www.pexels.com/license/), taken 30 March 2024; cropped and resized."
+image_source: "https://www.pexels.com/photo/chatgpt-voice-chat-on-phone-20870796/"
+hero_image_alt: "A hand holds a smartphone showing ChatGPT's voice conversation screen, with a coffee cup on a café table behind it, photographed on 30 March 2024. The photo shows an earlier version of ChatGPT voice, not GPT-Live-1.2."
+hero_image_credit: "Solen Feyissa via Pexels (Pexels licence, https://www.pexels.com/license/), taken 30 March 2024; cropped and resized."
+hero_image_source: "https://www.pexels.com/photo/chatgpt-voice-chat-on-phone-20870796/"
 sources:
 - title: OpenAI — Introducing GPT-Live-1.2 with full-duplex video, 18 December 2026
   url: https://openai.com/index/introducing-gpt-live-1-2/
 - title: OpenAI API — Pricing (GPT-Live), read 19 December 2026
   url: https://developers.openai.com/api/docs/pricing
+- title: Pexels — ChatGPT voice chat on phone (Solen Feyissa, March 2024)
+  url: https://www.pexels.com/photo/chatgpt-voice-chat-on-phone-20870796/
 ---
 
 OpenAI's newest voice model can now watch as well as listen. **GPT-Live-1.2**, [released on 18 December 2026](https://openai.com/index/introducing-gpt-live-1-2/), lets ChatGPT see what a phone camera or shared screen shows while it talks, so it can walk someone through assembling furniture, translating a menu or filling in a form in real time.
@@ -77,3 +87,5 @@ OpenAI added 15 new voices in ChatGPT, including English voices with UK, Indian,
 OpenAI is privately held and does not publish revenue by product, so none of this can yet be tied to its accounts.
 
 *Compound Research; research checked 19 December 2026. Prices are OpenAI's published API list prices on 19 December 2026 in US dollars, excluding tax, and may change. Product details and customer quotes are from OpenAI's 18 December launch post; benchmark and customer claims are OpenAI's and its customers', not independently verified. Arithmetic is Compound's. This is not investment advice.*
+
+*Cover: ChatGPT's voice conversation screen on a smartphone, photographed on 30 March 2024 by Solen Feyissa via [Pexels](https://www.pexels.com/photo/chatgpt-voice-chat-on-phone-20870796/) ([Pexels licence](https://www.pexels.com/license/)); cropped. It shows an earlier version of ChatGPT voice, before GPT-Live-1.2 and live video.*
