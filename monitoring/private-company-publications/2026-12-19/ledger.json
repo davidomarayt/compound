@@ -9,7 +9,7 @@
  "new_article_count_prepared": 2,
  "new_article_count_published": 2,
  "substantive_canonical_updates": 1,
- "confirmed_live_new_articles": 1,
+ "confirmed_live_new_articles": 2,
  "status": "live_verified_partial",
  "human_reviewed": false,
  "editorial_review_status": "pending",
@@ -56,11 +56,17 @@
     "Pricing page read 19 Dec: gpt-live-1.2 $0.05/min audio, $0.07/min audio+video, $0.02 standby; gpt-live-1.1 $0.05 / - / $0.02; billed per second; $0.07 = $0.05 audio + $0.02 video only while video shared; backend model and tool charges separate.",
     "Arithmetic: 0.02/0.05=40%; 60x0.07=$4.20, 60x0.05=$3.00; 10 min audio $0.50 + 6 min video $0.12 = $0.62."
    ],
-   "status": "pending_merge",
+   "status": "live_verified",
    "article_path": "content/wealth/openai-gpt-live-1-2-live-video-pricing-free-paid-plans.md",
    "canonical_url": "https://compound.ie/wealth/openai-gpt-live-1-2-live-video-pricing-free-paid-plans/",
    "image_source": "https://www.pexels.com/photo/chatgpt-voice-chat-on-phone-20870796/",
-   "image_license": "Pexels licence, Solen Feyissa, taken 30 Mar 2024 (uploaded 2 Apr 2024), original 8192px; real photo of ChatGPT voice screen on a phone; viewed before pinning; cropped 16:9; labelled as earlier ChatGPT voice, not GPT-Live-1.2; not previously used on site"
+   "image_license": "Pexels licence, Solen Feyissa, taken 30 Mar 2024 (uploaded 2 Apr 2024), original 8192px; real photo of ChatGPT voice screen on a phone; viewed before pinning; cropped 16:9; labelled as earlier ChatGPT voice, not GPT-Live-1.2; not previously used on site",
+   "live_http_verified": true,
+   "merge": {
+    "pr": 679,
+    "merge_commit": "7ad0220aa1264c30a3c0e762e7f46c5b228a9a36",
+    "site_run": 50474808268
+   }
   },
   {
    "company": "Anthropic",
@@ -126,5 +132,6 @@
   }
  },
  "live_verification": "Fetched LEGO and Anthropic canonical URLs (HTTP 200, ad loader present, updated Anthropic title rendered), og:image and twitter:image 1200x675 webp (200; LEGO viewed), LEGO cover jpg referenced in page (200), and backlinks on /companies/lego/ and /stocks/ant/ after site run 50458657199, 19 Dec 2026. OpenAI GPT-Live-1.2 held (no cover photo); not live.",
- "followup_owner_request": "David asked in-session (19 Dec, after the 06:47 run) to find a photo for the held OpenAI article and publish it. Pexels photo found via web search (Commons search API rate-limited); article restored from held/ unchanged in substance."
+ "followup_owner_request": "David asked in-session (19 Dec, after the 06:47 run) to find a photo for the held OpenAI article and publish it. Pexels photo found via web search (Commons search API rate-limited); article restored from held/ unchanged in substance.",
+ "live_verification_openai": "After site run 50474808268 (build, deploy, verify-live, mobile-audit, verify-finance-discovery all success): OpenAI canonical URL HTTP 200 with ad loader, cover jpg referenced, og/twitter 1200x675 webp 200 and viewed, backlink present on /companies/openai/, 19 Dec 2026."
 }
