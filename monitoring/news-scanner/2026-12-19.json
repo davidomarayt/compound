@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-19",
+  "timezone": "Europe/Dublin",
+  "cap": 5,
+  "articles": [
+    {
+      "title": "MyFutureFund After Year One: 885,991 Savers and an Average Pot of €916. How Does Yours Compare?",
+      "canonical_url": "https://compound.ie/news/myfuturefund-participants-average-pot-2026/",
+      "kind": "news",
+      "trigger": "https://www.rte.ie/news/ireland/2026/1219/1603426-my-future-fund-scheme/",
+      "sources": [
+        "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-16/writtens/mul@/dbsect_238.xml",
+        "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-09-23/writtens/mul@/dbsect_130.xml",
+        "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-09-24/writtens/mul@/dbsect_336.xml",
+        "https://www.ccpc.ie/manage-your-money/planning-for-the-future/pensions/auto-enrolment",
+        "https://www.ccpc.ie/news-and-media/news/article/2026/08/04/consumer-rights-explained--i'm-worried-i-can't-afford-to-contribute-to-a-pension-what-should-i-do"
+      ],
+      "search_queries_checked": [
+        "myfuturefund (suggests: login, opt out, contact, refund, contributions)",
+        "my future fund (suggests: login, ireland, portal, opt out, rates)",
+        "myfuturefund opt out (suggests: form, refund, window, period, date)",
+        "my future fund balance (suggests: check my future fund balance)"
+      ],
+      "claim_check": "885,991 participants at 6 Dec, county table (sums to 885,991; Dublin 278,977; NI counties 2,420; not identified 9,954), EUR716.02m employee+employer to end Nov excl State and returns, average fund EUR916.48: PQ 294/299, 16 Dec 2026. 847,743 participants in August, 29,352 opted out by end Aug, under 4% (UK ~10%, NZ ~12% per Minister), avg refund EUR331, avg left EUR440, no earnings-band data: PQ 87 (23 Sep) and 371 (24 Sep). Eligibility 23-60 and EUR20k, refund of own contributions only, re-enrolment e.g. after two years: CCPC auto-enrolment page. Six-month minimum and two-month window, January example to end August, pause any time: CCPC 4 Aug 2026. Rates 1.5/1.5/0.5 to 2028 rising to 6/6/2 from 2035, EUR80,000 threshold: MyFutureFund participant guide as verified in canonical guide 21 Sep (myfuturefund.ie refuses automated clients today, so not re-fetched). Own arithmetic re-run in Python: growth 38,248 (4.5%), EUR808 per head, State est EUR119.3m (labelled estimate), salary table at 11/12 of pay x 3.5%, 331x4/3=441, 916.48/0.035=26,185, opt-out cost EUR800/yr at EUR40k, EUR1,600 over two years and per year from 2029. No euro conversion needed.",
+      "cover": "Commons File:Busáras,_Dublin.jpg, Conoronmaps, CC BY-SA 4.0, taken 2 Oct 2023, 4032x3024 landscape; Áras Mhic Dhiarmada (Dept of Social Protection HQ); not used elsewhere in repo; looked at before pinning",
+      "pr": null,
+      "commit": null,
+      "live_verified": false
+    }
+  ],
+  "runs": [
+    {
+      "run": "08:31",
+      "published": 1,
+      "note": "Shortlist was 10.7h stale (last update 21:52 UTC 18 Dec; scheduled runs delayed); dispatched scanner by hand 08:32 UTC, refreshed 08:32 UTC, all 16 feeds ok. Rejected: Budget 2027 take-home pay (Budget 2027 calculator and guides already answer it), Revolut transfer-fee refunds (no primary source found), fashion website China returns (ASAI ruling not found at source; Black Friday rights canonical covers returns), Anthropic $2trn valuation (PR 670 covered market cap 18 Dec), Aryzta dividend column (opinion, no new primary news), Vodafone Ireland accounts (weak demand), UK gas bills, service charges, Bristol and other UK/US domestic items, MarketWatch stock commentary, JJ Gabriel (already published), other sport items (no checkable money)."
+    }
+  ]
+}
