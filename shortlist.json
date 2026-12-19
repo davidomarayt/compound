@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T21:52:44Z",
- "new_this_scan": 15,
+ "updated": "2026-12-19T08:32:30Z",
+ "new_this_scan": 11,
  "feed_health": {
   "RTE Business": "ok (50 items)",
   "RTE Ireland": "ok (50 items)",
@@ -11,7 +11,7 @@
   "BBC Business": "ok (49 items)",
   "Sky News Business": "ok (10 items)",
   "Sky Sports Football": "ok (20 items)",
-  "BBC Sport Football": "ok (75 items)",
+  "BBC Sport Football": "ok (76 items)",
   "Sky Sports News": "ok (20 items)",
   "ECB press": "ok (15 items)",
   "European Commission press corner": "ok (10 items)",
@@ -20,6 +20,183 @@
   "MarketWatch top stories": "ok (10 items)"
  },
  "stories": [
+  {
+   "id": "f9148ef84f3c",
+   "title": "State-backed saving scheme sees 4% dropout rate - dept",
+   "url": "https://www.rte.ie/news/ireland/2026/1219/1603426-my-future-fund-scheme/",
+   "source": "RTE Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-19T07:00:00Z",
+   "summary": "A State-backed saving scheme for employees who do not have a workplace pension has seen a dropout rate of just under 4%, the Department of Social Protection has confirmed.",
+   "signals": [
+    "pension"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-19T08:32:30Z",
+   "also_reported_by": [
+    "RTE Ireland"
+   ]
+  },
+  {
+   "id": "fb954bb55993",
+   "title": "Aryzta must rise to the occasion with 2027 dividend comeback amid growth concerns",
+   "url": "https://www.irishtimes.com/business/2026/12/19/aryzta-must-rise-to-the-occasion-with-2027-dividend-comeback-amid-growth-concerns/",
+   "source": "Irish Times Business",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-19T06:00:00Z",
+   "summary": "Swiss-Irish bakery group behind Cuisine de France brand faces challenges on multiple fronts",
+   "signals": [
+    "dividend",
+    "irish"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-19T08:32:30Z"
+  },
+  {
+   "id": "a8934a178513",
+   "title": "A Gerry Hutch T-shirt, a Kneecap balaclava and €20 ‘AirPods’ – everything I bought at Henry Street Christmas markets on a €100 budget",
+   "url": "https://www.independent.ie/irish-news/a-gerry-hutch-t-shirt-a-kneecap-balaclava-and-20-airpods-everything-i-bought-at-henry-street-christmas-markets-on-a-100-budget/a/166335292.html",
+   "source": "Irish Independent",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-19T05:30:00Z",
+   "summary": "Some of the goods on sale were of questionable provenance, I admit, but I will go to my grave denying I was fleeced",
+   "signals": [
+    "budget"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-19T08:32:30Z"
+  },
+  {
+   "id": "c64b79c902d4",
+   "title": "11 ways to make your early Christmas wages last until the end of January",
+   "url": "https://www.independent.ie/business/money/11-ways-to-make-your-early-christmas-wages-last-until-the-end-of-january/a/166276421.html",
+   "source": "Irish Independent",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-19T05:30:00Z",
+   "summary": "With around 40 days until your next pay day, it’s important to budget strategically",
+   "signals": [
+    "budget",
+    "wages"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-19T08:32:30Z"
+  },
+  {
+   "id": "b6de933ba58e",
+   "title": "Budget 2027’s tax cuts take effect from January – so how much more can you expect to take home?",
+   "url": "https://www.independent.ie/business/money/budget-2027s-tax-cuts-take-effect-from-january-so-how-much-more-can-you-expect-to-take-home/a/166144258.html",
+   "source": "Irish Independent",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-19T05:30:00Z",
+   "summary": "We’ve crunched the numbers on 21 salaries from €25,000 to €125,000 to find out who will benefit most from 2027 tax cuts",
+   "signals": [
+    "budget",
+    "tax"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-19T08:32:30Z"
+  },
+  {
+   "id": "a00909a4791a",
+   "title": "Your money questions: I have five years to retirement but I have a small pension. What can I do at this stage?",
+   "url": "https://www.independent.ie/business/money/your-money-questions-i-have-five-years-to-retirement-but-i-have-a-small-pension.-what-can-i-do-at-this-stage/a/166134395.html",
+   "source": "Irish Independent",
+   "kind": "outlet",
+   "region": "IE",
+   "published": "2026-12-19T05:30:00Z",
+   "summary": "Also, what are the alternatives to the Laya Prosper Advanced health plan?",
+   "signals": [
+    "pension"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-19T08:32:30Z"
+  },
+  {
+   "id": "44600ef57c77",
+   "title": "Is it still affordable to study in Bristol?",
+   "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "kind": "outlet",
+   "region": "UK",
+   "published": "2026-12-19T07:20:07Z",
+   "summary": "Students explain how they cope with life one of the UK's least affordable places to rent.",
+   "signals": [
+    "rent"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-19T08:32:30Z"
+  },
+  {
+   "id": "a6ec259d72e2",
+   "title": "Flat owners complain about 'unfair' service charges",
+   "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "kind": "outlet",
+   "region": "UK",
+   "published": "2026-12-19T07:12:39Z",
+   "summary": "Emma Green, 33, says she has been given a backdated bill of more than £4,000.",
+   "signals": [
+    "bill"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-19T08:32:30Z"
+  },
+  {
+   "id": "fb49d9c75c75",
+   "title": "Late Christmas shopping surge 'essential' says retail association",
+   "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "kind": "outlet",
+   "region": "UK",
+   "published": "2026-12-18T23:01:42Z",
+   "summary": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+   "signals": [
+    "cost of living"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-19T08:32:30Z"
+  },
+  {
+   "id": "ecc35a9ce53e",
+   "title": "Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
+   "url": "https://www.skysports.com/football/news/11095/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid",
+   "source": "Sky Sports Football",
+   "kind": "sport",
+   "region": "UK",
+   "published": "2026-12-18T23:18:00Z",
+   "summary": "The top stories and transfer rumours from Saturday's newspapers...",
+   "signals": [
+    "bank",
+    "transfer",
+    "transfer fee"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-19T08:32:30Z",
+   "also_reported_by": [
+    "Sky Sports News"
+   ]
+  },
+  {
+   "id": "6284b730a406",
+   "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+   "url": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "kind": "us-stocks",
+   "region": "US",
+   "published": "2026-12-18T23:12:00Z",
+   "summary": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
+   "signals": [
+    "stock",
+    "valuation"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-19T08:32:30Z"
+  },
   {
    "id": "26ead72f033b",
    "title": "Council of State to examine bill to remove Triple Lock",
@@ -49,7 +226,8 @@
     "profit"
    ],
    "score": 3,
-   "first_seen": "2026-12-18T21:52:44Z"
+   "first_seen": "2026-12-18T21:52:44Z",
+   "also_reported_by": []
   },
   {
    "id": "fba5cc480eba",
@@ -66,7 +244,8 @@
     "shares"
    ],
    "score": 5,
-   "first_seen": "2026-12-18T21:52:44Z"
+   "first_seen": "2026-12-18T21:52:44Z",
+   "also_reported_by": []
   },
   {
    "id": "60ac71588933",
@@ -97,7 +276,8 @@
     "transfer"
    ],
    "score": 2,
-   "first_seen": "2026-12-18T21:52:44Z"
+   "first_seen": "2026-12-18T21:52:44Z",
+   "also_reported_by": []
   },
   {
    "id": "851cea31bbf0",
@@ -112,7 +292,8 @@
     "insurance"
    ],
    "score": 1,
-   "first_seen": "2026-12-18T21:52:44Z"
+   "first_seen": "2026-12-18T21:52:44Z",
+   "also_reported_by": []
   },
   {
    "id": "472764977f3f",
@@ -127,7 +308,8 @@
     "pension"
    ],
    "score": 1,
-   "first_seen": "2026-12-18T21:52:44Z"
+   "first_seen": "2026-12-18T21:52:44Z",
+   "also_reported_by": []
   },
   {
    "id": "1b50bb6fde47",
@@ -157,7 +339,8 @@
     "energy"
    ],
    "score": 1,
-   "first_seen": "2026-12-18T21:52:44Z"
+   "first_seen": "2026-12-18T21:52:44Z",
+   "also_reported_by": []
   },
   {
    "id": "3186d4ddec9b",
@@ -187,7 +370,8 @@
     "signing"
    ],
    "score": 1,
-   "first_seen": "2026-12-18T21:52:44Z"
+   "first_seen": "2026-12-18T21:52:44Z",
+   "also_reported_by": []
   },
   {
    "id": "e69322d2434d",
@@ -217,7 +401,8 @@
     "stock"
    ],
    "score": 1,
-   "first_seen": "2026-12-18T21:52:44Z"
+   "first_seen": "2026-12-18T21:52:44Z",
+   "also_reported_by": []
   },
   {
    "id": "8303f6e06c30",
@@ -233,7 +418,8 @@
     "stock"
    ],
    "score": 2,
-   "first_seen": "2026-12-18T21:52:44Z"
+   "first_seen": "2026-12-18T21:52:44Z",
+   "also_reported_by": []
   },
   {
    "id": "ffb266aed755",
