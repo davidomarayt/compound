@@ -1,10 +1,10 @@
 # Compound company review queue
 
-Checked: 2026-12-18
+Checked: 2026-12-19
 
 - 502 saved profiles checked against structural and issuer rules.
-- 366 existing company articles; 251 mapped to monitored issuers.
-- 366 pending review items; 12 recorded decisions.
+- 373 existing company articles; 256 mapped to monitored issuers.
+- 373 pending review items; 12 recorded decisions.
 
 This is a review queue, not a claim that every figure or source has been independently verified.
 The existing SEC monitor updates company datasets. This job never edits or publishes articles.
@@ -293,6 +293,14 @@ Files: `content/wealth/ceo-profile-mira-murati.md`
 
 ### UNMAPPED · article_mapping · medium
 
+ID: `598b3e1a50c5d79003ca8c63`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/openai-gpt-live-1-2-live-video-pricing-free-paid-plans.md`
+
+### UNMAPPED · article_mapping · medium
+
 ID: `599619534c0f5ef04be07509`
 
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
@@ -410,6 +418,14 @@ ID: `69e3350d92b48150ecccb7f5`
 Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
 
 Files: `content/wealth/bj-membership-margin-capex.md`
+
+### UNMAPPED · article_mapping · medium
+
+ID: `6b4bb1e77589cbb74801cb2e`
+
+Company article has no unambiguous monitored issuer mapping; confirm company identity and primary sources.
+
+Files: `content/wealth/lego-smart-brick-price-activator-set-smart-play-platform.md`
 
 ### UNMAPPED · article_mapping · medium
 
@@ -1679,14 +1695,6 @@ Saved evidence: https://www.sec.gov/Archives/edgar/data/1018724/0001018724260000
 
 ### ANT · article_review · low
 
-ID: `004deb193c22e0332a27ae6e`
-
-Baseline consistency review of this article against the saved company results and its original sources.
-
-Files: `content/wealth/anthropic-claude-ml-research-limits-sabotage-claims-customer-trust.md`, `content/earnings-profiles/ant.json`
-
-### ANT · article_review · low
-
 ID: `010d92595f36b0f4d913a1c3`
 
 Baseline consistency review of this article against the saved company results and its original sources.
@@ -1796,6 +1804,14 @@ ID: `827c962a2ef7ef7f06a4b252`
 Baseline consistency review of this article against the saved company results and its original sources.
 
 Files: `content/wealth/ceo-profile-dario-amodei.md`, `content/earnings-profiles/ant.json`
+
+### ANT · article_review · low
+
+ID: `87e7a0dc08fab66f1eedeff1`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/anthropic-claude-ml-research-limits-sabotage-claims-customer-trust.md`, `content/earnings-profiles/ant.json`
 
 ### ANT · article_review · low
 
@@ -2119,6 +2135,16 @@ Files: `content/wealth/ceo-profile-chuck-robbins.md`, `content/earnings-profiles
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/858877/000085887726000185/csco-20261024.htm · Q1 FY2027 · period end 2026-10-24 · filed 2026-11-17
 
+### CTAS · article_review · low
+
+ID: `1aa4c6ff3396c4ff04f6627d`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/cintas-unifirst-ftc-lawsuit-deal-risk.md`, `content/earnings-profiles/ctas.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/723254/000072325426000052/ex992026-11x30.htm · Q2 FY2027 · period end 2026-11-30 · filed 2026-12-17
+
 ### CVS · article_review · low
 
 ID: `c0394f87d7a4e6483a96dbba`
@@ -2278,6 +2304,16 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/ceo-profile-mary-barra.md`, `content/earnings-profiles/gm.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1467858/000146785826000059/gm-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-20
+
+### GOOGL · article_review · low
+
+ID: `23fda506757489080f3b2d41`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/google-gemini-ftc-1-billion-children-settlement.md`, `content/earnings-profiles/googl.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-29
 
 ### GOOGL · article_review · low
 
@@ -2829,6 +2865,16 @@ Files: `content/wealth/microsoft-xbox-content-recovery.md`, `content/earnings-pr
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm · Q1 FY2027 · period end 2026-09-30 · filed 2026-10-28
 
+### MU · article_review · low
+
+ID: `2c3d86e91ee1dab649abcc38`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/micron-customer-deposits-contracted-revenue.md`, `content/earnings-profiles/mu.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm · Q1 FY2027 · period end 2026-12-03 · filed 2026-12-18
+
 ### NFLX · article_review · low
 
 ID: `2a6ee4841c81afe2d831ba92`
@@ -2848,6 +2894,26 @@ Baseline consistency review of this article against the saved company results an
 Files: `content/wealth/ceo-profile-ted-sarandos.md`, `content/earnings-profiles/nflx.json`
 
 Saved evidence: https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm · Q3 FY2026 · period end 2026-09-30 · filed 2026-10-21
+
+### NKE · article_review · low
+
+ID: `3a9b0321ebc0bbe99e4341e5`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/nike-dividend-payout-earnings-cash.md`, `content/earnings-profiles/nke.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm · Q2 FY2027 · period end 2026-11-30 · filed 2026-12-17
+
+### NKE · article_review · low
+
+ID: `77a539af69343cc0d9314a68`
+
+Baseline consistency review of this article against the saved company results and its original sources.
+
+Files: `content/wealth/nike-downfall-why-share-price-fell.md`, `content/earnings-profiles/nke.json`
+
+Saved evidence: https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm · Q2 FY2027 · period end 2026-11-30 · filed 2026-12-17
 
 ### NOW · article_review · low
 
