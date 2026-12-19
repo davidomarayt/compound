@@ -7,7 +7,7 @@
 <script type="application/ld+json">{{ schema|tojson }}</script>
 <script defer src="/static/funding.js?v=1"></script>
 {% endblock %}
-{% block post_styles %}<link rel="stylesheet" href="/static/funding.css?v=4">{% endblock %}
+{% block post_styles %}<link rel="stylesheet" href="/static/funding.css?v=5">{% endblock %}
 {% block content %}
 <nav class="breadcrumbs fd-breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="{{ hub.url }}">Research funding</a><span aria-hidden="true">/</span><span>EU-funded organisations</span></nav>
 <article class="fd-page">
@@ -16,7 +16,7 @@
 <p class="fd-meta">Last checked {{ hub.checked_date|long_date }} · <a href="#sources">Sources and method</a></p></header>
 <section class="fd-section"><h2>All organisations</h2>
 <div class="fd-filter" data-fd-filter="fd-orgs"><label>Search by name or town <input type="search" data-fd-search placeholder="e.g. Limerick" autocomplete="off"></label><label>Type <select data-fd-select="1"><option value="">All types</option>{% for t in hub.eu.type_names %}<option>{{ t }}</option>{% endfor %}</select></label><p class="fd-count" data-fd-count aria-live="polite"></p></div>
-<div class="fd-table-wrap"><table class="fd-table fd-browse" id="fd-orgs"><thead><tr><th scope="col">Organisation</th><th scope="col">Type</th><th scope="col">Registered in</th><th scope="col" class="num">FP7</th><th scope="col" class="num">Horizon 2020</th><th scope="col" class="num">Horizon Europe</th><th scope="col" class="num">Total</th><th scope="col" class="num">Projects</th></tr></thead><tbody>
+<div class="fd-table-wrap" tabindex="0" role="region" aria-label="EU funding by organisation table"><table class="fd-table fd-browse" id="fd-orgs"><thead><tr><th scope="col">Organisation</th><th scope="col">Type</th><th scope="col">Registered in</th><th scope="col" class="num">FP7</th><th scope="col" class="num">Horizon 2020</th><th scope="col" class="num">Horizon Europe</th><th scope="col" class="num">Total</th><th scope="col" class="num">Projects</th></tr></thead><tbody>
 {% for o in hub.eu.organisations %}<tr><th scope="row">{% if o.url %}<a href="{{ o.url }}">{{ o.name }}</a>{% else %}{{ o.name }}{% endif %}</th><td>{{ o.type }}</td><td>{{ o.city }}</td><td class="num">{{ "{:,}".format(o.fp7) if o.fp7 else "–" }}</td><td class="num">{{ "{:,}".format(o.h2020) if o.h2020 else "–" }}</td><td class="num">{{ "{:,}".format(o.he) if o.he else "–" }}</td><td class="num">{{ o.money if o.total else "Not published" }}</td><td class="num">{{ o.n }}{% if o.unknown %}<span class="fd-soft" title="{{ o.unknown }} with no published amount">*</span>{% endif %}</td></tr>
 {% endfor %}</tbody></table></div>
 <p class="fd-note">Amounts in euro: the EU contribution published for that organisation in each programme. "Projects" counts participations. An asterisk means some of those participations have no published amount, so the total is a minimum. Horizon Europe is still running. Each row is one registered legal entity, so a corporate group can appear more than once. Organisation types are as classified by CORDIS.</p></section>

@@ -49,6 +49,7 @@
 .fd-details summary{cursor:pointer;color:var(--ink-2);padding:6px 0}
 .fd-details .fd-table-wrap{margin-top:10px}
 .fd-table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+.fd-table-wrap:focus-visible{outline:3px solid var(--wealth);outline-offset:3px}
 .fd-table{width:100%;border-collapse:collapse;font-size:14.5px}
 .fd-table th,.fd-table td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
 .fd-table tbody tr:last-child th,.fd-table tbody tr:last-child td{border-bottom:0}

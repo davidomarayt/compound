@@ -6,7 +6,7 @@
 <meta property="og:type" content="website"><meta property="og:title" content="{{ proj.acronym }}: {{ proj.title }} | Compound"><meta property="og:description" content="{{ description }}"><meta property="og:url" content="{{ site_url }}{{ proj.url }}"><meta name="twitter:card" content="summary">
 <script type="application/ld+json">{{ schema|tojson }}</script>
 {% endblock %}
-{% block post_styles %}<link rel="stylesheet" href="/static/funding.css?v=4">{% endblock %}
+{% block post_styles %}<link rel="stylesheet" href="/static/funding.css?v=5">{% endblock %}
 {% block content %}
 <nav class="breadcrumbs fd-breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="{{ hub.url }}">Research funding</a>{% if proj.institutions %}<span aria-hidden="true">/</span><a href="{{ proj.institutions[0].url }}">{{ proj.institutions[0].name }}</a>{% endif %}<span aria-hidden="true">/</span><span>{{ proj.acronym }}</span></nav>
 <article class="fd-page">
@@ -21,7 +21,7 @@
 <li class="fd-card"><span class="fd-card-label">Duration</span><strong>{{ proj.duration }}</strong><span class="fd-card-sub">{{ proj.status }}</span></li>
 </ul>
 <section class="fd-section" id="facts"><h2>{{ proj.acronym }} at a glance</h2>
-<div class="fd-table-wrap"><table class="fd-table fd-facts"><tbody>
+<div class="fd-table-wrap" tabindex="0" role="region" aria-label="Project facts table"><table class="fd-table fd-facts"><tbody>
 <tr><th scope="row">Full title</th><td>{{ proj.title }}</td></tr>
 <tr><th scope="row">EU programme</th><td>{{ proj.programme }}</td></tr>
 {% if proj.scheme_text %}<tr><th scope="row">Type of grant</th><td>{{ proj.scheme_text }}{% if proj.scheme and proj.scheme_code != proj.scheme %} <span class="fd-soft">({{ proj.scheme_code }})</span>{% endif %}</td></tr>{% endif %}
@@ -36,13 +36,13 @@
 </tbody></table></div></section>
 {% if proj.ie_partners %}<section class="fd-section" id="ireland"><h2>What Ireland gets from {{ proj.acronym }}</h2>
 <p class="fd-lede">{% if proj.ie_sum %}Irish participants receive {{ proj.ie_money }} of the EU's {{ proj.ec_money }} contribution{% if proj.ie_pct %}, about {{ proj.ie_pct }}{% endif %}.{% else %}The CORDIS data does not publish an amount for the Irish participants.{% endif %} This is their own published share. It is not the whole project's budget.</p>
-<div class="fd-table-wrap"><table class="fd-table"><thead><tr><th scope="col">Irish participant</th><th scope="col">Role</th><th scope="col">Type</th><th scope="col" class="num">EU contribution</th></tr></thead><tbody>{% for r in proj.ie_partners %}<tr><th scope="row">{% if r.url %}<a href="{{ r.url }}">{{ r.name }}</a>{% else %}{{ r.name }}{% endif %}</th><td>{{ "Coordinator" if r.role == "coordinator" else "Partner" }}</td><td>{{ r.type }}</td><td class="num">{{ r.money }}</td></tr>{% endfor %}</tbody></table></div></section>{% endif %}
+<div class="fd-table-wrap" tabindex="0" role="region" aria-label="Irish participants table"><table class="fd-table"><thead><tr><th scope="col">Irish participant</th><th scope="col">Role</th><th scope="col">Type</th><th scope="col" class="num">EU contribution</th></tr></thead><tbody>{% for r in proj.ie_partners %}<tr><th scope="row">{% if r.url %}<a href="{{ r.url }}">{{ r.name }}</a>{% else %}{{ r.name }}{% endif %}</th><td>{{ "Coordinator" if r.role == "coordinator" else "Partner" }}</td><td>{{ r.type }}</td><td class="num">{{ r.money }}</td></tr>{% endfor %}</tbody></table></div></section>{% endif %}
 <section class="fd-section" id="countries"><h2>Which countries share the funding</h2>
 <p class="fd-lede">{{ proj.n_partners }} participant{{ "s" if proj.n_partners != 1 }} from {{ proj.n_countries }} countr{{ "ies" if proj.n_countries != 1 else "y" }} share the EU contribution.</p>
 <div class="fd-bars fd-bars-tight" role="list">{% for c in proj.countries %}<div class="fd-bar-row{% if c.code == 'IE' %} fd-bar-focus{% endif %}" role="listitem"><span class="fd-bar-name">{{ c.name }}</span><span class="fd-bar-track" aria-hidden="true"><span style="width:{{ c.pct }}%" title="{{ c.name }}: {{ c.money }}"></span></span><span class="fd-bar-value">{{ c.money }} <span class="fd-soft">· {{ c.n }}</span></span></div>{% endfor %}</div>
 <p class="fd-note">EU contribution to each country's participants; the number after it is how many participants. {% if proj.countries_more %}{{ proj.countries_more }} more countr{{ "ies" if proj.countries_more != 1 else "y" }} not shown. {% endif %}Source: CORDIS.</p></section>
 <section class="fd-section" id="consortium"><h2>Everyone taking part</h2>
-<details class="fd-details" open><summary>Show all {{ proj.n_partners }} participants</summary><div class="fd-table-wrap"><table class="fd-table"><thead><tr><th scope="col">Organisation</th><th scope="col">Country</th><th scope="col">Type</th><th scope="col">Role</th><th scope="col" class="num">EU contribution</th></tr></thead><tbody>{% for r in proj.partners %}<tr{% if r.ie %} class="fd-row-focus"{% endif %}><th scope="row">{% if r.url %}<a href="{{ r.url }}">{{ r.name }}</a>{% else %}{{ r.name }}{% endif %}</th><td>{{ r.country_name }}</td><td>{{ r.type }}</td><td>{{ "Coordinator" if r.role == "coordinator" else "Partner" }}</td><td class="num">{{ r.money }}</td></tr>{% endfor %}</tbody></table></div></details>
+<details class="fd-details" open><summary>Show all {{ proj.n_partners }} participants</summary><div class="fd-table-wrap" tabindex="0" role="region" aria-label="All participants table"><table class="fd-table"><thead><tr><th scope="col">Organisation</th><th scope="col">Country</th><th scope="col">Type</th><th scope="col">Role</th><th scope="col" class="num">EU contribution</th></tr></thead><tbody>{% for r in proj.partners %}<tr{% if r.ie %} class="fd-row-focus"{% endif %}><th scope="row">{% if r.url %}<a href="{{ r.url }}">{{ r.name }}</a>{% else %}{{ r.name }}{% endif %}</th><td>{{ r.country_name }}</td><td>{{ r.type }}</td><td>{{ "Coordinator" if r.role == "coordinator" else "Partner" }}</td><td class="num">{{ r.money }}</td></tr>{% endfor %}</tbody></table></div></details>
 <p class="fd-note">Each amount is that organisation's own EU contribution as published by CORDIS. "Not published" means the source gives no figure, not zero. Organisation names are tidied from the legal names CORDIS records.</p></section>
 <section class="fd-section"><h2>What this page does not show</h2>
 <p class="fd-lede">CORDIS holds the project's full description, objectives and results. We link to it rather than copy it: <a href="{{ proj.cordis_url }}" rel="noopener">read the official record for {{ proj.acronym }}</a>. The figures here are EU contributions, not payments made, and are not adjusted for inflation.</p></section>
