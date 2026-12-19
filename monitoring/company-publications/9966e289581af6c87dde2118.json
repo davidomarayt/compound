@@ -1,0 +1,74 @@
+{
+  "story_fingerprint": "9966e289581af6c87dde2118",
+  "date": "2026-12-19",
+  "timezone": "Europe/Dublin",
+  "workflow": "daily_company_analysis",
+  "status": "published",
+  "publication_state": "merged_pending_live_verification",
+  "publication_kind": "new_analysis",
+  "authorization": "Publisher authorised daily company analysis routine (merge and deploy without routine approval).",
+  "pull_request": null,
+  "merge_commit": null,
+  "editorial_review_status": "pending",
+  "direct_source_inspection": {
+    "status": "completed",
+    "date": "2026-12-19",
+    "method": "SEC filings downloaded from EDGAR and read directly; figures recomputed."
+  },
+  "deduplication": {
+    "status": "checked",
+    "finding": "Checked company-publications ledgers for 5-19 Dec (no Carnival or General Mills; 19 Dec had no company-analysis ledger before this run), private-company ledger 19 Dec (OpenAI, Anthropic, LEGO), news-scanner and Irish-finance ledgers, open PRs (#43-#496, all stale, none on CCL/GIS), recent merges #677-#681, codex/ and chatgpt/ branches (no activity since early Dec). grep of content/ finds only automated earnings profiles (content/earnings-profiles/ccl.json, gis.json); no editorial article on either company."
+  },
+  "candidate_review": [
+    "Selected Carnival (cruise/leisure) and General Mills (packaged food) from EDGAR full-text search of Item 2.02 8-Ks filed 16-19 Dec 2026.",
+    "Also reviewed: FactSet (FDS, Q1 FY27 organic ASV +7.0%, AI-adoption thesis; held again: no recent licensed photo of FactSet found, Commons API rate-limited, no Unsplash key), Darden (DRI, Q2 FY27; existing automated dri-earnings-fy2027-q1 page and a buybacks-vs-cash angle too close to Nike 18 Dec and Carnival today), Jabil (held 17 Dec for photo), Worthington, Toro, ABM, MillerKnoll, Winnebago (low search demand or no distinct thesis).",
+    "Third article not written: no third candidate passed thesis, demand and photo gates in this run. Excluded: Mag 8, OpenAI/Anthropic/private companies, and every company in the 14-day ledgers (incl. Micron, Nike, Cintas 18 Dec; Accenture, CarMax, Lennar 17 Dec)."
+  ],
+  "story_key": "GIS-2026-12-17-q2fy27-retained-tax-benefit-adjusted-eps-dividend",
+  "company": "General Mills, Inc.",
+  "ticker": "GIS",
+  "thesis": "General Mills' Q2 FY27 adjusted EPS of $1.06 (-4%) kept $91m of a $391m one-off tax benefit (adjusted tax rate 6.3% vs 23.3%); without it adjusted EPS would be ~$0.89 (~-19%), in line with the 15% fall in adjusted operating profit. H1 FCF (~$654m) barely matched $660m dividends with buybacks stopped; full-year guidance implies ~1.2x cover but the $3.00 low end includes the ~$0.17 tax benefit (payout ~81% vs ~86% without).",
+  "article_path": "content/wealth/general-mills-tax-benefit-dividend-cover.md",
+  "canonical_url": "https://compound.ie/wealth/general-mills-tax-benefit-dividend-cover/",
+  "profile_url": "https://compound.ie/stocks/gis/",
+  "source_urls": [
+    "https://www.sec.gov/Archives/edgar/data/40704/000162828026079908/a20261217ex99.htm",
+    "https://www.sec.gov/Archives/edgar/data/40704/000162828026080045/gis-20261129.htm"
+  ],
+  "claim_checks": [
+    "Issuer General Mills Inc (CIK 40704); Q2 FY27 ended 29 Nov 2026; 8-K 0001628280-26-079908 Ex.99 (17 Dec); 10-Q 0001628280-26-080045 (filed 17 Dec).",
+    "Ex.99: net sales 4,659.9 vs 4,860.8 (-4%); organic -2%, lagged retail sales by 1pt; adj operating profit 726.0 vs 847.7 (-14% reported, -15% cc); GAAP EPS 1.57 vs 0.78 (+101%); adj EPS 1.06 vs 1.10 (-4%); adj gross margin 33.3% (-150bp); volume -7pts, price/mix +3pts; NA Retail volume -5pts; Foodservice segment OP +11% to $116m.",
+    "Tax: 10-Q Note 14 and Ex.99: $391m non-cash non-recurring discrete benefit; reconciliation 'Tax item' 300.1 excluded; adjusted rate 6.3% vs 23.3% 'primarily due to a $91 million portion' (quoted); GAAP rate 48.6% benefit; adjusted pretax 589.9, taxes 37.2; diluted shares 538.3. Compound: 91/538.3 = $0.169; 1.06-0.17 = ~0.89; vs 1.10 = -19%.",
+    "Tender: paid $750.0m for $929.0m principal (coupons 2.25%-4.7%, 2030-2051 notes); gain $120.2m excluded from adjusted (EPS -0.17); funded with cash and CP; US CP 855.0 at 4.1% weighted (10-Q notes payable 861.1 vs 68.4).",
+    "Cash flow H1: OCF 862.9 vs 1,216.3 (inventory and income taxes payable); capital investments 209 vs 253; dividends paid 660.4 vs 658.8; no buybacks vs $500m. Compound FCF ~654. Dividends declared $1.22/share for six months (10-Q) = $0.61 quarterly; $2.44 annual.",
+    "Outlook (reaffirmed): adj EPS $3.00-3.20, toward lower end; adj OP -13% to -8% cc toward lower end; organic sales -1.5% to +0.5%; FCF conversion ~95% of adjusted after-tax earnings; >= $750m savings; ~11pt adj EPS headwind from 53rd week, incentive comp, divestitures; input costs elevated next two quarters.",
+    "Compound: 3.00 x 538 = ~1.61bn; x0.95 = ~1.53bn FCF vs 2.44 x 538 = ~1.31bn dividends: ~1.17x; payout 2.44/3.00 = 81%; 2.44/2.83 = 86% (labelled rough)."
+  ],
+  "search_demand": {
+    "queries_checked": [
+      "general mills stock",
+      "general mills earnings",
+      "general mills guidance",
+      "general mills dividend",
+      "general mills tax",
+      "general mills adjusted eps"
+    ],
+    "finding": "Autocomplete returns 'general mills dividend cut', 'general mills dividend safe', 'general mills dividend safety', 'general mills dividend payout ratio', 'general mills cuts guidance', 'general mills tax rate'."
+  },
+  "image": {
+    "source": "https://commons.wikimedia.org/wiki/File:Buffalo_December_2024_27_(General_Mills_plant).jpg",
+    "license": "CC BY-SA 4.0",
+    "photographer": "Michael Barera",
+    "capture_date": "2024-12-28",
+    "original_dimensions": [
+      6000,
+      4000
+    ],
+    "note": "General Mills cereal plant, Buffalo NY, with G-logo buffalo mural and Buffalo NY walkway sign; viewed before pinning; not used elsewhere; cropped 16:9 from the 3840px Commons rendition.",
+    "asset_path": "compound/site/static/images/evergreen/general-mills-tax-benefit-dividend-cover.jpg",
+    "dimensions": [
+      1600,
+      900
+    ]
+  }
+}
