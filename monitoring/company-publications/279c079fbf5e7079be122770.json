@@ -4,11 +4,11 @@
   "timezone": "Europe/Dublin",
   "workflow": "daily_company_analysis",
   "status": "published",
-  "publication_state": "merged_pending_live_verification",
+  "publication_state": "live_verified",
   "publication_kind": "new_analysis",
   "authorization": "Publisher authorised daily company analysis routine (merge and deploy without routine approval).",
-  "pull_request": null,
-  "merge_commit": null,
+  "pull_request": "https://github.com/davidomarayt/compound/pull/682",
+  "merge_commit": "8e3c19e2aee01478bcc871804ef6b9a14f412bea",
   "editorial_review_status": "pending",
   "direct_source_inspection": {
     "status": "completed",
@@ -75,5 +75,10 @@
       1600,
       900
     ]
+  },
+  "live_verification": {
+    "date": "2026-12-19",
+    "site_run": "https://github.com/davidomarayt/compound/actions/runs/50491951378",
+    "checks": "canonical URL 200 with matching rel=canonical; og:image https://compound.ie/static/discover/carnival-debt-cuts-buybacks-capex-16x9.webp returns 200 (1200x675) and was viewed; hero image present; AdSense loader present; backlink present on https://compound.ie/stocks/ccl/; site workflow build, deploy, verify-live, verify-finance-discovery and mobile-audit all succeeded."
   }
 }
