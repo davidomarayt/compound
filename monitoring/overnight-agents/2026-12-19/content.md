@@ -27,6 +27,6 @@
 - Rollback: revert the squash commit.
 
 ## Status
-One group PR (link below). Not merged; QA is the 06:17 task. Nothing is claimed live.
+One group PR: [#671](https://github.com/davidomarayt/compound/pull/671). Not merged; QA is the 06:17 task. Nothing is claimed live.
 
 Blockers: none. Revenue SBE page not readable from this run (client-side rendering). Analytics not used (role removed).

@@ -19,4 +19,4 @@ Backlog (fingerprint · source · last checked · priority · disposition):
 - **CSO household inflation, September 2026** (27 Oct release) · not covered anywhere on the site · handled as a freshness update to the existing canonical (content.md), not a new page.
 - **Bill 105 (Social Welfare Bill 2026)** · api.oireachtas.ie · 19 Dec · still no Act recorded (last stage: Fifth Stage 16 Dec). Watch for signature.
 
-Group PR: see content.md.
+Group PR: [#671](https://github.com/davidomarayt/compound/pull/671).
