@@ -7,7 +7,7 @@
  "work_branch": "claude/pc-daily-20261219",
  "target_new_articles": 3,
  "new_article_count_prepared": 2,
- "new_article_count_published": 1,
+ "new_article_count_published": 2,
  "substantive_canonical_updates": 1,
  "confirmed_live_new_articles": 1,
  "status": "live_verified_partial",
@@ -44,10 +44,8 @@
    "company": "OpenAI",
    "slug": "openai",
    "event_date": "2026-12-18",
-   "action": "held_no_cover_photo",
+   "action": "new_article",
    "story_fingerprint": "openai-gpt-live-1-2-video-0.07-per-minute-paid-plan-only-video-quip-free",
-   "draft_path": "monitoring/private-company-publications/2026-12-19/held/openai-gpt-live-1-2-live-video-pricing-free-paid-plans.md.draft",
-   "intended_canonical_url": "https://compound.ie/wealth/openai-gpt-live-1-2-live-video-pricing-free-paid-plans/",
    "profile_url": "https://compound.ie/companies/openai/",
    "primary_source_urls": [
     "https://openai.com/index/introducing-gpt-live-1-2/",
@@ -58,7 +56,11 @@
     "Pricing page read 19 Dec: gpt-live-1.2 $0.05/min audio, $0.07/min audio+video, $0.02 standby; gpt-live-1.1 $0.05 / - / $0.02; billed per second; $0.07 = $0.05 audio + $0.02 video only while video shared; backend model and tool charges separate.",
     "Arithmetic: 0.02/0.05=40%; 60x0.07=$4.20, 60x0.05=$3.00; 10 min audio $0.50 + 6 min video $0.12 = $0.62."
    ],
-   "status": "held"
+   "status": "pending_merge",
+   "article_path": "content/wealth/openai-gpt-live-1-2-live-video-pricing-free-paid-plans.md",
+   "canonical_url": "https://compound.ie/wealth/openai-gpt-live-1-2-live-video-pricing-free-paid-plans/",
+   "image_source": "https://www.pexels.com/photo/chatgpt-voice-chat-on-phone-20870796/",
+   "image_license": "Pexels licence, Solen Feyissa, taken 30 Mar 2024 (uploaded 2 Apr 2024), original 8192px; real photo of ChatGPT voice screen on a phone; viewed before pinning; cropped 16:9; labelled as earlier ChatGPT voice, not GPT-Live-1.2; not previously used on site"
   },
   {
    "company": "Anthropic",
@@ -123,5 +125,6 @@
    "verify-finance-discovery": "success"
   }
  },
- "live_verification": "Fetched LEGO and Anthropic canonical URLs (HTTP 200, ad loader present, updated Anthropic title rendered), og:image and twitter:image 1200x675 webp (200; LEGO viewed), LEGO cover jpg referenced in page (200), and backlinks on /companies/lego/ and /stocks/ant/ after site run 50458657199, 19 Dec 2026. OpenAI GPT-Live-1.2 held (no cover photo); not live."
+ "live_verification": "Fetched LEGO and Anthropic canonical URLs (HTTP 200, ad loader present, updated Anthropic title rendered), og:image and twitter:image 1200x675 webp (200; LEGO viewed), LEGO cover jpg referenced in page (200), and backlinks on /companies/lego/ and /stocks/ant/ after site run 50458657199, 19 Dec 2026. OpenAI GPT-Live-1.2 held (no cover photo); not live.",
+ "followup_owner_request": "David asked in-session (19 Dec, after the 06:47 run) to find a photo for the held OpenAI article and publish it. Pexels photo found via web search (Commons search API rate-limited); article restored from held/ unchanged in substance."
 }
