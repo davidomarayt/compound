@@ -9,7 +9,7 @@ publication_status: published
 date: 2026-09-29
 reviewed: 2026-10-02
 summary: "Ireland's headline inflation rate was 3.4% in the year to June, but new CSO analysis shows under-35 households, renters and lower-income households experienced higher estimated inflation. Here is why your own cost-of-living experience can be very different from the national average."
-meta_description: "October 2026 headline CPI was 4.3%. Explore CSO’s separate June 2026 estimates for renters, younger households and income groups."
+meta_description: "November 2026 headline CPI was 4.2%. Explore CSO’s separate June 2026 estimates for renters, younger households and income groups."
 tags: [news, inflation, cost-of-living, cso, renters, under-35s, household-budgets, ireland]
 news_image_query: "Irish household cost of living euro bills groceries electricity rent Ireland"
 related_tools:
@@ -39,6 +39,10 @@ social:
 sources:
   - title: "CSO: Estimated Inflation by Household Characteristics June 2026"
     url: https://www.cso.ie/en/releasesandpublications/fp/fp-eihc/estimatedinflationbyhouseholdcharacteristicsjune2026/
+  - title: "CSO: Estimated Inflation by Household Characteristics September 2026 (27 October 2026)"
+    url: https://www.cso.ie/en/releasesandpublications/fp/fp-eihc/estimatedinflationbyhouseholdcharacteristicsseptember2026/
+  - title: "CSO: Consumer Price Index November 2026 (10 December 2026)"
+    url: https://www.cso.ie/en/releasesandpublications/ep/p-cpi/consumerpriceindexnovember2026/
   - title: "CSO: How inflation affects different households — What CSO data tells us"
     url: https://www.cso.ie/en/csolatestnews/featurearticles/featurearticles2026/howinflationaffectsdifferenthouseholds-whatcsodatatellsus/
   - title: "ESRI: Quarterly Economic Commentary, Autumn 2026"
@@ -48,6 +52,8 @@ sources:
 <p><em>News analysis · 29 September 2026. The household figures below are CSO estimates, not a personalised calculation for any individual household. The CSO classifies this work as a Frontier Series output and says care is needed when interpreting it.</em></p>
 
 <p><strong>6 December 2026 update:</strong> The CSO reported annual CPI inflation of <strong>4.3%</strong> for October 2026; the separate HICP measure was 4.2%. See the <a href="https://www.cso.ie/en/statistics/prices/consumerpriceindex/">official CPI releases</a>. The household breakdown below relates specifically to June 2026. October's national figures do not establish updated inflation rates for individual household groups.</p>
+
+<p><strong>19 December 2026 update:</strong> The CSO's <a href="https://www.cso.ie/en/releasesandpublications/ep/p-cpi/consumerpriceindexnovember2026/">Consumer Price Index November 2026</a> release (10 December 2026) reported annual CPI inflation of <strong>4.2%</strong> in the 12 months to November; the HICP measure was 4.1%. The CSO has also published a newer household breakdown, <a href="https://www.cso.ie/en/releasesandpublications/fp/fp-eihc/estimatedinflationbyhouseholdcharacteristicsseptember2026/">Estimated Inflation by Household Characteristics September 2026</a> (27 October 2026, also a Frontier Series output). Against September headline CPI of 4.1%, it estimates 4.4% for households headed by someone under 35, 4.3% for renters, 4.1% for mortgage holders and 3.7% for outright owners, 4.2% for the lowest-income households and 4.0% for some higher-income households, and 4.2% for rural against 4.0% for urban households. The analysis below was written about the earlier June 2026 estimates and has not been rewritten; the pattern of younger households and renters facing higher estimated inflation than outright owners held in September.</p>
 
 Ireland's headline inflation rate was **3.4%** in the year to June 2026.
 
