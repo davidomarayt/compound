@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 892 published articles and guides, 69 tools,
+**Included:** 894 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -138,6 +138,7 @@ For the complete register (including 510+ company profiles), open
 - [Canva's $37.5 Million Rework Estimate: What It Means for an AI Software Budget](https://compound.ie/wealth/canva-rework-cost-ai-software-budget/) — **Wealth**
 - [Capital Gains Tax in Ireland: How Much CGT Do You Pay?](https://compound.ie/wealth/capital-gains-tax-ireland/) — **Wealth**
 - [CarMax's sales are rebounding. Lower prices and riskier loans are doing part of the work](https://compound.ie/wealth/carmax-sales-rebound-margins-lending/) — **Wealth**
+- [Carnival's record profit came from cutting debt. Can buybacks and a bigger dividend do the same job?](https://compound.ie/wealth/carnival-debt-cuts-buybacks-capex/) — **Wealth**
 - [Casey's profit is rising, but fuel supplied half the gain. How repeatable is that?](https://compound.ie/wealth/caseys-fuel-margin-inside-store-profit/) — **Wealth**
 - [Caterpillar Earnings: Why the Margin Matters More Than the Sales Headline](https://compound.ie/wealth/caterpillar-margin-growth/) — **Wealth**
 - [CEG vs SRESS in Ireland: which solar export route fits your project?](https://compound.ie/wealth/ceg-vs-sress-ireland/) — **Wealth**
@@ -246,6 +247,7 @@ For the complete register (including 510+ company profiles), open
 - [Gartner’s Contract Value Is Growing Slowly. Are Buybacks Doing Too Much Work?](https://compound.ie/wealth/gartner-contract-value-buybacks/) — **Wealth**
 - [GE Vernova: The $197 Billion Backlog Still Has to Become Profit](https://compound.ie/wealth/ge-vernova-backlog-cash-flow/) — **Wealth**
 - [Gemini 4 on Databricks just doubled in price. What the end of a launch discount tests](https://compound.ie/wealth/databricks-gemini-4-promotion-ends-ai-gateway-pricing/) — **Wealth**
+- [General Mills' earnings got a one-off tax boost. What that means for the dividend](https://compound.ie/wealth/general-mills-tax-benefit-dividend-cover/) — **Wealth**
 - [Gerwyn Price's Shock World Darts Exit: What a First-Round Loss Pays](https://compound.ie/sport/darts/gerwyn-price-raymond-smith-world-darts-championship-exit-prize-money/) — **Sport**
 - [GHK-Cu copper peptide: skincare serum vs injections, evidence and legal status](https://compound.ie/peptides/ghk-cu/) — **Health**
 - [Gift Tax in Ireland 2027: How Much Can You Give Tax-Free?](https://compound.ie/wealth/gift-tax-ireland/) — **Wealth**
