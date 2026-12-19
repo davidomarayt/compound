@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 891 published articles and guides, 69 tools,
+**Included:** 892 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -256,6 +256,7 @@ For the complete register (including 510+ company profiles), open
 - [Google Chose Blue Origin for Space-Based AI Computing. Who Captures the Economics?](https://compound.ie/wealth/blue-origin-google-suncatcher-new-glenn-launch-economics/) — **Wealth**
 - [Google's $1 Billion Gemini Settlement: The Fine Is Small. The Evidence on Defaults Is Not](https://compound.ie/wealth/google-gemini-ftc-1-billion-children-settlement/) — **Wealth**
 - [Government considers extending petrol and diesel excise cuts into spring](https://compound.ie/news/petrol-diesel-excise-cuts-ev-costs-ireland/) — **Wealth**
+- [GPT-Live-1.2 Pricing: What OpenAI Charges for Live Video, and Why Free Users Don't Get It](https://compound.ie/wealth/openai-gpt-live-1-2-live-video-pricing-free-paid-plans/) — **Wealth**
 - [Grant Thornton Invitational 2026 Prize Money: Full $4.1 Million Payout Table](https://compound.ie/sport/golf/grant-thornton-invitational-prize-money-2026/) — **Sport**
 - [GTA 6 Release: How Many Copies Could It Sell and What Does It Mean for TTWO?](https://compound.ie/wealth/ttwo-gta-6-entertainment-launch-revenue/) — **Wealth**
 - [Guidewire’s $1.7bn deal points to $85m of expected ARR. What must it deliver?](https://compound.ie/wealth/guidewire-hyperexponential-acquisition-economics/) — **Wealth**

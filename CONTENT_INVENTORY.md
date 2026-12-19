@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 891
+- Published editorial articles and guides: 892
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -139,7 +139,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 660
+## Wealth articles and guides — 661
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -330,6 +330,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Google Chose Blue Origin for Space-Based AI Computing. Who Captures the Economics?](https://compound.ie/wealth/blue-origin-google-suncatcher-new-glenn-launch-economics/)
 - [Google's $1 Billion Gemini Settlement: The Fine Is Small. The Evidence on Defaults Is Not](https://compound.ie/wealth/google-gemini-ftc-1-billion-children-settlement/)
 - [Government considers extending petrol and diesel excise cuts into spring](https://compound.ie/news/petrol-diesel-excise-cuts-ev-costs-ireland/)
+- [GPT-Live-1.2 Pricing: What OpenAI Charges for Live Video, and Why Free Users Don't Get It](https://compound.ie/wealth/openai-gpt-live-1-2-live-video-pricing-free-paid-plans/)
 - [GTA 6 Release: How Many Copies Could It Sell and What Does It Mean for TTWO?](https://compound.ie/wealth/ttwo-gta-6-entertainment-launch-revenue/)
 - [Guidewire’s $1.7bn deal points to $85m of expected ARR. What must it deliver?](https://compound.ie/wealth/guidewire-hyperexponential-acquisition-economics/)
 - [Has Harvey Norman Been Hacked? Reports of a Cyber Incident, What Is Confirmed and What to Do If You Ordered](https://compound.ie/wealth/harvey-norman-website-down-hacked-what-we-know/)
