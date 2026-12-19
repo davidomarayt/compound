@@ -9,8 +9,8 @@
  "new_article_count_prepared": 2,
  "new_article_count_published": 1,
  "substantive_canonical_updates": 1,
- "confirmed_live_new_articles": 0,
- "status": "pending_merge",
+ "confirmed_live_new_articles": 1,
+ "status": "live_verified_partial",
  "human_reviewed": false,
  "editorial_review_status": "pending",
  "note": "No ledger or open PR for 19 Dec before this run. Third company rotation: LEGO Group (last LEGO articles 23 and 29 Nov, outside 14 days). Excluded: ByteDance (TikTok fine 17 Dec), Valve 18 Dec, Canva 17 Dec, Databricks 16 Dec, Neuralink 15 Dec, Revolut 7-8 Dec, Anduril and Epic Games (CEO profiles 7 Dec), Blue Origin (funding 7 Dec), Stripe (6 Dec). Anthropic: 18 Dec AI-research safeguards post serves the same intent as the 28 Nov ML-research-limits canonical, so it is a substantive canonical update, not a new page; David's 18 Dec manual market-cap article (#670) avoided. OpenAI GPT-Live-1.2 article written and fact-checked but HELD: no accurate, unused, non-graphic photo (Commons ChatGPT phone photos are text/branded composites from 2023; OpenAI category has no recent landscape photo; Commons API rate-limited (HTTP 429) for most of the run; Unsplash key not available). Draft kept in held/ for the 17:47 slot. 18 Dec held Anthropic Conjectures draft not revisited (Anthropic quota used by the canonical update).",
@@ -79,7 +79,8 @@
     "Retained canonical URL, original date (28 Nov), photo, tags stock-ant and company-anthropic; added updated/research_checked 19 Dec; listed as ANT, never described as private."
    ],
    "image_source": "unchanged (existing cover)",
-   "status": "pending_merge"
+   "status": "live_verified",
+   "live_http_verified": true
   },
   {
    "company": "LEGO Group",
@@ -106,7 +107,21 @@
    ],
    "image_source": "https://commons.wikimedia.org/wiki/File:LEGO_Innovation_House.jpg",
    "image_license": "CC BY 4.0, Michał Beim, 27 Jul 2025, original 4032px; viewed before pinning; cropped 16:9; labelled as campus building, not the product",
-   "status": "pending_merge"
+   "status": "live_verified",
+   "live_http_verified": true
   }
- ]
+ ],
+ "merge": {
+  "pr": 673,
+  "merge_commit": "497dfc9487c987d0e0bff0a0d62058a9861a1a25",
+  "site_run": 50458657199,
+  "jobs": {
+   "build": "success",
+   "deploy": "success",
+   "verify-live": "success",
+   "mobile-audit": "success",
+   "verify-finance-discovery": "success"
+  }
+ },
+ "live_verification": "Fetched LEGO and Anthropic canonical URLs (HTTP 200, ad loader present, updated Anthropic title rendered), og:image and twitter:image 1200x675 webp (200; LEGO viewed), LEGO cover jpg referenced in page (200), and backlinks on /companies/lego/ and /stocks/ant/ after site run 50458657199, 19 Dec 2026. OpenAI GPT-Live-1.2 held (no cover photo); not live."
 }
