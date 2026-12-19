@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 889 published articles and guides, 69 tools,
+**Included:** 890 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -481,6 +481,7 @@ For the complete register (including 510+ company profiles), open
 - [MOTS-c in Ireland: the "exercise in a vial" peptide and what is known](https://compound.ie/peptides/mots-c/) — **Health**
 - [Mounjaro in Ireland: what should I ask before starting tirzepatide?](https://compound.ie/health/medicines/tirzepatide/) — **Health**
 - [Mr Price fined over missing unit prices: how to use the per-kilo price this Christmas](https://compound.ie/news/unit-pricing-ireland-mr-price-fine-shoppers/) — **Wealth**
+- [MyFutureFund After Year One: 885,991 Savers and an Average Pot of €916. How Does Yours Compare?](https://compound.ie/news/myfuturefund-participants-average-pot-2026/) — **Wealth**
 - [MyFutureFund vs a private pension in Ireland: how auto-enrolment compares](https://compound.ie/wealth/myfuturefund-vs-private-pension-ireland/) — **Wealth**
 - [NBA Cup 2026 Prize Money: How Much Each Player Can Earn](https://compound.ie/sport/basketball/nba-cup-prize-money-2026/) — **Sport**
 - [NBA Salary Cap 2026/27 Explained: Luxury Tax and the Two Aprons](https://compound.ie/sport/basketball/nba-salary-cap-2026-27-explained/) — **Sport**
