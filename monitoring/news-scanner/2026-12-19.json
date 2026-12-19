@@ -23,9 +23,11 @@
       ],
       "claim_check": "885,991 participants at 6 Dec, county table (sums to 885,991; Dublin 278,977; NI counties 2,420; not identified 9,954), EUR716.02m employee+employer to end Nov excl State and returns, average fund EUR916.48: PQ 294/299, 16 Dec 2026. 847,743 participants in August, 29,352 opted out by end Aug, under 4% (UK ~10%, NZ ~12% per Minister), avg refund EUR331, avg left EUR440, no earnings-band data: PQ 87 (23 Sep) and 371 (24 Sep). Eligibility 23-60 and EUR20k, refund of own contributions only, re-enrolment e.g. after two years: CCPC auto-enrolment page. Six-month minimum and two-month window, January example to end August, pause any time: CCPC 4 Aug 2026. Rates 1.5/1.5/0.5 to 2028 rising to 6/6/2 from 2035, EUR80,000 threshold: MyFutureFund participant guide as verified in canonical guide 21 Sep (myfuturefund.ie refuses automated clients today, so not re-fetched). Own arithmetic re-run in Python: growth 38,248 (4.5%), EUR808 per head, State est EUR119.3m (labelled estimate), salary table at 11/12 of pay x 3.5%, 331x4/3=441, 916.48/0.035=26,185, opt-out cost EUR800/yr at EUR40k, EUR1,600 over two years and per year from 2029. No euro conversion needed.",
       "cover": "Commons File:Busáras,_Dublin.jpg, Conoronmaps, CC BY-SA 4.0, taken 2 Oct 2023, 4032x3024 landscape; Áras Mhic Dhiarmada (Dept of Social Protection HQ); not used elsewhere in repo; looked at before pinning",
-      "pr": null,
-      "commit": null,
-      "live_verified": false
+      "pr": 675,
+      "commit": "e3d42ada8dd06fea2ef29f46d3a91f31425359f8",
+      "live_verified": true,
+      "live_verified_at": "2026-12-19T09:12:00Z",
+      "live_check": "site run 50468056147 for the merge commit was cancelled (superseded); site run 50468134630 (head 487772f, contains e3d42ad) build, deploy, verify-live success; page 200 with matching canonical, hero JPEG 200 and og/twitter webp 200 (1200x675) fetched and looked at"
     }
   ],
   "runs": [
