@@ -5,13 +5,22 @@
   "news_search_cutoff": "2026-12-19T10:00:00+00:00",
   "maximum_new_articles": 3,
   "selected_new_articles": 1,
-  "confirmed_live_new_articles": 0,
+  "confirmed_live_new_articles": 1,
   "canonical_updates": 1,
   "unused_slots": 2,
-  "status": "pending_verification",
+  "status": "published_verified_live",
   "source_review": {
-    "required_files_checked": ["AGENTS.md", "EDITORIAL_TOPIC_INDEX.md", "CONTENT_INVENTORY.md", "data/content-inventory.json"],
-    "concurrency_checked": ["open PRs (none touching Irish money news)", "merged PRs 16-19 Dec", "18 Dec Irish money ledger"],
+    "required_files_checked": [
+      "AGENTS.md",
+      "EDITORIAL_TOPIC_INDEX.md",
+      "CONTENT_INVENTORY.md",
+      "data/content-inventory.json"
+    ],
+    "concurrency_checked": [
+      "open PRs (none touching Irish money news)",
+      "merged PRs 16-19 Dec",
+      "18 Dec Irish money ledger"
+    ],
     "excluded": [
       "ECB rate rise 17 Dec: two articles already live",
       "PIA/State investment scheme: Irish Times 17 Dec is commentary; PIA guide already updated 17 Dec",
@@ -19,7 +28,11 @@
       "Central Bank Quarterly Bulletin: still held, no accurate recent photo of the subject",
       "Tirlan/Lakeland merger talks, Aryzta, IRES/Barings: business news, no direct household-money effect"
     ],
-    "search_demand_queries": ["dublin airport charges", "dublin airport passenger charge", "dublin airport price cap"]
+    "search_demand_queries": [
+      "dublin airport charges",
+      "dublin airport passenger charge",
+      "dublin airport price cap"
+    ]
   },
   "articles": [
     {
@@ -27,9 +40,9 @@
       "action": "new_article",
       "source_path": "content/wealth/dublin-airport-passenger-charge-cap-2027-iaa.md",
       "canonical_url": "https://compound.ie/news/dublin-airport-passenger-charge-cap-2027-iaa/",
-      "status": "pending_verification",
+      "status": "published_verified_live",
       "human_reviewed": false,
-      "verified_live": false,
+      "verified_live": true,
       "primary_sources": [
         "https://www.iaa.ie/media/2026/12/17/final-determination-on-dublin-airport-price-caps-for-2027-2031"
       ],
@@ -49,6 +62,14 @@
         "verified_subject": "Dublin Airport Terminal 1 entrance",
         "archival_disclosure": false,
         "attribution_in_article": true
+      },
+      "release_checks": {
+        "pull_request": "https://github.com/davidomarayt/compound/pull/676",
+        "pr_ci_test": "success",
+        "pr_ci_performance": "success",
+        "merge_sha": "487772f5238a90062a37121cf5d93d7638fa76f6",
+        "direct_live_fetch": "200",
+        "og_image_checked": "Terminal 1 photo renders"
       }
     }
   ],
@@ -57,7 +78,8 @@
       "source_path": "content/wealth/ireland-public-sector-strike-pay-deal-budget-2027.md",
       "canonical_url": "https://compound.ie/wealth/ireland-public-sector-strike-pay-deal-budget-2027/",
       "change": "Updated from 'ratification due 18 Dec' to ratified 18 Dec by ICTU Public Services Committee; SIPTU 76%, ASTI 60%, 18 of 19 unions in favour; cost €5.2bn; back pay timing. Sources RTÉ, Irish Times, SIPTU, ASTI, Fórsa.",
-      "verified_live": false
+      "verified_live": true,
+      "pull_request": "https://github.com/davidomarayt/compound/pull/676"
     }
   ]
 }
