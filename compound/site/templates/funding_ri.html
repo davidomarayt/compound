@@ -7,7 +7,7 @@
 <script type="application/ld+json">{{ schema|tojson }}</script>
 <script defer src="/static/funding.js?v=1"></script>
 {% endblock %}
-{% block post_styles %}<link rel="stylesheet" href="/static/funding.css?v=4">{% endblock %}
+{% block post_styles %}<link rel="stylesheet" href="/static/funding.css?v=5">{% endblock %}
 {% block content %}
 <nav class="breadcrumbs fd-breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="{{ hub.url }}">Research funding</a><span aria-hidden="true">/</span><span>Research Ireland awards</span></nav>
 <article class="fd-page">
@@ -17,13 +17,13 @@
 <ul class="fd-cards">{% for y in hub.ri.by_year %}<li class="fd-card"><span class="fd-card-label">Awards starting in {{ y.year }}</span><strong>{{ y.money }}</strong><span class="fd-card-sub">{{ y.awards }} awards</span></li>{% endfor %}</ul>
 <section class="fd-section"><h2>All awards</h2>
 <div class="fd-filter" data-fd-filter="fd-awards"><label>Search project or institution <input type="search" data-fd-search placeholder="e.g. cancer" autocomplete="off"></label><label>Programme <select data-fd-select="2"><option value="">All programmes</option>{% for p in hub.ri.programmes %}<option>{{ p }}</option>{% endfor %}</select></label><p class="fd-count" data-fd-count aria-live="polite"></p></div>
-<div class="fd-table-wrap"><table class="fd-table fd-browse" id="fd-awards"><thead><tr><th scope="col">Project</th><th scope="col">Institution</th><th scope="col">Programme</th><th scope="col">Start</th><th scope="col">End</th><th scope="col" class="num">Committed</th></tr></thead><tbody>
+<div class="fd-table-wrap" tabindex="0" role="region" aria-label="Research Ireland awards table"><table class="fd-table fd-browse" id="fd-awards"><thead><tr><th scope="col">Project</th><th scope="col">Institution</th><th scope="col">Programme</th><th scope="col">Start</th><th scope="col">End</th><th scope="col" class="num">Committed</th></tr></thead><tbody>
 {% for a in hub.ri.awards %}<tr><th scope="row">{% if a.url %}<a href="{{ a.url }}">{{ a.title or "Untitled in source" }}</a>{% else %}{{ a.title or "Untitled in source" }}{% endif %} <span class="fd-id">{{ a.id }}</span></th><td>{% if a.body_url %}<a href="{{ a.body_url }}">{{ a.body }}</a>{% else %}{{ a.body }}{% endif %}</td><td>{{ a.programme }}</td><td>{{ a.start }}</td><td>{{ a.end }}</td><td class="num">{{ a.money }}</td></tr>
 {% endfor %}</tbody></table></div>
 <p class="fd-note">Amounts are commitments over the life of each award, not payments, and include all costs the award covers. For a scholarship that means fees and research costs as well as the stipend, so the figure is not what a student receives. The source file names each lead applicant; this page shows the project and institution only.</p></section>
 <section class="fd-section"><h2>Negative entries in the source file</h2>
 <p class="fd-lede">The file also holds {{ hub.ri.negatives|length }} entries with negative amounts, totalling {{ hub.ri.negative_money }}. The source does not explain them, so they are shown as published and left out of the totals above.</p>
-<div class="fd-table-wrap"><table class="fd-table"><thead><tr><th scope="col">Project</th><th scope="col">Body named</th><th scope="col">Programme</th><th scope="col" class="num">Amount</th></tr></thead><tbody>{% for a in hub.ri.negatives %}<tr><th scope="row">{{ a.title or "Untitled in source" }} <span class="fd-id">{{ a.id }}</span></th><td>{{ a.body }}</td><td>{{ a.programme }}</td><td class="num">{{ a.money }}</td></tr>{% endfor %}</tbody></table></div></section>
+<div class="fd-table-wrap" tabindex="0" role="region" aria-label="Negative entries table"><table class="fd-table"><thead><tr><th scope="col">Project</th><th scope="col">Body named</th><th scope="col">Programme</th><th scope="col" class="num">Amount</th></tr></thead><tbody>{% for a in hub.ri.negatives %}<tr><th scope="row">{{ a.title or "Untitled in source" }} <span class="fd-id">{{ a.id }}</span></th><td>{{ a.body }}</td><td>{{ a.programme }}</td><td class="num">{{ a.money }}</td></tr>{% endfor %}</tbody></table></div></section>
 {% include "_funding_sources.html" %}
 </article>
 {% endblock %}
