@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-19",
+  "timezone": "Europe/Dublin",
+  "programme": "Compound.ie PIA Content & Growth",
+  "topic_fingerprint": "pia-no-qualifying-change-2026-12-19",
+  "source_urls": [
+    "https://api.oireachtas.ie/v1/legislation?bill_no=98&bill_year=2026",
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-18/debate/mul%40/main.xml",
+    "https://president.ie/en/the-president/2026-legislation",
+    "https://president.ie/media-library/news-releases/president-connolly-signs-the-finance-bill-2026"
+  ],
+  "change": "No change. Oireachtas bill API still shows Report Stage (Seanad 8 Dec) and no Act; Dáil records for 17 and 18 Dec and the Seanad record for 18 Dec have no investment account item. The President's 2026 legislation page (stored copy) lists no Finance (No. 2) Act; the only Finance Act signing found is the Finance Bill 2026 on 15 July 2026, which is a different bill. Tracker not touched, source-check date not bumped. No open PIA PRs; nothing unverified from earlier runs.",
+  "canonical_url": "https://compound.ie/wealth/personal-investment-account-ireland/",
+  "status": "no_qualifying_topic",
+  "new_article_created": false,
+  "live_verification": "Not applicable (ledger only). compound.ie/pia/ returned HTTP 200.",
+  "open_item": "Presidential signature, Act text, commencement order, Revenue regulations and provider fee schedules remain unverified."
+}
