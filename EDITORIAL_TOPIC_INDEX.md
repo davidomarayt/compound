@@ -8,7 +8,7 @@ If the search intent matches, expand the original canonical URL instead.
 For the complete register (including 510+ company profiles), open
 [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
-**Included:** 888 published articles and guides, 69 tools,
+**Included:** 889 published articles and guides, 69 tools,
 11 legacy earnings source files listed separately.
 
 ## Published articles and guides — alphabetical
@@ -68,6 +68,7 @@ For the complete register (including 510+ company profiles), open
 - [Anthropic to Join Nasdaq-100 as CoreWeave Is Dropped in December Reshuffle](https://compound.ie/news/anthropic-nasdaq-100-inclusion-float-cap/) — **Wealth**
 - [Anthropic Wants Claude to Work During Meetings. Will That Reduce the Follow-Up?](https://compound.ie/wealth/anthropic-claude-meetings-live-work-enterprise-economics/) — **Wealth**
 - [Anthropic Wants Outside Evaluators Inside Every Big AI Lab by Law. What ANT Holders Should Weigh](https://compound.ie/wealth/anthropic-embedded-evaluators-policy-principles-ant-oversight-cost/) — **Wealth**
+- [Anthropic Will Block Pretraining Research on Its Next Opus Model. What Claude's AI-Research Limits Mean for ANT](https://compound.ie/wealth/anthropic-claude-ml-research-limits-sabotage-claims-customer-trust/) — **Wealth**
 - [Anthropic's Always-On Agent Blueprint: The Hidden Costs Are Permissions and Recovery](https://compound.ie/wealth/anthropic-always-on-agents-business-case-permissions-cost/) — **Wealth**
 - [Anthropic's Anvil Found AI Safeguard Gaps Faster Than Human Testers. What Is That Worth?](https://compound.ie/wealth/anthropic-anvil-automated-red-teaming-safety-economics/) — **Wealth**
 - [Anthropic's Claude Ship: Does Automating Pull-Request Review Make Software Delivery Cheaper?](https://compound.ie/wealth/anthropic-claude-ship-code-review-cost-economics/) — **Wealth**
@@ -380,7 +381,6 @@ For the complete register (including 510+ company profiles), open
 - [Is a PIA Protected If the Provider Fails?](https://compound.ie/wealth/pia-provider-failure-protection-ireland/) — **Wealth**
 - [Is Alex Dunne in F1 for 2027?](https://compound.ie/sport/formula-1/is-alex-dunne-in-f1-for-2027/) — **Sport**
 - [Is Amazon Leaving New York? What the Row With Zohran Mamdani Means](https://compound.ie/news/amazon-new-york-delivery-operations-mamdani-bill/) — **Wealth**
-- [Is Claude Sabotaging ML Research? What Anthropic Actually Limits, and Why It Matters for ANT](https://compound.ie/wealth/anthropic-claude-ml-research-limits-sabotage-claims-customer-trust/) — **Wealth**
 - [Is Ireland winning its share of EU research money?](https://compound.ie/wealth/ireland-eu-research-funding-per-head/) — **Wealth**
 - [Is it financially worth returning to work after having children in Ireland?](https://compound.ie/wealth/returning-to-work-childcare-costs-ireland/) — **Wealth**
 - [Is orforglipron (Foundayo) available in Ireland?](https://compound.ie/health/medicines/orforglipron/) — **Health**
@@ -402,6 +402,7 @@ For the complete register (including 510+ company profiles), open
 - [Lands' End expects $321m of annual profit. Why is adjusted profit near zero?](https://compound.ie/wealth/lands-end-inventory-brand-profit/) — **Wealth**
 - [Lansoprazole: what if my capsule or tablet looks different?](https://compound.ie/health/medicines/lansoprazole/) — **Health**
 - [LEGO has the cash for a €1 billion factory. What will Portugal have to deliver?](https://compound.ie/wealth/lego-portugal-capacity/) — **Wealth**
+- [LEGO SMART Brick Price: A €39.99 Starter Set and a €29.99 Spare Show LEGO Building a Platform](https://compound.ie/wealth/lego-smart-brick-price-activator-set-smart-play-platform/) — **Wealth**
 - [LEGO's Las Vegas F1 Race Was a Marketing Spectacle. Can the 2027 Sets Convert It Into Sales?](https://compound.ie/wealth/lego-formula-one-las-vegas-race-2027-product-licensing-economics/) — **Wealth**
 - [Lennar missed its own fourth-quarter guidance. How long can volume-first homebuilding fund itself?](https://compound.ie/wealth/lennar-guidance-miss-margins-cash/) — **Wealth**
 - [Leopardstown Christmas Festival 2026 Prize Money: What Do the Winners Get?](https://compound.ie/sport/business/leopardstown-christmas-festival-prize-money-2026/) — **Sport**

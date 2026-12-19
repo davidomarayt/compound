@@ -8,7 +8,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 
 ## Summary
 
-- Published editorial articles and guides: 888
+- Published editorial articles and guides: 889
 - Existing automated/legacy earnings source files: 11
 - Tools and calculators: 69
 - Embedded tool-guide files: 62
@@ -139,7 +139,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Will my antihistamine make me sleepy?](https://compound.ie/health/medicines/antihistamines/)
 - [Zolpidem: what if I feel groggy the next morning?](https://compound.ie/health/medicines/zolpidem/)
 
-## Wealth articles and guides — 657
+## Wealth articles and guides — 658
 
 - [15 more Hampton Demesne homes: what the €370,000 price means](https://compound.ie/news/hampton-demesne-additional-starter-homes-december-2026/)
 - [2027 Bank Holidays in Ireland: Dates and How to Maximise Annual Leave](https://compound.ie/wealth/bank-holidays-ireland/)
@@ -182,6 +182,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Anthropic to Join Nasdaq-100 as CoreWeave Is Dropped in December Reshuffle](https://compound.ie/news/anthropic-nasdaq-100-inclusion-float-cap/)
 - [Anthropic Wants Claude to Work During Meetings. Will That Reduce the Follow-Up?](https://compound.ie/wealth/anthropic-claude-meetings-live-work-enterprise-economics/)
 - [Anthropic Wants Outside Evaluators Inside Every Big AI Lab by Law. What ANT Holders Should Weigh](https://compound.ie/wealth/anthropic-embedded-evaluators-policy-principles-ant-oversight-cost/)
+- [Anthropic Will Block Pretraining Research on Its Next Opus Model. What Claude's AI-Research Limits Mean for ANT](https://compound.ie/wealth/anthropic-claude-ml-research-limits-sabotage-claims-customer-trust/)
 - [Anthropic's Always-On Agent Blueprint: The Hidden Costs Are Permissions and Recovery](https://compound.ie/wealth/anthropic-always-on-agents-business-case-permissions-cost/)
 - [Anthropic's Anvil Found AI Safeguard Gaps Faster Than Human Testers. What Is That Worth?](https://compound.ie/wealth/anthropic-anvil-automated-red-teaming-safety-economics/)
 - [Anthropic's Claude Ship: Does Automating Pull-Request Review Make Software Delivery Cheaper?](https://compound.ie/wealth/anthropic-claude-ship-code-review-cost-economics/)
@@ -404,7 +405,6 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Irish Unemployment Holds at 4.7% as the Jobless Count Falls by 2,600](https://compound.ie/news/ireland-november-unemployment-2026/)
 - [Is a PIA Protected If the Provider Fails?](https://compound.ie/wealth/pia-provider-failure-protection-ireland/)
 - [Is Amazon Leaving New York? What the Row With Zohran Mamdani Means](https://compound.ie/news/amazon-new-york-delivery-operations-mamdani-bill/)
-- [Is Claude Sabotaging ML Research? What Anthropic Actually Limits, and Why It Matters for ANT](https://compound.ie/wealth/anthropic-claude-ml-research-limits-sabotage-claims-customer-trust/)
 - [Is Ireland winning its share of EU research money?](https://compound.ie/wealth/ireland-eu-research-funding-per-head/)
 - [Is it financially worth returning to work after having children in Ireland?](https://compound.ie/wealth/returning-to-work-childcare-costs-ireland/)
 - [Is switching your mortgage worth it in Ireland? A worked €250,000 example](https://compound.ie/wealth/is-switching-your-mortgage-worth-it-ireland/)
@@ -419,6 +419,7 @@ Coverage: editorial content, all configured calculators, their embedded explanat
 - [Lam Research Earnings: Strong Growth Meets an Even Higher Bar](https://compound.ie/wealth/lam-research-earnings-growth-expectations/)
 - [Lands' End expects $321m of annual profit. Why is adjusted profit near zero?](https://compound.ie/wealth/lands-end-inventory-brand-profit/)
 - [LEGO has the cash for a €1 billion factory. What will Portugal have to deliver?](https://compound.ie/wealth/lego-portugal-capacity/)
+- [LEGO SMART Brick Price: A €39.99 Starter Set and a €29.99 Spare Show LEGO Building a Platform](https://compound.ie/wealth/lego-smart-brick-price-activator-set-smart-play-platform/)
 - [LEGO's Las Vegas F1 Race Was a Marketing Spectacle. Can the 2027 Sets Convert It Into Sales?](https://compound.ie/wealth/lego-formula-one-las-vegas-race-2027-product-licensing-economics/)
 - [Lennar missed its own fourth-quarter guidance. How long can volume-first homebuilding fund itself?](https://compound.ie/wealth/lennar-guidance-miss-margins-cash/)
 - [Li Auto Is Earning More per Car Again. Can It Sell Enough of Them?](https://compound.ie/wealth/li-auto-pricing-mix-deliveries-cash-flow/)
